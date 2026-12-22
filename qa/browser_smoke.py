@@ -493,6 +493,11 @@ try:
         page.locator("#assistant-launch").click()
         expect(page.locator("#assistant-input")).to_be_focused()
         expect(page.locator("#assistant-panel")).to_be_visible()
+        expect(page.locator("#assistant-title")).to_contain_text("Marie")
+        expect(page.locator("#assistant-messages .bot").first).to_contain_text("Sou Marie")
+        expect(page.locator("#assistant-panel .assistant-header img")).to_have_attribute("src", "assets/marie.svg")
+        assert page.locator("#assistant-panel .assistant-header img").evaluate("(img) => img.complete && img.naturalWidth > 0"), "Avatar Marie indisponível"
+
         requests = []
         def capture_assistant_request(request):
             requests.append(request.url)
