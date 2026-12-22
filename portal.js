@@ -182,6 +182,56 @@ function prAlerts(a,b,keys){
  if(fiscal)out.push("A fragilidade fiscal e o IVEEM incluem tratamentos e ressalvas documentais municipais; consulte a proveniência da versão publicada.");
  return out;
 }
+function changeDirection(start,end){
+ if(!Number.isFinite(start)||!Number.isFinite(end))return "unknown";
+ const delta=end-start;
+ if(delta===0)return "equal";
+ if(Math.abs(delta)<0.0001)return "tiny";
+ return delta<0?"improved":"worsened";
+}
+function renderQuickVerdict({valid,a,b,keys,territory,read,statewide=false}){
+ const panel=$("quick-verdict"),root=$("quick-verdict-content");if(!panel||!root)return;
+ root.replaceChildren();panel.hidden=!valid||!state.released||!keys.length;if(panel.hidden)return;
+ const single=a===b,items=keys.map(k=>({k,start:read(k,a),end:read(k,b)})),aggregate=items.find(x=>x.k==="iveem");
+ $("quick-verdict-heading").textContent=single?"Como está a vulnerabilidade em "+a+"?":"Melhorou ou piorou entre "+a+" e "+b+"?";
+ const headline=addReading(root,"p","","quick-headline");
+ if(single){
+  headline.textContent="Um único ano não permite dizer se melhorou ou piorou.";
+  headline.dataset.direction="unknown";
+ }else{
+  const assessed=aggregate?[aggregate]:items;
+  const directions=assessed.map(x=>changeDirection(x.start,x.end));
+  const known=directions.filter(x=>x!=="unknown"),improved=known.filter(x=>x==="improved").length,worsened=known.filter(x=>x==="worsened").length,tiny=known.filter(x=>x==="tiny").length;
+  let direction="unknown",label;
+  const subject=statewide?"A vulnerabilidade média dos municípios":"A vulnerabilidade de "+territory;
+  if(aggregate){direction=directions[0];label=direction==="improved"?subject+" diminuiu (melhora no IVEEM).":direction==="worsened"?subject+" aumentou (piora no IVEEM).":direction==="equal"?"O IVEEM não mudou entre os dois anos.":direction==="tiny"?"O IVEEM apresentou uma diferença inferior a 0,0001 ponto.":"Não é possível dizer se o IVEEM melhorou ou piorou: falta um dos escores.";}
+  else if(!known.length)label="Não há dados suficientes para comparar os indicadores escolhidos.";
+  else if(improved&&worsened){direction="mixed";label="Resultado misto: "+improved+" "+(improved===1?"indicador melhorou":"indicadores melhoraram")+" e "+worsened+" "+(worsened===1?"piorou":"pioraram")+".";}
+  else if(improved){direction="improved";label=improved+" "+(improved===1?"indicador melhorou":"indicadores melhoraram")+"; nenhum dos demais comparáveis apresentou piora de 0,0001 ponto ou mais.";}
+  else if(worsened){direction="worsened";label=worsened+" "+(worsened===1?"indicador piorou":"indicadores pioraram")+"; nenhum dos demais comparáveis apresentou melhora de 0,0001 ponto ou mais.";}
+  else {direction=tiny?"tiny":"equal";label=tiny?"Os indicadores comparáveis apresentaram diferenças nulas ou inferiores a 0,0001 ponto.":"Os indicadores comparáveis não mudaram entre os dois anos.";}
+  headline.textContent=label;headline.dataset.direction=direction;
+  if(aggregate&&Number.isFinite(aggregate.start)&&Number.isFinite(aggregate.end))addReading(root,"p",a+": "+fmt(aggregate.start)+" → "+b+": "+fmt(aggregate.end)+". Variação do IVEEM: "+fmt(aggregate.end-aggregate.start)+" ponto do índice.");
+  if(!aggregate&&directions.includes("unknown"))addReading(root,"p","Há indicador(es) sem dados em uma das pontas; não foi possível avaliar sua evolução.");
+ }
+ const list=document.createElement("div");list.className="quick-verdict-list";root.append(list);
+ for(const x of items){
+  const tile=document.createElement("div");tile.className="quick-verdict-item";tile.dataset.indicator=x.k;list.append(tile);
+  addReading(tile,"div",x.k==="iveem"?(statewide?"IVEEM médio municipal":"IVEEM agregado"):focusDescriptions[x.k].title);
+  if(single){
+   const v=x.end,ref=!statewide?annualMedian(x.k,a):null;
+   const message=!Number.isFinite(v)?"Sem dados":statewide?"Média municipal: "+fmt(v):Number.isFinite(ref)?(v<ref?"Abaixo da mediana estadual":v>ref?"Acima da mediana estadual":"Igual à mediana estadual"):"Sem referência estadual disponível";
+   tile.dataset.direction="unknown";addReading(tile,"div",message,"quick-direction");
+   if(!statewide&&Number.isFinite(v))addReading(tile,"p","Escore: "+fmt(v)+(Number.isFinite(ref)?" · mediana: "+fmt(ref):""));
+  }else{
+   const direction=changeDirection(x.start,x.end),delta=x.end-x.start;tile.dataset.direction=direction;
+   const message=direction==="improved"?"↓ Melhorou no indicador":direction==="worsened"?"↑ Piorou no indicador":direction==="equal"?"Sem mudança":direction==="tiny"?"Diferença inferior a 0,0001":"Comparação indisponível";
+   addReading(tile,"div",message,"quick-direction");
+   if(Number.isFinite(x.start)&&Number.isFinite(x.end)){addReading(tile,"p",fmt(x.start)+" → "+fmt(x.end)+" ("+(delta>0?"+":"")+fmt(delta)+")");if(direction==="improved"||direction==="worsened")addReading(tile,"p",periodDirections[x.k][delta>0?0:1]+".");}else addReading(tile,"p","Falta escore no ano inicial ou final.");
+  }
+ }
+ $("quick-verdict-note").textContent=single?(statewide?"As médias não definem se a economia é boa ou ruim. Selecione dois anos para avaliar a evolução.":"A mediana é uma referência descritiva, não um limite de segurança. Selecione um intervalo para avaliar a evolução."):("Melhora ou piora refere-se apenas à vulnerabilidade medida: escores menores indicam menor vulnerabilidade segundo o IVEEM. A comparação é entre as pontas, não uma tendência contínua nem prova de mudança econômica real ou causalidade. "+(statewide?"São médias municipais não ponderadas; a cobertura pode variar entre anos. ":"")+(!aggregate?"Não foi calculado um índice parcial. ":"")+"Consulte os alertas científicos acima. Diferenças inferiores a 0,0001 ponto são destacadas por precisão de apresentação, não por significância estatística.");
+}
 function renderPR(a,b){
  const valid=selectedPeriod(),selected=prSeries(),keys=selected.map(d=>d[0]),available=valid&&state.released,rows=available?prRows(a,b):[];
  $("consulta-status").textContent=!valid?"Paraná inteiro · escolha o ano inicial e final.":"Paraná inteiro · "+a+"–"+b+" · panorama dos 399 municípios"+(state.released?" · "+state.version:". "+reason());
@@ -190,6 +240,7 @@ function renderPR(a,b){
  $("export-description").textContent="O CSV contém médias, medianas, extremos e cobertura anual dos cinco indicadores, mesmo quando a visualização está filtrada.";
  paintNotice("selection-alert",valid?prAlerts(a,b,keys):[]);
  $("pr-table-panel").hidden=!available||!keys.length;$("pr-reading-panel").hidden=!available||!keys.length;
+ renderQuickVerdict({valid,a,b,keys,territory:"Paraná",statewide:true,read:(k,y)=>rows.find(r=>r.ano===y)?.stats[k]?.mean});
  const root=$("pr-summary");root.replaceChildren();
  const points=rows.map(r=>({ano:r.ano,...Object.fromEntries(keys.map(k=>[k,r.stats[k].mean]))}));
  if(!valid)empty("pr-plot","Escolha um período para consultar o Paraná inteiro.");
@@ -225,7 +276,7 @@ const rows=valid?years.filter(y=>y>=a&&y<=b).map(y=>get(code,y)||{ano:y}):[];
 $("map-selection").textContent=catalog.get(code)||"Nenhum município selecionado";if(valid)$("consulta-status").textContent=catalog.get(code)+" · IBGE "+code+" · "+a+"–"+b+(state.released?(state.mode==="local"?". Revisão local, não publicada.":". Versão "+state.version+"."):" · "+reason());else if(first.value&&last.value&&a>b)$("consulta-status").textContent="O ano inicial não pode ser maior que o ano final.";else $("consulta-status").textContent=city.disabled?"Nenhum município encontrado para essa busca.":code?catalog.get(code)+" · Escolha o ano inicial e final.":"Escolha um município e o período para começar.";
 for(const el of document.querySelectorAll("#result-map .map-shape, #home-map .map-shape"))el.classList.toggle("selected",el.dataset.code===code);
 mapMessage("home-map",null);mapMessage("result-map",null);const selection=state.released?rows:[];paintNotice("selection-alert",valid?[...(!state.released?[reason()+" Os avisos seguintes descrevem limitações conhecidas da pesquisa."]:[]),...notices(code,a,b,readingKeys())]:[]);const flagged=new Set(rows.map((r,i)=>rowFlag(code,r)?i:-1).filter(i=>i>=0));if(!valid){empty("dim-plot","Escolha um município e o período para visualizar os gráficos.");empty("aggregate-plot","Escolha um município e o período para visualizar o IVEEM.");}else{chart("dim-plot",selection,chosenDims(),"Indicadores selecionados por ano",Boolean($("full-scale")?.checked));chart("aggregate-plot",selection,showAggregate()?[["iveem","IVEEM","#155d97",""]]:[],"IVEEM por ano");}
-renderDimensionLayout(valid,a,b,rows);const status=r=>{const base=!state.released?(state.error?"Falha de carregamento":"Dados indisponíveis"):(!Number.isFinite(r.iveem)?"Incompleto":"Disponível");const tags=[];if(expectedMissing.has(code+"/"+r.ano))tags.push("CNAE incompleta; IVEEM ausente");if(fiscalCases.has(catalog.get(code)+"/"+r.ano))tags.push("Ressalva fiscal");if(r.ano===2018)tags.push("Mudança de classificação fiscal de 2018");if(r.ano>=2022)tags.push("Atenção à RAIS/eSocial");if(Array.isArray(r.flags))tags.push(...r.flags.map(f=>flagLabels[f]||f));return base+(tags.length?" · Atenção: "+[...new Set(tags)].join("; "):"");};
+renderDimensionLayout(valid,a,b,rows);renderQuickVerdict({valid,a,b,keys:readingKeys(),territory:catalog.get(code),read:(k,y)=>get(code,y)?.[k]});const status=r=>{const base=!state.released?(state.error?"Falha de carregamento":"Dados indisponíveis"):(!Number.isFinite(r.iveem)?"Incompleto":"Disponível");const tags=[];if(expectedMissing.has(code+"/"+r.ano))tags.push("CNAE incompleta; IVEEM ausente");if(fiscalCases.has(catalog.get(code)+"/"+r.ano))tags.push("Ressalva fiscal");if(r.ano===2018)tags.push("Mudança de classificação fiscal de 2018");if(r.ano>=2022)tags.push("Atenção à RAIS/eSocial");if(Array.isArray(r.flags))tags.push(...r.flags.map(f=>flagLabels[f]||f));return base+(tags.length?" · Atenção: "+[...new Set(tags)].join("; "):"");};
 table("annual-table",rows.length?rows.map(r=>[r.ano,...dims.map(d=>fmt(r[d[0]])),status(r)]):[["—","—","—","—","—","Selecione município e período"]],flagged);
 table("aggregate-table",rows.length?rows.map(r=>[r.ano,fmt(r.iveem),status(r)]):[["—","—","Selecione município e período"]],flagged);
 const focalControl=$("focal-year");focalControl.disabled=!valid;for(const o of focalControl.options)o.disabled=valid&&(Number(o.value)<a||Number(o.value)>b);if(valid&&(Number(focalControl.value)<a||Number(focalControl.value)>b||!focalControl.value))focalControl.value=String(b);const focalYear=Number(focalControl.value);const focal=valid&&focalYear>=a&&focalYear<=b?get(code,focalYear):null;for(const [k] of dims){const v=focal?.[k];$("detail-"+k).textContent=!valid?"Selecione município e período.":!state.released?reason():!Number.isFinite(v)?"Escore indisponível em "+focalYear+". Ausência não equivale a zero.":"Escore de "+focalYear+": "+fmt(v)+". "+focusDescriptions[k].reading(v);}
