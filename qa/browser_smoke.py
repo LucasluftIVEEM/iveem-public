@@ -82,7 +82,7 @@ try:
         expect(page.locator(".brand-wordmark")).to_contain_text("IVEEM")
         expect(page.locator('#main-nav a[href="#contato"]')).to_have_count(1)
         expect(page.locator('#contato a[href="mailto:iveem.lucasluft@gmail.com"]')).to_have_count(1)
-        for url in ("https://www.linkedin.com/in/lucasluft01", "https://www.instagram.com/lucas.luft_/"):
+        for url in ("https://www.linkedin.com/in/lucasluft01", "https://www.instagram.com/lucas.luft_/", "https://busca-cv-lattes.cnpq.br/curriculo/4641673322979102"):
             link = page.locator('#contato a[href="' + url + '"]')
             expect(link).to_be_visible()
             expect(link).to_have_attribute("target", "_blank")
