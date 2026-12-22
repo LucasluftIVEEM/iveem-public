@@ -429,6 +429,12 @@ function initAssistant(){
   if(conceptual&&found)return result(found.answer,[["Perguntas e respostas","#perguntas"]]);
   if(conceptual&&asked.length===1){const k=asked[0],d=focusDescriptions[k];return result(d.title+". "+d.direction+" "+d.limit+(k==="iveem"?" IVEEM = (CP + FF + BSOF + DEXT) / 4.":""),[["Metodologia","#metodologia-"+(k==="iveem"?"agregacao":k)]]);}
   const context=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado)\b/.test(q)||((trend||policy||asked.length>0||explicitYears.length>0)&&!conceptual);
+  // Never substitute the currently selected municipality for an unidentified place.
+  const explicitContext=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado|meu municipio|minha cidade)\b/.test(q);
+  if(!pr&&!explicitContext&&explicitYears.length&&mentioned.length<2){
+   const geographicRest=remaining.replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(?:iveem|cp|ff|bsof|dext|hhi|vulnerabilidade|concentracao|produtiva|fragilidade|fiscal|baixa|sofisticacao|setorial|exposicao|externa|autonomia|tributaria|qual|quais|como|esta|sao|foi|os|as|o|a|de|da|do|dos|das|em|entre|e|ate|no|na|nos|nas|municipio|municipios|cidade|cidades|consulta|dados|resultados|escores|indicadores|indices|indice|valor|valores|economicos|economica|economico|mostre|ver|consultar|quero|saber|me|diga|dizer|pode|por|favor|compare|comparar|comparacao|melhorou|piorou|evolucao|variacao|mudou|melhorar|sugestoes|politicas|publicas|possiveis|melhorias|ano|anos|periodo|durante|versus|vs|para|com|que|quanto|qualquer|tem|teve|ser|e|historico|serie|todo|inteiro|completa)\b/g," ").trim();
+   if(geographicRest&&(!mentioned.length||/\b(compare|comparar|comparacao|versus|vs)\b/.test(q)))return result("Quero ter certeza de que vou consultar o município correto. 😊 Não identifiquei com segurança todos os termos da sua pergunta. Pode confirmar o nome do município ou reformular a pergunta? Não vou usar outro município no lugar.",[["Escolher município","#resultados"],...contacts]);
+  }
   const hasTerritory=mentioned.length||pr||context;
   if(!hasTerritory)return found?result(found.answer,[["Perguntas e respostas","#perguntas"]]):unknown();
   if(!mentioned.length&&!pr&&!context)return unknown();
