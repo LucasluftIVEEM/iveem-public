@@ -53,13 +53,46 @@
 .chart-controls{gap:12px 24px;margin:10px 0}.chart-controls label{display:flex;align-items:center;gap:8px;font-size:.88rem;min-height:32px}.chart-controls label[hidden]{display:none!important}.chart-controls input{width:20px;height:20px;margin:0;accent-color:#155d97}#selected-table-details{margin:14px 0}#selected-table-details summary{color:#155d97}#dim-plot .chart-bar-value{font-size:12px;font-weight:600}#dim-plot .chart-bar-name{font-size:12px}.chart-controls label:focus-within{outline-offset:3px}
 
 .brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;line-height:1.15}.brand-map{display:block;width:58px;height:auto;flex:none}.brand-wordmark{display:block;white-space:nowrap}.brand small{margin-top:5px}.brand:focus-visible{outline:3px solid #155d97;outline-offset:5px}@media(max-width:440px){.brand{gap:8px;font-size:1.25rem}.brand-map{width:48px}.brand small{font-size:.6rem}}
+
+/* Compact introductory section: keep the map, credits and entry point visible on short desktop viewports. */
+.hero{padding:clamp(24px,4vh,44px) 0 32px}
+.hero-grid{align-items:start;gap:clamp(24px,3vw,40px)}
+.hero h1{max-width:none;font-size:clamp(2.5rem,4vw,3.65rem);line-height:1.1;letter-spacing:-.045em}
+.hero .pill{margin-bottom:12px}
+.hero .eyebrow{margin-bottom:12px}
+.hero .lead{margin-top:16px;font-size:1.04rem;line-height:1.6}
+.hero .button{margin-top:18px}
+.hero .overview{padding:18px;border-radius:18px}
+.hero #home-map{min-height:0;height:clamp(185px,37vh,280px);margin-top:8px;padding:8px}
+.hero #home-map svg{width:100%;height:100%;max-height:100%;object-fit:contain}
+.hero #home-map-hover{min-height:2.6em;margin:8px 0;font-size:.83rem;line-height:1.4}
+.hero .map-caption{margin:6px 0 12px;font-size:.79rem;line-height:1.4}
+.hero-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);padding-top:10px;gap:8px}
+.hero-metrics>div{min-width:0;text-align:center}
+.hero-metrics strong{display:block;font-size:1.75rem;font-weight:760;line-height:1.1;letter-spacing:-.025em}
+.hero-metrics span{display:block;color:var(--muted);font-size:.75rem;line-height:1.35;margin-top:4px}
+@media(min-width:801px) and (max-height:700px){
+ .hero{padding:20px 0 24px}
+ .hero h1{font-size:clamp(2.35rem,3.75vw,3.25rem)}
+ .hero .lead{font-size:1rem;margin-top:12px}
+ .hero .button{margin-top:14px}
+ .hero .overview{padding:15px}
+ .hero #home-map{height:clamp(175px,36vh,230px)}
+}
+@media(max-width:800px){
+ .hero{padding:28px 0}
+ .hero h1{font-size:clamp(2rem,6.4vw,3rem);overflow-wrap:anywhere}
+ .hero #home-map{height:clamp(175px,48vw,280px)}
+ .hero-grid{gap:24px}
+}
+@media(max-width:440px){.hero .overview{padding:14px}.hero-metrics strong{font-size:1.4rem}.hero-metrics span{font-size:.72rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#principal">Ir ao conteúdo</a>
 <header class="header"><div class="wrap"><a class="brand" href="#inicio" aria-label="IVEEM Paraná, início"><img class="brand-map" src="assets/parana-marca.svg" width="58" height="41" alt="" aria-hidden="true"><span class="brand-wordmark">IVEEM<small>PARANÁ</small></span></a><button type="button" class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false">Menu</button><nav class="nav" id="main-nav" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#metodologia">Metodologia</a><a href="#dados">Dados</a><a href="#comparador">Comparador</a><a href="#perguntas">Perguntas e Respostas</a><a href="#sobre">Sobre</a><a href="https://luftensaios.blogspot.com/" target="_blank" rel="noopener noreferrer" aria-label="Blog pessoal de Lucas Luft (abre em nova aba)">Blog <span aria-hidden="true">↗</span></a><a href="mailto:iveem.lucasluft@gmail.com">Contato</a></nav></div></header>
 <main id="principal" tabindex="-1">
-<section class="hero" id="inicio"><div class="wrap hero-grid"><div><span class="pill">Resultados científicos · versão inicial</span><p class="eyebrow">Pesquisa acadêmica · Ciências Econômicas · UEPG</p><h1>Entenda a vulnerabilidade econômica municipal.</h1><p class="lead">O Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM) foi desenvolvido por Lucas Luft em sua monografia de Ciências Econômicas na UEPG, sob orientação da Profa. Dra. Augusta Pelinski Raiher, em 2026.</p><a class="button" href="#resultados">Explorar o IVEEM</a></div><aside class="overview" aria-label="Escopo do projeto"><h2 class="home-map-title">Paraná</h2><div id="home-map" class="map-area"></div><p id="home-map-hover" class="map-hover">Passe o mouse para identificar um município; clique ou toque para consultar.</p><p class="map-caption"><span class="coverage-key" aria-hidden="true"></span> 399 municípios abrangidos pela pesquisa. O azul indica cobertura territorial, não intensidade de vulnerabilidade. Malha IBGE 2022.</p><div class="number">399</div><p>municípios paranaenses no escopo inicial</p><hr><h2>4 dimensões</h2><p>Uma abordagem multidimensional da vulnerabilidade econômica estrutural.</p></aside></div></section>
+<section class="hero" id="inicio"><div class="wrap hero-grid"><div><span class="pill">Resultados científicos · versão inicial</span><p class="eyebrow">Pesquisa acadêmica · Ciências Econômicas · UEPG</p><h1>Entenda a vulnerabilidade econômica municipal.</h1><p class="lead">O Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM) foi desenvolvido por Lucas Luft em sua monografia de Ciências Econômicas na UEPG, sob orientação da Profa. Dra. Augusta Pelinski Raiher, em 2026.</p><a class="button" href="#resultados">Explorar o IVEEM</a></div><aside class="overview" aria-label="Escopo do projeto"><h2 class="home-map-title">Paraná</h2><div id="home-map" class="map-area"></div><p id="home-map-hover" class="map-hover">Passe o mouse para identificar um município; clique ou toque para consultar.</p><p class="map-caption"><span class="coverage-key" aria-hidden="true"></span> 399 municípios abrangidos pela pesquisa. O azul indica cobertura territorial, não intensidade de vulnerabilidade. Malha IBGE 2022.</p><div class="hero-metrics" aria-label="Escopo da pesquisa"><div><strong>399</strong><span>municípios</span></div><div><strong>4</strong><span>dimensões</span></div><div><strong>18</strong><span>anos (2006–2023)</span></div></div></aside></div></section>
 <section class="section" id="indice"><div class="wrap"><p class="eyebrow">Estrutura do índice</p><h2>Quatro perspectivas complementares.</h2><p>O índice reúne quatro dimensões, cada uma com peso de 25%. Selecione um dos cartões para conhecer o conceito, a fórmula, um exemplo de cálculo e os cuidados de interpretação.</p><div class="grid">
 <a class="item dimension-link" href="#metodologia-cp"><small>01 · CP</small><h3>Concentração produtiva</h3><p>Quanto o emprego formal depende de poucas atividades econômicas?</p><span class="dimension-cta">Entenda o indicador <span aria-hidden="true">→</span></span></a>
 <a class="item dimension-link" href="#metodologia-ff"><small>02 · FF</small><h3>Fragilidade fiscal</h3><p>Quanto das receitas correntes provém de tributos próprios do município?</p><span class="dimension-cta">Entenda o indicador <span aria-hidden="true">→</span></span></a>
