@@ -9,6 +9,7 @@ on:
       - 'release.json'
       - 'assets/**'
       - 'sitemap.xml'
+      - 'licenca-dados-v1.html'
       - 'robots.txt'
       - '3ec5ae14101843f38af39f1bc76661ed.txt'
       - 'qa/indexnow.py'

@@ -73,7 +73,11 @@ try:
         assert dataset["version"] == manifest["version"]
         assert dataset["temporalCoverage"] == "2006/2023"
         assert dataset["distribution"][0]["contentUrl"] == "https://iveem.com.br/" + manifest["file"]
-        assert "license" not in dataset, "Não declarar licença geral sem confirmação dos direitos"
+        assert dataset["license"] == {"@type": "CreativeWork", "name": "IVEEM — Licença de acesso e uso dos resultados agregados, versão 1.0", "url": "https://iveem.com.br/licenca-dados-v1.html"}
+        expect(page.locator('#dados a[href="licenca-dados-v1.html"]')).to_be_visible()
+        terms = page.request.get(urljoin(base, "licenca-dados-v1.html"))
+        assert terms.ok and "Não é uma licença aberta geral" in terms.text()
+        assert "ODbL" in terms.text() and manifest["version"] in terms.text()
         expect(page.locator('#sobre a[href="https://orcid.org/0009-0008-7414-8733"]')).to_be_visible()
         expect(page.locator('#dados a[href="https://github.com/LucasluftIVEEM/iveem-public"]')).to_be_visible()
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)

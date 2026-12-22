@@ -19,7 +19,7 @@ USER_AGENT = "IVEEM-IndexNow/1.0"
 # O portal tem uma página canônica; arquivos de dados e âncoras não são enviados.
 FILES = {"index.html": "", "portal.js": "portal.js",
          "release.json": "release.json", "sitemap.xml": "sitemap.xml",
-         KEY_FILE: KEY_FILE}
+         "licenca-dados-v1.html": "licenca-dados-v1.html", KEY_FILE: KEY_FILE}
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
