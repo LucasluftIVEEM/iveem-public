@@ -1,0 +1,121 @@
+"""Teste funcional em navegador real. Execute a partir da raiz do repositório.
+Instale playwright==1.57.0 e execute python -m playwright install chromium.
+Sem BASE_URL, usa servidor HTTP local; BASE_URL=https://iveem.com.br/ verifica produção.
+"""
+import csv
+import hashlib
+import io
+import json
+import os
+import re
+import threading
+from collections import Counter
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import urljoin
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+manifest = json.loads((ROOT / "release.json").read_text())
+raw = (ROOT / manifest["file"]).read_bytes()
+assert hashlib.sha256(raw).hexdigest() == manifest["sha256"]
+rows = json.loads(raw)
+assert len(rows) == len({(r[0], r[1]) for r in rows}) == 7182
+assert Counter(r[1] for r in rows) == {y: 399 for y in range(2006, 2024)}
+assert {(r[0], r[1]) for r in rows if r[6] is None} == {
+    ("4107553", 2008), ("4117255", 2008), ("4118501", 2008)
+}
+for code, year, cp, ff, bsof, dext, iveem, flags in rows:
+    for value in (cp, ff, bsof, dext, iveem):
+        assert value is None or 0 <= value <= 1
+    if iveem is not None:
+        assert abs(iveem - (cp + ff + bsof + dext) / 4) <= 1e-10
+    else:
+        assert cp is bsof is dext is None and ff is not None
+lookup = {(r[0], r[1]): r for r in rows}
+base = os.environ.get("BASE_URL", "").strip()
+server = None
+if not base:
+    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{server.server_port}/"
+base = base.rstrip("/") + "/"
+errors = []
+try:
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": 1440, "height": 900}, accept_downloads=True)
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        response = page.goto(base, wait_until="domcontentloaded")
+        assert response and response.ok
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        expect(page.locator("#release-status")).to_contain_text(manifest["version"])
+        expect(page.locator("#municipio")).to_have_value("4106902")
+        expect(page.locator("#result-map .map-shape")).to_have_count(399, timeout=30000)
+        expect(page.locator("#dim-plot svg")).to_be_visible()
+        expect(page.locator("#aggregate-plot svg")).to_be_visible()
+        expect(page.locator("#annual-table tr")).to_have_count(18)
+        page.locator("#municipio-busca").fill("Ponta Grossa")
+        expect(page.locator("#municipio")).to_have_value("4119905")
+        expect(page.locator("#result-map .map-shape.selected")).to_have_count(1)
+        expect(page.locator("#result-map .map-shape.selected")).to_have_attribute("data-code", "4119905")
+        expect(page.locator("#focus-summary > div")).to_have_count(5)
+        # Valores exibidos com truncamento; dados CSV mantêm precisão.
+        with page.expect_download() as d:
+            page.locator("#export-selection").click()
+        with d.value.path().open(encoding="utf-8-sig", newline="") as fp:
+            selected = list(csv.DictReader(fp, delimiter=";"))
+        assert len(selected) == 18
+        assert {r["codigo_ibge_7d"] for r in selected} == {"4119905"}
+        for r in selected:
+            assert abs(float(r["iveem"].replace(",", ".")) - lookup[("4119905", int(r["ano"]))][6]) < 1e-14
+        with page.expect_download() as d:
+            page.locator("#export-all").click()
+        with d.value.path().open(encoding="utf-8-sig", newline="") as fp:
+            full = list(csv.DictReader(fp, delimiter=";"))
+        assert len(full) == 7182
+        assert sum(not r["iveem"] for r in full) == 3
+        page.locator("#compare-a").select_option("4119905")
+        page.locator("#compare-b").select_option("4106902")
+        expect(page.locator("#compare-table tr")).to_have_count(5)
+        expect(page.locator("#compare-status")).to_contain_text("Ponta Grossa")
+        page.goto(urljoin(base, "?municipio=4107553&inicio=2008&fim=2008#resultados"))
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        expect(page.locator("#municipio")).to_have_value("4107553")
+        expect(page.locator("#selection-alert")).to_contain_text("CNAE incompleta")
+        expect(page.locator("#aggregate-table tr")).to_have_count(1)
+        expect(page.locator("#aggregate-table tr td").first).to_have_text("—")
+        page.locator("#ano-inicial").select_option("2010")
+        expect(page.locator("#consulta-status")).to_contain_text("não pode")
+        expect(page.locator("#export-selection")).to_be_disabled()
+        page.locator("#municipio-busca").fill("inexistente123")
+        expect(page.locator("#municipio")).to_be_disabled()
+        # Falha de integridade simulada sobre o navegador real.
+        page.route("**/data/iveem.json", lambda route: route.fulfill(status=200, content_type="application/json", body="[]"))
+        page.goto(base)
+        expect(page.locator("#data-retry")).to_be_visible(timeout=45000)
+        expect(page.locator("#export-all")).to_be_disabled()
+        page.unroute("**/data/iveem.json")
+        page.locator("#data-retry").click()
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        # Mobile: menu, busca, tabelas, ausência de overflow global.
+        page.set_viewport_size({"width": 390, "height": 844})
+        page.goto(base)
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        expect(page.locator("#nav-toggle")).to_be_visible()
+        page.locator("#nav-toggle").click()
+        expect(page.locator("#nav-toggle")).to_have_attribute("aria-expanded", "true")
+        page.keyboard.press("Escape")
+        expect(page.locator("#nav-toggle")).to_have_attribute("aria-expanded", "false")
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"), "Overflow horizontal da página"
+        page.screenshot(path=str(ROOT / "qa" / "mobile.png"), full_page=False)
+        page.set_viewport_size({"width": 1440, "height": 900})
+        page.screenshot(path=str(ROOT / "qa" / "desktop.png"), full_page=False)
+        assert not errors, errors
+        browser.close()
+    print("QA de navegador aprovado:", base, manifest["version"])
+finally:
+    if server:
+        server.shutdown()
+        server.server_close()
