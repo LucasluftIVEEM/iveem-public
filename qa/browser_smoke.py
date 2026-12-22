@@ -366,6 +366,31 @@ try:
         page.unroute("**/data/iveem.json")
         page.locator("#data-retry").click()
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        # Themes must persist without changing the scientific selection.
+        page.goto(base + "?municipio=4118451&inicio=2023&fim=2023#resultados")
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        expect(page.locator("#focus-summary [data-dimension=iveem] strong")).to_have_text("0,4997")
+        for theme, color, series_color in [("gray", "rgb(32, 36, 42)", "rgb(118, 190, 255)"), ("black", "rgb(0, 0, 0)", "rgb(118, 190, 255)"), ("light", "rgb(255, 255, 255)", "rgb(23, 104, 170)")]:
+            page.locator("#theme-select").select_option(theme)
+            expect(page.locator("html")).to_have_attribute("data-theme", theme)
+            assert page.locator("body").evaluate("(el) => getComputedStyle(el).backgroundColor") == color
+            assert page.locator('#dim-plot rect[data-series="cp"]').evaluate("(el) => getComputedStyle(el).fill") == series_color
+            expect(page.locator("#focus-summary [data-dimension=iveem] strong")).to_have_text("0,4997")
+            expect(page.locator("#municipio")).to_have_value("4118451")
+            page.reload()
+            expect(page.locator("#theme-select")).to_have_value(theme)
+            expect(page.locator("html")).to_have_attribute("data-theme", theme)
+            expect(page.locator("#focus-summary [data-dimension=iveem] strong")).to_have_text("0,4997", timeout=45000)
+            page.goto(base)
+            expect(page.locator("#home-map .map-shape")).to_have_count(399, timeout=30000)
+            page.screenshot(path=str(ROOT / "qa" / f"{label}-theme-{theme}.png"), full_page=False)
+            page.goto(base + "?municipio=4118451&inicio=2023&fim=2023#resultados")
+            expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        page.locator("#theme-select").select_option("system")
+        page.emulate_media(color_scheme="dark")
+        expect(page.locator("html")).to_have_attribute("data-theme", "gray")
+        page.emulate_media(color_scheme="light")
+        expect(page.locator("html")).to_have_attribute("data-theme", "light")
         # First screen at 100% zoom, including the viewport reported by the author.
         for width, height in [(1357, 599), (1280, 600), (1366, 768), (1440, 900)]:
             page.set_viewport_size({"width": width, "height": height})
