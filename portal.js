@@ -189,7 +189,43 @@ function changeDirection(start,end){
  if(Math.abs(delta)<0.0001)return "tiny";
  return delta<0?"improved":"worsened";
 }
+const policySources={regional:["OCDE (2025) — desenvolvimento territorial","https://doi.org/10.1787/e5ff6716-en"],productive:["Latin American Economic Outlook 2025 — transformação produtiva","https://www.oecd.org/en/publications/latin-american-economic-outlook-2025_80e48de5-en/full-report/towards-strong-production-transformation-strategies_9fbe9710.html"],fiscal:["TCU (2022) — gestão tributária municipal","https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/10-passos-para-aprimoramento-da-gestao-tributaria"],trade:["MDIC — Acesse o Mundo","https://acesseomundo.mdic.gov.br/"]};
+const policyOptions={
+ cp:{title:"Diversificar a economia sem perder suas especializações",actions:["Mapear os setores e cadeias locais, suas dependências e oportunidades de fornecedores e serviços complementares.","Apoiar pequenos negócios e novas atividades compatíveis com as competências locais, avaliando infraestrutura e demanda."],diagnosis:"Verificar vínculos por divisão CNAE, concentração empresarial, salários e demanda regional.",monitor:"Acompanhar CP, diversidade do emprego formal, novos negócios, empregos e renda.",actors:"Desenvolvimento econômico municipal, associações empresariais e parceiros regionais.",source:["regional","productive"],caution:"Não enfraquecer atividades produtivas bem-sucedidas apenas para reduzir a concentração."},
+ ff:{title:"Fortalecer a autonomia financeira com justiça tributária",actions:["Revisar cadastros e processos tributários, melhorar atendimento, transparência e conformidade, sem pressupor aumento de alíquotas.","Examinar a composição das receitas, a previsibilidade das transferências e alternativas de expansão sustentável da base tributária."],diagnosis:"Conferir receitas correntes e tributárias no Siconfi e nos demonstrativos municipais, capacidade arrecadatória e regras vigentes.",monitor:"Acompanhar RT/RC, arrecadação própria real, custos administrativos, equidade e qualidade dos serviços.",actors:"Secretaria municipal de Fazenda, controle interno e Legislativo, conforme suas competências.",source:["fiscal"],caution:"Transferências são legítimas; não cortar serviços ou rejeitar receitas para melhorar artificialmente a razão."},
+ bsof:{title:"Ampliar competências, inovação e valor agregado",actions:["Identificar demandas de qualificação das empresas e articular formação técnica com instituições de ensino.","Apoiar digitalização, inovação e encadeamentos produtivos, inclusive em setores tradicionais com potencial de agregar valor."],diagnosis:"Mapear ocupações, vagas, competências, produtividade e atividades da classificação adotada; confirmar gargalos com empresas e trabalhadores.",monitor:"Acompanhar BSOF, conclusão de cursos, inserção profissional, produtividade e qualidade dos empregos.",actors:"Município, instituições de ensino, empresas e entidades de apoio à inovação.",source:["productive","regional"],caution:"A classificação setorial não mede a qualidade individual de trabalhadores ou empresas; evitar privilegiar atividades apenas pela classificação."},
+ dext:{title:"Aumentar a capacidade de enfrentar choques externos",actions:["Mapear produtos, destinos, compradores e dependências de insumos; estudar alternativas de mercado e fornecimento.","Articular capacitação exportadora, planejamento de contingência e gestão de riscos pelas empresas, sem desestimular exportações competitivas."],diagnosis:"Conferir Comex Stat, VAF, emprego setorial e informações das empresas; identificar quais riscos são efetivamente relevantes.",monitor:"Acompanhar DEXT, diversidade de mercados e produtos, volatilidade do emprego e desempenho exportador.",actors:"Desenvolvimento econômico municipal, empresas, governo estadual e programas federais.",source:["regional","trade"],caution:"Diversificar mercados pode reduzir riscos sem reduzir DEXT; exportar mais pode aumentar o escore sem piorar o bem-estar."}
+};
+function policySignal(start,end,ref,multi){
+ const available=Number.isFinite(end),above=available&&Number.isFinite(ref)&&end>ref,worse=multi&&changeDirection(start,end)==="worsened";
+ return {available,above,worse,attention:Number(above)+Number(worse)};
+}
+function renderPolicies({valid,a,b,keys,territory,read,statewide=false}){
+ const panel=$("policy-suggestions"),root=$("policy-cards");if(!panel||!root)return;
+ root.replaceChildren();panel.hidden=!valid||!state.released||!keys.length;if(panel.hidden)return;
+ $("policy-heading").textContent=statewide?"O que pode melhorar nos municípios do Paraná?":"O que pode melhorar em "+territory+"?";
+ $("policy-context").textContent="Possibilidades de ação orientadas pelos indicadores selecionados em "+(a===b?String(a):a+"–"+b)+". Os dados são históricos; confirme a situação atual antes de agir.";
+ const list=keys.filter(k=>Object.hasOwn(policyOptions,k)).map(k=>{const start=read(k,a),end=read(k,b),ref=statewide?null:annualMedian(k,b);return {k,start,end,ref,...policySignal(start,end,ref,a!==b)};}).sort((x,y)=>Number(y.available)-Number(x.available)||y.attention-x.attention);
+ $("policy-priority").textContent=list.length?(statewide?"A ordem destaca dimensões cuja média municipal aumentou no intervalo, quando há dois anos.":"A ordem destaca sinais de atenção: escore acima da mediana no ano final e piora entre os anos escolhidos."):"Selecione os subíndices para identificar áreas de atuação; o IVEEM agregado, sozinho, não identifica a ação adequada.";
+ for(const x of list){
+  const d=policyOptions[x.k],tile=document.createElement("article");tile.className="policy-card";tile.dataset.policyDimension=x.k;tile.dataset.attention=String(x.attention);root.append(tile);
+  addReading(tile,"h4",focusDescriptions[x.k].title);
+  if(!x.available){addReading(tile,"p","Dados insuficientes no ano final. Priorize verificar a cobertura e a qualidade dos dados antes de formular ações.","policy-signal");addReading(tile,"p","O que investigar: "+d.diagnosis);continue;}
+  const signals=[x.above?"acima da mediana estadual":null,x.worse?"escore aumentou no intervalo":null].filter(Boolean);
+  addReading(tile,"p",b+": "+fmt(x.end)+(Number.isFinite(x.ref)?" · mediana estadual: "+fmt(x.ref):"")+(a!==b&&Number.isFinite(x.start)?" · variação: "+fmt(x.end-x.start)+" ponto":"")+".","policy-signal");
+  addReading(tile,"p",signals.length?"Sinais de atenção: "+signals.join("; ")+".":"Sem os sinais de atenção definidos nesta triagem. Ações preventivas ainda podem ser avaliadas.");
+  if(a!==b&&!Number.isFinite(x.start))addReading(tile,"p","A evolução não pôde ser avaliada: escore inicial ausente.");
+  addReading(tile,"p",d.title,"policy-label");
+  addReading(tile,"p","Antes de agir: "+d.diagnosis);
+  const ul=document.createElement("ul");for(const action of d.actions)addReading(ul,"li",action);tile.append(ul);
+  addReading(tile,"p","Quem pode participar: "+(statewide?"Governos municipais e estadual em coordenação. ":"")+d.actors);
+  addReading(tile,"p","Como acompanhar: "+d.monitor);
+  addReading(tile,"p","Cuidado: "+d.caution);
+  for(const id of d.source){const [label,url]=policySources[id];const p=document.createElement("p"),link=addReading(p,"a",label+" (nova aba)");link.href=url;link.target="_blank";link.rel="noopener noreferrer";tile.append(p);}
+ }
+}
 function renderQuickVerdict({valid,a,b,keys,territory,read,statewide=false}){
+ renderPolicies({valid,a,b,keys,territory,read,statewide});
  const panel=$("quick-verdict"),root=$("quick-verdict-content");if(!panel||!root)return;
  root.replaceChildren();panel.hidden=!valid||!state.released||!keys.length;if(panel.hidden)return;
  const single=a===b,items=keys.map(k=>({k,start:read(k,a),end:read(k,b)})),aggregate=items.find(x=>x.k==="iveem");
