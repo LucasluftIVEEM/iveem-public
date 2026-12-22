@@ -366,6 +366,20 @@ try:
         page.unroute("**/data/iveem.json")
         page.locator("#data-retry").click()
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        # First screen at 100% zoom, including the viewport reported by the author.
+        for width, height in [(1357, 599), (1280, 600), (1366, 768), (1440, 900)]:
+            page.set_viewport_size({"width": width, "height": height})
+            page.goto(base)
+            expect(page.locator("#home-map .map-shape")).to_have_count(399, timeout=30000)
+            bounds = page.evaluate("""() => {
+                const selectors = ['.hero h1', '.hero .lead', '.hero .button', '.hero .overview', '#home-map svg', '.hero-metrics'];
+                return Object.fromEntries(selectors.map(s => {
+                    const r = document.querySelector(s).getBoundingClientRect();
+                    return [s, {top: r.top, bottom: r.bottom, left: r.left, right: r.right}];
+                }));
+            }""")
+            assert all(r["top"] >= 0 and r["bottom"] <= height + 1 and r["left"] >= 0 and r["right"] <= width + 1 for r in bounds.values()), (width, height, bounds)
+            page.screenshot(path=str(ROOT / "qa" / f"{label}-home-{width}x{height}.png"), full_page=False)
         # Mobile: menu, busca, tabelas, ausência de overflow global.
         page.set_viewport_size({"width": 320, "height": 780})
         page.goto(base)
