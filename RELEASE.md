@@ -1,19 +1,27 @@
-# Publicação do portal — controle de release
+# Estado de publicação — 22/12/2026
 
-A página pública contém apresentação, catálogo territorial, filtros de consulta, estrutura de resultados, gráfico e tabelas de escores, comparador, metodologia preliminar, dados e perguntas básicas. O mapa consulta diretamente a API de malhas do IBGE (solicitação para 2022) e valida a correspondência dos 399 códigos; se a consulta falhar, informa indisponibilidade.
+## Portal público
 
-## Estado atual
+Apresentação, metodologia baseada na monografia, 100 respostas introdutórias, mapa municipal com 399 geometrias simplificadas da Malha Municipal Digital do IBGE (2022), busca, filtros, painéis de escores e comparador. O mapa é servido como ativo estático com crédito e fonte pública; não contém indicadores econômicos.
 
-`release.json` está em `pending`. Não há arquivo de dados científicos publicado. Os gráficos e as tabelas indicam não publicado sem substituir a ausência por zero. As séries desagregadas e a FAQ completa não integram o release.
+`release.json` permanece em `pending`. Nenhum arquivo com escores municipais ou contagens setoriais foi enviado ao repositório público.
 
-## Contrato de futura liberação do painel agregado
+## Revisão local
 
-Apenas depois da homologação científica, autorização do autor, avaliação de direitos/privacidade e testes reais, inserir o arquivo aprovado `data/iveem.json` e atualizar `release.json` com `status: released`, versão, nome do arquivo e SHA-256 dos bytes publicados.
+`revisao.html` é uma rota noindex, não um painel oficial nem uma área autenticada. Não hospeda os dados: o usuário seleciona três arquivos locais (JSON candidato, CSV setorial e CSV FF/DEXT). O código valida cobertura, consistência, ausências e confrontos, e exibe os registros na memória do navegador, sem transferir os arquivos ao servidor. Não publicar as bases privadas.
 
-Formato do arquivo: vetor JSON de 7182 registros únicos com código IBGE de sete dígitos (texto), ano inteiro de 2006 a 2023, e cinco campos numéricos ou null: cp, ff, bsof, dext, iveem. A versão precisa vir acompanhada de metadados, flags de qualidade e documentação científica aprovados. O leitor verifica hash, cobertura, chave, escala e coerência da agregação; essa checagem não substitui homologação da fonte. Este contrato inicial ainda precisa de aprovação científica e ampliação para flags específicas antes de liberar resultados.
+## Contrato do futuro painel agregado
 
-Não colocar arquivos privados, credenciais, microdados, produtos com direitos pendentes ou registros setoriais não autorizados neste repositório. A publicação é pública desde o commit, mesmo sem ativação do Pages.
+Após decisão científica e editorial, avaliação de redistribuição e teste real, colocar somente o JSON mínimo aprovado em `data/iveem.json`, atualizar `release.json` com status released, versão e hash SHA-256 dos bytes, e disponibilizar metadados e condições de uso. Cada registro contém apenas `codigo_ibge_7d`, `ano`, `cp`, `ff`, `bsof`, `dext`, `iveem` e `flags`. O leitor verifica 7.182 chaves, escala, integridade, média e três ausências documentadas; os indicadores não são recalculados pelos filtros.
 
-## Testes pendentes
+A revisão de 22/12 confirmou que a base mestre e a referência R13 coincidem numericamente dentro de 1e-10 e seus hashes correspondem ao manifesto arquivado. O payload WEB anterior incluía uma variante fiscal não incorporada à referência principal. Usar a base mestre como referência, não substituir valores silenciosamente. O novo candidato e relatório ficam privados.
 
-Navegadores, mapa real (disponibilidade/CORS e período), comportamento móvel, leitor de tela, contraste, qualidade dos links, revisão metodológica, testes completos com dados aprovados e verificação de deploy. Nenhuma certificação WCAG é alegada.
+## Pendências de lançamento científico
+
+- Testar o build efetivamente hospedado, inclusive arquivos locais, mapas, celular, teclado e acessibilidade. Testes em DOM simulado e recomputação independente não substituem o navegador real.
+- Aceite científico da versão, inclusive ressalvas fiscais e comparabilidade RAIS/eSocial. Confirmar condições de redistribuição dos derivados e metadados por fonte.
+- Avaliar risco de pequenas células e inferência por diferença antes de qualquer divulgação setorial. Não é suficiente ocultar dados visualmente se o arquivo integral for enviado ao visitante.
+- Revisar referências de leitura complementar por pergunta (as respostas atuais foram revisadas editorialmente, não se afirma conferência atual de todos os links originais).
+- Definir contrato e política de liberação específica dos componentes, sem disponibilizar os CSVs privados.
+
+Nenhuma declaração de homologação integral ou conformidade WCAG é feita.
