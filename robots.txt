@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iveem.com.br/sitemap.xml
