@@ -352,7 +352,7 @@ function initAssistant(){
   if(!state.released||state.mode!=="public")return result("Os dados públicos verificados ainda não estão disponíveis nesta sessão. Não posso informar escores sem verificá-los.",[["Dados publicados","#dados"],...contacts]);
   const usePR=pr||(!mentioned.length&&isPR()),targets=mentioned.length?mentioned:usePR?[{code:null,name:"Paraná (média municipal)"}]:[{code:city.value,name:catalog.get(city.value)}];
   if(targets.length>2)return result("Posso comparar até dois municípios por vez.",[["Comparador","#comparador"]]);
-  let a,b;if(explicitYears.length){a=explicitYears[0];b=explicitYears.at(-1);}else if(selectedPeriod()){a=Number(first.value);b=Number(last.value);}else if(/\b(todo o periodo|periodo inteiro|serie completa)\b/.test(q)){a=2006;b=2023;}else return result("Informe o ano ou intervalo desejado, por exemplo 2023 ou 2006 a 2023.",[["Escolher período","#resultados"]]);
+  let a,b;if(explicitYears.length){a=explicitYears[0];b=explicitYears.at(-1);}else if(/\b(todo o periodo|periodo inteiro|serie completa)\b/.test(q)){a=2006;b=2023;}else if(selectedPeriod()){a=Number(first.value);b=Number(last.value);}else return result("Informe o ano ou intervalo desejado, por exemplo 2023 ou 2006 a 2023.",[["Escolher período","#resultados"]]);
   if(a>b)return result("O ano inicial não pode ser maior que o ano final.");
   if(targets.length===2&&a!==b)return result("Para comparar dois municípios, informe um único ano de referência.",[["Comparador","#comparador"]]);
   const residue=remaining.replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(parana|estado|inteiro|todo|periodo|serie|completa|como|esta|qual|quais|sao|foi|os|as|o|a|de|da|do|em|entre|e|ate|no|na|municipio|cidade|consulta|selecionada|selecionado|minha|dados|resultados|escores|indicadores|indices|indice|valor|valores|economicos|economica|economico|mostre|ver|consultar|quero|saber)\b/g," ").trim();if(!asked.length&&!policy&&!trend&&residue)return unknown();
@@ -379,7 +379,8 @@ function initAssistant(){
   if(a===b&&trend)lines.push("Um único ano não permite avaliar melhora ou piora temporal.");
   if(warnings.size)lines.push("Atenção: "+[...warnings].join(" "));
   lines.push("Fonte: base pública IVEEM, versão "+state.version+". Escores não são probabilidades de crise.");
-  return result(lines.join("\n\n"),[[policy?"Possibilidades de ação no portal":"Consultar resultados no portal",policy?"#policy-suggestions":"#resultados"],["Metodologia","#metodologia"],...contacts]);
+  const href=targets.length===2?"#comparador":"?"+(usePR?"escopo=parana":"municipio="+targets[0].code)+"&inicio="+a+"&fim="+b+(policy?"#policy-suggestions":"#resultados");
+  return result(lines.join("\n\n"),[[policy?"Possibilidades de ação no portal":targets.length===2?"Abrir comparador":"Consultar resultados no portal",href],["Metodologia","#metodologia"],...contacts]);
  }
  function send(text){const raw=String(text).trim().slice(0,300);if(!raw)return;message("user",raw);input.value="";let out;try{out=answer(raw);}catch(e){out=unknown();}message("bot",out.message,out.links);}
  launch.addEventListener("click",()=>setOpen(true));$("assistant-close").addEventListener("click",()=>setOpen(false));$("assistant-reset").addEventListener("click",()=>{reset();input.focus();});$("assistant-contact").addEventListener("click",()=>setOpen(false,false));$("assistant-form").addEventListener("submit",e=>{e.preventDefault();send(input.value);});for(const b of panel.querySelectorAll("[data-assistant-prompt]"))b.addEventListener("click",()=>send(b.dataset.assistantPrompt));panel.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();e.stopPropagation();setOpen(false);}});reset();
