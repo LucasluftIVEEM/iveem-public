@@ -91,7 +91,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "aliases": [
       "cp isolada versus iveem",
       "hhi sozinho",
-      "cp sozinha"
+      "cp sozinha",
+      "Se a concentração produtiva, medida por CP/HHI, discrimina resultados adversos quase tão bem quanto o IVEEM, por que construir um índice composto?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 9"
   },
@@ -196,7 +197,10 @@ window.IVEEM_DEFENSE_FAQ = [
       "iveem e idhm",
       "outros indices compostos",
       "qual a diferenca do iveem para o ifdm",
-      "oque esse indice tem de diferente para os outros indices compostos tipo o firjam"
+      "oque esse indice tem de diferente para os outros indices compostos tipo o firjam",
+      "Como sabemos que o IVEEM não é apenas outro índice de desenvolvimento?",
+      "o iveem e diferente do firjan",
+      "qual o diferencial do iveem em relacao ao ifdm"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 19",
     "links": [
@@ -410,7 +414,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "a": "Não mede o risco completo. Dois municípios com o mesmo HHI podem reagir de modo diferente se seus setores forem afetados juntos ou separadamente. O HHI mede concentração das participações de emprego; um estudo de risco precisaria analisar também como os setores variam entre si.",
     "aliases": [
       "hhi e covariancia",
-      "hhi e choques conjuntos"
+      "hhi e choques conjuntos",
+      "hhi ignora covariancia dos choques"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 39"
   },
@@ -431,7 +436,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "aliases": [
       "pca e pesos iguais",
       "ponderacao por pca",
-      "entropia de shannon e pca"
+      "entropia de shannon e pca",
+      "Por que a especificação principal não é PCA?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 41"
   },
@@ -452,7 +458,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "aliases": [
       "peso igual e influencia diferente",
       "contribuicao para a variancia",
-      "pesos iguais mas contribuicoes diferentes"
+      "pesos iguais mas contribuicoes diferentes",
+      "Se os quatro componentes recebem peso de 25%, por que CP e DEXT parecem influenciar mais o IVEEM? Os pesos são realmente iguais?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 43"
   },
@@ -494,7 +501,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "a": "Não tanto quanto os cortes de 5% e 10%. Quando mudamos a maneira de calcular a incerteza estatística, o resultado para qualquer queda deixa de ser significativo no nível convencional de 5% em algumas especificações. Os resultados para contrações maiores se mantiveram mais consistentes.",
     "aliases": [
       "qualquer contracao robusta",
-      "robustez do limiar zero"
+      "robustez do limiar zero",
+      "O limiar de qualquer contração é realmente robusto?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 47"
   },
@@ -505,7 +513,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "aliases": [
       "validacao loso",
       "leave one shock out",
-      "loso fora da amostra"
+      "loso fora da amostra",
+      "Como funciona o leave-one-shock-out?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 48"
   },
@@ -525,7 +534,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "a": "É uma explicação possível, mas não demonstrada. Os testes não permitem descartar completamente que municípios com emprego já em declínio tenham IVEEM mais alto. Essa hipótese merece ser investigada com dados e estratégias adicionais.",
     "aliases": [
       "tendencia previa de queda",
-      "volatilidade municipios pequenos"
+      "volatilidade municipios pequenos",
+      "O IVEEM pode estar apenas captando tendência de queda ou volatilidade de municípios pequenos?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 50"
   },
@@ -585,7 +595,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "a": "No exercício histórico da monografia, excluir as observações fiscais interpoladas produziu diferenças pequenas nas conclusões relatadas. Isso não elimina a necessidade de verificar a proveniência fiscal, nem demonstra que todas as imputações sejam corretas. A versão pública possui documentação e ressalvas próprias.",
     "aliases": [
       "interpolacoes fiscais",
-      "20 interpolacoes fiscais"
+      "20 interpolacoes fiscais",
+      "As 20 interpolações fiscais podem determinar os resultados?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 56"
   },
@@ -595,7 +606,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "a": "O guia histórico registrava ausência fiscal em uma versão anterior. Na base pública R13 recuperada, Guaratuba em 2023 possui IVEEM de 0,4246. Consulte a documentação fiscal e as ressalvas da versão atual; não se deve transferir automaticamente ausências de versões antigas para a base publicada.",
     "aliases": [
       "guaratuba 2023 sem iveem",
-      "dado ausente guaratuba"
+      "dado ausente guaratuba",
+      "Por que Guaratuba não tem IVEEM em 2023?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 57"
   },
@@ -617,7 +629,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "aliases": [
       "odds ratio",
       "razao de chances",
-      "interpretar odds ratio"
+      "interpretar odds ratio",
+      "Por que interpretar a razão de chances para um aumento de 0,1 ponto no IVEEM se 0,1 é grande em relação à dispersão efetivamente observada?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 59"
   },
@@ -658,7 +671,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "aliases": [
       "iexp valores extremos",
       "min max paranagua",
-      "winsorizacao iexp"
+      "winsorizacao iexp",
+      "A normalização min-max da intensidade exportadora não fica dominada por valores extremos, como Paranaguá?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 63"
   },
@@ -668,7 +682,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "a": "Porque ela mede as exportações efetivamente registradas em relação à base produtiva, enquanto a ESE mede a presença de empregos em setores ligados ao mercado externo. São informações diferentes. A contribuição pequena para a variação do IVEEM é uma limitação, não uma prova de inutilidade.",
     "aliases": [
       "por que manter iexp",
-      "iexp contribui pouco"
+      "iexp contribui pouco",
+      "Se a IEXP contribui pouco empiricamente para o índice, por que mantê-la?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 64"
   },
@@ -699,7 +714,8 @@ window.IVEEM_DEFENSE_FAQ = [
     "a": "Sim. O LISA usa sorteios computacionais para verificar padrões espaciais, e os números exatos podem variar um pouco com outra sequência de sorteios. Ao fixar a semente, permitimos reproduzir os resultados apresentados. Isso não significa que o padrão espacial dependa apenas da semente.",
     "aliases": [
       "semente lisa",
-      "lisa sementes"
+      "lisa sementes",
+      "As contagens de municípios significativos no LISA dependem da semente das permutações?"
     ],
     "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 67"
   },
