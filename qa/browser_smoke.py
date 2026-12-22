@@ -59,6 +59,10 @@ try:
         expect(page).to_have_title("IVEEM Paraná | Vulnerabilidade Econômica Estrutural Municipal")
         expect(page.locator('head link[rel="canonical"]')).to_have_attribute("href", "https://iveem.com.br/")
         expect(page.locator('head meta[name="robots"]')).to_have_attribute("content", "index,follow")
+        expect(page.locator('head link[rel="icon"]')).to_have_attribute("href", "/assets/favicon.png")
+        icon = page.request.get(urljoin(base, "assets/favicon.png"))
+        assert icon.ok and icon.body()[:8] == b"\x89PNG\r\n\x1a\n"
+        assert int.from_bytes(icon.body()[16:20], "big") == int.from_bytes(icon.body()[20:24], "big") == 96
         expect(page.locator('head meta[name="description"]')).to_have_attribute("content", re.compile("399 municípios do Paraná"))
         graph = json.loads(page.locator('head script[type="application/ld+json"]').text_content())["@graph"]
         entities = {node["@type"]: node for node in graph}
