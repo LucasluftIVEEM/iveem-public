@@ -63,6 +63,12 @@ try:
         expect(page.locator("#ano-final")).to_have_value("")
         expect(page.locator("#export-selection")).to_be_disabled()
         expect(page.locator("#share-selection")).to_be_disabled()
+        assert page.evaluate("""() => {
+            const ids = ['municipio-busca', 'municipio', 'ano-inicial', 'ano-final', 'full-period', 'clear-selection', 'consulta-status', 'export-selection', 'share-selection'];
+            return ids.slice(1).every((id, i) =>
+                Boolean(document.getElementById(ids[i]).compareDocumentPosition(document.getElementById(id)) & Node.DOCUMENT_POSITION_FOLLOWING));
+        }"""), "As ações de exportação e compartilhamento devem vir depois dos filtros"
+
         expect(page.locator("#selection-alert")).to_be_hidden()
         expect(page.locator("#result-map .map-shape")).to_have_count(399, timeout=30000)
         assert page.evaluate("""() => {
