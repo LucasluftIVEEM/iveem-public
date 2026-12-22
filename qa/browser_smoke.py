@@ -399,6 +399,52 @@ try:
         expect(page.locator("html")).to_have_attribute("data-theme", "gray")
         page.emulate_media(color_scheme="light")
         expect(page.locator("html")).to_have_attribute("data-theme", "light")
+        # Statewide descriptive statistics, not an index constructed from statewide inputs.
+        page.goto(base)
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        page.locator("#territory-scope").select_option("parana")
+        expect(page.locator("#municipal-results")).to_be_hidden()
+        expect(page.locator("#municipal-city-field")).to_be_hidden()
+        expect(page.locator("#state-results")).to_be_visible()
+        expect(page.locator("#export-selection")).to_be_disabled()
+        page.locator("#ano-inicial").select_option("2008")
+        page.locator("#ano-final").select_option("2008")
+        expect(page.locator("#pr-plot svg")).to_have_attribute("data-chart-type", "bar")
+        expect(page.locator("#pr-table tr")).to_have_count(5)
+        expect(page.locator('#pr-summary [data-pr-dimension="iveem"]')).to_contain_text("396 de 399")
+        expect(page.locator('#pr-summary [data-pr-dimension="ff"]')).to_contain_text("399 de 399")
+        expect(page.locator("#selection-alert")).to_contain_text("396 municípios")
+        for key, i in (("cp", 2), ("ff", 3), ("bsof", 4), ("dext", 5), ("iveem", 6)):
+            vals = [r[i] for r in rows if r[1] == 2008 and r[i] is not None]
+            shown = page.locator('#pr-summary [data-pr-dimension="' + key + '"] strong').inner_text()
+            assert abs(float(shown.replace(",", ".")) - sum(vals)/len(vals)) < 0.000100001
+        page.locator("#full-period").click()
+        expect(page.locator("#pr-plot svg")).to_have_attribute("data-chart-type", "line")
+        expect(page.locator("#pr-table tr")).to_have_count(90)
+        expect(page.locator('#pr-summary [data-pr-dimension="iveem"] strong')).to_have_text("0,5572")
+        expect(page.locator('#pr-summary [data-pr-dimension="iveem"]')).to_contain_text("7.179 de 7.182")
+        for key in ("ff", "bsof", "iveem"):
+            page.locator('input[data-pr-dim="' + key + '"]').uncheck()
+        expect(page.locator("#pr-summary > div")).to_have_count(2)
+        expect(page.locator("#pr-table tr")).to_have_count(36)
+        expect(page.locator("#pr-plot path[data-series]")).to_have_count(2)
+        with page.expect_download() as download:
+            page.locator("#export-selection").click()
+        with download.value.path().open(encoding="utf-8-sig", newline="") as fp:
+            pr_csv = list(csv.DictReader(fp, delimiter=";"))
+        assert len(pr_csv) == 90
+        assert next(r for r in pr_csv if r["ano"] == "2008" and r["indicador"] == "IVEEM")["municipios_disponiveis"] == "396"
+        page.goto(base + "?escopo=parana&inicio=2023&fim=2023&prdim=cp,dext&prescala=completa#resultados")
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        expect(page.locator("#territory-scope")).to_have_value("parana")
+        expect(page.locator("#pr-plot svg")).to_have_attribute("data-scale-max", "1")
+        expect(page.locator("#pr-summary > div")).to_have_count(2)
+        page.locator('#home-map [data-code="4118451"]').dispatch_event("click")
+        expect(page.locator("#territory-scope")).to_have_value("municipio")
+        expect(page.locator("#municipio")).to_have_value("4118451")
+        expect(page.locator("#ano-inicial")).to_have_value("2023")
+        expect(page.locator("#state-results")).to_be_hidden()
+        expect(page.locator("#focus-summary [data-dimension=iveem] strong")).to_have_text("0,4997")
         # First screen at 100% zoom, including the viewport reported by the author.
         for width, height in [(1357, 599), (1280, 600), (1366, 768), (1440, 900)]:
             page.set_viewport_size({"width": width, "height": height})
