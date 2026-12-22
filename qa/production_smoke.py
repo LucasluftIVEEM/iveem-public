@@ -22,6 +22,10 @@ def get(path):
 
 html = get("").decode("utf-8")
 assert 'id="municipio"' in html and 'id="data-load-status"' in html, "Página publicada não contém o painel esperado"
+assert 'href="assets/favicon.svg?v=parana-1"' in html, "Referência ao novo favicon ausente"
+favicon = get("assets/favicon.svg?v=parana-1")
+assert favicon == (ROOT / "assets" / "favicon.svg").read_bytes(), "Favicon publicado difere da versão do repositório"
+assert b'fill="#155d97"' in favicon and b'IVEEM Paran' in favicon
 manifest = json.loads(get("release.json"))
 assert manifest["status"] == "released"
 assert manifest["version"] == expected["version"], (manifest.get("version"), expected["version"])
