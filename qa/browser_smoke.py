@@ -101,6 +101,10 @@ try:
         page.locator("#data-retry").click()
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         # Mobile: menu, busca, tabelas, ausência de overflow global.
+        page.set_viewport_size({"width": 320, "height": 780})
+        page.goto(base)
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"), "Overflow horizontal em 320 px"
         page.set_viewport_size({"width": 390, "height": 844})
         page.goto(base)
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
