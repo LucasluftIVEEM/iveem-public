@@ -65,6 +65,12 @@ try:
         expect(page.locator("#share-selection")).to_be_disabled()
         expect(page.locator("#selection-alert")).to_be_hidden()
         expect(page.locator("#result-map .map-shape")).to_have_count(399, timeout=30000)
+        assert page.evaluate("""() => {
+            const ids = ['dim-plot', 'annual-table', 'aggregate-plot', 'leitura-municipal', 'temporal-comparison-panel'];
+            return ids.slice(1).every((id, i) =>
+                Boolean(document.getElementById(ids[i]).compareDocumentPosition(document.getElementById(id)) & Node.DOCUMENT_POSITION_FOLLOWING));
+        }"""), "Os gráficos e tabelas devem preceder a interpretação"
+
         expect(page.locator("#home-map .map-shape")).to_have_count(399, timeout=30000)
         colors = page.locator("#home-map .map-shape").evaluate_all("(paths) => Array.from(new Set(paths.map(p => getComputedStyle(p).fill)))")
         assert colors == ["rgb(21, 93, 151)"], colors
