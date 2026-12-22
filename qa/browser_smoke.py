@@ -233,6 +233,16 @@ try:
         expect(page.locator("#period-summary > div")).to_have_count(2)
         expect(page.locator("#dim-plot svg")).to_have_attribute("data-chart-type", "line")
         expect(page.locator("#dim-plot path[data-series]")).to_have_count(2)
+        expect(page.locator("#selection-alert")).not_to_contain_text("rubricas contábeis")
+        expect(page.locator("#selection-alert")).not_to_contain_text("classificação fiscal")
+        expect(page.locator("#selection-alert")).to_contain_text("RAIS/eSocial")
+        page.locator("#temporal-comparison summary").click()
+        page.locator("#sector-a").select_option("2006")
+        page.locator("#sector-b").select_option("2023")
+        expect(page.locator("#year-compare-table tr")).to_have_count(2)
+        assert page.locator("#year-compare-table tr th").all_text_contents() == ["CP", "DEXT"]
+        page.locator("#temporal-comparison summary").click()
+
         page.locator('input[data-dim="cp"]').uncheck()
         page.locator('input[data-dim="dext"]').uncheck()
         expect(page.locator("#leitura-municipal")).to_be_hidden()
