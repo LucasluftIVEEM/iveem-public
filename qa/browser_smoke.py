@@ -201,6 +201,12 @@ try:
         page.locator("#municipio-busca").fill("")
         page.locator("#municipio").select_option("4118451")
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("2006–2023")
+        expect(page.locator("#quick-verdict")).to_be_visible()
+        expect(page.locator("#quick-verdict .quick-headline")).to_contain_text("melhora no IVEEM")
+        expect(page.locator("#quick-verdict .quick-headline")).to_have_attribute("data-direction", "improved")
+        expect(page.locator('#quick-verdict [data-indicator="dext"]')).to_have_attribute("data-direction", "worsened")
+        expect(page.locator('#quick-verdict [data-indicator="ff"]')).to_have_attribute("data-direction", "improved")
+
         for i, key in enumerate(("cp", "ff", "bsof", "dext", "iveem"), start=2):
             values = [lookup[("4118451", y)][i] for y in range(2006, 2024)]
             shown = page.locator("#period-summary [data-dimension=" + key + "] strong").inner_text()
@@ -209,6 +215,9 @@ try:
         page.locator("#ano-inicial").select_option("2008")
         page.locator("#ano-final").select_option("2009")
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("1 de 2 anos")
+        expect(page.locator("#quick-verdict .quick-headline")).to_have_attribute("data-direction", "unknown")
+        expect(page.locator('#quick-verdict [data-indicator="iveem"]')).to_contain_text("Comparação indisponível")
+
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("pelo menos uma das pontas não tem escore")
         expect(page.locator("#period-summary [data-dimension=ff]")).to_contain_text("2 de 2 anos")
         page.locator("#municipio").select_option("4118451")
@@ -221,6 +230,9 @@ try:
         expect(page.locator("#focus-summary")).to_be_visible()
         expect(page.locator("#annual-table tr")).to_have_count(1)
         expect(page.locator("#focus-summary [data-dimension=cp]")).to_contain_text("0,0786")
+        expect(page.locator("#quick-verdict .quick-headline")).to_contain_text("Um único ano")
+        expect(page.locator('#quick-verdict [data-indicator="cp"]')).to_contain_text("Abaixo da mediana estadual")
+
         expect(page.locator("#focus-summary [data-dimension=cp]")).to_contain_text("HHI implícito")
         expect(page.locator("#focus-summary [data-dimension=cp]")).to_contain_text("mediana")
         expect(page.locator("#focus-summary [data-dimension=ff]")).to_contain_text("autonomia tributária implícita")
@@ -256,6 +268,10 @@ try:
         page.locator("#include-aggregate").uncheck()
         page.locator("#ano-inicial").select_option("2006")
         expect(page.locator("#period-summary > div")).to_have_count(2)
+        expect(page.locator("#quick-verdict .quick-headline")).to_contain_text("Resultado misto")
+        expect(page.locator("#quick-verdict [data-indicator]")).to_have_count(2)
+        expect(page.locator('#quick-verdict [data-indicator="iveem"]')).to_have_count(0)
+
         expect(page.locator("#dim-plot svg")).to_have_attribute("data-chart-type", "line")
         expect(page.locator("#dim-plot path[data-series]")).to_have_count(2)
         expect(page.locator("#selection-alert")).not_to_contain_text("rubricas contábeis")
@@ -429,6 +445,9 @@ try:
         expect(page.locator("#pr-plot svg")).to_have_attribute("data-chart-type", "line")
         expect(page.locator("#pr-table tr")).to_have_count(90)
         expect(page.locator('#pr-summary [data-pr-dimension="iveem"] strong')).to_have_text("0,5572")
+        expect(page.locator("#quick-verdict .quick-headline")).to_contain_text("vulnerabilidade média dos municípios")
+        expect(page.locator("#quick-verdict-note")).to_contain_text("médias municipais não ponderadas")
+
         expect(page.locator('#pr-summary [data-pr-dimension="iveem"]')).to_contain_text("7.179 de 7.182")
         for key in ("ff", "bsof", "iveem"):
             page.locator('input[data-pr-dim="' + key + '"]').uncheck()
