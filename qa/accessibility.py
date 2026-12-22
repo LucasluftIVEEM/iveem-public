@@ -60,14 +60,28 @@ try:
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#selection-alert")).to_contain_text("CNAE incompleta")
         audit("mobile ausência e ressalvas")
+        for theme in ("gray", "black"):
+            page.set_viewport_size({"width": 1440, "height": 900})
+            page.goto(base + "?municipio=4118451&inicio=2023&fim=2023#resultados")
+            expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+            page.locator("#theme-select").select_option(theme)
+            expect(page.locator("html")).to_have_attribute("data-theme", theme)
+            audit(theme + " consulta anual")
+            page.locator("#ano-final").select_option("2016")
+            expect(page.locator("#period-error")).to_be_visible()
+            audit(theme + " período inválido")
+            page.set_viewport_size({"width": 390, "height": 844})
+            page.locator("#municipio-busca").fill("Pato")
+            expect(page.locator("#municipio-sugestoes")).to_be_visible()
+            audit(theme + " mobile sugestões")
         browser.close()
 finally:
-    report = {"url": base, "scope": "WCAG A/AA automatizável, quatro estados; revisão manual continua necessária",
+    report = {"url": base, "scope": "WCAG A/AA automatizável, dez estados incluindo temas escuros; revisão manual continua necessária",
               "results": results}
     (ROOT / "qa" / f"{label}-axe.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     if server:
         server.shutdown()
         server.server_close()
-assert len(results) == 4, "Estados incompletos"
+assert len(results) == 10, "Estados incompletos"
 assert not any(r["violations"] for r in results), "Existem violações automatizadas; consultar JSON"
 print("Acessibilidade automatizada aprovada:", base)
