@@ -587,9 +587,13 @@ try:
         page.keyboard.press("Escape")
         expect(page.locator("#assistant-panel")).to_be_hidden()
         expect(page.locator("#assistant-launch")).to_be_focused()
+        page.set_viewport_size({"width": 1280, "height": 900})
+        page.locator("#assistant-launch").click()
+        assert page.locator("#assistant-panel").evaluate("(el) => { const r = el.getBoundingClientRect(); return r.width === 377 && r.height === 711; }")
+        page.locator("#assistant-close").click()
         page.set_viewport_size({"width": 320, "height": 780})
         page.locator("#assistant-launch").click()
-        assert page.locator("#assistant-panel").evaluate("(el) => el.getBoundingClientRect().right <= innerWidth && el.getBoundingClientRect().left >= 0")
+        assert page.locator("#assistant-panel").evaluate("(el) => { const r = el.getBoundingClientRect(); return r.right <= innerWidth && r.left >= 0 && r.top >= 0 && r.bottom <= innerHeight && r.width <= 377 && r.height <= 711; }")
         page.locator("#assistant-close").click()
         # First screen at 100% zoom, including the viewport reported by the author.
         for width, height in [(1357, 599), (1280, 600), (1366, 768), (1440, 900)]:
