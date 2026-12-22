@@ -487,6 +487,44 @@ try:
         expect(page.locator("#ano-inicial")).to_have_value("2023")
         expect(page.locator("#state-results")).to_be_hidden()
         expect(page.locator("#focus-summary [data-dimension=iveem] strong")).to_have_text("0,4997")
+        # Free, deterministic assistant: public data, FAQ, fallback, privacy and keyboard.
+        page.goto(base + "?municipio=4118451&inicio=2023&fim=2023#resultados")
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        page.locator("#assistant-launch").click()
+        expect(page.locator("#assistant-input")).to_be_focused()
+        expect(page.locator("#assistant-panel")).to_be_visible()
+        requests = []
+        def capture_assistant_request(request):
+            requests.append(request.url)
+        page.on("request", capture_assistant_request)
+        def ask(question):
+            page.locator("#assistant-input").fill(question)
+            page.locator("#assistant-input").press("Enter")
+            return page.locator("#assistant-messages .bot").last
+        expect(ask("O que é o IVEEM?")).to_contain_text("IVEEM")
+        expect(ask("Pato Bragado em 2023")).to_contain_text("0,4997")
+        expect(ask("Pato Bragado em 2023")).to_contain_text("0,0786")
+        expect(ask("Pato Bragado melhorou entre 2006 e 2023?")).to_contain_text("0,5491 → 0,4997")
+        expect(ask("FF de Farol em 2008")).to_contain_text("Fragilidade fiscal")
+        expect(ask("IVEEM de Farol em 2008")).to_contain_text("indisponível")
+        expect(ask("Paraná inteiro em 2023")).to_contain_text("0,5393")
+        expect(ask("Pato Bragado em 2025")).to_contain_text("fora desse intervalo")
+        expect(ask("Qual a cor do céu em Curitiba em 2023?")).to_contain_text("Não consegui")
+        expect(ask("Qual a previsão de inflação de 2030?")).to_contain_text("Não tenho resultados")
+        expect(ask("Qual é a receita de bolo?").locator('a[href="#contato"]')).to_be_visible()
+        expect(ask("O que pode melhorar em Pato Bragado em 2023?")).to_contain_text("não políticas com eficácia causal")
+        expect(ask("Como está a consulta selecionada?")).to_contain_text("0,4997")
+        assert requests == [], requests
+        page.remove_listener("request", capture_assistant_request)
+        page.locator("#assistant-reset").click()
+        expect(page.locator("#assistant-messages .assistant-message")).to_have_count(1)
+        page.keyboard.press("Escape")
+        expect(page.locator("#assistant-panel")).to_be_hidden()
+        expect(page.locator("#assistant-launch")).to_be_focused()
+        page.set_viewport_size({"width": 320, "height": 780})
+        page.locator("#assistant-launch").click()
+        assert page.locator("#assistant-panel").evaluate("(el) => el.getBoundingClientRect().right <= innerWidth && el.getBoundingClientRect().left >= 0")
+        page.locator("#assistant-close").click()
         # First screen at 100% zoom, including the viewport reported by the author.
         for width, height in [(1357, 599), (1280, 600), (1366, 768), (1440, 900)]:
             page.set_viewport_size({"width": width, "height": height})
