@@ -315,7 +315,7 @@ function initAssistant(){
  const result=(message,links=[])=>({message,links});
  const unknown=()=>result(fallback,contacts);
  function message(role,content,links=[]){const item=document.createElement("div");item.className="assistant-message "+role;const p=document.createElement("p");p.textContent=content;item.append(p);for(const [label,href] of links){const link=document.createElement("a");link.href=href;link.textContent=label;if(href.startsWith("#"))link.addEventListener("click",()=>setOpen(false,false));item.append(link);}log.append(item);while(log.children.length>40)log.firstElementChild.remove();log.scrollTop=log.scrollHeight;}
- function reset(){log.replaceChildren();message("bot","Olá! Posso explicar o IVEEM, consultar os resultados publicados de um município ou do Paraná e mostrar possibilidades de melhoria. Exemplo: Pato Bragado entre 2006 e 2023. Se não souber responder, encaminho você aos contatos do autor.");}
+ function reset(){log.replaceChildren();message("bot","Olá! Sou Marie, a assistente virtual do IVEEM. Posso explicar o índice, consultar os resultados publicados de um município ou do Paraná e mostrar possibilidades de melhoria. Exemplo: Pato Bragado entre 2006 e 2023. Se não souber responder, encaminho você aos contatos do autor.");}
  function setOpen(open,focus=true){panel.hidden=!open;launch.hidden=open;launch.setAttribute("aria-expanded",String(open));if(focus)(open?input:launch).focus();}
  function findFAQ(q){
   const exact=faq.find(r=>norm(r.question)===q);if(exact)return exact;
