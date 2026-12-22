@@ -109,6 +109,13 @@ function renderComparisonReading(a,b,y,ra,rb,ok){
   if(delta===0)append(card,"p","Os dois escores são iguais na precisão numérica disponível.");
   else if(Math.abs(delta)<0.0001)append(card,"p","A diferença é inferior a 0,0001 ponto do índice; a apresentação em quatro casas não expressa toda a diferença.");
   else append(card,"p",(delta>0?nameB:nameA)+" "+m.higher+" do que "+(delta>0?nameA:nameB)+". Diferença B − A: "+comparisonDifference(delta)+" ponto do índice.");
+  if(k==="ff"||k==="bsof"){
+   const label=k==="ff"?"Autonomia tributária implícita (RT/RC)":"Participação implícita nas divisões classificadas como sofisticadas";
+   const pct=v=>fmt(100*(1-v))+"%";
+   append(card,"p",label+": "+nameA+" = "+pct(va)+"; "+nameB+" = "+pct(vb)+". Valores derivados do complemento do escore publicado, não de nova consulta aos insumos.");
+  }else if(k==="cp"){
+   append(card,"p","HHI implícito antes do reescalonamento: "+nameA+" = "+fmt(va*(1-1/86)+1/86)+"; "+nameB+" = "+fmt(vb*(1-1/86)+1/86)+". O HHI não é a participação de um único setor.");
+  }else if(k==="dext")append(card,"p","O valor de DEXT é uma média de dois indicadores normalizados; não equivale à porcentagem de exportações, de empregos expostos ou de risco de crise.");
   append(card,"p",m.why);
   if(complete)append(card,"p","Contribuição para a diferença agregada (peso de 25%): "+comparisonDifference(delta/4)+" ponto do IVEEM.","comparison-contribution");
  }
