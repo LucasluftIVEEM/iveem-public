@@ -80,6 +80,13 @@ try:
         assert page.locator(".brand-map").evaluate("(img) => img.complete && img.naturalWidth > 0"), "Silhueta do Paraná indisponível"
         expect(page.locator(".brand")).to_have_attribute("href", "#inicio")
         expect(page.locator(".brand-wordmark")).to_contain_text("IVEEM")
+        for lattes_id, name in (("2807884379340559", "Augusta Pelinski Raiher"), ("5752597965903671", "William Sales de Melo"), ("1614751196185869", "Alysson Luiz Stege")):
+            link = page.locator('#sobre .academic-committee a[href="https://busca-cv-lattes.cnpq.br/curriculo/' + lattes_id + '"]')
+            expect(link).to_be_visible()
+            expect(link).to_have_attribute("target", "_blank")
+            expect(link).to_have_attribute("rel", "noopener noreferrer")
+            expect(link.locator("..")).to_contain_text(name)
+
         expect(page.locator('#main-nav a[href="#contato"]')).to_have_count(1)
         expect(page.locator('#contato a[href="mailto:iveem.lucasluft@gmail.com"]')).to_have_count(1)
         for url in ("https://www.linkedin.com/in/lucasluft01", "https://www.instagram.com/lucas.luft_/", "https://busca-cv-lattes.cnpq.br/curriculo/4641673322979102"):
