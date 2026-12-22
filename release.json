@@ -1,7 +1,23 @@
 {
-  "status": "pending",
-  "version": null,
-  "file": null,
-  "sha256": null,
-  "note": "Nenhuma base científica liberada para distribuição neste site."
+  "status": "released",
+  "version": "2026.12.22-r13-recup.1",
+  "file": "data/iveem.json",
+  "schema": "compact-v1",
+  "fields": [
+    "codigo_ibge_7d",
+    "ano",
+    "cp",
+    "ff",
+    "bsof",
+    "dext",
+    "iveem",
+    "flags"
+  ],
+  "sha256": "79fab0daaec6c3aeb8583769d79d39ef2cab8ae5045b7c7563de9ccf1956c9c8",
+  "rows": 7182,
+  "complete": 7179,
+  "coverage": "399 municípios, 2006–2023",
+  "publication_date": "2026-12-22",
+  "documentation": "data/README.md",
+  "note": "Divulgação descritiva com ressalvas; referência recuperada de WEB V2 com A06 restaurada conforme R13 documentada. Não é homologação integral das fontes."
 }
