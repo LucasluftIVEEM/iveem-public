@@ -520,6 +520,8 @@ try:
         # The defense knowledge is bundled locally before the assistant starts.
         assert page.evaluate("window.IVEEM_DEFENSE_FAQ.length") == 94
         confirmation = ask("oque esse indice tem de diferente para os outros indices compostos tipo o firjam?")
+        # Retain the original message element after the next response is appended.
+        confirmation = page.locator("#assistant-messages .bot").nth(page.locator("#assistant-messages .bot").count() - 1)
         expect(confirmation).to_contain_text("IFDM (Índice FIRJAN de Desenvolvimento Municipal)")
         expect(confirmation).not_to_contain_text("Os índices são complementares")
         expect(confirmation.get_by_role("button", name="Sim", exact=True)).to_be_visible()
