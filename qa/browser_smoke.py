@@ -58,6 +58,21 @@ try:
         colors = page.locator("#home-map .map-shape").evaluate_all("(paths) => Array.from(new Set(paths.map(p => getComputedStyle(p).fill)))")
         assert colors == ["rgb(21, 93, 151)"], colors
         expect(page.locator(".map-caption")).to_contain_text("cobertura territorial")
+        expect(page.locator("#indice .dimension-link")).to_have_count(4)
+        for key in ("cp", "ff", "bsof", "dext"):
+            target = "#metodologia-" + key
+            link = page.locator('#indice .dimension-link[href="' + target + '"]')
+            expect(link).to_be_visible()
+            link.focus()
+            page.keyboard.press("Enter")
+            expect(page.locator(target)).to_be_focused()
+            assert page.url.endswith(target), page.url
+            panel = page.locator(target).locator("..")
+            expect(panel).to_contain_text("O que mede e por que importa?")
+            expect(panel).to_contain_text("Exemplo didático (dados hipotéticos)")
+            expect(panel.locator(".scientific-alert")).to_be_visible()
+            panel.locator('.method-back a[href="#indice"]').click()
+            assert page.url.endswith("#indice"), page.url
         expect(page.locator("#dim-plot svg")).to_be_visible()
         expect(page.locator("#aggregate-plot svg")).to_be_visible()
         expect(page.locator("#annual-table tr")).to_have_count(18)
