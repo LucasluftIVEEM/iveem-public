@@ -355,6 +355,7 @@ function initAssistant(){
   let a,b;if(explicitYears.length){a=explicitYears[0];b=explicitYears.at(-1);}else if(selectedPeriod()){a=Number(first.value);b=Number(last.value);}else if(/\b(todo o periodo|periodo inteiro|serie completa)\b/.test(q)){a=2006;b=2023;}else return result("Informe o ano ou intervalo desejado, por exemplo 2023 ou 2006 a 2023.",[["Escolher período","#resultados"]]);
   if(a>b)return result("O ano inicial não pode ser maior que o ano final.");
   if(targets.length===2&&a!==b)return result("Para comparar dois municípios, informe um único ano de referência.",[["Comparador","#comparador"]]);
+  const residue=remaining.replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(parana|estado|inteiro|todo|periodo|serie|completa|como|esta|qual|quais|sao|foi|os|as|o|a|de|da|do|em|entre|e|ate|no|na|municipio|cidade|consulta|selecionada|selecionado|minha|dados|resultados|escores|indicadores|indices|indice|valor|valores|economicos|economica|economico|mostre|ver|consultar|quero|saber)\b/g," ").trim();if(!asked.length&&!policy&&!trend&&residue)return unknown();
   const keys=asked.length?asked:["iveem","cp","ff","bsof","dext"];
   const lines=[],warnings=new Set();
   const value=(t,k,y)=>t.code?get(t.code,y)?.[k]:prAnnual(k,y).mean;
