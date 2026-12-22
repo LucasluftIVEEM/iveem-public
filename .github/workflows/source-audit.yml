@@ -1,0 +1,30 @@
+name: Reconsulta científica BCB e MDIC
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'qa/source_audit.py'
+      - '.github/workflows/source-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python qa/source_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-audit
+          path: |
+            qa/bcb-audit.json
+            qa/mdic-audit.json
+          if-no-files-found: warn
