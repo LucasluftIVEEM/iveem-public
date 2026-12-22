@@ -498,6 +498,8 @@ try:
         expect(page.locator("#assistant-panel")).to_be_visible()
         expect(page.locator('#assistant-panel a[href="#contato"]')).to_have_count(0)
         expect(page.locator("#assistant-launch span")).to_have_text("Assistente")
+        expect(page.locator("#assistant-launch img")).to_have_attribute("width", "32")
+        expect(page.locator("#assistant-launch img")).to_have_attribute("height", "32")
         expect(page.locator("#assistant-title")).to_contain_text("Marie")
         expect(page.locator("#assistant-messages .bot").first).to_contain_text("Sou Marie")
         expect(page.locator("#assistant-panel .assistant-header img")).to_have_attribute("src", "assets/marie.svg")
