@@ -506,6 +506,15 @@ try:
             page.locator("#assistant-input").fill(question)
             page.locator("#assistant-input").press("Enter")
             return page.locator("#assistant-messages .bot").last
+        for question, greeting in (("Bom dia!", "Bom dia!"), ("boa tarde", "Boa tarde!"), ("Boa noite, Marie!", "Boa noite!"), ("Oi", "Oi!"), ("Olá", "Olá!")):
+            response = ask(question)
+            expect(response).to_contain_text(greeting)
+            expect(response).to_contain_text("Qual é a sua dúvida?")
+        expect(ask("Olá, Marie, tudo bem?")).to_contain_text("pronta para ajudar")
+        expect(ask("Muito obrigado")).to_contain_text("Por nada!")
+        expect(ask("Até mais")).to_contain_text("Foi um prazer")
+        expect(ask("Quem é você?")).to_contain_text("sem IA generativa")
+        expect(ask("Boa tarde, Pato Bragado em 2023, por favor")).to_contain_text("0,4997")
         expect(ask("O que é o IVEEM?")).to_contain_text("IVEEM")
         expect(ask("Pato Bragado em 2023")).to_contain_text("0,4997")
         expect(ask("Pato Bragado em 2023")).to_contain_text("0,0786")
