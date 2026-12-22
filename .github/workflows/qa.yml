@@ -35,3 +35,15 @@ jobs:
           name: screenshots-qa
           path: qa/*.png
           if-no-files-found: ignore
+
+  production_http:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python qa/production_smoke.py
