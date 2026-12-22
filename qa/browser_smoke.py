@@ -54,6 +54,10 @@ try:
         expect(page.locator("#release-status")).to_contain_text(manifest["version"])
         expect(page.locator("#municipio")).to_have_value("4106902")
         expect(page.locator("#result-map .map-shape")).to_have_count(399, timeout=30000)
+        expect(page.locator("#home-map .map-shape")).to_have_count(399, timeout=30000)
+        colors = page.locator("#home-map .map-shape").evaluate_all("(paths) => Array.from(new Set(paths.map(p => getComputedStyle(p).fill)))")
+        assert colors == ["rgb(21, 93, 151)"], colors
+        expect(page.locator(".map-caption")).to_contain_text("cobertura territorial")
         expect(page.locator("#dim-plot svg")).to_be_visible()
         expect(page.locator("#aggregate-plot svg")).to_be_visible()
         expect(page.locator("#annual-table tr")).to_have_count(18)
@@ -81,6 +85,26 @@ try:
         page.locator("#compare-b").select_option("4106902")
         expect(page.locator("#compare-table tr")).to_have_count(5)
         expect(page.locator("#compare-status")).to_contain_text("Ponta Grossa")
+        expect(page.locator("#compare-reading .compare-dimension")).to_have_count(4)
+        expect(page.locator("#compare-reading .compare-summary")).to_contain_text("IVEEM agregado")
+        expect(page.locator("#compare-reading [data-dimension=ff]")).to_contain_text("autonomia tributária")
+        expect(page.locator("#compare-reading [data-dimension=dext]")).to_contain_text("VAF")
+        expect(page.locator("#compare-reading .comparison-contribution")).to_have_count(4)
+        for i, key in enumerate(("cp", "ff", "bsof", "dext"), start=2):
+            a = lookup[("4119905", 2023)][i]
+            b = lookup[("4106902", 2023)][i]
+            cell = page.locator("#compare-reading [data-dimension=" + key + "] .comparison-contribution").inner_text()
+            import math
+            value = float(re.search(r"(-?\\d+,\\d{4}) ponto", cell).group(1).replace(",", "."))
+            assert abs(value - math.trunc((b-a)/4*10000)/10000) < 1e-12
+        page.locator("#compare-a").select_option("4107553")
+        page.locator("#compare-year").select_option("2008")
+        expect(page.locator("#compare-reading .compare-summary")).to_contain_text("IVEEM agregado indisponível")
+        expect(page.locator("#compare-reading [data-dimension=cp]")).to_contain_text("Ausência não equivale a zero")
+        expect(page.locator("#compare-reading .comparison-contribution")).to_have_count(0)
+        expect(page.locator("#compare-alert")).to_contain_text("CNAE incompleta")
+        page.locator("#compare-b").select_option("4107553")
+        expect(page.locator("#compare-reading")).to_contain_text("Selecione dois municípios distintos")
         page.goto(urljoin(base, "?municipio=4107553&inicio=2008&fim=2008#resultados"))
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#municipio")).to_have_value("4107553")
