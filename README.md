@@ -12,3 +12,7 @@ Portal de divulgação da monografia de Ciências Econômicas de Lucas Luft na U
 Publicação descritiva autorizada pelo autor, com ressalvas explícitas. O pacote não contém microdados nem contagens setoriais ou rubricas brutas. Não constitui certificação integral das fontes, validação prospectiva ou licença sobre dados de terceiros.
 
 Contato: iveem.lucasluft@gmail.com
+
+## IndexNow
+
+O workflow [IndexNow](.github/workflows/indexnow.yml) notifica a URL canônica `https://iveem.com.br/` após alterações nos arquivos públicos relevantes em `main`. Antes do envio, compara a versão publicada com o repositório e verifica a chave pública do protocolo. Também pode ser executado manualmente em Actions. HTTP 200 significa recebimento e HTTP 202 significa recebimento com verificação pendente; nenhum dos dois garante indexação. Nenhuma informação de visitantes é enviada. O Google Search Console continua sendo utilizado separadamente.

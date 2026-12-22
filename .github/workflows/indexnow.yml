@@ -1,0 +1,34 @@
+name: IndexNow — atualização do portal
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'portal.js'
+      - 'data/iveem.json'
+      - 'release.json'
+      - 'assets/**'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - '3ec5ae14101843f38af39f1bc76661ed.txt'
+      - 'qa/indexnow.py'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: iveem-indexnow
+  cancel-in-progress: true
+jobs:
+  notify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verificar publicação e notificar IndexNow
+        run: python qa/indexnow.py
