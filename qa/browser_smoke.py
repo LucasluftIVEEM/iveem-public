@@ -20,6 +20,11 @@ ROOT = Path(__file__).resolve().parents[1]
 manifest = json.loads((ROOT / "release.json").read_text())
 raw = (ROOT / manifest["file"]).read_bytes()
 assert hashlib.sha256(raw).hexdigest() == manifest["sha256"]
+municipal_catalog = json.loads((ROOT / "assets" / "municipal-links.json").read_text(encoding="utf-8"))
+municipal_urls = municipal_catalog["urls"]
+assert len(municipal_urls) == len(set(municipal_urls.values())) == 399
+assert all(re.fullmatch(r"https://[a-z0-9.-]+\.(?:pr\.gov\.br|atende\.net)/(?:cidadao/?)?", url) for url in municipal_urls.values())
+
 rows = json.loads(raw)
 assert len(rows) == len({(r[0], r[1]) for r in rows}) == 7182
 assert Counter(r[1] for r in rows) == {y: 399 for y in range(2006, 2024)}
@@ -53,6 +58,7 @@ try:
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#release-status")).to_contain_text(manifest["version"])
         expect(page.locator("#municipio")).to_have_value("")
+        expect(page.locator("#municipality-links")).to_be_hidden()
         expect(page.locator("#ano-inicial")).to_have_value("")
         expect(page.locator("#ano-final")).to_have_value("")
         expect(page.locator("#export-selection")).to_be_disabled()
@@ -87,6 +93,11 @@ try:
         expect(page.locator("#municipio")).to_have_value("")
         path.dispatch_event("click")
         expect(page.locator("#municipio")).to_have_value("4119905")
+        expect(page.locator("#municipality-links")).to_be_visible()
+        expect(page.locator("#municipal-website")).to_have_attribute("href", municipal_urls["4119905"], timeout=20000)
+        expect(page.locator("#municipal-website")).to_contain_text("Ponta Grossa")
+        expect(page.locator("#municipal-website")).to_have_attribute("target", "_blank")
+        expect(page.locator("#municipal-ibge")).to_have_attribute("href", "https://www.ibge.gov.br/cidades-e-estados/pr/ponta-grossa.html")
         expect(page.locator("#ano-inicial")).to_be_focused()
         expect(page.locator("#dim-plot svg")).to_have_count(0)
         page.locator("#ano-inicial").select_option("2015")
@@ -99,10 +110,13 @@ try:
         expect(page.locator("#municipio")).to_have_value("4119905")
         page.locator('#result-map [data-code="4106902"]').dispatch_event("click")
         expect(page.locator("#municipio")).to_have_value("4106902")
+        expect(page.locator("#municipal-website")).to_have_attribute("href", municipal_urls["4106902"])
+        expect(page.locator("#municipal-ibge")).to_contain_text("Curitiba")
         expect(page.locator("#ano-inicial")).to_have_value("2015")
         expect(page.locator("#ano-final")).to_have_value("2017")
         page.locator("#clear-selection").click()
         expect(page.locator("#municipio")).to_have_value("")
+        expect(page.locator("#municipality-links")).to_be_hidden()
         expect(page.locator("#ano-inicial")).to_have_value("")
         expect(page.locator("#ano-final")).to_have_value("")
         expect(page.locator("#selection-alert")).to_be_hidden()
