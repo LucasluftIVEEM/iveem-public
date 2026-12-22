@@ -206,6 +206,14 @@ try:
         expect(page.locator("#quick-verdict .quick-headline")).to_have_attribute("data-direction", "improved")
         expect(page.locator('#quick-verdict [data-indicator="dext"]')).to_have_attribute("data-direction", "worsened")
         expect(page.locator('#quick-verdict [data-indicator="ff"]')).to_have_attribute("data-direction", "improved")
+        expect(page.locator("#policy-suggestions")).to_be_visible()
+        expect(page.locator("#policy-heading")).to_contain_text("Pato Bragado")
+        expect(page.locator("#policy-cards .policy-card")).to_have_count(4)
+        expect(page.locator('#policy-cards [data-policy-dimension="ff"]')).to_contain_text("acima da mediana estadual")
+        expect(page.locator('#policy-cards [data-policy-dimension="dext"]')).to_contain_text("escore aumentou")
+        expect(page.locator('#policy-cards [data-policy-dimension="ff"]')).to_contain_text("sem pressupor aumento de alíquotas")
+        expect(page.locator('#policy-cards [data-policy-dimension="dext"]')).to_contain_text("sem desestimular exportações")
+        expect(page.locator('#policy-cards [data-policy-dimension="ff"] a')).to_have_attribute("target", "_blank")
 
         for i, key in enumerate(("cp", "ff", "bsof", "dext", "iveem"), start=2):
             values = [lookup[("4118451", y)][i] for y in range(2006, 2024)]
@@ -217,6 +225,7 @@ try:
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("1 de 2 anos")
         expect(page.locator("#quick-verdict .quick-headline")).to_have_attribute("data-direction", "unknown")
         expect(page.locator('#quick-verdict [data-indicator="iveem"]')).to_contain_text("Comparação indisponível")
+        expect(page.locator("#policy-suggestions")).to_be_visible()
 
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("pelo menos uma das pontas não tem escore")
         expect(page.locator("#period-summary [data-dimension=ff]")).to_contain_text("2 de 2 anos")
@@ -271,6 +280,10 @@ try:
         expect(page.locator("#quick-verdict .quick-headline")).to_contain_text("Resultado misto")
         expect(page.locator("#quick-verdict [data-indicator]")).to_have_count(2)
         expect(page.locator('#quick-verdict [data-indicator="iveem"]')).to_have_count(0)
+        expect(page.locator("#policy-cards .policy-card")).to_have_count(2)
+        expect(page.locator('#policy-cards [data-policy-dimension="ff"]')).to_have_count(0)
+        expect(page.locator('#policy-cards [data-policy-dimension="cp"]')).to_be_visible()
+        expect(page.locator('#policy-cards [data-policy-dimension="dext"]')).to_be_visible()
 
         expect(page.locator("#dim-plot svg")).to_have_attribute("data-chart-type", "line")
         expect(page.locator("#dim-plot path[data-series]")).to_have_count(2)
@@ -447,6 +460,9 @@ try:
         expect(page.locator('#pr-summary [data-pr-dimension="iveem"] strong')).to_have_text("0,5572")
         expect(page.locator("#quick-verdict .quick-headline")).to_contain_text("vulnerabilidade média dos municípios")
         expect(page.locator("#quick-verdict-note")).to_contain_text("médias municipais não ponderadas")
+        expect(page.locator("#policy-heading")).to_contain_text("municípios do Paraná")
+        expect(page.locator("#policy-cards .policy-card")).to_have_count(4)
+        expect(page.locator("#policy-priority")).to_contain_text("média municipal aumentou")
 
         expect(page.locator('#pr-summary [data-pr-dimension="iveem"]')).to_contain_text("7.179 de 7.182")
         for key in ("ff", "bsof", "iveem"):
