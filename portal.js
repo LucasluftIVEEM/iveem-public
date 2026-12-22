@@ -377,7 +377,7 @@ function initAssistant(){
  }
  let pendingClarification=null;
  const fallback="Desculpe, não consegui identificar uma resposta segura nas informações públicas do IVEEM. Você pode tentar perguntar de outra forma. Se preferir, será um prazer encaminhar você aos contatos de Lucas Luft, autor da pesquisa, para esclarecer sua dúvida.";
- const contacts=[["Contatos do autor","#contato"],["E-mail do IVEEM","mailto:iveem.lucasluft@gmail.com"]];
+ const contacts=[["Falar com o autor","#contato"]];
  const result=(message,links=[])=>({message,links});
  const unknown=()=>result(fallback,contacts);
  function message(role,content,links=[],choices=[]){const item=document.createElement("div");item.className="assistant-message "+role;const p=document.createElement("p");p.textContent=content;item.append(p);for(const [label,href] of links){const link=document.createElement("a");link.href=href;link.textContent=label;if(href.startsWith("#"))link.addEventListener("click",()=>setOpen(false,false));item.append(link);}if(choices.length){const group=document.createElement("div");group.className="assistant-choices";for(const [label,value] of choices){const btn=document.createElement("button");btn.type="button";btn.textContent=label;btn.addEventListener("click",()=>{if(btn.disabled)return;send(value);input.focus();});group.append(btn);}item.append(group);}log.append(item);while(log.children.length>40)log.firstElementChild.remove();log.scrollTop=log.scrollHeight;}
@@ -416,7 +416,7 @@ function initAssistant(){
   for(const n of names){if(remaining.includes(" "+n.n+" ")||remaining.includes(" "+n.code+" ")){mentioned.push(n);remaining=remaining.replace(" "+n.n+" "," ").replace(" "+n.code+" "," ");}}
   const pr=/\b(parana inteiro|todo o parana|estado do parana|media do parana|parana como um todo|panorama estadual|parana)\b/.test(remaining)&&!mentioned.length;
   const explicitYears=[...new Set((raw.match(/\b(?:19|20)\d{2}\b/g)||[]).map(Number))];
-  if(explicitYears.some(y=>y<2006||y>2023))return result("Gostaria de poder ajudar com esse período, mas a versão pública possui escores de 2006 a 2023. Não tenho resultados para os anos fora desse intervalo. Que tal consultar um ano disponível?",[["Dados e limitações","#dados"],...contacts]);
+  if(explicitYears.some(y=>y<2006||y>2023))return result("Gostaria de poder ajudar com esse período, mas a versão pública possui escores de 2006 a 2023. Não tenho resultados para os anos fora desse intervalo. Que tal consultar um ano disponível?",[["Dados e limitações","#dados"]]);
   if(explicitYears.length>2)return result("Informe um ano ou dois anos que delimitem o período. Para outras comparações, consulte o portal.",[["Explorar o IVEEM","#resultados"]]);
   const aliases={cp:/\b(cp|concentracao produtiva|hhi)\b/,ff:/\b(ff|fragilidade fiscal|autonomia tributaria)\b/,bsof:/\b(bsof|baixa sofisticacao setorial|sofisticacao setorial)\b/,dext:/\b(dext|exposicao externa)\b/,iveem:/\b(iveem|vulnerabilidade)\b/};
   const asked=Object.keys(aliases).filter(k=>aliases[k].test(q));
@@ -433,14 +433,14 @@ function initAssistant(){
   const explicitContext=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado|meu municipio|minha cidade)\b/.test(q);
   if(!pr&&!explicitContext&&explicitYears.length&&mentioned.length<2){
    const geographicRest=remaining.replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(?:iveem|cp|ff|bsof|dext|hhi|vulnerabilidade|concentracao|produtiva|fragilidade|fiscal|baixa|sofisticacao|setorial|exposicao|externa|autonomia|tributaria|qual|quais|como|esta|sao|foi|os|as|o|a|de|da|do|dos|das|em|entre|e|ate|no|na|nos|nas|municipio|municipios|cidade|cidades|consulta|dados|resultados|escores|indicadores|indices|indice|valor|valores|economicos|economica|economico|mostre|ver|consultar|quero|saber|me|diga|dizer|pode|por|favor|compare|comparar|comparacao|melhorou|piorou|evolucao|variacao|mudou|melhorar|sugestoes|politicas|publicas|possiveis|melhorias|ano|anos|periodo|durante|versus|vs|para|com|que|quanto|qualquer|tem|teve|ser|e|historico|serie|todo|inteiro|completa)\b/g," ").trim();
-   if(geographicRest&&(!mentioned.length||/\b(compare|comparar|comparacao|versus|vs)\b/.test(q)))return result("Quero ter certeza de que vou consultar o município correto. 😊 Não identifiquei com segurança todos os termos da sua pergunta. Pode confirmar o nome do município ou reformular a pergunta? Não vou usar outro município no lugar.",[["Escolher município","#resultados"],...contacts]);
+   if(geographicRest&&(!mentioned.length||/\b(compare|comparar|comparacao|versus|vs)\b/.test(q)))return result("Quero ter certeza de que vou consultar o município correto. 😊 Não identifiquei com segurança todos os termos da sua pergunta. Pode confirmar o nome do município ou reformular a pergunta? Não vou usar outro município no lugar.",[["Escolher município","#resultados"]]);
   }
   const hasTerritory=mentioned.length||pr||context;
   if(!hasTerritory)return found?result(found.answer,[["Perguntas e respostas","#perguntas"]]):unknown();
   if(!mentioned.length&&!pr&&!context)return unknown();
-  if(!mentioned.length&&!pr&&context&&!isPR()&&!catalog.has(city.value))return result("Com prazer! Para eu consultar os dados corretos, você pode me informar o nome do município ou selecioná-lo nos filtros?",[["Escolher município","#resultados"],...contacts]);
+  if(!mentioned.length&&!pr&&context&&!isPR()&&!catalog.has(city.value))return result("Com prazer! Para eu consultar os dados corretos, você pode me informar o nome do município ou selecioná-lo nos filtros?",[["Escolher município","#resultados"]]);
   if(/\b(por que|causa|causou|culpa|previsao|prever|prefeito|partido|populacao|pib|salario|desemprego|ranking|melhor cidade|pior cidade|maior municipio|menor municipio|quantos empregos|quantos habitantes)\b/.test(q)&&!policy)return unknown();
-  if(!state.released||state.mode!=="public")return result("Os dados públicos verificados ainda não estão disponíveis nesta sessão. Não posso informar escores sem verificá-los.",[["Dados publicados","#dados"],...contacts]);
+  if(!state.released||state.mode!=="public")return result("Os dados públicos verificados ainda não estão disponíveis nesta sessão. Não posso informar escores sem verificá-los.",[["Dados publicados","#dados"]]);
   const usePR=pr||(!mentioned.length&&isPR()),targets=mentioned.length?mentioned:usePR?[{code:null,name:"Paraná (média municipal)"}]:[{code:city.value,name:catalog.get(city.value)}];
   if(targets.length>2)return result("Posso comparar até dois municípios por vez.",[["Comparador","#comparador"]]);
   let a,b;if(explicitYears.length){a=explicitYears[0];b=explicitYears.at(-1);}else if(/\b(todo o periodo|periodo inteiro|serie completa)\b/.test(q)){a=2006;b=2023;}else if(selectedPeriod()){a=Number(first.value);b=Number(last.value);}else return result("Claro! Qual ano ou período você gostaria de analisar? Pode ser um único ano, como 2023, ou um intervalo, como 2006 a 2023.",[["Escolher período","#resultados"]]);
@@ -471,7 +471,7 @@ function initAssistant(){
   if(warnings.size)lines.push("Atenção: "+[...warnings].join(" "));
   lines.push("Fonte: base pública IVEEM, versão "+state.version+". Escores não são probabilidades de crise.");
   const href=targets.length===2?"#comparador":"?"+(usePR?"escopo=parana":"municipio="+targets[0].code)+"&inicio="+a+"&fim="+b+(policy?"#policy-suggestions":"#resultados");
-  return result(lines.join("\n\n"),[[policy?"Possibilidades de ação no portal":targets.length===2?"Abrir comparador":"Consultar resultados no portal",href],["Metodologia","#metodologia"],...contacts]);
+  return result(lines.join("\n\n"),[[policy?"Possibilidades de ação no portal":targets.length===2?"Abrir comparador":"Consultar resultados no portal",href],["Metodologia","#metodologia"]]);
  }
  function clarifyOrAnswer(raw,depth=0){
   const suggestion=depth<3?spellingSuggestion(raw):null;
@@ -495,7 +495,7 @@ function initAssistant(){
   return clarifyOrAnswer(raw);
  }
  function send(text){const raw=String(text).trim().slice(0,300);if(!raw)return;for(const b of log.querySelectorAll(".assistant-choices button"))b.disabled=true;message("user",raw);input.value="";let out;try{out=resolveInput(raw);if(out.reopen)pendingClarification=out.reopen;}catch(e){pendingClarification=null;out=unknown();}message("bot",out.message,out.links,out.choices);}
- launch.addEventListener("click",()=>setOpen(true));$("assistant-close").addEventListener("click",()=>setOpen(false));$("assistant-reset").addEventListener("click",()=>{reset();input.focus();});$("assistant-contact").addEventListener("click",()=>setOpen(false,false));$("assistant-form").addEventListener("submit",e=>{e.preventDefault();send(input.value);});for(const b of panel.querySelectorAll("[data-assistant-prompt]"))b.addEventListener("click",()=>send(b.dataset.assistantPrompt));panel.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();e.stopPropagation();setOpen(false);}});reset();
+ launch.addEventListener("click",()=>setOpen(true));$("assistant-close").addEventListener("click",()=>setOpen(false));$("assistant-reset").addEventListener("click",()=>{reset();input.focus();});$("assistant-form").addEventListener("submit",e=>{e.preventDefault();send(input.value);});for(const b of panel.querySelectorAll("[data-assistant-prompt]"))b.addEventListener("click",()=>send(b.dataset.assistantPrompt));panel.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();e.stopPropagation();setOpen(false);}});reset();
 }
 function show(){renderMunicipalLinks();const a=Number(first.value),b=Number(last.value),invalidPeriod=Boolean(first.value&&last.value&&a>b),code=city.value,valid=catalog.has(code)&&selectedPeriod();const periodError=$("period-error");if(periodError){periodError.hidden=!invalidPeriod;for(const field of [first,last]){field.setAttribute("aria-invalid",String(invalidPeriod));if(invalidPeriod)field.setAttribute("aria-describedby","period-error");else field.removeAttribute("aria-describedby");}$("consulta-status").hidden=invalidPeriod;}const pr=isPR();if($("state-results")){$("municipal-results").hidden=pr;$("state-results").hidden=!pr;$("municipal-search-field").hidden=pr;$("municipal-city-field").hidden=pr;$("territory-fields").classList.toggle("state-mode",pr);}
 if(pr){for(const el of document.querySelectorAll("#home-map .map-shape"))el.classList.remove("selected");const hover=$("home-map-hover");if(hover)hover.textContent="Paraná inteiro selecionado. Clique em uma cidade para consultar o município.";renderPR(a,b);return;}
