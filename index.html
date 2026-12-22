@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b2340">
+<meta name="theme-color" content="#ffffff">
+<script>
+(()=>{"use strict";const key="iveem-theme",choices=["system","light","gray","black"],media=window.matchMedia("(prefers-color-scheme: dark)");let choice="system";try{const saved=localStorage.getItem(key);if(choices.includes(saved))choice=saved;}catch(e){}
+function apply(){const theme=choice==="system"?(media.matches?"gray":"light"):choice;document.documentElement.dataset.theme=theme;document.querySelector('meta[name="theme-color"]').content=theme==="black"?"#000000":theme==="gray"?"#20242a":"#ffffff";}
+apply();const changed=()=>{if(choice==="system")apply();};if(media.addEventListener)media.addEventListener("change",changed);else if(media.addListener)media.addListener(changed);
+document.addEventListener("DOMContentLoaded",()=>{const select=document.getElementById("theme-select");select.value=choice;select.addEventListener("change",()=>{if(!choices.includes(select.value))return;choice=select.value;try{localStorage.setItem(key,choice);}catch(e){}apply();});});
+window.addEventListener("storage",e=>{if(e.key!==key&&e.key!==null)return;choice=choices.includes(e.newValue)?e.newValue:"system";apply();const select=document.getElementById("theme-select");if(select)select.value=choice;});
+})();
+</script>
 <meta name="description" content="IVEEM: índice desenvolvido em monografia de Ciências Econômicas na Universidade Estadual de Ponta Grossa (UEPG), em 2026.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://iveem.com.br/">
@@ -86,11 +94,69 @@
  .hero-grid{gap:24px}
 }
 @media(max-width:440px){.hero .overview{padding:14px}.hero-metrics strong{font-size:1.4rem}.hero-metrics span{font-size:.72rem}}
+
+/* Accessible reading themes. The palette changes presentation only. */
+.theme-control{display:flex;align-items:center;gap:6px;flex:none}
+.theme-label{font-size:.76rem;font-weight:700;color:var(--muted)}
+#theme-select{font:inherit;font-size:.83rem;font-weight:650;min-height:44px;padding:7px 5px;border:1px solid #667d91;border-radius:8px;background:white;color:var(--ink);cursor:pointer}
+#theme-select:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(min-width:961px){.header .wrap{gap:12px}.header .nav{gap:12px}.theme-label{display:none}}
+@media(max-width:960px){.header .wrap{gap:8px}.header .brand{margin-right:auto}.header .nav{order:3}.theme-control{order:1}.nav-toggle{order:2}.theme-label{display:none}}
+@media(max-width:360px){#theme-select{max-width:83px;font-size:.77rem}.nav-toggle{padding-inline:9px}.header .wrap{column-gap:6px}}
+:root[data-theme="gray"]{color-scheme:dark;--page:#20242a;--surface:#292f37;--soft:#303842;--raised:#394450;--ink:#edf2f7;--muted:#c0cbd7;--blue:#91caff;--line:#536273;--control:#7b8da1;--map-base:#42586b;--map-blue:#398bcc;--map-border:#b3cce0;--map-hover:#a1d2ff;--series-cp:#76beff;--series-ff:#ffb38a;--series-bsof:#c3adff;--series-dext:#64d6ad;--series-iveem:#91caff;--warn-bg:#39301c;--warn-text:#ffe2a0;--warn-border:#d7a845;--error-bg:#432629;--error-text:#ffc6c2;--error-border:#f08f89;--footer:#171b20}
+:root[data-theme="black"]{color-scheme:dark;--page:#000000;--surface:#111418;--soft:#191e25;--raised:#242d37;--ink:#f2f5f8;--muted:#bfcbd7;--blue:#91caff;--line:#455568;--control:#7b8da1;--map-base:#334759;--map-blue:#398bcc;--map-border:#b3cce0;--map-hover:#a1d2ff;--series-cp:#76beff;--series-ff:#ffb38a;--series-bsof:#c3adff;--series-dext:#64d6ad;--series-iveem:#91caff;--warn-bg:#302614;--warn-text:#ffe2a0;--warn-border:#d7a845;--error-bg:#341b1d;--error-text:#ffc6c2;--error-border:#f08f89;--footer:#080a0c}
+:root:is([data-theme="gray"],[data-theme="black"]) body{background:var(--page);color:var(--ink)}
+:root:is([data-theme="gray"],[data-theme="black"]) .header{background:var(--page)}
+:root:is([data-theme="gray"],[data-theme="black"]) .hero{background:var(--page)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.overview,.item,.explorer,.research-panel,.status,.pill,.skip:focus,.method-example .formula){background:var(--surface)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.map-area,.chart-area,.hero #home-map,.method-intuition,.method-example,.focus-summary .focus-card.focus-aggregate){background:var(--soft)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.field input,.field select,.secondary-button,.nav-toggle,#theme-select,.share-status input){background:var(--surface);color:var(--ink);border-color:var(--control)}
+:root:is([data-theme="gray"],[data-theme="black"]) input::placeholder{color:var(--muted);opacity:1}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.dimension-link:hover,.municipal-suggestions li:hover,.municipal-suggestions li[aria-selected="true"]){background:var(--raised);color:var(--ink);border-color:var(--blue)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.dimension-cta,.method-back a,.municipal-links a,#temporal-comparison summary,#annual-reading-details>summary,#selected-table-details summary){color:var(--blue)}
+:root:is([data-theme="gray"],[data-theme="black"]) .button{background:#155d97;color:#fff}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.pill,.unavailable){border-color:var(--control)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(a,button,summary,input,select,.table-wrap,.brand):focus-visible{outline-color:var(--blue)}
+:root:is([data-theme="gray"],[data-theme="black"]) .research-panel h3[id^="metodologia-"]:focus{outline-color:var(--blue)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.series input,.chart-controls input){accent-color:var(--blue)}
+:root:is([data-theme="gray"],[data-theme="black"]) .brand-map{filter:brightness(1.65)}
+:root:is([data-theme="gray"],[data-theme="black"]) .map-shape{fill:var(--map-base);stroke:var(--map-border)}
+:root:is([data-theme="gray"],[data-theme="black"]) #home-map .map-shape{fill:var(--map-blue);stroke:var(--map-border)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(#home-map,#result-map) .map-shape:hover{fill:var(--map-hover);stroke:var(--page);stroke-width:1.5}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(#home-map,#result-map) .map-shape.selected{fill:var(--map-hover);stroke:var(--page);stroke-width:2}
+:root:is([data-theme="gray"],[data-theme="black"]) .coverage-key{background:var(--map-blue)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area svg text{fill:var(--muted)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area svg :is(.axis,.gridline){stroke:var(--line)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area [data-series="cp"]{--plot-color:var(--series-cp)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area [data-series="ff"]{--plot-color:var(--series-ff)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area [data-series="bsof"]{--plot-color:var(--series-bsof)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area [data-series="dext"]{--plot-color:var(--series-dext)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area [data-series="iveem"]{--plot-color:var(--series-iveem)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area path[data-series]{stroke:var(--plot-color)}
+:root:is([data-theme="gray"],[data-theme="black"]) .chart-area :is(circle,rect)[data-series]{fill:var(--plot-color)}
+:root:is([data-theme="gray"],[data-theme="black"]) .series label:nth-of-type(1){--series-color:var(--series-cp)!important}
+:root:is([data-theme="gray"],[data-theme="black"]) .series label:nth-of-type(2){--series-color:var(--series-ff)!important}
+:root:is([data-theme="gray"],[data-theme="black"]) .series label:nth-of-type(3){--series-color:var(--series-bsof)!important}
+:root:is([data-theme="gray"],[data-theme="black"]) .series label:nth-of-type(4){--series-color:var(--series-dext)!important}
+:root:is([data-theme="gray"],[data-theme="black"]) .score-track{background:var(--raised)}
+:root:is([data-theme="gray"],[data-theme="black"]) .focus-summary .focus-card .score-track{background:var(--raised)}
+:root:is([data-theme="gray"],[data-theme="black"]) .focus-summary .focus-card .score-fill{background:var(--blue)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.scientific-alert,tr.scientific-flag th,tr.scientific-flag td){background:var(--warn-bg);color:var(--warn-text);border-color:var(--warn-border)}
+:root:is([data-theme="gray"],[data-theme="black"]) .scientific-alert :is(p,a){color:var(--warn-text)}
+:root:is([data-theme="gray"],[data-theme="black"]) .scientific-alert a:focus-visible{outline-color:var(--warn-text)}
+:root:is([data-theme="gray"],[data-theme="black"]) :is(.period-error,.explorer select[aria-invalid="true"]){background:var(--error-bg);color:var(--error-text);border-color:var(--error-border)}
+:root:is([data-theme="gray"],[data-theme="black"]) .period-error p{color:var(--error-text)}
+:root:is([data-theme="gray"],[data-theme="black"]) .explorer select[aria-invalid="true"]:focus-visible{outline-color:var(--error-border)}
+:root:is([data-theme="gray"],[data-theme="black"]) .municipal-suggestions{background:var(--surface);border-color:var(--control)}
+:root:is([data-theme="gray"],[data-theme="black"]) .municipal-suggestions li{color:var(--ink)}
+:root:is([data-theme="gray"],[data-theme="black"]) .municipal-suggestions li span{color:var(--muted)}
+:root:is([data-theme="gray"],[data-theme="black"]) .municipal-suggestions li[aria-selected="true"]{outline-color:var(--blue)}
+:root:is([data-theme="gray"],[data-theme="black"]) .footer{background:var(--footer)}
 </style>
 </head>
 <body>
 <a class="skip" href="#principal">Ir ao conteúdo</a>
-<header class="header"><div class="wrap"><a class="brand" href="#inicio" aria-label="IVEEM Paraná, início"><img class="brand-map" src="assets/parana-marca.svg" width="58" height="41" alt="" aria-hidden="true"><span class="brand-wordmark">IVEEM<small>PARANÁ</small></span></a><button type="button" class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false">Menu</button><nav class="nav" id="main-nav" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#metodologia">Metodologia</a><a href="#dados">Dados</a><a href="#comparador">Comparador</a><a href="#perguntas">Perguntas e Respostas</a><a href="#sobre">Sobre</a><a href="https://luftensaios.blogspot.com/" target="_blank" rel="noopener noreferrer" aria-label="Blog pessoal de Lucas Luft (abre em nova aba)">Blog <span aria-hidden="true">↗</span></a><a href="mailto:iveem.lucasluft@gmail.com">Contato</a></nav></div></header>
+<header class="header"><div class="wrap"><a class="brand" href="#inicio" aria-label="IVEEM Paraná, início"><img class="brand-map" src="assets/parana-marca.svg" width="58" height="41" alt="" aria-hidden="true"><span class="brand-wordmark">IVEEM<small>PARANÁ</small></span></a><button type="button" class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false">Menu</button><nav class="nav" id="main-nav" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#metodologia">Metodologia</a><a href="#dados">Dados</a><a href="#comparador">Comparador</a><a href="#perguntas">Perguntas e Respostas</a><a href="#sobre">Sobre</a><a href="https://luftensaios.blogspot.com/" target="_blank" rel="noopener noreferrer" aria-label="Blog pessoal de Lucas Luft (abre em nova aba)">Blog <span aria-hidden="true">↗</span></a><a href="mailto:iveem.lucasluft@gmail.com">Contato</a></nav><div class="theme-control"><label for="theme-select" class="theme-label">Tema</label><select id="theme-select" aria-label="Tema de leitura"><option value="system">Sistema</option><option value="light">Claro</option><option value="gray">Cinza</option><option value="black">Preto</option></select></div></div></header>
 <main id="principal" tabindex="-1">
 <section class="hero" id="inicio"><div class="wrap hero-grid"><div><span class="pill">Resultados científicos · versão inicial</span><p class="eyebrow">Pesquisa acadêmica · Ciências Econômicas · UEPG</p><h1>Entenda a vulnerabilidade econômica municipal.</h1><p class="lead">O Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM) foi desenvolvido por Lucas Luft em sua monografia de Ciências Econômicas na UEPG, sob orientação da Profa. Dra. Augusta Pelinski Raiher, em 2026.</p><a class="button" href="#resultados">Explorar o IVEEM</a></div><aside class="overview" aria-label="Escopo do projeto"><h2 class="home-map-title">Paraná</h2><div id="home-map" class="map-area"></div><p id="home-map-hover" class="map-hover">Passe o mouse para identificar um município; clique ou toque para consultar.</p><p class="map-caption"><span class="coverage-key" aria-hidden="true"></span> 399 municípios abrangidos pela pesquisa. O azul indica cobertura territorial, não intensidade de vulnerabilidade. Malha IBGE 2022.</p><div class="hero-metrics" aria-label="Escopo da pesquisa"><div><strong>399</strong><span>municípios</span></div><div><strong>4</strong><span>dimensões</span></div><div><strong>18</strong><span>anos (2006–2023)</span></div></div></aside></div></section>
 <section class="section" id="indice"><div class="wrap"><p class="eyebrow">Estrutura do índice</p><h2>Quatro perspectivas complementares.</h2><p>O índice reúne quatro dimensões, cada uma com peso de 25%. Selecione um dos cartões para conhecer o conceito, a fórmula, um exemplo de cálculo e os cuidados de interpretação.</p><div class="grid">
