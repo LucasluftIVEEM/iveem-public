@@ -309,6 +309,21 @@ function initAssistant(){
  const launch=$("assistant-launch"),panel=$("assistant-panel"),log=$("assistant-messages"),input=$("assistant-input");if(!launch||!panel)return;
  const norm=v=>String(v).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
  const names=[...catalog].map(([code,name])=>({code,name,n:norm(name)})).sort((a,b)=>b.n.length-a.n.length);
+ const defense=Array.isArray(window.IVEEM_DEFENSE_FAQ)?window.IVEEM_DEFENSE_FAQ:[];
+ const knowledgeNorm=v=>norm(v).replace(/\boque\b/g,"o que").replace(/\bfirjam\b/g,"firjan").replace(/\b(?:vc|vcs)\b/g,"voce");
+ const defenseExact=new Map();for(const r of defense)for(const phrase of [r.q,...r.aliases]){const k=knowledgeNorm(phrase);if(!defenseExact.has(k))defenseExact.set(k,r);}
+ const defenseAnswer=r=>result(r.a+"\n\nFonte: "+r.source+". As conclusões empíricas do material de defesa são históricas; não representam nova validação da versão pública recuperada.",[...(r.links||[]),["Metodologia e limitações","#metodologia"],["Perguntas e respostas","#perguntas"]]);
+ function findDefense(q,allowFuzzy=false){
+  const k=knowledgeNorm(q),exact=defenseExact.get(k);if(exact)return exact;
+  // A high-specificity comparison alias also accepts common misspellings.
+  if(/\b(?:ifdm|firjan|idhm)\b/.test(k)&&!/\bifgf\b/.test(k)&&/\b(?:diferenca|diferente|diferencia|compara|comparacao|comparar|versus|vs|outros indices|outro indice)\b/.test(k)&&!/\b(?:calcule|calcular|ranking|valor em|valores em)\b/.test(k))return defense.find(r=>r.id==="B19");
+  if(!allowFuzzy)return null;
+  const stop=new Set("o a os as e de do da dos das em no na nos nas um uma que qual quais como se por para sobre significa ser sao tem quero saber me explique esse essa este esta isso isto voce foi foram pode podemos podemos usar trabalho pesquisa iveem indice indices".split(" "));
+  const words=t=>[...new Set(knowledgeNorm(t).split(" ").filter(w=>w.length>2&&!stop.has(w)))];
+  const terms=words(k);if(terms.length<2)return null;
+  const scored=defense.map(r=>{let best=0,matched=0;for(const phrase of [r.q,...r.aliases]){const w=words(phrase),n=terms.filter(t=>w.includes(t)).length;const score=n/Math.max(terms.length,w.length,1);if(score>best){best=score;matched=n;}}return {r,score:best,n:matched};}).sort((a,b)=>b.score-a.score||b.n-a.n);
+  return scored[0]?.n>=2&&scored[0].score>=.85&&(!scored[1]||scored[0].score-scored[1].score>=.15)?scored[0].r:null;
+ }
  const faq=[...document.querySelectorAll(".faq-item")].map(el=>({question:el.querySelector("summary")?.textContent||"",answer:[...el.querySelectorAll("p")].map(p=>p.textContent).join("\n"),id:el.dataset.faqId})).filter(r=>r.question&&r.answer);
  const fallback="Desculpe, não consegui identificar uma resposta segura nas informações públicas do IVEEM. Você pode tentar perguntar de outra forma. Se preferir, será um prazer encaminhar você aos contatos de Lucas Luft, autor da pesquisa, para esclarecer sua dúvida.";
  const contacts=[["Contatos do autor","#contato"],["E-mail do IVEEM","mailto:iveem.lucasluft@gmail.com"]];
@@ -343,6 +358,7 @@ function initAssistant(){
   q=q.replace(/^(?:tudo bem|tudo bom|como vai|tudo certo)(?: e (?:voce|vc))?(?= |$)/,"").trim().replace(/^(?:marie|por favor)(?= |$)/,"").trim().replace(/(?: por favor| obrigado| obrigada)$/,"").trim();
   if(!q)return result((greeting?greeting+" ":"Olá! ")+welcome);
   const padded=" "+q+" ";
+  const directDefense=findDefense(q);if(directDefense)return defenseAnswer(directDefense);
   if(/\b(contato|contatos|email|instagram|linkedin|lattes|falar com|autor da pesquisa)\b/.test(q))return result("Claro! Você pode conversar com Lucas Luft pelo e-mail do projeto: iveem.lucasluft@gmail.com. Na seção Contato, também encontrará o Lattes, o LinkedIn e o Instagram dele. Espero que consiga esclarecer sua dúvida!",contacts);
   const mentioned=[];let remaining=padded;
   for(const n of names){if(remaining.includes(" "+n.n+" ")||remaining.includes(" "+n.code+" ")){mentioned.push(n);remaining=remaining.replace(" "+n.n+" "," ").replace(" "+n.code+" "," ");}}
@@ -356,6 +372,8 @@ function initAssistant(){
   const trend=/\b(melhorou|piorou|evolucao|variacao|mudou|comparar|compare|comparacao)\b/.test(q);
   const conceptual=/^(o que (e|sao)|qual (e a )?definicao|como (se )?calcula|o que significa|explique|qual o significado)\b/.test(q)&&!explicitYears.length&&!mentioned.length&&!pr&&!q.includes("consulta selecionada");
   const found=findFAQ(q);
+  if(!explicitYears.length&&!mentioned.length&&!pr&&!q.includes("consulta selecionada")){const advanced=findDefense(q,true);if(advanced)return defenseAnswer(advanced);}
+
   if(conceptual&&found)return result(found.answer,[["Perguntas e respostas","#perguntas"]]);
   if(conceptual&&asked.length===1){const k=asked[0],d=focusDescriptions[k];return result(d.title+". "+d.direction+" "+d.limit+(k==="iveem"?" IVEEM = (CP + FF + BSOF + DEXT) / 4.":""),[["Metodologia","#metodologia-"+(k==="iveem"?"agregacao":k)]]);}
   const context=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado)\b/.test(q)||((trend||policy||asked.length>0||explicitYears.length>0)&&!conceptual);
