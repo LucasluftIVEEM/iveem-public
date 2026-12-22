@@ -130,6 +130,7 @@ try:
         expect(page.locator("#focus-summary > div")).to_have_count(5)
         expect(page.locator("#temporal-comparison")).not_to_have_attribute("open", "")
         expect(page.locator("#temporal-results")).to_be_hidden()
+        page.locator("#municipio-busca").fill("")
         page.locator("#municipio").select_option("4118451")
         page.locator("#ano-inicial").select_option("2023")
         page.locator("#ano-final").select_option("2023")
