@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-22",
+  "dataset": "2026.12.22-r13-recup.1",
+  "commits": {
+    "html": "649ca833bbbdc076709818fd120de340afb3ba01",
+    "javascript": "ecbf7a44f00ac2b73bb0f7621e3554eeb5ab16b0"
+  },
+  "method": "Leitura dos arquivos reais do GitHub; execução do JavaScript em V8 com DOM e rede simulados, incluindo cálculo SHA-256 do conteúdo e eventos de seleção. Não é teste em navegador real nem certificação WCAG.",
+  "checks": {
+    "unique_html_ids": true,
+    "internal_anchors": true,
+    "javascript_syntax": true,
+    "sha256_matches": true,
+    "map_geometry_catalog": true,
+    "unique_municipality_year": true,
+    "total_rows": true,
+    "complete_scores": true,
+    "load_release": true,
+    "render_both_maps": true,
+    "municipality_search": true,
+    "charts": true,
+    "annual_table": true,
+    "focal_scores": true,
+    "compare_years": true,
+    "filtered_csv": true,
+    "full_csv": true,
+    "compare_municipalities": true,
+    "missing_values_and_warning": true,
+    "invalid_interval": true,
+    "empty_search": true,
+    "map_click": true,
+    "reject_corrupted_payload": true,
+    "retry_after_failure": true
+  },
+  "passed": 24,
+  "total": 24,
+  "live_deploy": "Não confirmado; ferramenta web não acessou o domínio ou endereço GitHub Pages, ambiente local não resolveu DNS. Não concluir que o domínio esteja fora do ar a partir dessas limitações.",
+  "scientific_limits": "Sem mudança dos escores; a desagregação de insumos, autenticação externa histórica, questões fiscais, condições específicas de reutilização e validação prospectiva continuam conforme data/README.md."
+}
