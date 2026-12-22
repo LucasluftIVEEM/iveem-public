@@ -2,7 +2,7 @@
 
 Repositório público de publicação da página de apresentação do Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM).
 
-Projeto independente de pesquisa e divulgação científica, com origem na graduação em Ciências Econômicas de Lucas Luft na UEPG. Não é um portal institucional da universidade.
+Portal de divulgação científica da monografia de Ciências Econômicas de Lucas Luft na UEPG (2026), sob orientação da Profa. Dra. Augusta Pelinski Raiher. O portal não é um site institucional da universidade.
 
 - Domínio previsto: https://iveem.com.br/
 - Estado: apresentação institucional; painel científico em desenvolvimento.
