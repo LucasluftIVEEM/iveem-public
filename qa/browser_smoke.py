@@ -89,6 +89,12 @@ try:
         expect(page.locator("#compare-reading .compare-summary")).to_contain_text("IVEEM agregado")
         expect(page.locator("#compare-reading [data-dimension=ff]")).to_contain_text("autonomia tributária")
         expect(page.locator("#compare-reading [data-dimension=dext]")).to_contain_text("VAF")
+        expect(page.locator("#compare-reading [data-dimension=ff]")).to_contain_text("Autonomia tributária implícita")
+        expect(page.locator("#compare-reading [data-dimension=bsof]")).to_contain_text("Participação implícita")
+        expect(page.locator("#compare-reading [data-dimension=cp]")).to_contain_text("HHI implícito")
+        expect(page.locator("#compare-reading [data-dimension=dext]")).to_contain_text("não equivale à porcentagem")
+        page.locator("#compare-reading").scroll_into_view_if_needed()
+        page.screenshot(path=str(ROOT / "qa" / f"{label}-comparador.png"), full_page=False)
         expect(page.locator("#compare-reading .comparison-contribution")).to_have_count(4)
         for i, key in enumerate(("cp", "ff", "bsof", "dext"), start=2):
             a = lookup[("4119905", 2023)][i]
