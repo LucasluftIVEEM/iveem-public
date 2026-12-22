@@ -71,6 +71,13 @@ try:
 
         expect(page.locator("#selection-alert")).to_be_hidden()
         expect(page.locator("#result-map .map-shape")).to_have_count(399, timeout=30000)
+        expect(page.locator('#main-nav a[href="#publicacoes"]')).to_have_count(0)
+        expect(page.locator("#publicacoes")).to_have_count(0)
+        expect(page.locator(".brand-map")).to_be_visible()
+        assert page.locator(".brand-map").evaluate("(img) => img.complete && img.naturalWidth > 0"), "Silhueta do Paraná indisponível"
+        expect(page.locator(".brand")).to_have_attribute("href", "#inicio")
+        expect(page.locator(".brand-wordmark")).to_contain_text("IVEEM")
+
         assert page.evaluate("""() => {
             const ids = ['dim-plot', 'annual-table', 'aggregate-plot', 'leitura-municipal', 'temporal-comparison-panel'];
             return ids.slice(1).every((id, i) =>
