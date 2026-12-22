@@ -50,7 +50,19 @@ def mdic(row):
         sha=hashlib.sha256()
         n=0
         start=dt.datetime.now(dt.timezone.utc)
-        with request(url, timeout=40) as response:
+        # Somente HTTPS com verificação normal de certificado, inclusive redirecionamentos.
+        try:
+            response=request(url, timeout=40)
+        except Exception as primary:
+            out["primary_error"]=f"{type(primary).__name__}: {primary}"
+            legacy=url.replace("balanca.mdic.gov.br","balanca.economia.gov.br")
+            out["fallback_url"]=legacy
+            response=request(legacy,timeout=40)
+        with response:
+            from urllib.parse import urlsplit
+            effective=urlsplit(response.geturl())
+            assert effective.scheme=="https" and effective.hostname in {"balanca.mdic.gov.br","balanca.economia.gov.br","www.balanca.economia.gov.br"},response.geturl()
+            out["effective_url"]=response.geturl()
             assert response.status==200
             content_type=response.headers.get("Content-Type","")
             last_modified=response.headers.get("Last-Modified")
