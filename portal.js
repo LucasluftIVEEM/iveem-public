@@ -325,12 +325,63 @@ function initAssistant(){
   return scored[0]?.n>=2&&scored[0].score>=.85&&(!scored[1]||scored[0].score-scored[1].score>=.15)?scored[0].r:null;
  }
  const faq=[...document.querySelectorAll(".faq-item")].map(el=>({question:el.querySelector("summary")?.textContent||"",answer:[...el.querySelectorAll("p")].map(p=>p.textContent).join("\n"),id:el.dataset.faqId})).filter(r=>r.question&&r.answer);
+ // Conservative spelling suggestions; confirmation is required before changing a query.
+ const domainTerms=[
+ ["iveem","IVEEM (Índice de Vulnerabilidade Econômica Estrutural Municipal)"],["firjan","IFDM (Índice FIRJAN de Desenvolvimento Municipal)"],["ifdm","IFDM (Índice FIRJAN de Desenvolvimento Municipal)"],["idhm","IDHM (Índice de Desenvolvimento Humano Municipal)"],["rais","RAIS (Relação Anual de Informações Sociais)"],["esocial","eSocial"],["siconfi","Siconfi"],["vulnerabilidade","vulnerabilidade"],["resiliencia","resiliência"],["diversificacao","diversificação"],["especializacao","especialização"],["concentracao","concentração"],["produtiva","produtiva"],["fragilidade","fragilidade"],["fiscal","fiscal"],["sofisticacao","sofisticação"],["setorial","setorial"],["exposicao","exposição"],["externa","externa"],["exportacao","exportação"],["exportacoes","exportações"],["tributaria","tributária"],["economica","econômica"],["economico","econômico"],["municipio","município"],["municipios","municípios"],["melhorou","melhorou"],["piorou","piorou"],["comparacao","comparação"],["comparar","comparar"],["correlacao","correlação"],["causalidade","causalidade"],["metodologia","metodologia"],["normalizacao","normalização"],["indicador","indicador"],["indicadores","indicadores"],["indice","índice"],["indices","índices"],["desenvolvimento","desenvolvimento"],["pearson","Pearson"],["spearman","Spearman"],["moran","Moran"],["shannon","Shannon"],["entropia","entropia"],["regressao","regressão"],["robustez","robustez"],["emprego","emprego"],["informalidade","informalidade"],["parana","Paraná"],["inflacao","inflação"],["desemprego","desemprego"],["produtividade","produtividade"],["arrecadacao","arrecadação"],["transferencias","transferências"],["autonomia","autonomia"],["politicas","políticas"],["publicas","públicas"]
+ ].map(([n,label])=>({n,label,type:"term"}));
+ const spellAliases=new Map([["firjam","firjan"],["iveen","iveem"],["ivem","iveem"],["ieevm","iveem"],["ifmd","ifdm"],["idmh","idhm"],["raiz","rais"],["siconf","siconfi"],["esocail","esocial"]]);
+ const knownWords=new Set([...faq.map(r=>r.question),...defense.map(r=>r.q),...defense.flatMap(r=>r.aliases),...domainTerms.map(x=>x.n),"sim nao certo correta correto exatamente isso obrigado obrigada ola oi bom boa dia tarde noite tchau marie favor voce tudo bem minha consulta selecionada sim nao resposta outro outra outras qual quais como quando onde quem que e de do da dos das por para em no na um uma os as o a entre ate quero saber mostra mostre veja ver me fala pode posso mais menos valor valores ano anos periodo inteiro estado cidade cidades dados resultados sei nao calor ceu receita bolo cor raiz"].flatMap(t=>norm(t).split(" ")));
+ function editDistance(a,b){
+  const d=Array.from({length:a.length+1},()=>Array(b.length+1).fill(0));
+  for(let i=0;i<=a.length;i++)d[i][0]=i;for(let j=0;j<=b.length;j++)d[0][j]=j;
+  for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+Number(a[i-1]!==b[j-1]));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1);}
+  return d[a.length][b.length];
+ }
+ function spellingSuggestion(raw){
+  const tokens=[...raw.matchAll(/[\p{L}\p{N}]+/gu)].map(m=>({n:norm(m[0]),raw:m[0],start:m.index,end:m.index+m[0].length}));
+  if(!tokens.length)return null;
+  const whole=tokens.map(t=>t.n).join(" "),territorial=/\b(?:19|20)\d{2}\b|\b(municipio|cidade|municipal|compare|comparar|melhorou|piorou|iveem|cp|ff|bsof|dext)\b/.test(whole);
+  const protectedPositions=new Set();
+  for(const n of names){const words=n.n.split(" ");for(let i=0;i<=tokens.length-words.length;i++)if(words.every((w,j)=>tokens[i+j].n===w))for(let j=0;j<words.length;j++)protectedPositions.add(i+j);}
+  const proposals=[];
+  const push=(i,len,candidates,priority)=>{if(!candidates.length)return;const start=tokens[i].start,end=tokens[i+len-1].end;proposals.push({original:raw.slice(start,end),priority,i,choices:candidates.slice(0,5).map(c=>({label:c.label,corrected:raw.slice(0,start)+(c.replacement||c.n)+raw.slice(end),type:c.type}))});};
+  for(let i=0;i<tokens.length;i++){
+   if(protectedPositions.has(i))continue;
+   const w=tokens[i].n;
+   const alias=spellAliases.get(w);
+   // "raiz" is an ordinary Portuguese word; do not reinterpret it as RAIS.
+   if(alias&&w!=="raiz"){const term=domainTerms.find(t=>t.n===alias);if(term){const label=w==="firjam"&&/\bifgf\b/.test(whole)?"Firjan (instituição responsável pelo IFGF e pelo IFDM)":term.label;push(i,1,[{...term,label}],0);continue;}}
+   if(w.length<4||/\d/.test(w)||knownWords.has(w))continue;
+   const hits=domainTerms.filter(t=>t.n.length>=4&&Math.abs(t.n.length-w.length)<=1&&editDistance(w,t.n)===1);
+   // Do not guess very short acronyms outside the explicit alias list.
+   if(w.length>=5&&hits.length)push(i,1,hits,2);
+  }
+  if(territorial||tokens.length<=4){
+   for(let i=0;i<tokens.length;i++){
+    if(protectedPositions.has(i))continue;
+    const candidates=[];
+    for(const n of names){const parts=n.n.split(" "),len=parts.length;if(i+len>tokens.length||parts.some((_,j)=>protectedPositions.has(i+j)))continue;
+     const source=tokens.slice(i,i+len).map(t=>t.n);
+     if(len===1&&(source[0].length<5||knownWords.has(source[0])))continue;
+     if(source.some(w=>/\d/.test(w)))continue;
+     const mismatches=parts.map((w,j)=>w===source[j]?0:((Math.abs(w.length-source[j].length)<=1&&source[j].length>=4)?editDistance(w,source[j]):99));
+     if(mismatches.reduce((a,b)=>a+b,0)!==1)continue;
+     if(len>1&&mismatches.filter(x=>x===0).length<1)continue;
+     candidates.push({n:n.n,label:n.name+" (município do Paraná)",replacement:n.name,type:"city",len});
+    }
+    if(candidates.length){const longest=Math.max(...candidates.map(c=>c.len));push(i,longest,candidates.filter(c=>c.len===longest),1);}
+   }
+  }
+  proposals.sort((a,b)=>a.priority-b.priority||a.i-b.i);
+  return proposals[0]||null;
+ }
+ let pendingClarification=null;
  const fallback="Desculpe, não consegui identificar uma resposta segura nas informações públicas do IVEEM. Você pode tentar perguntar de outra forma. Se preferir, será um prazer encaminhar você aos contatos de Lucas Luft, autor da pesquisa, para esclarecer sua dúvida.";
  const contacts=[["Contatos do autor","#contato"],["E-mail do IVEEM","mailto:iveem.lucasluft@gmail.com"]];
  const result=(message,links=[])=>({message,links});
  const unknown=()=>result(fallback,contacts);
- function message(role,content,links=[]){const item=document.createElement("div");item.className="assistant-message "+role;const p=document.createElement("p");p.textContent=content;item.append(p);for(const [label,href] of links){const link=document.createElement("a");link.href=href;link.textContent=label;if(href.startsWith("#"))link.addEventListener("click",()=>setOpen(false,false));item.append(link);}log.append(item);while(log.children.length>40)log.firstElementChild.remove();log.scrollTop=log.scrollHeight;}
- function reset(){log.replaceChildren();message("bot","Olá! Seja bem-vindo ao IVEEM! 🦉 Sou Marie, sua assistente virtual. Estou aqui para ajudar você a entender os indicadores, conhecer a economia dos municípios paranaenses e explorar possibilidades de melhoria. Fique à vontade para perguntar! Qual é a sua dúvida?");}
+ function message(role,content,links=[],choices=[]){const item=document.createElement("div");item.className="assistant-message "+role;const p=document.createElement("p");p.textContent=content;item.append(p);for(const [label,href] of links){const link=document.createElement("a");link.href=href;link.textContent=label;if(href.startsWith("#"))link.addEventListener("click",()=>setOpen(false,false));item.append(link);}if(choices.length){const group=document.createElement("div");group.className="assistant-choices";for(const [label,value] of choices){const btn=document.createElement("button");btn.type="button";btn.textContent=label;btn.addEventListener("click",()=>{if(btn.disabled)return;send(value);input.focus();});group.append(btn);}item.append(group);}log.append(item);while(log.children.length>40)log.firstElementChild.remove();log.scrollTop=log.scrollHeight;}
+ function reset(){pendingClarification=null;log.replaceChildren();message("bot","Olá! Seja bem-vindo ao IVEEM! 🦉 Sou Marie, sua assistente virtual. Estou aqui para ajudar você a entender os indicadores, conhecer a economia dos municípios paranaenses e explorar possibilidades de melhoria. Fique à vontade para perguntar! Qual é a sua dúvida?");}
  function setOpen(open,focus=true){panel.hidden=!open;launch.hidden=open;launch.setAttribute("aria-expanded",String(open));if(focus)(open?input:launch).focus();}
  function findFAQ(q){
   const exact=faq.find(r=>norm(r.question)===q);if(exact)return exact;
@@ -359,6 +410,7 @@ function initAssistant(){
   if(!q)return result((greeting?greeting+" ":"Olá! ")+welcome);
   const padded=" "+q+" ";
   const directDefense=findDefense(q);if(directDefense)return defenseAnswer(directDefense);
+  if(/\b(?:firjan|ifdm)\b/.test(q)&&! /\bifgf\b/.test(q)&&/^(?:(?:o que e|o que significa|qual e|explique|indice|o indice|me fale sobre|fale sobre) )?(?:(?:o )?indice )?(?:firjan|ifdm)(?: de desenvolvimento municipal)?$/.test(q)){const entry=defense.find(r=>r.id==="B19");if(entry)return result("O IFDM é o Índice FIRJAN de Desenvolvimento Municipal. Ele acompanha emprego e renda, educação e saúde. É diferente do IVEEM, que diagnostica fragilidades da estrutura econômica. Os dois índices são complementares. 😊",entry.links||[]);}
   if(/\b(contato|contatos|email|instagram|linkedin|lattes|falar com|autor da pesquisa)\b/.test(q))return result("Claro! Você pode conversar com Lucas Luft pelo e-mail do projeto: iveem.lucasluft@gmail.com. Na seção Contato, também encontrará o Lattes, o LinkedIn e o Instagram dele. Espero que consiga esclarecer sua dúvida!",contacts);
   const mentioned=[];let remaining=padded;
   for(const n of names){if(remaining.includes(" "+n.n+" ")||remaining.includes(" "+n.code+" ")){mentioned.push(n);remaining=remaining.replace(" "+n.n+" "," ").replace(" "+n.code+" "," ");}}
@@ -415,7 +467,28 @@ function initAssistant(){
   const href=targets.length===2?"#comparador":"?"+(usePR?"escopo=parana":"municipio="+targets[0].code)+"&inicio="+a+"&fim="+b+(policy?"#policy-suggestions":"#resultados");
   return result(lines.join("\n\n"),[[policy?"Possibilidades de ação no portal":targets.length===2?"Abrir comparador":"Consultar resultados no portal",href],["Metodologia","#metodologia"],...contacts]);
  }
- function send(text){const raw=String(text).trim().slice(0,300);if(!raw)return;message("user",raw);input.value="";let out;try{out=answer(raw);}catch(e){out=unknown();}message("bot",out.message,out.links);}
+ function clarifyOrAnswer(raw,depth=0){
+  const suggestion=depth<3?spellingSuggestion(raw):null;
+  if(!suggestion)return answer(raw);
+  pendingClarification={...suggestion,depth};
+  if(suggestion.choices.length===1){const c=suggestion.choices[0];return {...result("Só para eu entender certinho: quando você escreveu “"+suggestion.original+"”, estava se referindo a "+c.label+"? 😊"),choices:[["Sim","Sim"],["Não","Não"]]};}
+  return {...result("Encontrei mais de uma possibilidade para “"+suggestion.original+"”. Qual delas você quis dizer?"),choices:[...suggestion.choices.map((c,i)=>[c.label,String(i+1)]),["Nenhuma","Nenhuma"]]};
+ }
+ function resolveInput(raw){
+  const pending=pendingClarification;pendingClarification=null;
+  if(pending){
+   const q=norm(raw);
+   if(/^(nao|nenhuma|nao e isso|nao obrigado|nao obrigada)$/.test(q))return result("Sem problema! 😊 Pode escrever a pergunta novamente, com o termo ou município que você quis dizer?");
+   const positive=/^(sim|isso|isso mesmo|exatamente|correto|correta|sim por favor|sim e isso|pode ser)$/.test(q);
+   const idx=/^[1-5]$/.test(q)?Number(q)-1:pending.choices.findIndex(c=>norm(c.label)===q);
+   if(pending.choices.length===1&&positive)return clarifyOrAnswer(pending.choices[0].corrected,pending.depth+1);
+   if(idx>=0&&idx<pending.choices.length)return clarifyOrAnswer(pending.choices[idx].corrected,pending.depth+1);
+   if(positive)return {...result("Qual das opções você quis dizer? Escolha uma delas ou escreva novamente a pergunta."),choices:[...pending.choices.map((c,i)=>[c.label,String(i+1)]),["Nenhuma","Nenhuma"]],reopen:pending};
+   // A new question cancels the old clarification; do not reuse its context.
+  }
+  return clarifyOrAnswer(raw);
+ }
+ function send(text){const raw=String(text).trim().slice(0,300);if(!raw)return;for(const b of log.querySelectorAll(".assistant-choices button"))b.disabled=true;message("user",raw);input.value="";let out;try{out=resolveInput(raw);if(out.reopen)pendingClarification=out.reopen;}catch(e){pendingClarification=null;out=unknown();}message("bot",out.message,out.links,out.choices);}
  launch.addEventListener("click",()=>setOpen(true));$("assistant-close").addEventListener("click",()=>setOpen(false));$("assistant-reset").addEventListener("click",()=>{reset();input.focus();});$("assistant-contact").addEventListener("click",()=>setOpen(false,false));$("assistant-form").addEventListener("submit",e=>{e.preventDefault();send(input.value);});for(const b of panel.querySelectorAll("[data-assistant-prompt]"))b.addEventListener("click",()=>send(b.dataset.assistantPrompt));panel.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();e.stopPropagation();setOpen(false);}});reset();
 }
 function show(){renderMunicipalLinks();const a=Number(first.value),b=Number(last.value),invalidPeriod=Boolean(first.value&&last.value&&a>b),code=city.value,valid=catalog.has(code)&&selectedPeriod();const periodError=$("period-error");if(periodError){periodError.hidden=!invalidPeriod;for(const field of [first,last]){field.setAttribute("aria-invalid",String(invalidPeriod));if(invalidPeriod)field.setAttribute("aria-describedby","period-error");else field.removeAttribute("aria-describedby");}$("consulta-status").hidden=invalidPeriod;}const pr=isPR();if($("state-results")){$("municipal-results").hidden=pr;$("state-results").hidden=!pr;$("municipal-search-field").hidden=pr;$("municipal-city-field").hidden=pr;$("territory-fields").classList.toggle("state-mode",pr);}
