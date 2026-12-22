@@ -80,6 +80,14 @@ try:
         assert page.locator(".brand-map").evaluate("(img) => img.complete && img.naturalWidth > 0"), "Silhueta do Paraná indisponível"
         expect(page.locator(".brand")).to_have_attribute("href", "#inicio")
         expect(page.locator(".brand-wordmark")).to_contain_text("IVEEM")
+        expect(page.locator('#main-nav a[href="#contato"]')).to_have_count(1)
+        expect(page.locator('#contato a[href="mailto:iveem.lucasluft@gmail.com"]')).to_have_count(1)
+        for url in ("https://www.linkedin.com/in/lucasluft01", "https://www.instagram.com/lucas.luft_/"):
+            link = page.locator('#contato a[href="' + url + '"]')
+            expect(link).to_be_visible()
+            expect(link).to_have_attribute("target", "_blank")
+            expect(link).to_have_attribute("rel", "noopener noreferrer")
+
 
         assert page.evaluate("""() => {
             const ids = ['dim-plot', 'annual-table', 'aggregate-plot', 'leitura-municipal', 'temporal-comparison-panel'];
