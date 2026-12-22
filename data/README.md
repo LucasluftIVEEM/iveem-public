@@ -44,3 +44,6 @@ Publicação de resultados analíticos agregados autorizada pelo autor em 22/12/
 
 ## Limitações abertas
 Autenticação integral histórica de Comex/VAF/BCB; conciliação de cinco rejeições FINBRA, 52 confrontos A03, A06 e demais diferenças de perímetro; identificação completa de todos os 88 ajustes fiscais; direitos específicos dos relatórios VAF; teste de divulgação de pequenas células; validação prospectiva e externa. Sem nova evidência, não substituir dados nem eliminar alertas. Resultados retrospectivos não estabelecem causalidade ou previsão de crises.
+
+## Exportações e QA da interface
+O portal gera CSV completo ou da seleção municipal, com separador ponto e vírgula, vírgula decimal, nome e código do município, ano, cinco escores, sinalizadores e versão. Campos vazios são ausências. A tabela de contribuição aritmética mostra escore × 0,25 somente quando o índice completo existe. As comparações temporais não alteram o painel nem recalculam parâmetros. Veja [registro de QA de 22/12/2026](../qa/2026-12-22.json). Foram executadas verificações em DOM simulado, não uma certificação do navegador ou domínio.
