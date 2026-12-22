@@ -72,6 +72,9 @@ try:
         expect(page.locator("#selection-alert")).to_be_hidden()
         expect(page.locator("#result-map .map-shape")).to_have_count(399, timeout=30000)
         expect(page.locator('#main-nav a[href="#publicacoes"]')).to_have_count(0)
+        expect(page.locator('#main-nav a[href="#resultados"]')).to_have_count(0)
+        expect(page.locator('#inicio a.button[href="#resultados"]')).to_be_visible()
+        expect(page.locator("#resultados")).to_have_count(1)
         expect(page.locator("#publicacoes")).to_have_count(0)
         expect(page.locator(".brand-map")).to_be_visible()
         assert page.locator(".brand-map").evaluate("(img) => img.complete && img.naturalWidth > 0"), "Silhueta do Paraná indisponível"
