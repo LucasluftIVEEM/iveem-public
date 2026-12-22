@@ -310,12 +310,12 @@ function initAssistant(){
  const norm=v=>String(v).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
  const names=[...catalog].map(([code,name])=>({code,name,n:norm(name)})).sort((a,b)=>b.n.length-a.n.length);
  const faq=[...document.querySelectorAll(".faq-item")].map(el=>({question:el.querySelector("summary")?.textContent||"",answer:[...el.querySelectorAll("p")].map(p=>p.textContent).join("\n"),id:el.dataset.faqId})).filter(r=>r.question&&r.answer);
- const fallback="Não consegui identificar uma resposta segura nas informações públicas do IVEEM. Reformule a pergunta ou converse diretamente com Lucas Luft pelos contatos do projeto.";
+ const fallback="Desculpe, não consegui identificar uma resposta segura nas informações públicas do IVEEM. Você pode tentar perguntar de outra forma. Se preferir, será um prazer encaminhar você aos contatos de Lucas Luft, autor da pesquisa, para esclarecer sua dúvida.";
  const contacts=[["Contatos do autor","#contato"],["E-mail do IVEEM","mailto:iveem.lucasluft@gmail.com"]];
  const result=(message,links=[])=>({message,links});
  const unknown=()=>result(fallback,contacts);
  function message(role,content,links=[]){const item=document.createElement("div");item.className="assistant-message "+role;const p=document.createElement("p");p.textContent=content;item.append(p);for(const [label,href] of links){const link=document.createElement("a");link.href=href;link.textContent=label;if(href.startsWith("#"))link.addEventListener("click",()=>setOpen(false,false));item.append(link);}log.append(item);while(log.children.length>40)log.firstElementChild.remove();log.scrollTop=log.scrollHeight;}
- function reset(){log.replaceChildren();message("bot","Olá! Sou Marie, a assistente virtual do IVEEM. Posso explicar o índice, consultar os resultados publicados de um município ou do Paraná e mostrar possibilidades de melhoria. Se não souber responder, encaminho você aos contatos do autor.");}
+ function reset(){log.replaceChildren();message("bot","Olá! Seja bem-vindo ao IVEEM! 🦉 Sou Marie, sua assistente virtual. Estou aqui para ajudar você a entender os indicadores, conhecer a economia dos municípios paranaenses e explorar possibilidades de melhoria. Fique à vontade para perguntar! Qual é a sua dúvida?");}
  function setOpen(open,focus=true){panel.hidden=!open;launch.hidden=open;launch.setAttribute("aria-expanded",String(open));if(focus)(open?input:launch).focus();}
  function findFAQ(q){
   const exact=faq.find(r=>norm(r.question)===q);if(exact)return exact;
@@ -326,14 +326,29 @@ function initAssistant(){
   return scored[0]?.n>=2&&scored[0].score>=.8&&(!scored[1]||scored[0].score-scored[1].score>=.12)?scored[0].r:null;
  }
  function answer(raw){
-  const q=norm(raw),padded=" "+q+" ";if(!q)return unknown();
-  if(/^(oi|ola|bom dia|boa tarde|boa noite|obrigado|obrigada)$/.test(q))return result("Olá! Pergunte sobre o IVEEM, seus indicadores ou os resultados de um município. Posso consultar dados de 2006 a 2023.");
-  if(/\b(contato|contatos|email|instagram|linkedin|lattes|falar com|autor da pesquisa)\b/.test(q))return result("O e-mail do projeto é iveem.lucasluft@gmail.com. Na seção Contato você encontra também o Lattes, LinkedIn e Instagram de Lucas Luft.",contacts);
+  let q=norm(raw);if(!q)return unknown();
+  // Conversational courtesy is separate from scientific intent recognition.
+  const greetings={"bom dia":"Bom dia!","boa tarde":"Boa tarde!","boa noite":"Boa noite!","oi":"Oi!","ola":"Olá!","opa":"Olá!","e ai":"Olá!"};
+  let greeting="";
+  const opening=q.match(/^(?:(?:oi|ola|opa|e ai)(?: marie)? )?(bom dia|boa tarde|boa noite)(?= |$)|^(oi|ola|opa|e ai)(?= |$)/);
+  if(opening){greeting=greetings[opening[1]||opening[2]];q=q.slice(opening[0].length).trim().replace(/^marie(?= |$)/,"").trim();}
+  const social=/^(?:(?:tudo bem|tudo bom|como vai|como voce esta|como esta|como voce vai|tudo certo|tudo tranquilo)(?: e (?:voce|vc))?)$/;
+  const welcome="Que bom ter você por aqui! 😊 Qual é a sua dúvida? Estou à disposição para ajudar.";
+  if(greeting&&!q)return result(greeting+" "+welcome);
+  if(social.test(q))return result((greeting?greeting+" ":"")+"Estou aqui e pronta para ajudar! 😊 E você, tudo bem? Qual é a sua dúvida?");
+  if(/^(?:(?:muito |muitissimo )?(?:obrigado|obrigada)|valeu|agradeco|muito grato|muito grata|obg|obrigad[ao] pela ajuda|obrigad[ao] marie|obrigad[ao] pela resposta|valeu marie)(?: mesmo)?$/.test(q))return result((greeting?greeting+" ":"")+"Por nada! 😊 Fico feliz em ajudar. Se surgir outra dúvida, pode contar comigo!");
+  if(/^(?:tchau|ate logo|ate mais|ate breve|ate amanha|boa noite e ate mais|falou|nos vemos)(?: marie)?$/.test(q))return result("Até mais! Foi um prazer conversar com você. Volte sempre ao IVEEM! 🦉");
+  if(/^(?:quem e voce|qual (?:e )?seu nome|como voce se chama|voce e uma ia|voce e inteligencia artificial|voce e um robo|quem e (?:a )?marie|voce pode me ajudar|pode me ajudar|preciso de ajuda|quero ajuda)$/.test(q))return result((greeting?greeting+" ":"")+"Sou Marie, a assistente virtual gratuita do IVEEM! 🦉 Posso ajudar com dados, conceitos econômicos e a metodologia da pesquisa. Funcionamento por regras, sem IA generativa. Qual é a sua dúvida?");
+  // Retain scientific questions that follow a greeting, without greeting tokens.
+  q=q.replace(/^(?:tudo bem|tudo bom|como vai|tudo certo)(?: e (?:voce|vc))?(?= |$)/,"").trim().replace(/^(?:marie|por favor)(?= |$)/,"").trim().replace(/(?: por favor| obrigado| obrigada)$/,"").trim();
+  if(!q)return result((greeting?greeting+" ":"Olá! ")+welcome);
+  const padded=" "+q+" ";
+  if(/\b(contato|contatos|email|instagram|linkedin|lattes|falar com|autor da pesquisa)\b/.test(q))return result("Claro! Você pode conversar com Lucas Luft pelo e-mail do projeto: iveem.lucasluft@gmail.com. Na seção Contato, também encontrará o Lattes, o LinkedIn e o Instagram dele. Espero que consiga esclarecer sua dúvida!",contacts);
   const mentioned=[];let remaining=padded;
   for(const n of names){if(remaining.includes(" "+n.n+" ")||remaining.includes(" "+n.code+" ")){mentioned.push(n);remaining=remaining.replace(" "+n.n+" "," ").replace(" "+n.code+" "," ");}}
   const pr=/\b(parana inteiro|todo o parana|estado do parana|media do parana|parana como um todo|panorama estadual|parana)\b/.test(remaining)&&!mentioned.length;
   const explicitYears=[...new Set((raw.match(/\b(?:19|20)\d{2}\b/g)||[]).map(Number))];
-  if(explicitYears.some(y=>y<2006||y>2023))return result("A versão pública possui escores de 2006 a 2023. Não tenho resultados para os anos fora desse intervalo.",[["Dados e limitações","#dados"],...contacts]);
+  if(explicitYears.some(y=>y<2006||y>2023))return result("Gostaria de poder ajudar com esse período, mas a versão pública possui escores de 2006 a 2023. Não tenho resultados para os anos fora desse intervalo. Que tal consultar um ano disponível?",[["Dados e limitações","#dados"],...contacts]);
   if(explicitYears.length>2)return result("Informe um ano ou dois anos que delimitem o período. Para outras comparações, consulte o portal.",[["Explorar o IVEEM","#resultados"]]);
   const aliases={cp:/\b(cp|concentracao produtiva|hhi)\b/,ff:/\b(ff|fragilidade fiscal|autonomia tributaria)\b/,bsof:/\b(bsof|baixa sofisticacao setorial|sofisticacao setorial)\b/,dext:/\b(dext|exposicao externa)\b/,iveem:/\b(iveem|vulnerabilidade)\b/};
   const asked=Object.keys(aliases).filter(k=>aliases[k].test(q));
@@ -347,13 +362,13 @@ function initAssistant(){
   const hasTerritory=mentioned.length||pr||context;
   if(!hasTerritory)return found?result(found.answer,[["Perguntas e respostas","#perguntas"]]):unknown();
   if(!mentioned.length&&!pr&&!context)return unknown();
-  if(!mentioned.length&&!pr&&context&&!isPR()&&!catalog.has(city.value))return result("Escolha um município nos filtros ou informe seu nome na pergunta.",[["Escolher município","#resultados"],...contacts]);
+  if(!mentioned.length&&!pr&&context&&!isPR()&&!catalog.has(city.value))return result("Com prazer! Para eu consultar os dados corretos, você pode me informar o nome do município ou selecioná-lo nos filtros?",[["Escolher município","#resultados"],...contacts]);
   if(/\b(por que|causa|causou|culpa|previsao|prever|prefeito|partido|populacao|pib|salario|desemprego|ranking|melhor cidade|pior cidade|maior municipio|menor municipio|quantos empregos|quantos habitantes)\b/.test(q)&&!policy)return unknown();
   if(!state.released||state.mode!=="public")return result("Os dados públicos verificados ainda não estão disponíveis nesta sessão. Não posso informar escores sem verificá-los.",[["Dados publicados","#dados"],...contacts]);
   const usePR=pr||(!mentioned.length&&isPR()),targets=mentioned.length?mentioned:usePR?[{code:null,name:"Paraná (média municipal)"}]:[{code:city.value,name:catalog.get(city.value)}];
   if(targets.length>2)return result("Posso comparar até dois municípios por vez.",[["Comparador","#comparador"]]);
-  let a,b;if(explicitYears.length){a=explicitYears[0];b=explicitYears.at(-1);}else if(/\b(todo o periodo|periodo inteiro|serie completa)\b/.test(q)){a=2006;b=2023;}else if(selectedPeriod()){a=Number(first.value);b=Number(last.value);}else return result("Informe o ano ou intervalo desejado, por exemplo 2023 ou 2006 a 2023.",[["Escolher período","#resultados"]]);
-  if(a>b)return result("O ano inicial não pode ser maior que o ano final.");
+  let a,b;if(explicitYears.length){a=explicitYears[0];b=explicitYears.at(-1);}else if(/\b(todo o periodo|periodo inteiro|serie completa)\b/.test(q)){a=2006;b=2023;}else if(selectedPeriod()){a=Number(first.value);b=Number(last.value);}else return result("Claro! Qual ano ou período você gostaria de analisar? Pode ser um único ano, como 2023, ou um intervalo, como 2006 a 2023.",[["Escolher período","#resultados"]]);
+  if(a>b)return result("Parece que os anos ficaram invertidos. O ano inicial não pode ser maior que o ano final. Pode me informar o período novamente?");
   if(targets.length===2&&a!==b)return result("Para comparar dois municípios, informe um único ano de referência.",[["Comparador","#comparador"]]);
   const residue=remaining.replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(parana|estado|inteiro|todo|periodo|serie|completa|como|esta|qual|quais|sao|foi|os|as|o|a|de|da|do|em|entre|e|ate|no|na|municipio|cidade|consulta|selecionada|selecionado|minha|dados|resultados|escores|indicadores|indices|indice|valor|valores|economicos|economica|economico|mostre|ver|consultar|quero|saber)\b/g," ").trim();if(!asked.length&&!policy&&!trend&&residue)return unknown();
   const keys=asked.length?asked:["iveem","cp","ff","bsof","dext"];
