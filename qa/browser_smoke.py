@@ -55,6 +55,23 @@ try:
         page.on("pageerror", lambda error: errors.append(str(error)))
         response = page.goto(base, wait_until="domcontentloaded")
         assert response and response.ok
+        # SEO metadata must accurately describe the public release.
+        expect(page).to_have_title("IVEEM Paraná | Vulnerabilidade Econômica Estrutural Municipal")
+        expect(page.locator('head link[rel="canonical"]')).to_have_attribute("href", "https://iveem.com.br/")
+        expect(page.locator('head meta[name="robots"]')).to_have_attribute("content", "index,follow")
+        expect(page.locator('head meta[name="description"]')).to_have_attribute("content", re.compile("399 municípios do Paraná"))
+        graph = json.loads(page.locator('head script[type="application/ld+json"]').text_content())["@graph"]
+        entities = {node["@type"]: node for node in graph}
+        assert set(entities) == {"WebSite", "WebPage", "Person", "Dataset"}
+        assert entities["WebSite"]["name"] == "IVEEM Paraná"
+        assert entities["Person"]["name"] == "Lucas Luft"
+        dataset = entities["Dataset"]
+        assert dataset["version"] == manifest["version"]
+        assert dataset["temporalCoverage"] == "2006/2023"
+        assert dataset["distribution"][0]["contentUrl"] == "https://iveem.com.br/" + manifest["file"]
+        assert "license" not in dataset, "Não declarar licença geral sem confirmação dos direitos"
+        expect(page.locator('#sobre a[href="https://orcid.org/0009-0008-7414-8733"]')).to_be_visible()
+        expect(page.locator('#dados a[href="https://github.com/LucasluftIVEEM/iveem-public"]')).to_be_visible()
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#release-status")).to_contain_text(manifest["version"])
         expect(page.locator("#municipio")).to_have_value("")
