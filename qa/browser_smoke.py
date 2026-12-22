@@ -95,7 +95,7 @@ try:
             b = lookup[("4106902", 2023)][i]
             cell = page.locator("#compare-reading [data-dimension=" + key + "] .comparison-contribution").inner_text()
             import math
-            value = float(re.search(r"(-?\\d+,\\d{4}) ponto", cell).group(1).replace(",", "."))
+            value = float(re.search(r"(-?\d+,\d{4}) ponto", cell).group(1).replace(",", "."))
             assert abs(value - math.trunc((b-a)/4*10000)/10000) < 1e-12
         page.locator("#compare-a").select_option("4107553")
         page.locator("#compare-year").select_option("2008")
