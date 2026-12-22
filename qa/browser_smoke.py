@@ -35,6 +35,7 @@ for code, year, cp, ff, bsof, dext, iveem, flags in rows:
         assert cp is bsof is dext is None and ff is not None
 lookup = {(r[0], r[1]): r for r in rows}
 base = os.environ.get("BASE_URL", "").strip()
+label = "production" if base else "local"
 server = None
 if not base:
     server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
@@ -109,9 +110,14 @@ try:
         page.keyboard.press("Escape")
         expect(page.locator("#nav-toggle")).to_have_attribute("aria-expanded", "false")
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"), "Overflow horizontal da página"
-        page.screenshot(path=str(ROOT / "qa" / "mobile.png"), full_page=False)
+        page.screenshot(path=str(ROOT / "qa" / f"{label}-mobile.png"), full_page=False)
+        page.locator("#dim-plot").scroll_into_view_if_needed()
+        page.screenshot(path=str(ROOT / "qa" / f"{label}-mobile-chart.png"), full_page=False)
         page.set_viewport_size({"width": 1440, "height": 900})
-        page.screenshot(path=str(ROOT / "qa" / "desktop.png"), full_page=False)
+        page.evaluate("window.scrollTo(0, 0)")
+        page.screenshot(path=str(ROOT / "qa" / f"{label}-desktop.png"), full_page=False)
+        page.locator("#dim-plot").scroll_into_view_if_needed()
+        page.screenshot(path=str(ROOT / "qa" / f"{label}-desktop-chart.png"), full_page=False)
         assert not errors, errors
         browser.close()
     print("QA de navegador aprovado:", base, manifest["version"])
