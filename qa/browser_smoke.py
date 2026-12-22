@@ -517,6 +517,18 @@ try:
         expect(ask("Quem é você?")).to_contain_text("sem IA generativa")
         expect(ask("Boa tarde, Pato Bragado em 2023, por favor")).to_contain_text("0,4997")
         expect(ask("O que é o IVEEM?")).to_contain_text("IVEEM")
+        # The defense knowledge is bundled locally before the assistant starts.
+        assert page.evaluate("window.IVEEM_DEFENSE_FAQ.length") == 94
+        comparison = ask("oque esse indice tem de diferente para os outros indices compostos tipo o firjam?")
+        expect(comparison).to_contain_text("Os índices são complementares")
+        expect(comparison).to_contain_text("IFDM")
+        expect(comparison).to_contain_text("IDHM")
+        expect(comparison.locator('a[href="https://www.firjan.com.br/ifdm/consulta-ao-indice/"]')).to_be_visible()
+        expect(ask("Por que não usar ECI?")).to_contain_text("ECI")
+        expect(ask("p-hacking")).to_contain_text("complementares")
+        expect(ask("Guaratuba 2023 sem IVEEM")).to_contain_text("0,4246")
+        expect(ask("Qual a diferença entre vulnerabilidade e resiliência?")).to_contain_text("recuperar")
+
         expect(ask("Pato Bragado em 2023")).to_contain_text("0,4997")
         expect(ask("Pato Bragado em 2023")).to_contain_text("0,0786")
         expect(ask("Pato Bragado melhorou entre 2006 e 2023?")).to_contain_text("0,5491 → 0,4997")
