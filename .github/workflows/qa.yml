@@ -24,16 +24,25 @@ jobs:
       - run: python -m pip install playwright==1.57.0
       - run: python -m playwright install --with-deps chromium
       - run: python qa/browser_smoke.py
+      - run: npm install --prefix /tmp/iveem-axe --no-save --ignore-scripts axe-core@4.10.3
+      - run: python qa/accessibility.py
       - name: Teste de produção em Chromium
         if: ${{ github.event_name == 'push' || inputs.production }}
         env:
           BASE_URL: https://iveem.com.br/
         run: python qa/browser_smoke.py
+      - name: Auditoria de acessibilidade em produção
+        if: ${{ github.event_name == 'push' || inputs.production }}
+        env:
+          BASE_URL: https://iveem.com.br/
+        run: python qa/accessibility.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: screenshots-qa
-          path: qa/*.png
+          path: |
+            qa/*.png
+            qa/*-axe.json
           if-no-files-found: ignore
 
   production_http:
