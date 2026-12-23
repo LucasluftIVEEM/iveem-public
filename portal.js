@@ -627,6 +627,11 @@ function initAssistant(){
   if(creatorQuestion||/^(?:(?:quem (?:e|foi)|me conte sobre|fale (?:um pouco )?sobre|conte sobre|conhece|o que voce sabe sobre|o que sabe sobre|me fale sobre) (?:o )?)?(?:lucas(?: luft)?|luft|o autor|autor do iveem|autor da pesquisa|criador do iveem)$/.test(q)||/\b(?:profissao|o que faz|trabalha com|economista|bacharel)\b/.test(q))return result(authorProfile.introduction,authorLinks);
   return null;
  }
+ function capabilitiesQuestion(q){
+  q=q.replace(/^(?:oi|ola|opa|bom dia|boa tarde|boa noite|boa madrugada)(?: marie)? /,"").replace(/^(?:marie|por favor) /,"").replace(/(?: por favor| marie)$/,"").trim();
+  return /^(?:(?:o que|que) (?:voce |tu )?(?:pode|consegue|sabe|faz|costuma) (?:fazer|responder|explicar|me ensinar|me mostrar|me ajudar|consultar|informar)(?: (?:aqui|por mim|para mim|no iveem))?|(?:o que|que) (?:voce |tu )?faz(?: aqui)?|(?:como|de que forma|em que|com o que|no que) (?:voce )?(?:pode |consegue )?(?:me ajudar|ajudar|ser util)|(?:quais|qual) (?:sao |e )?(?:as |a |os |o )?(?:suas? |seus? )?(?:funcoes|funcao|capacidades|capacidade|habilidades|recursos|utilidade|perguntas que (?:voce )?(?:responde|pode responder))|(?:o que|que) (?:eu )?posso (?:te |lhe )?(?:perguntar|consultar)(?: (?:a voce|para voce|aqui))?|(?:sobre o que|sobre quais assuntos) (?:voce )?(?:fala|responde|pode falar|pode responder)|(?:para que|pra que) (?:voce )?serve|como (?:usar|utilizar) (?:a assistente|marie|voce))$/.test(q);
+ }
+ function capabilitiesAnswer(){return result("Posso ajudar você a explorar o IVEEM de maneira simples e gratuita! 🦉\n\n• Consultar os resultados dos 399 municípios paranaenses, de 2006 a 2023.\n• Comparar municípios, anos e dimensões da vulnerabilidade econômica.\n• Explicar indicadores, conceitos econômicos, fórmulas e a metodologia do índice.\n• Discutir limitações, testes de robustez e perguntas sobre a pesquisa.\n• Apresentar possíveis caminhos para políticas públicas, sem confundir associação com causalidade.\n• Explicar a trajetória acadêmica do autor e indicar os recursos e contatos oficiais do projeto.\n\nFunciono localmente por regras e uma base de conhecimento, sem IA generativa. Não faço buscas livres na internet nem garanto respostas para todos os assuntos. Quando não consigo responder com segurança, procuro esclarecer a dúvida ou indicar uma fonte pertinente. 😊\n\nQue tal começarmos? Você pode perguntar, por exemplo: “O que é o IVEEM?”, “Qual é o IVEEM de Curitiba em 2023?” ou “Como funciona a concentração produtiva?”",[["Explorar resultados","#resultados"],["Conhecer a metodologia","#metodologia"],["Perguntas frequentes","#perguntas"]]);}
  function answer(raw){
   let q=knowledgeNorm(raw);if(!q)return unknown();
   // Conversational courtesy is separate from scientific intent recognition.
@@ -652,6 +657,7 @@ function initAssistant(){
   // Retain scientific questions that follow a greeting, without greeting tokens.
   q=q.replace(/^(?:tudo bem|tudo bom|como vai|tudo certo)(?: e (?:voce|vc))?(?= |$)/,"").trim().replace(/^(?:marie|por favor)(?= |$)/,"").trim().replace(/(?: por favor| obrigado| obrigada)$/,"").trim();
   if(!q)return result((greeting?greeting+" ":"Olá! ")+welcome);
+  if(capabilitiesQuestion(q)){const out=capabilitiesAnswer();return greeting?{...out,message:greeting+" "+out.message}:out;}
   const follow=debateAnswer(q);if(follow)return follow;
   debateTopic=null;
   const profile=authorAnswer(q);if(profile)return greeting?{...profile,message:greeting+" "+profile.message}:profile;
@@ -738,7 +744,7 @@ function initAssistant(){
  }
  function clarifyOrAnswer(raw,depth=0){
   // Reconhecer perguntas biográficas antes da correção de nomes de municípios.
-  if(authorAnswer(knowledgeNorm(raw))||findRepertoire(raw)||debateIntent(cleanRepertoireQuery(raw)))return answer(raw);
+  if(capabilitiesQuestion(knowledgeNorm(raw))||authorAnswer(knowledgeNorm(raw))||findRepertoire(raw)||debateIntent(cleanRepertoireQuery(raw)))return answer(raw);
   const suggestion=depth<3?spellingSuggestion(raw):null;
   if(!suggestion)return answer(raw);
   pendingClarification={...suggestion,depth};
