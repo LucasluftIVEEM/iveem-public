@@ -340,7 +340,7 @@ function initAssistant(){
  function spellingSuggestion(raw){
   const tokens=[...raw.matchAll(/[\p{L}\p{N}]+/gu)].map(m=>({n:norm(m[0]),raw:m[0],start:m.index,end:m.index+m[0].length}));
   if(!tokens.length)return null;
-  const whole=tokens.map(t=>t.n).join(" "),territorial=/\b(?:19|20)\d{2}\b|\b(municipio|cidade|municipal|compare|comparar|melhorou|piorou|iveem|cp|ff|bsof|dext)\b/.test(whole);
+  const whole=tokens.map(t=>t.n).join(" "),territorial=/\b(?:19|20)\d{2}\b|\b(municipio|cidade|compare|comparar|melhorou|piorou)\b/.test(whole);
   const protectedPositions=new Set();
   for(const n of names){const words=n.n.split(" ");for(let i=0;i<=tokens.length-words.length;i++)if(words.every((w,j)=>tokens[i+j].n===w))for(let j=0;j<words.length;j++)protectedPositions.add(i+j);}
   const proposals=[];
@@ -393,7 +393,7 @@ function initAssistant(){
   return scored[0]?.n>=2&&scored[0].score>=.8&&(!scored[1]||scored[0].score-scored[1].score>=.12)?scored[0].r:null;
  }
  function answer(raw){
-  let q=norm(raw);if(!q)return unknown();
+  let q=knowledgeNorm(raw);if(!q)return unknown();
   // Conversational courtesy is separate from scientific intent recognition.
   const greetings={"bom dia":"Bom dia!","boa tarde":"Boa tarde!","boa noite":"Boa noite!","oi":"Oi!","ola":"Olá!","opa":"Olá!","e ai":"Olá!"};
   let greeting="";
@@ -410,6 +410,16 @@ function initAssistant(){
   q=q.replace(/^(?:tudo bem|tudo bom|como vai|tudo certo)(?: e (?:voce|vc))?(?= |$)/,"").trim().replace(/^(?:marie|por favor)(?= |$)/,"").trim().replace(/(?: por favor| obrigado| obrigada)$/,"").trim();
   if(!q)return result((greeting?greeting+" ":"Olá! ")+welcome);
   const padded=" "+q+" ";
+  // General scientific questions must not fall through to a municipal score query.
+  const generalComparison=/\b(?:iveem|esse indice|este indice|o indice)\b/.test(q)&&/\b(?:difer\w*|distingu\w*|compar\w*|versus|vs)\b/.test(q)&&/\b(?:outros? indices|outr[oa]s? indicadore?s?|outro indice|indices compostos|ifdm|firjan|idhm|indices de desenvolvimento)\b/.test(q)&&!/\b(?:19|20)\d{2}\b|\b(?:ranking|escore|escores|valor numerico|calcule|calcular|consulta selecionada)\b/.test(q)&&!names.some(n=>padded.includes(" "+n.n+" ")||padded.includes(" "+n.code+" "));
+  const shortAnswer=/\b(?:em poucas palavras|resumidamente|em resumo|brevemente|resuma|resumir|resposta curta|de forma simples)\b/.test(q);
+  if(generalComparison&&!/\bifgf\b/.test(q)){
+   const entry=defense.find(r=>r.id==="B19");
+   if(shortAnswer)return result("O IVEEM é um índice composto que mede vulnerabilidades estruturais da economia municipal em quatro dimensões: concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. Diferentemente de índices como o IDHM e o IFDM, que acompanham aspectos do desenvolvimento humano e socioeconômico, o IVEEM diagnostica fragilidades da estrutura econômica. Os índices são complementares; o IVEEM não prevê crises.",[...(entry?.links||[]),["Metodologia","#metodologia"]]);
+   if(entry)return defenseAnswer(entry);
+  }
+  const definition=/\b(?:o que (?:e|significa)(?: o)? iveem|qual (?:e )?(?:o )?significado (?:do|de) iveem|definicao (?:do|de) iveem|explique (?:o )?iveem|me explique (?:o )?iveem|o que (?:o )?iveem mede|para que serve (?:o )?iveem|como funciona (?:o )?iveem)\b/.test(q);
+  if(shortAnswer&&definition&&!/\b(?:19|20)\d{2}\b/.test(q)&&!names.some(n=>padded.includes(" "+n.n+" ")||padded.includes(" "+n.code+" ")))return result("O IVEEM (Índice de Vulnerabilidade Econômica Estrutural Municipal) mede características que podem tornar uma economia municipal mais vulnerável: concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. Vai de 0 a 1; escores maiores indicam maior vulnerabilidade medida, não probabilidade de crise.",[["Metodologia","#metodologia"]]);
   const directDefense=findDefense(q);if(directDefense)return defenseAnswer(directDefense);
   if(/\b(?:firjan|ifdm)\b/.test(q)&&! /\bifgf\b/.test(q)&&/^(?:(?:o que e|o que significa|qual e|explique|indice|o indice|me fale sobre|fale sobre) )?(?:(?:o )?indice )?(?:firjan|ifdm)(?: de desenvolvimento municipal)?$/.test(q)){const entry=defense.find(r=>r.id==="B19");if(entry)return result("O IFDM é o Índice FIRJAN de Desenvolvimento Municipal. Ele acompanha emprego e renda, educação e saúde. É diferente do IVEEM, que diagnostica fragilidades da estrutura econômica. Os dois índices são complementares. 😊",entry.links||[]);}
   if(/\b(contato|contatos|email|instagram|linkedin|lattes|falar com|autor da pesquisa)\b/.test(q))return result("Claro! Você pode conversar com Lucas Luft pelo e-mail do projeto: iveem.lucasluft@gmail.com. Na seção Contato, também encontrará o Lattes, o LinkedIn e o Instagram dele. Espero que consiga esclarecer sua dúvida!",contacts);
@@ -423,13 +433,15 @@ function initAssistant(){
   const asked=Object.keys(aliases).filter(k=>aliases[k].test(q));
   const policy=/\b(o que pode melhorar|como melhorar|sugestoes|politicas publicas|possiveis melhorias)\b/.test(q);
   const trend=/\b(melhorou|piorou|evolucao|variacao|mudou|comparar|compare|comparacao)\b/.test(q);
-  const conceptual=/^(o que (e|sao)|qual (e a )?definicao|como (se )?calcula|o que significa|explique|qual o significado)\b/.test(q)&&!explicitYears.length&&!mentioned.length&&!pr&&!q.includes("consulta selecionada");
+  const conceptual=(definition||/\b(?:o que (?:e|sao|significa)|qual (?:e a )?definicao|como (?:se )?calcula|explique|qual o significado)\b/.test(q))&&!explicitYears.length&&!mentioned.length&&!pr&&!q.includes("consulta selecionada");
+  if(definition&&conceptual&&!/\b(?:difer\w*|compar\w*|versus|vs|pobreza|qualidade de vida|preve|previsao|calcula\w*)\b/.test(q)&&asked.length===1&&asked[0]==="iveem")return result("O IVEEM (Índice de Vulnerabilidade Econômica Estrutural Municipal) mede quatro características da economia municipal: concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. Os quatro escores de 0 a 1 recebem peso igual de 25%. Quanto maior o resultado, maior a vulnerabilidade estrutural medida. Não é uma previsão de crise.",[["Metodologia","#metodologia"]]);
   const found=findFAQ(q);
   if(!explicitYears.length&&!mentioned.length&&!pr&&!q.includes("consulta selecionada")){const advanced=findDefense(q,true);if(advanced)return defenseAnswer(advanced);}
 
   if(conceptual&&found)return result(found.answer,[["Perguntas e respostas","#perguntas"]]);
   if(conceptual&&asked.length===1){const k=asked[0],d=focusDescriptions[k];return result(d.title+". "+d.direction+" "+d.limit+(k==="iveem"?" IVEEM = (CP + FF + BSOF + DEXT) / 4.":""),[["Metodologia","#metodologia-"+(k==="iveem"?"agregacao":k)]]);}
-  const context=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado)\b/.test(q)||((trend||policy||asked.length>0||explicitYears.length>0)&&!conceptual);
+  const context=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado|meu municipio|minha cidade)\b/.test(q)||(!conceptual&&(explicitYears.length>0||/\b(?:escores?|valor(?:es)?|qual (?:e )?o iveem|quanto (?:e|foi)|consulte|consultar|mostre|resultados|melhorou|piorou|evolucao)\b/.test(q)));
+  if(!mentioned.length&&!pr&&!context&&asked.length>0&&!conceptual&&!found)return result("Posso ajudar com a metodologia ou com os escores de um município. 😊 Você quer entender um conceito do IVEEM ou consultar resultados de uma cidade? Se for uma dúvida conceitual, pode reformulá-la sem indicar município.",[["Metodologia","#metodologia"],["Perguntas e respostas","#perguntas"]]);
   // Never substitute the currently selected municipality for an unidentified place.
   const explicitContext=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado|meu municipio|minha cidade)\b/.test(q);
   if(!pr&&!explicitContext&&explicitYears.length&&mentioned.length<2){
@@ -439,7 +451,7 @@ function initAssistant(){
   const hasTerritory=mentioned.length||pr||context;
   if(!hasTerritory)return found?result(found.answer,[["Perguntas e respostas","#perguntas"]]):unknown();
   if(!mentioned.length&&!pr&&!context)return unknown();
-  if(!mentioned.length&&!pr&&context&&!isPR()&&!catalog.has(city.value))return result("Com prazer! Para eu consultar os dados corretos, você pode me informar o nome do município ou selecioná-lo nos filtros?",[["Escolher município","#resultados"]]);
+  if(!mentioned.length&&!pr&&context&&(!explicitContext||(!isPR()&&!catalog.has(city.value))))return result("Com prazer! Para eu consultar os dados corretos, você pode me informar o nome do município ou selecioná-lo nos filtros?",[["Escolher município","#resultados"]]);
   if(/\b(por que|causa|causou|culpa|previsao|prever|prefeito|partido|populacao|pib|salario|desemprego|ranking|melhor cidade|pior cidade|maior municipio|menor municipio|quantos empregos|quantos habitantes)\b/.test(q)&&!policy)return unknown();
   if(!state.released||state.mode!=="public")return result("Os dados públicos verificados ainda não estão disponíveis nesta sessão. Não posso informar escores sem verificá-los.",[["Dados publicados","#dados"]]);
   const usePR=pr||(!mentioned.length&&isPR()),targets=mentioned.length?mentioned:usePR?[{code:null,name:"Paraná (média municipal)"}]:[{code:city.value,name:catalog.get(city.value)}];

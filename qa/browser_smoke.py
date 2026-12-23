@@ -556,6 +556,19 @@ try:
         expect(ask("Quem é você?")).to_contain_text("sem IA generativa")
         expect(ask("Boa tarde, Pato Bragado em 2023, por favor")).to_contain_text("0,4997")
         expect(ask("O que é o IVEEM?")).to_contain_text("IVEEM")
+        # Conceptual queries in natural language must not ask for a municipality,
+        # including the exact question reported by a visitor and a blank filter.
+        for question in (
+            "em poucas palavras oque é o iveem e oque ele difere entre os outros indices compostos?",
+            "Qual o diferencial do IVEEM em relação aos outros índices compostos?",
+            "Em resumo, o que é o IVEEM?",
+            "Marie, pode me explicar o que é o IVEEM?",
+        ):
+            response = ask(question)
+            expect(response).to_contain_text("concentração produtiva")
+            expect(response).not_to_contain_text("Escolher município")
+        expect(ask("em poucas palavras oque é o iveem e oque ele difere entre os outros indices compostos?")).to_contain_text("IDHM")
+        expect(ask("Qual o valor do IVEEM em 2023?")).to_contain_text("município")
         # The defense knowledge is bundled locally before the assistant starts.
         assert page.evaluate("window.IVEEM_DEFENSE_FAQ.length") == 94
         confirmation = ask("oque esse indice tem de diferente para os outros indices compostos tipo o firjam?")
