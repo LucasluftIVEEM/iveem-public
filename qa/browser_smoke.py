@@ -86,6 +86,10 @@ try:
         expect(page.locator("#data-load-status")).not_to_contain_text(manifest["version"])
         expect(page.locator("#privacidade")).to_contain_text("Não solicitamos dados pessoais nem pagamentos")
         expect(page.locator("#privacidade")).to_contain_text("endereços IP")
+        expect(page.locator("#prevencao-golpes")).to_contain_text("Não faça pagamentos em nome do IVEEM")
+        expect(page.locator("#prevencao-golpes")).to_contain_text("Mecanismo Especial de Devolução")
+        expect(page.locator("#prevencao-golpes")).to_contain_text("não é garantida")
+        expect(page.locator('#prevencao-golpes a[href="https://www.instagram.com/lucas.luft_/"]')).to_be_visible()
         expect(page.locator("#citation-text")).to_contain_text("LUFT, Lucas.")
         expect(page.locator("#citation-text")).not_to_contain_text(manifest["version"])
         expect(page.locator("#export-report")).to_be_disabled()
@@ -733,6 +737,10 @@ try:
         expect(ask("Qual o valor do IVEEM em 2023?")).to_contain_text("município")
         # The defense knowledge is bundled locally before the assistant starts.
         assert page.evaluate("window.IVEEM_DEFENSE_FAQ.length") == 94
+        for question in ("O IVEEM tem chave Pix?", "Posso fazer uma doação?", "Recebi um golpe em nome do projeto"):
+            reply = ask(question)
+            expect(reply).to_contain_text("não possui vaquinha")
+            expect(reply.locator('a[href="#prevencao-golpes"]')).to_be_visible()
         page.locator("#assistant-reset").click()
         confirmation = ask("oque esse indice tem de diferente para os outros indices compostos tipo o firjam?")
         # Retain the original message element after the next response is appended.
