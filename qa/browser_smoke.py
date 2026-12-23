@@ -227,6 +227,12 @@ try:
         page.locator("#municipio").select_option("4118451")
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("2006–2023")
         expect(page.locator("#quick-verdict")).to_be_visible()
+        assert page.evaluate("""() => {
+            const verdict = document.getElementById('quick-verdict');
+            const before = id => Boolean(document.getElementById(id).compareDocumentPosition(verdict) & Node.DOCUMENT_POSITION_FOLLOWING);
+            return ['dim-plot','annual-table','aggregate-plot','aggregate-table','pr-plot','pr-table'].every(before)
+                && Boolean(verdict.compareDocumentPosition(document.getElementById('policy-suggestions')) & Node.DOCUMENT_POSITION_FOLLOWING);
+        }"""), "Síntese deve vir depois dos gráficos e tabelas, antes das possibilidades de ação"
         expect(page.locator("#quick-verdict .quick-headline")).to_contain_text("melhora no IVEEM")
         expect(page.locator("#quick-verdict .quick-headline")).to_have_attribute("data-direction", "improved")
         expect(page.locator('#quick-verdict [data-indicator="dext"]')).to_have_attribute("data-direction", "worsened")
