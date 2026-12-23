@@ -26,6 +26,7 @@ assert 'href="/assets/favicon.png"' in html, "Referência ao favicon PNG ausente
 favicon = get("assets/favicon.png")
 assert favicon == (ROOT / "assets" / "favicon.png").read_bytes(), "Favicon publicado difere da versão do repositório"
 assert favicon[:8] == b"\x89PNG\r\n\x1a\n" and int.from_bytes(favicon[16:20], "big") == int.from_bytes(favicon[20:24], "big") == 96
+assert '"license": "https://iveem.com.br/licenca-dados-v1.html"' in html, "Licença dos dados ausente nos metadados públicos"
 assert 'href="/favicon.ico"' in html, "Referência ao favicon alternativo ausente"
 fallback = get("favicon.ico")
 assert fallback == (ROOT / "favicon.ico").read_bytes()
