@@ -227,6 +227,7 @@ try:
         page.locator("#municipio").select_option("4118451")
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("2006–2023")
         expect(page.locator("#quick-verdict")).to_be_visible()
+        expect(page.locator("#dimension-selection-note")).to_be_hidden()
         # As legendas exibem só as siglas; o nome por extenso permanece acessível.
         assert page.locator("#municipal-results .series .series-option").all_text_contents() == ["CP", "FF", "BSOF", "DEXT"]
         assert page.locator("#state-results .series .series-option").all_text_contents() == ["CP", "FF", "BSOF", "DEXT", "IVEEM"]
@@ -368,10 +369,13 @@ try:
 
         page.locator('input[data-dim="cp"]').uncheck()
         page.locator('input[data-dim="dext"]').uncheck()
+        expect(page.locator("#dimension-selection-note")).to_be_visible()
+        expect(page.locator("#dimension-selection-note")).to_contain_text("Nenhum indicador selecionado")
         expect(page.locator("#leitura-municipal")).to_be_hidden()
         expect(page.locator("#temporal-comparison-panel")).to_be_hidden()
         expect(page.locator("#dim-plot svg")).to_have_count(0)
         page.locator('input[data-dim="cp"]').check()
+        expect(page.locator("#dimension-selection-note")).to_be_hidden()
         page.locator('input[data-dim="ff"]').check()
         page.locator('input[data-dim="bsof"]').check()
         page.locator('input[data-dim="dext"]').check()
