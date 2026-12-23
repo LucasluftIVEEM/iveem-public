@@ -227,6 +227,34 @@ try:
         page.locator("#municipio").select_option("4118451")
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("2006–2023")
         expect(page.locator("#quick-verdict")).to_be_visible()
+        # Glossário local: hover, teclado, toque/clique e sem salto de página.
+        expect(page.locator("#glossario-rapido summary")).to_be_visible()
+        page.locator("#glossario-rapido summary").click()
+        expect(page.locator("#glossario-rapido")).to_have_attribute("open", "")
+        expect(page.locator("#glossario-rapido dl")).to_contain_text("Concentração produtiva")
+        page.locator("#glossario-rapido summary").click()
+        term = page.locator('#municipal-results .series .abbr-help[data-term="CP"]')
+        tooltip = page.locator("#abbr-tooltip")
+        term.hover()
+        expect(tooltip).to_be_visible()
+        expect(tooltip).to_contain_text("Concentração produtiva")
+        expect(tooltip).to_contain_text("vínculos formais")
+        term.focus()
+        page.keyboard.press("Escape")
+        expect(tooltip).to_be_hidden()
+        term.press("Enter")
+        expect(tooltip).to_be_visible()
+        current_url = page.url
+        page.keyboard.press("Escape")
+        expect(tooltip).to_be_hidden()
+        assert page.url == current_url
+        expect(page.locator('input[data-dim="cp"]')).to_be_checked()
+        expect(page.locator('#annual-table').locator('xpath=../thead//th').filter(has_text="CP").locator('.abbr-help')).to_have_count(1)
+        term.click()
+        expect(tooltip).to_be_visible()
+        term.click()
+        expect(tooltip).to_be_hidden()
+        expect(page.locator('input[data-dim="cp"]')).to_be_checked()
         assert page.evaluate("""() => {
             const verdict = document.getElementById('quick-verdict');
             const before = id => Boolean(document.getElementById(id).compareDocumentPosition(verdict) & Node.DOCUMENT_POSITION_FOLLOWING);

@@ -39,6 +39,7 @@ function axisBounds(values,full,single){
  return {lo,hi,step};
 }
 const axisText=n=>new Intl.NumberFormat("pt-BR",{maximumFractionDigits:4}).format(n);
+const chartTermNames={"iveem":"Índice de Vulnerabilidade Econômica Estrutural Municipal","cp":"Concentração produtiva","ff":"Fragilidade fiscal","bsof":"Baixa sofisticação setorial","dext":"Exposição externa"};
 function chart(id,rows,series,label,full=true){
  const values=rows.flatMap(r=>series.map(d=>r[d[0]])).filter(Number.isFinite),single=rows.length===1;
  const {lo,hi,step}=axisBounds(values,full,single);
@@ -51,9 +52,9 @@ function chart(id,rows,series,label,full=true){
  const X=y=>left+w*(a===b?.5:(y-a)/(b-a)),Y=v=>top+h*(hi-v)/(hi-lo);
  const ticks=[lo];for(let v=lo+step;v<hi-1e-9&&ticks.length<20;v+=step)ticks.push(v);ticks.push(hi);
  for(const v of ticks)g.append(svg("line",{x1:left,y1:Y(v),x2:left+w,y2:Y(v),class:"gridline"}),svg("text",{x:left-9,y:Y(v)+4,"text-anchor":"end"},axisText(v)));
- if(single){const slot=w/series.length,bar=Math.min(slot*.48,compact?46:85);for(const [i,[key,name,color]] of series.entries()){const x=left+slot*(i+.5),v=rows[0][key];g.append(svg("text",{x,y:compact?260:294,"text-anchor":"middle",class:"chart-bar-name"},name));if(!Number.isFinite(v)){g.append(svg("text",{x,y:Y(lo)-6,"text-anchor":"middle",class:"chart-bar-value"},"—"));continue;}const rect=svg("rect",{x:x-bar/2,y:Y(v),width:bar,height:Math.max(0,Y(lo)-Y(v)),fill:color,"data-series":key,"data-value":v,rx:2});rect.append(svg("title",{},a+" · "+name+": "+fmt(v)));g.append(rect,svg("text",{x,y:Math.max(12,Y(v)-5),"text-anchor":"middle",class:"chart-bar-value"},fmt(v)));}$(id).replaceChildren(g);return;}
+ if(single){const slot=w/series.length,bar=Math.min(slot*.48,compact?46:85);for(const [i,[key,name,color]] of series.entries()){const x=left+slot*(i+.5),v=rows[0][key];g.append(svg("text",{x,y:compact?260:294,"text-anchor":"middle",class:"chart-bar-name","data-term":name},name));if(!Number.isFinite(v)){g.append(svg("text",{x,y:Y(lo)-6,"text-anchor":"middle",class:"chart-bar-value"},"—"));continue;}const rect=svg("rect",{x:x-bar/2,y:Y(v),width:bar,height:Math.max(0,Y(lo)-Y(v)),fill:color,"data-series":key,"data-value":v,rx:2});rect.append(svg("title",{},a+" · "+(chartTermNames[key]||name)+": "+fmt(v)));g.append(rect,svg("text",{x,y:Math.max(12,Y(v)-5),"text-anchor":"middle",class:"chart-bar-value"},fmt(v)));}$(id).replaceChildren(g);return;}
  for(const y of [...new Set([a,Math.floor((a+b)/2),b])])g.append(svg("text",{x:X(y),y:compact?260:294,"text-anchor":"middle"},String(y)));
- for(const [key,name,color,dash] of series){let d="",on=false;for(const r of rows){const n=r[key];if(!Number.isFinite(n)){on=false;continue;}d+=(on?"L":"M")+X(r.ano)+","+Y(n)+" ";on=true;}g.append(svg("path",{d,fill:"none",stroke:color,"stroke-width":2.8,"stroke-dasharray":dash||"","data-series":key}));for(const r of rows){if(!Number.isFinite(r[key]))continue;const c=svg("circle",{cx:X(r.ano),cy:Y(r[key]),r:3.5,fill:color,"data-series":key,"data-value":r[key]});c.append(svg("title",{},r.ano+" · "+name+": "+fmt(r[key])));g.append(c);}}$(id).replaceChildren(g);
+ for(const [key,name,color,dash] of series){let d="",on=false;for(const r of rows){const n=r[key];if(!Number.isFinite(n)){on=false;continue;}d+=(on?"L":"M")+X(r.ano)+","+Y(n)+" ";on=true;}g.append(svg("path",{d,fill:"none",stroke:color,"stroke-width":2.8,"stroke-dasharray":dash||"","data-series":key}));for(const r of rows){if(!Number.isFinite(r[key]))continue;const c=svg("circle",{cx:X(r.ano),cy:Y(r[key]),r:3.5,fill:color,"data-series":key,"data-value":r[key]});c.append(svg("title",{},r.ano+" · "+(chartTermNames[key]||name)+": "+fmt(r[key])));g.append(c);}}$(id).replaceChildren(g);
 }
 function renderDimensionLayout(valid,a,b,rows){
  if(!$("all-dimensions-panel"))return;
