@@ -228,6 +228,9 @@ try:
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("2006–2023")
         expect(page.locator("#quick-verdict")).to_be_visible()
         expect(page.locator("#dimension-selection-note")).to_be_hidden()
+        expect(page.locator("#full-scale-option")).to_be_hidden()
+        expect(page.locator("#dim-plot svg")).to_have_attribute("data-scale-min", "0")
+        expect(page.locator("#dim-plot svg")).to_have_attribute("data-scale-max", "1")
         # As legendas exibem só as siglas; o nome por extenso permanece acessível.
         assert page.locator("#municipal-results .series .series-option").all_text_contents() == ["CP", "FF", "BSOF", "DEXT"]
         assert page.locator("#state-results .series .series-option").all_text_contents() == ["CP", "FF", "BSOF", "DEXT", "IVEEM"]
@@ -348,6 +351,7 @@ try:
         # A escolha de subíndices controla a consulta inteira, não os escores.
         page.locator('input[data-dim="ff"]').uncheck()
         page.locator('input[data-dim="bsof"]').uncheck()
+        expect(page.locator("#full-scale-option")).to_be_visible()
         expect(page.locator("#all-dimensions-panel")).to_be_hidden()
         expect(page.locator("#aggregate-panel")).to_be_hidden()
         expect(page.locator("#focus-summary > div")).to_have_count(2)
@@ -424,6 +428,9 @@ try:
         page.locator('input[data-dim="ff"]').check()
         page.locator('input[data-dim="bsof"]').check()
         page.locator('input[data-dim="dext"]').check()
+        expect(page.locator("#full-scale-option")).to_be_hidden()
+        expect(page.locator("#dim-plot svg")).to_have_attribute("data-scale-min", "0")
+        expect(page.locator("#dim-plot svg")).to_have_attribute("data-scale-max", "1")
         page.locator("#ano-inicial").select_option("2023")
         expect(page.locator("#all-dimensions-panel")).to_be_visible()
         expect(page.locator("#aggregate-panel")).to_be_visible()

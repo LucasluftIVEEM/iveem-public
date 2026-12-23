@@ -27,6 +27,7 @@ function get(code,y){return state.rows.get(code+"/"+y);}
 const reason=()=>state.released?"Selecione um município e um intervalo válido.":state.error?"Não foi possível carregar os dados. Use o botão de nova tentativa.":state.loading?"Carregando e verificando os resultados científicos…":"Resultados científicos indisponíveis neste ambiente.";
 const chosenDims=()=>dims.filter(([k])=>document.querySelector('input[data-dim="'+k+'"]').checked);
 const includeAggregateInChart=()=>Boolean($("include-aggregate")?.checked);
+const completeScale=(selected,control)=>dims.every(([k])=>selected.some(d=>d[0]===k))||Boolean($(control)?.checked);
 const aggregateSeries=["iveem","IVEEM","#374151","20 6 3 6 3 6"];
 const chartSeries=()=>[...chosenDims(),...(includeAggregateInChart()?[aggregateSeries]:[])];
 const showAggregate=()=>chosenDims().length===dims.length||includeAggregateInChart();
@@ -130,7 +131,7 @@ function renderDimensionLayout(valid,a,b,rows){
  if(!$("all-dimensions-panel"))return;
  const selected=chosenDims(),all=selected.length===dims.length,aggregate=showAggregate(),any=selected.length>0||aggregate;
  if($("chart-comparability")){const notes=[];if(valid&&(aggregate||selected.some(d=>["cp","bsof","dext"].includes(d[0])))&&b>=2022)notes.push("A transição RAIS/eSocial em 2022 e 2023 exige cautela na leitura das dimensões baseadas no emprego formal.");if(valid&&(aggregate||selected.some(d=>d[0]==="ff"))&&a<=2018&&b>=2018)notes.push("Em 2018 houve mudança na classificação contábil das receitas.");$("chart-comparability").hidden=!notes.length;$("chart-comparability-text").textContent=notes.join(" ")+(notes.length?" Variações não devem ser interpretadas automaticamente como mudanças econômicas reais.":"");}if(!valid)$("chart-scale-label").textContent="Escala do índice: 0–1";
- $("aggregate-option").hidden=false;$("all-dimensions-panel").hidden=!all;$("aggregate-panel").hidden=!aggregate;$("leitura-municipal").hidden=!any;$("guided-reading-panel").hidden=!any;$("contribution-note").hidden=!aggregate;
+ $("full-scale-option").hidden=all;$("scale-explanation").textContent=all?"A escala completa de 0 a 1 permite comparar as quatro dimensões na mesma referência.": "A escala automática aproxima os valores exibidos, sem alterar os escores. Marque a escala completa para comparar magnitudes entre consultas.";$("aggregate-option").hidden=false;$("all-dimensions-panel").hidden=!all;$("aggregate-panel").hidden=!aggregate;$("leitura-municipal").hidden=!any;$("guided-reading-panel").hidden=!any;$("contribution-note").hidden=!aggregate;
  $("dimensions-heading").textContent=valid&&a===b?"2. Indicadores selecionados · "+a:"2. Evolução dos indicadores selecionados";
  $("dimension-selection-note").hidden=any;$("dimension-selection-note").textContent=any?"":"Nenhum indicador selecionado. Marque um subíndice ou escolha o IVEEM oficial.";
  let n=3;if(all)n++;if(aggregate)$("aggregate-heading").textContent=(n++)+". IVEEM agregado";$("reading-heading").textContent=(n++)+". Entenda os resultados do município";$("temporal-heading").textContent=(n++)+". Compare dois anos do mesmo município (opcional)";$("guided-reading-heading").textContent=n+". Leitura orientada";
@@ -341,6 +342,7 @@ function renderQuickVerdict({valid,a,b,keys,territory,read,statewide=false}){
 }
 function renderPR(a,b){
  const valid=selectedPeriod(),selected=prSeries(),keys=selected.map(d=>d[0]),available=valid&&state.released,rows=available?prRows(a,b):[];
+ $("pr-full-scale-option").hidden=dims.every(([k])=>keys.includes(k));
  $("consulta-status").textContent=!valid?"Paraná inteiro · escolha o ano inicial e final.":"Paraná inteiro · "+a+"–"+b+" · panorama dos 399 municípios"+(state.released?" · "+state.version:". "+reason());
  $("export-selection").disabled=!available||state.mode!=="public";$("share-selection").disabled=!valid||state.mode!=="public";$("export-all").disabled=!state.released||state.mode!=="public";
  $("export-selection").textContent="Baixar estatísticas do Paraná (CSV)";
@@ -352,7 +354,7 @@ function renderPR(a,b){
  const points=rows.map(r=>({ano:r.ano,...Object.fromEntries(keys.map(k=>[k,r.stats[k].mean]))}));
  if(!valid)empty("pr-plot","Escolha um período para consultar o Paraná inteiro.");
  else if(!state.released)empty("pr-plot",reason());
- else chart("pr-plot",points,selected,"Médias municipais anuais do Paraná",Boolean($("pr-full-scale").checked));
+ else chart("pr-plot",points,selected,"Médias municipais anuais do Paraná",completeScale(selected,"pr-full-scale"));
  const graph=$("pr-plot").querySelector("svg");
  $("pr-chart-status").textContent=!valid?"Escolha o período.":!available?reason():!keys.length?"Marque pelo menos um indicador.":"Paraná · "+a+"–"+b+" · médias municipais anuais"+(graph?" · escala "+axisText(Number(graph.getAttribute("data-scale-min")))+"–"+axisText(Number(graph.getAttribute("data-scale-max"))):"");
  table("pr-table",rows.flatMap(r=>selected.map(([k,n])=>{const v=r.stats[k];return [r.ano,n,v.n+" de 399",fmt(v.mean),fmt(v.median),fmt(v.min),fmt(v.max)];})));
@@ -587,7 +589,7 @@ $("export-selection").textContent="Baixar série completa do município (CSV)";$
 const rows=valid?years.filter(y=>y>=a&&y<=b).map(y=>get(code,y)||{ano:y}):[];
 $("map-selection").textContent=catalog.get(code)||"Nenhum município selecionado";if(valid)$("consulta-status").textContent=catalog.get(code)+" · IBGE "+code+" · "+a+"–"+b+(state.released?(state.mode==="local"?". Revisão local, não publicada.":". Versão "+state.version+"."):" · "+reason());else if(first.value&&last.value&&a>b)$("consulta-status").textContent="O ano inicial não pode ser maior que o ano final.";else $("consulta-status").textContent=city.disabled?"Nenhum município encontrado para essa busca.":code?catalog.get(code)+" · Escolha o ano inicial e final.":"Escolha um município e o período para começar.";
 for(const el of document.querySelectorAll("#result-map .map-shape, #home-map .map-shape"))el.classList.toggle("selected",el.dataset.code===code);
-mapMessage("home-map",null);mapMessage("result-map",null);const selection=state.released?rows:[];paintNotice("selection-alert",valid?[...(!state.released?[reason()+" Os avisos seguintes descrevem limitações conhecidas da pesquisa."]:[]),...notices(code,a,b,readingKeys())]:[]);const flagged=new Set(rows.map((r,i)=>rowFlag(code,r)?i:-1).filter(i=>i>=0));if(!valid){empty("dim-plot","Escolha um município e o período para visualizar os gráficos.");empty("aggregate-plot","Escolha um município e o período para visualizar o IVEEM.");}else{chart("dim-plot",selection,chartSeries(),"Indicadores selecionados por ano",Boolean($("full-scale")?.checked));chart("aggregate-plot",selection,showAggregate()?[["iveem","IVEEM","#374151","20 6 3 6 3 6"]]:[],"IVEEM por ano");}
+mapMessage("home-map",null);mapMessage("result-map",null);const selection=state.released?rows:[];paintNotice("selection-alert",valid?[...(!state.released?[reason()+" Os avisos seguintes descrevem limitações conhecidas da pesquisa."]:[]),...notices(code,a,b,readingKeys())]:[]);const flagged=new Set(rows.map((r,i)=>rowFlag(code,r)?i:-1).filter(i=>i>=0));if(!valid){empty("dim-plot","Escolha um município e o período para visualizar os gráficos.");empty("aggregate-plot","Escolha um município e o período para visualizar o IVEEM.");}else{chart("dim-plot",selection,chartSeries(),"Indicadores selecionados por ano",completeScale(chosenDims(),"full-scale"));chart("aggregate-plot",selection,showAggregate()?[["iveem","IVEEM","#374151","20 6 3 6 3 6"]]:[],"IVEEM por ano");}
 renderDimensionLayout(valid,a,b,rows);renderQuickVerdict({valid,a,b,keys:readingKeys(),territory:catalog.get(code),read:(k,y)=>get(code,y)?.[k]});const status=r=>{const base=!state.released?(state.error?"Falha de carregamento":"Dados indisponíveis"):(!Number.isFinite(r.iveem)?"Incompleto":"Disponível");const tags=[];if(expectedMissing.has(code+"/"+r.ano))tags.push("CNAE incompleta; IVEEM ausente");if(fiscalCases.has(catalog.get(code)+"/"+r.ano))tags.push("Ressalva fiscal");if(r.ano===2018)tags.push("Mudança de classificação fiscal de 2018");if(r.ano>=2022)tags.push("Atenção à RAIS/eSocial");if(Array.isArray(r.flags))tags.push(...r.flags.map(f=>flagLabels[f]||f));return base+(tags.length?" · Atenção: "+[...new Set(tags)].join("; "):"");};
 table("annual-table",rows.length?rows.map(r=>[r.ano,...dims.map(d=>fmt(r[d[0]])),status(r)]):[["—","—","—","—","—","Selecione município e período"]],flagged);
 table("aggregate-table",rows.length?rows.map(r=>[r.ano,fmt(r.iveem),status(r)]):[["—","—","Selecione município e período"]],flagged);
