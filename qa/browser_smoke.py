@@ -227,6 +227,18 @@ try:
         page.locator("#municipio").select_option("4118451")
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("2006–2023")
         expect(page.locator("#quick-verdict")).to_be_visible()
+        # As legendas exibem só as siglas; o nome por extenso permanece acessível.
+        assert page.locator("#municipal-results .series .series-option").all_text_contents() == ["CP", "FF", "BSOF", "DEXT"]
+        assert page.locator("#state-results .series .series-option").all_text_contents() == ["CP", "FF", "BSOF", "DEXT", "IVEEM"]
+        expect(page.locator('input[data-dim="cp"]')).to_have_attribute("aria-label", "CP — Concentração produtiva")
+        for key in ("cp", "ff", "bsof", "dext"):
+            line = page.locator('#dim-plot path[data-series="' + key + '"]')
+            swatch = page.locator('#municipal-results .series-option[data-indicator="' + key + '"] .series-swatch line')
+            assert line.evaluate("(el) => getComputedStyle(el).strokeWidth") == "4px"
+            assert line.evaluate("(el) => getComputedStyle(el).stroke") == swatch.evaluate("(el) => getComputedStyle(el).stroke")
+            assert line.get_attribute("stroke-dasharray") == swatch.get_attribute("stroke-dasharray")
+        assert len(set(page.locator('#dim-plot path[data-series]').evaluate_all("(els) => els.map(e=>e.getAttribute('stroke-dasharray'))"))) == 4
+        expect(page.locator('#aggregate-plot path[data-series="iveem"]')).to_have_attribute("stroke-width", "5")
         # Glossário local: hover, teclado, toque/clique e sem salto de página.
         expect(page.locator("#glossario-rapido")).to_have_count(0)
         expect(page.locator(".abbr-hint")).to_be_visible()
@@ -471,7 +483,7 @@ try:
         page.goto(base + "?municipio=4118451&inicio=2023&fim=2023#resultados")
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#focus-summary [data-dimension=iveem] strong")).to_have_text("0,4997")
-        for theme, color, series_color in [("gray", "rgb(32, 36, 42)", "rgb(118, 190, 255)"), ("black", "rgb(0, 0, 0)", "rgb(118, 190, 255)"), ("light", "rgb(255, 255, 255)", "rgb(23, 104, 170)")]:
+        for theme, color, series_color in [("gray", "rgb(32, 36, 42)", "rgb(107, 182, 255)"), ("black", "rgb(0, 0, 0)", "rgb(107, 182, 255)"), ("light", "rgb(255, 255, 255)", "rgb(0, 87, 184)")]:
             page.locator("#theme-select").select_option(theme)
             expect(page.locator("html")).to_have_attribute("data-theme", theme)
             assert page.locator("body").evaluate("(el) => getComputedStyle(el).backgroundColor") == color

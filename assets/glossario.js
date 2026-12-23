@@ -169,10 +169,10 @@
  });
  for(const root of roots)observer.observe(root,{subtree:true,childList:true,characterData:true});
  document.addEventListener("pointerover",e=>{const el=target(e.target);if(el&&e.pointerType!=="touch"&&!el.contains(e.relatedTarget)&&(!pinned||active===el))show(el);});
- document.addEventListener("pointerout",e=>{const el=target(e.target);if(el===active&&!el.contains(e.relatedTarget)&&!tooltip.contains(e.relatedTarget))deferHide();});
+ document.addEventListener("pointerout",e=>{const el=target(e.target);if(el&&el===active&&!el.contains(e.relatedTarget)&&!tooltip.contains(e.relatedTarget))deferHide();});
  tooltip.addEventListener("pointerenter",cancel);tooltip.addEventListener("pointerleave",deferHide);
  document.addEventListener("focusin",e=>{const el=target(e.target);if(el)show(el);else if(active&&!pinned)hide();});
- document.addEventListener("focusout",e=>{if(target(e.target)===active&&!pinned)deferHide();});
+ document.addEventListener("focusout",e=>{if(active&&target(e.target)===active&&!pinned)deferHide();});
  document.addEventListener("click",e=>{
   const el=target(e.target);if(el){e.preventDefault();if(active===el&&pinned)hide();else show(el,true);return;}
   if(!tooltip.contains(e.target))hide();
