@@ -543,13 +543,30 @@ function initAssistant(){
  const contacts=[["Falar com o autor","#contato"]];
  const result=(message,links=[])=>({message,links});
  const unknown=()=>result(fallback,contacts);
- function message(role,content,links=[],choices=[]){const item=document.createElement("div");item.className="assistant-message "+role;const p=document.createElement("p");p.textContent=content;item.append(p);for(const [label,href] of links){const link=document.createElement("a");link.href=href;link.textContent=label;if(href.startsWith("#"))link.addEventListener("click",()=>setOpen(false,false));item.append(link);}if(choices.length){const group=document.createElement("div");group.className="assistant-choices";for(const [label,value] of choices){const btn=document.createElement("button");btn.type="button";btn.textContent=label;btn.addEventListener("click",()=>{if(btn.disabled)return;send(value);input.focus();});group.append(btn);}item.append(group);}log.append(item);while(log.children.length>40)log.firstElementChild.remove();log.scrollTop=log.scrollHeight;}
+ // Progressive visual rendering; announce the complete answer only once for assistive technology.
+ let activeTyping=null;
+ function finishTyping(){if(activeTyping)activeTyping.finish();}
+ function message(role,content,links=[],choices=[],animate=role==="bot"){
+  finishTyping();
+  const item=document.createElement("div");item.className="assistant-message "+role;
+  const p=document.createElement("p");item.append(p);
+  const scroll=()=>{log.scrollTop=log.scrollHeight;};
+  function appendActions(){for(const [label,href] of links){const link=document.createElement("a");link.href=href;link.textContent=label;if(href.startsWith("#"))link.addEventListener("click",()=>setOpen(false,false));item.append(link);}if(choices.length){const group=document.createElement("div");group.className="assistant-choices";for(const [label,value] of choices){const btn=document.createElement("button");btn.type="button";btn.textContent=label;btn.addEventListener("click",()=>{if(btn.disabled)return;send(value);input.focus();});group.append(btn);}item.append(group);}}
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(!animate||reduce||panel.hidden){p.textContent=content;appendActions();log.append(item);while(log.children.length>40)log.firstElementChild.remove();scroll();return;}
+  item.setAttribute("aria-busy","true");log.append(item);while(log.children.length>40)log.firstElementChild.remove();
+  const chars=Array.from(content),duration=Math.min(3200,Math.max(280,chars.length*8));let frame=0,start=null,done=false;
+  const finish=()=>{if(done)return;done=true;cancelAnimationFrame(frame);p.textContent=content;appendActions();item.removeAttribute("aria-busy");activeTyping=null;scroll();};
+  activeTyping={finish};
+  function tick(now){if(start===null)start=now;const elapsed=now-start;const count=Math.min(chars.length,Math.max(1,Math.ceil(chars.length*elapsed/duration)));p.textContent=chars.slice(0,count).join("");scroll();if(count>=chars.length)finish();else frame=requestAnimationFrame(tick);}
+  frame=requestAnimationFrame(tick);
+ }
  let privacyTimer=null,privacySeen=false;
  function cancelPrivacyTimer(){if(privacyTimer!==null){clearTimeout(privacyTimer);privacyTimer=null;}}
  function showPrivacy(show){cancelPrivacyTimer();$("assistant-disclaimer").hidden=!show;$("assistant-privacy").setAttribute("aria-expanded",String(show));}
  function previewPrivacy(){showPrivacy(true);privacyTimer=setTimeout(()=>{showPrivacy(false);},10000);}
- function reset(){pendingClarification=null;debateTopic=null;input.value="";log.replaceChildren();message("bot","Olá! Seja bem-vindo ao IVEEM! 🦉 Sou Marie, sua assistente virtual. Estou aqui para ajudar você a entender os indicadores, conhecer a economia dos municípios paranaenses e explorar possibilidades de melhoria. Também posso apresentar a trajetória profissional do autor, Lucas Luft. Fique à vontade para perguntar! Qual é a sua dúvida?");}
- function setOpen(open,focus=true){panel.hidden=!open;if(open&&!privacySeen){privacySeen=true;previewPrivacy();}else if(!open&&privacyTimer!==null){showPrivacy(false);}launch.hidden=open;launch.setAttribute("aria-expanded",String(open));if(focus)(open?input:launch).focus();}
+ function reset(){finishTyping();pendingClarification=null;debateTopic=null;input.value="";log.replaceChildren();message("bot","Olá! Seja bem-vindo ao IVEEM! 🦉 Sou Marie, sua assistente virtual. Estou aqui para ajudar você a entender os indicadores, conhecer a economia dos municípios paranaenses e explorar possibilidades de melhoria. Também posso apresentar a trajetória profissional do autor, Lucas Luft. Fique à vontade para perguntar! Qual é a sua dúvida?");}
+ function setOpen(open,focus=true){if(!open)finishTyping();panel.hidden=!open;if(open&&!privacySeen){privacySeen=true;previewPrivacy();}else if(!open&&privacyTimer!==null){showPrivacy(false);}launch.hidden=open;launch.setAttribute("aria-expanded",String(open));if(focus)(open?input:launch).focus();}
  function findFAQ(q){
   const exact=faq.find(r=>norm(r.question)===q);if(exact)return exact;
   const stop=new Set("o a os as e de do da dos das em no na nos nas um uma que qual quais como se por para sobre significa ser sao tem quero saber me explique".split(" "));
@@ -742,7 +759,7 @@ function initAssistant(){
   }
   return clarifyOrAnswer(raw);
  }
- function send(text){const raw=String(text).trim().slice(0,300);if(!raw)return;for(const b of log.querySelectorAll(".assistant-choices button"))b.disabled=true;message("user",raw);input.value="";let out;try{out=resolveInput(raw);if(out.reopen)pendingClarification=out.reopen;}catch(e){pendingClarification=null;out=unknown();}message("bot",out.message,out.links,out.choices);}
+ function send(text){const raw=String(text).trim().slice(0,300);if(!raw)return;finishTyping();for(const b of log.querySelectorAll(".assistant-choices button"))b.disabled=true;message("user",raw);input.value="";let out;try{out=resolveInput(raw);if(out.reopen)pendingClarification=out.reopen;}catch(e){pendingClarification=null;out=unknown();}message("bot",out.message,out.links,out.choices);}
  launch.addEventListener("click",()=>setOpen(true));$("assistant-close").addEventListener("click",()=>setOpen(false));$("assistant-reset").addEventListener("click",()=>{reset();input.focus();});$("assistant-privacy").addEventListener("click",()=>showPrivacy($("assistant-disclaimer").hidden));$("assistant-form").addEventListener("submit",e=>{e.preventDefault();send(input.value);});for(const b of panel.querySelectorAll("[data-assistant-prompt]"))b.addEventListener("click",()=>send(b.dataset.assistantPrompt));panel.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();e.stopPropagation();setOpen(false);}});window.addEventListener("pagehide",()=>{showPrivacy(false);privacySeen=false;reset();setOpen(false,false);});showPrivacy(false);reset();
 }
 function show(){renderMunicipalLinks();const a=Number(first.value),b=Number(last.value),invalidPeriod=Boolean(first.value&&last.value&&a>b),code=city.value,valid=catalog.has(code)&&selectedPeriod();const periodError=$("period-error");if(periodError){periodError.hidden=!invalidPeriod;for(const field of [first,last]){field.setAttribute("aria-invalid",String(invalidPeriod));if(invalidPeriod)field.setAttribute("aria-describedby","period-error");else field.removeAttribute("aria-describedby");}$("consulta-status").hidden=invalidPeriod;}const pr=isPR();if($("state-results")){$("municipal-results").hidden=pr;$("state-results").hidden=!pr;$("municipal-search-field").hidden=pr;$("municipal-city-field").hidden=pr;$("territory-fields").classList.toggle("state-mode",pr);}
