@@ -240,6 +240,34 @@ try:
             assert line.get_attribute("stroke-dasharray") == swatch.get_attribute("stroke-dasharray")
         assert len(set(page.locator('#dim-plot path[data-series]').evaluate_all("(els) => els.map(e=>e.getAttribute('stroke-dasharray'))"))) == 4
         expect(page.locator('#aggregate-plot path[data-series="iveem"]')).to_have_attribute("stroke-width", "5")
+        # Todos os anos do intervalo aparecem; cursor usa coordenadas do SVG e o valor original.
+        plot = page.locator("#dim-plot")
+        assert plot.locator(".chart-year-label").all_text_contents() == [str(y) for y in range(2006, 2024)]
+        assert page.locator("#aggregate-plot .chart-year-label").all_text_contents() == [str(y) for y in range(2006, 2024)]
+        graph = plot.locator("svg")
+        graph.scroll_into_view_if_needed()
+        for year in (2006, 2014, 2022, 2023):
+            pos = graph.evaluate("""(g, year) => {
+                const label = g.querySelector('.chart-year-label[data-year="'+year+'"]');
+                const hit = g.querySelector('.chart-year-hit');
+                const p = new DOMPoint(Number(label.getAttribute('x')), Number(hit.getAttribute('y'))+30).matrixTransform(g.getScreenCTM());
+                return {x:p.x,y:p.y};
+            }""", year)
+            page.mouse.move(pos["x"], pos["y"])
+            expect(plot.locator(".chart-year-tooltip")).to_have_attribute("data-year", str(year))
+            expect(plot.locator(".chart-year-title")).to_have_text(str(year))
+            assert plot.locator(".chart-year-value").count() == 4
+            assert plot.locator(".chart-year-guide").get_attribute("x1") == plot.locator('.chart-year-label[data-year="'+str(year)+'"]').get_attribute("x")
+            expect(plot.locator('.chart-year-label.active')).to_have_text(str(year))
+        graph.focus()
+        graph.press("End")
+        expect(plot.locator(".chart-year-tooltip")).to_have_attribute("data-year", "2023")
+        graph.press("ArrowLeft")
+        expect(plot.locator(".chart-year-tooltip")).to_have_attribute("data-year", "2022")
+        graph.press("Home")
+        expect(plot.locator(".chart-year-tooltip")).to_have_attribute("data-year", "2006")
+        graph.press("Escape")
+        expect(plot.locator(".chart-year-tooltip")).to_be_hidden()
         # Glossário local: hover, teclado, toque/clique e sem salto de página.
         expect(page.locator("#glossario-rapido")).to_have_count(0)
         expect(page.locator(".abbr-hint")).to_be_visible()

@@ -117,7 +117,7 @@
 };
  const roots=[document.getElementById("principal"),document.getElementById("assistant-messages")].filter(Boolean);
  const pattern=new RegExp("(?<![\\p{L}\\p{N}_])(?:"+Object.keys(terms).sort((a,b)=>b.length-a.length).join("|")+")(?![\\p{L}\\p{N}_])","gu");
- const blocked="a,button,label,summary,select,option,input,textarea,script,style,code,pre,svg,.formula,.abbr-tooltip,[contenteditable=true],[role=button]";
+ const blocked="a,button,label,summary,select,option,input,textarea,script,style,code,pre,svg,.formula,.abbr-tooltip,[contenteditable=true],[role=button],[role=option],[role=listbox],.chart-year-tooltip,.chart-year-live";
  const tooltip=document.createElement("div");tooltip.id="abbr-tooltip";tooltip.className="abbr-tooltip";tooltip.setAttribute("role","tooltip");tooltip.hidden=true;
  const heading=document.createElement("strong"),body=document.createElement("p");tooltip.append(heading,body);document.body.append(tooltip);
  let active=null,pinned=false,timer=null;

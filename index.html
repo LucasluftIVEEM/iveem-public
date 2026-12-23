@@ -329,6 +329,25 @@ window.addEventListener("storage",e=>{if(e.key!==key&&e.key!==null)return;choice
 .chart-area svg .chart-bar-name,.chart-area svg .chart-bar-value{font-weight:700}
 @media(max-width:640px){.series{gap:8px 15px}.series-swatch{width:38px}.series .series-option .abbr-help{min-height:44px}.series .series-option label{min-height:44px}}
 
+
+/* Todos os anos e consulta exata por posição horizontal, sem recalcular os escores. */
+.chart-area{position:relative;isolation:isolate}
+.chart-area svg[tabindex="0"]:focus-visible{outline:3px solid var(--blue);outline-offset:-3px;border-radius:6px}
+.chart-year-hit{cursor:crosshair;touch-action:pan-y}
+.chart-year-tick{stroke:var(--muted);stroke-width:1}
+.chart-area svg .chart-year-label{font-size:11px;font-variant-numeric:tabular-nums}
+.chart-area svg .chart-year-label.active{fill:var(--ink);font-weight:800;text-decoration:underline}
+.chart-year-guide{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4;vector-effect:non-scaling-stroke;opacity:.85}
+.chart-area .chart-year-marker{stroke:var(--ink);stroke-width:2;vector-effect:non-scaling-stroke}
+.chart-year-tooltip{position:absolute;z-index:4;pointer-events:none;width:max-content;max-width:calc(100% - 16px);padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff);color:var(--ink);box-shadow:0 4px 14px #0003;font-size:14px;line-height:1.5}
+.chart-year-title{display:block;font-size:16px;margin-bottom:5px;color:var(--ink)}
+.chart-year-value{display:grid;grid-template-columns:10px auto auto;align-items:center;gap:7px;margin:3px 0;font-variant-numeric:tabular-nums}
+.chart-year-dot{width:9px;height:9px;border-radius:50%;background:var(--plot-color)}
+.chart-year-value b{text-align:right;white-space:nowrap}
+.chart-year-live{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.abbr-help{min-width:24px;min-height:24px}
+@media(max-width:640px){.chart-area svg .chart-year-label{font-size:10.5px}.chart-year-tooltip{font-size:13px;padding:8px 10px}}
+
 </style>
 </head>
 <body>
@@ -422,8 +441,8 @@ window.addEventListener("storage",e=>{if(e.key!==key&&e.key!==null)return;choice
   const params=new URLSearchParams(location.search);const y=(key,fallback)=>/^(200[6-9]|201[0-9]|202[0-3])$/.test(params.get(key)||"")?params.get(key):fallback;start.value=y("inicio","");end.value=y("fim","");if(start.value&&end.value&&Number(start.value)>Number(end.value)){start.value="";end.value="";}
   search.addEventListener("input",filter);select.addEventListener("change",display);start.addEventListener("change",display);end.addEventListener("change",display);filter();const code=params.get("municipio");if(cities.some(x=>x[0]===code)){select.value=code;display();}else{select.value="";display();}
 })();
-</script><script src="assets/marie-banca.js?v=20261222-2" defer></script><script src="portal.js?v=20261223-30" defer></script>
-<script src="assets/glossario.js?v=20261223-3" defer></script>
+</script><script src="assets/marie-banca.js?v=20261222-2" defer></script><script src="portal.js?v=20261223-31" defer></script>
+<script src="assets/glossario.js?v=20261223-4" defer></script>
 <script>(()=>{const b=document.getElementById("nav-toggle"),n=document.getElementById("main-nav");function set(open){b.setAttribute("aria-expanded",String(open));n.classList.toggle("open",open);}b.addEventListener("click",()=>set(b.getAttribute("aria-expanded")!=="true"));n.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>set(false)));document.addEventListener("keydown",e=>{if(e.key==="Escape"&&b.getAttribute("aria-expanded")==="true"){set(false);b.focus();}});})();</script>
 
 <script>(()=>{const q=document.getElementById("faq-search"),c=document.getElementById("faq-category"),counter=document.getElementById("faq-count"),groups=[...document.querySelectorAll("[data-faq-group]")];const normalize=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("pt-BR").trim();function filter(){let count=0;for(const g of groups){let n=0;for(const d of g.querySelectorAll(".faq-item")){const show=(!c.value||g.dataset.faqGroup===c.value)&&normalize(d.textContent).includes(normalize(q.value));d.hidden=!show;if(show)n++;}g.hidden=!n;count+=n;}counter.textContent=count+" de 100 perguntas";}q.addEventListener("input",filter);c.addEventListener("change",filter);filter();})();</script>

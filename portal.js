@@ -22,7 +22,7 @@ const years=Array.from({length:18},(_,i)=>2006+i), fmt=n=>Number.isFinite(n)?new
 for(const id of ["focal-year","sector-a","sector-b","compare-year"]){for(const y of years)$(id).append(opt(String(y),String(y)));$(id).value=$("temporal-comparison")&&["sector-a","sector-b"].includes(id)?"":id==="sector-a"?"2006":"2023";}
 for(const id of ["compare-a","compare-b"]){$(id).append(opt("","Selecione"));for(const [code,name] of catalog)$(id).append(opt(code,name));}
 function table(id,rows,flagged=new Set()){const b=$(id);b.replaceChildren();for(const [rowIndex,values] of rows.entries()){const tr=document.createElement("tr");if(flagged.has(rowIndex))tr.className="scientific-flag";for(const [i,v] of values.entries()){const cell=document.createElement(i===0?"th":"td");if(i===0)cell.scope="row";cell.textContent=v;tr.append(cell);}b.append(tr);}}
-function empty(id,message){const node=document.createElement("p");node.className="empty-state";node.textContent=message;$(id).replaceChildren(node);}
+function empty(id,message){$(id).chartCursorHide=null;const node=document.createElement("p");node.className="empty-state";node.textContent=message;$(id).replaceChildren(node);}
 function get(code,y){return state.rows.get(code+"/"+y);}
 const reason=()=>state.released?"Selecione um município e um intervalo válido.":state.error?"Não foi possível carregar os dados. Use o botão de nova tentativa.":state.loading?"Carregando e verificando os resultados científicos…":"Resultados científicos indisponíveis neste ambiente.";
 const chosenDims=()=>dims.filter(([k])=>document.querySelector('input[data-dim="'+k+'"]').checked);
@@ -40,21 +40,88 @@ function axisBounds(values,full,single){
 }
 const axisText=n=>new Intl.NumberFormat("pt-BR",{maximumFractionDigits:4}).format(n);
 const chartTermNames={"iveem":"Índice de Vulnerabilidade Econômica Estrutural Municipal","cp":"Concentração produtiva","ff":"Fragilidade fiscal","bsof":"Baixa sofisticação setorial","dext":"Exposição externa"};
+// A posição horizontal identifica o ano mais próximo, inclusive quando faltam escores.
+function attachChartCursor(root,g,rows,series,X,Y,left,top,w,h){
+ const guide=svg("line",{class:"chart-year-guide",x1:left,x2:left,y1:top,y2:top+h,"aria-hidden":"true","pointer-events":"none"});
+ const markers=svg("g",{class:"chart-year-markers","aria-hidden":"true","pointer-events":"none"});
+ const hit=svg("rect",{class:"chart-year-hit",x:left,y:top,width:w,height:h,fill:"transparent","aria-hidden":"true"});
+ guide.style.display="none";markers.style.display="none";g.append(guide,markers,hit);
+ const tip=document.createElement("div");tip.className="chart-year-tooltip";tip.hidden=true;tip.setAttribute("aria-hidden","true");
+ const live=document.createElement("span");live.className="chart-year-live";live.setAttribute("role","status");live.setAttribute("aria-live","polite");live.setAttribute("aria-atomic","true");
+ root.append(tip,live);
+ g.setAttribute("tabindex","0");g.setAttribute("aria-label",g.getAttribute("aria-label")+". Use as setas esquerda e direita para consultar os valores de cada ano; Home e End para os extremos; Escape para fechar.");
+ let current=-1,keyboard=false;
+ function hide(){current=-1;guide.style.display="none";markers.style.display="none";tip.hidden=true;tip.removeAttribute("data-year");live.textContent="";for(const el of g.querySelectorAll(".chart-year-label.active"))el.classList.remove("active");}
+ function place(x){
+  const matrix=g.getScreenCTM();if(!matrix)return;
+  const p=new DOMPoint(x,top).matrixTransform(matrix),r=root.getBoundingClientRect();
+  const width=tip.offsetWidth,max=Math.max(8,root.clientWidth-width-8);
+  const right=p.x-r.left+12,leftSide=p.x-r.left-width-12;
+  tip.style.left=Math.max(8,Math.min(max,right<=max?right:leftSide))+"px";
+  tip.style.top=Math.max(8,p.y-r.top+8)+"px";
+ }
+ function select(i,announce=false){
+  if(i<0||i>=rows.length)return;
+  const row=rows[i],x=X(row.ano);
+  if(current!==i||tip.hidden){
+   current=i;guide.setAttribute("x1",x);guide.setAttribute("x2",x);guide.style.display="";
+   for(const el of g.querySelectorAll(".chart-year-label"))el.classList.toggle("active",el.dataset.year===String(row.ano));
+   markers.replaceChildren();markers.style.display="";
+   const heading=document.createElement("strong");heading.className="chart-year-title";heading.textContent=String(row.ano);tip.replaceChildren(heading);
+   for(const [key,name] of series){
+    const v=row[key],line=document.createElement("div");line.className="chart-year-value";line.dataset.indicator=key;
+    const dot=document.createElement("span");dot.className="chart-year-dot";dot.dataset.series=key;
+    const term=document.createElement("span");term.className="chart-year-name";term.textContent=name;
+    const number=document.createElement("b");number.textContent=Number.isFinite(v)?fmt(v):"Indisponível";
+    line.append(dot,term,number);tip.append(line);
+    if(Number.isFinite(v))markers.append(svg("circle",{cx:x,cy:Y(v),r:7,class:"chart-year-marker","data-cursor-series":key,"data-series":key}));
+   }
+   tip.dataset.year=String(row.ano);tip.hidden=false;
+  }
+  place(x);
+  if(announce)live.textContent=row.ano+". "+series.map(([k,n])=>n+": "+(Number.isFinite(row[k])?fmt(row[k]):"indisponível")).join("; ");
+ }
+ function fromPointer(e){
+  const matrix=g.getScreenCTM();if(!matrix)return;
+  const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
+  if(p.x<left-1||p.x>left+w+1||p.y<top-1||p.y>top+h+1)return;
+  let best=0;for(let i=1;i<rows.length;i++)if(Math.abs(X(rows[i].ano)-p.x)<Math.abs(X(rows[best].ano)-p.x))best=i;
+  keyboard=false;select(best,e.pointerType==="touch"&&e.type==="pointerdown");
+ }
+ hit.addEventListener("pointermove",fromPointer);
+ hit.addEventListener("pointerdown",fromPointer);
+ hit.addEventListener("pointerleave",e=>{if(e.pointerType!=="touch"&&!keyboard)hide();});
+ hit.addEventListener("pointercancel",()=>{if(!keyboard)hide();});
+ g.addEventListener("keydown",e=>{
+  let next=current;
+  if(e.key==="Escape"){if(current>=0){e.preventDefault();e.stopPropagation();hide();}return;}
+  if(e.key==="ArrowRight")next=current<0?0:Math.min(rows.length-1,current+1);
+  else if(e.key==="ArrowLeft")next=current<0?rows.length-1:Math.max(0,current-1);
+  else if(e.key==="Home")next=0;else if(e.key==="End")next=rows.length-1;else if(e.key==="Enter"||e.key===" ")next=current<0?0:current;else return;
+  e.preventDefault();keyboard=true;select(next,true);
+ });
+ g.addEventListener("blur",()=>{if(keyboard){keyboard=false;hide();}});
+ root.chartCursorHide=hide;
+}
+document.addEventListener("pointerdown",e=>{
+ for(const root of document.querySelectorAll(".chart-area"))if(!root.contains(e.target)&&typeof root.chartCursorHide==="function")root.chartCursorHide();
+});
 function chart(id,rows,series,label,full=true){
+ const root=$(id);root.chartCursorHide=null;
  const values=rows.flatMap(r=>series.map(d=>r[d[0]])).filter(Number.isFinite),single=rows.length===1;
  const {lo,hi,step}=axisBounds(values,full,single);
  if(id==="dim-plot"&&$("chart-scale-label"))$("chart-scale-label").textContent=!values.length?"Escala do índice: 0–1":(full?"Escala completa: ":"Escala automática: ")+axisText(lo)+"–"+axisText(hi);
  if(!series.length){empty(id,"Marque pelo menos um subíndice para visualizar o gráfico.");return;}
  if(!rows.length||!values.length){empty(id,state.released?"Nenhum valor disponível para esta seleção.":reason());return;}
  const compact=typeof window!=="undefined"&&window.matchMedia("(max-width: 640px)").matches;
- const g=svg("svg",{viewBox:compact?"0 0 320 272":"0 0 720 310",role:"img","aria-label":label+"; escala de "+axisText(lo)+" a "+axisText(hi)+(single?"; gráfico de barras":"; série temporal"),"data-scale-min":lo,"data-scale-max":hi,"data-chart-type":single?"bar":"line"});
+ const g=svg("svg",{viewBox:compact?(single?"0 0 320 272":"0 0 320 294"):"0 0 720 310",role:"img","aria-label":label+"; escala de "+axisText(lo)+" a "+axisText(hi)+(single?"; gráfico de barras":"; série temporal"),"data-scale-min":lo,"data-scale-max":hi,"data-chart-type":single?"bar":"line"});
  const left=compact?46:58,top=18,w=compact?250:635,h=compact?220:250,a=rows[0].ano,b=rows[rows.length-1].ano;
  const X=y=>left+w*(a===b?.5:(y-a)/(b-a)),Y=v=>top+h*(hi-v)/(hi-lo);
  const ticks=[lo];for(let v=lo+step;v<hi-1e-9&&ticks.length<20;v+=step)ticks.push(v);ticks.push(hi);
  for(const v of ticks)g.append(svg("line",{x1:left,y1:Y(v),x2:left+w,y2:Y(v),class:"gridline"}),svg("text",{x:left-9,y:Y(v)+4,"text-anchor":"end"},axisText(v)));
  if(single){const slot=w/series.length,bar=Math.min(slot*.48,compact?46:85);for(const [i,[key,name,color]] of series.entries()){const x=left+slot*(i+.5),v=rows[0][key];g.append(svg("text",{x,y:compact?260:294,"text-anchor":"middle",class:"chart-bar-name","data-term":name},name));if(!Number.isFinite(v)){g.append(svg("text",{x,y:Y(lo)-6,"text-anchor":"middle",class:"chart-bar-value"},"—"));continue;}const rect=svg("rect",{x:x-bar/2,y:Y(v),width:bar,height:Math.max(0,Y(lo)-Y(v)),fill:color,"data-series":key,"data-value":v,rx:2});rect.append(svg("title",{},a+" · "+(chartTermNames[key]||name)+": "+fmt(v)));g.append(rect,svg("text",{x,y:Math.max(12,Y(v)-5),"text-anchor":"middle",class:"chart-bar-value"},fmt(v)));}$(id).replaceChildren(g);return;}
- for(const y of [...new Set([a,Math.floor((a+b)/2),b])])g.append(svg("text",{x:X(y),y:compact?260:294,"text-anchor":"middle"},String(y)));
- for(const [key,name,color,dash] of series){let d="",on=false;for(const r of rows){const n=r[key];if(!Number.isFinite(n)){on=false;continue;}d+=(on?"L":"M")+X(r.ano)+","+Y(n)+" ";on=true;}g.append(svg("path",{d,fill:"none",stroke:color,"stroke-width":key==="iveem"?5:4,"stroke-dasharray":dash||"none","vector-effect":"non-scaling-stroke","data-series":key}));for(const r of rows){if(!Number.isFinite(r[key]))continue;const c=svg("circle",{cx:X(r.ano),cy:Y(r[key]),r:4.5,fill:color,"data-series":key,"data-value":r[key]});c.append(svg("title",{},r.ano+" · "+(chartTermNames[key]||name)+": "+fmt(r[key])));g.append(c);}}$(id).replaceChildren(g);
+ for(const row of rows){const y=row.ano,x=X(y);g.append(svg("line",{x1:x,x2:x,y1:top+h,y2:top+h+4,class:"chart-year-tick"}),svg("text",{x,y:compact?248:294,"text-anchor":compact?"end":"middle",class:"chart-year-label","data-year":y,...(compact?{transform:"rotate(-90 "+x+" 248)"}:{})},String(y)));}
+ for(const [key,name,color,dash] of series){let d="",on=false;for(const r of rows){const n=r[key];if(!Number.isFinite(n)){on=false;continue;}d+=(on?"L":"M")+X(r.ano)+","+Y(n)+" ";on=true;}g.append(svg("path",{d,fill:"none",stroke:color,"stroke-width":key==="iveem"?5:4,"stroke-dasharray":dash||"none","vector-effect":"non-scaling-stroke","data-series":key}));for(const r of rows){if(!Number.isFinite(r[key]))continue;const c=svg("circle",{cx:X(r.ano),cy:Y(r[key]),r:4.5,fill:color,"data-series":key,"data-value":r[key]});c.append(svg("title",{},r.ano+" · "+(chartTermNames[key]||name)+": "+fmt(r[key])));g.append(c);}}root.replaceChildren(g);attachChartCursor(root,g,rows,series,X,Y,left,top,w,h);
 }
 function renderDimensionLayout(valid,a,b,rows){
  if(!$("all-dimensions-panel"))return;
