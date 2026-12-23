@@ -47,7 +47,7 @@ const chartTermNames={"iveem":"Índice de Vulnerabilidade Econômica Estrutural 
 function attachChartCursor(root,g,rows,series,X,Y,left,top,w,h){
  const guide=svg("line",{class:"chart-year-guide",x1:left,x2:left,y1:top,y2:top+h,"aria-hidden":"true","pointer-events":"none"});
  const markers=svg("g",{class:"chart-year-markers","aria-hidden":"true","pointer-events":"none"});
- const hit=svg("rect",{class:"chart-year-hit",x:left,y:top,width:w,height:h,fill:"transparent","aria-hidden":"true"});
+ const hit=svg("rect",{class:"chart-year-hit",x:left-4,y:top,width:w+8,height:h,fill:"transparent","pointer-events":"all","aria-hidden":"true"});
  guide.style.display="none";markers.style.display="none";g.append(guide,markers,hit);
  const tip=document.createElement("div");tip.className="chart-year-tooltip";tip.hidden=true;tip.setAttribute("aria-hidden","true");
  const live=document.createElement("span");live.className="chart-year-live";live.setAttribute("role","status");live.setAttribute("aria-live","polite");live.setAttribute("aria-atomic","true");
@@ -87,7 +87,7 @@ function attachChartCursor(root,g,rows,series,X,Y,left,top,w,h){
  function fromPointer(e){
   const matrix=g.getScreenCTM();if(!matrix)return;
   const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
-  if(p.x<left-1||p.x>left+w+1||p.y<top-1||p.y>top+h+1)return;
+  if(p.x<left-4||p.x>left+w+4||p.y<top-1||p.y>top+h+1)return;
   let best=0;for(let i=1;i<rows.length;i++)if(Math.abs(X(rows[i].ano)-p.x)<Math.abs(X(rows[best].ano)-p.x))best=i;
   keyboard=false;select(best,e.pointerType==="touch"&&e.type==="pointerdown");
  }

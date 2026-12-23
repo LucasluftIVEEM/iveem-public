@@ -2,6 +2,10 @@
 // A ajuda é local: não transmite perguntas, cliques ou outros dados.
 (() => {
  const terms = {
+  "IVEEM agregado": [
+    "Resultado geral do índice",
+    "Agregado significa reunir várias informações em um único resultado. É a média das quatro dimensões: CP, FF, BSOF e DEXT, cada uma com peso de 25%. Somamos os quatro escores e dividimos por quatro. O valor oficial não muda ao marcar ou desmarcar dimensões no gráfico. Quanto maior o resultado, maior a vulnerabilidade estrutural medida; não é uma probabilidade de crise."
+  ],
   "IVEEM": [
     "Índice de Vulnerabilidade Econômica Estrutural Municipal",
     "Reúne quatro dimensões da estrutura econômica municipal, com peso de 25% cada. Escore maior indica maior vulnerabilidade medida, não probabilidade de crise."
