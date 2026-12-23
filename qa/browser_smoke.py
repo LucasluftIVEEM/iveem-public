@@ -81,10 +81,13 @@ try:
         expect(page.locator('#sobre a[href="https://orcid.org/0009-0008-7414-8733"]')).to_be_visible()
         expect(page.locator('#dados a[href="https://github.com/LucasluftIVEEM/iveem-public"]')).to_be_visible()
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
-        expect(page.locator("#release-status")).to_contain_text(manifest["version"])
+        expect(page.locator("#release-status")).to_contain_text("Integridade dos dados conferida")
+        expect(page.locator("#release-status")).not_to_contain_text(manifest["version"])
+        expect(page.locator("#data-load-status")).not_to_contain_text(manifest["version"])
         expect(page.locator("#privacidade")).to_contain_text("Não solicitamos dados pessoais nem pagamentos")
         expect(page.locator("#privacidade")).to_contain_text("endereços IP")
-        expect(page.locator("#citation-text")).to_contain_text(manifest["version"])
+        expect(page.locator("#citation-text")).to_contain_text("LUFT, Lucas.")
+        expect(page.locator("#citation-text")).not_to_contain_text(manifest["version"])
         expect(page.locator("#export-report")).to_be_disabled()
         # FAQ: pesquisa sempre visível e lista recolhida por padrão.
         faq_list = page.locator("#faq-list")
@@ -261,6 +264,7 @@ try:
         page.locator("#municipio").select_option("4118451")
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("2006–2023")
         expect(page.locator("#quick-verdict")).to_be_visible()
+        expect(page.locator("#consulta-status")).not_to_contain_text(manifest["version"])
         expect(page.locator("#export-report")).to_be_enabled()
         for fmt in ("svg", "png"):
             with page.expect_download() as chart_download:
@@ -276,7 +280,7 @@ try:
         report = report_popup.value
         expect(report.locator("#iveem-report h1")).to_contain_text("Pato Bragado")
         expect(report.locator("#iveem-report table tbody tr")).to_have_count(18)
-        expect(report.locator("#iveem-report figure svg")).to_have_count(2)
+        expect(report.locator("#iveem-report figure > svg")).to_have_count(2)
         assert report.pdf(format="A4").startswith(b"%PDF")
         report.close()
         expect(page.locator("#dimension-selection-note")).to_be_hidden()
