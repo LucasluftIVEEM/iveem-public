@@ -82,6 +82,10 @@ try:
         expect(page.locator('#dados a[href="https://github.com/LucasluftIVEEM/iveem-public"]')).to_be_visible()
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#release-status")).to_contain_text(manifest["version"])
+        expect(page.locator("#privacidade")).to_contain_text("Não solicitamos dados pessoais nem pagamentos")
+        expect(page.locator("#privacidade")).to_contain_text("endereços IP")
+        expect(page.locator("#citation-text")).to_contain_text(manifest["version"])
+        expect(page.locator("#export-report")).to_be_disabled()
         # FAQ: pesquisa sempre visível e lista recolhida por padrão.
         faq_list = page.locator("#faq-list")
         expect(page.locator("#faq-search")).to_be_visible()
@@ -257,6 +261,24 @@ try:
         page.locator("#municipio").select_option("4118451")
         expect(page.locator("#period-summary [data-dimension=iveem]")).to_contain_text("2006–2023")
         expect(page.locator("#quick-verdict")).to_be_visible()
+        expect(page.locator("#export-report")).to_be_enabled()
+        for fmt in ("svg", "png"):
+            with page.expect_download() as chart_download:
+                page.locator('#download-chart-dim-plot button[data-format="'+fmt+'"]').click()
+            raw_chart = chart_download.value.path().read_bytes()
+            assert chart_download.value.suggested_filename.endswith("."+fmt)
+            if fmt == "svg":
+                assert b"IVEEM Paran" in raw_chart and b"2023" in raw_chart and b"chart-year-hit" not in raw_chart
+            else:
+                assert raw_chart.startswith(b"\x89PNG\r\n\x1a\n")
+        with page.expect_popup() as report_popup:
+            page.locator("#export-report").click()
+        report = report_popup.value
+        expect(report.locator("#iveem-report h1")).to_contain_text("Pato Bragado")
+        expect(report.locator("#iveem-report table tbody tr")).to_have_count(18)
+        expect(report.locator("#iveem-report figure svg")).to_have_count(2)
+        assert report.pdf(format="A4").startswith(b"%PDF")
+        report.close()
         expect(page.locator("#dimension-selection-note")).to_be_hidden()
         expect(page.locator("#full-scale-option")).to_be_hidden()
         expect(page.locator("#dim-plot svg")).to_have_attribute("data-scale-min", "0")
@@ -707,6 +729,7 @@ try:
         expect(ask("Qual o valor do IVEEM em 2023?")).to_contain_text("município")
         # The defense knowledge is bundled locally before the assistant starts.
         assert page.evaluate("window.IVEEM_DEFENSE_FAQ.length") == 94
+        page.locator("#assistant-reset").click()
         confirmation = ask("oque esse indice tem de diferente para os outros indices compostos tipo o firjam?")
         # Retain the original message element after the next response is appended.
         confirmation = page.locator("#assistant-messages .bot").nth(page.locator("#assistant-messages .bot").count() - 1)
