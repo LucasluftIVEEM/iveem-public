@@ -60,7 +60,11 @@ try:
         expect(page.locator('head link[rel="canonical"]')).to_have_attribute("href", "https://iveem.com.br/")
         expect(page.locator('head meta[name="robots"]')).to_have_attribute("content", "index,follow")
         expect(page.locator('head link[rel="icon"]')).to_have_attribute("href", "/assets/favicon.png")
+        expect(page.locator('head link[rel="shortcut icon"]')).to_have_attribute("href", "/favicon.ico")
+        fallback = page.request.get(urljoin(base, "favicon.ico"))
+        assert fallback.ok and fallback.body()[:8] == bytes([0, 0, 1, 0, 1, 0, 96, 96])
         icon = page.request.get(urljoin(base, "assets/favicon.png"))
+        assert fallback.body()[22:] == icon.body(), "Os ícones ICO e PNG devem representar a mesma marca"
         assert icon.ok and icon.body()[:8] == b"\x89PNG\r\n\x1a\n"
         assert int.from_bytes(icon.body()[16:20], "big") == int.from_bytes(icon.body()[20:24], "big") == 96
         expect(page.locator('head meta[name="description"]')).to_have_attribute("content", re.compile("399 municípios do Paraná"))

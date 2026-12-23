@@ -26,6 +26,16 @@ assert 'href="/assets/favicon.png"' in html, "Referência ao favicon PNG ausente
 favicon = get("assets/favicon.png")
 assert favicon == (ROOT / "assets" / "favicon.png").read_bytes(), "Favicon publicado difere da versão do repositório"
 assert favicon[:8] == b"\x89PNG\r\n\x1a\n" and int.from_bytes(favicon[16:20], "big") == int.from_bytes(favicon[20:24], "big") == 96
+assert 'href="/favicon.ico"' in html, "Referência ao favicon alternativo ausente"
+fallback = get("favicon.ico")
+assert fallback == (ROOT / "favicon.ico").read_bytes()
+assert fallback[:8] == bytes([0, 0, 1, 0, 1, 0, 96, 96]) and fallback[22:] == favicon
+robots = get("robots.txt").decode("utf-8")
+assert robots == "User-agent: *\nAllow: /\nSitemap: https://iveem.com.br/sitemap.xml\n", "Confira as permissões de rastreamento do favicon"
+for agent in ("Googlebot", "Googlebot-Image/1.0"):
+    request = Request(BASE + "assets/favicon.png", headers={"User-Agent": agent})
+    with urlopen(request, timeout=30) as response:
+        assert response.status == 200 and response.read() == favicon
 manifest = json.loads(get("release.json"))
 assert manifest["status"] == "released"
 assert manifest["version"] == expected["version"], (manifest.get("version"), expected["version"])
