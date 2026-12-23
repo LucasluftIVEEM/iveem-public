@@ -647,6 +647,11 @@ function initAssistant(){
   const comparison=short?" O IFGF examina aspectos da gestão fiscal municipal; o IVEEM inclui uma dimensão fiscal, mas seu objeto é mais amplo e diferente.":" Por exemplo, o IDHM avalia dimensões do desenvolvimento humano, e o IFDM acompanha aspectos socioeconômicos, como emprego e renda, educação e saúde.";
   return result("Boa pergunta! 🦉 O IVEEM não é necessariamente melhor do que outros índices. Depende do que você deseja investigar. Seu diferencial é procurar diagnosticar vulnerabilidades estruturais da economia municipal por meio de quatro dimensões: concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa."+comparison+" Um município pode apresentar bons indicadores de desenvolvimento e ainda depender fortemente de poucas atividades econômicas. O IVEEM ajuda a investigar essa outra questão. Os indicadores são complementares, não concorrentes diretos. Os testes de robustez do IVEEM não demonstram superioridade universal nem garantem capacidade de prever crises. Para defender superioridade em uma finalidade específica, seria necessário definir critérios e realizar uma comparação empírica apropriada. Recomendo escolher o indicador conforme a pergunta de pesquisa e examinar sua metodologia e limitações. 😊",[["Metodologia do IVEEM","#metodologia"],["Transparência científica","#transparencia"],["Perguntas e respostas","#perguntas"]]);
  }
+ function owlQuestion(q){
+  q=q.replace(/^(?:oi|ola|opa|bom dia|boa tarde|boa noite|boa madrugada)(?: marie)? /,"").replace(/^(?:marie|por favor) /,"").replace(/(?: por favor| marie)$/,"").replace(/\b(?:pq|porq|porque)\b/g,"por que").trim();
+  return /\bcoruj(?:a|inha|as|inhas)\b/.test(q)&&(/^(?:(?:uma|a) )?coruj(?:a|inha)$/.test(q)||/\b(?:por que|pra que|para que|simbolo|simboliza|representa|significa|significado|escolh\w*|motivo|mascote|logo|logotipo|icone|sabedoria|conhecimento|identidade visual|voce e|voce tem|marie e|assistente e)\b/.test(q))&&!/\b(?:municipio|cidade|escore|ranking|pib|populacao|exportacao|alimentacao|habitat|especie|predador|ave de rapina)\b/.test(q);
+ }
+ function owlAnswer(){return result("Boa pergunta! 🦉 A coruja foi escolhida como símbolo da Marie porque, em diferentes tradições culturais, especialmente na tradição ocidental associada à deusa Atena da mitologia grega, ela representa a sabedoria e o conhecimento. Na identidade da assistente, a coruja simboliza também a curiosidade, a observação cuidadosa, o pensamento crítico e a busca pelo aprendizado. Esses valores combinam com a proposta do IVEEM de aproximar o conhecimento científico da sociedade, de maneira gratuita e acessível. A ideia não é que a Marie saiba tudo, mas que incentive as pessoas a fazer perguntas, examinar evidências e reconhecer os limites do que sabemos. Afinal, aprender também é saber questionar! 😊");}
  function answer(raw){
   let q=knowledgeNorm(raw);if(!q)return unknown();
   // Conversational courtesy is separate from scientific intent recognition.
@@ -675,6 +680,7 @@ function initAssistant(){
   if(memeQuestion(q))return result((greeting?greeting+" ":"")+"Lá ele! 😂 Até a corujinha conhece esse meme. Mas e aí, qual é a sua dúvida sobre o IVEEM? 🦉");
   if(capabilitiesQuestion(q)){const out=capabilitiesAnswer();return greeting?{...out,message:greeting+" "+out.message}:out;}
   if(superiorityQuestion(q)){debateTopic=null;const out=superiorityAnswer(q);return greeting?{...out,message:greeting+" "+out.message}:out;}
+  if(owlQuestion(q)){debateTopic=null;const out=owlAnswer();return greeting?{...out,message:greeting+" "+out.message}:out;}
   const follow=debateAnswer(q);if(follow)return follow;
   debateTopic=null;
   const profile=authorAnswer(q);if(profile)return greeting?{...profile,message:greeting+" "+profile.message}:profile;
@@ -761,7 +767,7 @@ function initAssistant(){
  }
  function clarifyOrAnswer(raw,depth=0){
   // Reconhecer perguntas biográficas antes da correção de nomes de municípios.
-  if(superiorityQuestion(knowledgeNorm(raw))||memeQuestion(knowledgeNorm(raw))||capabilitiesQuestion(knowledgeNorm(raw))||authorAnswer(knowledgeNorm(raw))||findRepertoire(raw)||debateIntent(cleanRepertoireQuery(raw)))return answer(raw);
+  if(owlQuestion(knowledgeNorm(raw))||superiorityQuestion(knowledgeNorm(raw))||memeQuestion(knowledgeNorm(raw))||capabilitiesQuestion(knowledgeNorm(raw))||authorAnswer(knowledgeNorm(raw))||findRepertoire(raw)||debateIntent(cleanRepertoireQuery(raw)))return answer(raw);
   const suggestion=depth<3?spellingSuggestion(raw):null;
   if(!suggestion)return answer(raw);
   pendingClarification={...suggestion,depth};
