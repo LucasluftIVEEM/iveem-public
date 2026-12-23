@@ -97,6 +97,25 @@ try:
         expect(page.locator('#prevencao-golpes a[href="https://www.instagram.com/lucas.luft_/"]')).to_be_visible()
         expect(page.locator("#citation-text")).to_contain_text("LUFT, Lucas.")
         expect(page.locator("#citation-text")).not_to_contain_text(manifest["version"])
+        expect(page.locator("#citation-text")).not_to_contain_text("Ponta Grossa")
+        expected_access = page.evaluate('new Intl.DateTimeFormat("pt-BR",{day:"numeric",month:"short",year:"numeric"}).format(new Date())')
+        expect(page.locator("#citation-text")).to_contain_text("Acesso em: " + expected_access)
+        # Verifica que uma página mantida aberta atualiza a data local, sem fixar a data de publicação.
+        next_access = page.evaluate("""() => {
+            const RealDate = window.Date;
+            const tomorrow = new RealDate();
+            tomorrow.setDate(tomorrow.getDate()+1);
+            window.Date = class extends RealDate {
+                constructor(...args){ super(...(args.length ? args : [tomorrow.getTime()])); }
+            };
+            window.__restoreCitationDate = () => { window.Date = RealDate; };
+            window.dispatchEvent(new Event("focus"));
+            return new Intl.DateTimeFormat("pt-BR",{day:"numeric",month:"short",year:"numeric"}).format(new Date());
+        }""")
+        assert next_access != expected_access
+        expect(page.locator("#citation-text")).to_contain_text("Acesso em: " + next_access)
+        page.evaluate('window.__restoreCitationDate(); window.dispatchEvent(new Event("focus"));')
+        expect(page.locator("#citation-text")).to_contain_text("Acesso em: " + expected_access)
         expect(page.locator("#export-report")).to_be_disabled()
         # FAQ: pesquisa sempre visível e lista recolhida por padrão.
         faq_list = page.locator("#faq-list")

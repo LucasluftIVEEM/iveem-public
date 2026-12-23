@@ -114,7 +114,7 @@ document.addEventListener("pointerdown",e=>{
 // Exportações locais: não enviam a consulta, imagens ou relatórios a servidores.
 function downloadBlob(blob,name){const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
 function citation(includeVersion=false){
- return "LUFT, Lucas. IVEEM Paraná: Índice de Vulnerabilidade Econômica Estrutural Municipal (2006–2023). "+(includeVersion&&state.version?"Versão "+state.version+". ":"")+"Ponta Grossa, 2026. Disponível em: https://iveem.com.br/. Acesso em: "+new Intl.DateTimeFormat("pt-BR",{day:"numeric",month:"short",year:"numeric"}).format(new Date())+".";
+ return "LUFT, Lucas. IVEEM Paraná: Índice de Vulnerabilidade Econômica Estrutural Municipal (2006–2023). "+(includeVersion&&state.version?"Versão "+state.version+". ":"")+"2026. Disponível em: https://iveem.com.br/. Acesso em: "+new Intl.DateTimeFormat("pt-BR",{day:"numeric",month:"short",year:"numeric"}).format(new Date())+".";
 }
 function exportContext(){const pr=isPR(),a=Number(first.value),b=Number(last.value),code=city.value;return {pr,a,b,code,name:pr?"Paraná — médias municipais":catalog.get(code),period:a===b?String(a):a+"–"+b};}
 function scientificSvg(original,title,ctx,series){
@@ -172,7 +172,8 @@ function initExports(){
  if(!$("export-report"))return;
  for(const id of ["dim-plot","aggregate-plot","pr-plot"])for(const b of $("download-chart-"+id).querySelectorAll("button"))b.addEventListener("click",()=>downloadChart(id,b.dataset.format));
  $("export-report").addEventListener("click",showReport);
- $("copy-citation").addEventListener("click",async()=>{const text=citation(true);try{await navigator.clipboard.writeText(text);$("citation-status").textContent="Referência copiada.";}catch(e){const selection=window.getSelection(),range=document.createRange();$("citation-text").textContent=text;range.selectNodeContents($("citation-text"));selection.removeAllRanges();selection.addRange(range);$("citation-status").textContent="Referência completa selecionada. Use Ctrl+C ou a opção Copiar.";}});
+ const refreshCitation=()=>{$("citation-text").textContent=citation();};window.addEventListener("pageshow",refreshCitation);window.addEventListener("focus",refreshCitation);document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshCitation();});let citationDay=new Date().toDateString();setInterval(()=>{const today=new Date().toDateString();if(today!==citationDay){citationDay=today;refreshCitation();}},30000);
+ $("copy-citation").addEventListener("click",async()=>{refreshCitation();const text=citation(true);try{await navigator.clipboard.writeText(text);$("citation-status").textContent="Referência copiada.";}catch(e){const selection=window.getSelection(),range=document.createRange();$("citation-text").textContent=text;range.selectNodeContents($("citation-text"));selection.removeAllRanges();selection.addRange(range);$("citation-status").textContent="Referência completa selecionada. Use Ctrl+C ou a opção Copiar.";}});
  $("copy-public-link").addEventListener("click",async()=>{try{await navigator.clipboard.writeText("https://iveem.com.br/");$("public-link-status").textContent="Link copiado.";}catch(e){$("public-link-status").textContent="Compartilhe: https://iveem.com.br/";}});
  updateExportControls();
 }
