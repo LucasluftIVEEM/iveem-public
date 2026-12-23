@@ -532,13 +532,34 @@ function initAssistant(){
   const scored=faq.map(r=>{const w=words(r.question),n=terms.filter(t=>w.includes(t)).length;return {r,n,score:n/Math.max(terms.length,w.length,1)};}).sort((a,b)=>b.score-a.score||b.n-a.n);
   return scored[0]?.n>=2&&scored[0].score>=.8&&(!scored[1]||scored[0].score-scored[1].score>=.12)?scored[0].r:null;
  }
+ // Usa apenas o relógio local do dispositivo, sem geolocalização ou requisições externas.
+ function localClock(now=new Date()){
+  const hour=now.getHours(),period=hour<5?"madrugada":hour<12?"manha":hour<18?"tarde":"noite";
+  return {period,greeting:{madrugada:"Boa madrugada!",manha:"Bom dia!",tarde:"Boa tarde!",noite:"Boa noite!"}[period],time:new Intl.DateTimeFormat("pt-BR",{hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(now),date:new Intl.DateTimeFormat("pt-BR",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(now)};
+ }
+ function friendlyGreeting(key,onlyGreeting,now=new Date()){
+  const ordinary={"oi":"Oi!","ola":"Olá!","opa":"Olá!","e ai":"Olá!"};
+  if(ordinary[key])return ordinary[key];
+  const clock=localClock(now),expected={"bom dia":"manha","boa tarde":"tarde","boa noite":"noite","boa madrugada":"madrugada"}[key];
+  // Não corrigir o visitante se ele estiver desejando uma boa noite na madrugada.
+  const compatible=expected===clock.period||(clock.period==="madrugada"&&expected==="noite");
+  if(compatible||!onlyGreeting)return compatible?({"bom dia":"Bom dia!","boa tarde":"Boa tarde!","boa noite":"Boa noite!","boa madrugada":"Boa madrugada!"}[key]):clock.greeting;
+  if(clock.period==="madrugada"&&expected==="tarde"){
+   const japanHour=Number(new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Tokyo",hour:"2-digit",hourCycle:"h23"}).format(now));
+   if(japanHour>=12&&japanHour<18)return "Boa madrugada! 🦉 Boa tarde no Japão, talvez? 😄 Pelo relógio do seu dispositivo, são "+clock.time+".";
+  }
+  return clock.greeting+" 😄 Pelo relógio do seu dispositivo, são "+clock.time+". Será que nossos cumprimentos estão em fusos diferentes?";
+ }
  function answer(raw){
   let q=knowledgeNorm(raw);if(!q)return unknown();
   // Conversational courtesy is separate from scientific intent recognition.
-  const greetings={"bom dia":"Bom dia!","boa tarde":"Boa tarde!","boa noite":"Boa noite!","oi":"Oi!","ola":"Olá!","opa":"Olá!","e ai":"Olá!"};
   let greeting="";
-  const opening=q.match(/^(?:(?:oi|ola|opa|e ai)(?: marie)? )?(bom dia|boa tarde|boa noite)(?= |$)|^(oi|ola|opa|e ai)(?= |$)/);
-  if(opening){greeting=greetings[opening[1]||opening[2]];q=q.slice(opening[0].length).trim().replace(/^marie(?= |$)/,"").trim();}
+  const opening=q.match(/^(?:(?:oi|ola|opa|e ai)(?: marie)? )?(bom dia|boa tarde|boa noite|boa madrugada)(?= |$)|^(oi|ola|opa|e ai)(?= |$)/);
+  if(opening){q=q.slice(opening[0].length).trim().replace(/^marie(?= |$)/,"").trim();greeting=friendlyGreeting(opening[1]||opening[2],!q);}
+  const clockQuestion=q.replace(/^marie /,"").replace(/ por favor$/,"");
+  if(/^(?:que horas sao(?: agora)?|que horas e(?: agora)?|qual (?:e )?(?:o )?horario(?: de agora| atual)?|qual (?:e )?a hora(?: agora| atual)?|que dia e hoje|que dia (?:da semana )?e(?: hoje)?|qual (?:e )?(?:a )?data(?: de hoje| atual)?|qual (?:e )?o dia de hoje|qual (?:e )?o dia da semana(?: hoje)?|hoje e que dia|qual (?:e )?(?:a )?data e (?:a )?hora(?: de hoje| atual)?|qual (?:e )?(?:o )?dia e (?:a )?hora(?: de hoje)?)$/.test(clockQuestion)){
+   const c=localClock();return result((greeting?greeting+" ":"")+"Hoje é "+c.date+", e são "+c.time+", de acordo com o relógio e o fuso horário do seu dispositivo. 🦉 Qual é a sua dúvida sobre o IVEEM?");
+  }
   const social=/^(?:(?:tudo bem|tudo bom|como vai|como voce esta|como esta|como voce vai|tudo certo|tudo tranquilo)(?: e (?:voce|vc))?)$/;
   const welcome="Que bom ter você por aqui! 😊 Qual é a sua dúvida? Estou à disposição para ajudar.";
   if(greeting&&!q)return result(greeting+" "+welcome);

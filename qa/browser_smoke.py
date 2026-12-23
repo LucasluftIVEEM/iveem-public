@@ -728,10 +728,33 @@ try:
             page.locator("#assistant-input").fill(question)
             page.locator("#assistant-input").press("Enter")
             return page.locator("#assistant-messages .bot").last
-        for question, greeting in (("Bom dia!", "Bom dia!"), ("boa tarde", "Boa tarde!"), ("Boa noite, Marie!", "Boa noite!"), ("Oi", "Oi!"), ("Olá", "Olá!")):
-            response = ask(question)
-            expect(response).to_contain_text(greeting)
-            expect(response).to_contain_text("Qual é a sua dúvida?")
+        # Horário simulado, sem depender do fuso ou da hora do executor.
+        page.evaluate("""() => {
+            const RealDate = window.Date;
+            window.__setMarieClock = (h, m=0) => {
+                const stamp = new RealDate(2026, 11, 23, h, m).getTime();
+                window.Date = class extends RealDate {
+                    constructor(...args){ super(...(args.length ? args : [stamp])); }
+                };
+            };
+            window.__restoreMarieClock = () => { window.Date = RealDate; };
+        }""")
+        try:
+            for hour, question, greeting in ((8, "Bom dia!", "Bom dia!"), (14, "boa tarde", "Boa tarde!"), (21, "Boa noite, Marie!", "Boa noite!"), (9, "Oi", "Oi!"), (9, "Olá", "Olá!"), (1, "Boa madrugada!", "Boa madrugada!")):
+                page.evaluate("(h) => window.__setMarieClock(h)", hour)
+                response = ask(question)
+                expect(response).to_contain_text(greeting)
+                expect(response).to_contain_text("Qual é a sua dúvida?")
+            page.evaluate("window.__setMarieClock(1,55)")
+            expect(ask("boa tarde?")).to_contain_text("Boa madrugada!")
+            expect(page.locator("#assistant-messages .bot").last).to_contain_text("01:55")
+            expect(ask("Que horas são?")).to_contain_text("01:55")
+            expect(ask("Que dia é hoje?")).to_contain_text("23 de dezembro de 2026")
+            expect(ask("Boa tarde, Pato Bragado em 2023, por favor")).to_contain_text("0,4997")
+        finally:
+            page.evaluate("window.__restoreMarieClock()")
+        page.locator("#assistant-reset").click()
+        expect(ask("Olá!")).to_contain_text("Olá!")
         expect(page.locator("#assistant-disclaimer")).to_be_hidden()
         expect(page.locator("#assistant-privacy")).to_have_attribute("aria-expanded", "false")
         page.locator("#assistant-privacy").click()
