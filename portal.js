@@ -636,6 +636,17 @@ function initAssistant(){
  }
  function capabilitiesAnswer(){return result("Posso ajudar você a explorar o IVEEM de maneira simples e gratuita! 🦉\n\n• Consultar os resultados dos 399 municípios paranaenses, de 2006 a 2023.\n• Comparar municípios, anos e dimensões da vulnerabilidade econômica.\n• Explicar indicadores, conceitos econômicos, fórmulas e a metodologia do índice.\n• Discutir limitações, testes de robustez e perguntas sobre a pesquisa.\n• Apresentar possíveis caminhos para políticas públicas, sem confundir associação com causalidade.\n• Explicar a trajetória acadêmica do autor e indicar os recursos e contatos oficiais do projeto.\n\nFunciono localmente por regras e uma base de conhecimento, sem IA generativa. Não faço buscas livres na internet nem garanto respostas para todos os assuntos. Quando não consigo responder com segurança, procuro esclarecer a dúvida ou indicar uma fonte pertinente. 😊\n\nQue tal começarmos? Você pode perguntar, por exemplo: “O que é o IVEEM?”, “Qual é o IVEEM de Curitiba em 2023?” ou “Como funciona a concentração produtiva?”",[["Explorar resultados","#resultados"],["Conhecer a metodologia","#metodologia"],["Perguntas frequentes","#perguntas"]]);}
  function memeQuestion(q){return /^(?:la ele(?: mil vezes| 1000 vezes| mil| 1000)?|la nele)(?: (?:kkkk+|kk|haha(?:ha)*|rs(?:rs)*|marie))*$/.test(q.replace(/^marie /,"").trim());}
+ function superiorityQuestion(q){
+  q=q.replace(/^(?:oi|ola|bom dia|boa tarde|boa noite|boa madrugada)(?: marie)? /,"").replace(/^(?:marie|por favor) /,"").replace(/(?: por favor| marie)$/,"").replace(/\b(?:pq|porq|porque)\b/g,"por que").trim();
+  const idx="(?:o )?(?:iveem|(?:esse|este|o) indice)";
+  const comp="(?: (?:do que|que|em relacao a|em comparacao com|ao|aos|a) (?:o |os |a |as )?(?:ifdm|firjan|idhm|ifgf|outros indices(?: compostos)?|demais indices|outros indicadores|demais indicadores))?";
+  return new RegExp("^(?:(?:por que )?"+idx+" (?:e|seria|pode ser) (?:o )?(?:melhor|superior|mais confiavel|mais completo|mais preciso|mais robusto)"+comp+"(?: por que| mesmo)?|(?:por que|porque) (?:usar|escolher|preferir|utilizar) "+idx+"(?: (?:em vez de|ao inves de|no lugar de) (?:o |os )?(?:ifdm|firjan|idhm|ifgf|outros indices|outros indicadores))?|(?:qual|quais) (?:e |sao )?(?:o |os |a |as )?(?:diferenciais?|vantagens?|pontos fortes) (?:do|de|desse|deste) (?:iveem|indice)(?: em relacao aos outros indices)?|"+idx+" (?:supera|substitui|e superior a|e superior ao|e superior aos) (?:o |os )?(?:ifdm|firjan|idhm|ifgf|outros indices|demais indices)|(?:qual|o que) (?:e )?melhor (?:o )?(?:iveem ou (?:o )?(?:ifdm|firjan|idhm|ifgf)|(?:ifdm|firjan|idhm|ifgf) ou (?:o )?iveem))$").test(q);
+ }
+ function superiorityAnswer(q){
+  const short=/\b(?:ifgf)\b/.test(q);
+  const comparison=short?" O IFGF examina aspectos da gestão fiscal municipal; o IVEEM inclui uma dimensão fiscal, mas seu objeto é mais amplo e diferente.":" Por exemplo, o IDHM avalia dimensões do desenvolvimento humano, e o IFDM acompanha aspectos socioeconômicos, como emprego e renda, educação e saúde.";
+  return result("Boa pergunta! 🦉 O IVEEM não é necessariamente melhor do que outros índices. Depende do que você deseja investigar. Seu diferencial é procurar diagnosticar vulnerabilidades estruturais da economia municipal por meio de quatro dimensões: concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa."+comparison+" Um município pode apresentar bons indicadores de desenvolvimento e ainda depender fortemente de poucas atividades econômicas. O IVEEM ajuda a investigar essa outra questão. Os indicadores são complementares, não concorrentes diretos. Os testes de robustez do IVEEM não demonstram superioridade universal nem garantem capacidade de prever crises. Para defender superioridade em uma finalidade específica, seria necessário definir critérios e realizar uma comparação empírica apropriada. Recomendo escolher o indicador conforme a pergunta de pesquisa e examinar sua metodologia e limitações. 😊",[["Metodologia do IVEEM","#metodologia"],["Transparência científica","#transparencia"],["Perguntas e respostas","#perguntas"]]);
+ }
  function answer(raw){
   let q=knowledgeNorm(raw);if(!q)return unknown();
   // Conversational courtesy is separate from scientific intent recognition.
@@ -663,6 +674,7 @@ function initAssistant(){
   if(!q)return result((greeting?greeting+" ":"Olá! ")+welcome);
   if(memeQuestion(q))return result((greeting?greeting+" ":"")+"Lá ele! 😂 Até a corujinha conhece esse meme. Mas e aí, qual é a sua dúvida sobre o IVEEM? 🦉");
   if(capabilitiesQuestion(q)){const out=capabilitiesAnswer();return greeting?{...out,message:greeting+" "+out.message}:out;}
+  if(superiorityQuestion(q)){debateTopic=null;const out=superiorityAnswer(q);return greeting?{...out,message:greeting+" "+out.message}:out;}
   const follow=debateAnswer(q);if(follow)return follow;
   debateTopic=null;
   const profile=authorAnswer(q);if(profile)return greeting?{...profile,message:greeting+" "+profile.message}:profile;
@@ -749,7 +761,7 @@ function initAssistant(){
  }
  function clarifyOrAnswer(raw,depth=0){
   // Reconhecer perguntas biográficas antes da correção de nomes de municípios.
-  if(memeQuestion(knowledgeNorm(raw))||capabilitiesQuestion(knowledgeNorm(raw))||authorAnswer(knowledgeNorm(raw))||findRepertoire(raw)||debateIntent(cleanRepertoireQuery(raw)))return answer(raw);
+  if(superiorityQuestion(knowledgeNorm(raw))||memeQuestion(knowledgeNorm(raw))||capabilitiesQuestion(knowledgeNorm(raw))||authorAnswer(knowledgeNorm(raw))||findRepertoire(raw)||debateIntent(cleanRepertoireQuery(raw)))return answer(raw);
   const suggestion=depth<3?spellingSuggestion(raw):null;
   if(!suggestion)return answer(raw);
   pendingClarification={...suggestion,depth};
