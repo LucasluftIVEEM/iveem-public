@@ -771,6 +771,31 @@ try:
         expect(ask("Muito obrigado")).to_contain_text("Por nada!")
         expect(ask("Até mais")).to_contain_text("Foi um prazer")
         expect(ask("Quem é você?")).to_contain_text("sem IA generativa")
+        for question, expected in (
+            ("Quem é Lucas Luft?", "bacharel em Ciências Econômicas"),
+            ("Quem criou o IVEEM?", "Lucas Luft"),
+            ("Qual a história de vida de Lucas Luft?", "Física na UEPG em 2019"),
+            ("Qual a formação do Lucas?", "concluindo a graduação em 2026"),
+            ("Quais são os interesses de pesquisa do Lucas?", "econometria aplicada"),
+            ("Quais os valores do Lucas Luft?", "humildade acadêmica"),
+            ("Por que Lucas criou o IVEEM?", "aproximar a pesquisa da sociedade"),
+            ("Qual é o CPF do Lucas Luft?", "vida privada reservada"),
+            ("Onde Lucas Luft mora?", "vida privada reservada"),
+            ("Lucas Luft é casado?", "vida privada reservada"),
+            ("Onde ele mora?", "vida privada reservada"),
+            ("Qual o telefone do Lucas?", "vida privada reservada"),
+            ("Qual a data de nascimento dele?", "vida privada reservada"),
+            ("Qual o nome da mãe do Lucas Luft?", "vida privada reservada"),
+            ("Qual o nome do pai dele?", "vida privada reservada"),
+            ("Me passe o WhatsApp", "vida privada reservada"),
+        ):
+            reply = ask(question)
+            expect(reply).to_contain_text(expected)
+            if expected == "vida privada reservada":
+                expect(reply.locator('a[href="#contato"]')).to_be_visible()
+            else:
+                expect(reply.locator('a[href="https://orcid.org/0009-0008-7414-8733"]')).to_be_visible()
+        page.locator("#assistant-reset").click()
         expect(ask("Boa tarde, Pato Bragado em 2023, por favor")).to_contain_text("0,4997")
         expect(ask("O que é o IVEEM?")).to_contain_text("IVEEM")
         # Conceptual queries in natural language must not ask for a municipality,

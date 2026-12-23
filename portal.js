@@ -550,6 +550,33 @@ function initAssistant(){
   }
   return clock.greeting+" 😄 Pelo relógio do seu dispositivo, são "+clock.time+". Será que nossos cumprimentos estão em fusos diferentes?";
  }
+ // Perfil público do autor: somente informações acadêmicas e profissionais selecionadas.
+ const authorLinks=[["Sobre o autor","#lucas-luft"],["Currículo Lattes","https://busca-cv-lattes.cnpq.br/curriculo/4641673322979102"],["ORCID","https://orcid.org/0009-0008-7414-8733"],["Contato e perfis públicos","#contato"]];
+ const authorProfile={
+  introduction:"Lucas Luft é bacharel em Ciências Econômicas pela Universidade Estadual de Ponta Grossa (UEPG), formado em 2026, e autor do IVEEM. Sua trajetória acadêmica começou na área de Física e, posteriormente, ele direcionou seus estudos à Economia. Seus interesses incluem desenvolvimento econômico, instituições, políticas públicas e análise de dados. Criou o IVEEM a partir de sua monografia, orientada pela professora Augusta Pelinski Raiher, e desenvolveu este portal para tornar a pesquisa acessível gratuitamente à sociedade.",
+  trajectory:"Lucas iniciou seus estudos universitários em Física na UEPG em 2019 e depois migrou para Ciências Econômicas, concluindo a graduação em 2026. Durante a formação, adquiriu experiência prática em finanças públicas na UEPG, com atividades relacionadas à execução orçamentária, à documentação financeira e à conciliação. Sua monografia resultou no IVEEM, um índice de vulnerabilidade econômica estrutural dos municípios paranaenses. Ele pretende continuar sua formação acadêmica e desenvolver pesquisas aplicadas à realidade econômica brasileira.",
+  research:"Seus interesses acadêmicos incluem economia institucional, desenvolvimento econômico, políticas públicas, macroeconomia, econometria aplicada e análise de dados. Lucas busca compreender como estruturas produtivas, finanças públicas e instituições se relacionam com as condições de desenvolvimento regional. Seu objetivo profissional declarado é construir uma trajetória de pesquisa e ensino em Economia, com trabalhos rigorosos, verificáveis e úteis à sociedade.",
+  values:"Lucas afirma valorizar a humildade acadêmica, a honestidade intelectual, o pensamento crítico e a abertura a novas evidências. Para ele, reconhecer um erro e corrigi-lo faz parte do trabalho científico: nenhuma conclusão deve ser mantida apenas por orgulho ou convicção pessoal. Ele procura distinguir evidências, hipóteses e opiniões, respeitar interpretações divergentes e acolher críticas construtivas. Esses são compromissos que o próprio autor declara buscar, não uma avaliação independente de seu caráter.",
+  motivation:"O IVEEM nasceu da monografia de Ciências Econômicas de Lucas Luft na UEPG. Seu propósito é ajudar cidadãos, estudantes, pesquisadores e gestores a compreender características estruturais das economias municipais. O portal amplia o acesso aos resultados e apresenta metodologia, limitações, dados agregados e recursos educativos gratuitamente. Lucas entende que a divulgação científica deve aproximar a pesquisa da sociedade, sem transformar resultados descritivos em promessas ou conclusões causais não demonstradas.",
+  privacy:"Lucas Luft prefere manter sua vida privada reservada. Posso conversar sobre sua trajetória acadêmica, experiência profissional, pesquisas e os valores científicos que ele declara seguir, mas não divulgo informações íntimas, documentos pessoais, datas de nascimento, números de telefone particulares ou detalhes de familiares. 😊 Para assuntos profissionais, utilize os canais públicos do projeto."
+ };
+ function authorAnswer(q){
+  const named=/\b(?:lucas(?:\s+luft)?|luft|autor(?: do iveem| da pesquisa| do projeto| do site| da monografia)?|criador(?: do iveem| do portal| do site)?)\b/.test(q);
+  const privateTopic=/\b(?:idade|quantos anos|nascimento|nasceu|aniversario|mora|moradia|reside|residencia|onde vive|endereco|localizacao|cpf|rg|documentos? pessoais?|telefone|celular|whatsapp|email pessoal|familia\w*|pais dele|mae|pai|irmao|irma|filhos?|casado|solteiro|namor\w*|esposa|marido|religiao|religioso|politica partidaria|vota|partido|saude|doenca|diagnostico|medicamento|salario|quanto ganha|renda pessoal|patrimonio|conta bancaria|chave pix pessoal|vida amorosa|vida intima|vida pessoal|segredos?)\b/.test(q);
+  const followup=/\b(?:dele|dela|ele|seus pais|sua mae|seu pai)\b/.test(q);
+  const barePrivate=/^(?:(?:qual (?:e )?(?:a |o )?|me (?:diga|passe|informe) (?:a |o )?)?(?:idade|endereco|cpf|rg|telefone|celular|whatsapp|data de nascimento|nome (?:do pai|da mae|dos pais)|vida pessoal|email pessoal)(?: por favor)?|onde mora|quando nasceu|quantos anos tem)$/.test(q);
+  const creatorQuestion=/^(?:quem (?:e|foi) (?:o )?(?:autor|criador|responsavel)(?: (?:do|da) (?:iveem|projeto|pesquisa|site|portal|monografia))?|quem (?:criou|desenvolveu|fez|idealizou|fundou) (?:o )?(?:iveem|site|portal|projeto)|quem esta por tras (?:do|deste) (?:iveem|site|projeto|portal))$/.test(q);
+  if((privateTopic&&(named||followup))||barePrivate)return result(authorProfile.privacy,[["Canais públicos de contato","#contato"]]);
+  if(!named&&!creatorQuestion)return null;
+  if(/\b(?:pix|golpe\w*|fraude\w*|doa\w*|arrecada\w*|cobranca|pagamento|bc protege|registrato)\b/.test(q))return null;
+  if(/\b(?:lattes|orcid|linkedin|instagram|contato|email|falar com)\b/.test(q))return result("Os perfis acadêmicos e os canais públicos de contato de Lucas Luft estão disponíveis nestes links. Para assuntos relacionados ao IVEEM, prefira o e-mail oficial do projeto.",authorLinks);
+  if(/\b(?:carater|personalidade|humildade|valores|principios|etica|erros?|criticas?|mente aberta|cabeca aberta|pensamento critico|honestidade|como (?:ele|lucas) pensa|como e (?:o )?lucas)\b/.test(q))return result(authorProfile.values,authorLinks);
+  if(/\b(?:interesses|areas? de (?:pesquisa|estudo|atuacao)|linha de pesquisa|pesquisa sobre|objetivos? (?:academicos?|profissionais?)|carreira futura|planos? (?:academicos?|profissionais?)|mestrado|doutorado|pretende)\b/.test(q))return result(authorProfile.research,authorLinks);
+  if(/\b(?:trajetoria|historia(?: de vida)?|biografia|curriculo|formacao|graduacao|faculdade|universidade|estudou|estagio|experiencia|carreira|trabalho anterior|fisica|formado|formou|curso)\b/.test(q))return result(authorProfile.trajectory,authorLinks);
+  if(/\b(?:motivacao|motivo|por que|porque|pq|objetivo|proposito|criou|desenvolveu|idealizou)\b/.test(q)&&/\b(?:iveem|site|portal|projeto)\b/.test(q)&&!creatorQuestion)return result(authorProfile.motivation,authorLinks);
+  if(creatorQuestion||/^(?:(?:quem (?:e|foi)|me conte sobre|fale (?:um pouco )?sobre|conte sobre|conhece|o que voce sabe sobre|o que sabe sobre|me fale sobre) (?:o )?)?(?:lucas(?: luft)?|luft|o autor|autor do iveem|autor da pesquisa|criador do iveem)$/.test(q)||/\b(?:profissao|o que faz|trabalha com|economista|bacharel)\b/.test(q))return result(authorProfile.introduction,authorLinks);
+  return null;
+ }
  function answer(raw){
   let q=knowledgeNorm(raw);if(!q)return unknown();
   // Conversational courtesy is separate from scientific intent recognition.
@@ -575,6 +602,7 @@ function initAssistant(){
   // Retain scientific questions that follow a greeting, without greeting tokens.
   q=q.replace(/^(?:tudo bem|tudo bom|como vai|tudo certo)(?: e (?:voce|vc))?(?= |$)/,"").trim().replace(/^(?:marie|por favor)(?= |$)/,"").trim().replace(/(?: por favor| obrigado| obrigada)$/,"").trim();
   if(!q)return result((greeting?greeting+" ":"Olá! ")+welcome);
+  const profile=authorAnswer(q);if(profile)return greeting?{...profile,message:greeting+" "+profile.message}:profile;
   const padded=" "+q+" ";
   // General scientific questions must not fall through to a municipal score query.
   const generalComparison=/\b(?:iveem|esse indice|este indice|o indice)\b/.test(q)&&/\b(?:difer\w*|distingu\w*|compar\w*|versus|vs)\b/.test(q)&&/\b(?:outros? indices|outr[oa]s? indicadore?s?|outro indice|indices compostos|ifdm|firjan|idhm|indices de desenvolvimento)\b/.test(q)&&!/\b(?:19|20)\d{2}\b|\b(?:ranking|escore|escores|valor numerico|calcule|calcular|consulta selecionada)\b/.test(q)&&!names.some(n=>padded.includes(" "+n.n+" ")||padded.includes(" "+n.code+" "));
@@ -655,6 +683,8 @@ function initAssistant(){
   return result(lines.join("\n\n"),[[policy?"Possibilidades de ação no portal":targets.length===2?"Abrir comparador":"Consultar resultados no portal",href],["Metodologia","#metodologia"]]);
  }
  function clarifyOrAnswer(raw,depth=0){
+  // Reconhecer perguntas biográficas antes da correção de nomes de municípios.
+  if(authorAnswer(knowledgeNorm(raw)))return answer(raw);
   const suggestion=depth<3?spellingSuggestion(raw):null;
   if(!suggestion)return answer(raw);
   pendingClarification={...suggestion,depth};
