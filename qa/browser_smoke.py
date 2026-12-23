@@ -89,6 +89,10 @@ try:
         expect(page.locator("#prevencao-golpes")).to_contain_text("Não faça pagamentos em nome do IVEEM")
         expect(page.locator("#prevencao-golpes")).to_contain_text("Mecanismo Especial de Devolução")
         expect(page.locator("#prevencao-golpes")).to_contain_text("não é garantida")
+        expect(page.locator("#prevencao-golpes")).to_contain_text("BC PROTEGE+")
+        expect(page.locator('#prevencao-golpes a[href="https://www.gov.br/pt-br/servicos/proteger-se-com-o-bc-protege"]')).to_have_attribute("target", "_blank")
+        expect(page.locator('#prevencao-golpes a[href="https://www.bcb.gov.br/meubc/relatoriocontasrelacionamentos/"]')).to_be_visible()
+        expect(page.locator("#prevencao-golpes")).to_contain_text("não impede todos os tipos de fraude")
         expect(page.locator('#prevencao-golpes a[href="https://www.policiacivil.pr.gov.br/servicos/Servicos/BOs/Registrar-Boletim-de-Ocorrencia-de-estelionato-JGoMW930"]')).to_have_attribute("target", "_blank")
         expect(page.locator('#prevencao-golpes a[href="https://www.instagram.com/lucas.luft_/"]')).to_be_visible()
         expect(page.locator("#citation-text")).to_contain_text("LUFT, Lucas.")
@@ -738,6 +742,10 @@ try:
         expect(ask("Qual o valor do IVEEM em 2023?")).to_contain_text("município")
         # The defense knowledge is bundled locally before the assistant starts.
         assert page.evaluate("window.IVEEM_DEFENSE_FAQ.length") == 94
+        for question in ("O que é BC Protege+?", "Meu CPF vazou", "Como proteger meu CPF?", "O que é Registrato?"):
+            reply = ask(question)
+            expect(reply).to_contain_text("BC PROTEGE+")
+            expect(reply.locator('a[href="https://www.gov.br/pt-br/servicos/proteger-se-com-o-bc-protege"]')).to_be_visible()
         for question in ("O IVEEM tem chave Pix?", "Posso fazer uma doação?", "Recebi um golpe em nome do projeto"):
             reply = ask(question)
             expect(reply).to_contain_text("não possui vaquinha")
