@@ -552,13 +552,16 @@ function initAssistant(){
   const p=document.createElement("p");item.append(p);
   const scroll=()=>{log.scrollTop=log.scrollHeight;};
   function appendActions(){for(const [label,href] of links){const link=document.createElement("a");link.href=href;link.textContent=label;if(href.startsWith("#"))link.addEventListener("click",()=>setOpen(false,false));item.append(link);}if(choices.length){const group=document.createElement("div");group.className="assistant-choices";for(const [label,value] of choices){const btn=document.createElement("button");btn.type="button";btn.textContent=label;btn.addEventListener("click",()=>{if(btn.disabled)return;send(value);input.focus();});group.append(btn);}item.append(group);}}
-  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if(!animate||reduce||panel.hidden){p.textContent=content;appendActions();log.append(item);while(log.children.length>40)log.firstElementChild.remove();scroll();return;}
+  // The visitor can skip progressive text explicitly, even on devices with reduced motion enabled.
+  if(!animate||panel.hidden){p.textContent=content;appendActions();log.append(item);while(log.children.length>40)log.firstElementChild.remove();scroll();return;}
   item.setAttribute("aria-busy","true");log.append(item);while(log.children.length>40)log.firstElementChild.remove();
-  const chars=Array.from(content),duration=Math.min(3200,Math.max(280,chars.length*8));let frame=0,start=null,done=false;
-  const finish=()=>{if(done)return;done=true;cancelAnimationFrame(frame);p.textContent=content;appendActions();item.removeAttribute("aria-busy");activeTyping=null;scroll();};
-  activeTyping={finish};
-  function tick(now){if(start===null)start=now;const elapsed=now-start;const count=Math.min(chars.length,Math.max(1,Math.ceil(chars.length*elapsed/duration)));p.textContent=chars.slice(0,count).join("");scroll();if(count>=chars.length)finish();else frame=requestAnimationFrame(tick);}
+  const chars=Array.from(content),duration=Math.min(9000,Math.max(650,chars.length*22)),leadIn=220;let frame=0,start=null,done=false;
+  p.textContent="Digitando…";
+  const skip=document.createElement("div");skip.className="assistant-choices";
+  const skipButton=document.createElement("button");skipButton.type="button";skipButton.textContent="Exibir resposta completa";skip.append(skipButton);item.append(skip);
+  const finish=()=>{if(done)return;done=true;cancelAnimationFrame(frame);p.textContent=content;skip.remove();appendActions();item.removeAttribute("aria-busy");activeTyping=null;scroll();};
+  activeTyping={finish};skipButton.addEventListener("click",finish);scroll();
+  function tick(now){if(start===null)start=now;const elapsed=now-start-leadIn;if(elapsed<0){frame=requestAnimationFrame(tick);return;}const count=Math.min(chars.length,Math.max(1,Math.ceil(chars.length*elapsed/duration)));p.textContent=chars.slice(0,count).join("");scroll();if(count>=chars.length)finish();else frame=requestAnimationFrame(tick);}
   frame=requestAnimationFrame(tick);
  }
  let privacyTimer=null,privacySeen=false;
