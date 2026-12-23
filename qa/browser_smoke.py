@@ -774,7 +774,11 @@ try:
         for question, expected in (
             ("Quem é Lucas Luft?", "bacharel em Ciências Econômicas"),
             ("Quem criou o IVEEM?", "Lucas Luft"),
-            ("Qual a história de vida de Lucas Luft?", "Física na UEPG em 2019"),
+            ("Qual a história de vida de Lucas Luft?", "interior do Paraná"),
+            ("Você acha que Lucas Luft é confiável?", "humildade acadêmica"),
+            ("Posso confiar no Lucas Luft?", "não sou uma avaliadora independente"),
+            ("Ele é confiável?", "verificação"),
+            ("Qual a origem do Lucas Luft?", "começou a trabalhar ainda criança"),
             ("Qual a formação do Lucas?", "concluindo a graduação em 2026"),
             ("Quais são os interesses de pesquisa do Lucas?", "econometria aplicada"),
             ("Quais os valores do Lucas Luft?", "humildade acadêmica"),
