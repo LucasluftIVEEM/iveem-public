@@ -778,7 +778,7 @@ try:
             ("Você acha que Lucas Luft é confiável?", "humildade acadêmica"),
             ("Posso confiar no Lucas Luft?", "não sou uma avaliadora independente"),
             ("Ele é confiável?", "verificação"),
-            ("Qual a origem do Lucas Luft?", "começou a trabalhar ainda criança"),
+            ("Qual a origem do Lucas Luft?", "Começou a trabalhar ainda criança"),
             ("Qual a formação do Lucas?", "concluindo a graduação em 2026"),
             ("Quais são os interesses de pesquisa do Lucas?", "econometria aplicada"),
             ("Quais os valores do Lucas Luft?", "humildade acadêmica"),
@@ -817,6 +817,21 @@ try:
         expect(ask("Qual o valor do IVEEM em 2023?")).to_contain_text("município")
         # The defense knowledge is bundled locally before the assistant starts.
         assert page.evaluate("window.IVEEM_DEFENSE_FAQ.length") == 94
+        assert page.evaluate("window.IVEEM_MARIE_REPERTOIRE.length") >= 100
+        assert page.evaluate(r"""() => {
+            const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+            return new Set([...window.IVEEM_MARIE_REPERTOIRE.flatMap(r=>[r.q,...r.aliases]),...window.IVEEM_DEFENSE_FAQ.flatMap(r=>[r.q,...r.aliases]),...Array.from(document.querySelectorAll('.faq-item summary'),e=>e.textContent)].map(norm)).size;
+        }""") >= 500
+        expect(ask("por que devo confiar no iveem?")).to_contain_text("Você não precisa confiar cegamente")
+        expect(ask("Discordo")).to_contain_text("um contraponto importante")
+        expect(ask("Como verificar?")).to_contain_text("Confira a seção indicada")
+        expect(ask("O Google validar o site prova que o índice é correto?")).to_contain_text("Não avaliam a qualidade científica")
+        expect(ask("O que é endogeneidade?")).to_contain_text("variáveis omitidas")
+        expect(ask("Qual a fórmula do DEXT?")).to_contain_text("VAF")
+        expect(ask("O IVEEM é certificado?")).to_contain_text("Não há certificação independente")
+        expect(ask("Posso usar o IVEEM no meu TCC?")).to_contain_text("formule uma pergunta própria")
+        expect(ask("Lucas está escrevendo um livro?")).to_contain_text("futuras gerações")
+        page.locator("#assistant-reset").click()
         for question in ("O que é BC Protege+?", "Meu CPF vazou", "Como proteger meu CPF?", "O que é Registrato?"):
             reply = ask(question)
             expect(reply).to_contain_text("BC PROTEGE+")
