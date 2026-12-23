@@ -682,8 +682,6 @@ try:
         expect(page.locator("#assistant-disclaimer")).to_be_hidden()
         expect(ask("Olá, Marie, tudo bem?")).to_contain_text("pronta para ajudar")
         for question in ("por que seu nome é Marie?", "Pq você se chama Marie?", "Marie, por que escolheram esse nome?" , "Qual a origem do seu nome?", "Quem foi Marie Curie?"):
-            if question == "Marie, por que escolheram esse nome?":
-                question = "Marie, por que escolheram o nome Marie?"
             reply = ask(question)
             expect(reply).to_contain_text("Marie Skłodowska-Curie")
             expect(reply).to_contain_text("Física (1903) e Química (1911)")

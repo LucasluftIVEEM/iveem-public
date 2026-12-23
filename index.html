@@ -452,7 +452,7 @@ window.addEventListener("storage",e=>{if(e.key!==key&&e.key!==null)return;choice
   const params=new URLSearchParams(location.search);const y=(key,fallback)=>/^(200[6-9]|201[0-9]|202[0-3])$/.test(params.get(key)||"")?params.get(key):fallback;start.value=y("inicio","");end.value=y("fim","");if(start.value&&end.value&&Number(start.value)>Number(end.value)){start.value="";end.value="";}
   search.addEventListener("input",filter);select.addEventListener("change",display);start.addEventListener("change",display);end.addEventListener("change",display);filter();const code=params.get("municipio");if(cities.some(x=>x[0]===code)){select.value=code;display();}else{select.value="";display();}
 })();
-</script><script src="assets/marie-banca.js?v=20261222-2" defer></script><script src="portal.js?v=20261223-35" defer></script>
+</script><script src="assets/marie-banca.js?v=20261222-2" defer></script><script src="portal.js?v=20261223-36" defer></script>
 <script src="assets/glossario.js?v=20261223-5" defer></script>
 <script>(()=>{const b=document.getElementById("nav-toggle"),n=document.getElementById("main-nav");function set(open){b.setAttribute("aria-expanded",String(open));n.classList.toggle("open",open);}b.addEventListener("click",()=>set(b.getAttribute("aria-expanded")!=="true"));n.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>set(false)));document.addEventListener("keydown",e=>{if(e.key==="Escape"&&b.getAttribute("aria-expanded")==="true"){set(false);b.focus();}});})();</script>
 
