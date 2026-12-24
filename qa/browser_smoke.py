@@ -805,7 +805,7 @@ try:
             ("Qual a história de vida de Lucas Luft?", "interior do Paraná"),
             ("Você acha que Lucas Luft é confiável?", "humildade acadêmica"),
             ("Posso confiar no Lucas Luft?", "não sou uma avaliadora independente"),
-            ("Ele é confiável?", "verificação"),
+            ("Ele é confiável?", "não sou uma avaliadora independente"),
             ("Qual a origem do Lucas Luft?", "Começou a trabalhar ainda criança"),
             ("Qual a formação do Lucas?", "concluindo a graduação em 2026"),
             ("Quais são os interesses de pesquisa do Lucas?", "econometria aplicada"),

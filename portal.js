@@ -464,7 +464,7 @@ function initAssistant(){
   const scored=defense.map(r=>{let best=0,matched=0;for(const phrase of [r.q,...r.aliases]){const w=words(phrase),n=terms.filter(t=>w.includes(t)).length;const score=n/Math.max(terms.length,w.length,1);if(score>best){best=score;matched=n;}}return {r,score:best,n:matched};}).sort((a,b)=>b.score-a.score||b.n-a.n);
   return scored[0]?.n>=2&&scored[0].score>=.85&&(!scored[1]||scored[0].score-scored[1].score>=.15)?scored[0].r:null;
  }
- const faqRoot=document.querySelector(".faq-item")?document:new DOMParser().parseFromString(window.IVEEM_FAQ_HTML||"","text/html");const faq=[...faqRoot.querySelectorAll(".faq-item")].map(el=>({question:el.querySelector("summary")?.textContent||"",answer:[...el.querySelectorAll("p")].map(p=>p.textContent).join("\n"),id:el.dataset.faqId})).filter(r=>r.question&&r.answer);
+ const faqRoot=window.IVEEM_FAQ_HTML?new DOMParser().parseFromString(window.IVEEM_FAQ_HTML,"text/html"):document;const faq=[...faqRoot.querySelectorAll(".faq-item")].map(el=>({question:el.querySelector("summary")?.textContent||"",answer:[...el.querySelectorAll("p")].map(p=>p.textContent).join("\n"),id:el.dataset.faqId})).filter(r=>r.question&&r.answer);
  const repertoire=Array.isArray(window.IVEEM_MARIE_REPERTOIRE)?window.IVEEM_MARIE_REPERTOIRE:[];
  const repertoireExact=new Map();
  for(const r of repertoire)for(const phrase of [r.q,...r.aliases])repertoireExact.set(knowledgeNorm(phrase),r);

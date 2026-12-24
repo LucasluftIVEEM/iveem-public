@@ -211,6 +211,24 @@ with sync_playwright() as p:
         expect(ip.locator("main h1")).to_have_text(headline)
         expect(ip.locator("#iveem-language-note")).to_be_visible()
         assert ip.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), locale
+    # Native Marie answers known translated FAQ questions without a browser translator.
+    for locale, question, expected in (
+        ("en-US", "What does IVEEM stand for?", "Municipal Structural Economic Vulnerability Index"),
+        ("es", "¿Cómo se calcula el IVEEM?", "25%"),
+        ("fr", "L’IVEEM prévoit-il les crises économiques ?", "Non."),
+        ("zh", "IVEEM如何计算？", "25%"),
+        ("ar", "كيف يُحسب مؤشر IVEEM؟", "25%"),
+    ):
+        ip.locator("#iveem-language-control summary").click()
+        ip.locator("#iveem-language-control select").select_option(locale)
+        ip.goto(BASE+"/perguntas/",wait_until="networkidle")
+        ip.locator("#assistant-launch").click()
+        ip.locator("#assistant-input").fill(question)
+        ip.locator("#assistant-input").press("Enter")
+        reply = ip.locator("#assistant-messages .bot").last
+        expect(reply).not_to_have_attribute("aria-busy","true",timeout=12000)
+        expect(reply).to_contain_text(expected)
+        ip.locator("#assistant-close").click()
     intl.close()
     browser.close()
 print("OK: integridade, sintaxe, 10 rotas, Marie, mapa, gráficos, comparador, CSV, FAQ, tema e navegação móvel.")
