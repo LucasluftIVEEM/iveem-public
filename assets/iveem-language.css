@@ -12,5 +12,9 @@
 #iveem-language-note[hidden]{display:none}
 #iveem-language-note button{background:transparent;border:1px solid var(--control,#667d91);border-radius:6px;color:inherit;min-height:32px;cursor:pointer}
 @media(max-width:1100px){.header .wrap>#iveem-language-control{order:1;position:static}.header .wrap>#iveem-language-control .iveem-language-options{top:64px;right:0}.header .wrap>#iveem-language-control>summary{min-height:44px;padding:5px;gap:3px}}
-@media(max-width:420px){.header .wrap>#iveem-language-control>summary span{display:none}.header .wrap>#iveem-language-control>summary{min-width:38px}.header .wrap>.theme-control>summary{gap:3px}.header .wrap{column-gap:4px}}
-@media(min-width:1101px) and (max-width:1450px){.header .nav>#iveem-language-control>summary span{display:none}.header .nav{gap:6px!important}}
+@media(max-width:420px){.header .wrap>#iveem-language-control>summary .iveem-language-code{display:none}.header .wrap>#iveem-language-control>summary{min-width:38px}.header .wrap>.theme-control>summary{gap:3px}.header .wrap{column-gap:4px}}
+@media(min-width:1101px) and (max-width:1450px){.header .nav>#iveem-language-control>summary .iveem-language-code{display:none}.header .nav{gap:6px!important}}
+
+#iveem-language-control .iveem-flag{font-size:1.15rem;line-height:1;display:inline-block;flex:none;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+#iveem-language-control .iveem-flag[hidden]{display:none!important}
+#iveem-language-control .iveem-language-code{font-size:.72rem}
