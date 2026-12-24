@@ -526,7 +526,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Ano focal dos detalhes": [
     "Reference year for details",
-    "Ano focal dos detalhes"
+    "Ano de referência dos pormenores"
   ],
   "Atenção à interpretação": [
     "Interpretation caveat",
@@ -1186,7 +1186,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Escolha dois anos distintos.": [
     "Choose two different years.",
-    "Escolha dois anos distintos."
+    "Escolha dois anos diferentes."
   ],
   "Ano A": [
     "Year A",
@@ -1242,7 +1242,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Estatísticas descritivas anuais dos escores municipais": [
     "Annual descriptive statistics for municipal scores",
-    "Estatísticas descritivas anuais dos escores municipais"
+    "Estatísticas descritivas anuais das pontuações municipais"
   ],
   "Indicador": [
     "Indicator",
@@ -1274,7 +1274,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Limites da visão estadual": [
     "Limitations of the state overview",
-    "Limites da visão estadual"
+    "Limites da visão do estado"
   ],
   "Melhorou ou piorou?": [
     "Did it improve or worsen?",
@@ -1370,7 +1370,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Nenhum ano com escore disponível. Ausências não equivalem a zero.": [
     "No year has an available score. Missing observations are not zero.",
-    "Nenhum ano com escore disponível. Ausências não equivalem a zero."
+    "Nenhum ano com pontuação disponível. Os dados em falta não equivalem a zero."
   ],
   "Média dos escores anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é porcentagem de exportações.": [
     "Mean of annual external exposure scores, combining normalized export intensity and sectoral exposure; it is not a percentage of exports.",
@@ -1426,7 +1426,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Os dois escores são iguais na precisão numérica disponível.": [
     "Both scores are equal at the available numerical precision.",
-    "Os dois escores são iguais na precisão numérica disponível."
+    "As duas pontuações são iguais à precisão numérica disponível."
   ],
   "Mede quanto o emprego formal elegível se concentra em poucas divisões CNAE (HHI reescalado).": [
     "Measures how heavily eligible formal employment is concentrated in a few CNAE divisions (rescaled HHI).",
@@ -5450,6 +5450,46 @@ window.IVEEM_NATIVE_EXTRA={
     "bn": "সংখ্যার আর্কাইভ",
     "id": "Arsip edisi",
     "ur": "شماروں کا ذخیرہ"
+  },
+  "Concentração produtiva (CP)": {
+    "es": "Concentración productiva (CP)",
+    "fr": "Concentration productive (CP)",
+    "zh": "生产集中度 (CP)",
+    "hi": "उत्पादन संकेंद्रण (CP)",
+    "ar": "التركز الإنتاجي (CP)",
+    "bn": "উৎপাদন কেন্দ্রীভবন (CP)",
+    "id": "Konsentrasi produksi (CP)",
+    "ur": "پیداواری ارتکاز (CP)"
+  },
+  "Fragilidade fiscal (FF)": {
+    "es": "Fragilidad fiscal (FF)",
+    "fr": "Fragilité budgétaire (FF)",
+    "zh": "财政脆弱性 (FF)",
+    "hi": "राजकोषीय कमजोरी (FF)",
+    "ar": "الهشاشة المالية العامة (FF)",
+    "bn": "রাজস্বগত ভঙ্গুরতা (FF)",
+    "id": "Kerapuhan fiskal (FF)",
+    "ur": "مالیاتی کمزوری (FF)"
+  },
+  "Baixa sofisticação setorial (BSOF)": {
+    "es": "Baja sofisticación sectorial (BSOF)",
+    "fr": "Faible sophistication sectorielle (BSOF)",
+    "zh": "低产业复杂程度 (BSOF)",
+    "hi": "क्षेत्रीय परिष्कार का निम्न स्तर (BSOF)",
+    "ar": "انخفاض التطور القطاعي (BSOF)",
+    "bn": "খাতগত পরিশীলনের নিম্ন মাত্রা (BSOF)",
+    "id": "Rendahnya kecanggihan sektoral (BSOF)",
+    "ur": "شعبہ جاتی ترقی یافتگی کی کم سطح (BSOF)"
+  },
+  "Exposição externa (DEXT)": {
+    "es": "Exposición externa (DEXT)",
+    "fr": "Exposition externe (DEXT)",
+    "zh": "外部暴露程度 (DEXT)",
+    "hi": "बाहरी जोखिमों के प्रति अनावरण (DEXT)",
+    "ar": "التعرض للعوامل الخارجية (DEXT)",
+    "bn": "বাহ্যিক প্রভাবের সংস্পর্শ (DEXT)",
+    "id": "Paparan eksternal (DEXT)",
+    "ur": "بیرونی عوامل سے متاثر ہونے کی سطح (DEXT)"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
@@ -5520,5 +5560,194 @@ window.IVEEM_HYBRID_NOTICES={
     "download": "IVEEM کے اپنے تراجم دکھائے جا رہے ہیں۔ دیگر حصوں کے لیے آلہ ترجمے کا ماڈل ڈاؤن لوڈ کر سکتا ہے۔",
     "preparing": "مقامی ترجمہ تیار ہو رہا ہے؛ IVEEM کے تراجم دستیاب ہیں۔",
     "active": "مخلوط ترجمہ: IVEEM کے اپنے تراجم کو ترجیح ہے؛ دیگر مناسب حصے مشینی ترجمے سے دکھائے جا سکتے ہیں۔ کچھ حصے پرتگالی میں رہیں گے۔ اصل پرتگالی نسخہ مستند حوالہ ہے۔"
+  }
+};
+window.IVEEM_LOCALIZED_PATTERNS={
+  "^Escala completa: (.+)$": {
+    "pt-PT": "Escala completa: {1}",
+    "es": "Escala completa: {1}",
+    "fr": "Échelle complète : {1}",
+    "zh": "完整量表：{1}",
+    "hi": "पूर्ण पैमाना: {1}",
+    "ar": "المقياس الكامل: {1}",
+    "bn": "সম্পূর্ণ স্কেল: {1}",
+    "id": "Skala penuh: {1}",
+    "ur": "مکمل پیمانہ: {1}"
+  },
+  "^Escala automática: (.+)$": {
+    "pt-PT": "Escala automática: {1}",
+    "es": "Escala automática: {1}",
+    "fr": "Échelle automatique : {1}",
+    "zh": "自动量表：{1}",
+    "hi": "स्वचालित पैमाना: {1}",
+    "ar": "المقياس التلقائي: {1}",
+    "bn": "স্বয়ংক্রিয় স্কেল: {1}",
+    "id": "Skala otomatis: {1}",
+    "ur": "خودکار پیمانہ: {1}"
+  },
+  "^Melhorou ou piorou entre (20\\d{2}) e (20\\d{2})\\?$": {
+    "pt-PT": "A vulnerabilidade melhorou ou piorou entre {1} e {2}?",
+    "es": "¿Mejoró o empeoró la vulnerabilidad entre {1} y {2}?",
+    "fr": "La vulnérabilité s’est-elle améliorée ou détériorée entre {1} et {2} ?",
+    "zh": "{1}至{2}年间脆弱性改善还是恶化？",
+    "hi": "क्या {1} और {2} के बीच संवेदनशीलता में सुधार हुआ या बिगड़ाव?",
+    "ar": "هل تحسنت الهشاشة أم ازدادت بين {1} و{2}؟",
+    "bn": "{1} থেকে {2} সালের মধ্যে ভঙ্গুরতার উন্নতি নাকি অবনতি হয়েছে?",
+    "id": "Apakah kerentanan membaik atau memburuk antara {1} dan {2}?",
+    "ur": "کیا {1} اور {2} کے درمیان کمزوری میں بہتری ہوئی یا اضافہ ہوا؟"
+  },
+  "^Como está a vulnerabilidade em (20\\d{2})\\?$": {
+    "pt-PT": "Como está a vulnerabilidade em {1}?",
+    "es": "¿Cuál es el nivel de vulnerabilidad en {1}?",
+    "fr": "Quel est le niveau de vulnérabilité en {1} ?",
+    "zh": "{1}年的脆弱性水平如何？",
+    "hi": "{1} में संवेदनशीलता का स्तर क्या है?",
+    "ar": "ما مستوى الهشاشة في {1}؟",
+    "bn": "{1} সালে ভঙ্গুরতার মাত্রা কী?",
+    "id": "Bagaimana tingkat kerentanan pada {1}?",
+    "ur": "{1} میں کمزوری کی سطح کیا ہے؟"
+  },
+  "^O que pode melhorar em (.+)\\?$": {
+    "pt-PT": "O que pode melhorar em {1}?",
+    "es": "¿Qué puede mejorar en {1}?",
+    "fr": "Que peut-on améliorer à {1} ?",
+    "zh": "{1}有哪些方面可以改善？",
+    "hi": "{1} में क्या सुधार हो सकता है?",
+    "ar": "ما الذي يمكن تحسينه في {1}؟",
+    "bn": "{1}-এ কী উন্নত করা যেতে পারে?",
+    "id": "Apa yang dapat diperbaiki di {1}?",
+    "ur": "{1} میں کیا بہتر ہو سکتا ہے؟"
+  },
+  "^A vulnerabilidade de (.+) diminuiu \\(melhora no IVEEM\\)\\.$": {
+    "pt-PT": "A vulnerabilidade medida de {1} diminuiu (melhoria no IVEEM).",
+    "es": "La vulnerabilidad medida de {1} disminuyó (mejora en el IVEEM).",
+    "fr": "La vulnérabilité mesurée à {1} a diminué (amélioration de l’IVEEM).",
+    "zh": "{1}的测得脆弱性下降（IVEEM改善）。",
+    "hi": "{1} की मापी गई संवेदनशीलता घटी (IVEEM में सुधार)।",
+    "ar": "انخفضت الهشاشة المقاسة في {1} (تحسن IVEEM).",
+    "bn": "{1}-এর পরিমাপিত ভঙ্গুরতা কমেছে (IVEEM-এর উন্নতি)।",
+    "id": "Kerentanan terukur di {1} menurun (perbaikan IVEEM).",
+    "ur": "{1} کی پیمائش شدہ کمزوری کم ہوئی (IVEEM میں بہتری)۔"
+  },
+  "^A vulnerabilidade de (.+) aumentou \\(piora no IVEEM\\)\\.$": {
+    "pt-PT": "A vulnerabilidade medida de {1} aumentou (agravamento no IVEEM).",
+    "es": "La vulnerabilidad medida de {1} aumentó (empeoramiento en el IVEEM).",
+    "fr": "La vulnérabilité mesurée à {1} a augmenté (détérioration de l’IVEEM).",
+    "zh": "{1}的测得脆弱性上升（IVEEM恶化）。",
+    "hi": "{1} की मापी गई संवेदनशीलता बढ़ी (IVEEM में बिगड़ाव)।",
+    "ar": "ارتفعت الهشاشة المقاسة في {1} (تدهور IVEEM).",
+    "bn": "{1}-এর পরিমাপিত ভঙ্গুরতা বেড়েছে (IVEEM-এর অবনতি)।",
+    "id": "Kerentanan terukur di {1} meningkat (pemburukan IVEEM).",
+    "ur": "{1} کی پیمائش شدہ کمزوری بڑھی (IVEEM میں خرابی)۔"
+  },
+  "^Contribuição aritmética ao IVEEM: (.+) ponto \\(peso de 25%\\)\\.$": {
+    "pt-PT": "Contribuição aritmética para o IVEEM: {1} pontos do índice (peso de 25%).",
+    "es": "Contribución aritmética al IVEEM: {1} puntos del índice (peso del 25%).",
+    "fr": "Contribution arithmétique à l’IVEEM : {1} points d’indice (pondération de 25%).",
+    "zh": "对IVEEM的算术贡献：{1}个指数点（权重25%）。",
+    "hi": "IVEEM में अंकगणितीय योगदान: {1} सूचकांक अंक (25% भार)।",
+    "ar": "المساهمة الحسابية في IVEEM: {1} نقطة من المؤشر (وزن 25%).",
+    "bn": "IVEEM-এ গাণিতিক অবদান: {1} সূচক পয়েন্ট (ওজন 25%)।",
+    "id": "Kontribusi aritmetika terhadap IVEEM: {1} poin indeks (bobot 25%).",
+    "ur": "IVEEM میں حسابی حصہ: {1} اشاریہ پوائنٹس (وزن 25%)۔"
+  },
+  "^Contribuição para a diferença agregada \\(peso de 25%\\): (.+) ponto do IVEEM\\.$": {
+    "pt-PT": "Contribuição para a diferença agregada (peso de 25%): {1} pontos do IVEEM.",
+    "es": "Contribución a la diferencia agregada (peso del 25%): {1} puntos del IVEEM.",
+    "fr": "Contribution à l’écart agrégé (pondération de 25%) : {1} points d’IVEEM.",
+    "zh": "对总差值的贡献（权重25%）：{1}个IVEEM点。",
+    "hi": "समग्र अंतर में योगदान (25% भार): {1} IVEEM अंक।",
+    "ar": "المساهمة في الفرق المجمع (وزن 25%): {1} نقطة IVEEM.",
+    "bn": "সমষ্টিগত পার্থক্যে অবদান (ওজন 25%): {1} IVEEM পয়েন্ট।",
+    "id": "Kontribusi terhadap selisih agregat (bobot 25%): {1} poin IVEEM.",
+    "ur": "مجموعی فرق میں حصہ (وزن 25%): {1} IVEEM پوائنٹس۔"
+  },
+  "^(.+) tem IVEEM maior, indicando maior vulnerabilidade estrutural medida, enquanto (.+) tem IVEEM menor\\. Isso não significa que um município seja melhor em todos os aspectos\\.$": {
+    "pt-PT": "{1} tem um IVEEM mais elevado, indicando maior vulnerabilidade estrutural medida, enquanto {2} tem um IVEEM mais baixo. Isto não significa que um município seja melhor em todos os aspetos.",
+    "es": "{1} tiene un IVEEM más alto, lo que indica mayor vulnerabilidad estructural medida, mientras que {2} tiene un IVEEM más bajo. Esto no significa que un municipio sea mejor en todos los aspectos.",
+    "fr": "{1} a un IVEEM plus élevé, indiquant une vulnérabilité structurelle mesurée plus forte, tandis que {2} a un IVEEM plus faible. Cela ne signifie pas qu’une commune est meilleure à tous égards.",
+    "zh": "{1}的IVEEM较高，表明测得的结构性脆弱性较高，而{2}的IVEEM较低。这并不意味着某一市镇在所有方面都更好。",
+    "hi": "{1} का IVEEM अधिक है, जो अधिक मापी गई संरचनात्मक संवेदनशीलता दर्शाता है, जबकि {2} का IVEEM कम है। इसका अर्थ यह नहीं कि कोई नगरपालिका हर पहलू में बेहतर है।",
+    "ar": "لدى {1} قيمة IVEEM أعلى، ما يشير إلى هشاشة هيكلية مقاسة أكبر، بينما لدى {2} قيمة IVEEM أقل. لا يعني ذلك أن إحدى البلديات أفضل من جميع النواحي.",
+    "bn": "{1}-এর IVEEM বেশি, যা বেশি পরিমাপিত কাঠামোগত ভঙ্গুরতা নির্দেশ করে, আর {2}-এর IVEEM কম। এর অর্থ এই নয় যে একটি পৌরসভা সব দিক থেকে ভালো।",
+    "id": "{1} memiliki IVEEM lebih tinggi, yang menunjukkan kerentanan struktural terukur lebih tinggi, sedangkan {2} memiliki IVEEM lebih rendah. Ini tidak berarti satu munisipalitas lebih baik dalam segala aspek.",
+    "ur": "{1} کا IVEEM زیادہ ہے، جو زیادہ پیمائش شدہ ساختی کمزوری ظاہر کرتا ہے، جبکہ {2} کا IVEEM کم ہے۔ اس کا مطلب یہ نہیں کہ ایک بلدیہ ہر لحاظ سے بہتر ہے۔"
+  },
+  "^(\\d+) de (\\d+) anos com escore disponível\\.$": {
+    "pt-PT": "{1} de {2} anos com pontuação disponível.",
+    "es": "{1} de {2} años con puntuación disponible.",
+    "fr": "{1} années sur {2} avec un score disponible.",
+    "zh": "{2}年中有{1}年具有可用得分。",
+    "hi": "{2} में से {1} वर्षों के स्कोर उपलब्ध हैं।",
+    "ar": "{1} من {2} سنوات تتوفر لها درجة.",
+    "bn": "{2} বছরের মধ্যে {1} বছরের স্কোর উপলব্ধ।",
+    "id": "{1} dari {2} tahun memiliki skor tersedia.",
+    "ur": "{2} میں سے {1} سال کے اسکور دستیاب ہیں۔"
+  },
+  "^Menor escore: (.+); maior escore: (.+)\\.$": {
+    "pt-PT": "Pontuação mínima: {1}; pontuação máxima: {2}.",
+    "es": "Puntuación mínima: {1}; puntuación máxima: {2}.",
+    "fr": "Score minimum : {1} ; score maximum : {2}.",
+    "zh": "最低得分：{1}；最高得分：{2}。",
+    "hi": "न्यूनतम स्कोर: {1}; अधिकतम स्कोर: {2}।",
+    "ar": "أدنى درجة: {1}؛ أعلى درجة: {2}.",
+    "bn": "সর্বনিম্ন স্কোর: {1}; সর্বোচ্চ স্কোর: {2}।",
+    "id": "Skor terendah: {1}; skor tertinggi: {2}.",
+    "ur": "کم ترین اسکور: {1}؛ زیادہ ترین اسکور: {2}۔"
+  },
+  "^A visão geral considera todos os anos de (20\\d{2}) a (20\\d{2})\\. Para investigar um ano isolado, abra a consulta anual abaixo\\.$": {
+    "pt-PT": "A visão geral considera todos os anos de {1} a {2}. Para investigar um ano isolado, abra a consulta anual abaixo.",
+    "es": "La vista general considera todos los años de {1} a {2}. Para investigar un año concreto, abra la consulta anual a continuación.",
+    "fr": "L’aperçu couvre toutes les années de {1} à {2}. Pour examiner une année particulière, ouvrez la consultation annuelle ci-dessous.",
+    "zh": "概览包含{1}至{2}年。要研究单个年份，请打开下方年度查询。",
+    "hi": "अवलोकन में {1} से {2} तक के सभी वर्ष शामिल हैं। किसी एक वर्ष को देखने के लिए नीचे वार्षिक खोज खोलें।",
+    "ar": "تشمل النظرة العامة جميع السنوات من {1} إلى {2}. لفحص سنة محددة، افتح الاستعلام السنوي أدناه.",
+    "bn": "সারসংক্ষেপে {1} থেকে {2} পর্যন্ত সব বছর অন্তর্ভুক্ত। একটি নির্দিষ্ট বছর দেখতে নিচের বার্ষিক অনুসন্ধান খুলুন।",
+    "id": "Ikhtisar mencakup semua tahun dari {1} hingga {2}. Untuk meneliti satu tahun, buka pencarian tahunan di bawah.",
+    "ur": "جائزے میں {1} سے {2} تک تمام سال شامل ہیں۔ کسی ایک سال کا جائزہ لینے کے لیے نیچے سالانہ تلاش کھولیں۔"
+  },
+  "^Site da Prefeitura de (.+) \\(nova aba\\)$": {
+    "pt-PT": "Sítio da Câmara Municipal de {1} (novo separador)",
+    "es": "Sitio web municipal de {1} (nueva pestaña)",
+    "fr": "Site de la mairie de {1} (nouvel onglet)",
+    "zh": "{1}市政府网站（新标签页）",
+    "hi": "{1} नगर प्रशासन की वेबसाइट (नया टैब)",
+    "ar": "موقع بلدية {1} (علامة تبويب جديدة)",
+    "bn": "{1}-এর পৌর প্রশাসনের ওয়েবসাইট (নতুন ট্যাব)",
+    "id": "Situs pemerintah daerah {1} (tab baru)",
+    "ur": "{1} کی بلدیاتی حکومت کی ویب سائٹ (نیا ٹیب)"
+  },
+  "^Perfil de (.+) no IBGE \\(nova aba\\)$": {
+    "pt-PT": "Perfil de {1} no IBGE (novo separador)",
+    "es": "Perfil de {1} en IBGE (nueva pestaña)",
+    "fr": "Profil de {1} auprès de l’IBGE (nouvel onglet)",
+    "zh": "{1}的IBGE资料（新标签页）",
+    "hi": "IBGE में {1} की प्रोफ़ाइल (नया टैब)",
+    "ar": "ملف {1} لدى IBGE (علامة تبويب جديدة)",
+    "bn": "IBGE-তে {1}-এর প্রোফাইল (নতুন ট্যাব)",
+    "id": "Profil {1} di IBGE (tab baru)",
+    "ur": "IBGE میں {1} کا پروفائل (نیا ٹیب)"
+  },
+  "^Escore: (.+)$": {
+    "pt-PT": "Pontuação: {1}",
+    "es": "Puntuación: {1}",
+    "fr": "Score : {1}",
+    "zh": "得分：{1}",
+    "hi": "स्कोर: {1}",
+    "ar": "الدرجة: {1}",
+    "bn": "স্কোর: {1}",
+    "id": "Skor: {1}",
+    "ur": "اسکور: {1}"
+  },
+  "^Média municipal: (.+)$": {
+    "pt-PT": "Média municipal: {1}",
+    "es": "Media municipal: {1}",
+    "fr": "Moyenne municipale : {1}",
+    "zh": "市镇均值：{1}",
+    "hi": "नगरपालिका औसत: {1}",
+    "ar": "متوسط البلدية: {1}",
+    "bn": "পৌরসভার গড়: {1}",
+    "id": "Rata-rata munisipalitas: {1}",
+    "ur": "بلدیاتی اوسط: {1}"
   }
 };
