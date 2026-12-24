@@ -3555,6 +3555,14 @@ window.IVEEM_NATIVE_I18N={
   ". Acesso em 22/12/2026.": [
     ". Accessed on 22/12/2026.",
     ". Acesso em 22/12/2026."
+  ],
+  "Olá! Seja bem-vindo ao IVEEM! 🦉 Sou Marie, sua assistente virtual. Estou aqui para ajudar você a entender os indicadores, conhecer a economia dos municípios paranaenses e explorar possibilidades de melhoria. Também posso apresentar a trajetória profissional do autor, Lucas Luft. Fique à vontade para perguntar! Qual é a sua dúvida?": [
+    "Hello! Welcome to IVEEM! 🦉 I'm Marie, your virtual assistant. I can help you understand the indicators, explore the economy of Paraná's municipalities and consider possibilities for improvement. I can also introduce the author's professional background. Feel free to ask a question! How can I help?",
+    "Olá! Seja bem-vindo ao IVEEM! 🦉 Sou a Marie, a sua assistente virtual. Estou aqui para o ajudar a compreender os indicadores, conhecer a economia dos municípios do Paraná e explorar possibilidades de melhoria. Também posso apresentar o percurso profissional do autor, Lucas Luft. Esteja à vontade para perguntar! Qual é a sua dúvida?"
+  ],
+  "Ainda não consigo interpretar todas as perguntas neste idioma. Escolha uma das perguntas frequentes disponíveis na sua língua ou escreva em português. Nenhuma pergunta é enviada a um serviço externo.": [
+    "I cannot yet interpret every question in this language. Choose an available frequently asked question in your language or write in Portuguese. No question is sent to an external service.",
+    "Ainda não consigo interpretar todas as perguntas neste idioma. Escolha uma das perguntas frequentes disponíveis na sua língua ou escreva em português. Nenhuma pergunta é enviada a um serviço externo."
   ]
 };
 window.IVEEM_NATIVE_PATTERNS=[
@@ -4372,6 +4380,166 @@ window.IVEEM_NATIVE_EXTRA={
     "bn": "অর্থনৈতিক সংবাদ ও পৌরসভার অর্থনৈতিক ভঙ্গুরতার সঙ্গে সম্পর্ক। সোমবার সকাল 8টায়।",
     "id": "Berita ekonomi dan kaitannya dengan kerentanan ekonomi munisipalitas. Senin pukul 8 pagi.",
     "ur": "معاشی خبریں اور بلدیاتی معاشی کمزوری سے ان کے روابط۔ پیر صبح 8 بجے۔"
+  },
+  "O que significa IVEEM?": {
+    "es": "¿Qué significa IVEEM?",
+    "fr": "Que signifie IVEEM ?",
+    "zh": "IVEEM是什么意思？",
+    "hi": "IVEEM का क्या अर्थ है?",
+    "ar": "ماذا يعني IVEEM؟",
+    "bn": "IVEEM-এর অর্থ কী?",
+    "id": "Apa arti IVEEM?",
+    "ur": "IVEEM کا کیا مطلب ہے؟"
+  },
+  "IVEEM significa Índice de Vulnerabilidade Econômica Estrutural Municipal. É uma medida criada na pesquisa para estudar características que podem deixar a economia de uma cidade mais exposta a dificuldades.": {
+    "es": "IVEEM significa Índice de Vulnerabilidad Económica Estructural Municipal. Es una medida creada en la investigación para estudiar características que pueden hacer que una economía local esté más expuesta a dificultades.",
+    "fr": "IVEEM signifie Indice de vulnérabilité économique structurelle municipale. Cette mesure a été élaborée pour étudier les caractéristiques susceptibles de rendre une économie locale plus exposée aux difficultés.",
+    "zh": "IVEEM是市镇结构性经济脆弱性指数的葡萄牙语缩写。该指标旨在研究可能使地方经济更容易受到经济困难影响的特征。",
+    "hi": "IVEEM नगरपालिका संरचनात्मक आर्थिक संवेदनशीलता सूचकांक का पुर्तगाली संक्षिप्त नाम है। इसे उन विशेषताओं का अध्ययन करने के लिए बनाया गया है जो स्थानीय अर्थव्यवस्था को कठिनाइयों के प्रति अधिक संवेदनशील बना सकती हैं।",
+    "ar": "IVEEM هو اختصار برتغالي لمؤشر الهشاشة الاقتصادية الهيكلية للبلديات. وهو مقياس أُنشئ لدراسة الخصائص التي قد تجعل الاقتصاد المحلي أكثر تعرضاً للصعوبات.",
+    "bn": "IVEEM পৌরসভার কাঠামোগত অর্থনৈতিক ভঙ্গুরতা সূচকের পর্তুগিজ সংক্ষিপ্ত রূপ। স্থানীয় অর্থনীতিকে অসুবিধার প্রতি বেশি উন্মুক্ত করতে পারে এমন বৈশিষ্ট্য অধ্যয়নের জন্য এটি তৈরি করা হয়েছে।",
+    "id": "IVEEM adalah singkatan bahasa Portugis untuk Indeks Kerentanan Ekonomi Struktural Munisipalitas. Ukuran ini dikembangkan untuk mempelajari karakteristik yang dapat membuat ekonomi lokal lebih rentan terhadap kesulitan.",
+    "ur": "IVEEM بلدیاتی ساختی معاشی کمزوری کے اشاریے کا پرتگالی مخفف ہے۔ یہ ان خصوصیات کا مطالعہ کرنے کے لیے بنایا گیا ہے جو مقامی معیشت کو مشکلات سے زیادہ متاثر کر سکتی ہیں۔"
+  },
+  "Quais são as quatro dimensões do IVEEM?": {
+    "es": "¿Cuáles son las cuatro dimensiones del IVEEM?",
+    "fr": "Quelles sont les quatre dimensions de l’IVEEM ?",
+    "zh": "IVEEM的四个维度是什么？",
+    "hi": "IVEEM के चार आयाम क्या हैं?",
+    "ar": "ما الأبعاد الأربعة لمؤشر IVEEM؟",
+    "bn": "IVEEM-এর চারটি মাত্রা কী?",
+    "id": "Apa empat dimensi IVEEM?",
+    "ur": "IVEEM کے چار ابعاد کیا ہیں؟"
+  },
+  "Concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. São maneiras distintas de observar a estrutura econômica municipal.": {
+    "es": "Concentración productiva, fragilidad fiscal, baja sofisticación sectorial y exposición externa. Son perspectivas distintas sobre la estructura económica municipal.",
+    "fr": "Concentration productive, fragilité budgétaire, faible sophistication sectorielle et exposition externe. Ce sont des perspectives distinctes sur la structure économique municipale.",
+    "zh": "生产集中度、财政脆弱性、低产业复杂程度和外部暴露程度。这是观察市镇经济结构的四个不同角度。",
+    "hi": "उत्पादन संकेंद्रण, राजकोषीय कमजोरी, क्षेत्रीय परिष्कार का निम्न स्तर और बाहरी जोखिमों के प्रति अनावरण। ये नगरपालिका की आर्थिक संरचना को देखने के अलग-अलग दृष्टिकोण हैं।",
+    "ar": "التركز الإنتاجي والهشاشة المالية العامة وانخفاض التطور القطاعي والتعرض للعوامل الخارجية. وهي جوانب مختلفة للنظر إلى الهيكل الاقتصادي للبلدية.",
+    "bn": "উৎপাদন কেন্দ্রীভবন, রাজস্বগত ভঙ্গুরতা, খাতগত পরিশীলনের নিম্ন মাত্রা এবং বাহ্যিক প্রভাবের সংস্পর্শ। এগুলি পৌরসভার অর্থনৈতিক কাঠামো দেখার ভিন্ন দৃষ্টিভঙ্গি।",
+    "id": "Konsentrasi produksi, kerapuhan fiskal, rendahnya kecanggihan sektoral, dan paparan eksternal. Ini adalah berbagai sudut pandang terhadap struktur ekonomi munisipalitas.",
+    "ur": "پیداواری ارتکاز، مالیاتی کمزوری، شعبہ جاتی ترقی یافتگی کی کم سطح اور بیرونی عوامل سے متاثر ہونے کی سطح۔ یہ بلدیاتی معاشی ساخت کو دیکھنے کے مختلف زاویے ہیں۔"
+  },
+  "Como o IVEEM é calculado?": {
+    "es": "¿Cómo se calcula el IVEEM?",
+    "fr": "Comment l’IVEEM est-il calculé ?",
+    "zh": "IVEEM如何计算？",
+    "hi": "IVEEM की गणना कैसे की जाती है?",
+    "ar": "كيف يُحسب مؤشر IVEEM؟",
+    "bn": "IVEEM কীভাবে গণনা করা হয়?",
+    "id": "Bagaimana IVEEM dihitung?",
+    "ur": "IVEEM کا حساب کیسے لگایا جاتا ہے؟"
+  },
+  "Na versão principal, os quatro componentes recebem o mesmo peso: 25% cada. Para chegar ao resultado, somamos os quatro valores, que vão de 0 a 1, e dividimos por quatro, seguindo antes as regras de cálculo de cada componente.": {
+    "es": "En la versión principal, los cuatro componentes tienen el mismo peso: 25% cada uno. Tras aplicar las reglas de cálculo de cada componente, sumamos los cuatro valores, que van de 0 a 1, y dividimos por cuatro.",
+    "fr": "Dans la version principale, les quatre composantes ont le même poids : 25% chacune. Après avoir appliqué les règles de calcul de chaque composante, on additionne les quatre valeurs, comprises entre 0 et 1, puis on divise par quatre.",
+    "zh": "在主要版本中，四个组成部分权重相同，各为25%。先按各组成部分的规则计算，再将四个介于0和1之间的数值相加并除以4。",
+    "hi": "मुख्य संस्करण में चारों घटकों का भार समान है: प्रत्येक 25%। प्रत्येक घटक की गणना के नियम लागू करने के बाद 0 से 1 तक के चार मान जोड़कर चार से भाग देते हैं।",
+    "ar": "في النسخة الأساسية، للمكونات الأربعة أوزان متساوية: 25% لكل منها. بعد تطبيق قواعد حساب كل مكون، تُجمع القيم الأربع التي تتراوح من 0 إلى 1 ثم يُقسم المجموع على أربعة.",
+    "bn": "প্রধান সংস্করণে চারটি উপাদানের ওজন সমান: প্রতিটির 25%। প্রতিটি উপাদানের গণনার নিয়ম প্রয়োগের পর 0 থেকে 1-এর মধ্যে থাকা চারটি মান যোগ করে চার দিয়ে ভাগ করা হয়।",
+    "id": "Dalam versi utama, keempat komponen berbobot sama: masing-masing 25%. Setelah menerapkan aturan perhitungan tiap komponen, jumlahkan keempat nilai yang berkisar antara 0 dan 1, lalu bagi dengan empat.",
+    "ur": "بنیادی نسخے میں چاروں اجزا کا وزن برابر ہے: ہر ایک 25%۔ ہر جز کے حساب کے قواعد لاگو کرنے کے بعد 0 سے 1 تک کی چار اقدار جمع کرکے چار پر تقسیم کی جاتی ہیں۔"
+  },
+  "O que significa um IVEEM mais alto?": {
+    "es": "¿Qué significa un IVEEM más alto?",
+    "fr": "Que signifie un IVEEM plus élevé ?",
+    "zh": "较高的IVEEM意味着什么？",
+    "hi": "अधिक IVEEM का क्या अर्थ है?",
+    "ar": "ماذا تعني قيمة IVEEM أعلى؟",
+    "bn": "বেশি IVEEM মানের অর্থ কী?",
+    "id": "Apa arti IVEEM yang lebih tinggi?",
+    "ur": "زیادہ IVEEM کا کیا مطلب ہے؟"
+  },
+  "Quanto maior o IVEEM, maior a vulnerabilidade estrutural de acordo com as quatro medidas escolhidas. Isso não quer dizer que a cidade esteja em crise, seja pobre ou esteja prestes a enfrentar dificuldades.": {
+    "es": "Cuanto mayor es el IVEEM, mayor es la vulnerabilidad estructural según las cuatro medidas elegidas. No significa que la ciudad esté en crisis, sea pobre o esté a punto de afrontar dificultades.",
+    "fr": "Plus l’IVEEM est élevé, plus la vulnérabilité structurelle mesurée selon les quatre indicateurs choisis est élevée. Cela ne signifie pas que la ville est en crise, pauvre ou sur le point de rencontrer des difficultés.",
+    "zh": "IVEEM越高，按照所选四项指标衡量的结构性脆弱性越高。这并不意味着该市镇正处于危机、贫困或即将面临困难。",
+    "hi": "IVEEM जितना अधिक होगा, चुने गए चार मापों के अनुसार संरचनात्मक संवेदनशीलता उतनी अधिक होगी। इसका अर्थ यह नहीं कि शहर संकट में है, गरीब है या कठिनाइयों का सामना करने वाला है।",
+    "ar": "كلما ارتفع IVEEM زادت الهشاشة الهيكلية وفق المقاييس الأربعة المختارة. ولا يعني ذلك أن البلدية في أزمة أو فقيرة أو على وشك مواجهة صعوبات.",
+    "bn": "IVEEM যত বেশি, নির্বাচিত চারটি পরিমাপ অনুযায়ী কাঠামোগত ভঙ্গুরতা তত বেশি। এর অর্থ এই নয় যে শহরটি সংকটে আছে, দরিদ্র বা শীঘ্রই সমস্যায় পড়বে।",
+    "id": "Semakin tinggi IVEEM, semakin tinggi kerentanan struktural menurut empat ukuran yang dipilih. Ini tidak berarti kota sedang mengalami krisis, miskin, atau akan segera menghadapi kesulitan.",
+    "ur": "IVEEM جتنا زیادہ ہو، منتخب چار پیمانوں کے مطابق ساختی کمزوری اتنی زیادہ ہے۔ اس کا مطلب یہ نہیں کہ شہر بحران میں ہے، غریب ہے یا جلد مشکلات کا سامنا کرے گا۔"
+  },
+  "O IVEEM mede pobreza?": {
+    "es": "¿El IVEEM mide la pobreza?",
+    "fr": "L’IVEEM mesure-t-il la pauvreté ?",
+    "zh": "IVEEM衡量贫困吗？",
+    "hi": "क्या IVEEM गरीबी को मापता है?",
+    "ar": "هل يقيس IVEEM الفقر؟",
+    "bn": "IVEEM কি দারিদ্র্য পরিমাপ করে?",
+    "id": "Apakah IVEEM mengukur kemiskinan?",
+    "ur": "کیا IVEEM غربت کی پیمائش کرتا ہے؟"
+  },
+  "Não diretamente. Uma cidade com boa renda pode depender muito de poucas atividades e apresentar vulnerabilidade estrutural elevada. Pobreza e vulnerabilidade não são a mesma coisa.": {
+    "es": "No directamente. Una ciudad con ingresos elevados puede depender mucho de pocas actividades y presentar una vulnerabilidad estructural alta. Pobreza y vulnerabilidad no son lo mismo.",
+    "fr": "Pas directement. Une ville aux revenus élevés peut dépendre fortement de quelques activités et présenter une vulnérabilité structurelle élevée. Pauvreté et vulnérabilité sont distinctes.",
+    "zh": "不直接衡量。收入较高的市镇也可能严重依赖少数经济活动并具有较高的结构性脆弱性。贫困与脆弱性并不相同。",
+    "hi": "सीधे नहीं। अधिक आय वाला शहर कुछ गतिविधियों पर बहुत निर्भर हो सकता है और उसमें उच्च संरचनात्मक संवेदनशीलता हो सकती है। गरीबी और संवेदनशीलता समान नहीं हैं।",
+    "ar": "ليس مباشرة. قد تعتمد مدينة ذات دخل مرتفع بشدة على عدد قليل من الأنشطة وتكون هشاشتها الهيكلية مرتفعة. الفقر والهشاشة ليسا الشيء نفسه.",
+    "bn": "সরাসরি নয়। উচ্চ আয়ের শহর অল্প কয়েকটি কার্যক্রমের ওপর অনেকটা নির্ভরশীল হতে পারে এবং উচ্চ কাঠামোগত ভঙ্গুরতা দেখাতে পারে। দারিদ্র্য ও ভঙ্গুরতা এক নয়।",
+    "id": "Tidak secara langsung. Kota berpendapatan tinggi dapat sangat bergantung pada sedikit kegiatan dan memiliki kerentanan struktural tinggi. Kemiskinan dan kerentanan tidak sama.",
+    "ur": "براہ راست نہیں۔ زیادہ آمدنی والا شہر چند سرگرمیوں پر بہت منحصر ہو سکتا ہے اور اس کی ساختی کمزوری زیادہ ہو سکتی ہے۔ غربت اور کمزوری ایک ہی چیز نہیں ہیں۔"
+  },
+  "O IVEEM prevê crises econômicas?": {
+    "es": "¿El IVEEM predice las crisis económicas?",
+    "fr": "L’IVEEM prévoit-il les crises économiques ?",
+    "zh": "IVEEM能预测经济危机吗？",
+    "hi": "क्या IVEEM आर्थिक संकटों की भविष्यवाणी करता है?",
+    "ar": "هل يتنبأ IVEEM بالأزمات الاقتصادية؟",
+    "bn": "IVEEM কি অর্থনৈতিক সংকটের পূর্বাভাস দেয়?",
+    "id": "Apakah IVEEM memprediksi krisis ekonomi?",
+    "ur": "کیا IVEEM معاشی بحرانوں کی پیش گوئی کرتا ہے؟"
+  },
+  "Não. O IVEEM foi construído para estudar características que podem deixar municípios mais suscetíveis a dificuldades, não para informar quando uma crise acontecerá ou calcular a chance de ela ocorrer.": {
+    "es": "No. El IVEEM se diseñó para estudiar características que pueden hacer que los municipios sean más susceptibles a dificultades, no para indicar cuándo ocurrirá una crisis ni calcular su probabilidad.",
+    "fr": "Non. L’IVEEM a été conçu pour étudier les caractéristiques susceptibles de rendre les communes plus vulnérables aux difficultés, et non pour indiquer quand une crise surviendra ou calculer sa probabilité.",
+    "zh": "不能。IVEEM旨在研究可能使市镇更容易遇到困难的特征，而不是预测危机发生的时间或计算其发生概率。",
+    "hi": "नहीं। IVEEM उन विशेषताओं का अध्ययन करने के लिए बनाया गया है जो नगरपालिकाओं को कठिनाइयों के प्रति अधिक संवेदनशील बना सकती हैं, न कि संकट का समय बताने या उसकी संभावना की गणना करने के लिए।",
+    "ar": "لا. صُمم IVEEM لدراسة الخصائص التي قد تجعل البلديات أكثر عرضة للصعوبات، لا لتحديد موعد وقوع أزمة أو حساب احتمال حدوثها.",
+    "bn": "না। IVEEM তৈরি করা হয়েছে এমন বৈশিষ্ট্য অধ্যয়নের জন্য যা পৌরসভাগুলিকে অসুবিধার প্রতি বেশি সংবেদনশীল করতে পারে; সংকট কখন ঘটবে বা তার সম্ভাবনা গণনার জন্য নয়।",
+    "id": "Tidak. IVEEM dirancang untuk mempelajari karakteristik yang dapat membuat munisipalitas lebih rentan terhadap kesulitan, bukan untuk menentukan kapan krisis akan terjadi atau menghitung kemungkinannya.",
+    "ur": "نہیں۔ IVEEM ان خصوصیات کے مطالعے کے لیے بنایا گیا ہے جو بلدیات کو مشکلات سے زیادہ متاثر کر سکتی ہیں، نہ کہ یہ بتانے کے لیے کہ بحران کب آئے گا یا اس کا امکان کیا ہے۔"
+  },
+  "Perguntas frequentes": {
+    "es": "Preguntas frecuentes",
+    "fr": "Questions fréquentes",
+    "zh": "常见问题",
+    "hi": "अक्सर पूछे जाने वाले प्रश्न",
+    "ar": "الأسئلة الشائعة",
+    "bn": "প্রায়শই জিজ্ঞাসিত প্রশ্ন",
+    "id": "Pertanyaan umum",
+    "ur": "اکثر پوچھے جانے والے سوالات"
+  },
+  "Metodologia e limitações": {
+    "es": "Metodología y limitaciones",
+    "fr": "Méthodologie et limites",
+    "zh": "研究方法与局限性",
+    "hi": "कार्यप्रणाली और सीमाएँ",
+    "ar": "المنهجية والقيود",
+    "bn": "পদ্ধতি ও সীমাবদ্ধতা",
+    "id": "Metodologi dan keterbatasan",
+    "ur": "طریقۂ کار اور حدود"
+  },
+  "Olá! Seja bem-vindo ao IVEEM! 🦉 Sou Marie, sua assistente virtual. Estou aqui para ajudar você a entender os indicadores, conhecer a economia dos municípios paranaenses e explorar possibilidades de melhoria. Também posso apresentar a trajetória profissional do autor, Lucas Luft. Fique à vontade para perguntar! Qual é a sua dúvida?": {
+    "es": "¡Hola! ¡Bienvenido al IVEEM! 🦉 Soy Marie, su asistente virtual. Puedo ayudarle a comprender los indicadores y explorar la economía de los municipios de Paraná. ¿Cuál es su pregunta?",
+    "fr": "Bonjour ! Bienvenue sur IVEEM ! 🦉 Je suis Marie, votre assistante virtuelle. Je peux vous aider à comprendre les indicateurs et à explorer l’économie des communes du Paraná. Quelle est votre question ?",
+    "zh": "您好！欢迎访问IVEEM！🦉 我是虚拟助手Marie。我可以帮助您理解指标并探索巴拉那州市镇的经济。您有什么问题？",
+    "hi": "नमस्ते! IVEEM में आपका स्वागत है! 🦉 मैं आपकी आभासी सहायक Marie हूँ। मैं संकेतकों को समझने और पराना की नगरपालिकाओं की अर्थव्यवस्था जानने में मदद कर सकती हूँ। आपका क्या प्रश्न है?",
+    "ar": "مرحباً بك في IVEEM! 🦉 أنا Marie، مساعدتك الافتراضية. يمكنني مساعدتك في فهم المؤشرات واستكشاف اقتصاد بلديات بارانا. ما سؤالك؟",
+    "bn": "নমস্কার! IVEEM-এ স্বাগতম! 🦉 আমি Marie, আপনার ভার্চুয়াল সহকারী। সূচকগুলি বুঝতে ও পারানার পৌরসভাগুলির অর্থনীতি জানতে সাহায্য করতে পারি। আপনার প্রশ্ন কী?",
+    "id": "Halo! Selamat datang di IVEEM! 🦉 Saya Marie, asisten virtual Anda. Saya dapat membantu memahami indikator dan menjelajahi ekonomi munisipalitas Paraná. Apa pertanyaan Anda?",
+    "ur": "خوش آمدید! IVEEM میں آپ کا خیرمقدم ہے! 🦉 میں Marie ہوں، آپ کی ورچوئل معاون۔ میں اشاریوں کو سمجھنے اور پارانا کی بلدیات کی معیشت دریافت کرنے میں مدد کر سکتی ہوں۔ آپ کا سوال کیا ہے؟"
+  },
+  "Ainda não consigo interpretar todas as perguntas neste idioma. Escolha uma das perguntas frequentes disponíveis na sua língua ou escreva em português. Nenhuma pergunta é enviada a um serviço externo.": {
+    "es": "Todavía no puedo interpretar todas las preguntas en este idioma. Elija una pregunta frecuente disponible en su idioma o escriba en portugués. No se envían preguntas a servicios externos.",
+    "fr": "Je ne peux pas encore interpréter toutes les questions dans cette langue. Choisissez une question fréquente disponible dans votre langue ou écrivez en portugais. Aucune question n’est envoyée à un service externe.",
+    "zh": "我暂时无法理解该语言的所有问题。请选择该语言已有的常见问题，或用葡萄牙语提问。您的问题不会发送给外部服务。",
+    "hi": "मैं अभी इस भाषा के सभी प्रश्न नहीं समझ सकती। अपनी भाषा में उपलब्ध अक्सर पूछे जाने वाले प्रश्नों में से एक चुनें या पुर्तगाली में लिखें। कोई प्रश्न बाहरी सेवा को नहीं भेजा जाता।",
+    "ar": "لا أستطيع بعد فهم جميع الأسئلة بهذه اللغة. اختر سؤالاً شائعاً متاحاً بلغتك أو اكتب بالبرتغالية. لا يُرسل أي سؤال إلى خدمة خارجية.",
+    "bn": "আমি এখনও এই ভাষার সব প্রশ্ন বুঝতে পারি না। আপনার ভাষায় উপলব্ধ কোনো সাধারণ প্রশ্ন বেছে নিন অথবা পর্তুগিজ ভাষায় লিখুন। কোনো প্রশ্ন বাইরের সেবায় পাঠানো হয় না।",
+    "id": "Saya belum dapat memahami semua pertanyaan dalam bahasa ini. Pilih pertanyaan umum yang tersedia dalam bahasa Anda atau tulis dalam bahasa Portugis. Tidak ada pertanyaan yang dikirim ke layanan eksternal.",
+    "ur": "میں ابھی اس زبان کے تمام سوالات نہیں سمجھ سکتی۔ اپنی زبان میں دستیاب عام سوالات میں سے کوئی سوال منتخب کریں یا پرتگالی میں لکھیں۔ کوئی سوال بیرونی خدمت کو نہیں بھیجا جاتا۔"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
