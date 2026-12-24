@@ -4560,3 +4560,55 @@ window.IVEEM_NATIVE_AUTO={
   "id": "Otomatis (peramban)",
   "ur": "خودکار (براؤزر)"
 };
+window.IVEEM_HYBRID_NOTICES={
+  "en-US": {
+    "download": "The IVEEM catalogue is displayed. The device can download a translation model to supplement missing passages.",
+    "preparing": "Preparing on-device translation; the IVEEM catalogue remains available.",
+    "active": "Hybrid translation: IVEEM translations take precedence; remaining eligible passages may be machine-translated. Some passages remain in Portuguese. The Portuguese version is authoritative."
+  },
+  "en-GB": {
+    "download": "The IVEEM catalogue is displayed. The device can download a translation model to supplement missing passages.",
+    "preparing": "Preparing on-device translation; the IVEEM catalogue remains available.",
+    "active": "Hybrid translation: IVEEM translations take precedence; remaining eligible passages may be machine-translated. Some passages remain in Portuguese. The Portuguese version is authoritative. Automatic text may not use British spelling."
+  },
+  "es": {
+    "download": "Se muestra el catálogo IVEEM. El dispositivo puede descargar un modelo de traducción para completar otros fragmentos.",
+    "preparing": "Preparando la traducción local; el catálogo IVEEM sigue disponible.",
+    "active": "Traducción híbrida: prioridad al catálogo IVEEM; otros fragmentos pueden traducirse automáticamente. Algunos permanecen en portugués. La versión portuguesa es la referencia."
+  },
+  "fr": {
+    "download": "Le catalogue IVEEM est affiché. L’appareil peut télécharger un modèle pour compléter les passages manquants.",
+    "preparing": "Préparation de la traduction locale ; le catalogue IVEEM reste disponible.",
+    "active": "Traduction hybride : priorité au catalogue IVEEM ; d’autres passages peuvent être traduits automatiquement. Certains restent en portugais. La version portugaise fait référence."
+  },
+  "zh": {
+    "download": "已显示IVEEM自有翻译。设备可下载模型以补充未翻译段落。",
+    "preparing": "正在准备本地翻译；IVEEM自有翻译仍可用。",
+    "active": "混合翻译：优先使用IVEEM自有翻译，其余适用内容可能由机器翻译。部分内容仍为葡萄牙语。以葡萄牙语原版为准。"
+  },
+  "hi": {
+    "download": "IVEEM की अपनी अनुवाद सूची दिखाई जा रही है। शेष अंशों के लिए डिवाइस अनुवाद मॉडल डाउनलोड कर सकता है।",
+    "preparing": "स्थानीय अनुवाद तैयार हो रहा है; IVEEM का अनुवाद उपलब्ध है।",
+    "active": "मिश्रित अनुवाद: IVEEM के अनुवाद को प्राथमिकता है। शेष उपयुक्त अंशों का मशीन अनुवाद हो सकता है। कुछ अंश पुर्तगाली में हैं। मूल पुर्तगाली संस्करण प्रामाणिक है।"
+  },
+  "ar": {
+    "download": "تظهر ترجمات IVEEM. يمكن للجهاز تنزيل نموذج ترجمة لاستكمال المقاطع الأخرى.",
+    "preparing": "جارٍ إعداد الترجمة المحلية؛ تبقى ترجمات IVEEM متاحة.",
+    "active": "ترجمة هجينة: الأولوية لترجمات IVEEM؛ وقد تُترجم المقاطع الأخرى آلياً. تبقى بعض المقاطع بالبرتغالية. النسخة البرتغالية هي المرجع."
+  },
+  "bn": {
+    "download": "IVEEM-এর নিজস্ব অনুবাদ দেখানো হচ্ছে। বাকি অংশের জন্য ডিভাইস অনুবাদ মডেল ডাউনলোড করতে পারে।",
+    "preparing": "স্থানীয় অনুবাদ প্রস্তুত হচ্ছে; IVEEM-এর অনুবাদ উপলব্ধ।",
+    "active": "মিশ্র অনুবাদ: IVEEM-এর নিজস্ব অনুবাদ অগ্রাধিকার পায়। অন্য উপযুক্ত অংশ যান্ত্রিকভাবে অনূদিত হতে পারে। কিছু অংশ পর্তুগিজে থাকবে। মূল পর্তুগিজ সংস্করণ প্রামাণ্য।"
+  },
+  "id": {
+    "download": "Katalog IVEEM ditampilkan. Perangkat dapat mengunduh model untuk melengkapi bagian lain.",
+    "preparing": "Menyiapkan terjemahan lokal; katalog IVEEM tetap tersedia.",
+    "active": "Terjemahan hibrida: katalog IVEEM diutamakan; bagian lain yang memenuhi syarat dapat diterjemahkan otomatis. Sebagian tetap berbahasa Portugis. Versi Portugis adalah rujukan."
+  },
+  "ur": {
+    "download": "IVEEM کے اپنے تراجم دکھائے جا رہے ہیں۔ دیگر حصوں کے لیے آلہ ترجمے کا ماڈل ڈاؤن لوڈ کر سکتا ہے۔",
+    "preparing": "مقامی ترجمہ تیار ہو رہا ہے؛ IVEEM کے تراجم دستیاب ہیں۔",
+    "active": "مخلوط ترجمہ: IVEEM کے اپنے تراجم کو ترجیح ہے؛ دیگر مناسب حصے مشینی ترجمے سے دکھائے جا سکتے ہیں۔ کچھ حصے پرتگالی میں رہیں گے۔ اصل پرتگالی نسخہ مستند حوالہ ہے۔"
+  }
+};
