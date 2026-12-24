@@ -24,7 +24,7 @@ try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": 1440, "height": 900})
-        page.goto(base, wait_until="domcontentloaded")
+        page.goto(base + "consulta/", wait_until="domcontentloaded")
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#result-map .map-shape")).to_have_count(399)
         def audit(name):
@@ -57,7 +57,7 @@ try:
         for route in ("metodologia/", "dados/", "boletim-semanal/", "sobre/", "contato/", "privacidade/"):
             page.goto(base + route)
             audit("desktop " + route)
-        page.goto(base)
+        page.goto(base + "consulta/")
         page.set_viewport_size({"width": 390, "height": 844})
         page.locator("#nav-toggle").click()
         expect(page.locator("#nav-toggle")).to_have_attribute("aria-expanded", "true")

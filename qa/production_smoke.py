@@ -21,7 +21,12 @@ def get(path):
         return data
 
 html = get("").decode("utf-8")
-assert 'id="municipio"' in html and 'id="data-load-status"' in html, "Página publicada não contém o painel esperado"
+assert 'id="home-map"' in html and 'id="municipio"' not in html, "Início deve apresentar o portal sem o painel de consulta"
+consulta = get("consulta/").decode("utf-8")
+assert 'id="municipio"' in consulta and 'id="data-load-status"' in consulta, "Consulta publicada não contém o painel esperado"
+assert 'Portal v0.2' in html and 'Portal v0.2' in consulta
+for path in ("metodologia/", "dados/", "comparador/", "boletim-semanal/", "perguntas/", "sobre/", "contato/", "privacidade/"):
+    assert 'Portal v0.2' in get(path).decode("utf-8")
 assert 'href="/assets/favicon.png"' in html, "Referência ao favicon PNG ausente"
 favicon = get("assets/favicon.png")
 assert favicon == (ROOT / "assets" / "favicon.png").read_bytes(), "Favicon publicado difere da versão do repositório"
