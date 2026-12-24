@@ -1,0 +1,45 @@
+name: IVEEM — consolidação para revisão de traduções
+on:
+  workflow_run:
+    workflows: ["IVEEM — inventário e rascunhos de tradução"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: ID da execução de geração de rascunhos
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild current public-source inventory
+        run: |
+          npm install --no-save --ignore-scripts --no-audit --no-fund acorn@8.15.0 parse5@7.3.0
+          node qa/i18n_inventory.cjs
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pattern: i18n-drafts-*
+          path: i18n-input
+      - name: Consolidate drafts against current source and preserve native translations
+        run: node qa/i18n_prepare_review.cjs i18n-input
+      - uses: actions/upload-artifact@v4
+        with:
+          name: i18n-consolidated-review
+          path: i18n-review/assembled/
+          retention-days: 14

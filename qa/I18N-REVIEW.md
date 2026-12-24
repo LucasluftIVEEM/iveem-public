@@ -11,3 +11,7 @@ O português brasileiro é a versão científica de referência. A seleção inc
 6. O SEO multilíngue requer URLs permanentes, metadados e hreflang coerentes com o conteúdo realmente traduzido. Não criar páginas duplicadas ou sinalizar como traduzida uma versão incompleta.
 
 A cobertura de chaves não mede qualidade científica. Não se deve publicar traduções automáticas de termos legais ou interpretações científicas sem revisão. As traduções em português europeu podem coincidir com o texto brasileiro; coincidências não são contadas como revisões linguísticas confirmadas. Não alterar bases, fórmulas, pesos, rankings, parâmetros de normalização ou arquivos de dados para fins de tradução.
+
+## Consolidação dos rascunhos
+
+Após o término da geração em lote, o workflow `i18n-assemble.yml` reconstrói o inventário da versão atual e consolida os artefatos em `i18n-consolidated-review`. O script `qa/i18n_prepare_review.cjs` preserva as traduções existentes, distingue lacunas e chaves obsoletas e revalida números, siglas e marcadores. O relatório não equivale a aprovação editorial, nem modifica o catálogo público. As variantes pt-PT e en-GB têm filas próprias de revisão. Execute `node qa/i18n_prepare_review.cjs --self-test` para testar as regras de consolidação.
