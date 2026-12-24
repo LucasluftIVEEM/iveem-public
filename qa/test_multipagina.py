@@ -106,11 +106,29 @@ with sync_playwright() as p:
     page.locator("#faq-search").fill("PIB")
     assert page.locator(".faq-item:visible").count() > 0
     assert not errors, errors
-    for width in (1101, 1280, 1440):
+    for width in (1101, 1164, 1280, 1366, 1400, 1440, 1920):
         page.set_viewport_size({"width":width,"height":900})
         page.goto(BASE+"/",wait_until="networkidle")
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), width
+        expect(page.locator("#main-nav a")).to_have_count(10)
         expect(page.locator("#main-nav a[data-nav-route='/consulta/']")).to_be_visible()
+        geometry = page.evaluate("""() => {
+            const brand=document.querySelector('.header .brand').getBoundingClientRect();
+            const theme=document.querySelector('.header .theme-control').getBoundingClientRect();
+            const links=[...document.querySelectorAll('.header .nav a')];
+            const boxes=links.map(a=>a.getBoundingClientRect());
+            return {
+                noOverlap: brand.right <= boxes[0].left && boxes.every((b,i)=>i===0||boxes[i-1].right<=b.left+0.5) && boxes.at(-1).right<=theme.left+0.5,
+                leadingGap:boxes[0].left-brand.right,
+                font:parseFloat(getComputedStyle(links[0]).fontSize),
+                labels:[...document.querySelectorAll('.header .nav-label-full')].every(e=>getComputedStyle(e).display!=='none')
+            };
+        }""")
+        assert geometry["noOverlap"], (width, geometry)
+        assert geometry["leadingGap"] <= 32, (width, geometry)
+        assert geometry["font"] >= 15, (width, geometry)
+        assert geometry["labels"] == (width >= 1400), (width, geometry)
+        print("OK: cabeçalho", width, geometry, flush=True)
     page.set_viewport_size({"width":390,"height":844})
     for route in ROUTES:
         page.goto(BASE+route,wait_until="networkidle")
