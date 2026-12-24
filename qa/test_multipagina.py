@@ -192,6 +192,25 @@ with sync_playwright() as p:
     ip.locator("#iveem-language-control summary").click()
     ip.locator("#iveem-language-control select").select_option("pt-BR")
     expect(ip.locator("main h1")).to_have_text("Metodologia.")
+    # Each supported language displays its native headline without the Translator API.
+    expected_headlines = {
+        "es": "Comprenda la vulnerabilidad económica municipal.",
+        "fr": "Comprendre la vulnérabilité économique municipale.",
+        "zh": "了解市镇经济脆弱性。",
+        "hi": "नगरपालिका की आर्थिक संवेदनशीलता को समझें।",
+        "ar": "افهم الهشاشة الاقتصادية للبلديات.",
+        "bn": "পৌরসভার অর্থনৈতিক ভঙ্গুরতা বুঝুন।",
+        "id": "Pahami kerentanan ekonomi munisipalitas.",
+        "ur": "بلدیات کی معاشی کمزوری کو سمجھیں۔",
+    }
+    ip.goto(BASE+"/",wait_until="networkidle")
+    expect(ip.locator("#iveem-language-control select option")).to_have_count(13)
+    for locale, headline in expected_headlines.items():
+        ip.locator("#iveem-language-control summary").click()
+        ip.locator("#iveem-language-control select").select_option(locale)
+        expect(ip.locator("main h1")).to_have_text(headline)
+        expect(ip.locator("#iveem-language-note")).to_be_visible()
+        assert ip.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), locale
     intl.close()
     browser.close()
 print("OK: integridade, sintaxe, 10 rotas, Marie, mapa, gráficos, comparador, CSV, FAQ, tema e navegação móvel.")

@@ -22,3 +22,15 @@
 /* Allow room for the language control; keep full labels for wide desktops. */
 @media(min-width:1101px) and (max-width:1599px){.header .nav .nav-label-short{display:inline}.header .nav .nav-label-full{display:none}.header .nav{gap:6px!important}.header .wrap{gap:14px}.header .nav>#iveem-language-control>summary .iveem-language-code{display:none}}
 @media(min-width:1600px){.header .nav>#iveem-language-control>summary .iveem-language-code{display:none}}
+
+/* Compact mobile header: reserve space for both selectors at 320px. */
+@media(max-width:380px){
+.header .wrap{column-gap:4px;row-gap:4px}
+.header .wrap>.theme-control>summary{width:44px;justify-content:center;padding:0;gap:0}
+.header .wrap>.theme-control>summary>span:not(.theme-chevron){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.header .wrap>.theme-control>summary>.theme-chevron{display:none}
+.header .wrap>#iveem-language-control>summary{width:44px;min-width:44px;padding:0}
+.header .wrap>.nav-toggle{padding-inline:7px}
+.header .brand{flex:0 0 auto;gap:4px}
+.header .brand-map{width:30px}
+}
