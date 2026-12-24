@@ -31,6 +31,14 @@ with sync_playwright() as p:
         page.locator("#assistant-close").click()
         assert not errors, (route, errors)
         print("OK", route, flush=True)
+    # Tema padrão acompanha o sistema e só é exibido dentro da navegação.
+    page.goto(BASE+"/", wait_until="networkidle")
+    expect(page.locator('#theme-menu input[value="system"]')).to_be_checked()
+    expect(page.locator(".theme-options")).to_be_hidden()
+    page.emulate_media(color_scheme="dark")
+    expect(page.locator("html")).to_have_attribute("data-theme", "gray")
+    page.emulate_media(color_scheme="light")
+    expect(page.locator("html")).to_have_attribute("data-theme", "light")
     # Navegação interna: clique normal mantém uma única aba e respeita o histórico.
     page.goto(BASE+"/", wait_until="networkidle")
     for route in ROUTES[1:-1]:
@@ -80,7 +88,9 @@ with sync_playwright() as p:
     page.locator("#territory-scope").select_option("parana")
     expect(page.locator("#state-results")).to_be_visible()
     expect(page.locator("#pr-plot svg")).to_be_visible()
-    page.locator("#theme-select").select_option("black")
+    page.locator("#theme-menu summary").click()
+    page.locator('#theme-menu input[value="black"]').check()
+    page.locator("#theme-menu summary").click()
     page.locator("#main-nav a[data-nav-route='/comparador/']").click()
     expect(page.locator("html")).to_have_attribute("data-theme","black")
     page.locator("#compare-a").select_option("4100103")
@@ -135,7 +145,14 @@ with sync_playwright() as p:
         expect(page.locator("#nav-toggle")).to_be_visible()
         page.locator("#nav-toggle").click()
         expect(page.locator("#main-nav")).to_be_visible()
+        page.locator("#theme-menu summary").click()
+        expect(page.locator(".theme-options")).to_be_visible()
+        expect(page.locator('#theme-menu input[value="black"]')).to_be_checked()
+        page.keyboard.press("Escape")
+        expect(page.locator(".theme-options")).to_be_hidden()
+        expect(page.locator("#nav-toggle")).to_have_attribute("aria-expanded", "true")
         page.locator("#nav-toggle").click()
+        expect(page.locator("#theme-menu")).to_be_hidden()
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), route
     assert not errors, errors
     browser.close()
