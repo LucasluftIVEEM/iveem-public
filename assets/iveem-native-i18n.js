@@ -1834,15 +1834,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É o estudo de como pessoas, empresas e governos fazem escolhas diante de recursos limitados. Também ajuda a entender produção, emprego, preços e renda.": [
     "It is the study of how people, firms and governments make choices with limited resources. It also helps explain production, employment, prices and income.",
-    "É o estudo de como pessoas, empresas e governos fazem escolhas diante de recursos limitados. Também ajuda a entender produção, emprego, preços e renda."
+    "É o estudo de como as pessoas, as empresas e os governos fazem escolhas perante recursos limitados. Também ajuda a compreender a produção, o emprego, os preços e o rendimento."
   ],
   "O que é uma atividade econômica?": [
     "What is an economic activity?",
-    "O que é uma atividade econômica?"
+    "O que é uma atividade económica?"
   ],
   "É a produção de bens ou a prestação de serviços, incluindo atividades de comércio e transporte. Plantar soja, fabricar móveis, vender produtos e dar aulas são exemplos.": [
     "It is the production of goods or provision of services, including trade and transportation. Growing soybeans, making furniture, selling products and teaching are examples.",
-    "É a produção de bens ou a prestação de serviços, incluindo atividades de comércio e transporte. Plantar soja, fabricar móveis, vender produtos e dar aulas são exemplos."
+    "É a produção de bens ou a prestação de serviços, incluindo atividades de comércio e transporte. Cultivar soja, fabricar móveis, vender produtos e dar aulas são exemplos."
   ],
   "O que são bens e serviços?": [
     "What are goods and services?",
@@ -1850,23 +1850,23 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Bens são produtos, como alimentos e roupas. Serviços são atividades realizadas para outras pessoas, como transporte, atendimento médico ou manutenção.": [
     "Goods are products such as food and clothing. Services are activities performed for others, such as transportation, medical care or maintenance.",
-    "Bens são produtos, como alimentos e roupas. Serviços são atividades realizadas para outras pessoas, como transporte, atendimento médico ou manutenção."
+    "Os bens são produtos, como alimentos e vestuário. Os serviços são atividades realizadas para outras pessoas, como o transporte, os cuidados médicos ou a manutenção."
   ],
   "O que é a estrutura econômica de um município?": [
     "What is the economic structure of a municipality?",
-    "O que é a estrutura econômica de um município?"
+    "O que é a estrutura económica de um município?"
   ],
   "É a maneira como a economia de uma cidade se organiza: quais atividades existem, onde estão os empregos, de que vivem as empresas e como elas se relacionam.": [
     "It is how a local economy is organized: which activities exist, where jobs are located, how firms earn income and how they interact.",
-    "É a maneira como a economia de uma cidade se organiza: quais atividades existem, onde estão os empregos, de que vivem as empresas e como elas se relacionam."
+    "É a forma como a economia de uma cidade se organiza: que atividades existem, onde estão os empregos, de que vivem as empresas e como se relacionam."
   ],
   "O que significa um município ter dificuldades econômicas?": [
     "What does it mean for a municipality to experience economic difficulties?",
-    "O que significa um município ter dificuldades econômicas?"
+    "O que significa um município ter dificuldades económicas?"
   ],
   "São problemas como perda de empregos, fechamento de empresas, queda nas vendas ou dificuldade de arrecadação da prefeitura. Eles podem ocorrer mesmo quando outros setores continuam funcionando.": [
     "These include job losses, business closures, falling sales or municipal revenue difficulties. They can occur even when other sectors continue operating.",
-    "São problemas como perda de empregos, fechamento de empresas, queda nas vendas ou dificuldade de arrecadação da prefeitura. Eles podem ocorrer mesmo quando outros setores continuam funcionando."
+    "São problemas como a perda de empregos, o encerramento de empresas, a queda das vendas ou dificuldades na cobrança de receitas pela administração municipal. Podem ocorrer mesmo quando outros setores continuam a funcionar."
   ],
   "O que é um indicador?": [
     "What is an indicator?",
@@ -1874,7 +1874,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É uma medida que ajuda a entender um aspecto da realidade. A temperatura indica o calor ou frio de um lugar; o IVEEM usa medidas econômicas para estudar a vulnerabilidade dos municípios.": [
     "It is a measure that helps us understand an aspect of reality. Temperature indicates how hot or cold a place is; IVEEM uses economic measures to study municipal vulnerability.",
-    "É uma medida que ajuda a entender um aspecto da realidade. A temperatura indica o calor ou frio de um lugar; o IVEEM usa medidas econômicas para estudar a vulnerabilidade dos municípios."
+    "É uma medida que ajuda a compreender um aspeto da realidade. A temperatura indica o calor ou o frio de um local; o IVEEM utiliza medidas económicas para estudar a vulnerabilidade dos municípios."
   ],
   "O que é um índice composto?": [
     "What is a composite index?",
@@ -1882,23 +1882,23 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É um resultado produzido pela combinação de várias medidas. Para entendê-lo bem, precisamos saber quais medidas entram, como são calculadas e que peso recebem.": [
     "It is a result produced by combining several measures. To understand it, we need to know which measures are included, how they are calculated and how they are weighted.",
-    "É um resultado produzido pela combinação de várias medidas. Para entendê-lo bem, precisamos saber quais medidas entram, como são calculadas e que peso recebem."
+    "É um resultado produzido pela combinação de várias medidas. Para o compreender bem, precisamos de saber que medidas são incluídas, como são calculadas e que peso recebem."
   ],
   "O que é um setor econômico?": [
     "What is an economic sector?",
-    "O que é um setor econômico?"
+    "O que é um setor económico?"
   ],
   "É um conjunto de atividades semelhantes, como agricultura, indústria, comércio ou serviços. Setores podem ser divididos em categorias mais específicas.": [
     "It is a group of similar activities, such as agriculture, industry, trade or services. Sectors can be divided into more specific categories.",
-    "É um conjunto de atividades semelhantes, como agricultura, indústria, comércio ou serviços. Setores podem ser divididos em categorias mais específicas."
+    "É um conjunto de atividades semelhantes, como a agricultura, a indústria, o comércio ou os serviços. Os setores podem ser divididos em categorias mais específicas."
   ],
   "O que é diversificação econômica?": [
     "What is economic diversification?",
-    "O que é diversificação econômica?"
+    "O que é diversificação económica?"
   ],
   "É quando a economia de uma cidade tem diferentes atividades relevantes, em vez de depender quase inteiramente de uma só. Isso pode reduzir alguns riscos, embora não proteja de todas as crises.": [
     "It occurs when a local economy has several relevant activities rather than depending almost entirely on one. This can reduce some risks, although it does not protect against every crisis.",
-    "É quando a economia de uma cidade tem diferentes atividades relevantes, em vez de depender quase inteiramente de uma só. Isso pode reduzir alguns riscos, embora não proteja de todas as crises."
+    "Ocorre quando a economia de uma cidade tem diferentes atividades relevantes, em vez de depender quase inteiramente de uma só. Isto pode reduzir alguns riscos, embora não proteja de todas as crises."
   ],
   "O que é concentração produtiva?": [
     "What is productive concentration?",
@@ -1906,7 +1906,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É quando grande parte dos empregos ou da produção está concentrada em poucas atividades. No IVEEM, essa concentração é medida pela distribuição dos empregos formais entre setores.": [
     "It occurs when a large share of jobs or production is concentrated in a few activities. In IVEEM, this concentration is measured by the distribution of formal jobs across sectors.",
-    "É quando grande parte dos empregos ou da produção está concentrada em poucas atividades. No IVEEM, essa concentração é medida pela distribuição dos empregos formais entre setores."
+    "Ocorre quando grande parte do emprego ou da produção está concentrada em poucas atividades. No IVEEM, esta concentração é medida pela distribuição do emprego formal entre setores."
   ],
   "Uma cidade com muitas empresas está necessariamente diversificada?": [
     "Is a city with many firms necessarily diversified?",
@@ -1914,15 +1914,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não. Muitas empresas podem atuar no mesmo ramo, como uma cidade com numerosas confecções. O que importa é também a distribuição entre diferentes atividades.": [
     "No. Many firms may operate in the same industry, as in a city with numerous garment manufacturers. Distribution across different activities also matters.",
-    "Não. Muitas empresas podem atuar no mesmo ramo, como uma cidade com numerosas confecções. O que importa é também a distribuição entre diferentes atividades."
+    "Não. Muitas empresas podem atuar no mesmo ramo, como numa cidade com numerosas empresas de confeção. O que importa é também a distribuição entre diferentes atividades."
   ],
   "Por que o fechamento de uma empresa pode afetar outras?": [
     "Why can the closure of one firm affect others?",
-    "Por que o fechamento de uma empresa pode afetar outras?"
+    "Porque é que o encerramento de uma empresa pode afetar outras?"
   ],
   "O fechamento de uma empresa pode tirar renda dos trabalhadores, reduzir compras no comércio e prejudicar fornecedores. O tamanho desse efeito depende da importância da empresa na economia local.": [
     "A firm's closure can reduce workers' income and retail purchases and harm suppliers. The magnitude depends on the firm's importance in the local economy.",
-    "O fechamento de uma empresa pode tirar renda dos trabalhadores, reduzir compras no comércio e prejudicar fornecedores. O tamanho desse efeito depende da importância da empresa na economia local."
+    "O encerramento de uma empresa pode reduzir o rendimento dos trabalhadores e as compras no comércio e prejudicar os fornecedores. A dimensão deste efeito depende da importância da empresa na economia local."
   ],
   "O que é produtividade?": [
     "What is productivity?",
@@ -1930,23 +1930,23 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É quanto se produz em relação aos recursos utilizados, como horas de trabalho. Se a mesma equipe consegue produzir mais no mesmo tempo, sua produtividade aumentou.": [
     "It is output relative to the resources used, such as hours worked. If the same team produces more in the same time, productivity has increased.",
-    "É quanto se produz em relação aos recursos utilizados, como horas de trabalho. Se a mesma equipe consegue produzir mais no mesmo tempo, sua produtividade aumentou."
+    "É a quantidade produzida relativamente aos recursos utilizados, como as horas de trabalho. Se a mesma equipa conseguir produzir mais no mesmo tempo, a sua produtividade aumentou."
   ],
   "O que é valor adicionado?": [
     "What is value added?",
-    "O que é valor adicionado?"
+    "O que é valor acrescentado?"
   ],
   "É o valor que uma atividade acrescenta durante a produção, descontando os bens e serviços comprados de outras empresas e utilizados nessa etapa. Ajuda a evitar contar a mesma produção várias vezes.": [
     "It is the value an activity adds during production, subtracting goods and services purchased from other firms and used at that stage. It helps avoid counting the same production several times.",
-    "É o valor que uma atividade acrescenta durante a produção, descontando os bens e serviços comprados de outras empresas e utilizados nessa etapa. Ajuda a evitar contar a mesma produção várias vezes."
+    "É o valor que uma atividade acrescenta durante a produção, descontando os bens e serviços adquiridos a outras empresas e utilizados nessa fase. Ajuda a evitar a contabilização da mesma produção várias vezes."
   ],
   "O que é renda e como ela difere de produção?": [
     "What is income, and how does it differ from production?",
-    "O que é renda e como ela difere de produção?"
+    "O que é rendimento e em que difere da produção?"
   ],
   "Produção corresponde aos bens e serviços gerados. Renda é o fluxo de remunerações e outros rendimentos recebidos pelos agentes econômicos. Em contas nacionais, produção, renda e despesa são formas relacionadas de medir a atividade, com conceitos e ajustes próprios.": [
     "Production corresponds to goods and services generated. Income is the flow of compensation and other earnings received by economic agents. In national accounts, production, income and expenditure are related ways of measuring activity, each with its own concepts and adjustments.",
-    "Produção corresponde aos bens e serviços gerados. Renda é o fluxo de remunerações e outros rendimentos recebidos pelos agentes econômicos. Em contas nacionais, produção, renda e despesa são formas relacionadas de medir a atividade, com conceitos e ajustes próprios."
+    "A produção corresponde aos bens e serviços gerados. O rendimento é o fluxo de remunerações e outros rendimentos recebidos pelos agentes económicos. Nas contas nacionais, produção, rendimento e despesa são formas relacionadas de medir a atividade, com conceitos e ajustamentos próprios."
   ],
   "O que significa IVEEM?": [
     "What does IVEEM stand for?",
@@ -1954,7 +1954,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "IVEEM significa Índice de Vulnerabilidade Econômica Estrutural Municipal. É uma medida criada na pesquisa para estudar características que podem deixar a economia de uma cidade mais exposta a dificuldades.": [
     "IVEEM stands for the Municipal Structural Economic Vulnerability Index (Portuguese acronym). It is a measure developed in the study to examine characteristics that may leave a local economy more exposed to difficulties.",
-    "IVEEM significa Índice de Vulnerabilidade Econômica Estrutural Municipal. É uma medida criada na pesquisa para estudar características que podem deixar a economia de uma cidade mais exposta a dificuldades."
+    "IVEEM significa Índice de Vulnerabilidade Económica Estrutural Municipal (designação original em português do Brasil: Índice de Vulnerabilidade Econômica Estrutural Municipal). É uma medida criada na investigação para estudar características que podem tornar a economia de uma cidade mais exposta a dificuldades."
   ],
   "O que o IVEEM pretende medir?": [
     "What does IVEEM aim to measure?",
@@ -1962,7 +1962,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O IVEEM reúne quatro características da economia: concentração de empregos, baixa participação de tributos próprios nas receitas municipais, baixa presença de setores mais sofisticados e exposição a mercados externos. Ele não mede todos os problemas locais.": [
     "IVEEM combines four economic characteristics: employment concentration, a low share of own taxes in municipal revenue, a low presence of more sophisticated sectors and exposure to external markets. It does not measure every local problem.",
-    "O IVEEM reúne quatro características da economia: concentração de empregos, baixa participação de tributos próprios nas receitas municipais, baixa presença de setores mais sofisticados e exposição a mercados externos. Ele não mede todos os problemas locais."
+    "O IVEEM reúne quatro características da economia: concentração do emprego, reduzida proporção de tributos próprios nas receitas municipais, reduzida presença de setores mais sofisticados e exposição a mercados externos. Não mede todos os problemas locais."
   ],
   "Quais são as quatro dimensões do IVEEM?": [
     "What are the four dimensions of IVEEM?",
@@ -1970,7 +1970,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. São maneiras distintas de observar a estrutura econômica municipal.": [
     "Productive concentration, fiscal fragility, low sectoral sophistication and external exposure. These are distinct perspectives on the municipal economic structure.",
-    "Concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. São maneiras distintas de observar a estrutura econômica municipal."
+    "Concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. São formas distintas de observar a estrutura económica municipal."
   ],
   "Como o IVEEM é calculado?": [
     "How is IVEEM calculated?",
@@ -1978,23 +1978,23 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Na versão principal, os quatro componentes recebem o mesmo peso: 25% cada. Para chegar ao resultado, somamos os quatro valores, que vão de 0 a 1, e dividimos por quatro, seguindo antes as regras de cálculo de cada componente.": [
     "In the main version, all four components receive equal weights: 25% each. After applying each component's calculation rules, add the four values, which range from 0 to 1, and divide by four.",
-    "Na versão principal, os quatro componentes recebem o mesmo peso: 25% cada. Para chegar ao resultado, somamos os quatro valores, que vão de 0 a 1, e dividimos por quatro, seguindo antes as regras de cálculo de cada componente."
+    "Na versão principal, os quatro componentes recebem o mesmo peso: 25% cada. Depois de aplicar as regras de cálculo de cada componente, somam-se os quatro valores, que variam de 0 a 1, e divide-se por quatro."
   ],
   "O que significa um IVEEM mais alto?": [
     "What does a higher IVEEM mean?",
-    "O que significa um IVEEM mais alto?"
+    "O que significa um IVEEM mais elevado?"
   ],
   "Quanto maior o IVEEM, maior a vulnerabilidade estrutural de acordo com as quatro medidas escolhidas. Isso não quer dizer que a cidade esteja em crise, seja pobre ou esteja prestes a enfrentar dificuldades.": [
     "A higher IVEEM indicates greater structural vulnerability according to the four selected measures. It does not mean the city is in crisis, is poor or is about to face difficulties.",
-    "Quanto maior o IVEEM, maior a vulnerabilidade estrutural de acordo com as quatro medidas escolhidas. Isso não quer dizer que a cidade esteja em crise, seja pobre ou esteja prestes a enfrentar dificuldades."
+    "Quanto mais elevado o IVEEM, maior a vulnerabilidade estrutural de acordo com as quatro medidas escolhidas. Isto não significa que a cidade esteja em crise, seja pobre ou esteja prestes a enfrentar dificuldades."
   ],
   "Por que cada dimensão pesa 25%?": [
     "Why does each dimension have a weight of 25%?",
-    "Por que cada dimensão pesa 25%?"
+    "Porque é que cada dimensão tem um peso de 25%?"
   ],
   "Porque não há justificativa suficientemente forte, na metodologia principal, para tratar uma das quatro dimensões como mais importante. Por isso, cada uma entra com 25%, e o estudo também examina outros pesos em testes de robustez.": [
     "Because the main methodology has no sufficiently strong justification for treating one of the four dimensions as more important. Each therefore receives 25%, and the study also examines alternative weights in robustness tests.",
-    "Porque não há justificativa suficientemente forte, na metodologia principal, para tratar uma das quatro dimensões como mais importante. Por isso, cada uma entra com 25%, e o estudo também examina outros pesos em testes de robustez."
+    "Porque, na metodologia principal, não existe uma justificação suficientemente forte para considerar uma das quatro dimensões mais importante. Por isso, cada uma recebe um peso de 25%, e o estudo também examina outros pesos em testes de robustez."
   ],
   "O IVEEM mede pobreza?": [
     "Does IVEEM measure poverty?",
@@ -2002,7 +2002,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não diretamente. Uma cidade com boa renda pode depender muito de poucas atividades e apresentar vulnerabilidade estrutural elevada. Pobreza e vulnerabilidade não são a mesma coisa.": [
     "Not directly. A city with high income may depend heavily on a few activities and have high structural vulnerability. Poverty and vulnerability are not the same.",
-    "Não diretamente. Uma cidade com boa renda pode depender muito de poucas atividades e apresentar vulnerabilidade estrutural elevada. Pobreza e vulnerabilidade não são a mesma coisa."
+    "Não diretamente. Uma cidade com rendimentos elevados pode depender fortemente de poucas atividades e apresentar vulnerabilidade estrutural elevada. A pobreza e a vulnerabilidade não são a mesma coisa."
   ],
   "O IVEEM mede qualidade de vida?": [
     "Does IVEEM measure quality of life?",
@@ -2010,15 +2010,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não. Saúde, educação, segurança e qualidade de vida precisam de indicadores próprios. O IVEEM oferece uma perspectiva complementar sobre a estrutura econômica.": [
     "No. Health, education, safety and quality of life require their own indicators. IVEEM offers a complementary perspective on economic structure.",
-    "Não. Saúde, educação, segurança e qualidade de vida precisam de indicadores próprios. O IVEEM oferece uma perspectiva complementar sobre a estrutura econômica."
+    "Não. A saúde, a educação, a segurança e a qualidade de vida exigem indicadores próprios. O IVEEM oferece uma perspetiva complementar sobre a estrutura económica."
   ],
   "O IVEEM prevê crises econômicas?": [
     "Does IVEEM predict economic crises?",
-    "O IVEEM prevê crises econômicas?"
+    "O IVEEM prevê crises económicas?"
   ],
   "Não. O IVEEM foi construído para estudar características que podem deixar municípios mais suscetíveis a dificuldades, não para informar quando uma crise acontecerá ou calcular a chance de ela ocorrer.": [
     "No. IVEEM was designed to study characteristics that may make municipalities more susceptible to difficulties, not to say when a crisis will occur or calculate its probability.",
-    "Não. O IVEEM foi construído para estudar características que podem deixar municípios mais suscetíveis a dificuldades, não para informar quando uma crise acontecerá ou calcular a chance de ela ocorrer."
+    "Não. O IVEEM foi construído para estudar características que podem tornar os municípios mais suscetíveis a dificuldades, e não para indicar quando ocorrerá uma crise ou calcular a sua probabilidade."
   ],
   "O IVEEM consegue prever bolhas financeiras ou imobiliárias?": [
     "Can IVEEM predict financial or housing bubbles?",
@@ -2026,7 +2026,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não. O IVEEM não usa diretamente preços de imóveis ou ações nem medidas de crédito especulativo, e não foi validado para prever bolhas. Pode ajudar a estudar vulnerabilidades locais, mas não identifica bolhas.": [
     "No. IVEEM does not directly use property or stock prices or measures of speculative credit, and has not been validated to predict bubbles. It can help study local vulnerabilities but does not identify bubbles.",
-    "Não. O IVEEM não usa diretamente preços de imóveis ou ações nem medidas de crédito especulativo, e não foi validado para prever bolhas. Pode ajudar a estudar vulnerabilidades locais, mas não identifica bolhas."
+    "Não. O IVEEM não utiliza diretamente preços de imóveis ou ações, nem medidas de crédito especulativo, e não foi validado para prever bolhas. Pode ajudar a estudar vulnerabilidades locais, mas não identifica bolhas."
   ],
   "Um acontecimento precisa mudar o IVEEM para ser importante?": [
     "Must an event change IVEEM to be important?",
@@ -2034,15 +2034,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não. Uma enchente, uma guerra ou uma demissão em massa pode ter grande impacto social sem alterar muito a composição das variáveis usadas pelo índice.": [
     "No. A flood, war or mass layoff can have substantial social consequences without significantly changing the composition of the variables used by the index.",
-    "Não. Uma enchente, uma guerra ou uma demissão em massa pode ter grande impacto social sem alterar muito a composição das variáveis usadas pelo índice."
+    "Não. Uma inundação, uma guerra ou um despedimento coletivo pode ter um grande impacto social sem alterar muito a composição das variáveis utilizadas pelo índice."
   ],
   "Por que usamos dados de emprego formal?": [
     "Why do we use formal employment data?",
-    "Por que usamos dados de emprego formal?"
+    "Porque utilizamos dados de emprego formal?"
   ],
   "A RAIS registra vínculos formais de trabalho; uma pessoa pode ter mais de um vínculo. A distribuição por atividade permite caracterizar a composição do emprego formal, mas não mede diretamente todo o emprego. Mudanças de cobertura e classificação exigem cautela.": [
     "RAIS records formal employment relationships; a person may have more than one. Their distribution across activities characterizes formal employment composition but does not directly measure all employment. Changes in coverage and classification require caution.",
-    "A RAIS registra vínculos formais de trabalho; uma pessoa pode ter mais de um vínculo. A distribuição por atividade permite caracterizar a composição do emprego formal, mas não mede diretamente todo o emprego. Mudanças de cobertura e classificação exigem cautela."
+    "A RAIS regista vínculos formais de trabalho; uma pessoa pode ter mais de um vínculo. A distribuição por atividade permite caracterizar a composição do emprego formal, mas não mede diretamente todo o emprego. As alterações de cobertura e classificação exigem prudência."
   ],
   "O que é baixa sofisticação setorial no IVEEM?": [
     "What is low sectoral sophistication in IVEEM?",
@@ -2050,7 +2050,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "No IVEEM, significa que uma parcela pequena dos empregos formais está em atividades classificadas como mais intensivas em tecnologia e conhecimento. Isso não mede a inteligência dos trabalhadores nem o valor social das profissões.": [
     "In IVEEM, it means a small share of formal jobs is in activities classified as more technology- and knowledge-intensive. It does not measure workers' intelligence or the social value of occupations.",
-    "No IVEEM, significa que uma parcela pequena dos empregos formais está em atividades classificadas como mais intensivas em tecnologia e conhecimento. Isso não mede a inteligência dos trabalhadores nem o valor social das profissões."
+    "No IVEEM, significa que uma pequena proporção dos empregos formais se encontra em atividades classificadas como mais intensivas em tecnologia e conhecimento. Isto não mede a inteligência dos trabalhadores nem o valor social das profissões."
   ],
   "O que significa exposição externa no IVEEM?": [
     "What does external exposure mean in IVEEM?",
@@ -2058,7 +2058,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "No IVEEM, essa dimensão combina a intensidade das exportações com a participação do emprego em atividades expostas aos mercados internacionais. Ela não mede todas as relações econômicas de uma cidade com outros países.": [
     "This dimension combines export intensity with the employment share in activities exposed to international markets. It does not measure all economic relationships between a city and other countries.",
-    "No IVEEM, essa dimensão combina a intensidade das exportações com a participação do emprego em atividades expostas aos mercados internacionais. Ela não mede todas as relações econômicas de uma cidade com outros países."
+    "No IVEEM, esta dimensão combina a intensidade das exportações com a proporção do emprego em atividades expostas aos mercados internacionais. Não mede todas as relações económicas de uma cidade com outros países."
   ],
   "O que é fragilidade fiscal no IVEEM?": [
     "What is fiscal fragility in IVEEM?",
@@ -2066,15 +2066,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É a medida usada pelo IVEEM para identificar municípios com menor participação de impostos, taxas e contribuições de melhoria nas receitas correntes. Não significa, por si só, falência, dívida elevada ou má gestão da prefeitura.": [
     "It identifies municipalities with a smaller share of taxes, fees and improvement contributions in current revenue. By itself it does not mean bankruptcy, high debt or poor municipal management.",
-    "É a medida usada pelo IVEEM para identificar municípios com menor participação de impostos, taxas e contribuições de melhoria nas receitas correntes. Não significa, por si só, falência, dívida elevada ou má gestão da prefeitura."
+    "É a medida utilizada pelo IVEEM para identificar municípios com menor proporção de impostos, taxas e contribuições de melhoria nas receitas correntes. Não significa, por si só, falência, dívida elevada ou má gestão da administração municipal."
   ],
   "Por que o IVEEM varia entre anos?": [
     "Why does IVEEM vary across years?",
-    "Por que o IVEEM varia entre anos?"
+    "Porque varia o IVEEM entre anos?"
   ],
   "O IVEEM pode mudar porque variam os empregos por atividade, a receita tributária em relação às receitas correntes e as medidas de exposição internacional. Mudanças na forma de registrar dados também podem prejudicar comparações.": [
     "IVEEM may change as jobs by activity, tax revenue relative to current revenue and international exposure measures change. Changes in data recording may also impair comparability.",
-    "O IVEEM pode mudar porque variam os empregos por atividade, a receita tributária em relação às receitas correntes e as medidas de exposição internacional. Mudanças na forma de registrar dados também podem prejudicar comparações."
+    "O IVEEM pode variar devido a alterações no emprego por atividade, na receita tributária relativamente às receitas correntes e nas medidas de exposição internacional. As alterações na forma de registar os dados também podem prejudicar as comparações."
   ],
   "Posso comparar qualquer município e ano?": [
     "Can I compare any municipality and year?",
@@ -2082,7 +2082,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A comparação deve respeitar a cobertura, a versão e as regras de cálculo, bem como as ausências. A transição RAIS/eSocial em 2022–2023 e mudanças contábeis, inclusive em 2018, limitam algumas comparações.": [
     "Comparisons must respect coverage, version, calculation rules and missing observations. The RAIS/eSocial transition in 2022–2023 and accounting changes, including in 2018, limit some comparisons.",
-    "A comparação deve respeitar a cobertura, a versão e as regras de cálculo, bem como as ausências. A transição RAIS/eSocial em 2022–2023 e mudanças contábeis, inclusive em 2018, limitam algumas comparações."
+    "A comparação deve respeitar a cobertura, a versão e as regras de cálculo, bem como os dados em falta. A transição RAIS/eSocial em 2022–2023 e as alterações contabilísticas, incluindo em 2018, limitam algumas comparações."
   ],
   "Posso aplicar o IVEEM a outros estados?": [
     "Can I apply IVEEM to other states?",
@@ -2090,7 +2090,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A metodologia pode servir de ponto de partida para outros estados, mas exige conferir se existem dados equivalentes e como manter comparações corretas. Aplicá-la a novos períodos também requer regras explícitas para os limites de normalização.": [
     "The methodology may be a starting point for other states, but equivalent data and valid comparisons must be checked. Application to new periods also requires explicit rules for normalization bounds.",
-    "A metodologia pode servir de ponto de partida para outros estados, mas exige conferir se existem dados equivalentes e como manter comparações corretas. Aplicá-la a novos períodos também requer regras explícitas para os limites de normalização."
+    "A metodologia pode servir de ponto de partida para outros estados, mas exige verificar se existem dados equivalentes e como manter comparações corretas. A aplicação a novos períodos também requer regras explícitas para os limites de normalização."
   ],
   "Posso refazer os cálculos do IVEEM?": [
     "Can I reproduce the IVEEM calculations?",
@@ -2098,7 +2098,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A metodologia busca permitir replicação. Ela exige dados e versões de origem, parâmetros, código e regras de tratamento. Os produtos para reprodução pública ainda dependem de revisão e liberação; o portal não afirma que já estejam disponíveis.": [
     "The methodology aims to enable replication. It requires source data and versions, parameters, code and treatment rules. Materials for public replication still require review and release; the portal does not claim they are already available.",
-    "A metodologia busca permitir replicação. Ela exige dados e versões de origem, parâmetros, código e regras de tratamento. Os produtos para reprodução pública ainda dependem de revisão e liberação; o portal não afirma que já estejam disponíveis."
+    "A metodologia procura permitir a replicação. Exige dados e versões de origem, parâmetros, código e regras de tratamento. Os materiais para reprodução pública ainda dependem de revisão e disponibilização; o portal não afirma que já estejam disponíveis."
   ],
   "O que é a taxa Selic?": [
     "What is the Selic rate?",
@@ -2106,7 +2106,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A Selic é a taxa básica de juros do Brasil. O Copom define sua meta; a taxa efetiva decorre de operações no mercado de reservas bancárias. A política monetária influencia outras taxas, crédito, demanda e inflação por diferentes canais.": [
     "Selic is Brazil's basic interest rate. Copom sets its target; the effective rate results from operations in the bank reserves market. Monetary policy influences other rates, credit, demand and inflation through different channels.",
-    "A Selic é a taxa básica de juros do Brasil. O Copom define sua meta; a taxa efetiva decorre de operações no mercado de reservas bancárias. A política monetária influencia outras taxas, crédito, demanda e inflação por diferentes canais."
+    "A Selic é a taxa de juro de referência do Brasil. O Copom define o seu objetivo; a taxa efetiva resulta de operações no mercado de reservas bancárias. A política monetária influencia outras taxas, o crédito, a procura e a inflação através de diferentes canais."
   ],
   "Como a Selic pode afetar o IVEEM?": [
     "How can Selic affect IVEEM?",
@@ -2114,7 +2114,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A Selic pode mudar os juros, o crédito, o investimento e o emprego de uma cidade. O IVEEM só será afetado se essas mudanças chegarem aos dados usados no seu cálculo; ele não inclui a Selic diretamente.": [
     "Selic may change interest rates, credit, investment and employment in a city. IVEEM is affected only if those changes reach the data used in its calculation; it does not include Selic directly.",
-    "A Selic pode mudar os juros, o crédito, o investimento e o emprego de uma cidade. O IVEEM só será afetado se essas mudanças chegarem aos dados usados no seu cálculo; ele não inclui a Selic diretamente."
+    "A Selic pode alterar as taxas de juro, o crédito, o investimento e o emprego de uma cidade. O IVEEM só será afetado se estas alterações se refletirem nos dados utilizados no seu cálculo; não inclui diretamente a Selic."
   ],
   "O que é inflação?": [
     "What is inflation?",
@@ -2122,7 +2122,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Inflação é o aumento persistente e disseminado dos preços de bens e serviços. Quando os preços sobem mais rapidamente que a renda, as famílias perdem poder de compra.": [
     "Inflation is a persistent and widespread increase in the prices of goods and services. When prices rise faster than income, households lose purchasing power.",
-    "Inflação é o aumento persistente e disseminado dos preços de bens e serviços. Quando os preços sobem mais rapidamente que a renda, as famílias perdem poder de compra."
+    "A inflação é o aumento persistente e generalizado dos preços dos bens e serviços. Quando os preços sobem mais rapidamente do que o rendimento, as famílias perdem poder de compra."
   ],
   "Como a inflação pode afetar o IVEEM?": [
     "How can inflation affect IVEEM?",
@@ -2130,7 +2130,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A inflação pode alterar custos, empregos e receitas da prefeitura, afetando indiretamente alguns componentes do IVEEM. Mas a taxa de inflação não entra diretamente na fórmula, e seu efeito sobre o resultado não é automático.": [
     "Inflation may change costs, employment and municipal revenue, indirectly affecting some IVEEM components. The inflation rate does not enter the formula directly, and its effect on the result is not automatic.",
-    "A inflação pode alterar custos, empregos e receitas da prefeitura, afetando indiretamente alguns componentes do IVEEM. Mas a taxa de inflação não entra diretamente na fórmula, e seu efeito sobre o resultado não é automático."
+    "A inflação pode alterar os custos, o emprego e as receitas da administração municipal, afetando indiretamente alguns componentes do IVEEM. Contudo, a taxa de inflação não entra diretamente na fórmula, e o seu efeito no resultado não é automático."
   ],
   "O que é o IPCA?": [
     "What is IPCA?",
@@ -2138,7 +2138,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O IPCA é um índice do IBGE que acompanha a variação dos preços de uma cesta de bens e serviços consumidos pelas famílias abrangidas pela pesquisa. É a referência do sistema brasileiro de metas de inflação.": [
     "IPCA is an IBGE index tracking changes in the prices of a basket of goods and services consumed by households covered by the survey. It is the reference for Brazil's inflation-targeting framework.",
-    "O IPCA é um índice do IBGE que acompanha a variação dos preços de uma cesta de bens e serviços consumidos pelas famílias abrangidas pela pesquisa. É a referência do sistema brasileiro de metas de inflação."
+    "O IPCA é um índice do IBGE que acompanha a variação dos preços de um cabaz de bens e serviços consumidos pelas famílias abrangidas pelo inquérito. É a referência do sistema brasileiro de objetivos de inflação."
   ],
   "O que é PIB?": [
     "What is GDP?",
@@ -2146,7 +2146,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O PIB é o valor dos bens e serviços finais produzidos em um país, estado ou município durante certo período. Mostra o tamanho da produção, mas não revela sozinho a distribuição de renda ou a qualidade de vida.": [
     "Gross domestic product (GDP) is the value of final goods and services produced in a country, state or municipality over a period. It measures production but does not by itself reveal income distribution or quality of life.",
-    "O PIB é o valor dos bens e serviços finais produzidos em um país, estado ou município durante certo período. Mostra o tamanho da produção, mas não revela sozinho a distribuição de renda ou a qualidade de vida."
+    "O PIB é o valor dos bens e serviços finais produzidos num país, estado ou município durante um determinado período. Mostra a dimensão da produção, mas não revela, por si só, a distribuição do rendimento ou a qualidade de vida."
   ],
   "Como o PIB pode se relacionar com o IVEEM?": [
     "How can GDP relate to IVEEM?",
@@ -2154,7 +2154,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Crescimento ou queda do PIB pode acompanhar mudanças de emprego, arrecadação e exportações. No entanto, o PIB não determina sozinho o IVEEM, que depende das proporções e medidas específicas de seus componentes.": [
     "GDP growth or decline may accompany changes in employment, revenue and exports. However, GDP alone does not determine IVEEM, which depends on the specific ratios and measures of its components.",
-    "Crescimento ou queda do PIB pode acompanhar mudanças de emprego, arrecadação e exportações. No entanto, o PIB não determina sozinho o IVEEM, que depende das proporções e medidas específicas de seus componentes."
+    "O crescimento ou a queda do PIB pode acompanhar alterações no emprego, na cobrança de receitas e nas exportações. No entanto, o PIB não determina, por si só, o IVEEM, que depende das proporções e medidas específicas dos seus componentes."
   ],
   "O que é PIB per capita?": [
     "What is GDP per capita?",
@@ -2162,7 +2162,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É o PIB dividido pela população. Ajuda a comparar a produção média por habitante, mas não revela como a renda está distribuída.": [
     "GDP divided by population. It helps compare average output per inhabitant but does not reveal how income is distributed.",
-    "É o PIB dividido pela população. Ajuda a comparar a produção média por habitante, mas não revela como a renda está distribuída."
+    "É o PIB dividido pela população. Ajuda a comparar a produção média por habitante, mas não revela como o rendimento está distribuído."
   ],
   "O que é uma recessão?": [
     "What is a recession?",
@@ -2170,7 +2170,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Recessão é um período de queda significativa e relativamente disseminada da atividade econômica. Não se identifica necessariamente por dois trimestres negativos do PIB: é preciso examinar o conjunto de dados.": [
     "A recession is a period of significant and relatively widespread decline in economic activity. It is not necessarily identified by two quarters of negative GDP growth; the overall data must be examined.",
-    "Recessão é um período de queda significativa e relativamente disseminada da atividade econômica. Não se identifica necessariamente por dois trimestres negativos do PIB: é preciso examinar o conjunto de dados."
+    "Uma recessão é um período de queda significativa e relativamente generalizada da atividade económica. Não se identifica necessariamente por dois trimestres negativos do PIB: é necessário examinar o conjunto dos dados."
   ],
   "O que é desemprego?": [
     "What is unemployment?",
@@ -2178,7 +2178,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Na definição estatística usual, a pessoa desocupada não estava ocupada no período de referência, procurou trabalho e estava disponível para trabalhar, respeitados os critérios e exceções da pesquisa. Não ter carteira assinada não é sinônimo de desemprego.": [
     "Under the usual statistical definition, an unemployed person was not employed during the reference period, sought work and was available for work, subject to survey criteria and exceptions. Not having a registered employment contract is not synonymous with unemployment.",
-    "Na definição estatística usual, a pessoa desocupada não estava ocupada no período de referência, procurou trabalho e estava disponível para trabalhar, respeitados os critérios e exceções da pesquisa. Não ter carteira assinada não é sinônimo de desemprego."
+    "Na definição estatística habitual, uma pessoa desempregada não estava empregada no período de referência, procurou trabalho e estava disponível para trabalhar, respeitando os critérios e exceções do inquérito. Não ter um vínculo laboral registado não é sinónimo de desemprego."
   ],
   "O que é emprego formal?": [
     "What is formal employment?",
@@ -2186,7 +2186,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É o trabalho com vínculo registrado conforme as regras legais aplicáveis. A RAIS acompanha diferentes vínculos formais, mas não todos os trabalhos realizados na economia, especialmente os informais.": [
     "Employment registered in accordance with applicable legal rules. RAIS tracks different formal employment relationships but not all work in the economy, especially informal work.",
-    "É o trabalho com vínculo registrado conforme as regras legais aplicáveis. A RAIS acompanha diferentes vínculos formais, mas não todos os trabalhos realizados na economia, especialmente os informais."
+    "É o trabalho com vínculo registado segundo as regras legais aplicáveis. A RAIS acompanha diferentes vínculos formais, mas não todos os trabalhos realizados na economia, em especial os informais."
   ],
   "O que é taxa de câmbio?": [
     "What is an exchange rate?",
@@ -2198,35 +2198,35 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Por que o dólar importa se usamos reais?": [
     "Why does the dollar matter if we use reais?",
-    "Por que o dólar importa se usamos reais?"
+    "Porque é que o dólar é importante se utilizamos reais?"
   ],
   "Porque muitos produtos, como petróleo e peças industriais, são negociados internacionalmente em dólar. Mesmo que você pague em reais, mudanças no câmbio podem afetar preços, custos de empresas e exportações.": [
     "Many products, such as oil and industrial parts, are traded internationally in dollars. Even if you pay in reais, exchange rate changes may affect prices, business costs and exports.",
-    "Porque muitos produtos, como petróleo e peças industriais, são negociados internacionalmente em dólar. Mesmo que você pague em reais, mudanças no câmbio podem afetar preços, custos de empresas e exportações."
+    "Porque muitos produtos, como o petróleo e as peças industriais, são negociados internacionalmente em dólares. Mesmo que o pagamento seja feito em reais, alterações na taxa de câmbio podem afetar os preços, os custos das empresas e as exportações."
   ],
   "Por que o governo gastar mais pode afetar o dólar?": [
     "Why can higher government spending affect the dollar?",
-    "Por que o governo gastar mais pode afetar o dólar?"
+    "Porque é que o aumento da despesa pública pode afetar o dólar?"
   ],
   "A política fiscal pode influenciar expectativas de inflação, juros, dívida e fluxos de capitais. O efeito sobre o câmbio depende da forma de financiamento, do ciclo econômico, da reação monetária e das condições externas; maior gasto não implica automaticamente depreciação.": [
     "Fiscal policy may influence inflation expectations, interest rates, debt and capital flows. The exchange rate effect depends on financing, the economic cycle, monetary policy responses and external conditions; higher spending does not automatically imply depreciation.",
-    "A política fiscal pode influenciar expectativas de inflação, juros, dívida e fluxos de capitais. O efeito sobre o câmbio depende da forma de financiamento, do ciclo econômico, da reação monetária e das condições externas; maior gasto não implica automaticamente depreciação."
+    "A política fiscal pode influenciar as expectativas de inflação, as taxas de juro, a dívida e os fluxos de capitais. O efeito sobre a taxa de câmbio depende da forma de financiamento, do ciclo económico, da reação da política monetária e das condições externas; o aumento da despesa não implica automaticamente uma depreciação."
   ],
   "O que são expectativas econômicas?": [
     "What are economic expectations?",
-    "O que são expectativas econômicas?"
+    "O que são expectativas económicas?"
   ],
   "São ideias e previsões que pessoas e empresas formam sobre o futuro, como inflação, vendas e emprego. Essas expectativas podem estar certas ou erradas, mas já influenciam decisões tomadas hoje.": [
     "Ideas and forecasts that people and firms form about the future, such as inflation, sales and employment. They can be right or wrong but already influence decisions made today.",
-    "São ideias e previsões que pessoas e empresas formam sobre o futuro, como inflação, vendas e emprego. Essas expectativas podem estar certas ou erradas, mas já influenciam decisões tomadas hoje."
+    "São ideias e previsões que as pessoas e as empresas formam sobre o futuro, como a inflação, as vendas e o emprego. Estas expectativas podem estar certas ou erradas, mas já influenciam as decisões tomadas hoje."
   ],
   "Por que as pessoas formam expectativas?": [
     "Why do people form expectations?",
-    "Por que as pessoas formam expectativas?"
+    "Porque é que as pessoas formam expectativas?"
   ],
   "Porque ninguém conhece com certeza o futuro, mas precisa decidir hoje. Ao contratar, poupar ou investir, as pessoas fazem suposições sobre preços, renda e demanda nos próximos meses ou anos.": [
     "Nobody knows the future with certainty, but decisions must be made today. When hiring, saving or investing, people make assumptions about prices, income and demand over the coming months or years.",
-    "Porque ninguém conhece com certeza o futuro, mas precisa decidir hoje. Ao contratar, poupar ou investir, as pessoas fazem suposições sobre preços, renda e demanda nos próximos meses ou anos."
+    "Porque ninguém conhece o futuro com certeza, mas tem de decidir hoje. Ao contratar, poupar ou investir, as pessoas fazem suposições sobre preços, rendimento e procura nos próximos meses ou anos."
   ],
   "Como expectativas podem afetar a economia hoje?": [
     "How can expectations affect today's economy?",
@@ -2234,7 +2234,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Se muitas empresas esperarem vendas menores, podem adiar contratações e investimentos, reduzindo a atividade hoje. O contrário também pode acontecer, mas expectativas não são garantia de resultados.": [
     "If many firms expect lower sales, they may postpone hiring and investment, reducing activity today. The opposite may also occur, but expectations do not guarantee outcomes.",
-    "Se muitas empresas esperarem vendas menores, podem adiar contratações e investimentos, reduzindo a atividade hoje. O contrário também pode acontecer, mas expectativas não são garantia de resultados."
+    "Se muitas empresas esperarem vendas mais baixas, poderão adiar contratações e investimentos, reduzindo a atividade económica atual. O contrário também pode ocorrer, mas as expectativas não garantem resultados."
   ],
   "O que é confiança do consumidor?": [
     "What is consumer confidence?",
@@ -2242,7 +2242,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É uma medida de como as famílias avaliam sua situação e o futuro da economia. Mudanças de confiança podem afetar decisões de compra, mas não determinam o consumo sozinhas.": [
     "A measure of how households assess their situation and the economy's future. Changes in confidence may affect purchasing decisions but do not determine consumption alone.",
-    "É uma medida de como as famílias avaliam sua situação e o futuro da economia. Mudanças de confiança podem afetar decisões de compra, mas não determinam o consumo sozinhas."
+    "É uma medida da forma como as famílias avaliam a sua situação e o futuro da economia. As alterações da confiança podem afetar as decisões de compra, mas não determinam, por si só, o consumo."
   ],
   "O que é confiança empresarial?": [
     "What is business confidence?",
@@ -2250,39 +2250,39 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É a percepção das empresas sobre condições atuais e futuras. Pode influenciar contratações e investimentos, junto com custos, crédito e demanda.": [
     "Firms' perception of current and future conditions. It may influence hiring and investment, alongside costs, credit and demand.",
-    "É a percepção das empresas sobre condições atuais e futuras. Pode influenciar contratações e investimentos, junto com custos, crédito e demanda."
+    "É a perceção das empresas sobre as condições atuais e futuras. Pode influenciar as contratações e os investimentos, a par dos custos, do crédito e da procura."
   ],
   "O que é uma bolha econômica?": [
     "What is an economic bubble?",
-    "O que é uma bolha econômica?"
+    "O que é uma bolha económica?"
   ],
   "Uma bolha pode ocorrer quando o preço de um ativo, como um imóvel ou ação, sobe muito além do que seus fundamentos parecem justificar, frequentemente impulsionado pela expectativa de novas altas. Identificar uma bolha antecipadamente é difícil.": [
     "A bubble may occur when the price of an asset, such as property or shares, rises far beyond what its fundamentals appear to justify, often driven by expectations of further increases. Identifying a bubble in advance is difficult.",
-    "Uma bolha pode ocorrer quando o preço de um ativo, como um imóvel ou ação, sobe muito além do que seus fundamentos parecem justificar, frequentemente impulsionado pela expectativa de novas altas. Identificar uma bolha antecipadamente é difícil."
+    "Uma bolha pode ocorrer quando o preço de um ativo, como um imóvel ou uma ação, sobe muito acima do que os seus fundamentos parecem justificar, frequentemente impulsionado pela expectativa de novos aumentos. Identificar antecipadamente uma bolha é difícil."
   ],
   "Por que uma bolha pode crescer?": [
     "Why can a bubble grow?",
-    "Por que uma bolha pode crescer?"
+    "Porque é que uma bolha pode crescer?"
   ],
   "Porque compradores podem acreditar que conseguirão vender depois por preços ainda maiores. Crédito fácil e comportamento de imitação também podem alimentar o processo.": [
     "Buyers may believe they can sell later at even higher prices. Easy credit and imitation behavior may also fuel the process.",
-    "Porque compradores podem acreditar que conseguirão vender depois por preços ainda maiores. Crédito fácil e comportamento de imitação também podem alimentar o processo."
+    "Porque os compradores podem acreditar que conseguirão vender posteriormente a preços ainda mais elevados. O crédito fácil e os comportamentos de imitação também podem alimentar o processo."
   ],
   "O que acontece quando uma bolha estoura?": [
     "What happens when a bubble bursts?",
-    "O que acontece quando uma bolha estoura?"
+    "O que acontece quando uma bolha rebenta?"
   ],
   "Preços de ativos podem cair rapidamente, provocando perdas e dificultando o pagamento de dívidas. Se o problema for grande, empresas, bancos e empregos podem ser afetados.": [
     "Asset prices may fall rapidly, causing losses and making debts harder to repay. If the problem is large, firms, banks and jobs may be affected.",
-    "Preços de ativos podem cair rapidamente, provocando perdas e dificultando o pagamento de dívidas. Se o problema for grande, empresas, bancos e empregos podem ser afetados."
+    "Os preços dos ativos podem cair rapidamente, provocando perdas e dificultando o pagamento de dívidas. Se o problema for significativo, as empresas, os bancos e os empregos podem ser afetados."
   ],
   "O que é risco econômico?": [
     "What is economic risk?",
-    "O que é risco econômico?"
+    "O que é risco económico?"
   ],
   "Risco é a possibilidade de um resultado diferente do esperado, inclusive de perdas. Ter risco não significa que o prejuízo certamente acontecerá.": [
     "Risk is the possibility of an outcome different from what is expected, including losses. Risk does not mean a loss will certainly occur.",
-    "Risco é a possibilidade de um resultado diferente do esperado, inclusive de perdas. Ter risco não significa que o prejuízo certamente acontecerá."
+    "O risco é a possibilidade de um resultado diferente do esperado, incluindo perdas. A existência de risco não significa que ocorrerá necessariamente um prejuízo."
   ],
   "Qual é a diferença entre risco e incerteza?": [
     "What is the difference between risk and uncertainty?",
@@ -2290,7 +2290,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Em geral, falamos em risco quando conseguimos estimar probabilidades para resultados. Em situações de incerteza profunda, é difícil saber quais resultados são possíveis ou quanto cada um é provável.": [
     "Generally, we speak of risk when probabilities can be estimated for outcomes. Under deep uncertainty, it is difficult to know which outcomes are possible or how likely each is.",
-    "Em geral, falamos em risco quando conseguimos estimar probabilidades para resultados. Em situações de incerteza profunda, é difícil saber quais resultados são possíveis ou quanto cada um é provável."
+    "Em geral, falamos de risco quando conseguimos estimar probabilidades para os resultados. Em situações de incerteza profunda, é difícil saber quais os resultados possíveis ou qual a probabilidade de cada um."
   ],
   "O que é o Relatório Focus?": [
     "What is the Focus Report?",
@@ -2298,7 +2298,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O Focus é um relatório do Banco Central que apresenta previsões reunidas de participantes do mercado para inflação, juros, câmbio e PIB. Essas estimativas não são previsões oficiais do próprio Banco Central.": [
     "Focus is a Central Bank of Brazil report presenting forecasts collected from market participants for inflation, interest rates, exchange rates and GDP. These are not official forecasts of the central bank itself.",
-    "O Focus é um relatório do Banco Central que apresenta previsões reunidas de participantes do mercado para inflação, juros, câmbio e PIB. Essas estimativas não são previsões oficiais do próprio Banco Central."
+    "O Focus é um relatório do Banco Central do Brasil que apresenta previsões recolhidas junto de participantes no mercado para a inflação, as taxas de juro, a taxa de câmbio e o PIB. Estas estimativas não são previsões oficiais do próprio Banco Central."
   ],
   "O que é exportar?": [
     "What does exporting mean?",
@@ -2306,7 +2306,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Exportar é vender bens ou serviços a compradores de outros países. Essas vendas podem gerar receitas e sustentar empregos, mas também deixar algumas atividades expostas à demanda externa.": [
     "Selling goods or services to buyers in other countries. Exports may generate revenue and support employment but also expose some activities to external demand.",
-    "Exportar é vender bens ou serviços a compradores de outros países. Essas vendas podem gerar receitas e sustentar empregos, mas também deixar algumas atividades expostas à demanda externa."
+    "Exportar é vender bens ou serviços a compradores de outros países. Estas vendas podem gerar receitas e sustentar empregos, mas também tornar algumas atividades expostas à procura externa."
   ],
   "O que é importar?": [
     "What does importing mean?",
@@ -2314,7 +2314,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Importar é comprar bens ou serviços de outros países. Pode incluir alimentos, máquinas e componentes usados pelas empresas brasileiras; isso cria opções de consumo e produção, mas também dependências externas.": [
     "Buying goods or services from other countries. Imports may include food, machinery and components used by Brazilian firms, creating consumption and production options but also external dependencies.",
-    "Importar é comprar bens ou serviços de outros países. Pode incluir alimentos, máquinas e componentes usados pelas empresas brasileiras; isso cria opções de consumo e produção, mas também dependências externas."
+    "Importar é comprar bens ou serviços de outros países. Pode incluir alimentos, máquinas e componentes utilizados pelas empresas brasileiras; isto cria opções de consumo e produção, mas também dependências externas."
   ],
   "Uma cidade que não exporta depende do exterior?": [
     "Can a city that does not export depend on foreign markets?",
@@ -2322,15 +2322,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Pode depender. Mesmo sem exportações registradas no município, atividades locais podem utilizar insumos importados ou integrar cadeias que exportam por outra localidade. Ausência de registro não demonstra ausência de exposição externa.": [
     "Yes. Even without recorded municipal exports, local activities may use imported inputs or belong to supply chains exporting through another location. Absence of records does not demonstrate absence of external exposure.",
-    "Pode depender. Mesmo sem exportações registradas no município, atividades locais podem utilizar insumos importados ou integrar cadeias que exportam por outra localidade. Ausência de registro não demonstra ausência de exposição externa."
+    "Pode depender. Mesmo sem exportações registadas no município, as atividades locais podem utilizar fatores de produção importados ou integrar cadeias que exportam através de outra localidade. A ausência de registos não demonstra ausência de exposição externa."
   ],
   "Por que uma guerra distante pode afetar meu município?": [
     "Why can a distant war affect my municipality?",
-    "Por que uma guerra distante pode afetar meu município?"
+    "Porque é que uma guerra distante pode afetar o meu município?"
   ],
   "Uma guerra pode alterar a oferta ou o preço de combustíveis, alimentos e fertilizantes. Esses efeitos podem chegar a empresas e famílias brasileiras por compras internacionais, transporte e cadeias de produção.": [
     "A war may alter the supply or prices of fuel, food and fertilizers. Effects can reach Brazilian firms and households through international purchases, transportation and production chains.",
-    "Uma guerra pode alterar a oferta ou o preço de combustíveis, alimentos e fertilizantes. Esses efeitos podem chegar a empresas e famílias brasileiras por compras internacionais, transporte e cadeias de produção."
+    "Uma guerra pode alterar a oferta ou o preço dos combustíveis, dos alimentos e dos fertilizantes. Estes efeitos podem chegar às empresas e famílias brasileiras através das compras internacionais, dos transportes e das cadeias de produção."
   ],
   "O que são commodities?": [
     "What are commodities?",
@@ -2338,7 +2338,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Commodities são mercadorias relativamente padronizadas, vendidas em grande escala, como soja, milho, petróleo e minério de ferro. Seus preços são muito influenciados pela oferta e demanda mundial.": [
     "Relatively standardized goods traded on a large scale, such as soybeans, corn, oil and iron ore. Their prices are strongly influenced by global supply and demand.",
-    "Commodities são mercadorias relativamente padronizadas, vendidas em grande escala, como soja, milho, petróleo e minério de ferro. Seus preços são muito influenciados pela oferta e demanda mundial."
+    "As commodities são mercadorias relativamente padronizadas, comercializadas em grande escala, como a soja, o milho, o petróleo e o minério de ferro. Os seus preços são fortemente influenciados pela oferta e pela procura mundiais."
   ],
   "Como o preço da soja pode afetar uma cidade?": [
     "How can soybean prices affect a city?",
@@ -2346,23 +2346,23 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Em cidades ligadas à soja, mudanças no preço podem afetar renda dos produtores, compras de máquinas e insumos e vendas do comércio. O efeito final depende também da safra e dos custos de produção.": [
     "In soybean-related cities, price changes may affect producers' income, purchases of machinery and inputs, and retail sales. The final effect also depends on harvests and production costs.",
-    "Em cidades ligadas à soja, mudanças no preço podem afetar renda dos produtores, compras de máquinas e insumos e vendas do comércio. O efeito final depende também da safra e dos custos de produção."
+    "Nas cidades ligadas à produção de soja, as alterações do preço podem afetar o rendimento dos produtores, as compras de máquinas e fatores de produção e as vendas do comércio. O efeito final também depende da colheita e dos custos de produção."
   ],
   "Por que decisões dos Estados Unidos podem afetar o Brasil?": [
     "Why can decisions in the United States affect Brazil?",
-    "Por que decisões dos Estados Unidos podem afetar o Brasil?"
+    "Porque é que as decisões dos Estados Unidos podem afetar o Brasil?"
   ],
   "Os Estados Unidos influenciam os mercados financeiros internacionais. Mudanças nos juros de lá podem alterar a entrada de investimentos no Brasil, o valor do real e o custo do crédito.": [
     "The United States influences international financial markets. Changes in US interest rates may alter investment flows into Brazil, the value of the real and borrowing costs.",
-    "Os Estados Unidos influenciam os mercados financeiros internacionais. Mudanças nos juros de lá podem alterar a entrada de investimentos no Brasil, o valor do real e o custo do crédito."
+    "Os Estados Unidos influenciam os mercados financeiros internacionais. As alterações das suas taxas de juro podem alterar a entrada de investimentos no Brasil, o valor do real e o custo do crédito."
   ],
   "Como a China pode influenciar municípios paranaenses?": [
     "How can China influence municipalities in Paraná?",
-    "Como a China pode influenciar municípios paranaenses?"
+    "Como pode a China influenciar os municípios do Paraná?"
   ],
   "A China compra produtos brasileiros e participa de cadeias de produção mundiais. Quando sua demanda muda, os preços e as vendas de algumas empresas brasileiras também podem mudar.": [
     "China buys Brazilian products and participates in global production chains. When its demand changes, prices and sales of some Brazilian firms may also change.",
-    "A China compra produtos brasileiros e participa de cadeias de produção mundiais. Quando sua demanda muda, os preços e as vendas de algumas empresas brasileiras também podem mudar."
+    "A China compra produtos brasileiros e participa em cadeias de produção mundiais. Quando a sua procura se altera, os preços e as vendas de algumas empresas brasileiras também podem mudar."
   ],
   "O que é uma cadeia produtiva?": [
     "What is a production chain?",
@@ -2370,7 +2370,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É o conjunto de etapas necessárias para produzir e entregar um produto, desde insumos e fábricas até transporte e venda. Um problema em uma etapa pode afetar várias empresas.": [
     "The stages needed to produce and deliver a product, from inputs and factories to transportation and sales. A problem at one stage may affect several firms.",
-    "É o conjunto de etapas necessárias para produzir e entregar um produto, desde insumos e fábricas até transporte e venda. Um problema em uma etapa pode afetar várias empresas."
+    "É o conjunto de etapas necessárias para produzir e entregar um produto, desde os fatores de produção e as fábricas até ao transporte e à venda. Um problema numa etapa pode afetar várias empresas."
   ],
   "O que é um choque externo?": [
     "What is an external shock?",
@@ -2378,15 +2378,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É uma mudança econômica importante que vem de fora do lugar analisado, como uma guerra, uma crise internacional ou uma alta do petróleo. Seu efeito depende das ligações da cidade com outros mercados.": [
     "A significant economic change originating outside the place analyzed, such as a war, international crisis or oil price increase. Its effect depends on the city's links with other markets.",
-    "É uma mudança econômica importante que vem de fora do lugar analisado, como uma guerra, uma crise internacional ou uma alta do petróleo. Seu efeito depende das ligações da cidade com outros mercados."
+    "É uma alteração económica importante com origem fora do local analisado, como uma guerra, uma crise internacional ou um aumento do preço do petróleo. O seu efeito depende das ligações da cidade a outros mercados."
   ],
   "Como outra cidade pode afetar a economia da minha?": [
     "How can another city affect my city's economy?",
-    "Como outra cidade pode afetar a economia da minha?"
+    "Como pode outra cidade afetar a economia da minha cidade?"
   ],
   "Cidades compram e vendem produtos entre si e compartilham trabalhadores, fornecedores e consumidores. O fechamento de uma fábrica vizinha, por exemplo, pode prejudicar famílias e empresas do seu município.": [
     "Cities trade products and share workers, suppliers and consumers. The closure of a nearby factory, for example, may harm households and businesses in your municipality.",
-    "Cidades compram e vendem produtos entre si e compartilham trabalhadores, fornecedores e consumidores. O fechamento de uma fábrica vizinha, por exemplo, pode prejudicar famílias e empresas do seu município."
+    "As cidades compram e vendem produtos entre si e partilham trabalhadores, fornecedores e consumidores. O encerramento de uma fábrica vizinha, por exemplo, pode prejudicar famílias e empresas do seu município."
   ],
   "O que é dependência externa?": [
     "What is external dependence?",
@@ -2394,7 +2394,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É quando a economia depende, em alguma medida, de compradores, fornecedores ou preços de outros países. Essas relações podem trazer oportunidades, mas também aumentar a exposição a problemas externos.": [
     "When an economy depends to some extent on buyers, suppliers or prices in other countries. These relationships may create opportunities but also increase exposure to external problems.",
-    "É quando a economia depende, em alguma medida, de compradores, fornecedores ou preços de outros países. Essas relações podem trazer oportunidades, mas também aumentar a exposição a problemas externos."
+    "Ocorre quando a economia depende, em certa medida, de compradores, fornecedores ou preços de outros países. Estas relações podem trazer oportunidades, mas também aumentar a exposição a problemas externos."
   ],
   "O que é El Niño?": [
     "What is El Niño?",
@@ -2402,7 +2402,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "El Niño é um fenômeno natural associado ao aquecimento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Ele pode alterar chuvas e temperaturas em diferentes regiões.": [
     "El Niño is a natural phenomenon associated with above-normal warming of equatorial Pacific waters and atmospheric changes. It may alter rainfall and temperatures in different regions.",
-    "El Niño é um fenômeno natural associado ao aquecimento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Ele pode alterar chuvas e temperaturas em diferentes regiões."
+    "El Niño é um fenómeno natural associado ao aquecimento acima do normal das águas do Pacífico equatorial e a alterações na atmosfera. Pode alterar a precipitação e as temperaturas em diferentes regiões."
   ],
   "O que é La Niña?": [
     "What is La Niña?",
@@ -2410,7 +2410,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "La Niña é um fenômeno natural associado ao resfriamento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Seus efeitos sobre chuvas e temperaturas variam por região.": [
     "La Niña is a natural phenomenon associated with below-normal cooling of equatorial Pacific waters and atmospheric changes. Its effects on rainfall and temperature vary by region.",
-    "La Niña é um fenômeno natural associado ao resfriamento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Seus efeitos sobre chuvas e temperaturas variam por região."
+    "La Niña é um fenómeno natural associado ao arrefecimento abaixo do nível normal das águas do Pacífico equatorial e a alterações na atmosfera. Os seus efeitos sobre a precipitação e as temperaturas variam por região."
   ],
   "Como El Niño e La Niña podem afetar o IVEEM?": [
     "How can El Niño and La Niña affect IVEEM?",
@@ -2418,31 +2418,31 @@ window.IVEEM_NATIVE_I18N={
   ],
   "El Niño e La Niña podem afetar safras, transportes e empregos. O IVEEM só muda se essas consequências aparecerem nos dados que o compõem, como a distribuição dos empregos formais ou a participação de tributos próprios nas receitas.": [
     "They may affect harvests, transportation and jobs. IVEEM changes only if these consequences appear in its component data, such as the distribution of formal employment or own-tax revenue shares.",
-    "El Niño e La Niña podem afetar safras, transportes e empregos. O IVEEM só muda se essas consequências aparecerem nos dados que o compõem, como a distribuição dos empregos formais ou a participação de tributos próprios nas receitas."
+    "El Niño e La Niña podem afetar as colheitas, os transportes e o emprego. O IVEEM só se altera se estas consequências surgirem nos dados que o compõem, como a distribuição do emprego formal ou a proporção dos tributos próprios nas receitas."
   ],
   "O El Niño sempre causa enchentes no Paraná?": [
     "Does El Niño always cause flooding in Paraná?",
-    "O El Niño sempre causa enchentes no Paraná?"
+    "El Niño provoca sempre inundações no Paraná?"
   ],
   "Não. O El Niño costuma favorecer chuvas mais intensas em partes do Sul, mas isso não significa enchente garantida em todo município do Paraná. Também importam a intensidade das chuvas e as condições locais.": [
     "No. El Niño tends to favor heavier rainfall in parts of southern Brazil, but does not guarantee floods in every municipality in Paraná. Rainfall intensity and local conditions also matter.",
-    "Não. O El Niño costuma favorecer chuvas mais intensas em partes do Sul, mas isso não significa enchente garantida em todo município do Paraná. Também importam a intensidade das chuvas e as condições locais."
+    "Não. El Niño tende a favorecer chuvas mais intensas em partes do Sul do Brasil, mas isso não significa que ocorram necessariamente inundações em todos os municípios do Paraná. A intensidade das chuvas e as condições locais também são importantes."
   ],
   "O que é uma seca e por que ela afeta a economia?": [
     "What is a drought and why does it affect the economy?",
-    "O que é uma seca e por que ela afeta a economia?"
+    "O que é uma seca e porque afeta a economia?"
   ],
   "Seca é uma falta prolongada de água ou chuva em relação às condições normais de uma região. Ela pode reduzir safras, elevar custos e afetar abastecimento e produção de energia.": [
     "Drought is a prolonged shortage of water or rainfall relative to a region's normal conditions. It may reduce harvests, raise costs and affect water supply and energy production.",
-    "Seca é uma falta prolongada de água ou chuva em relação às condições normais de uma região. Ela pode reduzir safras, elevar custos e afetar abastecimento e produção de energia."
+    "A seca é uma falta prolongada de água ou precipitação relativamente às condições normais de uma região. Pode reduzir as colheitas, aumentar os custos e afetar o abastecimento e a produção de energia."
   ],
   "Por que uma enchente pode afetar empregos?": [
     "Why can flooding affect jobs?",
-    "Por que uma enchente pode afetar empregos?"
+    "Porque é que uma inundação pode afetar o emprego?"
   ],
   "A água pode danificar lojas, propriedades rurais, estradas e fábricas, interrompendo produção e vendas. Alguns empregos podem ser afetados temporariamente ou perdidos, dependendo da recuperação das atividades.": [
     "Water may damage shops, farms, roads and factories, interrupting production and sales. Some jobs may be temporarily affected or lost, depending on how activities recover.",
-    "A água pode danificar lojas, propriedades rurais, estradas e fábricas, interrompendo produção e vendas. Alguns empregos podem ser afetados temporariamente ou perdidos, dependendo da recuperação das atividades."
+    "A água pode danificar lojas, propriedades rurais, estradas e fábricas, interrompendo a produção e as vendas. Alguns empregos podem ser temporariamente afetados ou perdidos, dependendo da recuperação das atividades."
   ],
   "O IVEEM é um índice de risco climático?": [
     "Is IVEEM a climate risk index?",
@@ -2450,7 +2450,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não. O IVEEM não mede diretamente secas, enchentes, temperatura ou áreas expostas a desastres. Ele pode ser estudado junto com indicadores climáticos, mas não os substitui.": [
     "No. IVEEM does not directly measure drought, flooding, temperature or areas exposed to disasters. It can be studied alongside climate indicators but does not replace them.",
-    "Não. O IVEEM não mede diretamente secas, enchentes, temperatura ou áreas expostas a desastres. Ele pode ser estudado junto com indicadores climáticos, mas não os substitui."
+    "Não. O IVEEM não mede diretamente as secas, as inundações, a temperatura ou as áreas expostas a catástrofes. Pode ser estudado em conjunto com indicadores climáticos, mas não os substitui."
   ],
   "Como o clima pode mudar o preço dos alimentos?": [
     "How can weather change food prices?",
@@ -2458,15 +2458,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Secas ou chuvas excessivas podem reduzir a oferta de determinados produtos e elevar preços. Isso depende também dos estoques, importações, transporte e demanda.": [
     "Drought or excessive rainfall may reduce the supply of certain products and raise prices. This also depends on stocks, imports, transportation and demand.",
-    "Secas ou chuvas excessivas podem reduzir a oferta de determinados produtos e elevar preços. Isso depende também dos estoques, importações, transporte e demanda."
+    "As secas ou chuvas excessivas podem reduzir a oferta de determinados produtos e aumentar os preços. Isto também depende das existências, das importações, dos transportes e da procura."
   ],
   "O que é vulnerabilidade climática e como ela difere da econômica?": [
     "What is climate vulnerability and how does it differ from economic vulnerability?",
-    "O que é vulnerabilidade climática e como ela difere da econômica?"
+    "O que é a vulnerabilidade climática e em que difere da económica?"
   ],
   "Vulnerabilidade climática é a propensão a sofrer danos, considerando sensibilidade e capacidade de adaptação; exposição a eventos climáticos é um conceito relacionado, mas distinto em estruturas usuais de avaliação de risco. A vulnerabilidade econômica do IVEEM diz respeito a características estruturais medidas pelo índice.": [
     "Climate vulnerability is the propensity to suffer harm, considering sensitivity and adaptive capacity. Exposure to climate events is a related but distinct concept in common risk assessment frameworks. IVEEM's economic vulnerability concerns structural characteristics measured by the index.",
-    "Vulnerabilidade climática é a propensão a sofrer danos, considerando sensibilidade e capacidade de adaptação; exposição a eventos climáticos é um conceito relacionado, mas distinto em estruturas usuais de avaliação de risco. A vulnerabilidade econômica do IVEEM diz respeito a características estruturais medidas pelo índice."
+    "A vulnerabilidade climática é a propensão para sofrer danos, considerando a sensibilidade e a capacidade de adaptação; a exposição a fenómenos climáticos é um conceito relacionado, mas distinto nos quadros habituais de avaliação de risco. A vulnerabilidade económica do IVEEM diz respeito às características estruturais medidas pelo índice."
   ],
   "O que é receita pública?": [
     "What is public revenue?",
@@ -2474,7 +2474,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Receita pública é o recurso que o governo arrecada ou recebe, como tributos e transferências. Existem tipos diferentes de receita, e nem todo dinheiro que entra em caixa representa receita orçamentária.": [
     "Resources collected or received by government, such as taxes and transfers. There are different revenue types, and not every cash inflow constitutes budgetary revenue.",
-    "Receita pública é o recurso que o governo arrecada ou recebe, como tributos e transferências. Existem tipos diferentes de receita, e nem todo dinheiro que entra em caixa representa receita orçamentária."
+    "A receita pública corresponde aos recursos que o governo cobra ou recebe, como tributos e transferências. Existem diferentes tipos de receita, e nem todas as entradas de dinheiro em caixa representam receita orçamental."
   ],
   "O que é despesa pública?": [
     "What is public expenditure?",
@@ -2482,7 +2482,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Despesa pública é o gasto feito pelo governo para prestar serviços, pagar pessoal, comprar materiais ou investir. Sua realização segue etapas e regras do orçamento e da contabilidade pública.": [
     "Government spending to provide services, pay personnel, buy materials or invest. It follows budget and public accounting stages and rules.",
-    "Despesa pública é o gasto feito pelo governo para prestar serviços, pagar pessoal, comprar materiais ou investir. Sua realização segue etapas e regras do orçamento e da contabilidade pública."
+    "A despesa pública é a despesa realizada pelo governo para prestar serviços, pagar pessoal, adquirir materiais ou investir. A sua realização segue as etapas e regras do orçamento e da contabilidade pública."
   ],
   "O que é imposto?": [
     "What is a tax (imposto)?",
@@ -2490,7 +2490,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Imposto é um tipo de tributo cobrado por lei, sem depender de uma prestação específica do governo a quem paga. É diferente, por exemplo, de certas taxas cobradas por serviços públicos específicos.": [
     "In Brazilian law, an imposto is a type of compulsory levy imposed by law without depending on a specific government service provided to the payer. It differs, for example, from certain fees charged for specific public services.",
-    "Imposto é um tipo de tributo cobrado por lei, sem depender de uma prestação específica do governo a quem paga. É diferente, por exemplo, de certas taxas cobradas por serviços públicos específicos."
+    "Um imposto é um tipo de tributo cobrado por lei, sem depender de uma prestação específica do governo a quem o paga. Distingue-se, por exemplo, de certas taxas cobradas por serviços públicos específicos."
   ],
   "O que são transferências aos municípios?": [
     "What are transfers to municipalities?",
@@ -2498,7 +2498,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "São recursos que a prefeitura recebe da União ou do estado, conforme regras legais ou acordos. Podem ajudar a financiar serviços e reduzir desigualdades entre municípios.": [
     "Resources municipal governments receive from federal or state government under legal rules or agreements. They can help finance services and reduce inequalities between municipalities.",
-    "São recursos que a prefeitura recebe da União ou do estado, conforme regras legais ou acordos. Podem ajudar a financiar serviços e reduzir desigualdades entre municípios."
+    "São recursos que a administração municipal recebe da União ou do estado, de acordo com regras legais ou acordos. Podem ajudar a financiar serviços e reduzir desigualdades entre municípios."
   ],
   "O que significa autonomia tributária?": [
     "What does tax autonomy mean?",
@@ -2506,23 +2506,23 @@ window.IVEEM_NATIVE_I18N={
   ],
   "No IVEEM, a proxy de autonomia tributária é a razão entre receita tributária realizada e receita corrente realizada, conforme o recorte contábil da pesquisa. A fragilidade fiscal é seu complemento, sem equivaler automaticamente a insolvência.": [
     "In IVEEM, the tax autonomy proxy is the ratio of realized tax revenue to realized current revenue, according to the study's accounting scope. Fiscal fragility is its complement and does not automatically imply insolvency.",
-    "No IVEEM, a proxy de autonomia tributária é a razão entre receita tributária realizada e receita corrente realizada, conforme o recorte contábil da pesquisa. A fragilidade fiscal é seu complemento, sem equivaler automaticamente a insolvência."
+    "No IVEEM, a aproximação à autonomia tributária é o rácio entre a receita tributária realizada e a receita corrente realizada, de acordo com o âmbito contabilístico da investigação. A fragilidade fiscal é o seu complemento, sem equivaler automaticamente a insolvência."
   ],
   "Uma prefeitura com pouca receita própria está falida?": [
     "Is a municipal government with low own revenue bankrupt?",
-    "Uma prefeitura com pouca receita própria está falida?"
+    "Uma administração municipal com pouca receita própria está falida?"
   ],
   "Não. Muitos municípios recebem parte importante de suas receitas da União e do estado. Ter pequena arrecadação própria não prova falência nem má gestão; é preciso analisar outras informações financeiras.": [
     "No. Many municipalities receive a substantial share of revenue from federal and state governments. Low own revenue does not prove bankruptcy or poor management; other financial information must be analyzed.",
-    "Não. Muitos municípios recebem parte importante de suas receitas da União e do estado. Ter pequena arrecadação própria não prova falência nem má gestão; é preciso analisar outras informações financeiras."
+    "Não. Muitos municípios recebem uma parte importante das suas receitas da União e do estado. A reduzida cobrança de receitas próprias não prova falência nem má gestão; é necessário analisar outras informações financeiras."
   ],
   "O que é déficit público?": [
     "What is a public deficit?",
-    "O que é déficit público?"
+    "O que é défice público?"
   ],
   "Déficit ocorre quando uma medida de gastos supera a medida de receitas correspondente em certo período. Existem vários tipos de resultado fiscal, por isso precisamos saber qual deles está sendo comparado.": [
     "A deficit occurs when a measure of expenditure exceeds the corresponding revenue measure over a given period. There are several fiscal balance measures, so the one being compared must be identified.",
-    "Déficit ocorre quando uma medida de gastos supera a medida de receitas correspondente em certo período. Existem vários tipos de resultado fiscal, por isso precisamos saber qual deles está sendo comparado."
+    "O défice ocorre quando uma medida de despesa ultrapassa a medida de receita correspondente num determinado período. Existem vários tipos de resultado fiscal, pelo que é necessário saber qual deles está a ser comparado."
   ],
   "O que é dívida pública?": [
     "What is public debt?",
@@ -2530,7 +2530,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Dívida pública é o conjunto de obrigações financeiras do governo, como empréstimos e títulos. Para avaliá-la, importam seu valor, os prazos, os juros e a capacidade de pagamento.": [
     "Government financial obligations, such as loans and securities. Assessing debt requires considering its amount, maturities, interest rates and repayment capacity.",
-    "Dívida pública é o conjunto de obrigações financeiras do governo, como empréstimos e títulos. Para avaliá-la, importam seu valor, os prazos, os juros e a capacidade de pagamento."
+    "A dívida pública é o conjunto de obrigações financeiras do governo, como empréstimos e títulos. Para a avaliar, importam o seu valor, os prazos, as taxas de juro e a capacidade de pagamento."
   ],
   "O que é orçamento municipal?": [
     "What is a municipal budget?",
@@ -2538,7 +2538,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A Lei Orçamentária Anual (LOA) estima receitas e fixa despesas do município para o exercício, conforme as regras aplicáveis e os instrumentos de planejamento.": [
     "Brazil's Annual Budget Law (LOA) estimates revenue and sets municipal expenditure for the fiscal year, in accordance with applicable rules and planning instruments.",
-    "A Lei Orçamentária Anual (LOA) estima receitas e fixa despesas do município para o exercício, conforme as regras aplicáveis e os instrumentos de planejamento."
+    "A Lei Orçamentária Anual (LOA), no Brasil, estima as receitas e fixa as despesas do município para o exercício, segundo as regras aplicáveis e os instrumentos de planeamento."
   ],
   "O que significa empenho, liquidação e pagamento?": [
     "What are expenditure commitment, verification and payment?",
@@ -2546,7 +2546,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Empenho é o ato que cria obrigação de pagamento para o Estado, pendente ou não de implemento de condição; liquidação verifica o direito adquirido pelo credor; pagamento quita a obrigação após a liquidação regular.": [
     "Under Brazilian public accounting, commitment creates an obligation for the state to pay, whether or not subject to a condition; verification establishes the creditor's acquired entitlement; payment discharges the obligation after regular verification.",
-    "Empenho é o ato que cria obrigação de pagamento para o Estado, pendente ou não de implemento de condição; liquidação verifica o direito adquirido pelo credor; pagamento quita a obrigação após a liquidação regular."
+    "Na contabilidade pública brasileira, o empenho é o ato que cria uma obrigação de pagamento para o Estado, dependente ou não da verificação de uma condição; a liquidação verifica o direito adquirido pelo credor; o pagamento extingue a obrigação após a liquidação regular."
   ],
   "O que é política pública?": [
     "What is public policy?",
@@ -2554,31 +2554,31 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Política pública é um conjunto de decisões, instrumentos e ações voltados a problemas públicos. Pode envolver governos e outros atores; sua efetividade exige avaliação.": [
     "A set of decisions, instruments and actions directed at public problems. It may involve governments and other actors; its effectiveness requires evaluation.",
-    "Política pública é um conjunto de decisões, instrumentos e ações voltados a problemas públicos. Pode envolver governos e outros atores; sua efetividade exige avaliação."
+    "Uma política pública é um conjunto de decisões, instrumentos e ações orientados para problemas públicos. Pode envolver governos e outros intervenientes; a sua efetividade exige avaliação."
   ],
   "Como a prefeitura pode usar o IVEEM?": [
     "How can a municipal government use IVEEM?",
-    "Como a prefeitura pode usar o IVEEM?"
+    "Como pode a administração municipal utilizar o IVEEM?"
   ],
   "A prefeitura pode usar o IVEEM para identificar características econômicas que merecem análise e acompanhar mudanças. O índice não substitui estudo local, participação da população nem avaliação dos resultados das políticas.": [
     "It may use IVEEM to identify economic characteristics deserving analysis and monitor changes. The index does not replace local study, public participation or evaluation of policy outcomes.",
-    "A prefeitura pode usar o IVEEM para identificar características econômicas que merecem análise e acompanhar mudanças. O índice não substitui estudo local, participação da população nem avaliação dos resultados das políticas."
+    "A administração municipal pode utilizar o IVEEM para identificar características económicas que merecem análise e acompanhar alterações. O índice não substitui o estudo local, a participação da população nem a avaliação dos resultados das políticas."
   ],
   "O que é resiliência econômica?": [
     "What is economic resilience?",
-    "O que é resiliência econômica?"
+    "O que é resiliência económica?"
   ],
   "Resiliência econômica é a capacidade de uma economia resistir a choques, recuperar-se ou se adaptar depois deles. Não é o mesmo que vulnerabilidade, embora as duas ideias estejam relacionadas.": [
     "An economy's capacity to withstand shocks, recover or adapt afterward. It is not the same as vulnerability, although the two concepts are related.",
-    "Resiliência econômica é a capacidade de uma economia resistir a choques, recuperar-se ou se adaptar depois deles. Não é o mesmo que vulnerabilidade, embora as duas ideias estejam relacionadas."
+    "A resiliência económica é a capacidade de uma economia resistir a choques, recuperar ou adaptar-se depois deles. Não é o mesmo que vulnerabilidade, embora os dois conceitos estejam relacionados."
   ],
   "Como uma cidade pode diversificar sua economia?": [
     "How can a city diversify its economy?",
-    "Como uma cidade pode diversificar sua economia?"
+    "Como pode uma cidade diversificar a sua economia?"
   ],
   "Uma cidade pode facilitar novas atividades por meio de infraestrutura, educação profissional, melhores serviços e conexões entre empresas. Mas não existe uma receita única, e cada proposta precisa ser avaliada.": [
     "A city may facilitate new activities through infrastructure, vocational education, better services and business connections. There is no universal recipe, and each proposal requires evaluation.",
-    "Uma cidade pode facilitar novas atividades por meio de infraestrutura, educação profissional, melhores serviços e conexões entre empresas. Mas não existe uma receita única, e cada proposta precisa ser avaliada."
+    "Uma cidade pode facilitar novas atividades através de infraestruturas, formação profissional, melhores serviços e ligações entre empresas. Contudo, não existe uma receita única, e cada proposta deve ser avaliada."
   ],
   "Uma fábrica nova sempre reduz o IVEEM?": [
     "Does a new factory always reduce IVEEM?",
@@ -2586,7 +2586,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não. Uma nova fábrica pode criar empregos, mas também aumentar a concentração deles em um setor. O IVEEM depende dessa distribuição e das outras três dimensões.": [
     "No. A new factory may create jobs but also increase their concentration in one sector. IVEEM depends on that distribution and the other three dimensions.",
-    "Não. Uma nova fábrica pode criar empregos, mas também aumentar a concentração deles em um setor. O IVEEM depende dessa distribuição e das outras três dimensões."
+    "Não. Uma nova fábrica pode criar empregos, mas também aumentar a sua concentração num setor. O IVEEM depende dessa distribuição e das outras três dimensões."
   ],
   "Criar empregos sempre reduz a vulnerabilidade?": [
     "Does job creation always reduce vulnerability?",
@@ -2594,15 +2594,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não necessariamente. Se os empregos novos ficarem concentrados em uma única atividade, a dependência local pode aumentar. Importa observar onde as vagas surgem e o que acontece com as demais dimensões.": [
     "Not necessarily. If new jobs are concentrated in a single activity, local dependence may increase. It matters where jobs arise and what happens to other dimensions.",
-    "Não necessariamente. Se os empregos novos ficarem concentrados em uma única atividade, a dependência local pode aumentar. Importa observar onde as vagas surgem e o que acontece com as demais dimensões."
+    "Não necessariamente. Se os novos empregos ficarem concentrados numa única atividade, a dependência local pode aumentar. Importa observar onde surgem os postos de trabalho e o que acontece com as restantes dimensões."
   ],
   "O que é planejamento de longo prazo?": [
     "What is long-term planning?",
-    "O que é planejamento de longo prazo?"
+    "O que é planeamento a longo prazo?"
   ],
   "É planejar ações considerando necessidades e resultados de vários anos, e não apenas os problemas imediatos. Envolve objetivos, metas, recursos e acompanhamento.": [
     "Planning actions while considering needs and outcomes over several years rather than only immediate problems. It involves objectives, targets, resources and monitoring.",
-    "É planejar ações considerando necessidades e resultados de vários anos, e não apenas os problemas imediatos. Envolve objetivos, metas, recursos e acompanhamento."
+    "É planear ações tendo em conta necessidades e resultados de vários anos, e não apenas os problemas imediatos. Envolve objetivos, metas, recursos e acompanhamento."
   ],
   "O que é avaliação de política pública?": [
     "What is public policy evaluation?",
@@ -2610,7 +2610,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "É investigar o que uma ação do governo conseguiu produzir e a que custo. Para concluir que ela causou determinado resultado, é preciso examinar outras explicações possíveis.": [
     "Investigating what a government action achieved and at what cost. To conclude that it caused an outcome, alternative explanations must be examined.",
-    "É investigar o que uma ação do governo conseguiu produzir e a que custo. Para concluir que ela causou determinado resultado, é preciso examinar outras explicações possíveis."
+    "É investigar o que uma ação do governo conseguiu produzir e a que custo. Para concluir que causou determinado resultado, é necessário examinar outras explicações possíveis."
   ],
   "Correlação significa que uma coisa causou outra?": [
     "Does correlation mean one thing caused another?",
@@ -2618,7 +2618,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não. Duas coisas podem acontecer juntas sem que uma cause a outra. Pode existir um terceiro fator ou uma relação inversa; para demonstrar causa, são necessários métodos adequados.": [
     "No. Two things can occur together without one causing the other. A third factor or reverse relationship may exist; demonstrating causation requires appropriate methods.",
-    "Não. Duas coisas podem acontecer juntas sem que uma cause a outra. Pode existir um terceiro fator ou uma relação inversa; para demonstrar causa, são necessários métodos adequados."
+    "Não. Duas coisas podem ocorrer em simultâneo sem que uma cause a outra. Pode existir um terceiro fator ou uma relação inversa; para demonstrar causalidade, são necessários métodos adequados."
   ],
   "O que um cidadão deve fazer ao interpretar o IVEEM?": [
     "What should a citizen do when interpreting IVEEM?",
@@ -2626,7 +2626,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Confira o município e o ano, observe as quatro dimensões e leia as limitações. O IVEEM resume apenas parte da estrutura econômica, por isso deve ser interpretado junto com outros dados.": [
     "Check the municipality and year, examine the four dimensions and read the limitations. IVEEM summarizes only part of economic structure and must be interpreted alongside other data.",
-    "Confira o município e o ano, observe as quatro dimensões e leia as limitações. O IVEEM resume apenas parte da estrutura econômica, por isso deve ser interpretado junto com outros dados."
+    "Verifique o município e o ano, observe as quatro dimensões e leia as limitações. O IVEEM resume apenas parte da estrutura económica, pelo que deve ser interpretado em conjunto com outros dados."
   ],
   "Referência: Luft (2026), monografia em Ciências Econômicas, UEPG;": [
     "Reference: Luft (2026), undergraduate Economics thesis, UEPG;",
