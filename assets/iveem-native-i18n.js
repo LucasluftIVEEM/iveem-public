@@ -3179,6 +3179,382 @@ window.IVEEM_NATIVE_I18N={
   "Prof. Dr. Alysson Luiz Stege": [
     "Professor Alysson Luiz Stege",
     "Prof. Dr. Alysson Luiz Stege"
+  ],
+  "Versão 1.0 · 23 de dezembro de 2026": [
+    "Version 1.0 · 23 December 2026",
+    "Versão 1.0 · 23 de dezembro de 2026"
+  ],
+  "Esta página reúne as condições de utilização e os compromissos públicos do Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM), portal gratuito de divulgação científica.": [
+    "This page presents the terms of use and public commitments of the Municipal Structural Economic Vulnerability Index (IVEEM), a free science communication portal.",
+    "Esta página reúne as condições de utilização e os compromissos públicos do Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM), portal gratuito de divulgação científica."
+  ],
+  "Termos de uso": [
+    "Terms of use",
+    "Termos de uso"
+  ],
+  "Privacidade e dados pessoais": [
+    "Privacy and personal data",
+    "Privacidade e dados pessoais"
+  ],
+  "Direitos autorais e licenciamento": [
+    "Copyright and licensing",
+    "Direitos autorais e licenciamento"
+  ],
+  "Integridade científica e limites de interpretação": [
+    "Scientific integrity and interpretation limits",
+    "Integridade científica e limites de interpretação"
+  ],
+  "Correções, atualizações e versionamento": [
+    "Corrections, updates and versioning",
+    "Correções, atualizações e versionamento"
+  ],
+  "Acessibilidade digital": [
+    "Digital accessibility",
+    "Acessibilidade digital"
+  ],
+  "Responsabilidade editorial e contato": [
+    "Editorial responsibility and contact",
+    "Responsabilidade editorial e contato"
+  ],
+  "1. Termos de uso": [
+    "1. Terms of use",
+    "1. Termos de uso"
+  ],
+  "O portal divulga resultados e materiais derivados da monografia de Ciências Econômicas de Lucas Luft na Universidade Estadual de Ponta Grossa (UEPG), sob orientação da Profa. Dra. Augusta Pelinski Raiher. É mantido pelo autor e não constitui um site institucional da universidade, nem um serviço oficial de órgãos públicos. A identificação das instituições e pessoas envolvidas não implica endosso do conteúdo atual do portal.": [
+    "The portal presents results and materials derived from Lucas Luft's undergraduate Economics thesis at Universidade Estadual de Ponta Grossa (UEPG), supervised by Professor Augusta Pelinski Raiher. It is maintained by the author and is neither an institutional university website nor an official public-sector service. Identifying the institutions and persons involved does not imply endorsement of the portal's current content.",
+    "O portal divulga resultados e materiais derivados da monografia de Ciências Econômicas de Lucas Luft na Universidade Estadual de Ponta Grossa (UEPG), sob orientação da Profa. Dra. Augusta Pelinski Raiher. É mantido pelo autor e não constitui um site institucional da universidade, nem um serviço oficial de órgãos públicos. A identificação das instituições e pessoas envolvidas não implica endosso do conteúdo atual do portal."
+  ],
+  "A consulta é gratuita, sem cadastro, assinatura ou pagamento. O material destina-se à pesquisa, ao ensino, à divulgação e ao apoio a diagnósticos, observadas as condições específicas das fontes e licenças. Não utilize o portal para fraude, falsa representação do projeto, violação de direitos de terceiros ou ações ilícitas que prejudiquem sua segurança ou disponibilidade. Críticas, citações lícitas e análises independentes são bem-vindas.": [
+    "Access is free, without registration, subscription or payment. The material is intended for research, teaching, communication and diagnostic support, subject to specific source and license conditions. Do not use the portal for fraud, false representation of the project, infringement of third-party rights or unlawful actions compromising security or availability. Criticism, lawful quotation and independent analysis are welcome.",
+    "A consulta é gratuita, sem cadastro, assinatura ou pagamento. O material destina-se à pesquisa, ao ensino, à divulgação e ao apoio a diagnósticos, observadas as condições específicas das fontes e licenças. Não utilize o portal para fraude, falsa representação do projeto, violação de direitos de terceiros ou ações ilícitas que prejudiquem sua segurança ou disponibilidade. Críticas, citações lícitas e análises independentes são bem-vindas."
+  ],
+  "O conteúdo não constitui recomendação individual de investimento, orientação jurídica ou parecer técnico conclusivo para decisões administrativas. Avalie os dados, a versão, a metodologia e as limitações antes de utilizá-los em decisões. O portal pode apresentar erros, indisponibilidade e revisões. Estas condições não excluem responsabilidades legais nem restringem direitos que a legislação assegure aos usuários.": [
+    "The content does not constitute individualized investment recommendations, legal advice or a conclusive technical opinion for administrative decisions. Evaluate the data, version, methodology and limitations before using them in decisions. The portal may contain errors, be unavailable or undergo revision. These conditions do not exclude legal responsibilities or restrict statutory user rights.",
+    "O conteúdo não constitui recomendação individual de investimento, orientação jurídica ou parecer técnico conclusivo para decisões administrativas. Avalie os dados, a versão, a metodologia e as limitações antes de utilizá-los em decisões. O portal pode apresentar erros, indisponibilidade e revisões. Estas condições não excluem responsabilidades legais nem restringem direitos que a legislação assegure aos usuários."
+  ],
+  "2. Privacidade e dados pessoais": [
+    "2. Privacy and personal data",
+    "2. Privacidade e dados pessoais"
+  ],
+  "Consulte a": [
+    "See the",
+    "Consulte a"
+  ],
+  "política de privacidade, gratuidade e segurança do portal": [
+    "portal privacy, free access and security policy",
+    "política de privacidade, gratuidade e segurança do portal"
+  ],
+  "para conhecer seu funcionamento. O responsável pelas decisões sobre o tratamento de dados pessoais sob gestão do projeto é Lucas Luft, contatável por": [
+    "for details of its operation. Lucas Luft is responsible for decisions concerning the processing of personal data managed by the project and can be contacted at",
+    "para conhecer seu funcionamento. O responsável pelas decisões sobre o tratamento de dados pessoais sob gestão do projeto é Lucas Luft, contatável por"
+  ],
+  "As perguntas à Marie, filtros e cálculos são processados no navegador; a conversa não é enviada pelo portal a uma IA externa nem armazenada pelo projeto. A preferência de tema é salva localmente e pode ser removida nas configurações do navegador. O portal não utiliza ferramentas próprias de publicidade ou rastreamento comportamental.": [
+    "Questions to Marie, filters and calculations are processed in the browser; conversations are neither sent by the portal to external AI nor stored by the project. Theme preference is saved locally and may be removed in browser settings. The portal does not use its own advertising or behavioral tracking tools.",
+    "As perguntas à Marie, filtros e cálculos são processados no navegador; a conversa não é enviada pelo portal a uma IA externa nem armazenada pelo projeto. A preferência de tema é salva localmente e pode ser removida nas configurações do navegador. O portal não utiliza ferramentas próprias de publicidade ou rastreamento comportamental."
+  ],
+  "O GitHub Pages informa que registra endereços IP para segurança. A hospedagem e o serviço de e-mail possuem políticas próprias e podem envolver processamento fora do Brasil. Consulte a": [
+    "GitHub Pages states that it logs IP addresses for security. Hosting and email services have their own policies and may involve processing outside Brazil. See the",
+    "O GitHub Pages informa que registra endereços IP para segurança. A hospedagem e o serviço de e-mail possuem políticas próprias e podem envolver processamento fora do Brasil. Consulte a"
+  ],
+  "documentação do GitHub Pages": [
+    "GitHub Pages documentation",
+    "documentação do GitHub Pages"
+  ],
+  "política de privacidade do Google": [
+    "Google privacy policy",
+    "política de privacidade do Google"
+  ],
+  ". Links externos estão sujeitos às condições dos respectivos serviços.": [
+    ". External links are subject to the respective service terms.",
+    ". Links externos estão sujeitos às condições dos respectivos serviços."
+  ],
+  "Se você escrever ao e-mail do projeto, seu endereço, o conteúdo da mensagem e eventuais anexos serão recebidos para atendimento da solicitação. Envie somente o necessário; não compartilhe documentos pessoais ou dados sensíveis. O tratamento deve observar finalidade, necessidade e a base legal adequada ao caso, como o legítimo interesse em responder a contatos, quando aplicável, ou o cumprimento de obrigação legal. A conservação deve limitar-se ao tempo necessário ao atendimento, ao acompanhamento da solicitação e às obrigações legais pertinentes, sem prejuízo de hipóteses legais de conservação. Não há prazo único aplicável a todas as mensagens. Os prazos e mecanismos de retenção dos provedores não são definidos por este portal.": [
+    "If you email the project, your address, message content and any attachments will be received to address your request. Send only what is necessary; do not share personal documents or sensitive data. Processing must observe purpose, necessity and the appropriate legal basis for the case, such as legitimate interest in responding to contacts where applicable, or compliance with a legal obligation. Retention must be limited to the time needed to respond, follow up and meet relevant legal obligations, without prejudice to legally permitted retention. No single period applies to all messages. Provider retention periods and mechanisms are not determined by this portal.",
+    "Se você escrever ao e-mail do projeto, seu endereço, o conteúdo da mensagem e eventuais anexos serão recebidos para atendimento da solicitação. Envie somente o necessário; não compartilhe documentos pessoais ou dados sensíveis. O tratamento deve observar finalidade, necessidade e a base legal adequada ao caso, como o legítimo interesse em responder a contatos, quando aplicável, ou o cumprimento de obrigação legal. A conservação deve limitar-se ao tempo necessário ao atendimento, ao acompanhamento da solicitação e às obrigações legais pertinentes, sem prejuízo de hipóteses legais de conservação. Não há prazo único aplicável a todas as mensagens. Os prazos e mecanismos de retenção dos provedores não são definidos por este portal."
+  ],
+  "Nos termos da LGPD, você pode solicitar confirmação de tratamento, acesso, correção, informações sobre compartilhamento e, quando cabíveis, bloqueio, anonimização, eliminação, portabilidade, oposição e revogação de consentimento, entre outros direitos. Utilize o e-mail acima; eventual verificação de identidade deve ser proporcional à solicitação. Também é possível consultar os": [
+    "Under Brazil's General Data Protection Law (LGPD), you may request confirmation of processing, access, correction, sharing information and, where applicable, blocking, anonymization, deletion, portability, objection and withdrawal of consent, among other rights. Use the email above; any identity verification must be proportionate to the request. You may also consult the",
+    "Nos termos da LGPD, você pode solicitar confirmação de tratamento, acesso, correção, informações sobre compartilhamento e, quando cabíveis, bloqueio, anonimização, eliminação, portabilidade, oposição e revogação de consentimento, entre outros direitos. Utilize o e-mail acima; eventual verificação de identidade deve ser proporcional à solicitação. Também é possível consultar os"
+  ],
+  "canais da ANPD": [
+    "ANPD channels",
+    "canais da ANPD"
+  ],
+  "O projeto não solicita dados bancários, senhas, transferências ou doações. Em caso de suspeita de fraude, não forneça informações nem efetue pagamentos e consulte os canais oficiais indicados na política de privacidade.": [
+    "The project does not request bank details, passwords, transfers or donations. If you suspect fraud, do not provide information or make payments; consult the official channels indicated in the privacy policy.",
+    "O projeto não solicita dados bancários, senhas, transferências ou doações. Em caso de suspeita de fraude, não forneça informações nem efetue pagamentos e consulte os canais oficiais indicados na política de privacidade."
+  ],
+  "3. Direitos autorais e licenciamento": [
+    "3. Copyright and licensing",
+    "3. Direitos autorais e licenciamento"
+  ],
+  "A autorização para consultar, baixar e utilizar os resultados agregados encontra-se na": [
+    "Authorization to consult, download and use aggregate results is set out in the",
+    "A autorização para consultar, baixar e utilizar os resultados agregados encontra-se na"
+  ],
+  "Licença de acesso e uso dos resultados agregados, versão 1.0": [
+    "License for access and use of aggregate results, version 1.0",
+    "Licença de acesso e uso dos resultados agregados, versão 1.0"
+  ],
+  ". Credite o autor, a versão do IVEEM e as fontes originais pertinentes; identifique cálculos ou alterações próprios. A autorização não constitui licença aberta geral de redistribuição.": [
+    ". Credit the author, IVEEM version and relevant original sources; identify your own calculations or changes. This authorization is not a general open redistribution license.",
+    ". Credite o autor, a versão do IVEEM e as fontes originais pertinentes; identifique cálculos ou alterações próprios. A autorização não constitui licença aberta geral de redistribuição."
+  ],
+  "A disponibilidade pública de uma obra ou do código-fonte não significa autorização irrestrita para reprodução ou exploração de direitos protegidos. A titularidade e as licenças de materiais de terceiros, inclusive bases de dados, devem ser respeitadas. A situação de propriedade intelectual perante a UEPG e a possibilidade de licenças adicionais ainda exigem análise específica. Não se declara registro de marca ou de software, nem titularidade exclusiva não verificada.": [
+    "Public availability of a work or source code does not imply unrestricted authorization to reproduce or exploit protected rights. Ownership and licenses of third-party materials, including datasets, must be respected. Intellectual property status in relation to UEPG and the possibility of additional licenses still require specific analysis. No trademark or software registration or unverified exclusive ownership is asserted.",
+    "A disponibilidade pública de uma obra ou do código-fonte não significa autorização irrestrita para reprodução ou exploração de direitos protegidos. A titularidade e as licenças de materiais de terceiros, inclusive bases de dados, devem ser respeitadas. A situação de propriedade intelectual perante a UEPG e a possibilidade de licenças adicionais ainda exigem análise específica. Não se declara registro de marca ou de software, nem titularidade exclusiva não verificada."
+  ],
+  "Nada nestas condições limita o uso de fatos e dados não protegidos, citações admitidas em lei, direitos assegurados por licenças aplicáveis ou demais permissões legais. Para pedidos de autorização que excedam as condições disponíveis, entre em contato com o projeto.": [
+    "Nothing in these terms restricts the use of unprotected facts and data, legally permitted quotations, rights granted by applicable licenses or other legal permissions. For authorization requests beyond the available terms, contact the project.",
+    "Nada nestas condições limita o uso de fatos e dados não protegidos, citações admitidas em lei, direitos assegurados por licenças aplicáveis ou demais permissões legais. Para pedidos de autorização que excedam as condições disponíveis, entre em contato com o projeto."
+  ],
+  "4. Integridade científica e limites de interpretação": [
+    "4. Scientific integrity and interpretation limits",
+    "4. Integridade científica e limites de interpretação"
+  ],
+  "O IVEEM é uma medida composta de características estruturais municipais. A publicação atual abrange os resultados agregados dos municípios paranaenses de 2006 a 2023, com ressalvas documentadas. Os escores não são probabilidades de crise, previsões, estimativas de efeitos causais, certificações da gestão pública ou avaliações pessoais de gestores. Não foi demonstrada superioridade universal sobre outros índices.": [
+    "IVEEM is a composite measure of municipal structural characteristics. The current publication covers aggregate results for Paraná's municipalities from 2006 to 2023, with documented caveats. Scores are not crisis probabilities, forecasts, estimates of causal effects, certifications of public management or personal evaluations of officials. Universal superiority over other indices has not been demonstrated.",
+    "O IVEEM é uma medida composta de características estruturais municipais. A publicação atual abrange os resultados agregados dos municípios paranaenses de 2006 a 2023, com ressalvas documentadas. Os escores não são probabilidades de crise, previsões, estimativas de efeitos causais, certificações da gestão pública ou avaliações pessoais de gestores. Não foi demonstrada superioridade universal sobre outros índices."
+  ],
+  "O projeto busca transparência metodológica, distinção entre evidências e interpretações, identificação das fontes, reconhecimento das incertezas e abertura ao escrutínio independente. A versão pública não equivale a revisão por pares ou reprodução integral independente dos dados primários. Consulte a": [
+    "The project seeks methodological transparency, distinction between evidence and interpretation, identification of sources, acknowledgement of uncertainties and openness to independent scrutiny. The public version does not constitute peer review or full independent replication of primary data. See the",
+    "O projeto busca transparência metodológica, distinção entre evidências e interpretações, identificação das fontes, reconhecimento das incertezas e abertura ao escrutínio independente. A versão pública não equivale a revisão por pares ou reprodução integral independente dos dados primários. Consulte a"
+  ],
+  ", as": [
+    ", the",
+    ", as"
+  ],
+  "fontes e documentação": [
+    "sources and documentation",
+    "fontes e documentação"
+  ],
+  "e a seção de": [
+    "and the section on",
+    "e a seção de"
+  ],
+  "transparência científica": [
+    "scientific transparency",
+    "transparência científica"
+  ],
+  "A Marie é uma ferramenta de consulta automatizada por regras e base de conhecimento, não uma avaliadora independente. Suas respostas podem apresentar limitações de reconhecimento ou interpretação. Verifique afirmações importantes nas fontes e na documentação científica.": [
+    "Marie is an automated reference tool based on rules and a knowledge base, not an independent evaluator. Its answers may have recognition or interpretation limitations. Verify important claims against sources and scientific documentation.",
+    "A Marie é uma ferramenta de consulta automatizada por regras e base de conhecimento, não uma avaliadora independente. Suas respostas podem apresentar limitações de reconhecimento ou interpretação. Verifique afirmações importantes nas fontes e na documentação científica."
+  ],
+  "5. Correções, atualizações e versionamento": [
+    "5. Corrections, updates and versioning",
+    "5. Correções, atualizações e versionamento"
+  ],
+  "Relatos de erro, críticas e sugestões podem ser enviados ao e-mail do projeto, preferencialmente com a página, versão, município, ano e evidência pertinente, sem dados pessoais desnecessários. O compromisso editorial é avaliar os relatos, distinguir erros confirmados de divergências ainda não verificadas e documentar correções relevantes de dados, métodos ou interpretações, identificando seu alcance e a versão afetada.": [
+    "Error reports, criticism and suggestions may be emailed to the project, preferably with the page, version, municipality, year and relevant evidence, without unnecessary personal data. The editorial commitment is to evaluate reports, distinguish confirmed errors from unverified discrepancies and document relevant corrections to data, methods or interpretations, identifying their scope and affected version.",
+    "Relatos de erro, críticas e sugestões podem ser enviados ao e-mail do projeto, preferencialmente com a página, versão, município, ano e evidência pertinente, sem dados pessoais desnecessários. O compromisso editorial é avaliar os relatos, distinguir erros confirmados de divergências ainda não verificadas e documentar correções relevantes de dados, métodos ou interpretações, identificando seu alcance e a versão afetada."
+  ],
+  "registro de qualidade": [
+    "quality record",
+    "registro de qualidade"
+  ],
+  "manifesto de versão": [
+    "version manifest",
+    "manifesto de versão"
+  ],
+  "histórico público do repositório": [
+    "public repository history",
+    "histórico público do repositório"
+  ],
+  "ajudam a identificar alterações. Consulte a versão aplicável antes de comparar resultados. Mudanças relevantes nas condições de uso e no tratamento de dados devem ser informadas de maneira clara, sem afetar retroativamente direitos já assegurados.": [
+    "help identify changes. Check the applicable version before comparing results. Relevant changes in terms of use and data processing must be clearly communicated without retroactively affecting existing rights.",
+    "ajudam a identificar alterações. Consulte a versão aplicável antes de comparar resultados. Mudanças relevantes nas condições de uso e no tratamento de dados devem ser informadas de maneira clara, sem afetar retroativamente direitos já assegurados."
+  ],
+  "6. Acessibilidade digital": [
+    "6. Digital accessibility",
+    "6. Acessibilidade digital"
+  ],
+  "O projeto procura oferecer navegação compreensível, legível e compatível com teclado e diferentes tamanhos de tela. A acessibilidade é um processo contínuo. Ainda não foi realizada auditoria integral de conformidade com as Diretrizes de Acessibilidade para Conteúdo Web (WCAG); por isso, não se declara certificação ou nível formal de conformidade.": [
+    "The project aims to provide understandable, readable navigation compatible with keyboards and different screen sizes. Accessibility is an ongoing process. A full audit of conformance with the Web Content Accessibility Guidelines (WCAG) has not yet been performed; therefore no certification or formal conformance level is claimed.",
+    "O projeto procura oferecer navegação compreensível, legível e compatível com teclado e diferentes tamanhos de tela. A acessibilidade é um processo contínuo. Ainda não foi realizada auditoria integral de conformidade com as Diretrizes de Acessibilidade para Conteúdo Web (WCAG); por isso, não se declara certificação ou nível formal de conformidade."
+  ],
+  "Se encontrar uma barreira de acesso, informe a página, o recurso e a dificuldade pelo e-mail do projeto. A descrição do dispositivo ou tecnologia assistiva é opcional; não é necessário informar diagnóstico ou condição de saúde.": [
+    "If you encounter an access barrier, email the project with the page, feature and difficulty. Describing your device or assistive technology is optional; you do not need to disclose a diagnosis or health condition.",
+    "Se encontrar uma barreira de acesso, informe a página, o recurso e a dificuldade pelo e-mail do projeto. A descrição do dispositivo ou tecnologia assistiva é opcional; não é necessário informar diagnóstico ou condição de saúde."
+  ],
+  "7. Responsabilidade editorial e contato": [
+    "7. Editorial responsibility and contact",
+    "7. Responsabilidade editorial e contato"
+  ],
+  "Responsável pelo portal:": [
+    "Portal manager:",
+    "Responsável pelo portal:"
+  ],
+  "Lucas Luft, bacharel em Ciências Econômicas pela UEPG.": [
+    "Lucas Luft, graduate in Economics from UEPG.",
+    "Lucas Luft, bacharel em Ciências Econômicas pela UEPG."
+  ],
+  "Canal oficial:": [
+    "Official channel:",
+    "Canal oficial:"
+  ],
+  ". O canal recebe dúvidas, pedidos de privacidade, notificações de possível violação de direitos, relatos de segurança, correções e sugestões de acessibilidade.": [
+    ". This channel receives questions, privacy requests, notices of possible rights infringements, security reports, corrections and accessibility suggestions.",
+    ". O canal recebe dúvidas, pedidos de privacidade, notificações de possível violação de direitos, relatos de segurança, correções e sugestões de acessibilidade."
+  ],
+  "As manifestações serão avaliadas conforme sua natureza e a legislação aplicável. Não envie credenciais, dados financeiros ou documentos pessoais desnecessários. Para emergências ou crimes, procure os órgãos competentes; o projeto não substitui atendimento profissional ou institucional.": [
+    "Submissions will be assessed according to their nature and applicable law. Do not send credentials, financial data or unnecessary personal documents. For emergencies or crimes, contact the appropriate authorities; the project does not replace professional or institutional assistance.",
+    "As manifestações serão avaliadas conforme sua natureza e a legislação aplicável. Não envie credenciais, dados financeiros ou documentos pessoais desnecessários. Para emergências ou crimes, procure os órgãos competentes; o projeto não substitui atendimento profissional ou institucional."
+  ],
+  "Estas informações são uma declaração de condições e compromissos do portal, não um certificado de conformidade jurídica nem um parecer jurídico independente.": [
+    "This information is a statement of the portal's terms and commitments, not a certificate of legal compliance or an independent legal opinion.",
+    "Estas informações são uma declaração de condições e compromissos do portal, não um certificado de conformidade jurídica nem um parecer jurídico independente."
+  ],
+  "Referências normativas:": [
+    "Legal and regulatory references:",
+    "Referências normativas:"
+  ],
+  "LGPD (Lei nº 13.709/2018)": [
+    "LGPD (Brazilian Law No. 13.709/2018)",
+    "LGPD (Lei nº 13.709/2018)"
+  ],
+  "Marco Civil da Internet (Lei nº 12.965/2014)": [
+    "Brazilian Internet Civil Rights Framework (Law No. 12.965/2014)",
+    "Marco Civil da Internet (Lei nº 12.965/2014)"
+  ],
+  "Lei de Direitos Autorais (Lei nº 9.610/1998)": [
+    "Copyright Law (Brazilian Law No. 9.610/1998)",
+    "Lei de Direitos Autorais (Lei nº 9.610/1998)"
+  ],
+  "Lei Brasileira de Inclusão (Lei nº 13.146/2015)": [
+    "Brazilian Inclusion Law (Law No. 13.146/2015)",
+    "Lei Brasileira de Inclusão (Lei nº 13.146/2015)"
+  ],
+  "Versão 1.0 · 22 de dezembro de 2026": [
+    "Version 1.0 · 22 December 2026",
+    "Versão 1.0 · 22 de dezembro de 2026"
+  ],
+  "Licença de acesso e uso dos resultados agregados": [
+    "License for access and use of aggregate results",
+    "Licença de acesso e uso dos resultados agregados"
+  ],
+  "Conjunto abrangido: IVEEM Paraná — Índice de Vulnerabilidade Econômica Estrutural Municipal (2006–2023), versão 2026.12.22-r13-recup.1, divulgado por Lucas Luft a partir de sua monografia de Ciências Econômicas na UEPG.": [
+    "Covered dataset: IVEEM Paraná — Municipal Structural Economic Vulnerability Index (2006–2023), version 2026.12.22-r13-recup.1, published by Lucas Luft based on his undergraduate Economics thesis at UEPG.",
+    "Conjunto abrangido: IVEEM Paraná — Índice de Vulnerabilidade Econômica Estrutural Municipal (2006–2023), versão 2026.12.22-r13-recup.1, divulgado por Lucas Luft a partir de sua monografia de Ciências Econômicas na UEPG."
+  ],
+  "Acesso gratuito.": [
+    "Free access.",
+    "Acesso gratuito."
+  ],
+  "Esta autorização limitada explicita as condições da disponibilização pública dos escores. Não é uma licença aberta geral de redistribuição, nem uma licença sobre as bases originais de terceiros.": [
+    "This limited authorization sets out the conditions of public score availability. It is neither a general open redistribution license nor a license for third-party original datasets.",
+    "Esta autorização limitada explicita as condições da disponibilização pública dos escores. Não é uma licença aberta geral de redistribuição, nem uma licença sobre as bases originais de terceiros."
+  ],
+  "1. Uso autorizado": [
+    "1. Authorized use",
+    "1. Uso autorizado"
+  ],
+  "Na medida dos direitos de que o autor dispõe, é permitido, sem pagamento e de forma não exclusiva, consultar, baixar e manter cópia dos resultados agregados disponibilizados pelo portal para análise, ensino, pesquisa e elaboração de diagnósticos. É possível citar resultados e apresentar conclusões de análises próprias, com identificação da fonte, versão e eventuais transformações efetuadas. A autorização não implica garantia de titularidade sobre materiais de terceiros.": [
+    "To the extent of the author's rights, users may, free of charge and on a nonexclusive basis, consult, download and retain a copy of the aggregate results made available by the portal for analysis, teaching, research and diagnostic work. Results may be cited and conclusions from independent analyses presented, identifying the source, version and any transformations performed. This authorization does not guarantee ownership of third-party materials.",
+    "Na medida dos direitos de que o autor dispõe, é permitido, sem pagamento e de forma não exclusiva, consultar, baixar e manter cópia dos resultados agregados disponibilizados pelo portal para análise, ensino, pesquisa e elaboração de diagnósticos. É possível citar resultados e apresentar conclusões de análises próprias, com identificação da fonte, versão e eventuais transformações efetuadas. A autorização não implica garantia de titularidade sobre materiais de terceiros."
+  ],
+  "2. Atribuição e integridade científica": [
+    "2. Attribution and scientific integrity",
+    "2. Atribuição e integridade científica"
+  ],
+  "Ao utilizar os resultados, identifique Lucas Luft, IVEEM Paraná, a versão consultada, o endereço do portal e a data de acesso. Credite também as fontes originais pertinentes e diferencie escores oficiais da versão de divulgação de quaisquer cálculos ou modificações próprios. Atribuição não implica aprovação ou endosso pela UEPG, orientadora ou banca.": [
+    "When using results, identify Lucas Luft, IVEEM Paraná, the version consulted, portal address and access date. Also credit relevant original sources and distinguish official release scores from any independent calculations or modifications. Attribution does not imply approval or endorsement by UEPG, the supervisor or examination committee.",
+    "Ao utilizar os resultados, identifique Lucas Luft, IVEEM Paraná, a versão consultada, o endereço do portal e a data de acesso. Credite também as fontes originais pertinentes e diferencie escores oficiais da versão de divulgação de quaisquer cálculos ou modificações próprios. Atribuição não implica aprovação ou endosso pela UEPG, orientadora ou banca."
+  ],
+  "Referência sugerida: LUFT, Lucas.": [
+    "Suggested reference: LUFT, Lucas.",
+    "Referência sugerida: LUFT, Lucas."
+  ],
+  ". Versão 2026.12.22-r13-recup.1. 2026. Disponível em:": [
+    ". Version 2026.12.22-r13-recup.1. 2026. Available at:",
+    ". Versão 2026.12.22-r13-recup.1. 2026. Disponível em:"
+  ],
+  ". Informe a data de acesso.": [
+    ". Indicate the access date.",
+    ". Informe a data de acesso."
+  ],
+  "3. Direitos reservados e direitos de terceiros": [
+    "3. Reserved rights and third-party rights",
+    "3. Direitos reservados e direitos de terceiros"
+  ],
+  "Esta autorização não concede licença geral de redistribuição integral da base, sublicenciamento, exploração comercial de direitos autorais sobre a compilação ou de uso do código-fonte, marca, logotipo, monografia integral ou arquivos de origem. Para usos que dependam de autorização adicional do titular, consulte o autor. Nada nestes termos restringe direitos que a legislação ou licenças de terceiros já assegurem ao usuário, inclusive sobre fatos, dados não protegidos e citações legalmente admitidas.": [
+    "This authorization does not grant a general license for full redistribution of the dataset, sublicensing, commercial exploitation of copyright in the compilation or use of source code, brand, logo, complete thesis or source files. For uses requiring additional authorization from a rights holder, consult the author. Nothing in these terms restricts rights already granted to users by law or third-party licenses, including rights concerning facts, unprotected data and legally permitted quotations.",
+    "Esta autorização não concede licença geral de redistribuição integral da base, sublicenciamento, exploração comercial de direitos autorais sobre a compilação ou de uso do código-fonte, marca, logotipo, monografia integral ou arquivos de origem. Para usos que dependam de autorização adicional do titular, consulte o autor. Nada nestes termos restringe direitos que a legislação ou licenças de terceiros já assegurem ao usuário, inclusive sobre fatos, dados não protegidos e citações legalmente admitidas."
+  ],
+  "A licença do BCB para a série SGS 1 é a": [
+    "The BCB license for the SGS 1 series is",
+    "A licença do BCB para a série SGS 1 é a"
+  ],
+  ". Permanecem aplicáveis as obrigações pertinentes, inclusive atribuição e, quando incidentes, as condições de bases derivadas. A classificação jurídica dos derivados e as condições específicas dos relatórios históricos do VAF ainda não foram integralmente verificadas. Esta autorização não pretende afastá-las.": [
+    ". Relevant obligations remain applicable, including attribution and, where applicable, derivative database conditions. The legal classification of derivatives and specific conditions of historical VAF reports have not yet been fully verified. This authorization does not seek to override them.",
+    ". Permanecem aplicáveis as obrigações pertinentes, inclusive atribuição e, quando incidentes, as condições de bases derivadas. A classificação jurídica dos derivados e as condições específicas dos relatórios históricos do VAF ainda não foram integralmente verificadas. Esta autorização não pretende afastá-las."
+  ],
+  "4. Proveniência, fontes e limitações": [
+    "4. Provenance, sources and limitations",
+    "4. Proveniência, fontes e limitações"
+  ],
+  "O painel contém escores agregados, não microdados nem rubricas brutas. Consulte o": [
+    "The panel contains aggregate scores, not microdata or raw accounting items. See the",
+    "O painel contém escores agregados, não microdados nem rubricas brutas. Consulte o"
+  ],
+  "dicionário, proveniência e condições das fontes": [
+    "dictionary, provenance and source conditions",
+    "dicionário, proveniência e condições das fontes"
+  ],
+  ". Os escores não são probabilidades de crise, estimativas causais ou certificação da gestão municipal. Não há garantia de adequação a uma finalidade específica.": [
+    ". Scores are not crisis probabilities, causal estimates or certification of municipal management. Fitness for a specific purpose is not guaranteed.",
+    ". Os escores não são probabilidades de crise, estimativas causais ou certificação da gestão municipal. Não há garantia de adequação a uma finalidade específica."
+  ],
+  "Tesouro Nacional — FINBRA/SICONFI": [
+    "National Treasury — FINBRA/SICONFI",
+    "Tesouro Nacional — FINBRA/SICONFI"
+  ],
+  "Banco Central — SGS 1": [
+    "Central Bank — SGS 1",
+    "Banco Central — SGS 1"
+  ],
+  "Dados Abertos do Paraná": [
+    "Paraná Open Data",
+    "Dados Abertos do Paraná"
+  ],
+  "IPARDES — orientações de atribuição": [
+    "IPARDES — attribution guidance",
+    "IPARDES — orientações de atribuição"
+  ],
+  ". A política do portal de dados abertos não é presumida como licença de toda captura histórica.": [
+    ". The open data portal policy is not assumed to license every historical capture.",
+    ". A política do portal de dados abertos não é presumida como licença de toda captura histórica."
+  ],
+  "Referência jurídica geral:": [
+    "General legal reference:",
+    "Referência jurídica geral:"
+  ],
+  "Lei nº 9.610/1998, especialmente arts. 7º e 8º": [
+    "Brazilian Law No. 9.610/1998, particularly Articles 7 and 8",
+    "Lei nº 9.610/1998, especialmente arts. 7º e 8º"
+  ],
+  ". Esta página não constitui parecer jurídico definitivo sobre todas as bases.": [
+    ". This page does not constitute a definitive legal opinion on all datasets.",
+    ". Esta página não constitui parecer jurídico definitivo sobre todas as bases."
+  ],
+  "5. Contato": [
+    "5. Contact",
+    "5. Contato"
+  ],
+  "Para dúvidas, pedidos de autorização adicional ou correções:": [
+    "For questions, additional authorization requests or corrections:",
+    "Para dúvidas, pedidos de autorização adicional ou correções:"
+  ],
+  "RAIS / MTE — emprego formal, CP, BSOF e ESE": [
+    "RAIS / MTE — formal employment, CP, BSOF and ESE",
+    "RAIS / MTE — emprego formal, CP, BSOF e ESE"
+  ],
+  "× câmbio médio anual de venda": [
+    "× annual average selling exchange rate",
+    "× câmbio médio anual de venda"
+  ],
+  ". Acesso em 22/12/2026.": [
+    ". Accessed on 22/12/2026.",
+    ". Acesso em 22/12/2026."
   ]
 };
 window.IVEEM_NATIVE_PATTERNS=[
