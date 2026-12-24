@@ -1,0 +1,13 @@
+# Internacionalização do IVEEM — controle de qualidade
+
+O português brasileiro é a versão científica de referência. A seleção inclui dez idiomas-base e doze opções regionais. O portal continua estático, sem envio de perguntas ou seleções municipais a serviços de tradução.
+
+## Fluxo de produção
+1. `qa/i18n_inventory.cjs` inventaria os textos HTML e atributos públicos, os repertórios publicados da Marie e candidatos a mensagens dinâmicas. Identificadores, referências originais e fórmulas em HTML são preservados. Candidatos extraídos do código exigem revisão para distinguir textos de interface de fragmentos técnicos.
+2. `qa/i18n_drafts.py` gera rascunhos locais utilizando o modelo M2M100 (licença MIT declarada pelo distribuidor, revisão fixada: 55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636; https://huggingface.co/facebook/m2m100_418M). O modelo é obtido no ambiente de desenvolvimento/CI, não no navegador. Não há chamada de inferência remota, e nenhuma pergunta de visitante integra a entrada.
+3. Os rascunhos são artefatos de revisão do GitHub Actions. Verificações de números, siglas e marcadores rejeitam alterações detectáveis; passar nesses testes não prova equivalência semântica. Não são incorporados automaticamente ao portal.
+4. Revisar conceitos, negações, unidades, números, ressalvas, fontes, nomes próprios e textos legais; adaptar separadamente pt-PT e en-GB. Incorporar apenas traduções aprovadas, com chaves estáveis, e testar a reversão ao português.
+5. Validar o fluxo completo de filtros, gráfico, exportação, comparação, acessibilidade, idiomas RTL, busca, perguntas e respostas da Marie, páginas legais e links. Manter a advertência de tradução parcial até que cada área tenha cobertura e revisão verificadas.
+6. O SEO multilíngue requer URLs permanentes, metadados e hreflang coerentes com o conteúdo realmente traduzido. Não criar páginas duplicadas ou sinalizar como traduzida uma versão incompleta.
+
+A cobertura de chaves não mede qualidade científica. Não se deve publicar traduções automáticas de termos legais ou interpretações científicas sem revisão. As traduções em português europeu podem coincidir com o texto brasileiro; coincidências não são contadas como revisões linguísticas confirmadas. Não alterar bases, fórmulas, pesos, rankings, parâmetros de normalização ou arquivos de dados para fins de tradução.
