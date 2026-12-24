@@ -1,0 +1,83 @@
+from pathlib import Path
+import json, hashlib, re, subprocess
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = "http://127.0.0.1:8765"
+ROUTES = ["/", "/metodologia/", "/dados/", "/comparador/", "/boletim-semanal/", "/perguntas/", "/sobre/", "/contato/", "/privacidade/"]
+m = json.loads((ROOT/"release.json").read_text())
+payload = (ROOT/m["file"]).read_bytes()
+assert hashlib.sha256(payload).hexdigest() == m["sha256"]
+rows = json.loads(payload)
+assert len(rows) == 7182 and len({r[0] for r in rows}) == 399
+for path in ["portal.js", "assets/site-routes.js", "assets/portal-catalogo.js"]:
+    subprocess.run(["node", "--check", str(ROOT/path)], check=True)
+
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+    context = browser.new_context(viewport={"width":1440,"height":900}, accept_downloads=True)
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.on("response", lambda r: errors.append(str(r.status)+" "+r.url) if r.status >= 400 and r.url.startswith(BASE) else None)
+    for route in ROUTES:
+        response = page.goto(BASE+route, wait_until="networkidle")
+        assert response.status == 200, route
+        expect(page.locator("main h1")).to_have_count(1)
+        expect(page.locator("#assistant-launch")).to_be_visible()
+        page.locator("#assistant-launch").click()
+        expect(page.locator("#assistant-panel")).to_be_visible()
+        expect(page.locator("#assistant-messages")).to_contain_text("Marie")
+        page.locator("#assistant-close").click()
+        assert not errors, (route, errors)
+        print("OK", route, flush=True)
+    page.goto(BASE+"/", wait_until="networkidle")
+    expect(page.locator("#home-map svg path.map-shape")).to_have_count(399)
+    expect(page.locator("#municipio option")).to_have_count(400)
+    page.locator("#municipio").select_option("4100103")
+    page.locator("#ano-inicial").select_option("2022")
+    page.locator("#ano-final").select_option("2023")
+    expect(page.locator("#data-load-status")).to_contain_text("Dados verificados")
+    expect(page.locator("#dim-plot svg")).to_be_visible()
+    expect(page.locator("#annual-table tr")).to_have_count(2)
+    expect(page.locator("#export-selection")).to_be_enabled()
+    with page.expect_download() as download:
+        page.locator("#export-selection").click()
+    assert download.value.suggested_filename.endswith(".csv")
+    page.locator("#territory-scope").select_option("parana")
+    expect(page.locator("#state-results")).to_be_visible()
+    expect(page.locator("#pr-plot svg")).to_be_visible()
+    page.locator("#theme-select").select_option("black")
+    page.locator("#main-nav a[data-nav-route='/comparador/']").click()
+    expect(page.locator("html")).to_have_attribute("data-theme","black")
+    page.locator("#compare-a").select_option("4100103")
+    page.locator("#compare-b").select_option("4100202")
+    page.locator("#compare-year").select_option("2023")
+    expect(page.locator("#compare-status")).to_contain_text("Abatiá")
+    expect(page.locator("#compare-table tr")).to_have_count(5)
+    expect(page.locator("#compare-reading")).to_contain_text("IVEEM agregado")
+    page.goto(BASE+"/dados/",wait_until="networkidle")
+    expect(page.locator("#release-status")).to_contain_text("Integridade dos dados conferida")
+    expect(page.locator("#export-all")).to_be_enabled()
+    with page.expect_download() as download:
+        page.locator("#export-all").click()
+    assert download.value.suggested_filename.endswith(".csv")
+    page.goto(BASE+"/#metodologia-cp",wait_until="networkidle")
+    expect(page).to_have_url(re.compile(r"/metodologia/#metodologia-cp$"))
+    expect(page.locator("#metodologia-cp")).to_be_visible()
+    page.goto(BASE+"/perguntas/",wait_until="networkidle")
+    expect(page.locator(".faq-item")).to_have_count(100)
+    page.locator("#faq-search").fill("PIB")
+    assert page.locator(".faq-item:visible").count() > 0
+    assert not errors, errors
+    page.set_viewport_size({"width":390,"height":844})
+    for route in ROUTES:
+        page.goto(BASE+route,wait_until="networkidle")
+        expect(page.locator("#nav-toggle")).to_be_visible()
+        page.locator("#nav-toggle").click()
+        expect(page.locator("#main-nav")).to_be_visible()
+        page.locator("#nav-toggle").click()
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), route
+    assert not errors, errors
+    browser.close()
+print("OK: integridade, sintaxe, 9 rotas, Marie, mapa, gráficos, comparador, CSV, FAQ, tema e navegação móvel.")

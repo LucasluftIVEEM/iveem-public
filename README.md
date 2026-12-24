@@ -3,7 +3,8 @@
 Portal de divulgação da monografia de Ciências Econômicas de Lucas Luft na UEPG (2026), sob orientação da Profa. Dra. Augusta Pelinski Raiher. Não é um site institucional da universidade.
 
 - Domínio: https://iveem.com.br/
-- Versão de divulgação: 2026.12.22-r13-recup.1
+- Versão do portal: **v0.2** (arquitetura multipágina)
+- Versão da base científica: 2026.12.22-r13-recup.1
 - Escopo: 399 municípios, 2006–2023, 7.182 registros, 7.179 escores completos.
 - [Dicionário, proveniência e limitações](data/README.md)
 - [Manifesto de integridade](release.json)
