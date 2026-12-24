@@ -5749,5 +5749,60 @@ window.IVEEM_LOCALIZED_PATTERNS={
     "bn": "পৌরসভার গড়: {1}",
     "id": "Rata-rata munisipalitas: {1}",
     "ur": "بلدیاتی اوسط: {1}"
+  },
+  "^O escore está na escala de concentração de 0 \\(distribuição uniforme entre 86 divisões\\) a 1 \\(todos os vínculos em uma única divisão\\)\\. O HHI implícito antes do reescalonamento é (.+)\\. Não significa (.+)% dos empregos em uma atividade\\.$": {
+    "pt-PT": "A pontuação de concentração varia de 0 (distribuição uniforme por 86 divisões) a 1 (todos os vínculos numa única divisão). O HHI implícito antes do reescalonamento é {1}. Isto não significa que {2}% dos empregos estejam numa atividade.",
+    "es": "La puntuación de concentración varía de 0 (distribución uniforme entre 86 divisiones) a 1 (todos los vínculos laborales en una sola división). El HHI implícito antes del reescalamiento es {1}. No significa que el {2}% de los empleos esté en una actividad.",
+    "fr": "Le score de concentration varie de 0 (répartition uniforme entre 86 divisions) à 1 (toutes les relations d’emploi dans une seule division). Le HHI implicite avant remise à l’échelle est de {1}. Cela ne signifie pas que {2}% des emplois se trouvent dans une seule activité.",
+    "zh": "集中度得分范围为0（均匀分布于86个行业大类）至1（所有就业关系集中在一个行业大类）。重新缩放前的隐含HHI为{1}。这并不意味着{2}%的就业集中于某一活动。",
+    "hi": "संकेंद्रण स्कोर 0 (86 प्रभागों में समान वितरण) से 1 (एक ही प्रभाग में सभी रोजगार संबंध) तक है। पुनर्स्केलिंग से पहले निहित HHI {1} है। इसका अर्थ यह नहीं कि {2}% रोजगार एक गतिविधि में हैं।",
+    "ar": "تتراوح درجة التركز من 0 (توزيع متساوٍ على 86 قسماً) إلى 1 (جميع علاقات العمل في قسم واحد). قيمة HHI الضمنية قبل إعادة التحجيم هي {1}. ولا يعني ذلك أن {2}% من الوظائف في نشاط واحد.",
+    "bn": "কেন্দ্রীভবনের স্কোর 0 (86টি বিভাগে সমান বণ্টন) থেকে 1 (একটি বিভাগে সব কর্মসংস্থান সম্পর্ক) পর্যন্ত। পুনঃস্কেলিংয়ের আগের অন্তর্নিহিত HHI হলো {1}। এর অর্থ নয় যে {2}% কর্মসংস্থান একটি কার্যক্রমে রয়েছে।",
+    "id": "Skor konsentrasi berkisar dari 0 (distribusi merata pada 86 divisi) hingga 1 (semua hubungan kerja dalam satu divisi). HHI tersirat sebelum penskalaan ulang adalah {1}. Ini tidak berarti {2}% pekerjaan berada dalam satu kegiatan.",
+    "ur": "ارتکاز کا اسکور 0 (86 شعبوں میں یکساں تقسیم) سے 1 (تمام روزگاری تعلقات ایک شعبے میں) تک ہے۔ دوبارہ پیمانہ بندی سے پہلے ضمنی HHI {1} ہے۔ اس کا مطلب یہ نہیں کہ {2}% روزگار ایک سرگرمی میں ہے۔"
+  },
+  "^A autonomia tributária implícita \\(1 − FF\\) é (.+)%\\. Em termos intuitivos, essa é a parcela tributária própria implícita nas receitas correntes segundo o escore tratado da pesquisa\\. Não é uma nova consulta às contas da prefeitura\\.$": {
+    "pt-PT": "A autonomia tributária implícita (1 − FF) é de {1}%. Intuitivamente, é a proporção implícita das receitas correntes correspondente às receitas tributárias próprias, segundo a pontuação tratada na investigação. Não se trata de uma nova consulta às contas da Câmara Municipal.",
+    "es": "La autonomía tributaria implícita (1 − FF) es del {1}%. Es la proporción implícita de ingresos tributarios propios en los ingresos corrientes, según la puntuación tratada en la investigación. No es una nueva consulta de las cuentas municipales.",
+    "fr": "L’autonomie fiscale implicite (1 − FF) est de {1}%. Il s’agit de la part implicite des recettes fiscales propres dans les recettes courantes, d’après le score traité dans l’étude. Ce n’est pas une nouvelle consultation des comptes municipaux.",
+    "zh": "隐含税收自主性（1 − FF）为{1}%。直观而言，这是根据研究中经处理的得分推算出的自有税收占经常性收入的比例，并非对市政府账目的重新查询。",
+    "hi": "निहित कर स्वायत्तता (1 − FF) {1}% है। यह अध्ययन के संसाधित स्कोर के अनुसार चालू राजस्व में स्वयं के कर राजस्व का निहित हिस्सा है। यह नगरपालिका के खातों की नई जाँच नहीं है।",
+    "ar": "تبلغ الاستقلالية الضريبية الضمنية (1 − FF) نسبة {1}%. وهي الحصة الضمنية للإيرادات الضريبية الذاتية من الإيرادات الجارية وفق الدرجة المعالجة في الدراسة. وليست مراجعة جديدة لحسابات البلدية.",
+    "bn": "অন্তর্নিহিত কর স্বায়ত্তশাসন (1 − FF) হলো {1}%। গবেষণায় প্রক্রিয়াকৃত স্কোর অনুযায়ী এটি চলতি রাজস্বে নিজস্ব কর রাজস্বের অন্তর্নিহিত অংশ। এটি পৌরসভার হিসাবের নতুন অনুসন্ধান নয়।",
+    "id": "Otonomi pajak tersirat (1 − FF) adalah {1}%. Ini merupakan bagian tersirat pendapatan pajak sendiri dalam pendapatan berjalan menurut skor yang diolah dalam penelitian, bukan pemeriksaan baru atas rekening pemerintah daerah.",
+    "ur": "ضمنی ٹیکس خودمختاری (1 − FF) {1}% ہے۔ یہ تحقیق میں پراسیس شدہ اسکور کے مطابق جاری آمدنی میں اپنے ٹیکسوں کی آمدنی کا ضمنی حصہ ہے۔ یہ بلدیاتی حسابات کی نئی جانچ نہیں ہے۔"
+  },
+  "^A participação implícita nessas atividades \\(1 − BSOF\\) é (.+)% dos vínculos elegíveis; (.+)% estão fora da classificação adotada\\.$": {
+    "pt-PT": "A proporção implícita nestas atividades (1 − BSOF) é de {1}% dos vínculos elegíveis; {2}% estão fora da classificação adotada.",
+    "es": "La proporción implícita en estas actividades (1 − BSOF) es del {1}% de los vínculos laborales elegibles; el {2}% queda fuera de la clasificación adoptada.",
+    "fr": "La part implicite de ces activités (1 − BSOF) est de {1}% des relations d’emploi admissibles ; {2}% relèvent d’activités hors de la classification retenue.",
+    "zh": "这些活动的隐含占比（1 − BSOF）为符合条件的就业关系的{1}%；{2}%不属于所采用的分类。",
+    "hi": "इन गतिविधियों का निहित हिस्सा (1 − BSOF) पात्र रोजगार संबंधों का {1}% है; {2}% अपनाए गए वर्गीकरण से बाहर हैं।",
+    "ar": "الحصة الضمنية لهذه الأنشطة (1 − BSOF) هي {1}% من علاقات العمل المؤهلة؛ وتقع {2}% خارج التصنيف المعتمد.",
+    "bn": "এই কার্যক্রমগুলির অন্তর্নিহিত অংশ (1 − BSOF) যোগ্য কর্মসংস্থান সম্পর্কের {1}%; {2}% গৃহীত শ্রেণিবিন্যাসের বাইরে।",
+    "id": "Bagian tersirat dalam kegiatan tersebut (1 − BSOF) adalah {1}% dari hubungan kerja yang memenuhi syarat; {2}% berada di luar klasifikasi yang digunakan.",
+    "ur": "ان سرگرمیوں کا ضمنی حصہ (1 − BSOF) اہل روزگاری تعلقات کا {1}% ہے؛ {2}% اختیار کردہ درجہ بندی سے باہر ہیں۔"
+  },
+  "^O escore de (.+) é a média de dois componentes normalizados: intensidade exportadora em relação ao VAF e exposição setorial do emprego formal\\. Não representa porcentagem de exportações ou de empregos expostos\\.$": {
+    "pt-PT": "A pontuação de {1} é a média de duas componentes normalizadas: intensidade exportadora relativamente ao VAF e exposição setorial do emprego formal. Não representa uma percentagem de exportações ou de empregos expostos.",
+    "es": "La puntuación de {1} es la media de dos componentes normalizados: intensidad exportadora respecto al VAF y exposición sectorial del empleo formal. No representa un porcentaje de exportaciones ni de empleos expuestos.",
+    "fr": "Le score de {1} est la moyenne de deux composantes normalisées : l’intensité des exportations par rapport au VAF et l’exposition sectorielle de l’emploi formel. Il ne représente pas un pourcentage d’exportations ou d’emplois exposés.",
+    "zh": "{1}的得分是两个标准化分量的均值：相对于VAF的出口强度及正规就业的行业暴露程度。它不代表出口或暴露就业的百分比。",
+    "hi": "{1} का स्कोर दो सामान्यीकृत घटकों का औसत है: VAF के सापेक्ष निर्यात तीव्रता और औपचारिक रोजगार का क्षेत्रगत जोखिम-संपर्क। यह निर्यात या जोखिम के संपर्क वाले रोजगार का प्रतिशत नहीं है।",
+    "ar": "درجة {1} هي متوسط مكونين مطبّعين: كثافة الصادرات بالنسبة إلى VAF والتعرض القطاعي للعمل الرسمي. ولا تمثل نسبة مئوية للصادرات أو الوظائف المعرضة.",
+    "bn": "{1}-এর স্কোর দুটি স্বাভাবিকীকৃত উপাদানের গড়: VAF-এর তুলনায় রপ্তানির তীব্রতা এবং আনুষ্ঠানিক কর্মসংস্থানের খাতগত বাহ্যিক সংস্পর্শ। এটি রপ্তানি বা বাহ্যিক প্রভাবের সংস্পর্শে থাকা কর্মসংস্থানের শতাংশ নয়।",
+    "id": "Skor {1} adalah rata-rata dua komponen yang dinormalisasi: intensitas ekspor relatif terhadap VAF dan paparan sektoral pekerjaan formal. Ini bukan persentase ekspor atau pekerjaan yang terpapar.",
+    "ur": "{1} کا اسکور دو نارملائز شدہ اجزا کا اوسط ہے: VAF کے نسبت برآمدات کی شدت اور رسمی روزگار کا شعبہ جاتی بیرونی اثرات سے سامنا۔ یہ برآمدات یا متاثرہ روزگار کا فیصد نہیں ہے۔"
+  },
+  "^O resultado de (.+) é a média dos quatro subíndices, cada um com peso de 25%\\. Escores maiores em uma dimensão podem ser compensados por escores menores em outra\\.$": {
+    "pt-PT": "O resultado de {1} é a média dos quatro subíndices, cada um com um peso de 25%. Pontuações mais elevadas numa dimensão podem ser compensadas por pontuações mais baixas noutra.",
+    "es": "El resultado de {1} es la media de los cuatro subíndices, cada uno con un peso del 25%. Las puntuaciones más altas en una dimensión pueden compensarse con puntuaciones más bajas en otra.",
+    "fr": "Le résultat de {1} est la moyenne des quatre sous-indices, chacun pondéré à 25%. Des scores plus élevés dans une dimension peuvent être compensés par des scores plus faibles dans une autre.",
+    "zh": "{1}的结果是四个分指数的均值，每个权重为25%。某一维度的较高得分可以被另一维度的较低得分抵消。",
+    "hi": "{1} का परिणाम चार उपसूचकांकों का औसत है, प्रत्येक का भार 25% है। एक आयाम के अधिक स्कोर की भरपाई दूसरे आयाम के कम स्कोर से हो सकती है।",
+    "ar": "نتيجة {1} هي متوسط المؤشرات الفرعية الأربعة، بوزن 25% لكل منها. وقد تعوّض الدرجات الأقل في أحد الأبعاد الدرجات الأعلى في بعد آخر.",
+    "bn": "{1}-এর ফল চারটি উপসূচকের গড়, প্রতিটির ওজন 25%। একটি মাত্রার বেশি স্কোর অন্য মাত্রার কম স্কোর দিয়ে সমন্বিত হতে পারে।",
+    "id": "Hasil {1} adalah rata-rata empat subindeks, masing-masing berbobot 25%. Skor yang lebih tinggi pada satu dimensi dapat diimbangi skor yang lebih rendah pada dimensi lain.",
+    "ur": "{1} کا نتیجہ چار ذیلی اشاریوں کا اوسط ہے، ہر ایک کا وزن 25% ہے۔ ایک بُعد کے زیادہ اسکور کی تلافی دوسرے بُعد کے کم اسکور سے ہو سکتی ہے۔"
   }
 };
