@@ -1,4 +1,4 @@
-/* Native translations; original Portuguese keys and exact dynamic templates. */
+/* Native translations and dynamic templates. */
 window.IVEEM_NATIVE_I18N={
   "Ir ao conteúdo": [
     "Skip to content",
@@ -1607,6 +1607,346 @@ window.IVEEM_NATIVE_I18N={
   "Mudança de classificação fiscal de 2018": [
     "2018 fiscal classification change",
     "Mudança de classificação fiscal de 2018"
+  ],
+  "O IVEEM é um projeto de divulgação científica. O acesso a todas as consultas, dados públicos, gráficos, relatórios e à assistente Marie é gratuito, sem cadastro, assinatura ou doação.": [
+    "IVEEM is a science communication project. Access to all queries, public data, charts, reports and the Marie assistant is free, without registration, subscription or donation.",
+    "O IVEEM é um projeto de divulgação científica. O acesso a todas as consultas, dados públicos, gráficos, relatórios e à assistente Marie é gratuito, sem cadastro, assinatura ou doação."
+  ],
+  "Para utilizar o portal, não é necessário informar nome, CPF, telefone, e-mail, senha, dados bancários ou cartão. O projeto não solicita transferências, Pix ou contribuições financeiras. Desconfie de qualquer pessoa que peça esses dados ou valores em nome do IVEEM. Não envie informações pessoais à assistente.": [
+    "To use the portal, you do not need to provide your name, CPF (Brazilian taxpayer ID), telephone, email, password, bank or card details. The project does not request transfers, Pix payments or financial contributions. Be wary of anyone requesting such information or money in IVEEM's name. Do not send personal information to the assistant.",
+    "Para utilizar o portal, não é necessário informar nome, CPF, telefone, e-mail, senha, dados bancários ou cartão. O projeto não solicita transferências, Pix ou contribuições financeiras. Desconfie de qualquer pessoa que peça esses dados ou valores em nome do IVEEM. Não envie informações pessoais à assistente."
+  ],
+  "Atenção: proteja-se contra golpes e falsas arrecadações": [
+    "Caution: protect yourself against scams and fake fundraising",
+    "Atenção: proteja-se contra golpes e falsas arrecadações"
+  ],
+  "O IVEEM não possui campanha de arrecadação, vaquinha ou chave Pix destinada a receber doações para o projeto. Não faça pagamentos em nome do IVEEM.": [
+    "IVEEM has no fundraising campaign, crowdfunding initiative or Pix key for receiving project donations. Do not make payments in IVEEM's name.",
+    "O IVEEM não possui campanha de arrecadação, vaquinha ou chave Pix destinada a receber doações para o projeto. Não faça pagamentos em nome do IVEEM."
+  ],
+  "Se receber uma mensagem suspeita": [
+    "If you receive a suspicious message",
+    "Se receber uma mensagem suspeita"
+  ],
+  "Na dúvida, não pague, não transfira dinheiro e não clique em links ou QR Codes recebidos.": [
+    "If in doubt, do not pay, transfer money or click on links or QR codes you receive.",
+    "Na dúvida, não pague, não transfira dinheiro e não clique em links ou QR Codes recebidos."
+  ],
+  "Não forneça senhas, códigos de segurança, documentos ou dados bancários.": [
+    "Do not provide passwords, security codes, documents or banking information.",
+    "Não forneça senhas, códigos de segurança, documentos ou dados bancários."
+  ],
+  "Confira as informações diretamente em iveem.com.br, sem utilizar os links da mensagem suspeita.": [
+    "Verify information directly at iveem.com.br, without using links in the suspicious message.",
+    "Confira as informações diretamente em iveem.com.br, sem utilizar os links da mensagem suspeita."
+  ],
+  "Peça ajuda a uma pessoa de confiança que tenha familiaridade com serviços digitais e bancários, independentemente da idade.": [
+    "Seek help from a trusted person familiar with digital and banking services, regardless of age.",
+    "Peça ajuda a uma pessoa de confiança que tenha familiaridade com serviços digitais e bancários, independentemente da idade."
+  ],
+  "Se já fez um pagamento suspeito:": [
+    "If you have already made a suspicious payment:",
+    "Se já fez um pagamento suspeito:"
+  ],
+  "Nunca pague para ativar a proteção e nunca informe suas credenciais gov.br ao IVEEM ou a terceiros. Se houver movimentação suspeita ou fraude em andamento, contate imediatamente seu banco pelos canais oficiais.": [
+    "Never pay to activate the protection or share your gov.br credentials with IVEEM or third parties. If you notice suspicious activity or ongoing fraud, contact your bank immediately through official channels.",
+    "Nunca pague para ativar a proteção e nunca informe suas credenciais gov.br ao IVEEM ou a terceiros. Se houver movimentação suspeita ou fraude em andamento, contate imediatamente seu banco pelos canais oficiais."
+  ],
+  "Orientações oficiais:": [
+    "Official guidance:",
+    "Orientações oficiais:"
+  ],
+  "e-mail do projeto": [
+    "project email",
+    "e-mail do projeto"
+  ],
+  "documentação da hospedagem": [
+    "hosting documentation",
+    "documentação da hospedagem"
+  ],
+  "política de privacidade do GitHub": [
+    "GitHub privacy policy",
+    "política de privacidade do GitHub"
+  ],
+  "Se quiser apoiar o IVEEM, compartilhe o site com outras pessoas ou envie sugestões, críticas construtivas, correções e comentários por e-mail. Lucas Luft está aberto ao diálogo e à melhoria contínua do projeto. Nenhuma contribuição financeira é solicitada.": [
+    "If you wish to support IVEEM, share the website with others or send suggestions, constructive criticism, corrections and feedback by email. Lucas Luft welcomes dialogue and ongoing improvement. No financial contribution is requested.",
+    "Se quiser apoiar o IVEEM, compartilhe o site com outras pessoas ou envie sugestões, críticas construtivas, correções e comentários por e-mail. Lucas Luft está aberto ao diálogo e à melhoria contínua do projeto. Nenhuma contribuição financeira é solicitada."
+  ],
+  "Trabalho de Conclusão de Curso de Ciências Econômicas, Departamento de Economia, Setor de Ciências Sociais Aplicadas, Universidade Estadual de Ponta Grossa (UEPG). Ponta Grossa, 2026.": [
+    "Undergraduate Economics thesis, Department of Economics, School of Applied Social Sciences, Universidade Estadual de Ponta Grossa (UEPG). Ponta Grossa, 2026.",
+    "Trabalho de Conclusão de Curso de Ciências Econômicas, Departamento de Economia, Setor de Ciências Sociais Aplicadas, Universidade Estadual de Ponta Grossa (UEPG). Ponta Grossa, 2026."
+  ],
+  "Orientadora:": [
+    "Supervisor:",
+    "Orientadora:"
+  ],
+  "Defesa: 12 de novembro de 2026. Agradecemos à orientadora, aos integrantes da banca e à UEPG pelas contribuições à formação acadêmica e à avaliação do trabalho.": [
+    "Defense: 12 November 2026. We thank the supervisor, examination committee and UEPG for their contributions to academic training and evaluation of the thesis.",
+    "Defesa: 12 de novembro de 2026. Agradecemos à orientadora, aos integrantes da banca e à UEPG pelas contribuições à formação acadêmica e à avaliação do trabalho."
+  ],
+  "O portal é uma iniciativa autoral de divulgação científica desenvolvida posteriormente à monografia. Não constitui um site oficial da UEPG; os créditos acadêmicos não implicam responsabilidade dos docentes pelo desenvolvimento ou pelas atualizações do portal.": [
+    "The portal is an author-led science communication initiative developed after the thesis. It is not an official UEPG website; academic credits do not imply that faculty members are responsible for development or updates of the portal.",
+    "O portal é uma iniciativa autoral de divulgação científica desenvolvida posteriormente à monografia. Não constitui um site oficial da UEPG; os créditos acadêmicos não implicam responsabilidade dos docentes pelo desenvolvimento ou pelas atualizações do portal."
+  ],
+  "Canal principal de contato.": [
+    "Main contact channel.",
+    "Canal principal de contato."
+  ],
+  "Aberto a cidadãos, estudantes, pesquisadores, empresas, prefeituras e demais instituições para dúvidas, sugestões, correções, parcerias e colaborações. O autor, Lucas Luft, responderá às mensagens assim que possível.": [
+    "Open to citizens, students, researchers, businesses, municipal governments and other institutions for questions, suggestions, corrections, partnerships and collaborations. The author, Lucas Luft, will respond to messages when possible.",
+    "Aberto a cidadãos, estudantes, pesquisadores, empresas, prefeituras e demais instituições para dúvidas, sugestões, correções, parcerias e colaborações. O autor, Lucas Luft, responderá às mensagens assim que possível."
+  ],
+  "Formação acadêmica, produção científica e atividades de pesquisa do autor.": [
+    "The author's academic education, scientific publications and research activities.",
+    "Formação acadêmica, produção científica e atividades de pesquisa do autor."
+  ],
+  "Trajetória acadêmica e profissional do autor.": [
+    "The author's academic and professional background.",
+    "Trajetória acadêmica e profissional do autor."
+  ],
+  "Canal oficial de divulgação do projeto, com os destaques do Boletim Semanal e conteúdos de educação econômica.": [
+    "Official project communication channel, with highlights from the Weekly Bulletin and economic education content.",
+    "Canal oficial de divulgação do projeto, com os destaques do Boletim Semanal e conteúdos de educação econômica."
+  ],
+  "Acesse o Boletim Semanal": [
+    "Access the Weekly Bulletin",
+    "Acesse o Boletim Semanal"
+  ],
+  "Perfil pessoal do autor.": [
+    "The author's personal profile.",
+    "Perfil pessoal do autor."
+  ],
+  "Os perfis pessoais do autor não são canais institucionais da UEPG.": [
+    "The author's personal profiles are not institutional UEPG channels.",
+    "Os perfis pessoais do autor não são canais institucionais da UEPG."
+  ],
+  "(nova aba)": [
+    "(new tab)",
+    "(nova aba)"
+  ],
+  "Ainda não há boletins publicados. Acompanhe esta página e o Instagram oficial para conhecer as próximas edições.": [
+    "No bulletins have been published yet. Follow this page and the official Instagram account for upcoming issues.",
+    "Ainda não há boletins publicados. Acompanhe esta página e o Instagram oficial para conhecer as próximas edições."
+  ],
+  "Acompanhar @iveem.br ↗": [
+    "Follow @iveem.br ↗",
+    "Acompanhar @iveem.br ↗"
+  ],
+  "Explorar o IVEEM": [
+    "Explore IVEEM",
+    "Explorar o IVEEM"
+  ],
+  "As edições serão organizadas por número e data, com links permanentes para leitura e compartilhamento.": [
+    "Issues will be organized by number and date, with permanent links for reading and sharing.",
+    "As edições serão organizadas por número e data, com links permanentes para leitura e compartilhamento."
+  ],
+  "Nenhuma edição disponível até o momento.": [
+    "No issue is available yet.",
+    "Nenhuma edição disponível até o momento."
+  ],
+  "Como funciona": [
+    "How it works",
+    "Como funciona"
+  ],
+  "O boletim conecta acontecimentos nacionais, regionais e internacionais às quatro dimensões do IVEEM, distinguindo fatos observados de mecanismos econômicos possíveis.": [
+    "The bulletin connects national, regional and international events to IVEEM's four dimensions, distinguishing observed facts from possible economic mechanisms.",
+    "O boletim conecta acontecimentos nacionais, regionais e internacionais às quatro dimensões do IVEEM, distinguindo fatos observados de mecanismos econômicos possíveis."
+  ],
+  "Até dez acontecimentos relevantes, selecionados por pertinência econômica e interesse público, com apoio do Google Trends e fontes verificáveis.": [
+    "Up to ten relevant events selected for economic relevance and public interest, supported by Google Trends and verifiable sources.",
+    "Até dez acontecimentos relevantes, selecionados por pertinência econômica e interesse público, com apoio do Google Trends e fontes verificáveis."
+  ],
+  "Concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa: entenda por quais canais os acontecimentos podem afetar a economia local.": [
+    "Productive concentration, fiscal fragility, low sectoral sophistication and external exposure: understand the channels through which events may affect the local economy.",
+    "Concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa: entenda por quais canais os acontecimentos podem afetar a economia local."
+  ],
+  "Acompanhamento do último Relatório Focus disponível no fechamento editorial, com identificação da data. As expectativas de mercado não são previsões garantidas.": [
+    "Coverage of the latest Focus Report available at the editorial cutoff, identifying its date. Market expectations are not guaranteed forecasts.",
+    "Acompanhamento do último Relatório Focus disponível no fechamento editorial, com identificação da data. As expectativas de mercado não são previsões garantidas."
+  ],
+  "Transparência científica:": [
+    "Scientific transparency:",
+    "Transparência científica:"
+  ],
+  "no boletim interpreta a conjuntura, mas não recalcula automaticamente o índice nem comprova efeitos causais. A base original abrange 399 municípios do Paraná, de 2006 a 2023. Cada edição indicará suas fontes e limitações. Consulte a": [
+    "the bulletin interprets current economic conditions, but does not automatically recalculate the index or establish causal effects. The original dataset covers 399 municipalities in Paraná from 2006 to 2023. Each issue identifies its sources and limitations. See the",
+    "no boletim interpreta a conjuntura, mas não recalcula automaticamente o índice nem comprova efeitos causais. A base original abrange 399 municípios do Paraná, de 2006 a 2023. Cada edição indicará suas fontes e limitações. Consulte a"
+  ],
+  "metodologia": [
+    "methodology",
+    "metodologia"
+  ],
+  "para compreender o alcance do IVEEM.": [
+    "to understand the scope of IVEEM.",
+    "para compreender o alcance do IVEEM."
+  ],
+  "Conceitos básicos": [
+    "Basic concepts",
+    "Conceitos básicos"
+  ],
+  "IVEEM e metodologia": [
+    "IVEEM and methodology",
+    "IVEEM e metodologia"
+  ],
+  "Macroeconomia": [
+    "Macroeconomics",
+    "Macroeconomia"
+  ],
+  "Expectativas e bolhas": [
+    "Expectations and bubbles",
+    "Expectativas e bolhas"
+  ],
+  "Economia internacional": [
+    "International economics",
+    "Economia internacional"
+  ],
+  "Clima e agropecuária": [
+    "Climate and agriculture",
+    "Clima e agropecuária"
+  ],
+  "Finanças públicas e contabilidade": [
+    "Public finance and accounting",
+    "Finanças públicas e contabilidade"
+  ],
+  "Gestão e políticas públicas": [
+    "Management and public policy",
+    "Gestão e políticas públicas"
+  ],
+  "100 perguntas de economia e do IVEEM, organizadas em oito temas. As explicações gerais são introdutórias; exemplos de mecanismos econômicos não representam resultados causais do índice.": [
+    "100 questions on economics and IVEEM organized into eight topics. General explanations are introductory; examples of economic mechanisms do not represent causal findings of the index.",
+    "100 perguntas de economia e do IVEEM, organizadas em oito temas. As explicações gerais são introdutórias; exemplos de mecanismos econômicos não representam resultados causais do índice."
+  ],
+  "Pesquise uma dúvida ou escolha um assunto para abrir os resultados automaticamente. Se preferir, explore todas as perguntas abaixo.": [
+    "Search for a question or select a topic to open results automatically. Alternatively, explore all the questions below.",
+    "Pesquise uma dúvida ou escolha um assunto para abrir os resultados automaticamente. Se preferir, explore todas as perguntas abaixo."
+  ],
+  "100 perguntas disponíveis": [
+    "100 questions available",
+    "100 perguntas disponíveis"
+  ],
+  "Nenhuma pergunta encontrada. Tente outra palavra ou escolha todos os assuntos.": [
+    "No questions found. Try another word or select all topics.",
+    "Nenhuma pergunta encontrada. Tente outra palavra ou escolha todos os assuntos."
+  ],
+  "O que é economia?": [
+    "What is economics?",
+    "O que é economia?"
+  ],
+  "É o estudo de como pessoas, empresas e governos fazem escolhas diante de recursos limitados. Também ajuda a entender produção, emprego, preços e renda.": [
+    "It is the study of how people, firms and governments make choices with limited resources. It also helps explain production, employment, prices and income.",
+    "É o estudo de como pessoas, empresas e governos fazem escolhas diante de recursos limitados. Também ajuda a entender produção, emprego, preços e renda."
+  ],
+  "O que é uma atividade econômica?": [
+    "What is an economic activity?",
+    "O que é uma atividade econômica?"
+  ],
+  "É a produção de bens ou a prestação de serviços, incluindo atividades de comércio e transporte. Plantar soja, fabricar móveis, vender produtos e dar aulas são exemplos.": [
+    "It is the production of goods or provision of services, including trade and transportation. Growing soybeans, making furniture, selling products and teaching are examples.",
+    "É a produção de bens ou a prestação de serviços, incluindo atividades de comércio e transporte. Plantar soja, fabricar móveis, vender produtos e dar aulas são exemplos."
+  ],
+  "O que são bens e serviços?": [
+    "What are goods and services?",
+    "O que são bens e serviços?"
+  ],
+  "Bens são produtos, como alimentos e roupas. Serviços são atividades realizadas para outras pessoas, como transporte, atendimento médico ou manutenção.": [
+    "Goods are products such as food and clothing. Services are activities performed for others, such as transportation, medical care or maintenance.",
+    "Bens são produtos, como alimentos e roupas. Serviços são atividades realizadas para outras pessoas, como transporte, atendimento médico ou manutenção."
+  ],
+  "O que é a estrutura econômica de um município?": [
+    "What is the economic structure of a municipality?",
+    "O que é a estrutura econômica de um município?"
+  ],
+  "É a maneira como a economia de uma cidade se organiza: quais atividades existem, onde estão os empregos, de que vivem as empresas e como elas se relacionam.": [
+    "It is how a local economy is organized: which activities exist, where jobs are located, how firms earn income and how they interact.",
+    "É a maneira como a economia de uma cidade se organiza: quais atividades existem, onde estão os empregos, de que vivem as empresas e como elas se relacionam."
+  ],
+  "O que significa um município ter dificuldades econômicas?": [
+    "What does it mean for a municipality to experience economic difficulties?",
+    "O que significa um município ter dificuldades econômicas?"
+  ],
+  "São problemas como perda de empregos, fechamento de empresas, queda nas vendas ou dificuldade de arrecadação da prefeitura. Eles podem ocorrer mesmo quando outros setores continuam funcionando.": [
+    "These include job losses, business closures, falling sales or municipal revenue difficulties. They can occur even when other sectors continue operating.",
+    "São problemas como perda de empregos, fechamento de empresas, queda nas vendas ou dificuldade de arrecadação da prefeitura. Eles podem ocorrer mesmo quando outros setores continuam funcionando."
+  ],
+  "O que é um indicador?": [
+    "What is an indicator?",
+    "O que é um indicador?"
+  ],
+  "É uma medida que ajuda a entender um aspecto da realidade. A temperatura indica o calor ou frio de um lugar; o IVEEM usa medidas econômicas para estudar a vulnerabilidade dos municípios.": [
+    "It is a measure that helps us understand an aspect of reality. Temperature indicates how hot or cold a place is; IVEEM uses economic measures to study municipal vulnerability.",
+    "É uma medida que ajuda a entender um aspecto da realidade. A temperatura indica o calor ou frio de um lugar; o IVEEM usa medidas econômicas para estudar a vulnerabilidade dos municípios."
+  ],
+  "O que é um índice composto?": [
+    "What is a composite index?",
+    "O que é um índice composto?"
+  ],
+  "É um resultado produzido pela combinação de várias medidas. Para entendê-lo bem, precisamos saber quais medidas entram, como são calculadas e que peso recebem.": [
+    "It is a result produced by combining several measures. To understand it, we need to know which measures are included, how they are calculated and how they are weighted.",
+    "É um resultado produzido pela combinação de várias medidas. Para entendê-lo bem, precisamos saber quais medidas entram, como são calculadas e que peso recebem."
+  ],
+  "O que é um setor econômico?": [
+    "What is an economic sector?",
+    "O que é um setor econômico?"
+  ],
+  "É um conjunto de atividades semelhantes, como agricultura, indústria, comércio ou serviços. Setores podem ser divididos em categorias mais específicas.": [
+    "It is a group of similar activities, such as agriculture, industry, trade or services. Sectors can be divided into more specific categories.",
+    "É um conjunto de atividades semelhantes, como agricultura, indústria, comércio ou serviços. Setores podem ser divididos em categorias mais específicas."
+  ],
+  "O que é diversificação econômica?": [
+    "What is economic diversification?",
+    "O que é diversificação econômica?"
+  ],
+  "É quando a economia de uma cidade tem diferentes atividades relevantes, em vez de depender quase inteiramente de uma só. Isso pode reduzir alguns riscos, embora não proteja de todas as crises.": [
+    "It occurs when a local economy has several relevant activities rather than depending almost entirely on one. This can reduce some risks, although it does not protect against every crisis.",
+    "É quando a economia de uma cidade tem diferentes atividades relevantes, em vez de depender quase inteiramente de uma só. Isso pode reduzir alguns riscos, embora não proteja de todas as crises."
+  ],
+  "O que é concentração produtiva?": [
+    "What is productive concentration?",
+    "O que é concentração produtiva?"
+  ],
+  "É quando grande parte dos empregos ou da produção está concentrada em poucas atividades. No IVEEM, essa concentração é medida pela distribuição dos empregos formais entre setores.": [
+    "It occurs when a large share of jobs or production is concentrated in a few activities. In IVEEM, this concentration is measured by the distribution of formal jobs across sectors.",
+    "É quando grande parte dos empregos ou da produção está concentrada em poucas atividades. No IVEEM, essa concentração é medida pela distribuição dos empregos formais entre setores."
+  ],
+  "Uma cidade com muitas empresas está necessariamente diversificada?": [
+    "Is a city with many firms necessarily diversified?",
+    "Uma cidade com muitas empresas está necessariamente diversificada?"
+  ],
+  "Não. Muitas empresas podem atuar no mesmo ramo, como uma cidade com numerosas confecções. O que importa é também a distribuição entre diferentes atividades.": [
+    "No. Many firms may operate in the same industry, as in a city with numerous garment manufacturers. Distribution across different activities also matters.",
+    "Não. Muitas empresas podem atuar no mesmo ramo, como uma cidade com numerosas confecções. O que importa é também a distribuição entre diferentes atividades."
+  ],
+  "Por que o fechamento de uma empresa pode afetar outras?": [
+    "Why can the closure of one firm affect others?",
+    "Por que o fechamento de uma empresa pode afetar outras?"
+  ],
+  "O fechamento de uma empresa pode tirar renda dos trabalhadores, reduzir compras no comércio e prejudicar fornecedores. O tamanho desse efeito depende da importância da empresa na economia local.": [
+    "A firm's closure can reduce workers' income and retail purchases and harm suppliers. The magnitude depends on the firm's importance in the local economy.",
+    "O fechamento de uma empresa pode tirar renda dos trabalhadores, reduzir compras no comércio e prejudicar fornecedores. O tamanho desse efeito depende da importância da empresa na economia local."
+  ],
+  "O que é produtividade?": [
+    "What is productivity?",
+    "O que é produtividade?"
+  ],
+  "É quanto se produz em relação aos recursos utilizados, como horas de trabalho. Se a mesma equipe consegue produzir mais no mesmo tempo, sua produtividade aumentou.": [
+    "It is output relative to the resources used, such as hours worked. If the same team produces more in the same time, productivity has increased.",
+    "É quanto se produz em relação aos recursos utilizados, como horas de trabalho. Se a mesma equipe consegue produzir mais no mesmo tempo, sua produtividade aumentou."
+  ],
+  "O que é valor adicionado?": [
+    "What is value added?",
+    "O que é valor adicionado?"
+  ],
+  "É o valor que uma atividade acrescenta durante a produção, descontando os bens e serviços comprados de outras empresas e utilizados nessa etapa. Ajuda a evitar contar a mesma produção várias vezes.": [
+    "It is the value an activity adds during production, subtracting goods and services purchased from other firms and used at that stage. It helps avoid counting the same production several times.",
+    "É o valor que uma atividade acrescenta durante a produção, descontando os bens e serviços comprados de outras empresas e utilizados nessa etapa. Ajuda a evitar contar a mesma produção várias vezes."
+  ],
+  "O que é renda e como ela difere de produção?": [
+    "What is income, and how does it differ from production?",
+    "O que é renda e como ela difere de produção?"
+  ],
+  "Produção corresponde aos bens e serviços gerados. Renda é o fluxo de remunerações e outros rendimentos recebidos pelos agentes econômicos. Em contas nacionais, produção, renda e despesa são formas relacionadas de medir a atividade, com conceitos e ajustes próprios.": [
+    "Production corresponds to goods and services generated. Income is the flow of compensation and other earnings received by economic agents. In national accounts, production, income and expenditure are related ways of measuring activity, each with its own concepts and adjustments.",
+    "Produção corresponde aos bens e serviços gerados. Renda é o fluxo de remunerações e outros rendimentos recebidos pelos agentes econômicos. Em contas nacionais, produção, renda e despesa são formas relacionadas de medir a atividade, com conceitos e ajustes próprios."
   ]
 };
 window.IVEEM_NATIVE_PATTERNS=[
@@ -1704,7 +2044,6 @@ window.IVEEM_NATIVE_PATTERNS=[
     "Municipal mean: {1}"
   ]
 ];
-
 window.IVEEM_NATIVE_EXTRA={
   "Início": {
     "es": "Inicio",
@@ -2245,6 +2584,186 @@ window.IVEEM_NATIVE_EXTRA={
     "bn": "অনুপলব্ধ",
     "id": "Tidak tersedia",
     "ur": "دستیاب نہیں"
+  },
+  "Passe o mouse para identificar um município; clique ou toque para consultar.": {
+    "es": "Pase el cursor para identificar un municipio; haga clic o toque para consultarlo.",
+    "fr": "Survolez pour identifier une commune ; cliquez ou touchez pour la consulter.",
+    "zh": "将鼠标悬停以识别市镇，点击或轻触进行查询。",
+    "hi": "नगरपालिका पहचानने के लिए माउस ले जाएँ; जानकारी के लिए क्लिक या टैप करें।",
+    "ar": "مرّر المؤشر للتعرف على البلدية، وانقر أو المس للاطلاع عليها.",
+    "bn": "পৌরসভা শনাক্ত করতে কার্সর রাখুন; দেখতে ক্লিক বা স্পর্শ করুন।",
+    "id": "Arahkan kursor untuk mengenali munisipalitas; klik atau ketuk untuk melihatnya.",
+    "ur": "بلدیہ کی شناخت کے لیے کرسر لے جائیں؛ معلومات کے لیے کلک یا ٹیپ کریں۔"
+  },
+  "399 municípios abrangidos pela pesquisa. O azul indica cobertura territorial, não intensidade de vulnerabilidade. Malha IBGE 2022.": {
+    "es": "399 municipios incluidos en la investigación. El azul indica cobertura territorial, no intensidad de vulnerabilidad. Cartografía del IBGE, 2022.",
+    "fr": "399 communes couvertes par l’étude. Le bleu indique la couverture territoriale, non l’intensité de la vulnérabilité. Cartographie IBGE, 2022.",
+    "zh": "研究涵盖399个市镇。蓝色表示地域覆盖范围，而非脆弱程度。IBGE 2022年地图边界。",
+    "hi": "अध्ययन में 399 नगरपालिकाएँ शामिल हैं। नीला रंग भौगोलिक कवरेज दर्शाता है, संवेदनशीलता की तीव्रता नहीं। IBGE की 2022 की सीमाएँ।",
+    "ar": "يشمل البحث 399 بلدية. يشير اللون الأزرق إلى التغطية الجغرافية، لا شدة الهشاشة. حدود IBGE لعام 2022.",
+    "bn": "গবেষণায় 399টি পৌরসভা অন্তর্ভুক্ত। নীল রং ভৌগোলিক আওতা নির্দেশ করে, ভঙ্গুরতার তীব্রতা নয়। IBGE-এর 2022 সালের সীমানা।",
+    "id": "Riset mencakup 399 munisipalitas. Warna biru menunjukkan cakupan wilayah, bukan intensitas kerentanan. Batas wilayah IBGE 2022.",
+    "ur": "تحقیق میں 399 بلدیات شامل ہیں۔ نیلا رنگ جغرافیائی کوریج دکھاتا ہے، کمزوری کی شدت نہیں۔ IBGE کی 2022 کی حدود۔"
+  },
+  "O índice reúne quatro dimensões, cada uma com peso de 25%. Selecione um dos cartões para conhecer o conceito, a fórmula, um exemplo de cálculo e os cuidados de interpretação.": {
+    "es": "El índice reúne cuatro dimensiones, cada una con un peso del 25%. Seleccione una tarjeta para conocer el concepto, la fórmula, un ejemplo de cálculo y las precauciones de interpretación.",
+    "fr": "L’indice réunit quatre dimensions, chacune pondérée à 25%. Sélectionnez une carte pour découvrir le concept, la formule, un exemple de calcul et les précautions d’interprétation.",
+    "zh": "指数包含四个维度，每个权重为25%。选择卡片了解概念、公式、计算示例及解释时的注意事项。",
+    "hi": "सूचकांक में चार आयाम हैं, प्रत्येक का भार 25% है। अवधारणा, सूत्र, गणना का उदाहरण और व्याख्या संबंधी सावधानियाँ जानने के लिए कार्ड चुनें।",
+    "ar": "يجمع المؤشر أربعة أبعاد، وزن كل منها 25%. اختر بطاقة للتعرف على المفهوم والصيغة ومثال للحساب ومحاذير التفسير.",
+    "bn": "সূচকটি চারটি মাত্রা নিয়ে গঠিত, প্রতিটির ওজন 25%। ধারণা, সূত্র, গণনার উদাহরণ ও ব্যাখ্যার সতর্কতা জানতে কার্ড নির্বাচন করুন।",
+    "id": "Indeks mencakup empat dimensi, masing-masing berbobot 25%. Pilih kartu untuk mengetahui konsep, rumus, contoh perhitungan, dan kehati-hatian dalam penafsiran.",
+    "ur": "اشاریہ چار ابعاد پر مشتمل ہے، ہر ایک کا وزن 25% ہے۔ تصور، فارمولا، حساب کی مثال اور تشریح کی احتیاطیں جاننے کے لیے کارڈ منتخب کریں۔"
+  },
+  "Quanto o emprego formal depende de poucas atividades econômicas?": {
+    "es": "¿En qué medida depende el empleo formal de pocas actividades económicas?",
+    "fr": "Dans quelle mesure l’emploi formel dépend-il d’un petit nombre d’activités économiques ?",
+    "zh": "正规就业在多大程度上依赖少数经济活动？",
+    "hi": "औपचारिक रोजगार कुछ आर्थिक गतिविधियों पर कितना निर्भर है?",
+    "ar": "إلى أي مدى يعتمد العمل الرسمي على عدد قليل من الأنشطة الاقتصادية؟",
+    "bn": "আনুষ্ঠানিক কর্মসংস্থান কতটা অল্প কয়েকটি অর্থনৈতিক কার্যক্রমের ওপর নির্ভরশীল?",
+    "id": "Seberapa besar pekerjaan formal bergantung pada sedikit kegiatan ekonomi?",
+    "ur": "رسمی روزگار چند معاشی سرگرمیوں پر کس حد تک منحصر ہے؟"
+  },
+  "Quanto das receitas correntes provém de tributos próprios do município?": {
+    "es": "¿Qué parte de los ingresos corrientes procede de los tributos propios del municipio?",
+    "fr": "Quelle part des recettes courantes provient des impôts propres à la commune ?",
+    "zh": "经常性收入中有多少来自市镇自身税收？",
+    "hi": "चालू राजस्व का कितना हिस्सा नगरपालिका के अपने करों से आता है?",
+    "ar": "ما حصة الإيرادات الجارية المتأتية من ضرائب البلدية الذاتية؟",
+    "bn": "চলতি রাজস্বের কত অংশ পৌরসভার নিজস্ব কর থেকে আসে?",
+    "id": "Berapa bagian pendapatan berjalan yang berasal dari pajak sendiri munisipalitas?",
+    "ur": "جاری آمدنی کا کتنا حصہ بلدیہ کے اپنے ٹیکسوں سے آتا ہے؟"
+  },
+  "Qual a participação do emprego fora das atividades classificadas como sofisticadas?": {
+    "es": "¿Cuál es la proporción del empleo fuera de las actividades clasificadas como sofisticadas?",
+    "fr": "Quelle est la part de l’emploi hors des activités classées comme sophistiquées ?",
+    "zh": "被归类为高复杂度活动之外的就业占比是多少？",
+    "hi": "परिष्कृत के रूप में वर्गीकृत गतिविधियों से बाहर रोजगार का हिस्सा कितना है?",
+    "ar": "ما حصة العمالة خارج الأنشطة المصنفة بأنها متطورة؟",
+    "bn": "পরিশীলিত হিসেবে শ্রেণিবদ্ধ কার্যক্রমের বাইরে কর্মসংস্থানের অংশ কত?",
+    "id": "Berapa proporsi pekerjaan di luar kegiatan yang diklasifikasikan sebagai canggih?",
+    "ur": "ترقی یافتہ قرار دی گئی سرگرمیوں سے باہر روزگار کا حصہ کتنا ہے؟"
+  },
+  "Quanto a estrutura produtiva e as exportações estão expostas ao ambiente externo?": {
+    "es": "¿En qué medida están expuestas la estructura productiva y las exportaciones al entorno externo?",
+    "fr": "Dans quelle mesure la structure productive et les exportations sont-elles exposées à l’environnement extérieur ?",
+    "zh": "生产结构和出口在多大程度上受到外部环境影响？",
+    "hi": "उत्पादन संरचना और निर्यात बाहरी परिस्थितियों के प्रति कितने उजागर हैं?",
+    "ar": "إلى أي مدى يتعرض الهيكل الإنتاجي والصادرات للظروف الخارجية؟",
+    "bn": "উৎপাদন কাঠামো ও রপ্তানি বাইরের পরিস্থিতির প্রভাবে কতটা উন্মুক্ত?",
+    "id": "Seberapa besar struktur produksi dan ekspor terpapar kondisi eksternal?",
+    "ur": "پیداواری ساخت اور برآمدات بیرونی حالات سے کس حد تک متاثر ہو سکتی ہیں؟"
+  },
+  "Economia da semana · Divulgação científica": {
+    "es": "Economía de la semana · Divulgación científica",
+    "fr": "Économie de la semaine · Médiation scientifique",
+    "zh": "本周经济 · 科学传播",
+    "hi": "इस सप्ताह की अर्थव्यवस्था · विज्ञान संचार",
+    "ar": "اقتصاد الأسبوع · نشر المعرفة العلمية",
+    "bn": "সপ্তাহের অর্থনীতি · বিজ্ঞান যোগাযোগ",
+    "id": "Ekonomi pekan ini · Komunikasi ilmiah",
+    "ur": "ہفتے کی معیشت · سائنسی آگاہی"
+  },
+  "Primeira edição em preparação": {
+    "es": "Primera edición en preparación",
+    "fr": "Premier numéro en préparation",
+    "zh": "首期正在筹备中",
+    "hi": "पहला अंक तैयार हो रहा है",
+    "ar": "العدد الأول قيد الإعداد",
+    "bn": "প্রথম সংখ্যা প্রস্তুত হচ্ছে",
+    "id": "Edisi pertama sedang disiapkan",
+    "ur": "پہلا شمارہ زیر تیاری ہے"
+  },
+  "Notícias econômicas e suas possíveis conexões com os municípios do Paraná. Toda segunda-feira, às 8h.": {
+    "es": "Noticias económicas y sus posibles vínculos con los municipios de Paraná. Cada lunes a las 8 h.",
+    "fr": "Actualités économiques et leurs liens possibles avec les communes du Paraná. Chaque lundi à 8 h.",
+    "zh": "经济新闻及其与巴拉那州市镇的潜在联系。每周一8时。",
+    "hi": "आर्थिक समाचार और पराना की नगरपालिकाओं से उनके संभावित संबंध। हर सोमवार सुबह 8 बजे।",
+    "ar": "أخبار اقتصادية وصلاتها المحتملة ببلديات بارانا. كل اثنين الساعة 8 صباحاً.",
+    "bn": "অর্থনৈতিক সংবাদ ও পারানার পৌরসভাগুলির সঙ্গে সম্ভাব্য সম্পর্ক। প্রতি সোমবার সকাল 8টায়।",
+    "id": "Berita ekonomi dan kemungkinan kaitannya dengan munisipalitas Paraná. Setiap Senin pukul 8 pagi.",
+    "ur": "معاشی خبریں اور پارانا کی بلدیات سے ان کے ممکنہ روابط۔ ہر پیر صبح 8 بجے۔"
+  },
+  "Conhecer o boletim": {
+    "es": "Conocer el boletín",
+    "fr": "Découvrir le bulletin",
+    "zh": "了解简报",
+    "hi": "बुलेटिन देखें",
+    "ar": "تعرّف على النشرة",
+    "bn": "বুলেটিন দেখুন",
+    "id": "Kenali buletin",
+    "ur": "خبرنامہ دیکھیں"
+  },
+  "Explore o portal": {
+    "es": "Explore el portal",
+    "fr": "Explorez le portail",
+    "zh": "探索门户网站",
+    "hi": "पोर्टल देखें",
+    "ar": "استكشف البوابة",
+    "bn": "পোর্টাল অন্বেষণ করুন",
+    "id": "Jelajahi portal",
+    "ur": "پورٹل دریافت کریں"
+  },
+  "Conheça o IVEEM além da consulta municipal.": {
+    "es": "Conozca el IVEEM más allá de la consulta municipal.",
+    "fr": "Découvrez l’IVEEM au-delà de la consultation municipale.",
+    "zh": "深入了解IVEEM，不仅限于市镇查询。",
+    "hi": "नगरपालिका खोज के अलावा IVEEM को जानें।",
+    "ar": "تعرّف على IVEEM بما يتجاوز استكشاف البلديات.",
+    "bn": "পৌরসভা অনুসন্ধানের বাইরেও IVEEM সম্পর্কে জানুন।",
+    "id": "Kenali IVEEM lebih dari sekadar eksplorasi munisipalitas.",
+    "ur": "بلدیاتی تلاش سے آگے IVEEM کو جانیں۔"
+  },
+  "Conheça a fundamentação, os cálculos, as quatro dimensões e as limitações do IVEEM.": {
+    "es": "Conozca los fundamentos, cálculos, cuatro dimensiones y limitaciones del IVEEM.",
+    "fr": "Découvrez les fondements, les calculs, les quatre dimensions et les limites de l’IVEEM.",
+    "zh": "了解IVEEM的理论基础、计算、四个维度及局限性。",
+    "hi": "IVEEM के आधार, गणना, चार आयाम और सीमाएँ जानें।",
+    "ar": "تعرّف على أسس IVEEM وحساباته وأبعاده الأربعة وحدوده.",
+    "bn": "IVEEM-এর ভিত্তি, গণনা, চারটি মাত্রা ও সীমাবদ্ধতা জানুন।",
+    "id": "Kenali landasan, perhitungan, empat dimensi, dan keterbatasan IVEEM.",
+    "ur": "IVEEM کی بنیاد، حساب، چار ابعاد اور حدود جانیں۔"
+  },
+  "Acessar →": {
+    "es": "Acceder →",
+    "fr": "Accéder →",
+    "zh": "查看 →",
+    "hi": "देखें →",
+    "ar": "اطّلع ←",
+    "bn": "দেখুন →",
+    "id": "Buka →",
+    "ur": "دیکھیں ←"
+  },
+  "Fontes, resultados agregados, documentação e transparência científica do IVEEM.": {
+    "es": "Fuentes, resultados agregados, documentación y transparencia científica del IVEEM.",
+    "fr": "Sources, résultats agrégés, documentation et transparence scientifique de l’IVEEM.",
+    "zh": "IVEEM的数据来源、汇总结果、文档和科研透明度。",
+    "hi": "IVEEM के स्रोत, समग्र परिणाम, दस्तावेज़ और वैज्ञानिक पारदर्शिता।",
+    "ar": "مصادر IVEEM ونتائجه المجمعة ووثائقه وشفافيته العلمية.",
+    "bn": "IVEEM-এর উৎস, সমষ্টিগত ফলাফল, নথিপত্র ও বৈজ্ঞানিক স্বচ্ছতা।",
+    "id": "Sumber, hasil agregat, dokumentasi, dan transparansi ilmiah IVEEM.",
+    "ur": "IVEEM کے ذرائع، مجموعی نتائج، دستاویزات اور سائنسی شفافیت۔"
+  },
+  "Compare os escores e dimensões do IVEEM de dois municípios do Paraná.": {
+    "es": "Compare las puntuaciones y dimensiones del IVEEM de dos municipios de Paraná.",
+    "fr": "Comparez les scores et dimensions de l’IVEEM de deux communes du Paraná.",
+    "zh": "比较巴拉那州两个市镇的IVEEM得分及维度。",
+    "hi": "पराना की दो नगरपालिकाओं के IVEEM स्कोर और आयामों की तुलना करें।",
+    "ar": "قارن درجات IVEEM وأبعاده لبلديتين في بارانا.",
+    "bn": "পারানার দুটি পৌরসভার IVEEM স্কোর ও মাত্রা তুলনা করুন।",
+    "id": "Bandingkan skor dan dimensi IVEEM dari dua munisipalitas di Paraná.",
+    "ur": "پارانا کی دو بلدیات کے IVEEM اسکور اور ابعاد کا موازنہ کریں۔"
+  },
+  "Notícias econômicas e suas conexões com a vulnerabilidade econômica municipal. Segundas-feiras, às 8h.": {
+    "es": "Noticias económicas y sus vínculos con la vulnerabilidad económica municipal. Los lunes a las 8 h.",
+    "fr": "Actualités économiques et leurs liens avec la vulnérabilité économique municipale. Le lundi à 8 h.",
+    "zh": "经济新闻及其与市镇经济脆弱性的联系。每周一8时。",
+    "hi": "आर्थिक समाचार और नगरपालिका की आर्थिक संवेदनशीलता से उनके संबंध। सोमवार सुबह 8 बजे।",
+    "ar": "أخبار اقتصادية وصلاتها بالهشاشة الاقتصادية للبلديات. كل اثنين الساعة 8 صباحاً.",
+    "bn": "অর্থনৈতিক সংবাদ ও পৌরসভার অর্থনৈতিক ভঙ্গুরতার সঙ্গে সম্পর্ক। সোমবার সকাল 8টায়।",
+    "id": "Berita ekonomi dan kaitannya dengan kerentanan ekonomi munisipalitas. Senin pukul 8 pagi.",
+    "ur": "معاشی خبریں اور بلدیاتی معاشی کمزوری سے ان کے روابط۔ پیر صبح 8 بجے۔"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
