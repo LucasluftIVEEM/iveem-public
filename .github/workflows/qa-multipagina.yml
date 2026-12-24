@@ -3,7 +3,15 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: ['refatoracao/portal-multipagina']
+    branches: [main, 'refatoracao/portal-multipagina']
+    paths:
+      - '**/*.html'
+      - 'portal.js'
+      - 'assets/**'
+      - 'release.json'
+      - 'data/iveem.json'
+      - 'qa/test_multipagina.py'
+      - '.github/workflows/qa-multipagina.yml'
   workflow_dispatch:
 permissions:
   contents: read
