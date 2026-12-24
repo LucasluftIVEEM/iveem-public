@@ -45,11 +45,19 @@ try:
         expect(page.locator(".skip")).to_be_focused()
         page.keyboard.press("Enter")
         expect(page.locator("#principal")).to_be_focused()
+        page.goto(base + "comparador/")
         page.locator("#compare-a").select_option("4119905")
         page.locator("#compare-b").select_option("4106902")
+        expect(page.locator("#compare-reading")).to_contain_text("IVEEM agregado")
+        audit("desktop comparação")
+        page.goto(base + "perguntas/")
         page.locator("#faq-search").fill("vulnerabilidade")
         page.locator(".faq-item:visible summary").first.click()
-        audit("desktop comparação e FAQ aberto")
+        audit("desktop FAQ aberto")
+        for route in ("metodologia/", "dados/", "boletim-semanal/", "sobre/", "contato/", "privacidade/"):
+            page.goto(base + route)
+            audit("desktop " + route)
+        page.goto(base)
         page.set_viewport_size({"width": 390, "height": 844})
         page.locator("#nav-toggle").click()
         expect(page.locator("#nav-toggle")).to_have_attribute("aria-expanded", "true")
@@ -76,12 +84,12 @@ try:
             audit(theme + " mobile sugestões")
         browser.close()
 finally:
-    report = {"url": base, "scope": "WCAG A/AA automatizável, dez estados incluindo temas escuros; revisão manual continua necessária",
+    report = {"url": base, "scope": "WCAG A/AA automatizável, 17 estados incluindo páginas independentes e temas escuros; revisão manual continua necessária",
               "results": results}
     (ROOT / "qa" / f"{label}-axe.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     if server:
         server.shutdown()
         server.server_close()
-assert len(results) == 10, "Estados incompletos"
+assert len(results) == 17, "Estados incompletos"
 assert not any(r["violations"] for r in results), "Existem violações automatizadas; consultar JSON"
 print("Acessibilidade automatizada aprovada:", base)
