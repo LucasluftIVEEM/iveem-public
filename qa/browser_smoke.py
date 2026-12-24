@@ -120,7 +120,7 @@ try:
         expect(page.locator("#citation-text")).to_contain_text("Acesso em: " + next_access)
         page.evaluate('window.__restoreCitationDate(); window.dispatchEvent(new Event("focus"));')
         expect(page.locator("#citation-text")).to_contain_text("Acesso em: " + expected_access)
-        page.goto(base)
+        page.goto(urljoin(base, "consulta/"))
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#data-load-status")).not_to_contain_text(manifest["version"])
         expect(page.locator("#export-report")).to_be_disabled()
@@ -150,7 +150,7 @@ try:
         expect(page.locator(".faq-group:visible")).to_have_count(1)
         page.locator("#faq-category").select_option("")
         expect(faq_list).not_to_have_attribute("open", "")
-        page.goto(base)
+        page.goto(urljoin(base, "consulta/"))
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#municipio")).to_have_value("")
         expect(page.locator("#municipality-links")).to_be_hidden()
@@ -168,7 +168,7 @@ try:
         expect(page.locator("#result-map .map-shape")).to_have_count(399, timeout=30000)
         expect(page.locator('#main-nav a[href="#publicacoes"]')).to_have_count(0)
         expect(page.locator('#main-nav a[href="#resultados"]')).to_have_count(0)
-        expect(page.locator('#inicio a.button[href="/#resultados"]')).to_be_visible()
+        expect(page.locator('#main-nav a[href="/consulta/"]')).to_be_visible()
         expect(page.locator("#resultados")).to_have_count(1)
         expect(page.locator("#publicacoes")).to_have_count(0)
         expect(page.locator(".brand-map")).to_be_visible()
@@ -199,7 +199,7 @@ try:
             expect(link).to_have_attribute("rel", "noopener noreferrer")
 
 
-        page.goto(base)
+        page.goto(urljoin(base, "consulta/"))
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         assert page.evaluate("""() => {
             const ids = ['dim-plot', 'annual-table', 'aggregate-plot', 'leitura-municipal', 'temporal-comparison-panel'];
@@ -207,6 +207,7 @@ try:
                 Boolean(document.getElementById(ids[i]).compareDocumentPosition(document.getElementById(id)) & Node.DOCUMENT_POSITION_FOLLOWING));
         }"""), "Os gráficos e tabelas devem preceder a interpretação"
 
+        page.goto(base)
         expect(page.locator("#home-map .map-shape")).to_have_count(399, timeout=30000)
         colors = page.locator("#home-map .map-shape").evaluate_all("(paths) => Array.from(new Set(paths.map(p => getComputedStyle(p).fill)))")
         assert colors == ["rgb(21, 93, 151)"], colors
@@ -232,8 +233,9 @@ try:
         path = page.locator('#home-map [data-code="4119905"]')
         path.dispatch_event("pointerenter")
         expect(page.locator("#home-map-hover")).to_contain_text("Ponta Grossa")
-        expect(page.locator("#municipio")).to_have_value("")
+        expect(page.locator("#municipio")).to_have_count(0)
         path.dispatch_event("click")
+        expect(page).to_have_url(re.compile(r"/consulta/\?municipio=4119905#resultados$"))
         expect(page.locator("#municipio")).to_have_value("4119905")
         expect(page.locator("#municipality-links")).to_be_visible()
         expect(page.locator("#municipal-website")).to_have_attribute("href", municipal_urls["4119905"], timeout=20000)
@@ -631,13 +633,13 @@ try:
         expect(page.locator("#municipio")).to_be_disabled()
         # Falha de integridade simulada sobre o navegador real.
         page.route("**/data/iveem.json", lambda route: route.fulfill(status=200, content_type="application/json", body="[]"))
-        page.goto(base)
+        page.goto(urljoin(base, "consulta/"))
         expect(page.locator("#data-retry")).to_be_visible(timeout=45000)
         expect(page.locator("#export-selection")).to_be_disabled()
         page.goto(urljoin(base, "dados/"))
         expect(page.locator("#release-status")).to_contain_text("falha de integridade", timeout=45000)
         expect(page.locator("#export-all")).to_be_disabled()
-        page.goto(base)
+        page.goto(urljoin(base, "consulta/"))
         expect(page.locator("#data-retry")).to_be_visible(timeout=45000)
         page.unroute("**/data/iveem.json")
         page.locator("#data-retry").click()
@@ -668,7 +670,7 @@ try:
         page.emulate_media(color_scheme="light")
         expect(page.locator("html")).to_have_attribute("data-theme", "light")
         # Statewide descriptive statistics, not an index constructed from statewide inputs.
-        page.goto(base)
+        page.goto(urljoin(base, "consulta/"))
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         page.locator("#territory-scope").select_option("parana")
         expect(page.locator("#municipal-results")).to_be_hidden()
@@ -713,7 +715,8 @@ try:
         expect(page.locator("#territory-scope")).to_have_value("parana")
         expect(page.locator("#pr-plot svg")).to_have_attribute("data-scale-max", "1")
         expect(page.locator("#pr-summary > div")).to_have_count(2)
-        page.locator('#home-map [data-code="4118451"]').dispatch_event("click")
+        page.locator("#territory-scope").select_option("municipio")
+        page.locator("#municipio").select_option("4118451")
         expect(page.locator("#territory-scope")).to_have_value("municipio")
         expect(page.locator("#municipio")).to_have_value("4118451")
         expect(page.locator("#ano-inicial")).to_have_value("2023")
@@ -952,11 +955,11 @@ try:
             page.screenshot(path=str(ROOT / "qa" / f"{label}-home-{width}x{height}.png"), full_page=False)
         # Mobile: menu, busca, tabelas, ausência de overflow global.
         page.set_viewport_size({"width": 320, "height": 780})
-        page.goto(base)
+        page.goto(urljoin(base, "consulta/"))
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"), "Overflow horizontal em 320 px"
         page.set_viewport_size({"width": 390, "height": 844})
-        page.goto(base)
+        page.goto(urljoin(base, "consulta/"))
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#nav-toggle")).to_be_visible()
         page.locator("#nav-toggle").click()
