@@ -1,0 +1,29 @@
+name: QA do portal multipágina
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: ['refatoracao/portal-multipagina']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Testar portal estático em Chromium
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/iveem-server.log 2>&1 &
+          python qa/test_multipagina.py
