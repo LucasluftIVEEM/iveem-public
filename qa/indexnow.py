@@ -1,4 +1,4 @@
-"""Notifica apenas a página canônica pública após conferir a versão publicada.
+"""Notifica páginas canônicas públicas após conferir a versão publicada.
 A chave IndexNow é pública por definição do protocolo; não é uma credencial privada.
 HTTP 200/202 confirma recebimento, não indexação.
 """
@@ -16,8 +16,8 @@ KEY = "3ec5ae14101843f38af39f1bc76661ed"
 KEY_FILE = KEY + ".txt"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 USER_AGENT = "IVEEM-IndexNow/1.0"
-# O portal tem uma página canônica; arquivos de dados e âncoras não são enviados.
-FILES = {"index.html": "", "portal.js": "portal.js", "assets/glossario.js": "assets/glossario.js",
+# Apenas páginas canônicas são notificadas; arquivos de dados e âncoras não são enviados.
+FILES = {"index.html": "", "consulta/index.html": "consulta/", "assets/site-routes.js": "assets/site-routes.js", "assets/portal-multipagina.css": "assets/portal-multipagina.css", "portal.js": "portal.js", "assets/glossario.js": "assets/glossario.js",
          "release.json": "release.json", "sitemap.xml": "sitemap.xml",
          "assets/favicon.png": "assets/favicon.png", "favicon.ico": "favicon.ico", "robots.txt": "robots.txt",
          "licenca-dados-v1.html": "licenca-dados-v1.html", KEY_FILE: KEY_FILE}
@@ -55,7 +55,7 @@ def wait_for_publication():
 def submit():
     body = json.dumps({"host": HOST, "key": KEY,
                        "keyLocation": BASE + KEY_FILE,
-                       "urlList": [BASE]}).encode("utf-8")
+                       "urlList": [BASE, BASE + "consulta/"]}).encode("utf-8")
     request = Request(ENDPOINT, data=body, method="POST",
                       headers={"Content-Type": "application/json; charset=utf-8",
                                "User-Agent": USER_AGENT})
