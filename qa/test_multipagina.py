@@ -182,6 +182,13 @@ with sync_playwright() as p:
     ip.locator("#iveem-language-control summary").click()
     ip.locator("#iveem-language-control select").select_option("pt-PT")
     expect(ip.locator("main h1")).to_have_text("Compreenda a vulnerabilidade económica municipal.")
+    european_intro = "O Índice de Vulnerabilidade Económica Estrutural Municipal (IVEEM) foi desenvolvido por Lucas Luft na sua monografia de Ciências Económicas na UEPG, sob orientação da Prof.ª Doutora Augusta Pelinski Raiher, em 2026."
+    expect(ip.locator("main .hero .lead")).to_have_text(european_intro)
+    # Reproduce a page translator replacing the lead with English after switching.
+    ip.locator("main .hero .lead").evaluate("el => {el.textContent = 'The Municipal Structural Economic Vulnerability Index (IVEEM) was developed by Lucas Luft in his undergraduate Economics thesis at UEPG.'}")
+    expect(ip.locator("main .hero .lead")).to_have_text(european_intro)
+    expect(ip.locator("main .hero .lead")).to_have_attribute("lang","pt-PT")
+    expect(ip.locator("main .hero .lead")).to_have_attribute("translate","no")
     ip.locator("#iveem-language-control summary").click()
     ip.locator("#iveem-language-control select").select_option("en-US")
     expect(ip.locator("main h1")).to_have_text("Understand municipal economic vulnerability.")
