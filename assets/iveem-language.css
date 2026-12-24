@@ -18,3 +18,7 @@
 #iveem-language-control .iveem-flag{font-size:1.15rem;line-height:1;display:inline-block;flex:none;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
 #iveem-language-control .iveem-flag[hidden]{display:none!important}
 #iveem-language-control .iveem-language-code{font-size:.72rem}
+
+/* Allow room for the language control; keep full labels for wide desktops. */
+@media(min-width:1101px) and (max-width:1599px){.header .nav .nav-label-short{display:inline}.header .nav .nav-label-full{display:none}.header .nav{gap:6px!important}.header .wrap{gap:14px}.header .nav>#iveem-language-control>summary .iveem-language-code{display:none}}
+@media(min-width:1600px){.header .nav>#iveem-language-control>summary .iveem-language-code{display:none}}

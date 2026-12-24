@@ -137,7 +137,7 @@ with sync_playwright() as p:
         assert geometry["noOverlap"], (width, geometry)
         assert geometry["leadingGap"] <= 32, (width, geometry)
         assert geometry["font"] >= 15, (width, geometry)
-        assert geometry["labels"] == (width >= 1400), (width, geometry)
+        assert geometry["labels"] == (width >= 1600), (width, geometry)
         print("OK: cabeçalho", width, geometry, flush=True)
     page.set_viewport_size({"width":390,"height":844})
     for route in ROUTES:

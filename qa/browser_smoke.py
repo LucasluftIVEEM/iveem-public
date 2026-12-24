@@ -753,7 +753,9 @@ try:
         def ask(question):
             page.locator("#assistant-input").fill(question)
             page.locator("#assistant-input").press("Enter")
-            return page.locator("#assistant-messages .bot").last
+            reply = page.locator("#assistant-messages .bot").last
+            expect(reply).not_to_have_attribute("aria-busy", "true", timeout=12000)
+            return reply
         # Horário simulado, sem depender do fuso ou da hora do executor.
         page.evaluate("""() => {
             const RealDate = window.Date;

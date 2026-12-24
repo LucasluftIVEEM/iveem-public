@@ -1704,3 +1704,564 @@ window.IVEEM_NATIVE_PATTERNS=[
     "Municipal mean: {1}"
   ]
 ];
+
+window.IVEEM_NATIVE_EXTRA={
+  "Início": {
+    "es": "Inicio",
+    "fr": "Accueil",
+    "zh": "首页",
+    "hi": "मुखपृष्ठ",
+    "ar": "الرئيسية",
+    "bn": "প্রচ্ছদ",
+    "id": "Beranda",
+    "ur": "صفحۂ اول"
+  },
+  "Consulta": {
+    "es": "Consulta",
+    "fr": "Explorer",
+    "zh": "查询",
+    "hi": "खोजें",
+    "ar": "استكشاف",
+    "bn": "অনুসন্ধান",
+    "id": "Jelajahi",
+    "ur": "تلاش"
+  },
+  "Consulta Municipal": {
+    "es": "Consulta municipal",
+    "fr": "Exploration municipale",
+    "zh": "市镇查询",
+    "hi": "नगरपालिका खोज",
+    "ar": "استكشاف البلديات",
+    "bn": "পৌরসভা অনুসন্ধান",
+    "id": "Eksplorasi munisipalitas",
+    "ur": "بلدیاتی تلاش"
+  },
+  "Metodologia": {
+    "es": "Metodología",
+    "fr": "Méthodologie",
+    "zh": "研究方法",
+    "hi": "कार्यप्रणाली",
+    "ar": "المنهجية",
+    "bn": "পদ্ধতি",
+    "id": "Metodologi",
+    "ur": "طریقۂ کار"
+  },
+  "Dados": {
+    "es": "Datos",
+    "fr": "Données",
+    "zh": "数据",
+    "hi": "डेटा",
+    "ar": "البيانات",
+    "bn": "উপাত্ত",
+    "id": "Data",
+    "ur": "اعداد و شمار"
+  },
+  "Comparador": {
+    "es": "Comparador",
+    "fr": "Comparateur",
+    "zh": "比较",
+    "hi": "तुलना",
+    "ar": "المقارنة",
+    "bn": "তুলনা",
+    "id": "Perbandingan",
+    "ur": "موازنہ"
+  },
+  "Boletim": {
+    "es": "Boletín",
+    "fr": "Bulletin",
+    "zh": "简报",
+    "hi": "बुलेटिन",
+    "ar": "النشرة",
+    "bn": "বুলেটিন",
+    "id": "Buletin",
+    "ur": "خبرنامہ"
+  },
+  "Boletim Semanal": {
+    "es": "Boletín semanal",
+    "fr": "Bulletin hebdomadaire",
+    "zh": "每周简报",
+    "hi": "साप्ताहिक बुलेटिन",
+    "ar": "النشرة الأسبوعية",
+    "bn": "সাপ্তাহিক বুলেটিন",
+    "id": "Buletin mingguan",
+    "ur": "ہفتہ وار خبرنامہ"
+  },
+  "Dúvidas": {
+    "es": "Preguntas",
+    "fr": "FAQ",
+    "zh": "常见问题",
+    "hi": "प्रश्न",
+    "ar": "الأسئلة",
+    "bn": "প্রশ্ন",
+    "id": "Tanya jawab",
+    "ur": "سوالات"
+  },
+  "Perguntas e Respostas": {
+    "es": "Preguntas y respuestas",
+    "fr": "Questions et réponses",
+    "zh": "问答",
+    "hi": "प्रश्न और उत्तर",
+    "ar": "أسئلة وأجوبة",
+    "bn": "প্রশ্ন ও উত্তর",
+    "id": "Tanya jawab",
+    "ur": "سوال و جواب"
+  },
+  "Sobre": {
+    "es": "Acerca de",
+    "fr": "À propos",
+    "zh": "关于",
+    "hi": "परिचय",
+    "ar": "حول المشروع",
+    "bn": "পরিচিতি",
+    "id": "Tentang",
+    "ur": "تعارف"
+  },
+  "Contato": {
+    "es": "Contacto",
+    "fr": "Contact",
+    "zh": "联系",
+    "hi": "संपर्क",
+    "ar": "اتصل بنا",
+    "bn": "যোগাযোগ",
+    "id": "Kontak",
+    "ur": "رابطہ"
+  },
+  "Tema": {
+    "es": "Tema",
+    "fr": "Thème",
+    "zh": "主题",
+    "hi": "थीम",
+    "ar": "المظهر",
+    "bn": "থিম",
+    "id": "Tema",
+    "ur": "تھیم"
+  },
+  "Menu": {
+    "es": "Menú",
+    "fr": "Menu",
+    "zh": "菜单",
+    "hi": "मेनू",
+    "ar": "القائمة",
+    "bn": "মেনু",
+    "id": "Menu",
+    "ur": "مینو"
+  },
+  "Sistema (padrão)": {
+    "es": "Sistema (predeterminado)",
+    "fr": "Système (par défaut)",
+    "zh": "系统（默认）",
+    "hi": "सिस्टम (डिफ़ॉल्ट)",
+    "ar": "النظام (افتراضي)",
+    "bn": "সিস্টেম (ডিফল্ট)",
+    "id": "Sistem (bawaan)",
+    "ur": "سسٹم (طے شدہ)"
+  },
+  "Claro": {
+    "es": "Claro",
+    "fr": "Clair",
+    "zh": "浅色",
+    "hi": "हल्का",
+    "ar": "فاتح",
+    "bn": "হালকা",
+    "id": "Terang",
+    "ur": "روشن"
+  },
+  "Cinza": {
+    "es": "Gris",
+    "fr": "Gris",
+    "zh": "灰色",
+    "hi": "धूसर",
+    "ar": "رمادي",
+    "bn": "ধূসর",
+    "id": "Abu-abu",
+    "ur": "سرمئی"
+  },
+  "Escuro": {
+    "es": "Oscuro",
+    "fr": "Sombre",
+    "zh": "深色",
+    "hi": "गहरा",
+    "ar": "داكن",
+    "bn": "গাঢ়",
+    "id": "Gelap",
+    "ur": "گہرا"
+  },
+  "Entenda a vulnerabilidade econômica municipal.": {
+    "es": "Comprenda la vulnerabilidad económica municipal.",
+    "fr": "Comprendre la vulnérabilité économique municipale.",
+    "zh": "了解市镇经济脆弱性。",
+    "hi": "नगरपालिका की आर्थिक संवेदनशीलता को समझें।",
+    "ar": "افهم الهشاشة الاقتصادية للبلديات.",
+    "bn": "পৌরসভার অর্থনৈতিক ভঙ্গুরতা বুঝুন।",
+    "id": "Pahami kerentanan ekonomi munisipalitas.",
+    "ur": "بلدیات کی معاشی کمزوری کو سمجھیں۔"
+  },
+  "O Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM) foi desenvolvido por Lucas Luft em sua monografia de Ciências Econômicas na UEPG, sob orientação da Profa. Dra. Augusta Pelinski Raiher, em 2026.": {
+    "es": "El Índice de Vulnerabilidad Económica Estructural Municipal (IVEEM) fue desarrollado por Lucas Luft en su trabajo de fin de grado en Economía en la UEPG, bajo la dirección de la profesora Augusta Pelinski Raiher, en 2026.",
+    "fr": "L’Indice de vulnérabilité économique structurelle municipale (IVEEM) a été élaboré par Lucas Luft dans son mémoire de licence en économie à l’UEPG, sous la direction de la professeure Augusta Pelinski Raiher, en 2026.",
+    "zh": "市镇结构性经济脆弱性指数（IVEEM）由 Lucas Luft 于2026年在巴西 UEPG 的经济学本科毕业论文中开发，导师为 Augusta Pelinski Raiher 教授。",
+    "hi": "नगरपालिका संरचनात्मक आर्थिक संवेदनशीलता सूचकांक (IVEEM) का विकास Lucas Luft ने 2026 में UEPG में अर्थशास्त्र की स्नातक शोध-प्रबंध में प्रोफेसर Augusta Pelinski Raiher के मार्गदर्शन में किया।",
+    "ar": "طوّر Lucas Luft مؤشر الهشاشة الاقتصادية الهيكلية للبلديات (IVEEM) في بحث تخرجه في الاقتصاد بجامعة UEPG عام 2026، بإشراف الأستاذة Augusta Pelinski Raiher.",
+    "bn": "পৌরসভার কাঠামোগত অর্থনৈতিক ভঙ্গুরতা সূচক (IVEEM) ২০২৬ সালে UEPG-তে অর্থনীতির স্নাতক গবেষণাপত্রে Lucas Luft তৈরি করেন, অধ্যাপক Augusta Pelinski Raiher-এর তত্ত্বাবধানে।",
+    "id": "Indeks Kerentanan Ekonomi Struktural Munisipalitas (IVEEM) dikembangkan oleh Lucas Luft dalam skripsi sarjana Ekonomi di UEPG pada 2026, di bawah bimbingan Profesor Augusta Pelinski Raiher.",
+    "ur": "بلدیاتی ساختی معاشی کمزوری کا اشاریہ (IVEEM) Lucas Luft نے 2026 میں UEPG میں معاشیات کے انڈرگریجویٹ تحقیقی مقالے میں پروفیسر Augusta Pelinski Raiher کی نگرانی میں تیار کیا۔"
+  },
+  "Explore seu município": {
+    "es": "Explore su municipio",
+    "fr": "Explorez votre commune",
+    "zh": "探索您的市镇",
+    "hi": "अपनी नगरपालिका खोजें",
+    "ar": "استكشف بلديتك",
+    "bn": "আপনার পৌরসভা অন্বেষণ করুন",
+    "id": "Jelajahi munisipalitas Anda",
+    "ur": "اپنی بلدیہ دریافت کریں"
+  },
+  "Resultados científicos · versão inicial": {
+    "es": "Resultados científicos · versión inicial",
+    "fr": "Résultats scientifiques · version initiale",
+    "zh": "科研结果 · 初版",
+    "hi": "वैज्ञानिक परिणाम · प्रारंभिक संस्करण",
+    "ar": "نتائج علمية · إصدار أولي",
+    "bn": "বৈজ্ঞানিক ফলাফল · প্রাথমিক সংস্করণ",
+    "id": "Hasil ilmiah · versi awal",
+    "ur": "سائنسی نتائج · ابتدائی نسخہ"
+  },
+  "Pesquisa acadêmica · Ciências Econômicas · UEPG": {
+    "es": "Investigación académica · Economía · UEPG",
+    "fr": "Recherche universitaire · Économie · UEPG",
+    "zh": "学术研究 · 经济学 · UEPG",
+    "hi": "अकादमिक शोध · अर्थशास्त्र · UEPG",
+    "ar": "بحث أكاديمي · الاقتصاد · UEPG",
+    "bn": "একাডেমিক গবেষণা · অর্থনীতি · UEPG",
+    "id": "Riset akademik · Ekonomi · UEPG",
+    "ur": "علمی تحقیق · معاشیات · UEPG"
+  },
+  "municípios": {
+    "es": "municipios",
+    "fr": "communes",
+    "zh": "市镇",
+    "hi": "नगरपालिकाएँ",
+    "ar": "بلديات",
+    "bn": "পৌরসভা",
+    "id": "munisipalitas",
+    "ur": "بلدیات"
+  },
+  "dimensões": {
+    "es": "dimensiones",
+    "fr": "dimensions",
+    "zh": "维度",
+    "hi": "आयाम",
+    "ar": "أبعاد",
+    "bn": "মাত্রা",
+    "id": "dimensi",
+    "ur": "ابعاد"
+  },
+  "anos (2006–2023)": {
+    "es": "años (2006–2023)",
+    "fr": "années (2006–2023)",
+    "zh": "年（2006–2023）",
+    "hi": "वर्ष (2006–2023)",
+    "ar": "سنوات (2006–2023)",
+    "bn": "বছর (2006–2023)",
+    "id": "tahun (2006–2023)",
+    "ur": "سال (2006–2023)"
+  },
+  "Estrutura do índice": {
+    "es": "Estructura del índice",
+    "fr": "Structure de l’indice",
+    "zh": "指数结构",
+    "hi": "सूचकांक की संरचना",
+    "ar": "بنية المؤشر",
+    "bn": "সূচকের কাঠামো",
+    "id": "Struktur indeks",
+    "ur": "اشاریے کی ساخت"
+  },
+  "Quatro perspectivas complementares.": {
+    "es": "Cuatro perspectivas complementarias.",
+    "fr": "Quatre perspectives complémentaires.",
+    "zh": "四个互补视角。",
+    "hi": "चार पूरक दृष्टिकोण।",
+    "ar": "أربعة جوانب متكاملة.",
+    "bn": "চারটি পরিপূরক দৃষ্টিভঙ্গি।",
+    "id": "Empat perspektif yang saling melengkapi.",
+    "ur": "چار تکمیلی زاویے۔"
+  },
+  "Concentração produtiva": {
+    "es": "Concentración productiva",
+    "fr": "Concentration productive",
+    "zh": "生产集中度",
+    "hi": "उत्पादन संकेंद्रण",
+    "ar": "التركز الإنتاجي",
+    "bn": "উৎপাদন কেন্দ্রীভবন",
+    "id": "Konsentrasi produksi",
+    "ur": "پیداواری ارتکاز"
+  },
+  "Fragilidade fiscal": {
+    "es": "Fragilidad fiscal",
+    "fr": "Fragilité budgétaire",
+    "zh": "财政脆弱性",
+    "hi": "राजकोषीय कमजोरी",
+    "ar": "الهشاشة المالية العامة",
+    "bn": "রাজস্বগত ভঙ্গুরতা",
+    "id": "Kerapuhan fiskal",
+    "ur": "مالیاتی کمزوری"
+  },
+  "Baixa sofisticação setorial": {
+    "es": "Baja sofisticación sectorial",
+    "fr": "Faible sophistication sectorielle",
+    "zh": "低产业复杂程度",
+    "hi": "क्षेत्रीय परिष्कार का निम्न स्तर",
+    "ar": "انخفاض التطور القطاعي",
+    "bn": "খাতগত পরিশীলনের নিম্ন মাত্রা",
+    "id": "Rendahnya kecanggihan sektoral",
+    "ur": "شعبہ جاتی ترقی یافتگی کی کم سطح"
+  },
+  "Exposição externa": {
+    "es": "Exposición externa",
+    "fr": "Exposition externe",
+    "zh": "外部暴露程度",
+    "hi": "बाहरी जोखिमों के प्रति अनावरण",
+    "ar": "التعرض للعوامل الخارجية",
+    "bn": "বাহ্যিক প্রভাবের সংস্পর্শ",
+    "id": "Paparan eksternal",
+    "ur": "بیرونی عوامل سے متاثر ہونے کی سطح"
+  },
+  "Entenda o indicador": {
+    "es": "Comprenda el indicador",
+    "fr": "Comprendre l’indicateur",
+    "zh": "了解指标",
+    "hi": "संकेतक समझें",
+    "ar": "افهم المؤشر",
+    "bn": "সূচকটি বুঝুন",
+    "id": "Pahami indikator",
+    "ur": "اشاریہ سمجھیں"
+  },
+  "Assistente": {
+    "es": "Asistente",
+    "fr": "Assistant",
+    "zh": "助手",
+    "hi": "सहायक",
+    "ar": "المساعد",
+    "bn": "সহকারী",
+    "id": "Asisten",
+    "ur": "معاون"
+  },
+  "Privacidade": {
+    "es": "Privacidad",
+    "fr": "Confidentialité",
+    "zh": "隐私",
+    "hi": "गोपनीयता",
+    "ar": "الخصوصية",
+    "bn": "গোপনীয়তা",
+    "id": "Privasi",
+    "ur": "رازداری"
+  },
+  "Enviar": {
+    "es": "Enviar",
+    "fr": "Envoyer",
+    "zh": "发送",
+    "hi": "भेजें",
+    "ar": "إرسال",
+    "bn": "পাঠান",
+    "id": "Kirim",
+    "ur": "بھیجیں"
+  },
+  "Escreva sua pergunta aqui": {
+    "es": "Escriba su pregunta aquí",
+    "fr": "Écrivez votre question ici",
+    "zh": "在此输入您的问题",
+    "hi": "अपना प्रश्न यहाँ लिखें",
+    "ar": "اكتب سؤالك هنا",
+    "bn": "এখানে আপনার প্রশ্ন লিখুন",
+    "id": "Tulis pertanyaan Anda di sini",
+    "ur": "اپنا سوال یہاں لکھیں"
+  },
+  "Boletim Semanal IVEEM": {
+    "es": "Boletín semanal IVEEM",
+    "fr": "Bulletin hebdomadaire IVEEM",
+    "zh": "IVEEM 每周简报",
+    "hi": "IVEEM साप्ताहिक बुलेटिन",
+    "ar": "نشرة IVEEM الأسبوعية",
+    "bn": "IVEEM সাপ্তাহিক বুলেটিন",
+    "id": "Buletin Mingguan IVEEM",
+    "ur": "IVEEM ہفتہ وار خبرنامہ"
+  },
+  "Explore o Paraná e seus municípios.": {
+    "es": "Explore Paraná y sus municipios.",
+    "fr": "Explorez le Paraná et ses communes.",
+    "zh": "探索巴拉那州及其市镇。",
+    "hi": "पराना और उसकी नगरपालिकाओं को खोजें।",
+    "ar": "استكشف بارانا وبلدياتها.",
+    "bn": "পারানা ও তার পৌরসভাগুলি অন্বেষণ করুন।",
+    "id": "Jelajahi Paraná dan munisipalitasnya.",
+    "ur": "پارانا اور اس کی بلدیات دریافت کریں۔"
+  },
+  "Território e período": {
+    "es": "Territorio y período",
+    "fr": "Territoire et période",
+    "zh": "地区与时期",
+    "hi": "क्षेत्र और अवधि",
+    "ar": "الإقليم والفترة",
+    "bn": "অঞ্চল ও সময়কাল",
+    "id": "Wilayah dan periode",
+    "ur": "علاقہ اور مدت"
+  },
+  "Município": {
+    "es": "Municipio",
+    "fr": "Commune",
+    "zh": "市镇",
+    "hi": "नगरपालिका",
+    "ar": "البلدية",
+    "bn": "পৌরসভা",
+    "id": "Munisipalitas",
+    "ur": "بلدیہ"
+  },
+  "Ano inicial": {
+    "es": "Año inicial",
+    "fr": "Année de début",
+    "zh": "起始年份",
+    "hi": "प्रारंभिक वर्ष",
+    "ar": "سنة البداية",
+    "bn": "শুরুর বছর",
+    "id": "Tahun awal",
+    "ur": "ابتدائی سال"
+  },
+  "Ano final": {
+    "es": "Año final",
+    "fr": "Année de fin",
+    "zh": "结束年份",
+    "hi": "अंतिम वर्ष",
+    "ar": "سنة النهاية",
+    "bn": "শেষ বছর",
+    "id": "Tahun akhir",
+    "ur": "آخری سال"
+  },
+  "Selecione um município": {
+    "es": "Seleccione un municipio",
+    "fr": "Sélectionnez une commune",
+    "zh": "选择市镇",
+    "hi": "एक नगरपालिका चुनें",
+    "ar": "اختر بلدية",
+    "bn": "একটি পৌরসভা নির্বাচন করুন",
+    "id": "Pilih munisipalitas",
+    "ur": "ایک بلدیہ منتخب کریں"
+  },
+  "Compare municípios.": {
+    "es": "Compare municipios.",
+    "fr": "Comparez les communes.",
+    "zh": "比较市镇。",
+    "hi": "नगरपालिकाओं की तुलना करें।",
+    "ar": "قارن البلديات.",
+    "bn": "পৌরসভাগুলির তুলনা করুন।",
+    "id": "Bandingkan munisipalitas.",
+    "ur": "بلدیات کا موازنہ کریں۔"
+  },
+  "Metodologia.": {
+    "es": "Metodología.",
+    "fr": "Méthodologie.",
+    "zh": "研究方法。",
+    "hi": "कार्यप्रणाली।",
+    "ar": "المنهجية.",
+    "bn": "পদ্ধতি।",
+    "id": "Metodologi.",
+    "ur": "طریقۂ کار۔"
+  },
+  "Dados científicos.": {
+    "es": "Datos científicos.",
+    "fr": "Données scientifiques.",
+    "zh": "科研数据。",
+    "hi": "वैज्ञानिक डेटा।",
+    "ar": "بيانات علمية.",
+    "bn": "বৈজ্ঞানিক উপাত্ত।",
+    "id": "Data ilmiah.",
+    "ur": "سائنسی اعداد و شمار۔"
+  },
+  "Sobre o projeto.": {
+    "es": "Acerca del proyecto.",
+    "fr": "À propos du projet.",
+    "zh": "关于项目。",
+    "hi": "परियोजना के बारे में।",
+    "ar": "حول المشروع.",
+    "bn": "প্রকল্প সম্পর্কে।",
+    "id": "Tentang proyek.",
+    "ur": "منصوبے کا تعارف۔"
+  },
+  "Entre em contato.": {
+    "es": "Póngase en contacto.",
+    "fr": "Contactez-nous.",
+    "zh": "联系我们。",
+    "hi": "संपर्क करें।",
+    "ar": "تواصل معنا.",
+    "bn": "যোগাযোগ করুন।",
+    "id": "Hubungi kami.",
+    "ur": "رابطہ کریں۔"
+  },
+  "Perguntas e Respostas.": {
+    "es": "Preguntas y respuestas.",
+    "fr": "Questions et réponses.",
+    "zh": "问答。",
+    "hi": "प्रश्न और उत्तर।",
+    "ar": "أسئلة وأجوبة.",
+    "bn": "প্রশ্ন ও উত্তর।",
+    "id": "Tanya jawab.",
+    "ur": "سوال و جواب۔"
+  },
+  "Privacidade, gratuidade e segurança.": {
+    "es": "Privacidad, gratuidad y seguridad.",
+    "fr": "Confidentialité, gratuité et sécurité.",
+    "zh": "隐私、免费访问与安全。",
+    "hi": "गोपनीयता, निःशुल्क पहुँच और सुरक्षा।",
+    "ar": "الخصوصية والمجانية والأمان.",
+    "bn": "গোপনীয়তা, বিনামূল্যে প্রবেশাধিকার ও নিরাপত্তা।",
+    "id": "Privasi, akses gratis, dan keamanan.",
+    "ur": "رازداری، مفت رسائی اور تحفظ۔"
+  },
+  "O que você deseja analisar?": {
+    "es": "¿Qué desea analizar?",
+    "fr": "Que souhaitez-vous analyser ?",
+    "zh": "您希望分析什么？",
+    "hi": "आप क्या विश्लेषण करना चाहते हैं?",
+    "ar": "ماذا تريد أن تحلل؟",
+    "bn": "আপনি কী বিশ্লেষণ করতে চান?",
+    "id": "Apa yang ingin Anda analisis?",
+    "ur": "آپ کس چیز کا تجزیہ کرنا چاہتے ہیں؟"
+  },
+  "Sem dados": {
+    "es": "Sin datos",
+    "fr": "Aucune donnée",
+    "zh": "无数据",
+    "hi": "डेटा नहीं",
+    "ar": "لا توجد بيانات",
+    "bn": "উপাত্ত নেই",
+    "id": "Tidak ada data",
+    "ur": "کوئی ڈیٹا نہیں"
+  },
+  "Indisponível": {
+    "es": "No disponible",
+    "fr": "Indisponible",
+    "zh": "不可用",
+    "hi": "अनुपलब्ध",
+    "ar": "غير متاح",
+    "bn": "অনুপলব্ধ",
+    "id": "Tidak tersedia",
+    "ur": "دستیاب نہیں"
+  }
+};
+window.IVEEM_NATIVE_NOTICES={
+  "es": "Traducción parcial del portal. Los contenidos científicos, resultados y respuestas aún no traducidos permanecen en portugués. La versión original en portugués es la referencia.",
+  "fr": "Traduction partielle du portail. Les contenus scientifiques, résultats et réponses non traduits restent en portugais. La version originale portugaise fait référence.",
+  "zh": "门户网站部分翻译。尚未翻译的科研内容、结果和回答仍以葡萄牙语显示。葡萄牙语原版为准。",
+  "hi": "पोर्टल का आंशिक अनुवाद। जिन वैज्ञानिक सामग्री, परिणामों और उत्तरों का अनुवाद नहीं हुआ है, वे पुर्तगाली में हैं। मूल पुर्तगाली संस्करण प्रामाणिक है।",
+  "ar": "ترجمة جزئية للبوابة. تبقى المواد العلمية والنتائج والإجابات غير المترجمة بالبرتغالية. النسخة البرتغالية الأصلية هي المرجع.",
+  "bn": "পোর্টালের আংশিক অনুবাদ। অনূদিত না হওয়া বৈজ্ঞানিক বিষয়বস্তু, ফলাফল ও উত্তর পর্তুগিজ ভাষায় থাকবে। মূল পর্তুগিজ সংস্করণই প্রামাণ্য।",
+  "id": "Terjemahan sebagian portal. Konten ilmiah, hasil, dan jawaban yang belum diterjemahkan tetap dalam bahasa Portugis. Versi asli bahasa Portugis adalah rujukan.",
+  "ur": "پورٹل کا جزوی ترجمہ۔ غیر مترجم سائنسی مواد، نتائج اور جوابات پرتگالی میں رہیں گے۔ اصل پرتگالی نسخہ مستند حوالہ ہے۔"
+};
+window.IVEEM_NATIVE_AUTO={
+  "zh": "自动（浏览器）",
+  "hi": "स्वचालित (ब्राउज़र)",
+  "ar": "تلقائي (المتصفح)",
+  "bn": "স্বয়ংক্রিয় (ব্রাউজার)",
+  "id": "Otomatis (peramban)",
+  "ur": "خودکار (براؤزر)"
+};
