@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "http://127.0.0.1:8765"
-ROUTES = ["/", "/metodologia/", "/dados/", "/comparador/", "/boletim-semanal/", "/perguntas/", "/sobre/", "/contato/", "/privacidade/"]
+ROUTES = ["/", "/consulta/", "/metodologia/", "/dados/", "/comparador/", "/boletim-semanal/", "/perguntas/", "/sobre/", "/contato/", "/privacidade/"]
 m = json.loads((ROOT/"release.json").read_text())
 payload = (ROOT/m["file"]).read_bytes()
 assert hashlib.sha256(payload).hexdigest() == m["sha256"]
@@ -57,6 +57,15 @@ with sync_playwright() as p:
     print("OK: navegação interna em uma única aba e botão Voltar.", flush=True)
     page.goto(BASE+"/", wait_until="networkidle")
     expect(page.locator("#home-map svg path.map-shape")).to_have_count(399)
+    expect(page.locator("#municipio")).to_have_count(0)
+    expect(page.locator("#home-bulletin-link")).to_be_visible()
+    page.locator('#home-map [data-code="4100103"]').dispatch_event("click")
+    expect(page).to_have_url(BASE+"/consulta/?municipio=4100103#resultados")
+    expect(page.locator("#municipio")).to_have_value("4100103")
+    assert len(context.pages) == 1
+    page.go_back(wait_until="domcontentloaded")
+    expect(page).to_have_url(BASE+"/")
+    page.goto(BASE+"/consulta/", wait_until="networkidle")
     expect(page.locator("#municipio option")).to_have_count(400)
     page.locator("#municipio").select_option("4100103")
     page.locator("#ano-inicial").select_option("2022")
@@ -86,6 +95,9 @@ with sync_playwright() as p:
     with page.expect_download() as download:
         page.locator("#export-all").click()
     assert download.value.suggested_filename.endswith(".csv")
+    page.goto(BASE+"/?municipio=4100103&inicio=2023&fim=2023#resultados",wait_until="networkidle")
+    expect(page).to_have_url(BASE+"/consulta/?municipio=4100103&inicio=2023&fim=2023#resultados")
+    expect(page.locator("#municipio")).to_have_value("4100103")
     page.goto(BASE+"/#metodologia-cp",wait_until="networkidle")
     expect(page).to_have_url(re.compile(r"/metodologia/#metodologia-cp$"))
     expect(page.locator("#metodologia-cp")).to_be_visible()
@@ -94,6 +106,11 @@ with sync_playwright() as p:
     page.locator("#faq-search").fill("PIB")
     assert page.locator(".faq-item:visible").count() > 0
     assert not errors, errors
+    for width in (1101, 1280, 1440):
+        page.set_viewport_size({"width":width,"height":900})
+        page.goto(BASE+"/",wait_until="networkidle")
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), width
+        expect(page.locator("#main-nav a[data-nav-route='/consulta/']")).to_be_visible()
     page.set_viewport_size({"width":390,"height":844})
     for route in ROUTES:
         page.goto(BASE+route,wait_until="networkidle")
@@ -104,4 +121,4 @@ with sync_playwright() as p:
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), route
     assert not errors, errors
     browser.close()
-print("OK: integridade, sintaxe, 9 rotas, Marie, mapa, gráficos, comparador, CSV, FAQ, tema e navegação móvel.")
+print("OK: integridade, sintaxe, 10 rotas, Marie, mapa, gráficos, comparador, CSV, FAQ, tema e navegação móvel.")
