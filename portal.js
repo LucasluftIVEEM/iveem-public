@@ -549,7 +549,9 @@ function initAssistant(){
  let activeTyping=null;
  function finishTyping(){if(activeTyping)activeTyping.finish();}
  function message(role,content,links=[],choices=[],animate=role==="bot"){
-  if(role==="bot"&&window.IVEEM_LANGUAGE?.translateText)content=window.IVEEM_LANGUAGE.translateText(content);
+  const language=window.IVEEM_LANGUAGE;
+  const tr=s=>language?.translateText?.(s)??s;
+  if(role==="bot"){const full=tr(content);content=full!==content?full:content.split("\n").map(tr).join("\n");links=links.map(([label,href])=>[tr(label),href]);choices=choices.map(([label,value])=>[tr(label),value]);}
   finishTyping();
   const item=document.createElement("div");item.className="assistant-message "+role;
   const p=document.createElement("p");item.append(p);
@@ -559,9 +561,9 @@ function initAssistant(){
   if(!animate||panel.hidden){p.textContent=content;appendActions();log.append(item);while(log.children.length>40)log.firstElementChild.remove();scroll();return;}
   item.setAttribute("aria-busy","true");log.append(item);while(log.children.length>40)log.firstElementChild.remove();
   const chars=Array.from(content),duration=Math.min(9000,Math.max(650,chars.length*22)),leadIn=220;let frame=0,start=null,done=false;
-  p.textContent="Digitando…";
+  p.textContent=tr("Digitando…");
   const skip=document.createElement("div");skip.className="assistant-choices";
-  const skipButton=document.createElement("button");skipButton.type="button";skipButton.textContent="Exibir resposta completa";skip.append(skipButton);item.append(skip);
+  const skipButton=document.createElement("button");skipButton.type="button";skipButton.textContent=tr("Exibir resposta completa");skip.append(skipButton);item.append(skip);
   const finish=()=>{if(done)return;done=true;cancelAnimationFrame(frame);p.textContent=content;skip.remove();appendActions();item.removeAttribute("aria-busy");activeTyping=null;scroll();};
   activeTyping={finish};skipButton.addEventListener("click",finish);scroll();
   function tick(now){if(start===null)start=now;const elapsed=now-start-leadIn;if(elapsed<0){frame=requestAnimationFrame(tick);return;}const count=Math.min(chars.length,Math.max(1,Math.ceil(chars.length*elapsed/duration)));p.textContent=chars.slice(0,count).join("");scroll();if(count>=chars.length)finish();else frame=requestAnimationFrame(tick);}

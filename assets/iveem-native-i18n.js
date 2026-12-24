@@ -1098,7 +1098,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Os escores não são percentuais do PIB ou do emprego. Observações ausentes interrompem a linha.": [
     "Scores are not percentages of GDP or employment. Missing observations interrupt the line.",
-    "Os escores não são percentuais do PIB ou do emprego. Observações ausentes interrompem a linha."
+    "As pontuações não são percentagens do PIB ou do emprego. As observações em falta interrompem a linha."
   ],
   "A escala automática considera apenas os valores exibidos, mantendo os escores originais. Use a escala completa para comparar magnitudes entre consultas.": [
     "The automatic scale considers only displayed values, retaining the original scores. Use the full scale to compare magnitudes across selections.",
@@ -1122,7 +1122,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Contribuição aritmética = escore × 0,25; não é efeito causal.": [
     "Arithmetic contribution = score × 0.25; not a causal effect.",
-    "Contribuição aritmética = escore × 0,25; não é efeito causal."
+    "Contribuição aritmética = pontuação × 0,25; não é um efeito causal."
   ],
   "Os valores derivados são calculados com a precisão disponível antes da apresentação.": [
     "Derived values are calculated at the available precision before display.",
@@ -1298,7 +1298,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Os valores publicados são identificados por versão. O filtro temporal não recalcula pesos ou normalização.": [
     "Published values are identified by version. The time filter does not recalculate weights or normalization.",
-    "Os valores publicados são identificados por versão. O filtro temporal não recalcula pesos ou normalização."
+    "Os valores publicados são identificados por versão. O filtro temporal não recalcula os pesos nem a normalização."
   ],
   "Códigos dos municípios (IBGE)": [
     "Municipality codes (IBGE)",
@@ -1398,7 +1398,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Não há escore disponível nesta observação. Ausência não equivale a zero; se faltar uma dimensão, o IVEEM agregado não é calculado.": [
     "No score is available for this observation. Missing is not zero; if a dimension is missing, aggregate IVEEM is not calculated.",
-    "Não há escore disponível nesta observação. Ausência não equivale a zero; se faltar uma dimensão, o IVEEM agregado não é calculado."
+    "Não há pontuação disponível nesta observação. A ausência de dados não equivale a zero; se faltar uma dimensão, o IVEEM agregado não é calculado."
   ],
   "Escolha um município e um período para entender os resultados.": [
     "Choose a municipality and period to understand the results.",
@@ -1422,7 +1422,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Comparação indisponível: pelo menos um dos escores está ausente. Ausência não equivale a zero.": [
     "Comparison unavailable: at least one score is missing. Missing is not zero.",
-    "Comparação indisponível: pelo menos um dos escores está ausente. Ausência não equivale a zero."
+    "Comparação indisponível: pelo menos uma das pontuações está em falta. A ausência de dados não equivale a zero."
   ],
   "Os dois escores são iguais na precisão numérica disponível.": [
     "Both scores are equal at the available numerical precision.",
@@ -1462,11 +1462,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Um único ano não permite dizer se melhorou ou piorou.": [
     "A single year does not establish whether vulnerability improved or worsened.",
-    "Um único ano não permite dizer se melhorou ou piorou."
+    "Um único ano não permite dizer se houve melhoria ou agravamento."
   ],
   "O IVEEM não mudou entre os dois anos.": [
     "IVEEM did not change between the two years.",
-    "O IVEEM não mudou entre os dois anos."
+    "O IVEEM não se alterou entre os dois anos."
   ],
   "O IVEEM apresentou uma diferença inferior a 0,0001 ponto.": [
     "IVEEM showed a difference of less than 0.0001 index points.",
@@ -3563,6 +3563,18 @@ window.IVEEM_NATIVE_I18N={
   "Ainda não consigo interpretar todas as perguntas neste idioma. Escolha uma das perguntas frequentes disponíveis na sua língua ou escreva em português. Nenhuma pergunta é enviada a um serviço externo.": [
     "I cannot yet interpret every question in this language. Choose an available frequently asked question in your language or write in Portuguese. No question is sent to an external service.",
     "Ainda não consigo interpretar todas as perguntas neste idioma. Escolha uma das perguntas frequentes disponíveis na sua língua ou escreva em português. Nenhuma pergunta é enviada a um serviço externo."
+  ],
+  "Digitando…": [
+    "Writing…",
+    "A escrever…"
+  ],
+  "Exibir resposta completa": [
+    "Show full answer",
+    "Mostrar a resposta completa"
+  ],
+  "Canais públicos de contato": [
+    "Public contact channels",
+    "Canais públicos de contacto"
   ]
 };
 window.IVEEM_NATIVE_PATTERNS=[
@@ -6280,6 +6292,146 @@ window.IVEEM_NATIVE_EXTRA={
     "bn": "/ গোপনীয়তা",
     "id": "/ Privasi",
     "ur": "/ رازداری"
+  },
+  "Digitando…": {
+    "es": "Escribiendo…",
+    "fr": "Rédaction…",
+    "zh": "正在输入…",
+    "hi": "लिख रही हूँ…",
+    "ar": "جارٍ الكتابة…",
+    "bn": "লিখছি…",
+    "id": "Sedang mengetik…",
+    "ur": "لکھ رہی ہوں…"
+  },
+  "Exibir resposta completa": {
+    "es": "Mostrar respuesta completa",
+    "fr": "Afficher la réponse complète",
+    "zh": "显示完整回答",
+    "hi": "पूरा उत्तर दिखाएँ",
+    "ar": "اعرض الإجابة كاملة",
+    "bn": "সম্পূর্ণ উত্তর দেখুন",
+    "id": "Tampilkan jawaban lengkap",
+    "ur": "مکمل جواب دکھائیں"
+  },
+  "Canais públicos de contato": {
+    "es": "Canales públicos de contacto",
+    "fr": "Canaux publics de contact",
+    "zh": "公开联系方式",
+    "hi": "सार्वजनिक संपर्क माध्यम",
+    "ar": "قنوات الاتصال العامة",
+    "bn": "সর্বজনীন যোগাযোগের মাধ্যম",
+    "id": "Saluran kontak publik",
+    "ur": "عوامی رابطے کے ذرائع"
+  },
+  "Metodologia do IVEEM": {
+    "es": "Metodología de IVEEM",
+    "fr": "Méthodologie d’IVEEM",
+    "zh": "IVEEM研究方法",
+    "hi": "IVEEM की कार्यप्रणाली",
+    "ar": "منهجية IVEEM",
+    "bn": "IVEEM-এর পদ্ধতি",
+    "id": "Metodologi IVEEM",
+    "ur": "IVEEM کا طریقۂ کار"
+  },
+  "Transparência científica": {
+    "es": "Transparencia científica",
+    "fr": "Transparence scientifique",
+    "zh": "科研透明度",
+    "hi": "वैज्ञानिक पारदर्शिता",
+    "ar": "الشفافية العلمية",
+    "bn": "বৈজ্ঞানিক স্বচ্ছতা",
+    "id": "Transparansi ilmiah",
+    "ur": "سائنسی شفافیت"
+  },
+  "O ano inicial não pode ser maior que o ano final. Escolha um ano final igual ou posterior ao inicial, ou ajuste o ano inicial.": {
+    "es": "El año inicial no puede ser posterior al año final. Elija un año final igual o posterior al inicial, o ajuste el año inicial.",
+    "fr": "L’année de début ne peut pas être postérieure à l’année de fin. Choisissez une année de fin égale ou postérieure à l’année de début, ou ajustez cette dernière.",
+    "zh": "起始年份不能晚于结束年份。请选择等于或晚于起始年份的结束年份，或调整起始年份。",
+    "hi": "प्रारंभिक वर्ष अंतिम वर्ष के बाद नहीं हो सकता। प्रारंभिक वर्ष के बराबर या बाद का अंतिम वर्ष चुनें, या प्रारंभिक वर्ष बदलें।",
+    "ar": "لا يجوز أن تكون سنة البداية بعد سنة النهاية. اختر سنة نهاية مساوية لسنة البداية أو لاحقة لها، أو عدّل سنة البداية.",
+    "bn": "শুরুর বছর শেষ বছরের পরে হতে পারে না। শুরুর বছরের সমান বা পরের শেষ বছর বেছে নিন, অথবা শুরুর বছর পরিবর্তন করুন।",
+    "id": "Tahun awal tidak boleh lebih akhir dari tahun akhir. Pilih tahun akhir yang sama dengan atau setelah tahun awal, atau sesuaikan tahun awal.",
+    "ur": "ابتدائی سال آخری سال کے بعد نہیں ہو سکتا۔ ابتدائی سال کے برابر یا اس کے بعد کا آخری سال منتخب کریں، یا ابتدائی سال تبدیل کریں۔"
+  },
+  "Não há escore disponível nesta observação. Ausência não equivale a zero; se faltar uma dimensão, o IVEEM agregado não é calculado.": {
+    "es": "No hay puntuación disponible para esta observación. La ausencia de datos no equivale a cero; si falta una dimensión, no se calcula el IVEEM agregado.",
+    "fr": "Aucun score n’est disponible pour cette observation. Une donnée manquante ne vaut pas zéro ; si une dimension manque, l’IVEEM agrégé n’est pas calculé.",
+    "zh": "此观测值没有可用得分。缺失值不等于零；若缺少一个维度，则不计算IVEEM综合指数。",
+    "hi": "इस अवलोकन का स्कोर उपलब्ध नहीं है। अनुपलब्ध डेटा शून्य नहीं है; एक आयाम अनुपलब्ध होने पर समग्र IVEEM की गणना नहीं होती।",
+    "ar": "لا تتوفر درجة لهذه المشاهدة. البيانات المفقودة لا تعادل صفراً؛ وإذا غاب أحد الأبعاد فلا يُحسب IVEEM المجمع.",
+    "bn": "এই পর্যবেক্ষণের স্কোর উপলব্ধ নেই। অনুপস্থিত উপাত্ত শূন্য নয়; একটি মাত্রা অনুপস্থিত থাকলে সমষ্টিগত IVEEM গণনা করা হয় না।",
+    "id": "Tidak ada skor untuk observasi ini. Data hilang bukan nol; jika satu dimensi tidak tersedia, IVEEM agregat tidak dihitung.",
+    "ur": "اس مشاہدے کا اسکور دستیاب نہیں۔ مفقود ڈیٹا صفر نہیں ہے؛ اگر ایک بُعد غائب ہو تو مجموعی IVEEM کا حساب نہیں کیا جاتا۔"
+  },
+  "Contribuição aritmética = escore × 0,25; não é efeito causal.": {
+    "es": "Contribución aritmética = puntuación × 0,25; no es un efecto causal.",
+    "fr": "Contribution arithmétique = score × 0,25 ; ce n’est pas un effet causal.",
+    "zh": "算术贡献 = 得分 × 0,25；并非因果效应。",
+    "hi": "अंकगणितीय योगदान = स्कोर × 0,25; यह कारणात्मक प्रभाव नहीं है।",
+    "ar": "المساهمة الحسابية = الدرجة × 0,25؛ وليست أثراً سببياً.",
+    "bn": "গাণিতিক অবদান = স্কোর × 0,25; এটি কার্যকারণ প্রভাব নয়।",
+    "id": "Kontribusi aritmetika = skor × 0,25; bukan efek kausal.",
+    "ur": "حسابی حصہ = اسکور × 0,25؛ یہ سببی اثر نہیں ہے۔"
+  },
+  "Os escores não são percentuais do PIB ou do emprego. Observações ausentes interrompem a linha.": {
+    "es": "Las puntuaciones no son porcentajes del PIB ni del empleo. Las observaciones ausentes interrumpen la línea.",
+    "fr": "Les scores ne sont pas des pourcentages du PIB ou de l’emploi. Les observations manquantes interrompent la courbe.",
+    "zh": "得分不是GDP或就业的百分比。缺失观测值会使曲线中断。",
+    "hi": "स्कोर GDP या रोजगार के प्रतिशत नहीं हैं। अनुपलब्ध अवलोकन रेखा को तोड़ते हैं।",
+    "ar": "الدرجات ليست نسباً مئوية من الناتج المحلي الإجمالي أو العمالة. تؤدي المشاهدات المفقودة إلى انقطاع الخط.",
+    "bn": "স্কোর GDP বা কর্মসংস্থানের শতাংশ নয়। অনুপস্থিত পর্যবেক্ষণে রেখা বিচ্ছিন্ন হয়।",
+    "id": "Skor bukan persentase PDB atau pekerjaan. Observasi yang hilang memutus garis.",
+    "ur": "اسکور GDP یا روزگار کے فیصد نہیں ہیں۔ مفقود مشاہدات لکیر کو منقطع کرتے ہیں۔"
+  },
+  "Um único ano não permite dizer se melhorou ou piorou.": {
+    "es": "Un solo año no permite determinar si hubo mejora o empeoramiento.",
+    "fr": "Une seule année ne permet pas de déterminer s’il y a eu amélioration ou détérioration.",
+    "zh": "仅凭一年无法判断改善还是恶化。",
+    "hi": "एक वर्ष से यह निर्धारित नहीं किया जा सकता कि सुधार हुआ या बिगड़ाव।",
+    "ar": "لا تكفي سنة واحدة لتحديد حدوث تحسن أو تدهور.",
+    "bn": "একটি মাত্র বছর থেকে উন্নতি বা অবনতি নির্ধারণ করা যায় না।",
+    "id": "Satu tahun saja tidak cukup untuk menentukan perbaikan atau pemburukan.",
+    "ur": "ایک سال سے یہ معلوم نہیں کیا جا سکتا کہ بہتری ہوئی یا خرابی۔"
+  },
+  "O IVEEM não mudou entre os dois anos.": {
+    "es": "El IVEEM no cambió entre los dos años.",
+    "fr": "L’IVEEM n’a pas changé entre les deux années.",
+    "zh": "两年间IVEEM没有变化。",
+    "hi": "दो वर्षों के बीच IVEEM नहीं बदला।",
+    "ar": "لم يتغير IVEEM بين السنتين.",
+    "bn": "দুই বছরের মধ্যে IVEEM পরিবর্তিত হয়নি।",
+    "id": "IVEEM tidak berubah antara kedua tahun.",
+    "ur": "دونوں سالوں کے درمیان IVEEM میں تبدیلی نہیں ہوئی۔"
+  },
+  "Comparação indisponível: pelo menos um dos escores está ausente. Ausência não equivale a zero.": {
+    "es": "Comparación no disponible: falta al menos una puntuación. La ausencia no equivale a cero.",
+    "fr": "Comparaison indisponible : au moins un score manque. Une donnée manquante ne vaut pas zéro.",
+    "zh": "无法比较：至少一个得分缺失。缺失值不等于零。",
+    "hi": "तुलना अनुपलब्ध: कम से कम एक स्कोर गायब है। अनुपलब्ध डेटा शून्य नहीं है।",
+    "ar": "المقارنة غير متاحة: درجة واحدة على الأقل مفقودة. البيانات المفقودة لا تعادل صفراً.",
+    "bn": "তুলনা অনুপলব্ধ: অন্তত একটি স্কোর অনুপস্থিত। অনুপস্থিত উপাত্ত শূন্য নয়।",
+    "id": "Perbandingan tidak tersedia: setidaknya satu skor hilang. Data hilang bukan nol.",
+    "ur": "موازنہ دستیاب نہیں: کم از کم ایک اسکور غائب ہے۔ مفقود ڈیٹا صفر نہیں ہے۔"
+  },
+  "Os valores publicados são identificados por versão. O filtro temporal não recalcula pesos ou normalização.": {
+    "es": "Los valores publicados se identifican por versión. El filtro temporal no recalcula los pesos ni la normalización.",
+    "fr": "Les valeurs publiées sont identifiées par version. Le filtre temporel ne recalcule ni les pondérations ni la normalisation.",
+    "zh": "公布数值按版本标识。时间筛选不会重新计算权重或标准化。",
+    "hi": "प्रकाशित मान संस्करण से पहचाने जाते हैं। समय फ़िल्टर भार या सामान्यीकरण की पुनर्गणना नहीं करता।",
+    "ar": "تُحدد القيم المنشورة حسب الإصدار. ولا يعيد مرشح الفترة حساب الأوزان أو التطبيع.",
+    "bn": "প্রকাশিত মান সংস্করণ দিয়ে চিহ্নিত হয়। সময়ের ফিল্টার ওজন বা স্বাভাবিকীকরণ পুনর্গণনা করে না।",
+    "id": "Nilai yang dipublikasikan diidentifikasi berdasarkan versi. Filter waktu tidak menghitung ulang bobot atau normalisasi.",
+    "ur": "شائع شدہ اقدار کی شناخت نسخے سے ہوتی ہے۔ وقت کا فلٹر وزن یا نارملائزیشن دوبارہ حساب نہیں کرتا۔"
+  },
+  "Orientação para investigação, não prescrição automática": {
+    "es": "Orientación para investigar, no prescripción automática",
+    "fr": "Orientation pour l’investigation, non prescription automatique",
+    "zh": "研究指导，而非自动处方",
+    "hi": "जाँच के लिए मार्गदर्शन, स्वचालित निर्देश नहीं",
+    "ar": "توجيه للبحث، لا توصية تلقائية ملزمة",
+    "bn": "গবেষণার দিকনির্দেশনা, স্বয়ংক্রিয় নির্দেশ নয়",
+    "id": "Panduan penyelidikan, bukan resep otomatis",
+    "ur": "تحقیق کی رہنمائی، خودکار نسخہ نہیں"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
