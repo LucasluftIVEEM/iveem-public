@@ -33,8 +33,8 @@ window.addEventListener("storage",e=>{if(e.key!==key&&e.key!==null)return;choice
 
 <link rel="stylesheet" href="/assets/portal-multipagina.css?v=5">
 <link rel="stylesheet" href="/assets/iveem-language.css?v=2">
-<script src="/assets/iveem-native-i18n.js?v=2" defer></script>
-<script src="/assets/iveem-language.js?v=5" defer></script>
+<script src="/assets/iveem-native-i18n.js?v=3" defer></script>
+<script src="/assets/iveem-language.js?v=6" defer></script>
 </head>
 <body>
 <a class="skip" href="#principal">Ir ao conteúdo</a>
@@ -107,7 +107,7 @@ window.addEventListener("storage",e=>{if(e.key!==key&&e.key!==null)return;choice
   select.addEventListener("change",closeSuggestions);
   for(let y=2006;y<=2023;y++){start.append(option(String(y),String(y)));end.append(option(String(y),String(y)));}
   const params=new URLSearchParams(location.search);const y=(key,fallback)=>/^(200[6-9]|201[0-9]|202[0-3])$/.test(params.get(key)||"")?params.get(key):fallback;start.value=y("inicio","");end.value=y("fim","");if(start.value&&end.value&&Number(start.value)>Number(end.value)){start.value="";end.value="";}
-  search.addEventListener("input",filter);select.addEventListener("change",display);start.addEventListener("change",display);end.addEventListener("change",display);filter();const code=params.get("municipio");if(cities.some(x=>x[0]===code)){select.value=code;display();if(!start.value&&!end.value)start.focus({preventScroll:true});}else{select.value="";display();}
+  search.addEventListener("input",filter);select.addEventListener("change",display);start.addEventListener("change",display);end.addEventListener("change",display);filter();const code=params.get("municipio");if(cities.some(x=>x[0]===code)){select.value=code;display();if(!start.value&&!end.value){start.focus({preventScroll:true});window.addEventListener("load",()=>{if(!start.value&&!end.value&&(document.activeElement===document.body||document.activeElement===document.getElementById("principal")||document.activeElement===document.getElementById("resultados")))start.focus({preventScroll:true});},{once:true});}}else{select.value="";display();}
 })();
 </script><script src="/assets/marie-banca.js?v=20261222-2" defer></script>
 <script src="/assets/marie-repertorio.js?v=20261223-1" defer></script>

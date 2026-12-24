@@ -120,12 +120,12 @@ with sync_playwright() as p:
         page.set_viewport_size({"width":width,"height":900})
         page.goto(BASE+"/",wait_until="networkidle")
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), width
-        expect(page.locator("#main-nav a")).to_have_count(10)
+        expect(page.locator("#main-nav > a")).to_have_count(10)
         expect(page.locator("#main-nav a[data-nav-route='/consulta/']")).to_be_visible()
         geometry = page.evaluate("""() => {
             const brand=document.querySelector('.header .brand').getBoundingClientRect();
             const theme=document.querySelector('.header .theme-control').getBoundingClientRect();
-            const links=[...document.querySelectorAll('.header .nav a')];
+            const links=[...document.querySelectorAll('.header .nav > a')];
             const boxes=links.map(a=>a.getBoundingClientRect());
             return {
                 noOverlap: brand.right <= boxes[0].left && boxes.every((b,i)=>i===0||boxes[i-1].right<=b.left+0.5) && boxes.at(-1).right<=theme.left+0.5,

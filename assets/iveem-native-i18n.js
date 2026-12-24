@@ -1,4 +1,4 @@
-/* Native translation catalogue: original Portuguese keys; English base, European Portuguese adaptation. */
+/* Native translations; original Portuguese keys and exact dynamic templates. */
 window.IVEEM_NATIVE_I18N={
   "Ir ao conteúdo": [
     "Skip to content",
@@ -1303,5 +1303,404 @@ window.IVEEM_NATIVE_I18N={
   "Códigos dos municípios (IBGE)": [
     "Municipality codes (IBGE)",
     "Códigos dos municípios (IBGE)"
+  ],
+  "Concentração produtiva (CP)": [
+    "Productive concentration (CP)",
+    "Concentração produtiva (CP)"
+  ],
+  "Fragilidade fiscal (FF)": [
+    "Fiscal fragility (FF)",
+    "Fragilidade fiscal (FF)"
+  ],
+  "Baixa sofisticação setorial (BSOF)": [
+    "Low sectoral sophistication (BSOF)",
+    "Baixa sofisticação setorial (BSOF)"
+  ],
+  "Exposição externa (DEXT)": [
+    "External exposure (DEXT)",
+    "Exposição externa (DEXT)"
+  ],
+  "Quanto maior, mais concentrados os vínculos formais em poucas atividades.": [
+    "Higher values indicate greater concentration of formal employment in a few activities.",
+    "Quanto mais elevado o valor, maior a concentração dos vínculos formais em poucas atividades."
+  ],
+  "Quanto maior, menor a autonomia tributária relativa medida.": [
+    "Higher values indicate lower measured relative tax autonomy.",
+    "Quanto mais elevado o valor, menor a autonomia tributária relativa medida."
+  ],
+  "Quanto maior, menor a participação nas atividades classificadas como sofisticadas.": [
+    "Higher values indicate a smaller share in activities classified as sophisticated.",
+    "Quanto maior, menor a participação nas atividades classificadas como sofisticadas."
+  ],
+  "Quanto maior, maior a exposição externa medida.": [
+    "Higher values indicate greater measured external exposure.",
+    "Quanto maior, maior a exposição externa medida."
+  ],
+  "Quanto maior, maior a vulnerabilidade estrutural medida pelo índice.": [
+    "Higher values indicate greater structural vulnerability as measured by the index.",
+    "Quanto maior, maior a vulnerabilidade estrutural medida pelo índice."
+  ],
+  "Especialização pode gerar produtividade; a CP não identifica os setores dominantes nem mede o PIB.": [
+    "Specialization may generate productivity; CP does not identify dominant sectors or measure GDP.",
+    "Especialização pode gerar produtividade; a CP não identifica os setores dominantes nem mede o PIB."
+  ],
+  "O restante não equivale necessariamente a transferências. FF não mede insolvência ou eficiência administrativa.": [
+    "The remainder is not necessarily transfers. FF does not measure insolvency or administrative efficiency.",
+    "O restante não equivale necessariamente a transferências. FF não mede insolvência ou eficiência administrativa."
+  ],
+  "É uma proxy setorial fixa, não uma avaliação da qualificação dos trabalhadores, inovação ou produtividade das empresas.": [
+    "It is a fixed sectoral proxy, not an assessment of worker qualifications, innovation or firm productivity.",
+    "É uma proxy setorial fixa, não uma avaliação da qualificação dos trabalhadores, inovação ou produtividade das empresas."
+  ],
+  "Exportar também pode gerar renda e diversificação; a DEXT não prevê perdas de uma crise. O VAF não é PIB.": [
+    "Exports may also generate income and diversification; DEXT does not predict crisis losses. VAF is not GDP.",
+    "Exportar também pode gerar rendimento e diversificação; a DEXT não prevê perdas de uma crise. O VAF não é PIB."
+  ],
+  "Não é probabilidade de crise, medida de pobreza, ranking de qualidade de governo ou classificação de uma economia como boa ou ruim.": [
+    "It is not a probability of crisis, a poverty measure, a government quality ranking or a classification of an economy as good or bad.",
+    "Não é probabilidade de crise, medida de pobreza, ranking de qualidade de governo ou classificação de uma economia como boa ou ruim."
+  ],
+  "Média dos anos disponíveis": [
+    "Mean of available years",
+    "Média dos anos disponíveis"
+  ],
+  "Indisponível": [
+    "Unavailable",
+    "Indisponível"
+  ],
+  "Nenhum ano com escore disponível. Ausências não equivalem a zero.": [
+    "No year has an available score. Missing observations are not zero.",
+    "Nenhum ano com escore disponível. Ausências não equivalem a zero."
+  ],
+  "Média dos escores anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é porcentagem de exportações.": [
+    "Mean of annual external exposure scores, combining normalized export intensity and sectoral exposure; it is not a percentage of exports.",
+    "Média dos escores anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é porcentagem de exportações."
+  ],
+  "Média aritmética dos IVEEM anuais calculáveis, cada um composto por quatro dimensões de peso 25%. Não é um novo índice estimado para o intervalo.": [
+    "Arithmetic mean of calculable annual IVEEM scores, each comprising four dimensions weighted at 25%. It is not a new index estimated for the interval.",
+    "Média aritmética dos IVEEM anuais calculáveis, cada um composto por quatro dimensões de peso 25%. Não é um novo índice estimado para o intervalo."
+  ],
+  "Entenda a metodologia": [
+    "Understand the methodology",
+    "Compreenda a metodologia"
+  ],
+  "Selecione município e período para consultar os escores.": [
+    "Select a municipality and period to view scores.",
+    "Selecione município e período para consultar os escores."
+  ],
+  "0 · menor": [
+    "0 · lower",
+    "0 · menor"
+  ],
+  "1 · maior": [
+    "1 · higher",
+    "1 · maior"
+  ],
+  "Não há escore disponível nesta observação. Ausência não equivale a zero; se faltar uma dimensão, o IVEEM agregado não é calculado.": [
+    "No score is available for this observation. Missing is not zero; if a dimension is missing, aggregate IVEEM is not calculated.",
+    "Não há escore disponível nesta observação. Ausência não equivale a zero; se faltar uma dimensão, o IVEEM agregado não é calculado."
+  ],
+  "Escolha um município e um período para entender os resultados.": [
+    "Choose a municipality and period to understand the results.",
+    "Escolha um município e um período para entender os resultados."
+  ],
+  "Selecione dois municípios distintos para ver a interpretação de cada dimensão.": [
+    "Select two different municipalities to view the interpretation of each dimension.",
+    "Selecione dois municípios distintos para ver a interpretação de cada dimensão."
+  ],
+  "Os municípios têm o mesmo IVEEM na precisão numérica disponível. Isso não implica perfis dimensionais iguais.": [
+    "The municipalities have the same IVEEM at the available numerical precision. This does not imply identical dimensional profiles.",
+    "Os municípios têm o mesmo IVEEM na precisão numérica disponível. Isso não implica perfis dimensionais iguais."
+  ],
+  "As contribuições dimensionais são nulas ou muito pequenas na precisão de apresentação.": [
+    "Dimensional contributions are zero or very small at the displayed precision.",
+    "As contribuições dimensionais são nulas ou muito pequenas na precisão de apresentação."
+  ],
+  "IVEEM agregado indisponível para pelo menos um município. Não é possível concluir qual apresenta maior vulnerabilidade agregada nem decompor essa diferença. As dimensões com dados nos dois municípios continuam comparáveis.": [
+    "Aggregate IVEEM is unavailable for at least one municipality. It is not possible to conclude which has greater aggregate vulnerability or decompose the difference. Dimensions with data for both remain comparable.",
+    "IVEEM agregado indisponível para pelo menos um município. Não é possível concluir qual apresenta maior vulnerabilidade agregada nem decompor essa diferença. As dimensões com dados nos dois municípios continuam comparáveis."
+  ],
+  "Comparação indisponível: pelo menos um dos escores está ausente. Ausência não equivale a zero.": [
+    "Comparison unavailable: at least one score is missing. Missing is not zero.",
+    "Comparação indisponível: pelo menos um dos escores está ausente. Ausência não equivale a zero."
+  ],
+  "Os dois escores são iguais na precisão numérica disponível.": [
+    "Both scores are equal at the available numerical precision.",
+    "Os dois escores são iguais na precisão numérica disponível."
+  ],
+  "Mede quanto o emprego formal elegível se concentra em poucas divisões CNAE (HHI reescalado).": [
+    "Measures how heavily eligible formal employment is concentrated in a few CNAE divisions (rescaled HHI).",
+    "Mede quanto o emprego formal elegível se concentra em poucas divisões CNAE (HHI reescalado)."
+  ],
+  "Mede a parcela das receitas correntes que não corresponde à receita tributária própria: FF = 1 − RT/RC.": [
+    "Measures the share of current revenue that is not own-tax revenue: FF = 1 − RT/RC.",
+    "Mede a parcela das receitas correntes que não corresponde à receita tributária própria: FF = 1 − RT/RC."
+  ],
+  "Mede a proporção do emprego formal elegível fora das 22 divisões classificadas como sofisticadas pela pesquisa.": [
+    "Measures the share of eligible formal employment outside the 22 divisions classified as sophisticated by the study.",
+    "Mede a proporção do emprego formal elegível fora das 22 divisões classificadas como sofisticadas pela pesquisa."
+  ],
+  "Combina a intensidade de exportações em relação ao VAF e a participação do emprego em divisões externamente expostas, ambos normalizados no painel completo.": [
+    "Combines export intensity relative to VAF and the employment share in externally exposed divisions, both normalized across the full panel.",
+    "Combina a intensidade de exportações em relação ao VAF e a participação do emprego em divisões externamente expostas, ambos normalizados no painel completo."
+  ],
+  "A diferença resulta da distribuição dos vínculos entre atividades. Especialização pode também gerar produtividade e economias de aglomeração; o índice não identifica sozinho os setores responsáveis.": [
+    "The difference results from the distribution of employment relationships across activities. Specialization can also generate productivity and agglomeration economies; the index alone does not identify the sectors responsible.",
+    "A diferença resulta da distribuição dos vínculos entre atividades. Especialização pode também gerar produtividade e economias de aglomeração; o índice não identifica sozinho os setores responsáveis."
+  ],
+  "A diferença decorre da composição das receitas consideradas na pesquisa. Transferências podem estabilizar as finanças; FF não é indicador direto de dívida, insolvência ou qualidade da gestão.": [
+    "The difference arises from the composition of revenue considered in the study. Transfers may stabilize finances; FF is not a direct indicator of debt, insolvency or management quality.",
+    "A diferença decorre da composição das receitas consideradas na pesquisa. Transferências podem estabilizar as finanças; FF não é indicador direto de dívida, insolvência ou qualidade da gestão."
+  ],
+  "A diferença reflete a composição setorial do emprego e a taxonomia adotada. Não mede diretamente inovação, produtividade, escolaridade ou complexidade econômica (ECI).": [
+    "The difference reflects the sectoral composition of employment and the adopted taxonomy. It does not directly measure innovation, productivity, education or economic complexity (ECI).",
+    "A diferença reflete a composição setorial do emprego e a taxonomia adotada. Não mede diretamente inovação, produtividade, escolaridade ou complexidade econômica (ECI)."
+  ],
+  "A diferença pode vir de um ou dos dois componentes. Exportar também pode gerar renda, produtividade e diversificação de mercados; exposição não significa necessariamente fragilidade realizada.": [
+    "The difference may arise from one or both components. Exports may also generate income, productivity and market diversification; exposure does not necessarily imply realized fragility.",
+    "A diferença pode vir de um ou dos dois componentes. Exportar também pode gerar renda, produtividade e diversificação de mercados; exposição não significa necessariamente fragilidade realizada."
+  ],
+  "Um único ano não permite dizer se melhorou ou piorou.": [
+    "A single year does not establish whether vulnerability improved or worsened.",
+    "Um único ano não permite dizer se melhorou ou piorou."
+  ],
+  "O IVEEM não mudou entre os dois anos.": [
+    "IVEEM did not change between the two years.",
+    "O IVEEM não mudou entre os dois anos."
+  ],
+  "O IVEEM apresentou uma diferença inferior a 0,0001 ponto.": [
+    "IVEEM showed a difference of less than 0.0001 index points.",
+    "O IVEEM apresentou uma diferença inferior a 0,0001 ponto."
+  ],
+  "Não é possível dizer se o IVEEM melhorou ou piorou: falta um dos escores.": [
+    "It is not possible to determine whether IVEEM improved or worsened: one score is missing.",
+    "Não é possível dizer se o IVEEM melhorou ou piorou: falta um dos escores."
+  ],
+  "Não há dados suficientes para comparar os indicadores escolhidos.": [
+    "There are insufficient data to compare the selected indicators.",
+    "Não há dados suficientes para comparar os indicadores escolhidos."
+  ],
+  "Sem dados": [
+    "No data",
+    "Sem dados"
+  ],
+  "Abaixo da mediana estadual": [
+    "Below the state median",
+    "Abaixo da mediana estadual"
+  ],
+  "Acima da mediana estadual": [
+    "Above the state median",
+    "Acima da mediana estadual"
+  ],
+  "Igual à mediana estadual": [
+    "Equal to the state median",
+    "Igual à mediana estadual"
+  ],
+  "Sem referência estadual disponível": [
+    "No state reference available",
+    "Sem referência estadual disponível"
+  ],
+  "↓ Melhorou no indicador": [
+    "↓ Indicator improved",
+    "↓ Melhorou no indicador"
+  ],
+  "↑ Piorou no indicador": [
+    "↑ Indicator worsened",
+    "↑ Piorou no indicador"
+  ],
+  "Sem mudança": [
+    "No change",
+    "Sem alteração"
+  ],
+  "Diferença inferior a 0,0001": [
+    "Difference below 0.0001",
+    "Diferença inferior a 0,0001"
+  ],
+  "Comparação indisponível": [
+    "Comparison unavailable",
+    "Comparação indisponível"
+  ],
+  "Falta escore no ano inicial ou final.": [
+    "A score is missing in the start or end year.",
+    "Falta escore no ano inicial ou final."
+  ],
+  "IVEEM médio municipal": [
+    "Mean municipal IVEEM",
+    "IVEEM médio municipal"
+  ],
+  "O que pode melhorar nos municípios do Paraná?": [
+    "What could improve in Paraná's municipalities?",
+    "O que pode melhorar nos municípios do Paraná?"
+  ],
+  "Diversificar a economia sem perder suas especializações": [
+    "Diversify the economy without losing its specializations",
+    "Diversificar a economia sem perder suas especializações"
+  ],
+  "Fortalecer a autonomia financeira com justiça tributária": [
+    "Strengthen financial autonomy with tax fairness",
+    "Fortalecer a autonomia financeira com justiça tributária"
+  ],
+  "Ampliar competências, inovação e valor agregado": [
+    "Expand skills, innovation and value added",
+    "Ampliar competências, inovação e valor agregado"
+  ],
+  "Aumentar a capacidade de enfrentar choques externos": [
+    "Increase the capacity to withstand external shocks",
+    "Aumentar a capacidade de enfrentar choques externos"
+  ],
+  "Escala do índice: 0–1": [
+    "Index scale: 0–1",
+    "Escala do índice: 0–1"
+  ],
+  "Selecione": [
+    "Select",
+    "Selecione"
+  ],
+  "Selecione um município e um intervalo válido.": [
+    "Select a municipality and a valid interval.",
+    "Selecione um município e um intervalo válido."
+  ],
+  "Não foi possível carregar os dados. Use o botão de nova tentativa.": [
+    "Data could not be loaded. Use the retry button.",
+    "Não foi possível carregar os dados. Use o botão de nova tentativa."
+  ],
+  "Carregando e verificando os resultados científicos…": [
+    "Loading and verifying scientific results…",
+    "A carregar e verificar os resultados científicos…"
+  ],
+  "Resultados científicos indisponíveis neste ambiente.": [
+    "Scientific results unavailable in this environment.",
+    "Resultados científicos indisponíveis neste ambiente."
+  ],
+  "Atenção — limitações da seleção": [
+    "Caution — selection limitations",
+    "Atenção — limitações da seleção"
+  ],
+  "Link da consulta copiado.": [
+    "Query link copied.",
+    "Ligação da consulta copiada."
+  ],
+  "Atenção à RAIS/eSocial": [
+    "Caution: RAIS/eSocial",
+    "Atenção à RAIS/eSocial"
+  ],
+  "FF interpolada": [
+    "Interpolated FF",
+    "FF interpolada"
+  ],
+  "FF recuperada documentalmente": [
+    "Documentarily recovered FF",
+    "FF recuperada documentalmente"
+  ],
+  "FF ajustada na série de referência": [
+    "FF adjusted in the reference series",
+    "FF ajustada na série de referência"
+  ],
+  "CNAE incompleta": [
+    "Incomplete CNAE",
+    "CNAE incompleta"
+  ],
+  "DEXT ausente": [
+    "Missing DEXT",
+    "DEXT ausente"
+  ],
+  "Mudança de classificação fiscal de 2018": [
+    "2018 fiscal classification change",
+    "Mudança de classificação fiscal de 2018"
   ]
 };
+window.IVEEM_NATIVE_PATTERNS=[
+  [
+    "^(.+) · (20\\d{2}(?:–20\\d{2})?)$",
+    "{1} · {2}",
+    "heading"
+  ],
+  [
+    "^Escala completa: (.+)$",
+    "Full scale: {1}"
+  ],
+  [
+    "^Escala automática: (.+)$",
+    "Automatic scale: {1}"
+  ],
+  [
+    "^Melhorou ou piorou entre (20\\d{2}) e (20\\d{2})\\?$",
+    "Did vulnerability improve or worsen between {1} and {2}?"
+  ],
+  [
+    "^Como está a vulnerabilidade em (20\\d{2})\\?$",
+    "What is the level of vulnerability in {1}?"
+  ],
+  [
+    "^O que pode melhorar em (.+)\\?$",
+    "What could improve in {1}?"
+  ],
+  [
+    "^A vulnerabilidade de (.+) diminuiu \\(melhora no IVEEM\\)\\.$",
+    "Measured vulnerability in {1} decreased (improvement in IVEEM)."
+  ],
+  [
+    "^A vulnerabilidade de (.+) aumentou \\(piora no IVEEM\\)\\.$",
+    "Measured vulnerability in {1} increased (worsening in IVEEM)."
+  ],
+  [
+    "^Contribuição aritmética ao IVEEM: (.+) ponto \\(peso de 25%\\)\\.$",
+    "Arithmetic contribution to IVEEM: {1} index points (25% weight)."
+  ],
+  [
+    "^Contribuição para a diferença agregada \\(peso de 25%\\): (.+) ponto do IVEEM\\.$",
+    "Contribution to the aggregate difference (25% weight): {1} IVEEM points."
+  ],
+  [
+    "^(.+) tem IVEEM maior, indicando maior vulnerabilidade estrutural medida, enquanto (.+) tem IVEEM menor\\. Isso não significa que um município seja melhor em todos os aspectos\\.$",
+    "{1} has a higher IVEEM, indicating greater measured structural vulnerability, while {2} has a lower IVEEM. This does not mean that one municipality is better in every respect."
+  ],
+  [
+    "^O escore está na escala de concentração de 0 \\(distribuição uniforme entre 86 divisões\\) a 1 \\(todos os vínculos em uma única divisão\\)\\. O HHI implícito antes do reescalonamento é (.+)\\. Não significa (.+)% dos empregos em uma atividade\\.$",
+    "The concentration score ranges from 0 (uniform distribution across 86 divisions) to 1 (all employment relationships in one division). The implied HHI before rescaling is {1}. This does not mean {2}% of jobs are in one activity."
+  ],
+  [
+    "^A autonomia tributária implícita \\(1 − FF\\) é (.+)%\\. Em termos intuitivos, essa é a parcela tributária própria implícita nas receitas correntes segundo o escore tratado da pesquisa\\. Não é uma nova consulta às contas da prefeitura\\.$",
+    "Implied tax autonomy (1 − FF) is {1}%. Intuitively, this is the implied own-tax share of current revenue according to the study's treated score. It is not a new query of municipal accounts."
+  ],
+  [
+    "^A participação implícita nessas atividades \\(1 − BSOF\\) é (.+)% dos vínculos elegíveis; (.+)% estão fora da classificação adotada\\.$",
+    "The implied share in these activities (1 − BSOF) is {1}% of eligible employment relationships; {2}% fall outside the adopted classification."
+  ],
+  [
+    "^O escore de (.+) é a média de dois componentes normalizados: intensidade exportadora em relação ao VAF e exposição setorial do emprego formal\\. Não representa porcentagem de exportações ou de empregos expostos\\.$",
+    "The score of {1} is the mean of two normalized components: export intensity relative to VAF and sectoral exposure of formal employment. It does not represent the percentage of exports or exposed jobs."
+  ],
+  [
+    "^O resultado de (.+) é a média dos quatro subíndices, cada um com peso de 25%\\. Escores maiores em uma dimensão podem ser compensados por escores menores em outra\\.$",
+    "The result of {1} is the mean of the four subindices, each weighted at 25%. Higher scores in one dimension can be offset by lower scores in another."
+  ],
+  [
+    "^(\\d+) de (\\d+) anos com escore disponível\\.$",
+    "{1} of {2} years with an available score."
+  ],
+  [
+    "^Menor escore: (.+); maior escore: (.+)\\.$",
+    "Lowest score: {1}; highest score: {2}."
+  ],
+  [
+    "^A visão geral considera todos os anos de (20\\d{2}) a (20\\d{2})\\. Para investigar um ano isolado, abra a consulta anual abaixo\\.$",
+    "The overview includes all years from {1} to {2}. To examine an individual year, open the annual view below."
+  ],
+  [
+    "^Site da Prefeitura de (.+) \\(nova aba\\)$",
+    "Municipal government website of {1} (new tab)"
+  ],
+  [
+    "^Perfil de (.+) no IBGE \\(nova aba\\)$",
+    "IBGE profile of {1} (new tab)"
+  ],
+  [
+    "^Escore: (.+)$",
+    "Score: {1}"
+  ],
+  [
+    "^Média municipal: (.+)$",
+    "Municipal mean: {1}"
+  ]
+];
