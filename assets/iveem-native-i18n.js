@@ -874,15 +874,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Usam-se limites teóricos, não mínimos e máximos anuais observados. CP próxima de um indica concentração do emprego formal em poucas divisões; não mede participação de cada atividade no PIB. Fonte: RAIS/MTE.": [
     "Theoretical bounds are used, not observed annual minima and maxima. CP close to one indicates formal employment concentrated in a few divisions; it does not measure each activity's share of GDP. Source: RAIS/MTE.",
-    "Usam-se limites teóricos, não mínimos e máximos anuais observados. CP próxima de um indica concentração do emprego formal em poucas divisões; não mede participação de cada atividade no PIB. Fonte: RAIS/MTE."
+    "Utilizam-se limites teóricos, e não os mínimos e máximos anuais observados. Uma CP próxima de um indica concentração do emprego formal em poucas divisões; não mede o peso de cada atividade no PIB. Fonte: RAIS/MTE."
   ],
   "Imagine 100 vínculos elegíveis: 50 em uma atividade e 50 em outra; as demais divisões não têm vínculos. As participações são 0,5 e 0,5.": [
     "Suppose there are 100 eligible employment relationships: 50 in one activity and 50 in another; the remaining divisions have none. The shares are 0.5 and 0.5.",
-    "Imagine 100 vínculos elegíveis: 50 em uma atividade e 50 em outra; as demais divisões não têm vínculos. As participações são 0,5 e 0,5."
+    "Imagine 100 vínculos elegíveis: 50 numa atividade e 50 noutra; as restantes divisões não têm vínculos. As proporções são 0,5 e 0,5."
   ],
   "Se todos os vínculos estivessem em uma só divisão, CP = 1. Se fossem igualmente distribuídos pelas 86 divisões, CP = 0.": [
     "If all employment relationships were in one division, CP = 1. If equally distributed across the 86 divisions, CP = 0.",
-    "Se todos os vínculos estivessem em uma só divisão, CP = 1. Se fossem igualmente distribuídos pelas 86 divisões, CP = 0."
+    "Se todos os vínculos estivessem numa só divisão, CP = 1. Se fossem distribuídos igualmente pelas 86 divisões, CP = 0."
   ],
   "Um valor maior indica maior concentração medida; um valor menor indica maior dispersão dos vínculos. Nenhum dos dois representa diretamente a probabilidade de uma crise.": [
     "A higher value indicates greater measured concentration; a lower value indicates a more dispersed distribution of employment relationships. Neither directly represents the probability of a crisis.",
@@ -918,7 +918,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O escore indica que 80% das receitas correntes não são receita tributária própria segundo essa definição. Não significa que 80% sejam necessariamente transferências.": [
     "The score indicates that 80% of current revenue is not own-tax revenue under this definition. It does not mean that 80% is necessarily transfers.",
-    "O escore indica que 80% das receitas correntes não são receita tributária própria segundo essa definição. Não significa que 80% sejam necessariamente transferências."
+    "A pontuação indica que 80% das receitas correntes não correspondem a receita tributária própria segundo esta definição. Não significa que 80% sejam necessariamente transferências."
   ],
   "FF maior indica menor autonomia tributária relativa; FF menor indica maior autonomia. Não é medida direta de dívida, equilíbrio orçamentário ou eficiência administrativa.": [
     "Higher FF indicates lower relative tax autonomy; lower FF indicates greater autonomy. It is not a direct measure of debt, budget balance or administrative efficiency.",
@@ -930,7 +930,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Transferências podem reduzir a volatilidade das receitas. Mudanças contábeis e interpolações podem afetar comparações; consulte os sinalizadores municipais e as limitações fiscais.": [
     "Transfers may reduce revenue volatility. Accounting changes and interpolations may affect comparisons; consult the municipal flags and fiscal limitations.",
-    "Transferências podem reduzir a volatilidade das receitas. Mudanças contábeis e interpolações podem afetar comparações; consulte os sinalizadores municipais e as limitações fiscais."
+    "As transferências podem reduzir a volatilidade das receitas. As alterações contabilísticas e as interpolações podem afetar as comparações; consulte os indicadores de alerta municipais e as limitações fiscais."
   ],
   "Atividades intensivas em conhecimento e tecnologia podem ampliar as possibilidades de aprendizado, inovação e adaptação produtiva. O indicador utiliza a composição dos vínculos formais como aproximação da sofisticação setorial, segundo a lista fixa de divisões da pesquisa. Não mede diretamente essas capacidades.": [
     "Knowledge- and technology-intensive activities may expand opportunities for learning, innovation and productive adaptation. The indicator uses the composition of formal employment relationships as a proxy for sectoral sophistication, according to the study's fixed list of divisions. It does not directly measure these capabilities.",
@@ -938,7 +938,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "corresponde aos vínculos nas 22 divisões classificadas como sofisticadas na pesquisa, e E ao emprego formal elegível (sem a divisão 84). A classificação mantém-se fixa no painel, inspirada na Eurostat e adaptada à CNAE 2.0.": [
     "denotes employment relationships in the 22 divisions classified as sophisticated in the study, and E denotes eligible formal employment (excluding division 84). The classification is fixed throughout the panel, inspired by Eurostat and adapted to CNAE 2.0.",
-    "corresponde aos vínculos nas 22 divisões classificadas como sofisticadas na pesquisa, e E ao emprego formal elegível (sem a divisão 84). A classificação mantém-se fixa no painel, inspirada na Eurostat e adaptada à CNAE 2.0."
+    "corresponde aos vínculos nas 22 divisões classificadas como sofisticadas na investigação, e E ao emprego formal elegível (sem a divisão 84). A classificação mantém-se fixa no painel, inspirada no Eurostat e adaptada à CNAE 2.0."
   ],
   "Divisões:": [
     "Divisions:",
@@ -946,7 +946,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "20, 21, 26, 27, 28, 29, 30, 58 a 66 e 69 a 74. A escolha é uma proxy operacional, não reprodução integral da Eurostat nem cálculo do ECI. Não implica que atividades excluídas não utilizem conhecimento. Fonte: RAIS/MTE e Quadro 2 da monografia.": [
     "20, 21, 26, 27, 28, 29, 30, 58 to 66 and 69 to 74. This selection is an operational proxy, not a full reproduction of Eurostat or an ECI calculation. It does not imply that excluded activities do not use knowledge. Source: RAIS/MTE and Table 2 of the thesis.",
-    "20, 21, 26, 27, 28, 29, 30, 58 a 66 e 69 a 74. A escolha é uma proxy operacional, não reprodução integral da Eurostat nem cálculo do ECI. Não implica que atividades excluídas não utilizem conhecimento. Fonte: RAIS/MTE e Quadro 2 da monografia."
+    "20, 21, 26, 27, 28, 29, 30, 58 a 66 e 69 a 74. A escolha é uma aproximação operacional, e não uma reprodução integral da classificação do Eurostat nem um cálculo do ECI. Não implica que as atividades excluídas não utilizem conhecimento. Fonte: RAIS/MTE e Quadro 2 da monografia."
   ],
   "Dos 1.000 vínculos formais elegíveis, 300 pertencem às divisões classificadas como sofisticadas.": [
     "Of the 1,000 eligible formal employment relationships, 300 belong to divisions classified as sophisticated.",
@@ -954,11 +954,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Assim, 70% dos vínculos estão fora da classificação adotada. Um BSOF menor corresponde a uma participação maior nas divisões selecionadas.": [
     "Thus, 70% of employment relationships fall outside the adopted classification. Lower BSOF corresponds to a larger share in the selected divisions.",
-    "Assim, 70% dos vínculos estão fora da classificação adotada. Um BSOF menor corresponde a uma participação maior nas divisões selecionadas."
+    "Assim, 70% dos vínculos estão fora da classificação adotada. Um BSOF mais baixo corresponde a uma proporção mais elevada nas divisões selecionadas."
   ],
   "Um BSOF elevado descreve a composição setorial sob essa taxonomia. Não significa que os trabalhadores sejam menos qualificados ou que empresas de outros setores não inovem.": [
     "A high BSOF describes sectoral composition under this taxonomy. It does not mean that workers are less qualified or that firms in other sectors do not innovate.",
-    "Um BSOF elevado descreve a composição setorial sob essa taxonomia. Não significa que os trabalhadores sejam menos qualificados ou que empresas de outros setores não inovem."
+    "Um BSOF elevado descreve a composição setorial segundo esta taxonomia. Não significa que os trabalhadores sejam menos qualificados ou que as empresas de outros setores não inovem."
   ],
   "Limites da BSOF": [
     "BSOF limitations",
@@ -966,7 +966,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A classificação é uma proxy fixa, e não uma avaliação individual das empresas. Não é o ECI, não mede produtividade diretamente e depende da cobertura da RAIS.": [
     "The classification is a fixed proxy, not an individual assessment of firms. It is not ECI, does not directly measure productivity and depends on RAIS coverage.",
-    "A classificação é uma proxy fixa, e não uma avaliação individual das empresas. Não é o ECI, não mede produtividade diretamente e depende da cobertura da RAIS."
+    "A classificação é uma aproximação fixa, e não uma avaliação individual das empresas. Não é o ECI, não mede diretamente a produtividade e depende da cobertura da RAIS."
   ],
   "Mudanças na demanda internacional, no câmbio ou nos preços externos podem afetar economias locais. A DEXT combina duas aproximações: a intensidade das exportações em relação ao VAF e a participação do emprego formal em divisões classificadas como externamente expostas. Ela descreve exposição, não o prejuízo efetivamente provocado por um choque.": [
     "Changes in international demand, exchange rates or external prices may affect local economies. DEXT combines two proxies: export intensity relative to VAF and the share of formal employment in divisions classified as externally exposed. It describes exposure, not the actual loss caused by a shock.",
@@ -974,19 +974,19 @@ window.IVEEM_NATIVE_I18N={
   ],
   "representa vínculos nas 19 divisões classificadas como externamente expostas: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 e 52. VAF é o valor adicionado fiscal do ano-base correspondente, não o PIB. IEXP pode ultrapassar um: não é uma participação contábil no VAF. Exportações FOB são registros comerciais, não prova de localização física da produção.": [
     "denotes employment relationships in the 19 divisions classified as externally exposed: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 and 52. VAF is fiscal value added for the corresponding base year, not GDP. IEXP may exceed one: it is not an accounting share of VAF. FOB exports are trade records, not proof of the physical location of production.",
-    "representa vínculos nas 19 divisões classificadas como externamente expostas: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 e 52. VAF é o valor adicionado fiscal do ano-base correspondente, não o PIB. IEXP pode ultrapassar um: não é uma participação contábil no VAF. Exportações FOB são registros comerciais, não prova de localização física da produção."
+    "representa vínculos nas 19 divisões classificadas como externamente expostas: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 e 52. VAF é o valor acrescentado fiscal do ano de referência correspondente, e não o PIB. IEXP pode ultrapassar um: não é uma proporção contabilística do VAF. As exportações FOB são registos comerciais, e não uma prova da localização física da produção."
   ],
   "A normalização min-max de IEXP e ESE utiliza o painel completo, não os anos ou municípios selecionados no navegador. A monografia examina uma especificação alternativa sem a divisão 52. Fontes: RAIS/MTE, Comex Stat/MDIC, Banco Central e SEFA-PR.": [
     "Min-max normalization of IEXP and ESE uses the full panel, not the years or municipalities selected in the browser. The thesis examines an alternative specification excluding division 52. Sources: RAIS/MTE, Comex Stat/MDIC, Central Bank and SEFA-PR.",
-    "A normalização min-max de IEXP e ESE utiliza o painel completo, não os anos ou municípios selecionados no navegador. A monografia examina uma especificação alternativa sem a divisão 52. Fontes: RAIS/MTE, Comex Stat/MDIC, Banco Central e SEFA-PR."
+    "A normalização min-max de IEXP e ESE utiliza o painel completo, e não os anos ou municípios selecionados no navegador. A monografia examina uma especificação alternativa sem a divisão 52. Fontes: RAIS/MTE, Comex Stat/MDIC, Banco Central e SEFA-PR."
   ],
   "Um município exporta US$ 2 milhões, com câmbio médio anual de R$ 5/US$, e tem VAF de R$ 50 milhões. Dos 1.000 vínculos elegíveis, 400 estão nas divisões externamente expostas.": [
     "A municipality exports USD 2 million, at an annual average exchange rate of BRL 5/USD, and has VAF of BRL 50 million. Of 1,000 eligible employment relationships, 400 are in externally exposed divisions.",
-    "Um município exporta US$ 2 milhões, com câmbio médio anual de R$ 5/US$, e tem VAF de R$ 50 milhões. Dos 1.000 vínculos elegíveis, 400 estão nas divisões externamente expostas."
+    "Um município exporta US$ 2 milhões, com uma taxa de câmbio média anual de R$ 5/US$, e tem um VAF de R$ 50 milhões. Dos 1.000 vínculos elegíveis, 400 estão nas divisões externamente expostas."
   ],
   "Para ilustrar a normalização, suponha limites hipotéticos de 0 e 2 para IEXP, e de 0 e 1 para ESE (não são os parâmetros reais da pesquisa).": [
     "To illustrate normalization, assume hypothetical bounds of 0 and 2 for IEXP and 0 and 1 for ESE (these are not the actual research parameters).",
-    "Para ilustrar a normalização, suponha limites hipotéticos de 0 e 2 para IEXP, e de 0 e 1 para ESE (não são os parâmetros reais da pesquisa)."
+    "Para ilustrar a normalização, suponha limites hipotéticos de 0 e 2 para IEXP e de 0 e 1 para ESE (não são os parâmetros reais da investigação)."
   ],
   "DEXT maior indica maior exposição relativa segundo os dois componentes normalizados. DEXT = 0,2500 não significa 25% do PIB exportado nem 25% de chance de crise. Exportações podem gerar renda, produtividade e diversificação.": [
     "Higher DEXT indicates greater relative exposure according to the two normalized components. DEXT = 0.2500 means neither that 25% of GDP is exported nor a 25% probability of crisis. Exports may generate income, productivity and diversification.",
@@ -998,7 +998,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O domicílio fiscal do exportador pode diferir do local de produção; VAF não é PIB. A seleção de divisões é uma proxy, e a autenticação histórica integral de Comex e VAF permanece pendente. Os parâmetros reais não são recalculados ao filtrar o painel.": [
     "The exporter's tax domicile may differ from the production location; VAF is not GDP. The selection of divisions is a proxy, and full historical authentication of Comex and VAF remains pending. The actual parameters are not recalculated when filtering the panel.",
-    "O domicílio fiscal do exportador pode diferir do local de produção; VAF não é PIB. A seleção de divisões é uma proxy, e a autenticação histórica integral de Comex e VAF permanece pendente. Os parâmetros reais não são recalculados ao filtrar o painel."
+    "O domicílio fiscal do exportador pode diferir do local de produção; VAF não é PIB. A seleção de divisões é uma aproximação, e a autenticação histórica integral de Comex e VAF permanece pendente. Os parâmetros reais não são recalculados ao filtrar o painel."
   ],
   "Os quatro indicadores foram orientados para a mesma direção: valores maiores representam maior vulnerabilidade medida. A média permite compensação entre dimensões, de modo que municípios com escores agregados iguais podem ter perfis econômicos diferentes.": [
     "All four indicators are oriented in the same direction: higher values represent greater measured vulnerability. The mean permits compensation across dimensions, so municipalities with equal aggregate scores may have different economic profiles.",
@@ -1010,7 +1010,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A monografia avalia sensibilidade a esquemas de pesos (incluindo entropia e componentes principais), normalização alternativa, exclusão de dimensões e combinações de pesos. Analisa redundância entre componentes, autocorrelação espacial global e local e associações com contrações do emprego formal em 2008–2009, 2014–2016 e 2020, além da janela de comparação 2017–2019.": [
     "The thesis assesses sensitivity to weighting schemes (including entropy and principal components), alternative normalization, dimension exclusion and weight combinations. It analyzes redundancy across components, global and local spatial autocorrelation and associations with formal employment contractions in 2008–2009, 2014–2016 and 2020, as well as the 2017–2019 comparison window.",
-    "A monografia avalia sensibilidade a esquemas de pesos (incluindo entropia e componentes principais), normalização alternativa, exclusão de dimensões e combinações de pesos. Analisa redundância entre componentes, autocorrelação espacial global e local e associações com contrações do emprego formal em 2008–2009, 2014–2016 e 2020, além da janela de comparação 2017–2019."
+    "A monografia avalia a sensibilidade a esquemas de ponderação (incluindo entropia e componentes principais), à normalização alternativa, à exclusão de dimensões e a combinações de pesos. Analisa a redundância entre componentes, a autocorrelação espacial global e local e as associações com contrações do emprego formal em 2008–2009, 2014–2016 e 2020, bem como no período de comparação 2017–2019."
   ],
   "Estabilidade de rankings não equivale a validade do construto. A análise encontrou evidência parcial de validade externa, com associações mais consistentes em desfechos binários de contração, mas discriminação modesta e sem associação monotônica significativa com a magnitude contínua das perdas. Esses resultados não estabelecem causalidade nem capacidade preditiva elevada.": [
     "Ranking stability does not establish construct validity. The analysis found partial evidence of external validity, with more consistent associations for binary contraction outcomes, but modest discrimination and no significant monotonic association with the continuous magnitude of losses. These results establish neither causality nor strong predictive ability.",
@@ -1018,7 +1018,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Comparações que atravessam 2021–2022 e 2022–2023 exigem atenção à mudança de captação da RAIS pelo eSocial e à correção da CNAE de 2022. A descontinuidade contábil de 2018 e as diferenças entre perímetros e versões fiscais precisam ser identificadas. Tratamentos ou interpolações não equivalem a observação direta. A divulgação de vínculos por setor exige avaliação de pequenas células e das condições de redistribuição.": [
     "Comparisons spanning 2021–2022 and 2022–2023 require attention to the RAIS data collection transition to eSocial and the 2022 CNAE correction. The 2018 accounting discontinuity and differences across fiscal scopes and versions must be identified. Data treatments or interpolations are not direct observations. Publication of sectoral employment relationships requires assessment of small cells and redistribution conditions.",
-    "Comparações que atravessam 2021–2022 e 2022–2023 exigem atenção à mudança de captação da RAIS pelo eSocial e à correção da CNAE de 2022. A descontinuidade contábil de 2018 e as diferenças entre perímetros e versões fiscais precisam ser identificadas. Tratamentos ou interpolações não equivalem a observação direta. A divulgação de vínculos por setor exige avaliação de pequenas células e das condições de redistribuição."
+    "As comparações que abrangem 2021–2022 e 2022–2023 exigem atenção à alteração da recolha de dados da RAIS através do eSocial e à correção da CNAE de 2022. A descontinuidade contabilística de 2018 e as diferenças entre perímetros e versões fiscais devem ser identificadas. Os tratamentos ou interpolações não equivalem a observações diretas. A divulgação de vínculos por setor exige uma avaliação das células com contagens reduzidas e das condições de redistribuição."
   ],
   "O IVEEM não mensura diretamente pobreza, qualidade de vida, informalidade, risco climático ou qualidade da gestão. Especialização pode coexistir com produtividade e sofisticação; associações observacionais não constituem prescrição de políticas.": [
     "IVEEM does not directly measure poverty, quality of life, informality, climate risk or management quality. Specialization may coexist with productivity and sophistication; observational associations do not constitute policy prescriptions.",
@@ -1034,7 +1034,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Selecione dois municípios e o mesmo ano de referência. Além de comparar os números, descubra o que cada dimensão mede, em qual município a vulnerabilidade medida é maior e quais dimensões contribuem para a diferença do IVEEM.": [
     "Select two municipalities and the same reference year. Beyond comparing figures, discover what each dimension measures, which municipality has greater measured vulnerability, and which dimensions contribute to the IVEEM difference.",
-    "Selecione dois municípios e o mesmo ano de referência. Além de comparar os números, descubra o que cada dimensão mede, em qual município a vulnerabilidade medida é maior e quais dimensões contribuem para a diferença do IVEEM."
+    "Selecione dois municípios e o mesmo ano de referência. Além de comparar os números, descubra o que mede cada dimensão, em que município a vulnerabilidade medida é maior e quais as dimensões que contribuem para a diferença do IVEEM."
   ],
   "Todos os escores variam de 0 a 1. Quanto maior o escore, maior a vulnerabilidade medida naquela dimensão, segundo a metodologia do IVEEM. Um escore menor indica menor vulnerabilidade medida, não necessariamente uma economia melhor em todos os aspectos.": [
     "All scores range from 0 to 1. Higher scores indicate greater measured vulnerability in that dimension, according to the IVEEM methodology. A lower score indicates lower measured vulnerability, not necessarily a better economy in every respect.",
@@ -1046,11 +1046,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "positiva significa escore maior em B; negativa, escore maior em A. Zero indica igualdade na precisão exibida. As diferenças são pontos na escala do índice, não taxas de crescimento, probabilidades ou efeitos causais.": [
     "Positive means a higher score in B; negative means a higher score in A. Zero indicates equality at the displayed precision. Differences are index points, not growth rates, probabilities or causal effects.",
-    "positiva significa escore maior em B; negativa, escore maior em A. Zero indica igualdade na precisão exibida. As diferenças são pontos na escala do índice, não taxas de crescimento, probabilidades ou efeitos causais."
+    "positiva significa uma pontuação mais elevada em B; negativa, uma pontuação mais elevada em A. Zero indica igualdade à precisão apresentada. As diferenças são pontos na escala do índice, e não taxas de crescimento, probabilidades ou efeitos causais."
   ],
   "Por exemplo, 0,6000 contra 0,4000 representa uma diferença de 0,2000 ponto do índice. Não significa 20% de probabilidade de crise.": [
     "For example, 0.6000 versus 0.4000 represents a difference of 0.2000 index points. It does not mean a 20% probability of crisis.",
-    "Por exemplo, 0,6000 contra 0,4000 representa uma diferença de 0,2000 ponto do índice. Não significa 20% de probabilidade de crise."
+    "Por exemplo, 0,6000 face a 0,4000 representa uma diferença de 0,2000 pontos do índice. Não significa uma probabilidade de crise de 20%."
   ],
   "Selecione dois municípios distintos.": [
     "Select two different municipalities.",
@@ -1070,11 +1070,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Os escores refletem diferenças nas variáveis utilizadas pelo índice. O painel agregado permite identificar quais dimensões explicam aritmeticamente a diferença, mas não permite atribuir essas diferenças a empresas, setores específicos, decisões de governo ou outras causas sem investigar os dados de origem. Não há limites validados de “bom” ou “ruim”, nem teste de significância para a diferença exibida.": [
     "Scores reflect differences in the variables used by the index. The aggregate panel identifies which dimensions account arithmetically for the difference, but cannot attribute differences to firms, specific sectors, government decisions or other causes without investigating the underlying data. There are no validated good or bad thresholds, nor a significance test for the displayed difference.",
-    "Os escores refletem diferenças nas variáveis utilizadas pelo índice. O painel agregado permite identificar quais dimensões explicam aritmeticamente a diferença, mas não permite atribuir essas diferenças a empresas, setores específicos, decisões de governo ou outras causas sem investigar os dados de origem. Não há limites validados de “bom” ou “ruim”, nem teste de significância para a diferença exibida."
+    "As pontuações refletem diferenças nas variáveis utilizadas pelo índice. O painel agregado permite identificar as dimensões que explicam aritmeticamente a diferença, mas não permite atribuir essas diferenças a empresas, setores específicos, decisões governamentais ou outras causas sem investigar os dados de origem. Não existem limites validados de «bom» ou «mau», nem um teste de significância para a diferença apresentada."
   ],
   "Escolha um município ou visualize o conjunto dos 399 municípios do Paraná, em um ano ou intervalo de 2006 a 2023. A visão estadual descreve a distribuição dos escores municipais; não representa um novo índice calculado com os insumos agregados do estado. Use os filtros ou clique em um município no mapa. Os resultados utilizam a versão recuperada da referência R13, com limitações explícitas.": [
     "Choose a municipality or view all 399 municipalities in Paraná for a year or interval between 2006 and 2023. The state overview describes the distribution of municipal scores; it is not a new index calculated from aggregate state inputs. Use the filters or click a municipality on the map. The results use the recovered R13 reference version, with explicit limitations.",
-    "Escolha um município ou visualize o conjunto dos 399 municípios do Paraná, em um ano ou intervalo de 2006 a 2023. A visão estadual descreve a distribuição dos escores municipais; não representa um novo índice calculado com os insumos agregados do estado. Use os filtros ou clique em um município no mapa. Os resultados utilizam a versão recuperada da referência R13, com limitações explícitas."
+    "Escolha um município ou visualize o conjunto dos 399 municípios do Paraná, num ano ou intervalo de 2006 a 2023. A visão do estado descreve a distribuição das pontuações municipais; não representa um novo índice calculado com os dados de base agregados do estado. Utilize os filtros ou clique num município no mapa. Os resultados utilizam a versão recuperada da referência R13, com limitações explícitas."
   ],
   "Passe o mouse ou toque nas siglas sublinhadas para ver seus significados sem sair da consulta. Pelo teclado, use Tab e Enter.": [
     "Hover over or tap underlined acronyms to see their meanings without leaving the explorer. On the keyboard, use Tab and Enter.",
@@ -1086,15 +1086,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Digite parte do nome ou código IBGE e selecione uma sugestão. Também é possível usar as setas e Enter.": [
     "Type part of the name or IBGE code and select a suggestion. You can also use the arrow keys and Enter.",
-    "Digite parte do nome ou código IBGE e selecione uma sugestão. Também é possível usar as setas e Enter."
+    "Escreva parte do nome ou do código IBGE e selecione uma sugestão. Também é possível utilizar as setas e a tecla Enter."
   ],
   "Links externos; informações institucionais não integram o cálculo do IVEEM.": [
     "External links; institutional information is not part of the IVEEM calculation.",
-    "Links externos; informações institucionais não integram o cálculo do IVEEM."
+    "Ligações externas; as informações institucionais não integram o cálculo do IVEEM."
   ],
   "O CSV contém os quatro subíndices e o IVEEM oficial para o município e período escolhidos, mesmo quando a visualização está filtrada.": [
     "The CSV contains the four subindices and official IVEEM for the selected municipality and period, even when the display is filtered.",
-    "O CSV contém os quatro subíndices e o IVEEM oficial para o município e período escolhidos, mesmo quando a visualização está filtrada."
+    "O CSV contém os quatro subíndices e o IVEEM oficial para o município e o período escolhidos, mesmo quando a visualização está filtrada."
   ],
   "Os escores não são percentuais do PIB ou do emprego. Observações ausentes interrompem a linha.": [
     "Scores are not percentages of GDP or employment. Missing observations interrupt the line.",
@@ -1102,7 +1102,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A escala automática considera apenas os valores exibidos, mantendo os escores originais. Use a escala completa para comparar magnitudes entre consultas.": [
     "The automatic scale considers only displayed values, retaining the original scores. Use the full scale to compare magnitudes across selections.",
-    "A escala automática considera apenas os valores exibidos, mantendo os escores originais. Use a escala completa para comparar magnitudes entre consultas."
+    "A escala automática considera apenas os valores apresentados, mantendo as pontuações originais. Utilize a escala completa para comparar magnitudes entre consultas."
   ],
   "Em telas pequenas, deslize a tabela horizontalmente.": [
     "On small screens, scroll the table horizontally.",
@@ -1110,15 +1110,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Os resultados acompanham o período escolhido. A escala vai de 0 a 1: valores maiores representam maior vulnerabilidade medida, não uma porcentagem de risco.": [
     "Results reflect the selected period. The scale runs from 0 to 1: higher values represent greater measured vulnerability, not a risk percentage.",
-    "Os resultados acompanham o período escolhido. A escala vai de 0 a 1: valores maiores representam maior vulnerabilidade medida, não uma porcentagem de risco."
+    "Os resultados correspondem ao período escolhido. A escala vai de 0 a 1: valores mais elevados representam maior vulnerabilidade medida, e não uma percentagem de risco."
   ],
   "As médias do período são descritivas e atribuem o mesmo peso a cada ano disponível. Não são um novo IVEEM oficial, não recalculam a normalização e não equivalem a razões calculadas pela soma dos insumos anuais. As comparações estaduais utilizam os mesmos anos disponíveis para o município. As diferenças entre as pontas não demonstram tendência contínua, significância ou causalidade.": [
     "Period means are descriptive and assign equal weight to each available year. They are not a new official IVEEM, do not recalculate normalization and are not equivalent to ratios calculated from the sum of annual inputs. State comparisons use the same available years for the municipality. Endpoint differences do not demonstrate a continuous trend, significance or causality.",
-    "As médias do período são descritivas e atribuem o mesmo peso a cada ano disponível. Não são um novo IVEEM oficial, não recalculam a normalização e não equivalem a razões calculadas pela soma dos insumos anuais. As comparações estaduais utilizam os mesmos anos disponíveis para o município. As diferenças entre as pontas não demonstram tendência contínua, significância ou causalidade."
+    "As médias do período são descritivas e atribuem o mesmo peso a cada ano disponível. Não constituem um novo IVEEM oficial, não recalculam a normalização e não equivalem a rácios calculados a partir da soma dos dados de base anuais. As comparações com o estado utilizam os mesmos anos disponíveis para o município. As diferenças entre os extremos do período não demonstram uma tendência contínua, significância ou causalidade."
   ],
   "A referência estadual é a mediana dos escores municipais disponíveis no mesmo ano, sem ponderação pela população; não é um limite de segurança nem uma classificação normativa.": [
     "The state reference is the median of available municipal scores in the same year, without population weighting; it is neither a safety threshold nor a normative classification.",
-    "A referência estadual é a mediana dos escores municipais disponíveis no mesmo ano, sem ponderação pela população; não é um limite de segurança nem uma classificação normativa."
+    "A referência do estado é a mediana das pontuações municipais disponíveis no mesmo ano, sem ponderação pela população; não é um limite de segurança nem uma classificação normativa."
   ],
   "Contribuição aritmética = escore × 0,25; não é efeito causal.": [
     "Arithmetic contribution = score × 0.25; not a causal effect.",
@@ -1610,11 +1610,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O IVEEM é um projeto de divulgação científica. O acesso a todas as consultas, dados públicos, gráficos, relatórios e à assistente Marie é gratuito, sem cadastro, assinatura ou doação.": [
     "IVEEM is a science communication project. Access to all queries, public data, charts, reports and the Marie assistant is free, without registration, subscription or donation.",
-    "O IVEEM é um projeto de divulgação científica. O acesso a todas as consultas, dados públicos, gráficos, relatórios e à assistente Marie é gratuito, sem cadastro, assinatura ou doação."
+    "O IVEEM é um projeto de divulgação científica. O acesso a todas as consultas, aos dados públicos, aos gráficos, aos relatórios e à assistente Marie é gratuito, sem registo, subscrição ou donativo."
   ],
   "Para utilizar o portal, não é necessário informar nome, CPF, telefone, e-mail, senha, dados bancários ou cartão. O projeto não solicita transferências, Pix ou contribuições financeiras. Desconfie de qualquer pessoa que peça esses dados ou valores em nome do IVEEM. Não envie informações pessoais à assistente.": [
     "To use the portal, you do not need to provide your name, CPF (Brazilian taxpayer ID), telephone, email, password, bank or card details. The project does not request transfers, Pix payments or financial contributions. Be wary of anyone requesting such information or money in IVEEM's name. Do not send personal information to the assistant.",
-    "Para utilizar o portal, não é necessário informar nome, CPF, telefone, e-mail, senha, dados bancários ou cartão. O projeto não solicita transferências, Pix ou contribuições financeiras. Desconfie de qualquer pessoa que peça esses dados ou valores em nome do IVEEM. Não envie informações pessoais à assistente."
+    "Para utilizar o portal, não é necessário indicar o nome, CPF, telefone, correio eletrónico, palavra-passe, dados bancários ou cartão. O projeto não solicita transferências, Pix ou contribuições financeiras. Desconfie de qualquer pessoa que solicite esses dados ou montantes em nome do IVEEM. Não envie informações pessoais à assistente."
   ],
   "Atenção: proteja-se contra golpes e falsas arrecadações": [
     "Caution: protect yourself against scams and fake fundraising",
@@ -1622,7 +1622,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O IVEEM não possui campanha de arrecadação, vaquinha ou chave Pix destinada a receber doações para o projeto. Não faça pagamentos em nome do IVEEM.": [
     "IVEEM has no fundraising campaign, crowdfunding initiative or Pix key for receiving project donations. Do not make payments in IVEEM's name.",
-    "O IVEEM não possui campanha de arrecadação, vaquinha ou chave Pix destinada a receber doações para o projeto. Não faça pagamentos em nome do IVEEM."
+    "O IVEEM não tem uma campanha de angariação de fundos, financiamento coletivo ou chave Pix destinada a receber donativos para o projeto. Não efetue pagamentos em nome do IVEEM."
   ],
   "Se receber uma mensagem suspeita": [
     "If you receive a suspicious message",
@@ -1630,19 +1630,19 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Na dúvida, não pague, não transfira dinheiro e não clique em links ou QR Codes recebidos.": [
     "If in doubt, do not pay, transfer money or click on links or QR codes you receive.",
-    "Na dúvida, não pague, não transfira dinheiro e não clique em links ou QR Codes recebidos."
+    "Em caso de dúvida, não pague, não transfira dinheiro e não clique em ligações ou códigos QR recebidos."
   ],
   "Não forneça senhas, códigos de segurança, documentos ou dados bancários.": [
     "Do not provide passwords, security codes, documents or banking information.",
-    "Não forneça senhas, códigos de segurança, documentos ou dados bancários."
+    "Não forneça palavras-passe, códigos de segurança, documentos ou dados bancários."
   ],
   "Confira as informações diretamente em iveem.com.br, sem utilizar os links da mensagem suspeita.": [
     "Verify information directly at iveem.com.br, without using links in the suspicious message.",
-    "Confira as informações diretamente em iveem.com.br, sem utilizar os links da mensagem suspeita."
+    "Verifique as informações diretamente em iveem.com.br, sem utilizar as ligações da mensagem suspeita."
   ],
   "Peça ajuda a uma pessoa de confiança que tenha familiaridade com serviços digitais e bancários, independentemente da idade.": [
     "Seek help from a trusted person familiar with digital and banking services, regardless of age.",
-    "Peça ajuda a uma pessoa de confiança que tenha familiaridade com serviços digitais e bancários, independentemente da idade."
+    "Peça ajuda a uma pessoa de confiança familiarizada com serviços digitais e bancários, independentemente da idade."
   ],
   "Se já fez um pagamento suspeito:": [
     "If you have already made a suspicious payment:",
@@ -1698,7 +1698,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Formação acadêmica, produção científica e atividades de pesquisa do autor.": [
     "The author's academic education, scientific publications and research activities.",
-    "Formação acadêmica, produção científica e atividades de pesquisa do autor."
+    "Formação académica, produção científica e atividades de investigação do autor."
   ],
   "Trajetória acadêmica e profissional do autor.": [
     "The author's academic and professional background.",
@@ -1706,7 +1706,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Canal oficial de divulgação do projeto, com os destaques do Boletim Semanal e conteúdos de educação econômica.": [
     "Official project communication channel, with highlights from the Weekly Bulletin and economic education content.",
-    "Canal oficial de divulgação do projeto, com os destaques do Boletim Semanal e conteúdos de educação econômica."
+    "Canal oficial de divulgação do projeto, com os destaques do Boletim Semanal e conteúdos de educação económica."
   ],
   "Acesse o Boletim Semanal": [
     "Access the Weekly Bulletin",
@@ -1738,7 +1738,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "As edições serão organizadas por número e data, com links permanentes para leitura e compartilhamento.": [
     "Issues will be organized by number and date, with permanent links for reading and sharing.",
-    "As edições serão organizadas por número e data, com links permanentes para leitura e compartilhamento."
+    "As edições serão organizadas por número e data, com ligações permanentes para leitura e partilha."
   ],
   "Nenhuma edição disponível até o momento.": [
     "No issue is available yet.",
@@ -1750,11 +1750,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O boletim conecta acontecimentos nacionais, regionais e internacionais às quatro dimensões do IVEEM, distinguindo fatos observados de mecanismos econômicos possíveis.": [
     "The bulletin connects national, regional and international events to IVEEM's four dimensions, distinguishing observed facts from possible economic mechanisms.",
-    "O boletim conecta acontecimentos nacionais, regionais e internacionais às quatro dimensões do IVEEM, distinguindo fatos observados de mecanismos econômicos possíveis."
+    "O boletim relaciona acontecimentos nacionais, regionais e internacionais com as quatro dimensões do IVEEM, distinguindo factos observados de possíveis mecanismos económicos."
   ],
   "Até dez acontecimentos relevantes, selecionados por pertinência econômica e interesse público, com apoio do Google Trends e fontes verificáveis.": [
     "Up to ten relevant events selected for economic relevance and public interest, supported by Google Trends and verifiable sources.",
-    "Até dez acontecimentos relevantes, selecionados por pertinência econômica e interesse público, com apoio do Google Trends e fontes verificáveis."
+    "Até dez acontecimentos relevantes, selecionados pela sua pertinência económica e pelo interesse público, com o apoio do Google Trends e de fontes verificáveis."
   ],
   "Concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa: entenda por quais canais os acontecimentos podem afetar a economia local.": [
     "Productive concentration, fiscal fragility, low sectoral sophistication and external exposure: understand the channels through which events may affect the local economy.",
@@ -2646,7 +2646,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Carregando resultados. Consulte as limitações documentadas abaixo.": [
     "Loading results. See the limitations documented below.",
-    "Carregando resultados. Consulte as limitações documentadas abaixo."
+    "A carregar os resultados. Consulte as limitações documentadas abaixo."
   ],
   "Ative o JavaScript para utilizar os filtros de consulta.": [
     "Enable JavaScript to use the query filters.",
@@ -2654,7 +2654,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O azul escuro destaca apenas o município selecionado. A busca por nome ou código IBGE oferece a mesma seleção por teclado. Escolha o ano inicial e final nos filtros acima; também é possível selecionar um único ano.": [
     "Dark blue highlights only the selected municipality. Searching by name or IBGE code provides the same selection using the keyboard. Choose the start and end years in the filters above; a single year can also be selected.",
-    "O azul escuro destaca apenas o município selecionado. A busca por nome ou código IBGE oferece a mesma seleção por teclado. Escolha o ano inicial e final nos filtros acima; também é possível selecionar um único ano."
+    "O azul-escuro destaca apenas o município selecionado. A pesquisa por nome ou código IBGE permite a mesma seleção através do teclado. Escolha os anos inicial e final nos filtros acima; também é possível selecionar um único ano."
   ],
   "Fonte:": [
     "Source:",
@@ -2666,7 +2666,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   ". Geometria simplificada para visualização; não representa a evolução histórica dos limites e não é adequada a demarcação ou mensuração de áreas.": [
     ". Geometry simplified for visualization; it does not represent historical boundary changes and is unsuitable for boundary demarcation or area measurement.",
-    ". Geometria simplificada para visualização; não representa a evolução histórica dos limites e não é adequada a demarcação ou mensuração de áreas."
+    ". Geometria simplificada para visualização; não representa a evolução histórica dos limites e não é adequada à demarcação ou medição de áreas."
   ],
   "IVEEM = (CP + FF + BSOF + DEXT) / 4. Cada dimensão recebe 25% na especificação principal.": [
     "IVEEM = (CP + FF + BSOF + DEXT) / 4. Each dimension receives 25% in the main specification.",
@@ -2674,7 +2674,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Distribuição dos vínculos formais ativos entre divisões CNAE 2.0. O HHI utiliza participações em frações e exclui a divisão 84 do universo elegível; a descrição do emprego total pode incluí-la. A normalização segue a especificação científica.": [
     "Distribution of active formal employment relationships across CNAE 2.0 divisions. HHI uses fractional shares and excludes division 84 from the eligible universe; descriptions of total employment may include it. Normalization follows the scientific specification.",
-    "Distribuição dos vínculos formais ativos entre divisões CNAE 2.0. O HHI utiliza participações em frações e exclui a divisão 84 do universo elegível; a descrição do emprego total pode incluí-la. A normalização segue a especificação científica."
+    "Distribuição dos vínculos formais ativos entre divisões CNAE 2.0. O HHI utiliza proporções em frações e exclui a divisão 84 do universo elegível; a descrição do emprego total pode incluí-la. A normalização segue a especificação científica."
   ],
   "Limitação da RAIS e da divulgação setorial": [
     "RAIS and sectoral disclosure limitations",
@@ -2682,27 +2682,27 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Vínculos formais não equivalem a pessoas ocupadas, emprego informal, produção ou PIB. A desagregação por divisão CNAE em municípios pequenos requer análise de confidencialidade e risco de inferência; por isso, as contagens setoriais não são disponibilizadas nesta etapa.": [
     "Formal employment relationships are not equivalent to employed persons, informal employment, output or GDP. Disaggregation by CNAE division in small municipalities requires confidentiality and inference-risk assessment; sectoral counts are therefore not available at this stage.",
-    "Vínculos formais não equivalem a pessoas ocupadas, emprego informal, produção ou PIB. A desagregação por divisão CNAE em municípios pequenos requer análise de confidencialidade e risco de inferência; por isso, as contagens setoriais não são disponibilizadas nesta etapa."
+    "Os vínculos formais não equivalem a pessoas empregadas, emprego informal, produção ou PIB. A desagregação por divisão CNAE em municípios pequenos requer uma análise da confidencialidade e do risco de inferência; por isso, as contagens setoriais não são disponibilizadas nesta fase."
   ],
   "O gráfico setorial e a tabela de vínculos dependem de revisão de divulgação de pequenas células.": [
     "The sectoral chart and employment table depend on a review of small-cell disclosure.",
-    "O gráfico setorial e a tabela de vínculos dependem de revisão de divulgação de pequenas células."
+    "O gráfico setorial e a tabela de vínculos dependem da revisão das condições de divulgação de células com contagens reduzidas."
   ],
   "Na especificação de referência, a fragilidade fiscal básica é 1 − receita tributária / receita corrente. Ajustes, recuperações e interpolações exigem rastreabilidade; não equivalem automaticamente à observação contábil original.": [
     "In the reference specification, basic fiscal fragility is 1 − tax revenue / current revenue. Adjustments, recoveries and interpolations require traceability; they are not automatically equivalent to the original accounting observation.",
-    "Na especificação de referência, a fragilidade fiscal básica é 1 − receita tributária / receita corrente. Ajustes, recuperações e interpolações exigem rastreabilidade; não equivalem automaticamente à observação contábil original."
+    "Na especificação de referência, a fragilidade fiscal básica é 1 − receita tributária / receita corrente. Os ajustamentos, recuperações e interpolações exigem rastreabilidade; não equivalem automaticamente à observação contabilística original."
   ],
   "A série de referência registra 15 interpolações e 88 intervenções fiscais. Há 52 confrontos documentais prioritários, não 52 escores ausentes. As rubricas RC/RT de 2006–2014 não estão no pacote de detalhamento; não serão reconstruídas a partir do escore. Divergências de perímetro, classificação de 2018 e versões dos demonstrativos exigem cautela.": [
     "The reference series records 15 interpolations and 88 fiscal interventions. There are 52 priority documentary reconciliations, not 52 missing scores. The 2006–2014 RC/RT items are not in the detail package; they will not be reconstructed from the score. Differences in scope, the 2018 classification and statement versions require caution.",
-    "A série de referência registra 15 interpolações e 88 intervenções fiscais. Há 52 confrontos documentais prioritários, não 52 escores ausentes. As rubricas RC/RT de 2006–2014 não estão no pacote de detalhamento; não serão reconstruídas a partir do escore. Divergências de perímetro, classificação de 2018 e versões dos demonstrativos exigem cautela."
+    "A série de referência regista 15 interpolações e 88 intervenções fiscais. Existem 52 confrontos documentais prioritários, e não 52 pontuações em falta. As rubricas RC/RT de 2006–2014 não constam do conjunto de dados detalhados; não serão reconstruídas a partir da pontuação. As divergências de perímetro, a classificação de 2018 e as versões das demonstrações contabilísticas exigem prudência."
   ],
   "Receitas em reais, fontes e indicadores de tratamento serão exibidos apenas conforme a cobertura homologada.": [
     "Revenue in Brazilian reais, sources and treatment indicators will be displayed only within validated coverage.",
-    "Receitas em reais, fontes e indicadores de tratamento serão exibidos apenas conforme a cobertura homologada."
+    "As receitas em reais, as fontes e os indicadores de tratamento serão apresentados apenas de acordo com a cobertura validada."
   ],
   "BSOF = 1 − SOF. SOF é a participação dos vínculos elegíveis em atividades classificadas como sofisticadas na pesquisa. A divisão 84 não integra o denominador. Sofisticação não é sinônimo de diversificação ou intensidade tecnológica.": [
     "BSOF = 1 − SOF. SOF is the share of eligible employment relationships in activities classified as sophisticated by the study. Division 84 is excluded from the denominator. Sophistication is not synonymous with diversification or technological intensity.",
-    "BSOF = 1 − SOF. SOF é a participação dos vínculos elegíveis em atividades classificadas como sofisticadas na pesquisa. A divisão 84 não integra o denominador. Sofisticação não é sinônimo de diversificação ou intensidade tecnológica."
+    "BSOF = 1 − SOF. SOF é a proporção dos vínculos elegíveis em atividades classificadas como sofisticadas na investigação. A divisão 84 não integra o denominador. A sofisticação não é sinónimo de diversificação ou intensidade tecnológica."
   ],
   "A seleção das 22 divisões é uma proxy operacional fixa da pesquisa, não uma medida direta de tecnologia, produtividade ou complexidade econômica. A exclusão de uma atividade não significa ausência de conhecimento.": [
     "The selection of 22 divisions is a fixed operational proxy in the study, not a direct measure of technology, productivity or economic complexity. Excluding an activity does not imply an absence of knowledge.",
@@ -2762,7 +2762,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "As explicações são descritivas, baseadas nos escores da versão publicada. A contribuição de cada dimensão é calculada como (B − A)/4, pois todas têm peso de 25%. Não são estimativas de impacto causal. Consulte a": [
     "The explanations are descriptive and based on scores from the published version. Each dimension's contribution is calculated as (B − A)/4, since all have a weight of 25%. They are not estimates of causal impact. See the",
-    "As explicações são descritivas, baseadas nos escores da versão publicada. A contribuição de cada dimensão é calculada como (B − A)/4, pois todas têm peso de 25%. Não são estimativas de impacto causal. Consulte a"
+    "As explicações são descritivas e baseiam-se nas pontuações da versão publicada. A contribuição de cada dimensão é calculada como (B − A)/4, dado que todas têm um peso de 25%. Não são estimativas de impacto causal. Consulte a"
   ],
   "e as": [
     "and the",
@@ -3118,11 +3118,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O site é hospedado no GitHub Pages, que informa registrar endereços IP para segurança. Links para serviços externos seguem as políticas dos respectivos fornecedores. Consulte a": [
     "The site is hosted on GitHub Pages, which states that it logs IP addresses for security. Links to external services follow their providers' policies. See the",
-    "O site é hospedado no GitHub Pages, que informa registrar endereços IP para segurança. Links para serviços externos seguem as políticas dos respectivos fornecedores. Consulte a"
+    "O sítio está alojado no GitHub Pages, que informa registar endereços IP por motivos de segurança. As ligações para serviços externos seguem as políticas dos respetivos fornecedores. Consulte a"
   ],
   ". O link de compartilhamento pode conter município, período e filtros escolhidos, não sua identidade; compartilhe apenas se desejar.": [
     ". The sharing link may contain the selected municipality, period and filters, not your identity; share it only if you wish.",
-    ". O link de compartilhamento pode conter município, período e filtros escolhidos, não sua identidade; compartilhe apenas se desejar."
+    ". A ligação de partilha pode conter o município, o período e os filtros escolhidos, mas não a sua identidade; partilhe-a apenas se desejar."
   ],
   "Se você optar por escrever ao e-mail do projeto, o endereço do remetente e o conteúdo enviado serão recebidos pelo serviço de e-mail e pelo autor para responder à mensagem. Envie somente informações necessárias, sem documentos ou dados sensíveis. Para dúvidas sobre privacidade ou pedidos relativos aos dados enviados voluntariamente, escreva a": [
     "If you choose to email the project, the sender's address and submitted content will be received by the email service and author to respond. Send only necessary information, without documents or sensitive data. For privacy questions or requests concerning voluntarily submitted data, write to",
@@ -3575,6 +3575,102 @@ window.IVEEM_NATIVE_I18N={
   "Canais públicos de contato": [
     "Public contact channels",
     "Canais públicos de contacto"
+  ],
+  "BSOF — Baixa sofisticação setorial": [
+    "BSOF — Low sectoral sophistication",
+    "BSOF — Baixa sofisticação setorial"
+  ],
+  "BSOF — Baixa sofisticação setorial. Mostrar explicação": [
+    "BSOF — Low sectoral sophistication. Show explanation",
+    "BSOF — Baixa sofisticação setorial. Mostrar explicação"
+  ],
+  "Baixar gráfico": [
+    "Download chart",
+    "Descarregar gráfico"
+  ],
+  "Baixar ou compartilhar a consulta": [
+    "Download or share the query",
+    "Descarregar ou partilhar a consulta"
+  ],
+  "Blog pessoal de Lucas Luft (abre em nova aba)": [
+    "Lucas Luft's personal blog (opens in a new tab)",
+    "Blogue pessoal de Lucas Luft (abre num novo separador)"
+  ],
+  "CP — Concentração produtiva": [
+    "CP — Productive concentration",
+    "CP — Concentração produtiva"
+  ],
+  "CP — Concentração produtiva. Mostrar explicação": [
+    "CP — Productive concentration. Show explanation",
+    "CP — Concentração produtiva. Mostrar explicação"
+  ],
+  "Currículo Lattes de Prof. Dr. Alysson Luiz Stege (nova aba)": [
+    "Lattes CV of Professor Alysson Luiz Stege (new tab)",
+    "Currículo Lattes do Prof. Doutor Alysson Luiz Stege (novo separador)"
+  ],
+  "Currículo Lattes de Prof. Me. William Sales de Melo (nova aba)": [
+    "Lattes CV of Professor William Sales de Melo (new tab)",
+    "Currículo Lattes do Prof. Mestre William Sales de Melo (novo separador)"
+  ],
+  "Currículo Lattes de Profa. Dra. Augusta Pelinski Raiher (orientadora) (nova aba)": [
+    "Lattes CV of Professor Augusta Pelinski Raiher (supervisor) (new tab)",
+    "Currículo Lattes da Prof.ª Doutora Augusta Pelinski Raiher (orientadora) (novo separador)"
+  ],
+  "Dados científicos do IVEEM": [
+    "IVEEM scientific data",
+    "Dados científicos do IVEEM"
+  ],
+  "Escores do ano focal": [
+    "Scores for the reference year",
+    "Pontuações do ano de referência"
+  ],
+  "FF — Fragilidade fiscal": [
+    "FF — Fiscal fragility",
+    "FF — Fragilidade fiscal"
+  ],
+  "IVEEM — Índice de Vulnerabilidade Econômica Estrutural Municipal": [
+    "IVEEM — Municipal Structural Economic Vulnerability Index",
+    "IVEEM — Índice de Vulnerabilidade Económica Estrutural Municipal"
+  ],
+  "Incluir IVEEM oficial no gráfico": [
+    "Include official IVEEM in the chart",
+    "Incluir o IVEEM oficial no gráfico"
+  ],
+  "Interpretação do panorama estadual": [
+    "Interpretation of the state-level overview",
+    "Interpretação do panorama do estado"
+  ],
+  "Interpretação do período completo": [
+    "Interpretation of the full period",
+    "Interpretação do período completo"
+  ],
+  "Interpretação dos escores municipais": [
+    "Interpretation of municipal scores",
+    "Interpretação das pontuações municipais"
+  ],
+  "Licença dos dados": [
+    "Data license",
+    "Licença dos dados"
+  ],
+  "Limitações da comparação municipal": [
+    "Limitations of municipal comparison",
+    "Limitações da comparação municipal"
+  ],
+  "Limitações da série selecionada": [
+    "Limitations of the selected series",
+    "Limitações da série selecionada"
+  ],
+  "Metodologia | IVEEM Paraná": [
+    "Methodology | IVEEM Paraná",
+    "Metodologia | IVEEM Paraná"
+  ],
+  "Municípios sugeridos": [
+    "Suggested municipalities",
+    "Municípios sugeridos"
+  ],
+  "Seções das informações legais": [
+    "Legal information sections",
+    "Secções das informações legais"
   ]
 };
 window.IVEEM_NATIVE_PATTERNS=[
