@@ -5490,6 +5490,796 @@ window.IVEEM_NATIVE_EXTRA={
     "bn": "বাহ্যিক প্রভাবের সংস্পর্শ (DEXT)",
     "id": "Paparan eksternal (DEXT)",
     "ur": "بیرونی عوامل سے متاثر ہونے کی سطح (DEXT)"
+  },
+  "Segue a aparência do dispositivo": {
+    "es": "Sigue la apariencia del dispositivo",
+    "fr": "Suit l’apparence de l’appareil",
+    "zh": "跟随设备外观",
+    "hi": "डिवाइस का रूप अपनाता है",
+    "ar": "يتبع مظهر الجهاز",
+    "bn": "ডিভাইসের চেহারা অনুসরণ করে",
+    "id": "Mengikuti tampilan perangkat",
+    "ur": "آلے کی ظاہری شکل کے مطابق"
+  },
+  "Fundo branco": {
+    "es": "Fondo blanco",
+    "fr": "Fond blanc",
+    "zh": "白色背景",
+    "hi": "सफ़ेद पृष्ठभूमि",
+    "ar": "خلفية بيضاء",
+    "bn": "সাদা পটভূমি",
+    "id": "Latar putih",
+    "ur": "سفید پس منظر"
+  },
+  "Fundo cinza-escuro": {
+    "es": "Fondo gris oscuro",
+    "fr": "Fond gris foncé",
+    "zh": "深灰背景",
+    "hi": "गहरी धूसर पृष्ठभूमि",
+    "ar": "خلفية رمادية داكنة",
+    "bn": "গাঢ় ধূসর পটভূমি",
+    "id": "Latar abu-abu gelap",
+    "ur": "گہرا سرمئی پس منظر"
+  },
+  "Fundo preto": {
+    "es": "Fondo negro",
+    "fr": "Fond noir",
+    "zh": "黑色背景",
+    "hi": "काली पृष्ठभूमि",
+    "ar": "خلفية سوداء",
+    "bn": "কালো পটভূমি",
+    "id": "Latar hitam",
+    "ur": "سیاہ پس منظر"
+  },
+  "IVEEM Paraná, início": {
+    "es": "IVEEM Paraná, inicio",
+    "fr": "IVEEM Paraná, accueil",
+    "zh": "IVEEM Paraná，首页",
+    "hi": "IVEEM Paraná, मुखपृष्ठ",
+    "ar": "IVEEM Paraná، الرئيسية",
+    "bn": "IVEEM Paraná, প্রচ্ছদ",
+    "id": "IVEEM Paraná, beranda",
+    "ur": "IVEEM Paraná، صفحۂ اول"
+  },
+  "Ler boletim completo": {
+    "es": "Leer boletín completo",
+    "fr": "Lire le bulletin complet",
+    "zh": "阅读完整简报",
+    "hi": "पूरा बुलेटिन पढ़ें",
+    "ar": "اقرأ النشرة كاملة",
+    "bn": "সম্পূর্ণ বুলেটিন পড়ুন",
+    "id": "Baca buletin lengkap",
+    "ur": "مکمل خبرنامہ پڑھیں"
+  },
+  "Consulta automatizada local": {
+    "es": "Consulta automatizada local",
+    "fr": "Consultation automatisée locale",
+    "zh": "本地自动查询",
+    "hi": "स्थानीय स्वचालित खोज",
+    "ar": "استعلام آلي محلي",
+    "bn": "স্থানীয় স্বয়ংক্রিয় অনুসন্ধান",
+    "id": "Konsultasi otomatis lokal",
+    "ur": "مقامی خودکار تلاش"
+  },
+  "Instagram oficial ↗": {
+    "es": "Instagram oficial ↗",
+    "fr": "Instagram officiel ↗",
+    "zh": "官方Instagram ↗",
+    "hi": "आधिकारिक Instagram ↗",
+    "ar": "Instagram الرسمي ↗",
+    "bn": "অফিসিয়াল Instagram ↗",
+    "id": "Instagram resmi ↗",
+    "ur": "سرکاری Instagram ↗"
+  },
+  "Informações e navegação do rodapé": {
+    "es": "Información y navegación del pie de página",
+    "fr": "Informations et navigation de pied de page",
+    "zh": "页脚信息和导航",
+    "hi": "पादलेख की जानकारी और नेविगेशन",
+    "ar": "معلومات وتصفح تذييل الصفحة",
+    "bn": "পাদলেখের তথ্য ও নেভিগেশন",
+    "id": "Informasi dan navigasi footer",
+    "ur": "صفحے کے آخر کی معلومات اور نیویگیشن"
+  },
+  "Carregando a malha geográfica do IBGE.": {
+    "es": "Cargando la cartografía del IBGE.",
+    "fr": "Chargement du fond cartographique de l’IBGE.",
+    "zh": "正在加载IBGE地理边界。",
+    "hi": "IBGE की भौगोलिक सीमाएँ लोड हो रही हैं।",
+    "ar": "جارٍ تحميل الحدود الجغرافية من IBGE.",
+    "bn": "IBGE-এর ভৌগোলিক সীমানা লোড হচ্ছে।",
+    "id": "Memuat batas geografis IBGE.",
+    "ur": "IBGE کی جغرافیائی حدود لوڈ ہو رہی ہیں۔"
+  },
+  "Consultar valores dos indicadores selecionados": {
+    "es": "Consultar valores de los indicadores seleccionados",
+    "fr": "Consulter les valeurs des indicateurs sélectionnés",
+    "zh": "查询所选指标的数值",
+    "hi": "चयनित संकेतकों के मान देखें",
+    "ar": "اطّلع على قيم المؤشرات المختارة",
+    "bn": "নির্বাচিত সূচকগুলির মান দেখুন",
+    "id": "Lihat nilai indikator terpilih",
+    "ur": "منتخب اشاریوں کی اقدار دیکھیں"
+  },
+  "Valores dos subíndices selecionados": {
+    "es": "Valores de los subíndices seleccionados",
+    "fr": "Valeurs des sous-indices sélectionnés",
+    "zh": "所选分指数的数值",
+    "hi": "चयनित उपसूचकांकों के मान",
+    "ar": "قيم المؤشرات الفرعية المختارة",
+    "bn": "নির্বাচিত উপসূচকের মান",
+    "id": "Nilai subindeks terpilih",
+    "ur": "منتخب ذیلی اشاریوں کی اقدار"
+  },
+  "Comparabilidade histórica": {
+    "es": "Comparabilidad histórica",
+    "fr": "Comparabilité historique",
+    "zh": "历史可比性",
+    "hi": "ऐतिहासिक तुलनीयता",
+    "ar": "القابلية للمقارنة التاريخية",
+    "bn": "ঐতিহাসিক তুলনাযোগ্যতা",
+    "id": "Keterbandingan historis",
+    "ur": "تاریخی تقابل پذیری"
+  },
+  "Série histórica do município selecionado": {
+    "es": "Serie histórica del municipio seleccionado",
+    "fr": "Série historique de la commune sélectionnée",
+    "zh": "所选市镇的历史序列",
+    "hi": "चयनित नगरपालिका की ऐतिहासिक श्रृंखला",
+    "ar": "السلسلة التاريخية للبلدية المختارة",
+    "bn": "নির্বাচিত পৌরসভার ঐতিহাসিক ধারা",
+    "id": "Seri historis munisipalitas terpilih",
+    "ur": "منتخب بلدیہ کا تاریخی سلسلہ"
+  },
+  "Consultar um ano específico dentro do período": {
+    "es": "Consultar un año específico dentro del período",
+    "fr": "Consulter une année précise dans la période",
+    "zh": "查询时段内的特定年份",
+    "hi": "अवधि के भीतर एक विशिष्ट वर्ष देखें",
+    "ar": "استعلم عن سنة محددة ضمن الفترة",
+    "bn": "সময়কালের মধ্যে একটি নির্দিষ্ট বছর দেখুন",
+    "id": "Lihat tahun tertentu dalam periode",
+    "ur": "مدت کے اندر کوئی مخصوص سال دیکھیں"
+  },
+  "Ano focal dos detalhes": {
+    "es": "Año de referencia de los detalles",
+    "fr": "Année de référence des détails",
+    "zh": "详细信息的参考年份",
+    "hi": "विवरण का संदर्भ वर्ष",
+    "ar": "السنة المرجعية للتفاصيل",
+    "bn": "বিস্তারিত তথ্যের রেফারেন্স বছর",
+    "id": "Tahun acuan rincian",
+    "ur": "تفصیلات کا حوالہ جاتی سال"
+  },
+  "Construção, validação e interpretação": {
+    "es": "Construcción, validación e interpretación",
+    "fr": "Construction, validation et interprétation",
+    "zh": "构建、验证与解读",
+    "hi": "निर्माण, सत्यापन और व्याख्या",
+    "ar": "البناء والتحقق والتفسير",
+    "bn": "নির্মাণ, যাচাই ও ব্যাখ্যা",
+    "id": "Konstruksi, validasi, dan penafsiran",
+    "ur": "تعمیر، توثیق اور تشریح"
+  },
+  "5. Agregação, cobertura e ausências": {
+    "es": "5. Agregación, cobertura y datos ausentes",
+    "fr": "5. Agrégation, couverture et données manquantes",
+    "zh": "5. 聚合、覆盖范围与缺失值",
+    "hi": "5. समूहन, कवरेज और अनुपलब्ध डेटा",
+    "ar": "5. التجميع والتغطية والبيانات المفقودة",
+    "bn": "5. সমন্বয়, আওতা ও অনুপস্থিত উপাত্ত",
+    "id": "5. Agregasi, cakupan, dan data hilang",
+    "ur": "5. تجمیع، کوریج اور مفقود ڈیٹا"
+  },
+  "6. Robustez e validação": {
+    "es": "6. Robustez y validación",
+    "fr": "6. Robustesse et validation",
+    "zh": "6. 稳健性与验证",
+    "hi": "6. सुदृढ़ता और सत्यापन",
+    "ar": "6. المتانة والتحقق",
+    "bn": "6. দৃঢ়তা ও যাচাই",
+    "id": "6. Ketahanan dan validasi",
+    "ur": "6. مضبوطی اور توثیق"
+  },
+  "7. Limitações e rastreabilidade": {
+    "es": "7. Limitaciones y trazabilidad",
+    "fr": "7. Limites et traçabilité",
+    "zh": "7. 局限性与可追溯性",
+    "hi": "7. सीमाएँ और अनुरेखणीयता",
+    "ar": "7. القيود وإمكانية التتبع",
+    "bn": "7. সীমাবদ্ধতা ও অনুসরণযোগ্যতা",
+    "id": "7. Keterbatasan dan keterlacakan",
+    "ur": "7. حدود اور سراغ پذیری"
+  },
+  "Catálogo de fontes originais": {
+    "es": "Catálogo de fuentes originales",
+    "fr": "Catalogue des sources originales",
+    "zh": "原始来源目录",
+    "hi": "मूल स्रोतों की सूची",
+    "ar": "فهرس المصادر الأصلية",
+    "bn": "মূল উৎসের তালিকা",
+    "id": "Katalog sumber asli",
+    "ur": "اصل ذرائع کی فہرست"
+  },
+  "Verificações de qualidade da divulgação": {
+    "es": "Verificaciones de calidad de la publicación",
+    "fr": "Contrôles de qualité de la publication",
+    "zh": "发布质量检查",
+    "hi": "प्रकाशन की गुणवत्ता जाँच",
+    "ar": "فحوص جودة النشر",
+    "bn": "প্রকাশনার মান যাচাই",
+    "id": "Pemeriksaan kualitas publikasi",
+    "ur": "اشاعت کے معیار کی جانچ"
+  },
+  "Downloads e documentação técnica": {
+    "es": "Descargas y documentación técnica",
+    "fr": "Téléchargements et documentation technique",
+    "zh": "下载与技术文档",
+    "hi": "डाउनलोड और तकनीकी दस्तावेज़",
+    "ar": "التنزيلات والوثائق التقنية",
+    "bn": "ডাউনলোড ও কারিগরি নথিপত্র",
+    "id": "Unduhan dan dokumentasi teknis",
+    "ur": "ڈاؤن لوڈ اور تکنیکی دستاویزات"
+  },
+  "Transparência antes dos resultados.": {
+    "es": "Transparencia antes de los resultados.",
+    "fr": "La transparence avant les résultats.",
+    "zh": "透明度先于结果。",
+    "hi": "परिणामों से पहले पारदर्शिता।",
+    "ar": "الشفافية قبل النتائج.",
+    "bn": "ফলাফলের আগে স্বচ্ছতা।",
+    "id": "Transparansi sebelum hasil.",
+    "ur": "نتائج سے پہلے شفافیت۔"
+  },
+  "Resultados descritivos com ressalvas": {
+    "es": "Resultados descriptivos con salvedades",
+    "fr": "Résultats descriptifs avec réserves",
+    "zh": "带有限制说明的描述性结果",
+    "hi": "सावधानियों सहित वर्णनात्मक परिणाम",
+    "ar": "نتائج وصفية مع تحفظات",
+    "bn": "সতর্কতাসহ বর্ণনামূলক ফলাফল",
+    "id": "Hasil deskriptif dengan catatan",
+    "ur": "احتیاطی توضیحات کے ساتھ وضاحتی نتائج"
+  },
+  "Registro de qualidade e limitações": {
+    "es": "Registro de calidad y limitaciones",
+    "fr": "Registre de qualité et limites",
+    "zh": "质量与局限性记录",
+    "hi": "गुणवत्ता और सीमाओं का अभिलेख",
+    "ar": "سجل الجودة والقيود",
+    "bn": "মান ও সীমাবদ্ধতার নথি",
+    "id": "Catatan kualitas dan keterbatasan",
+    "ur": "معیار اور حدود کا ریکارڈ"
+  },
+  "Como interpretar os números?": {
+    "es": "¿Cómo interpretar las cifras?",
+    "fr": "Comment interpréter les chiffres ?",
+    "zh": "如何解读数字？",
+    "hi": "संख्याओं की व्याख्या कैसे करें?",
+    "ar": "كيف نفسر الأرقام؟",
+    "bn": "সংখ্যাগুলি কীভাবে ব্যাখ্যা করবেন?",
+    "id": "Bagaimana menafsirkan angka?",
+    "ur": "اعداد کی تشریح کیسے کریں؟"
+  },
+  "Divulgação científica": {
+    "es": "Divulgación científica",
+    "fr": "Médiation scientifique",
+    "zh": "科学传播",
+    "hi": "विज्ञान संचार",
+    "ar": "نشر المعرفة العلمية",
+    "bn": "বিজ্ঞান যোগাযোগ",
+    "id": "Komunikasi ilmiah",
+    "ur": "سائنسی آگاہی"
+  },
+  "Origem e propósito": {
+    "es": "Origen y propósito",
+    "fr": "Origine et objectif",
+    "zh": "起源与目的",
+    "hi": "उत्पत्ति और उद्देश्य",
+    "ar": "الأصل والهدف",
+    "bn": "উৎস ও উদ্দেশ্য",
+    "id": "Asal dan tujuan",
+    "ur": "آغاز اور مقصد"
+  },
+  "Origem acadêmica e créditos": {
+    "es": "Origen académico y créditos",
+    "fr": "Origine universitaire et crédits",
+    "zh": "学术来源与致谢",
+    "hi": "अकादमिक मूल और श्रेय",
+    "ar": "الأصل الأكاديمي والتقدير",
+    "bn": "একাডেমিক উৎস ও স্বীকৃতি",
+    "id": "Asal akademis dan penghargaan",
+    "ur": "علمی پس منظر اور اعتراف"
+  },
+  "Banca examinadora": {
+    "es": "Tribunal examinador",
+    "fr": "Jury d’évaluation",
+    "zh": "论文答辩委员会",
+    "hi": "परीक्षा समिति",
+    "ar": "لجنة المناقشة",
+    "bn": "পরীক্ষক কমিটি",
+    "id": "Dewan penguji",
+    "ur": "امتحانی کمیٹی"
+  },
+  "Monografia:": {
+    "es": "Trabajo de fin de grado:",
+    "fr": "Mémoire de licence :",
+    "zh": "本科毕业论文：",
+    "hi": "स्नातक शोध-प्रबंध:",
+    "ar": "بحث التخرج:",
+    "bn": "স্নাতক গবেষণাপত্র:",
+    "id": "Skripsi:",
+    "ur": "انڈرگریجویٹ تحقیقی مقالہ:"
+  },
+  "Contato, currículo e redes sociais": {
+    "es": "Contacto, currículo y redes sociales",
+    "fr": "Contact, CV et réseaux sociaux",
+    "zh": "联系方式、简历与社交媒体",
+    "hi": "संपर्क, जीवनवृत्त और सोशल मीडिया",
+    "ar": "الاتصال والسيرة الذاتية ووسائل التواصل الاجتماعي",
+    "bn": "যোগাযোগ, জীবনবৃত্তান্ত ও সামাজিক মাধ্যম",
+    "id": "Kontak, CV, dan media sosial",
+    "ur": "رابطہ، سوانحی خاکہ اور سوشل میڈیا"
+  },
+  "Currículo Lattes": {
+    "es": "Currículo Lattes",
+    "fr": "CV Lattes",
+    "zh": "Lattes学术简历",
+    "hi": "Lattes जीवनवृत्त",
+    "ar": "السيرة الذاتية Lattes",
+    "bn": "Lattes জীবনবৃত্তান্ত",
+    "id": "CV Lattes",
+    "ur": "Lattes سوانحی خاکہ"
+  },
+  "Instagram do IVEEM": {
+    "es": "Instagram de IVEEM",
+    "fr": "Instagram d’IVEEM",
+    "zh": "IVEEM的Instagram",
+    "hi": "IVEEM का Instagram",
+    "ar": "Instagram الخاص بـ IVEEM",
+    "bn": "IVEEM-এর Instagram",
+    "id": "Instagram IVEEM",
+    "ur": "IVEEM کا Instagram"
+  },
+  "Instagram pessoal": {
+    "es": "Instagram personal",
+    "fr": "Instagram personnel",
+    "zh": "个人Instagram",
+    "hi": "व्यक्तिगत Instagram",
+    "ar": "Instagram الشخصي",
+    "bn": "ব্যক্তিগত Instagram",
+    "id": "Instagram pribadi",
+    "ur": "ذاتی Instagram"
+  },
+  "Segundas-feiras, às 8h · horário de Brasília": {
+    "es": "Lunes a las 8 h · hora de Brasilia",
+    "fr": "Lundis à 8 h · heure de Brasilia",
+    "zh": "每周一8时·巴西利亚时间",
+    "hi": "सोमवार सुबह 8 बजे · ब्रासीलिया समय",
+    "ar": "الاثنين الساعة 8 صباحاً · توقيت برازيليا",
+    "bn": "সোমবার সকাল 8টায় · ব্রাসিলিয়া সময়",
+    "id": "Senin pukul 8 pagi · waktu Brasília",
+    "ur": "پیر صبح 8 بجے · برازیلیا کا وقت"
+  },
+  "Acompanhe o boletim": {
+    "es": "Siga el boletín",
+    "fr": "Suivez le bulletin",
+    "zh": "关注简报",
+    "hi": "बुलेटिन का अनुसरण करें",
+    "ar": "تابع النشرة",
+    "bn": "বুলেটিন অনুসরণ করুন",
+    "id": "Ikuti buletin",
+    "ur": "خبرنامے کی پیروی کریں"
+  },
+  "Informação econômica para todos": {
+    "es": "Información económica para todos",
+    "fr": "Information économique pour tous",
+    "zh": "面向所有人的经济信息",
+    "hi": "सभी के लिए आर्थिक जानकारी",
+    "ar": "معلومات اقتصادية للجميع",
+    "bn": "সবার জন্য অর্থনৈতিক তথ্য",
+    "id": "Informasi ekonomi untuk semua",
+    "ur": "سب کے لیے معاشی معلومات"
+  },
+  "Notícias da semana": {
+    "es": "Noticias de la semana",
+    "fr": "Actualités de la semaine",
+    "zh": "本周新闻",
+    "hi": "सप्ताह की खबरें",
+    "ar": "أخبار الأسبوع",
+    "bn": "সপ্তাহের সংবাদ",
+    "id": "Berita pekan ini",
+    "ur": "ہفتے کی خبریں"
+  },
+  "Conexão com o IVEEM": {
+    "es": "Conexión con IVEEM",
+    "fr": "Lien avec l’IVEEM",
+    "zh": "与IVEEM的联系",
+    "hi": "IVEEM से संबंध",
+    "ar": "الصلة بمؤشر IVEEM",
+    "bn": "IVEEM-এর সঙ্গে সম্পর্ক",
+    "id": "Kaitan dengan IVEEM",
+    "ur": "IVEEM سے تعلق"
+  },
+  "Panorama macroeconômico": {
+    "es": "Panorama macroeconómico",
+    "fr": "Panorama macroéconomique",
+    "zh": "宏观经济概览",
+    "hi": "समष्टि आर्थिक परिदृश्य",
+    "ar": "نظرة عامة على الاقتصاد الكلي",
+    "bn": "সামষ্টিক অর্থনৈতিক চিত্র",
+    "id": "Tinjauan makroekonomi",
+    "ur": "کلان معاشی جائزہ"
+  },
+  "Compromisso com o público": {
+    "es": "Compromiso con el público",
+    "fr": "Engagement envers le public",
+    "zh": "对公众的承诺",
+    "hi": "जनता के प्रति प्रतिबद्धता",
+    "ar": "الالتزام تجاه الجمهور",
+    "bn": "জনসাধারণের প্রতি অঙ্গীকার",
+    "id": "Komitmen kepada publik",
+    "ur": "عوام سے وابستگی"
+  },
+  "Como suas informações são tratadas": {
+    "es": "Cómo se trata su información",
+    "fr": "Comment vos informations sont traitées",
+    "zh": "如何处理您的信息",
+    "hi": "आपकी जानकारी का प्रसंस्करण कैसे होता है",
+    "ar": "كيف تُعالج معلوماتك",
+    "bn": "আপনার তথ্য কীভাবে প্রক্রিয়াকরণ হয়",
+    "id": "Cara informasi Anda diproses",
+    "ur": "آپ کی معلومات کیسے استعمال ہوتی ہیں"
+  },
+  "Contato voluntário e direitos de privacidade": {
+    "es": "Contacto voluntario y derechos de privacidad",
+    "fr": "Contact volontaire et droits à la vie privée",
+    "zh": "自愿联系与隐私权",
+    "hi": "स्वैच्छिक संपर्क और गोपनीयता अधिकार",
+    "ar": "التواصل الطوعي وحقوق الخصوصية",
+    "bn": "স্বেচ্ছায় যোগাযোগ ও গোপনীয়তার অধিকার",
+    "id": "Kontak sukarela dan hak privasi",
+    "ur": "رضاکارانہ رابطہ اور رازداری کے حقوق"
+  },
+  "Como contribuir sem gastar nada": {
+    "es": "Cómo contribuir sin gastar dinero",
+    "fr": "Comment contribuer sans dépenser",
+    "zh": "如何免费提供帮助",
+    "hi": "बिना खर्च योगदान कैसे दें",
+    "ar": "كيف تساهم دون إنفاق المال",
+    "bn": "খরচ ছাড়া কীভাবে অবদান রাখবেন",
+    "id": "Cara berkontribusi tanpa biaya",
+    "ur": "بغیر خرچ تعاون کیسے کریں"
+  },
+  "Copiar link do IVEEM": {
+    "es": "Copiar enlace de IVEEM",
+    "fr": "Copier le lien d’IVEEM",
+    "zh": "复制IVEEM链接",
+    "hi": "IVEEM का लिंक कॉपी करें",
+    "ar": "انسخ رابط IVEEM",
+    "bn": "IVEEM-এর লিংক কপি করুন",
+    "id": "Salin tautan IVEEM",
+    "ur": "IVEEM کا لنک کاپی کریں"
+  },
+  "Comparar anos": {
+    "es": "Comparar años",
+    "fr": "Comparer les années",
+    "zh": "比较年份",
+    "hi": "वर्षों की तुलना करें",
+    "ar": "قارن السنوات",
+    "bn": "বছর তুলনা করুন",
+    "id": "Bandingkan tahun",
+    "ur": "سالوں کا موازنہ کریں"
+  },
+  "Ano A (referência)": {
+    "es": "Año A (referencia)",
+    "fr": "Année A (référence)",
+    "zh": "年份A（参考）",
+    "hi": "वर्ष A (संदर्भ)",
+    "ar": "السنة A (المرجع)",
+    "bn": "বছর A (রেফারেন্স)",
+    "id": "Tahun A (acuan)",
+    "ur": "سال A (حوالہ)"
+  },
+  "Ano B (comparação)": {
+    "es": "Año B (comparación)",
+    "fr": "Année B (comparaison)",
+    "zh": "年份B（比较）",
+    "hi": "वर्ष B (तुलना)",
+    "ar": "السنة B (المقارنة)",
+    "bn": "বছর B (তুলনা)",
+    "id": "Tahun B (pembanding)",
+    "ur": "سال B (موازنہ)"
+  },
+  "Escolha o ano A": {
+    "es": "Elija el año A",
+    "fr": "Choisissez l’année A",
+    "zh": "选择年份A",
+    "hi": "वर्ष A चुनें",
+    "ar": "اختر السنة A",
+    "bn": "বছর A বেছে নিন",
+    "id": "Pilih tahun A",
+    "ur": "سال A منتخب کریں"
+  },
+  "Escolha o ano B": {
+    "es": "Elija el año B",
+    "fr": "Choisissez l’année B",
+    "zh": "选择年份B",
+    "hi": "वर्ष B चुनें",
+    "ar": "اختر السنة B",
+    "bn": "বছর B বেছে নিন",
+    "id": "Pilih tahun B",
+    "ur": "سال B منتخب کریں"
+  },
+  "Escolha dois anos distintos.": {
+    "es": "Elija dos años distintos.",
+    "fr": "Choisissez deux années différentes.",
+    "zh": "请选择两个不同年份。",
+    "hi": "दो अलग वर्ष चुनें।",
+    "ar": "اختر سنتين مختلفتين.",
+    "bn": "দুটি ভিন্ন বছর বেছে নিন।",
+    "id": "Pilih dua tahun berbeda.",
+    "ur": "دو مختلف سال منتخب کریں۔"
+  },
+  "Ano A": {
+    "es": "Año A",
+    "fr": "Année A",
+    "zh": "年份A",
+    "hi": "वर्ष A",
+    "ar": "السنة A",
+    "bn": "বছর A",
+    "id": "Tahun A",
+    "ur": "سال A"
+  },
+  "Ano B": {
+    "es": "Año B",
+    "fr": "Année B",
+    "zh": "年份B",
+    "hi": "वर्ष B",
+    "ar": "السنة B",
+    "bn": "বছর B",
+    "id": "Tahun B",
+    "ur": "سال B"
+  },
+  "Limitações e interpretação científica": {
+    "es": "Limitaciones e interpretación científica",
+    "fr": "Limites et interprétation scientifique",
+    "zh": "局限性与科学解读",
+    "hi": "सीमाएँ और वैज्ञानिक व्याख्या",
+    "ar": "القيود والتفسير العلمي",
+    "bn": "সীমাবদ্ধতা ও বৈজ্ঞানিক ব্যাখ্যা",
+    "id": "Keterbatasan dan penafsiran ilmiah",
+    "ur": "حدود اور سائنسی تشریح"
+  },
+  "Média dos anos disponíveis": {
+    "es": "Media de los años disponibles",
+    "fr": "Moyenne des années disponibles",
+    "zh": "可用年份的均值",
+    "hi": "उपलब्ध वर्षों का औसत",
+    "ar": "متوسط السنوات المتاحة",
+    "bn": "উপলব্ধ বছরগুলির গড়",
+    "id": "Rata-rata tahun yang tersedia",
+    "ur": "دستیاب سالوں کا اوسط"
+  },
+  "0 · menor": {
+    "es": "0 · menor",
+    "fr": "0 · plus faible",
+    "zh": "0 · 较低",
+    "hi": "0 · कम",
+    "ar": "0 · أدنى",
+    "bn": "0 · কম",
+    "id": "0 · lebih rendah",
+    "ur": "0 · کم"
+  },
+  "1 · maior": {
+    "es": "1 · mayor",
+    "fr": "1 · plus élevé",
+    "zh": "1 · 较高",
+    "hi": "1 · अधिक",
+    "ar": "1 · أعلى",
+    "bn": "1 · বেশি",
+    "id": "1 · lebih tinggi",
+    "ur": "1 · زیادہ"
+  },
+  "Nenhum ano com escore disponível. Ausências não equivalem a zero.": {
+    "es": "Ningún año tiene puntuación disponible. Los datos ausentes no equivalen a cero.",
+    "fr": "Aucun score annuel disponible. Les données manquantes ne valent pas zéro.",
+    "zh": "没有可用年度得分。缺失值不等于零。",
+    "hi": "किसी वर्ष का स्कोर उपलब्ध नहीं है। अनुपलब्ध डेटा शून्य के बराबर नहीं है।",
+    "ar": "لا تتوفر درجات لأي سنة. البيانات المفقودة لا تعادل صفراً.",
+    "bn": "কোনো বছরের স্কোর উপলব্ধ নেই। অনুপস্থিত উপাত্ত শূন্যের সমান নয়।",
+    "id": "Tidak ada tahun dengan skor tersedia. Data hilang tidak sama dengan nol.",
+    "ur": "کسی سال کا اسکور دستیاب نہیں۔ مفقود ڈیٹا صفر کے برابر نہیں۔"
+  },
+  "Entenda a metodologia": {
+    "es": "Comprenda la metodología",
+    "fr": "Comprendre la méthodologie",
+    "zh": "理解研究方法",
+    "hi": "कार्यप्रणाली समझें",
+    "ar": "افهم المنهجية",
+    "bn": "পদ্ধতি বুঝুন",
+    "id": "Pahami metodologi",
+    "ur": "طریقۂ کار سمجھیں"
+  },
+  "Carregando e conferindo os resultados científicos…": {
+    "es": "Cargando y verificando los resultados científicos…",
+    "fr": "Chargement et vérification des résultats scientifiques…",
+    "zh": "正在加载并核对科研结果…",
+    "hi": "वैज्ञानिक परिणाम लोड और सत्यापित हो रहे हैं…",
+    "ar": "جارٍ تحميل النتائج العلمية والتحقق منها…",
+    "bn": "বৈজ্ঞানিক ফলাফল লোড ও যাচাই হচ্ছে…",
+    "id": "Memuat dan memeriksa hasil ilmiah…",
+    "ur": "سائنسی نتائج لوڈ اور جانچے جا رہے ہیں…"
+  },
+  "Escore: não liberado.": {
+    "es": "Puntuación: no publicada.",
+    "fr": "Score : non publié.",
+    "zh": "得分：尚未发布。",
+    "hi": "स्कोर: प्रकाशित नहीं।",
+    "ar": "الدرجة: لم تُنشر.",
+    "bn": "স্কোর: প্রকাশিত নয়।",
+    "id": "Skor: belum dipublikasikan.",
+    "ur": "اسکور: جاری نہیں ہوا۔"
+  },
+  "Limitação fiscal": {
+    "es": "Limitación fiscal",
+    "fr": "Limite budgétaire",
+    "zh": "财政局限性",
+    "hi": "राजकोषीय सीमा",
+    "ar": "القيد المالي العام",
+    "bn": "রাজস্বগত সীমাবদ্ধতা",
+    "id": "Keterbatasan fiskal",
+    "ur": "مالیاتی حد"
+  },
+  "Limitação da classificação": {
+    "es": "Limitación de la clasificación",
+    "fr": "Limite de la classification",
+    "zh": "分类局限性",
+    "hi": "वर्गीकरण की सीमा",
+    "ar": "قيد التصنيف",
+    "bn": "শ্রেণিবিন্যাসের সীমাবদ্ধতা",
+    "id": "Keterbatasan klasifikasi",
+    "ur": "درجہ بندی کی حد"
+  },
+  "Limitação da exposição externa": {
+    "es": "Limitación de la exposición externa",
+    "fr": "Limite de l’exposition externe",
+    "zh": "外部暴露指标的局限性",
+    "hi": "बाहरी जोखिम-संपर्क की सीमा",
+    "ar": "قيد التعرض للعوامل الخارجية",
+    "bn": "বাহ্যিক প্রভাবের সংস্পর্শের সীমাবদ্ধতা",
+    "id": "Keterbatasan paparan eksternal",
+    "ur": "بیرونی اثرات سے متاثر ہونے کی حد"
+  },
+  "Códigos dos municípios (IBGE)": {
+    "es": "Códigos de municipios (IBGE)",
+    "fr": "Codes des communes (IBGE)",
+    "zh": "市镇代码（IBGE）",
+    "hi": "नगरपालिका कोड (IBGE)",
+    "ar": "رموز البلديات (IBGE)",
+    "bn": "পৌরসভার কোড (IBGE)",
+    "id": "Kode munisipalitas (IBGE)",
+    "ur": "بلدیات کے کوڈ (IBGE)"
+  },
+  "1. Concentração produtiva (CP)": {
+    "es": "1. Concentración productiva (CP)",
+    "fr": "1. Concentration productive (CP)",
+    "zh": "1. 生产集中度 (CP)",
+    "hi": "1. उत्पादन संकेंद्रण (CP)",
+    "ar": "1. التركز الإنتاجي (CP)",
+    "bn": "1. উৎপাদন কেন্দ্রীভবন (CP)",
+    "id": "1. Konsentrasi produksi (CP)",
+    "ur": "1. پیداواری ارتکاز (CP)"
+  },
+  "2. Fragilidade fiscal (FF)": {
+    "es": "2. Fragilidad fiscal (FF)",
+    "fr": "2. Fragilité budgétaire (FF)",
+    "zh": "2. 财政脆弱性 (FF)",
+    "hi": "2. राजकोषीय कमजोरी (FF)",
+    "ar": "2. الهشاشة المالية العامة (FF)",
+    "bn": "2. রাজস্বগত ভঙ্গুরতা (FF)",
+    "id": "2. Kerapuhan fiskal (FF)",
+    "ur": "2. مالیاتی کمزوری (FF)"
+  },
+  "3. Baixa sofisticação setorial (BSOF)": {
+    "es": "3. Baja sofisticación sectorial (BSOF)",
+    "fr": "3. Faible sophistication sectorielle (BSOF)",
+    "zh": "3. 低产业复杂程度 (BSOF)",
+    "hi": "3. क्षेत्रीय परिष्कार का निम्न स्तर (BSOF)",
+    "ar": "3. انخفاض التطور القطاعي (BSOF)",
+    "bn": "3. খাতগত পরিশীলনের নিম্ন মাত্রা (BSOF)",
+    "id": "3. Rendahnya kecanggihan sektoral (BSOF)",
+    "ur": "3. شعبہ جاتی ترقی یافتگی کی کم سطح (BSOF)"
+  },
+  "4. Exposição externa (DEXT)": {
+    "es": "4. Exposición externa (DEXT)",
+    "fr": "4. Exposition externe (DEXT)",
+    "zh": "4. 外部暴露程度 (DEXT)",
+    "hi": "4. बाहरी जोखिमों के प्रति अनावरण (DEXT)",
+    "ar": "4. التعرض للعوامل الخارجية (DEXT)",
+    "bn": "4. বাহ্যিক প্রভাবের সংস্পর্শ (DEXT)",
+    "id": "4. Paparan eksternal (DEXT)",
+    "ur": "4. بیرونی عوامل سے متاثر ہونے کی سطح (DEXT)"
+  },
+  "/ Consulta Municipal": {
+    "es": "/ Consulta municipal",
+    "fr": "/ Exploration municipale",
+    "zh": "/ 市镇查询",
+    "hi": "/ नगरपालिका खोज",
+    "ar": "/ استكشاف البلديات",
+    "bn": "/ পৌরসভা অনুসন্ধান",
+    "id": "/ Eksplorasi munisipalitas",
+    "ur": "/ بلدیاتی تلاش"
+  },
+  "/ Metodologia": {
+    "es": "/ Metodología",
+    "fr": "/ Méthodologie",
+    "zh": "/ 研究方法",
+    "hi": "/ कार्यप्रणाली",
+    "ar": "/ المنهجية",
+    "bn": "/ পদ্ধতি",
+    "id": "/ Metodologi",
+    "ur": "/ طریقۂ کار"
+  },
+  "/ Dados": {
+    "es": "/ Datos",
+    "fr": "/ Données",
+    "zh": "/ 数据",
+    "hi": "/ डेटा",
+    "ar": "/ البيانات",
+    "bn": "/ উপাত্ত",
+    "id": "/ Data",
+    "ur": "/ اعداد و شمار"
+  },
+  "/ Comparador": {
+    "es": "/ Comparador",
+    "fr": "/ Comparateur",
+    "zh": "/ 比较",
+    "hi": "/ तुलना",
+    "ar": "/ المقارنة",
+    "bn": "/ তুলনা",
+    "id": "/ Perbandingan",
+    "ur": "/ موازنہ"
+  },
+  "/ Perguntas e Respostas": {
+    "es": "/ Preguntas y respuestas",
+    "fr": "/ Questions et réponses",
+    "zh": "/ 问答",
+    "hi": "/ प्रश्न और उत्तर",
+    "ar": "/ أسئلة وأجوبة",
+    "bn": "/ প্রশ্ন ও উত্তর",
+    "id": "/ Tanya jawab",
+    "ur": "/ سوال و جواب"
+  },
+  "/ Sobre": {
+    "es": "/ Acerca de",
+    "fr": "/ À propos",
+    "zh": "/ 关于",
+    "hi": "/ परिचय",
+    "ar": "/ حول المشروع",
+    "bn": "/ পরিচিতি",
+    "id": "/ Tentang",
+    "ur": "/ تعارف"
+  },
+  "/ Contato": {
+    "es": "/ Contacto",
+    "fr": "/ Contact",
+    "zh": "/ 联系",
+    "hi": "/ संपर्क",
+    "ar": "/ اتصل بنا",
+    "bn": "/ যোগাযোগ",
+    "id": "/ Kontak",
+    "ur": "/ رابطہ"
+  },
+  "/ Privacidade": {
+    "es": "/ Privacidad",
+    "fr": "/ Confidentialité",
+    "zh": "/ 隐私",
+    "hi": "/ गोपनीयता",
+    "ar": "/ الخصوصية",
+    "bn": "/ গোপনীয়তা",
+    "id": "/ Privasi",
+    "ur": "/ رازداری"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
