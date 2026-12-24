@@ -1,0 +1,16 @@
+
+#iveem-language-control{position:relative;flex:none;display:inline-block;color:var(--ink,inherit);font:inherit}
+#iveem-language-control>summary{display:flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:6px;border:1px solid var(--control,#667d91);border-radius:9px;cursor:pointer;list-style:none;font-size:.8rem;white-space:nowrap;color:inherit}
+#iveem-language-control>summary::-webkit-details-marker{display:none}
+#iveem-language-control .iveem-language-options{position:absolute;z-index:80;right:0;top:calc(100% + 8px);width:min(290px,calc(100vw - 24px));display:grid;gap:10px;padding:12px;background:var(--surface,#fff);color:var(--ink,#17283d);border:1px solid var(--control,#667d91);border-radius:10px;box-shadow:0 8px 24px #0003}
+#iveem-language-control:not([open]) .iveem-language-options{display:none}
+#iveem-language-control select,#iveem-language-control button{width:100%;min-height:44px;color:inherit;background:var(--surface,#fff);font:inherit;border:1px solid var(--control,#667d91);border-radius:6px;padding:6px}
+#iveem-language-control a{white-space:normal!important;color:inherit;text-decoration:underline;font-size:.875rem}
+#iveem-language-control small{font-size:.78rem;line-height:1.4}
+#iveem-language-control [hidden]{display:none!important}
+#iveem-language-note{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 16px;background:var(--surface,#fff);color:var(--ink,#17283d);border-bottom:1px solid var(--line,#aaa);font-size:.84rem;text-align:center}
+#iveem-language-note[hidden]{display:none}
+#iveem-language-note button{background:transparent;border:1px solid var(--control,#667d91);border-radius:6px;color:inherit;min-height:32px;cursor:pointer}
+@media(max-width:1100px){.header .wrap>#iveem-language-control{order:1;position:static}.header .wrap>#iveem-language-control .iveem-language-options{top:64px;right:0}.header .wrap>#iveem-language-control>summary{min-height:44px;padding:5px;gap:3px}}
+@media(max-width:420px){.header .wrap>#iveem-language-control>summary span{display:none}.header .wrap>#iveem-language-control>summary{min-width:38px}.header .wrap>.theme-control>summary{gap:3px}.header .wrap{column-gap:4px}}
+@media(min-width:1101px) and (max-width:1450px){.header .nav>#iveem-language-control>summary span{display:none}.header .nav{gap:6px!important}}
