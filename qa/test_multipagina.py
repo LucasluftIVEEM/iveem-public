@@ -31,6 +31,30 @@ with sync_playwright() as p:
         page.locator("#assistant-close").click()
         assert not errors, (route, errors)
         print("OK", route, flush=True)
+    # Navegação interna: clique normal mantém uma única aba e respeita o histórico.
+    page.goto(BASE+"/", wait_until="networkidle")
+    for route in ROUTES[1:-1]:
+        previous = page.url
+        link = page.locator(f'#main-nav a[data-nav-route="{route}"]')
+        assert link.get_attribute("target") in (None, "", "_self"), route
+        link.click()
+        expect(page).to_have_url(BASE+route)
+        assert len(context.pages) == 1, ("nova aba", route)
+        page.go_back(wait_until="domcontentloaded")
+        expect(page).to_have_url(previous)
+        assert len(context.pages) == 1
+    previous = page.url
+    page.locator('#indice a[href="/metodologia/#metodologia-cp"]').click()
+    expect(page).to_have_url(BASE+"/metodologia/#metodologia-cp")
+    assert len(context.pages) == 1
+    page.go_back(wait_until="domcontentloaded")
+    expect(page).to_have_url(previous)
+    page.locator('footer a[href="/privacidade/#privacidade"]').click()
+    expect(page).to_have_url(BASE+"/privacidade/#privacidade")
+    assert len(context.pages) == 1
+    page.go_back(wait_until="domcontentloaded")
+    expect(page).to_have_url(previous)
+    print("OK: navegação interna em uma única aba e botão Voltar.", flush=True)
     page.goto(BASE+"/", wait_until="networkidle")
     expect(page.locator("#home-map svg path.map-shape")).to_have_count(399)
     expect(page.locator("#municipio option")).to_have_count(400)
