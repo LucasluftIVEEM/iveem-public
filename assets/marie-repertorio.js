@@ -1416,5 +1416,637 @@ window.IVEEM_MARIE_REPERTOIRE = [
     "a": "Lucas relata estar escrevendo um livro sobre sua trajetória para transmitir às futuras gerações uma mensagem de educação, perseverança e possibilidades de transformação. Não há título, data de publicação ou disponibilidade comercial confirmados.",
     "objection": "Não invento informações sobre uma obra em elaboração.",
     "href": "#sobre"
+  },
+  {
+    "id": "M119",
+    "category": "Interpretação",
+    "q": "Por que vulnerabilidade e pobreza podem divergir?",
+    "aliases": [
+      "uma cidade pobre pode ser pouco vulnerável estruturalmente?",
+      "pobreza e vulnerabilidade estrutural são sinônimos?",
+      "como distinguir renda baixa de fragilidade estrutural?",
+      "renda das famílias e iveem medem a mesma coisa?"
+    ],
+    "a": "Pobreza descreve insuficiência de recursos; vulnerabilidade estrutural descreve características que podem ampliar perdas diante de choques. Uma cidade pobre pode ser diversificada e uma rica pode depender de poucos setores.",
+    "objection": "Nenhum dos conceitos substitui o outro. Examine medidas de renda e pobreza em conjunto.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M120",
+    "category": "Interpretação",
+    "q": "O IVEEM distingue exposição, sensibilidade e adaptação?",
+    "aliases": [
+      "o índice separa choque e capacidade adaptativa?",
+      "sensibilidade econômica é igual a exposição?",
+      "capacidade de adaptação foi medida diretamente?",
+      "quais aspectos do risco estrutural estão no iveem?"
+    ],
+    "a": "Exposição é contato com um choque, sensibilidade é a resposta potencial e adaptação envolve capacidade de ajuste. As quatro dimensões são proxies estruturais, não medidas completas desses componentes.",
+    "objection": "Sem medida direta de adaptação, não se pode concluir quanto tempo levaria a recuperação.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M121",
+    "category": "Interpretação",
+    "q": "Como diferenciar vulnerabilidade de volatilidade observada?",
+    "aliases": [
+      "instabilidade histórica equivale a fragilidade estrutural?",
+      "o iveem calcula variância do crescimento?",
+      "uma economia estável pode ter risco estrutural?",
+      "vulnerabilidade é o desvio padrão do pib?"
+    ],
+    "a": "Volatilidade descreve flutuações observadas. O IVEEM agrega características que podem estar associadas a resultados adversos. Uma economia pode permanecer estável por anos apesar da dependência setorial.",
+    "objection": "A associação entre estrutura e volatilidade requer teste empírico.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M122",
+    "category": "Interpretação",
+    "q": "O que fazer quando as quatro dimensões caminham em direções opostas?",
+    "aliases": [
+      "dimensões do iveem se contradizem e agora?",
+      "cp cai e ff sobe como interpretar?",
+      "um componente melhora e outro piora o que significa?",
+      "como ler movimentos divergentes dos subíndices?"
+    ],
+    "a": "Compare primeiro níveis e mudanças de cada dimensão. A queda de uma pode compensar a alta de outra no agregado. Depois investigue os insumos brutos.",
+    "objection": "O agregado pode ocultar deterioração relevante; não demonstra a causa da mudança.",
+    "href": "#resultados"
+  },
+  {
+    "id": "M123",
+    "category": "Interpretação",
+    "q": "Um escore menor pode resultar de piora em outros municípios?",
+    "aliases": [
+      "posição relativa melhora sem progresso local?",
+      "normalização relativa depende dos extremos?",
+      "meu município não mudou mas o escore mudou?",
+      "a referência min max interfere nas comparações?"
+    ],
+    "a": "Se parâmetros min-max forem recalculados em outra base, escores podem mudar mesmo com insumos locais constantes. Dentro da mesma versão, examine a referência documentada e os dados brutos.",
+    "objection": "Mudanças entre versões não equivalem automaticamente a mudanças econômicas.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M124",
+    "category": "Interpretação",
+    "q": "Como interpretar uma mudança pequena sem superestimar sua importância?",
+    "aliases": [
+      "uma variação mínima no índice merece preocupação?",
+      "como avaliar relevância econômica da diferença de escores?",
+      "mudou só um pouquinho no iveem e agora?",
+      "alteração de escore garante mudança estrutural?"
+    ],
+    "a": "Examine magnitude, qualidade dos dados, trajetória e dimensões responsáveis. O escore não tem unidade monetária nem tradução automática em empregos.",
+    "objection": "Sem análise de incerteza ou sensibilidade, pequenas diferenças podem não ser robustas.",
+    "href": "#resultados"
+  },
+  {
+    "id": "M125",
+    "category": "Interpretação",
+    "q": "Posso comparar uma capital com uma cidade pequena?",
+    "aliases": [
+      "faz sentido comparar municípios de portes muito diferentes?",
+      "como considerar tamanho populacional ao ler o iveem?",
+      "comparação capital interior pelo índice é justa?",
+      "municípios pequenos precisam de referência própria?"
+    ],
+    "a": "É possível comparar escores da mesma metodologia, mas considere porte, estrutura setorial e integração regional. Examine também municípios semelhantes.",
+    "objection": "Escala comum não elimina heterogeneidade estrutural.",
+    "href": "#resultados"
+  },
+  {
+    "id": "M126",
+    "category": "Interpretação",
+    "q": "A média estadual representa o município típico?",
+    "aliases": [
+      "a média do paraná esconde diferenças locais?",
+      "média municipal é igual à mediana?",
+      "a média estadual considera população?",
+      "curitiba tem o mesmo peso que municípios pequenos na média?"
+    ],
+    "a": "A média municipal não ponderada dá igual peso aos municípios com escore disponível. Não equivale à mediana, à média populacional ou a um índice calculado de insumos estaduais agregados.",
+    "objection": "Consulte distribuição e dispersão; nenhum município precisa ter o valor médio.",
+    "href": "#resultados"
+  },
+  {
+    "id": "M127",
+    "category": "Métodos",
+    "q": "Por que correlação alta entre dimensões merece atenção?",
+    "aliases": [
+      "dimensões correlacionadas contam a mesma coisa duas vezes?",
+      "redundância entre componentes do iveem",
+      "como diagnosticar dupla contagem num índice?",
+      "correlação entre pilares invalida o índice?"
+    ],
+    "a": "Correlação alta pode indicar mecanismos compartilhados ou redundância. Examine teoria, correlações, pesos efetivos e exclusão de componentes.",
+    "objection": "Correlação baixa também não prova validade ou independência.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M128",
+    "category": "Métodos",
+    "q": "Qual a diferença entre peso nominal e influência efetiva?",
+    "aliases": [
+      "peso igual significa contribuição igual à variância?",
+      "como um pilar domina mesmo com peso de um quarto?",
+      "dimensões têm a mesma importância estatística?",
+      "variância e covariância afetam o peso efetivo?"
+    ],
+    "a": "O peso nominal é o coeficiente de agregação. A influência na dispersão depende também das variâncias e covariâncias dos componentes.",
+    "objection": "Influência estatística não equivale a prioridade econômica ou política.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M129",
+    "category": "Métodos",
+    "q": "Uma média geométrica mudaria a interpretação do IVEEM?",
+    "aliases": [
+      "por que testar agregação geométrica?",
+      "produto dos subíndices em vez de média aritmética",
+      "como reduzir compensação entre dimensões?",
+      "qual o problema da média geométrica com zeros?"
+    ],
+    "a": "A média geométrica reage diferentemente ao desequilíbrio. Com escores de vulnerabilidade, um zero pode colapsar o produto e ocultar outras fragilidades.",
+    "objection": "Uma alternativa exige justificar orientação, escala, zeros e sensibilidade.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M130",
+    "category": "Métodos",
+    "q": "O que mudaria com normalização por escores z?",
+    "aliases": [
+      "padronizar com média e desvio padrão em vez de min max",
+      "z score é alternativa ao iveem?",
+      "por que um escore padronizado pode ser negativo?",
+      "comparar normalização z com min max"
+    ],
+    "a": "O escore z subtrai a média e divide pelo desvio-padrão. Expressa distância em desvios-padrão e não fica restrito a zero e um.",
+    "objection": "Média e desvio-padrão também são sensíveis a extremos; padronizar não valida o índice.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M131",
+    "category": "Métodos",
+    "q": "Quando a winsorização seria justificável?",
+    "aliases": [
+      "limitar valores extremos melhora o iveem?",
+      "winsorizar é apagar observações?",
+      "como tratar outliers sem esconder evidências?",
+      "cortar extremos altera a posição municipal?"
+    ],
+    "a": "Winsorizar limita valores nas caudas sem excluir observações. Pode ser teste de sensibilidade quando extremos dominam a escala. Documente limiares e compare com a base original.",
+    "objection": "Um extremo legítimo pode revelar vulnerabilidade importante; não presuma erro.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M132",
+    "category": "Métodos",
+    "q": "O que significa estabilidade de classificação entre métodos?",
+    "aliases": [
+      "rankings parecidos provam validade do construto?",
+      "como interpretar estabilidade de posições?",
+      "concordância ordinal entre versões é suficiente?",
+      "robustez de ranking garante previsão de crises?"
+    ],
+    "a": "Estabilidade indica que posições resistem às alternativas testadas. Examine correlações ordinais e mudanças na distribuição das posições.",
+    "objection": "Métodos estáveis podem compartilhar viés; validade conceitual e preditiva exigem evidência adicional.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M133",
+    "category": "Métodos",
+    "q": "Como uma análise multicritério poderia complementar o índice?",
+    "aliases": [
+      "posso usar critérios não compensatórios para municípios?",
+      "comparação multicritério sem somar dimensões",
+      "dominância de pareto entre cidades no iveem",
+      "vale examinar os quatro pilares sem agregação?"
+    ],
+    "a": "Compare perfis completos ou use regras de dominância. Com escores orientados para vulnerabilidade, um perfil domina outro favoravelmente se não for pior em nenhuma dimensão e for melhor em ao menos uma.",
+    "objection": "Muitos perfis são incomparáveis; forçar uma ordem pode ocultar escolhas de valor.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M134",
+    "category": "Métodos",
+    "q": "O que seria uma análise de incerteza para índice composto?",
+    "aliases": [
+      "há como medir incerteza dos escores?",
+      "simular diferentes pesos e normalizações",
+      "como avaliar intervalo de posição municipal?",
+      "qual a diferença entre sensibilidade e incerteza do índice?"
+    ],
+    "a": "Pode-se variar parâmetros plausíveis, tratamentos e agregação e observar a distribuição dos escores. Separe incerteza de mensuração de escolhas metodológicas quando possível.",
+    "objection": "Intervalos de simulação não são automaticamente intervalos de confiança.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M135",
+    "category": "Econometria",
+    "q": "O que é um contrafactual na avaliação de política municipal?",
+    "aliases": [
+      "como saber o que aconteceria sem uma política?",
+      "qual o cenário alternativo para avaliar um programa?",
+      "comparar antes e depois identifica impacto?",
+      "município tratado e contrafactual o que significa?"
+    ],
+    "a": "É o resultado que teria ocorrido sem a intervenção para a mesma unidade e período. Como não é observado diretamente, desenhos de avaliação buscam aproximá-lo.",
+    "objection": "Evolução antes e depois não identifica sozinha impacto causal.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M136",
+    "category": "Econometria",
+    "q": "Como diferenças em diferenças poderia ser usada em estudos municipais?",
+    "aliases": [
+      "diferenças em diferenças serve para avaliar políticas locais?",
+      "como comparar mudança em cidades tratadas e controles?",
+      "o que é hipótese de tendências paralelas?",
+      "did pode identificar efeito de um programa sobre o emprego?"
+    ],
+    "a": "Compara mudanças entre unidades tratadas e de comparação. Sob hipóteses como tendências paralelas sem tratamento e ausência de antecipação, pode identificar efeitos. Adoção escalonada requer estimadores adequados.",
+    "objection": "Verifique tendências prévias, choques simultâneos, heterogeneidade e transbordamentos.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M137",
+    "category": "Econometria",
+    "q": "O que efeitos fixos municipais conseguem controlar?",
+    "aliases": [
+      "efeitos fixos retiram características constantes das cidades?",
+      "painel com efeitos fixos resolve endogeneidade?",
+      "o que controlar com efeitos fixos de ano e município?",
+      "regressão municipal elimina todos os confundidores?"
+    ],
+    "a": "Efeitos fixos municipais absorvem características invariantes; efeitos de ano absorvem choques comuns. Não eliminam confundidores variáveis no tempo, simultaneidade ou erro de mensuração.",
+    "objection": "O modelo ainda precisa de hipóteses de identificação e variação adequada.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M138",
+    "category": "Econometria",
+    "q": "Por que separar teste exploratório de confirmatório?",
+    "aliases": [
+      "qual a diferença entre hipótese prévia e hipótese após os dados?",
+      "descobrir padrão e testar no mesmo conjunto",
+      "análise exploratória é proibida?",
+      "como evitar transformar descoberta em previsão?"
+    ],
+    "a": "Explorar é legítimo para formular hipóteses. Confirmar requer critérios independentes ou novas evidências. Documente a ordem das decisões e, quando viável, valide em dados reservados.",
+    "objection": "Hipóteses adaptadas aos resultados podem parecer mais fortes quando testadas na mesma amostra.",
+    "href": "#transparencia"
+  },
+  {
+    "id": "M139",
+    "category": "Econometria",
+    "q": "O que é erro de mensuração em variáveis municipais?",
+    "aliases": [
+      "dado declarado incorretamente afeta regressão?",
+      "proxy imprecisa pode enviesar estimativas?",
+      "registro administrativo contém erro?",
+      "como distinguir erro de medida e ausência de dado?"
+    ],
+    "a": "É a diferença entre medida observada e valor de interesse. Pode decorrer de classificação, cobertura, declaração ou mudanças metodológicas.",
+    "objection": "O erro não gera necessariamente apenas atenuação; o viés depende do processo de mensuração.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M140",
+    "category": "Econometria",
+    "q": "Como interpretar significância sem relevância econômica?",
+    "aliases": [
+      "um resultado significativo pode ser pequeno demais?",
+      "p valor baixo garante efeito importante?",
+      "diferença estatística versus importância econômica",
+      "amostra grande pode tornar efeito trivial significativo?"
+    ],
+    "a": "Significância informa evidência contra uma hipótese sob certas condições. Relevância econômica depende de magnitude, unidade, incerteza, custo e contexto.",
+    "objection": "P-valor baixo não prova causalidade ou utilidade política.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M141",
+    "category": "Econometria",
+    "q": "O que significa avaliar capacidade discriminatória de um índice?",
+    "aliases": [
+      "distinguir municípios que sofreram contração é prever crises?",
+      "discriminação e calibração são iguais?",
+      "ordenar riscos significa conhecer probabilidades?",
+      "um índice pode discriminar sem estimar risco absoluto?"
+    ],
+    "a": "Discriminação separa ou ordena unidades com desfechos distintos. Calibração avalia correspondência entre probabilidades estimadas e frequências observadas. O IVEEM não é probabilidade calibrada.",
+    "objection": "Discriminação histórica não garante previsão futura.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M142",
+    "category": "Econometria",
+    "q": "Por que considerar dependência entre municípios vizinhos?",
+    "aliases": [
+      "choques regionais tornam observações dependentes?",
+      "erros correlacionados espacialmente afetam inferência?",
+      "municípios próximos compartilham choques?",
+      "como a interdependência regional afeta o tamanho amostral efetivo?"
+    ],
+    "a": "Vizinhos podem compartilhar mercados, infraestrutura e choques. A dependência pode reduzir informação independente e afetar erros-padrão e testes.",
+    "objection": "Detectar dependência não identifica seu mecanismo causal.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M143",
+    "category": "Econometria",
+    "q": "O que é teste de falsificação em pesquisa econômica?",
+    "aliases": [
+      "qual o papel de um desfecho placebo?",
+      "como usar um período sem tratamento para testar hipóteses?",
+      "teste de falsificação garante causalidade?",
+      "como um controle negativo ajuda na identificação?"
+    ],
+    "a": "Verifica implicações que não deveriam aparecer sob a interpretação proposta, como certos efeitos anteriores à intervenção. Resultados inesperados podem revelar falhas.",
+    "objection": "Passar num placebo não prova todas as hipóteses; falhar exige investigação.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M144",
+    "category": "Estrutura produtiva",
+    "q": "O que é diversidade relacionada entre atividades?",
+    "aliases": [
+      "setores parecidos ajudam na transferência de conhecimento?",
+      "diversificação relacionada e não relacionada",
+      "o que significa related variety na economia regional?",
+      "atividades complementares tornam adaptação mais fácil?"
+    ],
+    "a": "Atividades relacionadas compartilham competências e podem facilitar aprendizado e mobilidade. Diversidade não relacionada pode reduzir exposição a choques comuns.",
+    "objection": "Setores relacionados também podem sofrer um mesmo choque; HHI não distingue essas relações.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M145",
+    "category": "Estrutura produtiva",
+    "q": "O que são economias de aglomeração?",
+    "aliases": [
+      "por que empresas se concentram numa região?",
+      "proximidade entre firmas pode aumentar produtividade?",
+      "vantagens de um polo produtivo especializado",
+      "mercado de trabalho compartilhado entre empresas"
+    ],
+    "a": "Proximidade facilita fornecedores, trabalho especializado e conhecimento, mas pode criar dependência e congestionamento.",
+    "objection": "Desconcentrar atividades não é necessariamente eficiente; compare benefícios e riscos.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M146",
+    "category": "Estrutura produtiva",
+    "q": "Como a concentração em uma grande empresa difere da concentração setorial?",
+    "aliases": [
+      "uma empresa dominante aparece no hhi setorial?",
+      "duas cidades com mesmo setor podem ter estruturas empresariais distintas?",
+      "risco de dependência de um empregador único",
+      "concentração por firma é igual a concentração por cnae?"
+    ],
+    "a": "O HHI por CNAE mede distribuição setorial dos vínculos, não por estabelecimento ou grupo econômico. Um setor dominante pode ter muitas empresas ou uma só.",
+    "objection": "Dependência de empregadores exige dados por firma com proteção adequada.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M147",
+    "category": "Estrutura produtiva",
+    "q": "O que é encadeamento produtivo local?",
+    "aliases": [
+      "fornecedores locais podem transmitir choques?",
+      "efeitos indiretos de uma indústria na cidade",
+      "cadeia produtiva e fragilidade municipal",
+      "compras entre setores ajudam a interpretar vulnerabilidade?"
+    ],
+    "a": "Encadeamentos são relações de compra, venda e dependência entre atividades. Choques numa indústria podem atingir fornecedores e serviços locais.",
+    "objection": "IVEEM não estima multiplicadores ou fluxos completos entre setores.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M148",
+    "category": "Finanças públicas",
+    "q": "Uma transferência pública pode funcionar como estabilizador?",
+    "aliases": [
+      "transferências amortecem choques locais?",
+      "receitas intergovernamentais podem proteger uma prefeitura?",
+      "fpm pode reduzir volatilidade fiscal?",
+      "dependência fiscal significa risco de perda imediata de receita?"
+    ],
+    "a": "Transferências previsíveis podem sustentar serviços e amortecer queda de receitas próprias. Estabilidade depende das regras e bases de arrecadação.",
+    "objection": "Dependência fiscal e volatilidade são conceitos distintos; FF não mede capacidade financeira imediata.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M149",
+    "category": "Finanças públicas",
+    "q": "Por que capacidade fiscal e esforço tributário são diferentes?",
+    "aliases": [
+      "arrecadar pouco prova falta de esforço da prefeitura?",
+      "potencial de arrecadação é igual à receita observada?",
+      "base tributária pequena limita autonomia?",
+      "como separar capacidade de arrecadar de esforço fiscal?"
+    ],
+    "a": "Capacidade depende de base econômica e regras. Esforço descreve quanto dessa capacidade é mobilizada. Receita observada combina fatores administrativos e conjunturais.",
+    "objection": "Não atribua fragilidade à incompetência de gestores sem evidência.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M150",
+    "category": "Finanças públicas",
+    "q": "O IVEEM mede liquidez da prefeitura?",
+    "aliases": [
+      "escore fiscal informa caixa disponível?",
+      "ff indica dívida de curto prazo?",
+      "vulnerabilidade estrutural e solvência são iguais?",
+      "posso inferir capacidade de pagar servidores pela ff?"
+    ],
+    "a": "FF é estrutural, não balanço de liquidez, dívida ou solvência. Consulte demonstrativos fiscais, caixa e passivos para avaliar obrigações.",
+    "objection": "Não diagnostique insolvência apenas pelo índice.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M151",
+    "category": "Finanças públicas",
+    "q": "Aumentar receitas próprias é sempre desejável?",
+    "aliases": [
+      "maior autonomia fiscal justifica qualquer aumento de tributo?",
+      "a prefeitura deve elevar impostos para melhorar o escore?",
+      "como equilibrar arrecadação e atividade econômica?",
+      "reduzir ff pode gerar custos aos contribuintes?"
+    ],
+    "a": "Receita própria pode ampliar autonomia, mas tributos têm custos distributivos e econômicos. Alternativas incluem aprimorar cadastro, conformidade e eficiência, respeitando a legislação.",
+    "objection": "Avalie bem-estar, equidade e custo, não apenas o índice.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M152",
+    "category": "Exposição externa",
+    "q": "Diversificar mercados de exportação reduz todos os riscos?",
+    "aliases": [
+      "vender para vários países protege de qualquer crise?",
+      "concentração de destinos e produtos são diferentes?",
+      "diversificação geográfica das exportações",
+      "mercados externos correlacionados sofrem choques juntos?"
+    ],
+    "a": "Diversificar destinos pode reduzir dependência de comprador, mas não elimina choques comuns de preço, logística ou demanda. Diversificar produtos é outra dimensão.",
+    "objection": "Observe composição e destinos das exportações; DEXT não mede todo risco específico.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M153",
+    "category": "Exposição externa",
+    "q": "Como preços internacionais afetam uma economia exportadora?",
+    "aliases": [
+      "queda no preço da commodity pode afetar emprego local?",
+      "aumento de preço externo garante prosperidade municipal?",
+      "choque de termos de troca e economia regional",
+      "exportação em valor pode crescer sem aumento de volume?"
+    ],
+    "a": "Preços afetam receita exportadora mesmo com volume constante. Repercussões em produção, emprego e arrecadação dependem de contratos, custos, câmbio e encadeamentos.",
+    "objection": "Variação do valor exportado não prova alteração de volume ou causalidade.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M154",
+    "category": "Exposição externa",
+    "q": "Por que a exposição cambial de empresas é heterogênea?",
+    "aliases": [
+      "dólar alto beneficia toda cidade exportadora?",
+      "câmbio afeta exportadores e insumos importados",
+      "desvalorização do real sempre melhora exportações?",
+      "custos importados podem neutralizar ganho cambial?"
+    ],
+    "a": "Depreciação pode elevar receitas em reais de exportadores, mas também custos de insumos importados e dívidas em moeda estrangeira. O efeito depende de contratos e quantidades.",
+    "objection": "DEXT não identifica exposição cambial líquida por empresa.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M155",
+    "category": "Sofisticação",
+    "q": "O que é capacidade tecnológica de uma região?",
+    "aliases": [
+      "tecnologia local é igual ao setor em que a firma atua?",
+      "competências tecnológicas dentro de uma atividade",
+      "uma indústria tradicional pode ter processos avançados?",
+      "classificação setorial capta inovação dentro das empresas?"
+    ],
+    "a": "Envolve habilidades, processos, equipamentos e conhecimento. Classificação setorial é aproximação e não observa toda variação entre firmas.",
+    "objection": "Não use classificação de sofisticação para julgar competência individual.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M156",
+    "category": "Sofisticação",
+    "q": "Por que diversificação produtiva não garante sofisticação?",
+    "aliases": [
+      "muitos setores podem ser pouco sofisticados?",
+      "variedade de atividades e conhecimento produtivo são distintos?",
+      "cp baixa significa bsof baixa?",
+      "uma economia diversificada pode ter baixa capacidade tecnológica?"
+    ],
+    "a": "Diversificação descreve distribuição entre atividades; sofisticação considera outra característica da composição. Uma cidade diversificada pode ter predominância de setores menos sofisticados.",
+    "objection": "As dimensões podem divergir e têm limitações próprias.",
+    "href": "#metodologia"
+  },
+  {
+    "id": "M157",
+    "category": "Dados e replicação",
+    "q": "Como distinguir revisão estatística de erro científico?",
+    "aliases": [
+      "uma revisão de dados significa fraude?",
+      "corrigir uma série invalida toda a pesquisa?",
+      "por que versões de uma base oficial mudam?",
+      "como registrar alteração de fonte ou cálculo?"
+    ],
+    "a": "Revisões podem corrigir declarações, classificação ou cálculos. Documente origem, data, método, impacto e versão. Corrija erros com transparência.",
+    "objection": "Revisão pode alterar conclusões; não presuma intenção fraudulenta.",
+    "href": "#transparencia"
+  },
+  {
+    "id": "M158",
+    "category": "Dados e replicação",
+    "q": "O que deve constar num pacote de replicação?",
+    "aliases": [
+      "como reproduzir o índice de ponta a ponta?",
+      "quais arquivos ajudam a repetir uma análise municipal?",
+      "script dados dicionário e versões para replicação",
+      "como documentar ambiente computacional da pesquisa?"
+    ],
+    "a": "Inclua fontes acessíveis, dicionário, scripts, dependências, versões, instruções, tratamentos e resultados esperados, respeitando restrições legais.",
+    "objection": "Disponibilidade parcial de arquivos não comprova replicabilidade integral.",
+    "href": "#transparencia"
+  },
+  {
+    "id": "M159",
+    "category": "Dados e replicação",
+    "q": "O que é rastreabilidade de dados públicos?",
+    "aliases": [
+      "como rastrear cada indicador até a fonte original?",
+      "proveniência e linhagem dos dados",
+      "qual a diferença entre fonte original e arquivo processado?",
+      "como auditar a transformação de uma variável?"
+    ],
+    "a": "Conecta resultado à fonte, data de extração, filtros, transformações, versões e identificadores. Permite investigar divergências.",
+    "objection": "Hash verifica integridade dos bytes, não autentica sozinho origem ou correção.",
+    "href": "#transparencia"
+  },
+  {
+    "id": "M160",
+    "category": "Políticas públicas",
+    "q": "Como priorizar intervenções com orçamento municipal limitado?",
+    "aliases": [
+      "qual dimensão deveria receber recursos primeiro?",
+      "como escolher políticas sem olhar só o pior escore?",
+      "priorizar pelo custo benefício em vez do ranking",
+      "uma prefeitura deve agir no maior subíndice?"
+    ],
+    "a": "Use indicadores para levantar hipóteses, avalie necessidades, competência legal, eficácia, custo, capacidade administrativa e impactos distributivos. Compare alternativas, inclusive não agir imediatamente.",
+    "objection": "Maior dimensão não é necessariamente a de maior retorno marginal.",
+    "href": "#resultados"
+  },
+  {
+    "id": "M161",
+    "category": "Políticas públicas",
+    "q": "Como acompanhar uma política sem confundir monitoramento com avaliação causal?",
+    "aliases": [
+      "acompanhar indicadores prova resultado de um programa?",
+      "monitoramento de metas versus avaliação de impacto",
+      "como definir linha de base de política municipal?",
+      "o escore mudou depois da política então ela funcionou?"
+    ],
+    "a": "Monitoramento registra execução e resultados. Impacto exige estimar o contrafactual. Defina linha de base, metas, indicadores intermediários e horizonte.",
+    "objection": "Melhora posterior pode decorrer de tendências, outros programas ou choques.",
+    "href": "#resultados"
+  },
+  {
+    "id": "M162",
+    "category": "Debate científico",
+    "q": "Como apresentar uma crítica científica construtiva ao IVEEM?",
+    "aliases": [
+      "quero questionar uma escolha metodológica do índice",
+      "como enviar uma objeção com evidências?",
+      "que tipo de crítica ajuda a melhorar a pesquisa?",
+      "discordo do método e quero fundamentar minha posição",
+      "como propor uma hipótese rival ao iveem?"
+    ],
+    "a": "Críticas fundamentadas são bem-vindas! Identifique a afirmação ou fórmula, explique o mecanismo alternativo, indique evidências verificáveis e proponha um teste que distinga hipóteses. Você pode enviar a crítica ao autor.",
+    "objection": "Não é preciso aceitar a interpretação do autor; evidência contrária pode exigir revisão.",
+    "href": "#contato"
+  },
+  {
+    "id": "M163",
+    "category": "Debate científico",
+    "q": "O que a Marie faz quando não tem evidência suficiente?",
+    "aliases": [
+      "você admite que não sabe uma resposta?",
+      "como a assistente lida com uma objeção nova?",
+      "a marie pode verificar artigos que eu indicar?",
+      "você consegue refutar qualquer argumento?",
+      "a assistente consegue mudar de opinião durante um debate?"
+    ],
+    "a": "Sou uma assistente baseada em regras e respostas editoriais. Posso apresentar contrapontos previstos, esclarecer conceitos e indicar documentação, mas não leio artigos enviados em tempo real nem avalio livremente toda hipótese inédita. Quando faltar suporte, admito a limitação e encaminho a questão ao autor.",
+    "objection": "Resposta confiante não substitui verificação. Cordialidade não significa concordância científica.",
+    "href": "#contato"
   }
 ];
