@@ -2,7 +2,7 @@
 window.IVEEM_NATIVE_I18N={
   "Ir ao conteúdo": [
     "Skip to content",
-    "Ir ao conteúdo"
+    "Ir para o conteúdo"
   ],
   "Início": [
     "Home",
@@ -422,11 +422,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Carregar dados novamente": [
     "Reload data",
-    "Carregar dados novamente"
+    "Voltar a carregar os dados"
   ],
   "Carregar mapa novamente": [
     "Reload map",
-    "Carregar mapa novamente"
+    "Voltar a carregar o mapa"
   ],
   "Carregando a malha geográfica do IBGE.": [
     "Loading IBGE geographic boundaries.",
@@ -530,7 +530,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Atenção à interpretação": [
     "Interpretation caveat",
-    "Atenção à interpretação"
+    "Cuidados de interpretação"
   ],
   "Construção, validação e interpretação": [
     "Construction, validation and interpretation",
@@ -618,7 +618,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Baixar painel completo (CSV)": [
     "Download full panel (CSV)",
-    "Descarregar painel completo (CSV)"
+    "Descarregar o painel completo (CSV)"
   ],
   "Transparência antes dos resultados.": [
     "Transparency before results.",
@@ -726,7 +726,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "E-mail do projeto": [
     "Project email",
-    "E-mail do projeto"
+    "Correio eletrónico do projeto"
   ],
   "Currículo Lattes": [
     "Lattes CV",
@@ -1486,15 +1486,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Abaixo da mediana estadual": [
     "Below the state median",
-    "Abaixo da mediana estadual"
+    "Abaixo da mediana do estado"
   ],
   "Acima da mediana estadual": [
     "Above the state median",
-    "Acima da mediana estadual"
+    "Acima da mediana do estado"
   ],
   "Igual à mediana estadual": [
     "Equal to the state median",
-    "Igual à mediana estadual"
+    "Igual à mediana do estado"
   ],
   "Sem referência estadual disponível": [
     "No state reference available",
@@ -4540,6 +4540,916 @@ window.IVEEM_NATIVE_EXTRA={
     "bn": "আমি এখনও এই ভাষার সব প্রশ্ন বুঝতে পারি না। আপনার ভাষায় উপলব্ধ কোনো সাধারণ প্রশ্ন বেছে নিন অথবা পর্তুগিজ ভাষায় লিখুন। কোনো প্রশ্ন বাইরের সেবায় পাঠানো হয় না।",
     "id": "Saya belum dapat memahami semua pertanyaan dalam bahasa ini. Pilih pertanyaan umum yang tersedia dalam bahasa Anda atau tulis dalam bahasa Portugis. Tidak ada pertanyaan yang dikirim ke layanan eksternal.",
     "ur": "میں ابھی اس زبان کے تمام سوالات نہیں سمجھ سکتی۔ اپنی زبان میں دستیاب عام سوالات میں سے کوئی سوال منتخب کریں یا پرتگالی میں لکھیں۔ کوئی سوال بیرونی خدمت کو نہیں بھیجا جاتا۔"
+  },
+  "Ir ao conteúdo": {
+    "es": "Ir al contenido",
+    "fr": "Aller au contenu",
+    "zh": "跳转到内容",
+    "hi": "सामग्री पर जाएँ",
+    "ar": "انتقل إلى المحتوى",
+    "bn": "বিষয়বস্তুতে যান",
+    "id": "Lewati ke konten",
+    "ur": "مواد پر جائیں"
+  },
+  "Tema de leitura": {
+    "es": "Tema de lectura",
+    "fr": "Thème de lecture",
+    "zh": "阅读主题",
+    "hi": "पठन थीम",
+    "ar": "مظهر القراءة",
+    "bn": "পাঠের থিম",
+    "id": "Tema membaca",
+    "ur": "مطالعے کی تھیم"
+  },
+  "Navegação principal": {
+    "es": "Navegación principal",
+    "fr": "Navigation principale",
+    "zh": "主导航",
+    "hi": "मुख्य नेविगेशन",
+    "ar": "التنقل الرئيسي",
+    "bn": "প্রধান নেভিগেশন",
+    "id": "Navigasi utama",
+    "ur": "مرکزی نیویگیشن"
+  },
+  "Abrir assistente virtual do IVEEM": {
+    "es": "Abrir asistente virtual de IVEEM",
+    "fr": "Ouvrir l’assistante virtuelle d’IVEEM",
+    "zh": "打开IVEEM虚拟助手",
+    "hi": "IVEEM की आभासी सहायक खोलें",
+    "ar": "افتح المساعدة الافتراضية لـ IVEEM",
+    "bn": "IVEEM-এর ভার্চুয়াল সহকারী খুলুন",
+    "id": "Buka asisten virtual IVEEM",
+    "ur": "IVEEM کی ورچوئل معاون کھولیں"
+  },
+  "Fechar assistente": {
+    "es": "Cerrar asistente",
+    "fr": "Fermer l’assistante",
+    "zh": "关闭助手",
+    "hi": "सहायक बंद करें",
+    "ar": "أغلق المساعدة",
+    "bn": "সহকারী বন্ধ করুন",
+    "id": "Tutup asisten",
+    "ur": "معاون بند کریں"
+  },
+  "Conversa": {
+    "es": "Conversación",
+    "fr": "Conversation",
+    "zh": "对话",
+    "hi": "बातचीत",
+    "ar": "المحادثة",
+    "bn": "কথোপকথন",
+    "id": "Percakapan",
+    "ur": "گفتگو"
+  },
+  "Sua pergunta": {
+    "es": "Su pregunta",
+    "fr": "Votre question",
+    "zh": "您的问题",
+    "hi": "आपका प्रश्न",
+    "ar": "سؤالك",
+    "bn": "আপনার প্রশ্ন",
+    "id": "Pertanyaan Anda",
+    "ur": "آپ کا سوال"
+  },
+  "Limpar conversa": {
+    "es": "Borrar conversación",
+    "fr": "Effacer la conversation",
+    "zh": "清除对话",
+    "hi": "बातचीत मिटाएँ",
+    "ar": "امسح المحادثة",
+    "bn": "কথোপকথন মুছুন",
+    "id": "Hapus percakapan",
+    "ur": "گفتگو صاف کریں"
+  },
+  "Informações legais": {
+    "es": "Información legal",
+    "fr": "Informations juridiques",
+    "zh": "法律信息",
+    "hi": "कानूनी जानकारी",
+    "ar": "المعلومات القانونية",
+    "bn": "আইনি তথ্য",
+    "id": "Informasi hukum",
+    "ur": "قانونی معلومات"
+  },
+  "Privacidade e gratuidade": {
+    "es": "Privacidad y gratuidad",
+    "fr": "Confidentialité et gratuité",
+    "zh": "隐私与免费访问",
+    "hi": "गोपनीयता और निःशुल्क पहुँच",
+    "ar": "الخصوصية والمجانية",
+    "bn": "গোপনীয়তা ও বিনামূল্যে প্রবেশাধিকার",
+    "id": "Privasi dan akses gratis",
+    "ur": "رازداری اور مفت رسائی"
+  },
+  "Voltar ao início": {
+    "es": "Volver al inicio",
+    "fr": "Retour à l’accueil",
+    "zh": "返回首页",
+    "hi": "मुखपृष्ठ पर लौटें",
+    "ar": "العودة إلى الرئيسية",
+    "bn": "প্রচ্ছদে ফিরুন",
+    "id": "Kembali ke beranda",
+    "ur": "صفحۂ اول پر واپس جائیں"
+  },
+  "Escopo do projeto": {
+    "es": "Alcance del proyecto",
+    "fr": "Périmètre du projet",
+    "zh": "项目范围",
+    "hi": "परियोजना का दायरा",
+    "ar": "نطاق المشروع",
+    "bn": "প্রকল্পের পরিধি",
+    "id": "Cakupan proyek",
+    "ur": "منصوبے کا دائرہ"
+  },
+  "Escopo da pesquisa": {
+    "es": "Alcance de la investigación",
+    "fr": "Périmètre de l’étude",
+    "zh": "研究范围",
+    "hi": "शोध का दायरा",
+    "ar": "نطاق البحث",
+    "bn": "গবেষণার পরিধি",
+    "id": "Cakupan riset",
+    "ur": "تحقیق کا دائرہ"
+  },
+  "Um município": {
+    "es": "Un municipio",
+    "fr": "Une commune",
+    "zh": "一个市镇",
+    "hi": "एक नगरपालिका",
+    "ar": "بلدية واحدة",
+    "bn": "একটি পৌরসভা",
+    "id": "Satu munisipalitas",
+    "ur": "ایک بلدیہ"
+  },
+  "Paraná inteiro (399 municípios)": {
+    "es": "Todo Paraná (399 municipios)",
+    "fr": "Tout le Paraná (399 communes)",
+    "zh": "巴拉那州全域（399个市镇）",
+    "hi": "पूरा पराना (399 नगरपालिकाएँ)",
+    "ar": "بارانا بأكملها (399 بلدية)",
+    "bn": "সমগ্র পারানা (399টি পৌরসভা)",
+    "id": "Seluruh Paraná (399 munisipalitas)",
+    "ur": "پورا پارانا (399 بلدیات)"
+  },
+  "Buscar por nome ou código IBGE": {
+    "es": "Buscar por nombre o código IBGE",
+    "fr": "Rechercher par nom ou code IBGE",
+    "zh": "按名称或IBGE代码搜索",
+    "hi": "नाम या IBGE कोड से खोजें",
+    "ar": "ابحث بالاسم أو رمز IBGE",
+    "bn": "নাম বা IBGE কোড দিয়ে খুঁজুন",
+    "id": "Cari berdasarkan nama atau kode IBGE",
+    "ur": "نام یا IBGE کوڈ سے تلاش کریں"
+  },
+  "Selecione um município.": {
+    "es": "Seleccione un municipio.",
+    "fr": "Sélectionnez une commune.",
+    "zh": "请选择市镇。",
+    "hi": "एक नगरपालिका चुनें।",
+    "ar": "اختر بلدية.",
+    "bn": "একটি পৌরসভা নির্বাচন করুন।",
+    "id": "Pilih munisipalitas.",
+    "ur": "ایک بلدیہ منتخب کریں۔"
+  },
+  "Conheça o município": {
+    "es": "Conozca el municipio",
+    "fr": "Découvrir la commune",
+    "zh": "了解市镇",
+    "hi": "नगरपालिका को जानें",
+    "ar": "تعرّف على البلدية",
+    "bn": "পৌরসভা সম্পর্কে জানুন",
+    "id": "Kenali munisipalitas",
+    "ur": "بلدیہ کے بارے میں جانیں"
+  },
+  "Site da prefeitura (nova aba)": {
+    "es": "Sitio web municipal (nueva pestaña)",
+    "fr": "Site de la mairie (nouvel onglet)",
+    "zh": "市政府网站（新标签页）",
+    "hi": "नगर प्रशासन की वेबसाइट (नया टैब)",
+    "ar": "موقع البلدية (علامة تبويب جديدة)",
+    "bn": "পৌর প্রশাসনের ওয়েবসাইট (নতুন ট্যাব)",
+    "id": "Situs pemerintah daerah (tab baru)",
+    "ur": "بلدیاتی حکومت کی ویب سائٹ (نیا ٹیب)"
+  },
+  "Perfil no IBGE (nova aba)": {
+    "es": "Perfil en IBGE (nueva pestaña)",
+    "fr": "Profil IBGE (nouvel onglet)",
+    "zh": "IBGE资料（新标签页）",
+    "hi": "IBGE प्रोफ़ाइल (नया टैब)",
+    "ar": "الملف لدى IBGE (علامة تبويب جديدة)",
+    "bn": "IBGE প্রোফাইল (নতুন ট্যাব)",
+    "id": "Profil IBGE (tab baru)",
+    "ur": "IBGE پروفائل (نیا ٹیب)"
+  },
+  "Escolha o ano inicial": {
+    "es": "Elija el año inicial",
+    "fr": "Choisissez l’année de début",
+    "zh": "选择起始年份",
+    "hi": "प्रारंभिक वर्ष चुनें",
+    "ar": "اختر سنة البداية",
+    "bn": "শুরুর বছর বেছে নিন",
+    "id": "Pilih tahun awal",
+    "ur": "ابتدائی سال منتخب کریں"
+  },
+  "Escolha o ano final": {
+    "es": "Elija el año final",
+    "fr": "Choisissez l’année de fin",
+    "zh": "选择结束年份",
+    "hi": "अंतिम वर्ष चुनें",
+    "ar": "اختر سنة النهاية",
+    "bn": "শেষ বছর বেছে নিন",
+    "id": "Pilih tahun akhir",
+    "ur": "آخری سال منتخب کریں"
+  },
+  "⚠ Período inválido": {
+    "es": "⚠ Período no válido",
+    "fr": "⚠ Période invalide",
+    "zh": "⚠ 时间段无效",
+    "hi": "⚠ अमान्य अवधि",
+    "ar": "⚠ فترة غير صالحة",
+    "bn": "⚠ অবৈধ সময়কাল",
+    "id": "⚠ Periode tidak valid",
+    "ur": "⚠ غیر درست مدت"
+  },
+  "Usar todo o período (2006–2023)": {
+    "es": "Usar todo el período (2006–2023)",
+    "fr": "Utiliser toute la période (2006–2023)",
+    "zh": "使用完整时段（2006–2023）",
+    "hi": "पूरी अवधि का उपयोग करें (2006–2023)",
+    "ar": "استخدم الفترة الكاملة (2006–2023)",
+    "bn": "সম্পূর্ণ সময়কাল ব্যবহার করুন (2006–2023)",
+    "id": "Gunakan seluruh periode (2006–2023)",
+    "ur": "پوری مدت استعمال کریں (2006–2023)"
+  },
+  "Limpar consulta": {
+    "es": "Borrar consulta",
+    "fr": "Réinitialiser la recherche",
+    "zh": "清除查询",
+    "hi": "खोज साफ़ करें",
+    "ar": "امسح البحث",
+    "bn": "অনুসন্ধান মুছুন",
+    "id": "Hapus pencarian",
+    "ur": "تلاش صاف کریں"
+  },
+  "Baixar série completa do município (CSV)": {
+    "es": "Descargar serie municipal completa (CSV)",
+    "fr": "Télécharger la série municipale complète (CSV)",
+    "zh": "下载完整市镇时间序列（CSV）",
+    "hi": "नगरपालिका की पूरी श्रृंखला डाउनलोड करें (CSV)",
+    "ar": "نزّل السلسلة الكاملة للبلدية (CSV)",
+    "bn": "পৌরসভার সম্পূর্ণ ধারাবাহিক উপাত্ত ডাউনলোড করুন (CSV)",
+    "id": "Unduh seri lengkap munisipalitas (CSV)",
+    "ur": "بلدیہ کا مکمل سلسلہ ڈاؤن لوڈ کریں (CSV)"
+  },
+  "Copiar link da consulta": {
+    "es": "Copiar enlace de la consulta",
+    "fr": "Copier le lien de la recherche",
+    "zh": "复制查询链接",
+    "hi": "खोज का लिंक कॉपी करें",
+    "ar": "انسخ رابط البحث",
+    "bn": "অনুসন্ধানের লিংক কপি করুন",
+    "id": "Salin tautan pencarian",
+    "ur": "تلاش کا لنک کاپی کریں"
+  },
+  "Gerar relatório municipal (PDF)": {
+    "es": "Generar informe municipal (PDF)",
+    "fr": "Générer un rapport municipal (PDF)",
+    "zh": "生成市镇报告（PDF）",
+    "hi": "नगरपालिका रिपोर्ट बनाएँ (PDF)",
+    "ar": "أنشئ تقرير البلدية (PDF)",
+    "bn": "পৌরসভার প্রতিবেদন তৈরি করুন (PDF)",
+    "id": "Buat laporan munisipalitas (PDF)",
+    "ur": "بلدیاتی رپورٹ بنائیں (PDF)"
+  },
+  "Carregar dados novamente": {
+    "es": "Volver a cargar datos",
+    "fr": "Recharger les données",
+    "zh": "重新加载数据",
+    "hi": "डेटा फिर लोड करें",
+    "ar": "أعد تحميل البيانات",
+    "bn": "উপাত্ত পুনরায় লোড করুন",
+    "id": "Muat ulang data",
+    "ur": "ڈیٹا دوبارہ لوڈ کریں"
+  },
+  "Carregar mapa novamente": {
+    "es": "Volver a cargar el mapa",
+    "fr": "Recharger la carte",
+    "zh": "重新加载地图",
+    "hi": "मानचित्र फिर लोड करें",
+    "ar": "أعد تحميل الخريطة",
+    "bn": "মানচিত্র পুনরায় লোড করুন",
+    "id": "Muat ulang peta",
+    "ur": "نقشہ دوبارہ لوڈ کریں"
+  },
+  "Nenhum município selecionado": {
+    "es": "Ningún municipio seleccionado",
+    "fr": "Aucune commune sélectionnée",
+    "zh": "未选择市镇",
+    "hi": "कोई नगरपालिका चयनित नहीं",
+    "ar": "لم تُحدّد بلدية",
+    "bn": "কোনো পৌরসভা নির্বাচিত নয়",
+    "id": "Belum ada munisipalitas yang dipilih",
+    "ur": "کوئی بلدیہ منتخب نہیں"
+  },
+  "1. Localização no Paraná": {
+    "es": "1. Ubicación en Paraná",
+    "fr": "1. Localisation dans le Paraná",
+    "zh": "1. 在巴拉那州的位置",
+    "hi": "1. पराना में स्थान",
+    "ar": "1. الموقع في بارانا",
+    "bn": "1. পারানায় অবস্থান",
+    "id": "1. Lokasi di Paraná",
+    "ur": "1. پارانا میں مقام"
+  },
+  "2. Indicadores selecionados": {
+    "es": "2. Indicadores seleccionados",
+    "fr": "2. Indicateurs sélectionnés",
+    "zh": "2. 所选指标",
+    "hi": "2. चयनित संकेतक",
+    "ar": "2. المؤشرات المختارة",
+    "bn": "2. নির্বাচিত সূচক",
+    "id": "2. Indikator terpilih",
+    "ur": "2. منتخب اشاریے"
+  },
+  "Escala de 0 a 1": {
+    "es": "Escala de 0 a 1",
+    "fr": "Échelle de 0 à 1",
+    "zh": "0至1的量表",
+    "hi": "0 से 1 का पैमाना",
+    "ar": "مقياس من 0 إلى 1",
+    "bn": "0 থেকে 1-এর স্কেল",
+    "id": "Skala 0 hingga 1",
+    "ur": "0 سے 1 کا پیمانہ"
+  },
+  "Escolha os indicadores que deseja analisar": {
+    "es": "Elija los indicadores que desea analizar",
+    "fr": "Choisissez les indicateurs à analyser",
+    "zh": "选择要分析的指标",
+    "hi": "विश्लेषण के लिए संकेतक चुनें",
+    "ar": "اختر المؤشرات التي تريد تحليلها",
+    "bn": "বিশ্লেষণের জন্য সূচক বেছে নিন",
+    "id": "Pilih indikator yang ingin dianalisis",
+    "ur": "تجزیے کے لیے اشاریے منتخب کریں"
+  },
+  "Manter escala completa (0–1)": {
+    "es": "Mantener escala completa (0–1)",
+    "fr": "Conserver l’échelle complète (0–1)",
+    "zh": "保持完整量表（0–1）",
+    "hi": "पूर्ण पैमाना रखें (0–1)",
+    "ar": "أبقِ المقياس الكامل (0–1)",
+    "bn": "সম্পূর্ণ স্কেল রাখুন (0–1)",
+    "id": "Pertahankan skala penuh (0–1)",
+    "ur": "مکمل پیمانہ برقرار رکھیں (0–1)"
+  },
+  "Incluir": {
+    "es": "Incluir",
+    "fr": "Inclure",
+    "zh": "包含",
+    "hi": "शामिल करें",
+    "ar": "أدرج",
+    "bn": "অন্তর্ভুক্ত করুন",
+    "id": "Sertakan",
+    "ur": "شامل کریں"
+  },
+  "IVEEM agregado": {
+    "es": "IVEEM agregado",
+    "fr": "IVEEM agrégé",
+    "zh": "IVEEM综合指数",
+    "hi": "समग्र IVEEM",
+    "ar": "IVEEM المجمع",
+    "bn": "সমষ্টিগত IVEEM",
+    "id": "IVEEM agregat",
+    "ur": "مجموعی IVEEM"
+  },
+  "no gráfico": {
+    "es": "en el gráfico",
+    "fr": "dans le graphique",
+    "zh": "在图表中",
+    "hi": "चार्ट में",
+    "ar": "في الرسم البياني",
+    "bn": "চার্টে",
+    "id": "dalam grafik",
+    "ur": "چارٹ میں"
+  },
+  "Baixar PNG": {
+    "es": "Descargar PNG",
+    "fr": "Télécharger PNG",
+    "zh": "下载PNG",
+    "hi": "PNG डाउनलोड करें",
+    "ar": "نزّل PNG",
+    "bn": "PNG ডাউনলোড করুন",
+    "id": "Unduh PNG",
+    "ur": "PNG ڈاؤن لوڈ کریں"
+  },
+  "Baixar SVG": {
+    "es": "Descargar SVG",
+    "fr": "Télécharger SVG",
+    "zh": "下载SVG",
+    "hi": "SVG डाउनलोड करें",
+    "ar": "نزّل SVG",
+    "bn": "SVG ডাউনলোড করুন",
+    "id": "Unduh SVG",
+    "ur": "SVG ڈاؤن لوڈ کریں"
+  },
+  "Ano": {
+    "es": "Año",
+    "fr": "Année",
+    "zh": "年份",
+    "hi": "वर्ष",
+    "ar": "السنة",
+    "bn": "বছর",
+    "id": "Tahun",
+    "ur": "سال"
+  },
+  "Estado": {
+    "es": "Estado",
+    "fr": "Statut",
+    "zh": "状态",
+    "hi": "स्थिति",
+    "ar": "الحالة",
+    "bn": "অবস্থা",
+    "id": "Status",
+    "ur": "حالت"
+  },
+  "3. Quatro dimensões por ano": {
+    "es": "3. Cuatro dimensiones por año",
+    "fr": "3. Quatre dimensions par année",
+    "zh": "3. 各年度四个维度",
+    "hi": "3. वर्षवार चार आयाम",
+    "ar": "3. الأبعاد الأربعة حسب السنة",
+    "bn": "3. বছরভিত্তিক চারটি মাত্রা",
+    "id": "3. Empat dimensi per tahun",
+    "ur": "3. سال وار چار ابعاد"
+  },
+  "4. IVEEM agregado": {
+    "es": "4. IVEEM agregado",
+    "fr": "4. IVEEM agrégé",
+    "zh": "4. IVEEM综合指数",
+    "hi": "4. समग्र IVEEM",
+    "ar": "4. IVEEM المجمع",
+    "bn": "4. সমষ্টিগত IVEEM",
+    "id": "4. IVEEM agregat",
+    "ur": "4. مجموعی IVEEM"
+  },
+  "IVEEM por ano": {
+    "es": "IVEEM por año",
+    "fr": "IVEEM par année",
+    "zh": "各年度IVEEM",
+    "hi": "वर्षवार IVEEM",
+    "ar": "IVEEM حسب السنة",
+    "bn": "বছরভিত্তিক IVEEM",
+    "id": "IVEEM per tahun",
+    "ur": "سال وار IVEEM"
+  },
+  "5. Entenda os resultados do município": {
+    "es": "5. Comprenda los resultados del municipio",
+    "fr": "5. Comprendre les résultats de la commune",
+    "zh": "5. 解读市镇结果",
+    "hi": "5. नगरपालिका के परिणाम समझें",
+    "ar": "5. افهم نتائج البلدية",
+    "bn": "5. পৌরসভার ফলাফল বুঝুন",
+    "id": "5. Pahami hasil munisipalitas",
+    "ur": "5. بلدیہ کے نتائج سمجھیں"
+  },
+  "Visão geral do período selecionado": {
+    "es": "Resumen del período seleccionado",
+    "fr": "Aperçu de la période sélectionnée",
+    "zh": "所选时段概览",
+    "hi": "चयनित अवधि का अवलोकन",
+    "ar": "نظرة عامة على الفترة المختارة",
+    "bn": "নির্বাচিত সময়কালের সারসংক্ষেপ",
+    "id": "Ikhtisar periode terpilih",
+    "ur": "منتخب مدت کا جائزہ"
+  },
+  "Atenção à interpretação": {
+    "es": "Precaución al interpretar",
+    "fr": "Précautions d’interprétation",
+    "zh": "解读注意事项",
+    "hi": "व्याख्या में सावधानी",
+    "ar": "محاذير التفسير",
+    "bn": "ব্যাখ্যায় সতর্কতা",
+    "id": "Kehati-hatian dalam penafsiran",
+    "ur": "تشریح میں احتیاط"
+  },
+  "Município A": {
+    "es": "Municipio A",
+    "fr": "Commune A",
+    "zh": "市镇A",
+    "hi": "नगरपालिका A",
+    "ar": "البلدية A",
+    "bn": "পৌরসভা A",
+    "id": "Munisipalitas A",
+    "ur": "بلدیہ A"
+  },
+  "Município B": {
+    "es": "Municipio B",
+    "fr": "Commune B",
+    "zh": "市镇B",
+    "hi": "नगरपालिका B",
+    "ar": "البلدية B",
+    "bn": "পৌরসভা B",
+    "id": "Munisipalitas B",
+    "ur": "بلدیہ B"
+  },
+  "Dimensão": {
+    "es": "Dimensión",
+    "fr": "Dimension",
+    "zh": "维度",
+    "hi": "आयाम",
+    "ar": "البعد",
+    "bn": "মাত্রা",
+    "id": "Dimensi",
+    "ur": "بعد"
+  },
+  "Diferença B − A": {
+    "es": "Diferencia B − A",
+    "fr": "Différence B − A",
+    "zh": "差值B − A",
+    "hi": "अंतर B − A",
+    "ar": "الفرق B − A",
+    "bn": "পার্থক্য B − A",
+    "id": "Selisih B − A",
+    "ur": "فرق B − A"
+  },
+  "Comparação dos escores": {
+    "es": "Comparación de puntuaciones",
+    "fr": "Comparaison des scores",
+    "zh": "得分比较",
+    "hi": "स्कोर की तुलना",
+    "ar": "مقارنة الدرجات",
+    "bn": "স্কোরের তুলনা",
+    "id": "Perbandingan skor",
+    "ur": "اسکور کا موازنہ"
+  },
+  "Interpretação dos resultados": {
+    "es": "Interpretación de los resultados",
+    "fr": "Interprétation des résultats",
+    "zh": "结果解读",
+    "hi": "परिणामों की व्याख्या",
+    "ar": "تفسير النتائج",
+    "bn": "ফলাফলের ব্যাখ্যা",
+    "id": "Penafsiran hasil",
+    "ur": "نتائج کی تشریح"
+  },
+  "Selecione dois municípios distintos.": {
+    "es": "Seleccione dos municipios distintos.",
+    "fr": "Sélectionnez deux communes différentes.",
+    "zh": "请选择两个不同的市镇。",
+    "hi": "दो अलग नगरपालिकाएँ चुनें।",
+    "ar": "اختر بلديتين مختلفتين.",
+    "bn": "দুটি ভিন্ন পৌরসভা নির্বাচন করুন।",
+    "id": "Pilih dua munisipalitas berbeda.",
+    "ur": "دو مختلف بلدیات منتخب کریں۔"
+  },
+  "Pesquisar perguntas": {
+    "es": "Buscar preguntas",
+    "fr": "Rechercher des questions",
+    "zh": "搜索问题",
+    "hi": "प्रश्न खोजें",
+    "ar": "ابحث عن الأسئلة",
+    "bn": "প্রশ্ন খুঁজুন",
+    "id": "Cari pertanyaan",
+    "ur": "سوالات تلاش کریں"
+  },
+  "Assunto": {
+    "es": "Tema",
+    "fr": "Sujet",
+    "zh": "主题",
+    "hi": "विषय",
+    "ar": "الموضوع",
+    "bn": "বিষয়",
+    "id": "Topik",
+    "ur": "موضوع"
+  },
+  "Todos os assuntos": {
+    "es": "Todos los temas",
+    "fr": "Tous les sujets",
+    "zh": "所有主题",
+    "hi": "सभी विषय",
+    "ar": "كل الموضوعات",
+    "bn": "সব বিষয়",
+    "id": "Semua topik",
+    "ur": "تمام موضوعات"
+  },
+  "Ver perguntas e respostas": {
+    "es": "Ver preguntas y respuestas",
+    "fr": "Afficher les questions et réponses",
+    "zh": "展开问答",
+    "hi": "प्रश्न और उत्तर देखें",
+    "ar": "اعرض الأسئلة والأجوبة",
+    "bn": "প্রশ্ন ও উত্তর দেখুন",
+    "id": "Lihat pertanyaan dan jawaban",
+    "ur": "سوالات اور جوابات دیکھیں"
+  },
+  "Recolher perguntas e respostas": {
+    "es": "Contraer preguntas y respuestas",
+    "fr": "Replier les questions et réponses",
+    "zh": "收起问答",
+    "hi": "प्रश्न और उत्तर समेटें",
+    "ar": "اطوِ الأسئلة والأجوبة",
+    "bn": "প্রশ্ন ও উত্তর গুটিয়ে নিন",
+    "id": "Ciutkan pertanyaan dan jawaban",
+    "ur": "سوالات اور جوابات سمیٹیں"
+  },
+  "O que mede e por que importa?": {
+    "es": "¿Qué mide y por qué importa?",
+    "fr": "Que mesure-t-il et pourquoi est-ce important ?",
+    "zh": "衡量什么，为什么重要？",
+    "hi": "यह क्या मापता है और क्यों महत्वपूर्ण है?",
+    "ar": "ماذا يقيس ولماذا يهم؟",
+    "bn": "কী পরিমাপ করে এবং কেন গুরুত্বপূর্ণ?",
+    "id": "Apa yang diukur dan mengapa penting?",
+    "ur": "کیا پیمائش ہوتی ہے اور کیوں اہم ہے؟"
+  },
+  "Como calculamos": {
+    "es": "Cómo calculamos",
+    "fr": "Comment nous calculons",
+    "zh": "计算方法",
+    "hi": "हम कैसे गणना करते हैं",
+    "ar": "كيف نحسب",
+    "bn": "আমরা কীভাবে গণনা করি",
+    "id": "Cara menghitung",
+    "ur": "ہم کیسے حساب لگاتے ہیں"
+  },
+  "Exemplo didático (dados hipotéticos)": {
+    "es": "Ejemplo didáctico (datos hipotéticos)",
+    "fr": "Exemple pédagogique (données hypothétiques)",
+    "zh": "教学示例（假设数据）",
+    "hi": "शिक्षण उदाहरण (काल्पनिक डेटा)",
+    "ar": "مثال تعليمي (بيانات افتراضية)",
+    "bn": "শিক্ষামূলক উদাহরণ (কাল্পনিক উপাত্ত)",
+    "id": "Contoh pembelajaran (data hipotetis)",
+    "ur": "تدریسی مثال (فرضی ڈیٹا)"
+  },
+  "Como interpretar": {
+    "es": "Cómo interpretar",
+    "fr": "Comment interpréter",
+    "zh": "如何解读",
+    "hi": "कैसे व्याख्या करें",
+    "ar": "كيفية التفسير",
+    "bn": "কীভাবে ব্যাখ্যা করবেন",
+    "id": "Cara menafsirkan",
+    "ur": "تشریح کیسے کریں"
+  },
+  "Dados e reprodutibilidade": {
+    "es": "Datos y reproducibilidad",
+    "fr": "Données et reproductibilité",
+    "zh": "数据与可复现性",
+    "hi": "डेटा और पुनरुत्पादकता",
+    "ar": "البيانات وقابلية إعادة الإنتاج",
+    "bn": "উপাত্ত ও পুনরুৎপাদনযোগ্যতা",
+    "id": "Data dan reproduktibilitas",
+    "ur": "ڈیٹا اور قابل تکرار تحقیق"
+  },
+  "Fontes de referência": {
+    "es": "Fuentes de referencia",
+    "fr": "Sources de référence",
+    "zh": "参考来源",
+    "hi": "संदर्भ स्रोत",
+    "ar": "المصادر المرجعية",
+    "bn": "তথ্যসূত্র",
+    "id": "Sumber rujukan",
+    "ur": "حوالہ جاتی ذرائع"
+  },
+  "Como citar o IVEEM": {
+    "es": "Cómo citar IVEEM",
+    "fr": "Comment citer IVEEM",
+    "zh": "如何引用IVEEM",
+    "hi": "IVEEM का संदर्भ कैसे दें",
+    "ar": "كيفية الاستشهاد بـ IVEEM",
+    "bn": "IVEEM কীভাবে উদ্ধৃত করবেন",
+    "id": "Cara mengutip IVEEM",
+    "ur": "IVEEM کا حوالہ کیسے دیں"
+  },
+  "Copiar referência": {
+    "es": "Copiar referencia",
+    "fr": "Copier la référence",
+    "zh": "复制参考文献",
+    "hi": "संदर्भ कॉपी करें",
+    "ar": "انسخ المرجع",
+    "bn": "তথ্যসূত্র কপি করুন",
+    "id": "Salin rujukan",
+    "ur": "حوالہ کاپی کریں"
+  },
+  "Baixar painel completo (CSV)": {
+    "es": "Descargar panel completo (CSV)",
+    "fr": "Télécharger le panel complet (CSV)",
+    "zh": "下载完整面板数据（CSV）",
+    "hi": "पूरा पैनल डाउनलोड करें (CSV)",
+    "ar": "نزّل بيانات اللوحة الكاملة (CSV)",
+    "bn": "সম্পূর্ণ প্যানেল ডাউনলোড করুন (CSV)",
+    "id": "Unduh panel lengkap (CSV)",
+    "ur": "مکمل پینل ڈاؤن لوڈ کریں (CSV)"
+  },
+  "Média": {
+    "es": "Media",
+    "fr": "Moyenne",
+    "zh": "均值",
+    "hi": "औसत",
+    "ar": "المتوسط",
+    "bn": "গড়",
+    "id": "Rata-rata",
+    "ur": "اوسط"
+  },
+  "Mediana": {
+    "es": "Mediana",
+    "fr": "Médiane",
+    "zh": "中位数",
+    "hi": "माध्यिका",
+    "ar": "الوسيط",
+    "bn": "মধ্যক",
+    "id": "Median",
+    "ur": "وسطانیہ"
+  },
+  "Mínimo": {
+    "es": "Mínimo",
+    "fr": "Minimum",
+    "zh": "最小值",
+    "hi": "न्यूनतम",
+    "ar": "الحد الأدنى",
+    "bn": "সর্বনিম্ন",
+    "id": "Minimum",
+    "ur": "کم از کم"
+  },
+  "Máximo": {
+    "es": "Máximo",
+    "fr": "Maximum",
+    "zh": "最大值",
+    "hi": "अधिकतम",
+    "ar": "الحد الأقصى",
+    "bn": "সর্বোচ্চ",
+    "id": "Maksimum",
+    "ur": "زیادہ سے زیادہ"
+  },
+  "Indicador": {
+    "es": "Indicador",
+    "fr": "Indicateur",
+    "zh": "指标",
+    "hi": "संकेतक",
+    "ar": "المؤشر",
+    "bn": "সূচক",
+    "id": "Indikator",
+    "ur": "اشاریہ"
+  },
+  "Municípios": {
+    "es": "Municipios",
+    "fr": "Communes",
+    "zh": "市镇",
+    "hi": "नगरपालिकाएँ",
+    "ar": "البلديات",
+    "bn": "পৌরসভা",
+    "id": "Munisipalitas",
+    "ur": "بلدیات"
+  },
+  "Melhorou ou piorou?": {
+    "es": "¿Mejoró o empeoró?",
+    "fr": "Amélioration ou détérioration ?",
+    "zh": "改善还是恶化？",
+    "hi": "सुधार हुआ या बिगड़ाव?",
+    "ar": "هل تحسن أم تدهور؟",
+    "bn": "উন্নতি নাকি অবনতি?",
+    "id": "Membaik atau memburuk?",
+    "ur": "بہتری ہوئی یا خرابی؟"
+  },
+  "Sem mudança": {
+    "es": "Sin cambios",
+    "fr": "Sans changement",
+    "zh": "无变化",
+    "hi": "कोई बदलाव नहीं",
+    "ar": "دون تغيير",
+    "bn": "পরিবর্তন নেই",
+    "id": "Tidak berubah",
+    "ur": "کوئی تبدیلی نہیں"
+  },
+  "Comparação indisponível": {
+    "es": "Comparación no disponible",
+    "fr": "Comparaison indisponible",
+    "zh": "无法比较",
+    "hi": "तुलना अनुपलब्ध",
+    "ar": "المقارنة غير متاحة",
+    "bn": "তুলনা অনুপলব্ধ",
+    "id": "Perbandingan tidak tersedia",
+    "ur": "موازنہ دستیاب نہیں"
+  },
+  "Abaixo da mediana estadual": {
+    "es": "Por debajo de la mediana estatal",
+    "fr": "Sous la médiane de l’État",
+    "zh": "低于州中位数",
+    "hi": "राज्य की माध्यिका से कम",
+    "ar": "أقل من وسيط الولاية",
+    "bn": "রাজ্যের মধ্যকের নিচে",
+    "id": "Di bawah median negara bagian",
+    "ur": "ریاست کے وسطانیے سے کم"
+  },
+  "Acima da mediana estadual": {
+    "es": "Por encima de la mediana estatal",
+    "fr": "Au-dessus de la médiane de l’État",
+    "zh": "高于州中位数",
+    "hi": "राज्य की माध्यिका से अधिक",
+    "ar": "أعلى من وسيط الولاية",
+    "bn": "রাজ্যের মধ্যকের উপরে",
+    "id": "Di atas median negara bagian",
+    "ur": "ریاست کے وسطانیے سے زیادہ"
+  },
+  "Igual à mediana estadual": {
+    "es": "Igual a la mediana estatal",
+    "fr": "Égal à la médiane de l’État",
+    "zh": "等于州中位数",
+    "hi": "राज्य की माध्यिका के बराबर",
+    "ar": "يساوي وسيط الولاية",
+    "bn": "রাজ্যের মধ্যকের সমান",
+    "id": "Sama dengan median negara bagian",
+    "ur": "ریاست کے وسطانیے کے برابر"
+  },
+  "O que pode melhorar?": {
+    "es": "¿Qué puede mejorar?",
+    "fr": "Que peut-on améliorer ?",
+    "zh": "哪些方面可以改善？",
+    "hi": "क्या सुधार हो सकता है?",
+    "ar": "ما الذي يمكن تحسينه؟",
+    "bn": "কী উন্নত করা যেতে পারে?",
+    "id": "Apa yang dapat diperbaiki?",
+    "ur": "کیا بہتر ہو سکتا ہے؟"
+  },
+  "↓ Melhorou no indicador": {
+    "es": "↓ Mejoró en el indicador",
+    "fr": "↓ Amélioration de l’indicateur",
+    "zh": "↓ 指标改善",
+    "hi": "↓ संकेतक में सुधार",
+    "ar": "↓ تحسن المؤشر",
+    "bn": "↓ সূচকে উন্নতি",
+    "id": "↓ Indikator membaik",
+    "ur": "↓ اشاریے میں بہتری"
+  },
+  "↑ Piorou no indicador": {
+    "es": "↑ Empeoró en el indicador",
+    "fr": "↑ Détérioration de l’indicateur",
+    "zh": "↑ 指标恶化",
+    "hi": "↑ संकेतक में बिगड़ाव",
+    "ar": "↑ تدهور المؤشر",
+    "bn": "↑ সূচকে অবনতি",
+    "id": "↑ Indikator memburuk",
+    "ur": "↑ اشاریے میں خرابی"
+  },
+  "Não solicitamos dados pessoais nem pagamentos.": {
+    "es": "No solicitamos datos personales ni pagos.",
+    "fr": "Nous ne demandons ni données personnelles ni paiements.",
+    "zh": "我们不要求提供个人数据或付款。",
+    "hi": "हम व्यक्तिगत डेटा या भुगतान नहीं माँगते।",
+    "ar": "لا نطلب بيانات شخصية أو مدفوعات.",
+    "bn": "আমরা ব্যক্তিগত তথ্য বা অর্থপ্রদান চাই না।",
+    "id": "Kami tidak meminta data pribadi atau pembayaran.",
+    "ur": "ہم ذاتی معلومات یا ادائیگی کا مطالبہ نہیں کرتے۔"
+  },
+  "Autor:": {
+    "es": "Autor:",
+    "fr": "Auteur :",
+    "zh": "作者：",
+    "hi": "लेखक:",
+    "ar": "المؤلف:",
+    "bn": "লেখক:",
+    "id": "Penulis:",
+    "ur": "مصنف:"
+  },
+  "Orientadora:": {
+    "es": "Directora del trabajo:",
+    "fr": "Directrice du mémoire :",
+    "zh": "论文导师：",
+    "hi": "शोध पर्यवेक्षिका:",
+    "ar": "المشرفة:",
+    "bn": "গবেষণার তত্ত্বাবধায়ক:",
+    "id": "Pembimbing:",
+    "ur": "نگران:"
+  },
+  "E-mail do projeto": {
+    "es": "Correo electrónico del proyecto",
+    "fr": "Adresse électronique du projet",
+    "zh": "项目电子邮箱",
+    "hi": "परियोजना का ईमेल",
+    "ar": "البريد الإلكتروني للمشروع",
+    "bn": "প্রকল্পের ইমেইল",
+    "id": "Email proyek",
+    "ur": "منصوبے کا ای میل"
+  },
+  "Última edição": {
+    "es": "Última edición",
+    "fr": "Dernier numéro",
+    "zh": "最新一期",
+    "hi": "नवीनतम अंक",
+    "ar": "أحدث عدد",
+    "bn": "সর্বশেষ সংখ্যা",
+    "id": "Edisi terbaru",
+    "ur": "تازہ شمارہ"
+  },
+  "Acervo de edições": {
+    "es": "Archivo de ediciones",
+    "fr": "Archives des numéros",
+    "zh": "往期档案",
+    "hi": "अंकों का संग्रह",
+    "ar": "أرشيف الأعداد",
+    "bn": "সংখ্যার আর্কাইভ",
+    "id": "Arsip edisi",
+    "ur": "شماروں کا ذخیرہ"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
