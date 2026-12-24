@@ -78,16 +78,15 @@ try:
         assert dataset["temporalCoverage"] == "2006/2023"
         assert dataset["distribution"][0]["contentUrl"] == "https://iveem.com.br/" + manifest["file"]
         assert dataset["license"] == "https://iveem.com.br/licenca-dados-v1.html"
-        expect(page.locator('#dados a[href="licenca-dados-v1.html"]')).to_be_visible()
+        page.goto(urljoin(base, "dados/"))
+        expect(page.locator('#dados a[href="/licenca-dados-v1.html"]')).to_be_visible()
         terms = page.request.get(urljoin(base, "licenca-dados-v1.html"))
         assert terms.ok and "Não é uma licença aberta geral" in terms.text()
         assert "ODbL" in terms.text() and manifest["version"] in terms.text()
-        expect(page.locator('#sobre a[href="https://orcid.org/0009-0008-7414-8733"]')).to_be_visible()
         expect(page.locator('#dados a[href="https://github.com/LucasluftIVEEM/iveem-public"]')).to_be_visible()
-        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#release-status")).to_contain_text("Integridade dos dados conferida")
         expect(page.locator("#release-status")).not_to_contain_text(manifest["version"])
-        expect(page.locator("#data-load-status")).not_to_contain_text(manifest["version"])
+        page.goto(urljoin(base, "privacidade/"))
         expect(page.locator("#privacidade")).to_contain_text("Não solicitamos dados pessoais nem pagamentos")
         expect(page.locator("#privacidade")).to_contain_text("endereços IP")
         expect(page.locator("#prevencao-golpes")).to_contain_text("Não faça pagamentos em nome do IVEEM")
@@ -99,6 +98,7 @@ try:
         expect(page.locator("#prevencao-golpes")).to_contain_text("não impede todos os tipos de fraude")
         expect(page.locator('#prevencao-golpes a[href="https://www.policiacivil.pr.gov.br/servicos/Servicos/BOs/Registrar-Boletim-de-Ocorrencia-de-estelionato-JGoMW930"]')).to_have_attribute("target", "_blank")
         expect(page.locator('#prevencao-golpes a[href="https://www.instagram.com/lucas.luft_/"]')).to_be_visible()
+        page.goto(urljoin(base, "dados/"))
         expect(page.locator("#citation-text")).to_contain_text("LUFT, Lucas.")
         expect(page.locator("#citation-text")).not_to_contain_text(manifest["version"])
         expect(page.locator("#citation-text")).not_to_contain_text("Ponta Grossa")
@@ -120,7 +120,11 @@ try:
         expect(page.locator("#citation-text")).to_contain_text("Acesso em: " + next_access)
         page.evaluate('window.__restoreCitationDate(); window.dispatchEvent(new Event("focus"));')
         expect(page.locator("#citation-text")).to_contain_text("Acesso em: " + expected_access)
+        page.goto(base)
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
+        expect(page.locator("#data-load-status")).not_to_contain_text(manifest["version"])
         expect(page.locator("#export-report")).to_be_disabled()
+        page.goto(urljoin(base, "perguntas/"))
         # FAQ: pesquisa sempre visível e lista recolhida por padrão.
         faq_list = page.locator("#faq-list")
         expect(page.locator("#faq-search")).to_be_visible()
@@ -146,6 +150,8 @@ try:
         expect(page.locator(".faq-group:visible")).to_have_count(1)
         page.locator("#faq-category").select_option("")
         expect(faq_list).not_to_have_attribute("open", "")
+        page.goto(base)
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#municipio")).to_have_value("")
         expect(page.locator("#municipality-links")).to_be_hidden()
         expect(page.locator("#ano-inicial")).to_have_value("")
@@ -162,13 +168,15 @@ try:
         expect(page.locator("#result-map .map-shape")).to_have_count(399, timeout=30000)
         expect(page.locator('#main-nav a[href="#publicacoes"]')).to_have_count(0)
         expect(page.locator('#main-nav a[href="#resultados"]')).to_have_count(0)
-        expect(page.locator('#inicio a.button[href="#resultados"]')).to_be_visible()
+        expect(page.locator('#inicio a.button[href="/#resultados"]')).to_be_visible()
         expect(page.locator("#resultados")).to_have_count(1)
         expect(page.locator("#publicacoes")).to_have_count(0)
         expect(page.locator(".brand-map")).to_be_visible()
         assert page.locator(".brand-map").evaluate("(img) => img.complete && img.naturalWidth > 0"), "Silhueta do Paraná indisponível"
-        expect(page.locator(".brand")).to_have_attribute("href", "#inicio")
+        expect(page.locator(".brand")).to_have_attribute("href", "/")
         expect(page.locator(".brand-wordmark")).to_contain_text("IVEEM")
+        page.goto(urljoin(base, "sobre/"))
+        expect(page.locator('#sobre a[href="https://orcid.org/0009-0008-7414-8733"]')).to_be_visible()
         for lattes_id, name in (("2807884379340559", "Augusta Pelinski Raiher"), ("5752597965903671", "William Sales de Melo"), ("1614751196185869", "Alysson Luiz Stege")):
             link = page.locator('#sobre .academic-committee a[href="https://busca-cv-lattes.cnpq.br/curriculo/' + lattes_id + '"]')
             expect(link).to_be_visible()
@@ -176,7 +184,8 @@ try:
             expect(link).to_have_attribute("rel", "noopener noreferrer")
             expect(link.locator("..")).to_contain_text(name)
 
-        expect(page.locator('#main-nav a[href="#contato"]')).to_have_count(1)
+        page.goto(urljoin(base, "contato/"))
+        expect(page.locator('#main-nav a[href="/contato/"]')).to_have_count(1)
         expect(page.locator('#contato a[href="mailto:iveem.lucasluft@gmail.com"]')).to_have_count(1)
         email_card = page.locator('#contato .item').filter(has=page.locator('a[href="mailto:iveem.lucasluft@gmail.com"]'))
         expect(email_card).to_contain_text("Canal principal de contato")
@@ -190,6 +199,8 @@ try:
             expect(link).to_have_attribute("rel", "noopener noreferrer")
 
 
+        page.goto(base)
+        expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         assert page.evaluate("""() => {
             const ids = ['dim-plot', 'annual-table', 'aggregate-plot', 'leitura-municipal', 'temporal-comparison-panel'];
             return ids.slice(1).every((id, i) =>
@@ -203,7 +214,7 @@ try:
         expect(page.locator("#indice .dimension-link")).to_have_count(4)
         for key in ("cp", "ff", "bsof", "dext"):
             target = "#metodologia-" + key
-            link = page.locator('#indice .dimension-link[href="' + target + '"]')
+            link = page.locator('#indice .dimension-link[href="/metodologia/' + target + '"]')
             expect(link).to_be_visible()
             link.focus()
             page.keyboard.press("Enter")
@@ -213,7 +224,7 @@ try:
             expect(panel).to_contain_text("O que mede e por que importa?")
             expect(panel).to_contain_text("Exemplo didático (dados hipotéticos)")
             expect(panel.locator(".scientific-alert")).to_be_visible()
-            panel.locator('.method-back a[href="#indice"]').click()
+            panel.locator('.method-back a[href="/#indice"]').click()
             assert page.url.endswith("#indice"), page.url
         expect(page.locator("#dim-plot svg")).to_have_count(0)
         expect(page.locator("#aggregate-plot svg")).to_have_count(0)
@@ -553,12 +564,15 @@ try:
         assert {r["codigo_ibge_7d"] for r in selected} == {"4119905"}
         for r in selected:
             assert abs(float(r["iveem"].replace(",", ".")) - lookup[("4119905", int(r["ano"]))][6]) < 1e-14
+        page.goto(urljoin(base, "dados/"))
+        expect(page.locator("#release-status")).to_contain_text("Integridade dos dados conferida", timeout=45000)
         with page.expect_download() as d:
             page.locator("#export-all").click()
         with d.value.path().open(encoding="utf-8-sig", newline="") as fp:
             full = list(csv.DictReader(fp, delimiter=";"))
         assert len(full) == 7182
         assert sum(not r["iveem"] for r in full) == 3
+        page.goto(urljoin(base, "comparador/"))
         page.locator("#compare-a").select_option("4119905")
         page.locator("#compare-b").select_option("4106902")
         expect(page.locator("#compare-table tr")).to_have_count(5)
@@ -619,7 +633,12 @@ try:
         page.route("**/data/iveem.json", lambda route: route.fulfill(status=200, content_type="application/json", body="[]"))
         page.goto(base)
         expect(page.locator("#data-retry")).to_be_visible(timeout=45000)
+        expect(page.locator("#export-selection")).to_be_disabled()
+        page.goto(urljoin(base, "dados/"))
+        expect(page.locator("#release-status")).to_contain_text("falha de integridade", timeout=45000)
         expect(page.locator("#export-all")).to_be_disabled()
+        page.goto(base)
+        expect(page.locator("#data-retry")).to_be_visible(timeout=45000)
         page.unroute("**/data/iveem.json")
         page.locator("#data-retry").click()
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
@@ -711,13 +730,13 @@ try:
         expect(page.locator("#assistant-panel")).to_be_visible()
         expect(page.locator("#assistant-disclaimer")).to_be_visible()
         expect(page.locator("#assistant-privacy")).to_have_attribute("aria-expanded", "true")
-        expect(page.locator('#assistant-panel a[href="#contato"]')).to_have_count(0)
+        expect(page.locator('#assistant-panel a[href="/contato/#contato"]')).to_have_count(0)
         expect(page.locator("#assistant-launch span")).to_have_text("Assistente")
         expect(page.locator("#assistant-launch img")).to_have_attribute("width", "32")
         expect(page.locator("#assistant-launch img")).to_have_attribute("height", "32")
         expect(page.locator("#assistant-title")).to_contain_text("Marie")
         expect(page.locator("#assistant-messages .bot").first).to_contain_text("Sou Marie")
-        expect(page.locator("#assistant-panel .assistant-header img")).to_have_attribute("src", "assets/marie.svg")
+        expect(page.locator("#assistant-panel .assistant-header img")).to_have_attribute("src", "/assets/marie.svg")
         assert page.locator("#assistant-panel .assistant-header img").evaluate("(img) => img.complete && img.naturalWidth > 0"), "Avatar Marie indisponível"
 
         requests = []
@@ -796,7 +815,7 @@ try:
             reply = ask(question)
             expect(reply).to_contain_text(expected)
             if expected == "vida privada reservada":
-                expect(reply.locator('a[href="#contato"]')).to_be_visible()
+                expect(reply.locator('a[href="/contato/#contato"]')).to_be_visible()
             else:
                 expect(reply.locator('a[href="https://orcid.org/0009-0008-7414-8733"]')).to_be_visible()
         page.locator("#assistant-reset").click()
@@ -839,7 +858,7 @@ try:
         for question in ("O IVEEM tem chave Pix?", "Posso fazer uma doação?", "Recebi um golpe em nome do projeto"):
             reply = ask(question)
             expect(reply).to_contain_text("não possui vaquinha")
-            expect(reply.locator('a[href="#prevencao-golpes"]')).to_be_visible()
+            expect(reply.locator('a[href="/privacidade/#prevencao-golpes"]')).to_be_visible()
             expect(reply.locator('a[href="https://www.policiacivil.pr.gov.br/servicos/Servicos/BOs/Registrar-Boletim-de-Ocorrencia-de-estelionato-JGoMW930"]')).to_be_visible()
         page.locator("#assistant-reset").click()
         confirmation = ask("oque esse indice tem de diferente para os outros indices compostos tipo o firjam?")
@@ -848,7 +867,7 @@ try:
         expect(confirmation).to_contain_text("IFDM (Índice FIRJAN de Desenvolvimento Municipal)")
         expect(confirmation).not_to_contain_text("Os índices são complementares")
         expect(confirmation.get_by_role("button", name="Sim", exact=True)).to_be_visible()
-        expect(confirmation.locator('a[href="#contato"]')).to_have_count(0)
+        expect(confirmation.locator('a[href="/contato/#contato"]')).to_have_count(0)
         confirmation.get_by_role("button", name="Sim", exact=True).click()
         comparison = page.locator("#assistant-messages .bot").last
         expect(confirmation.get_by_role("button", name="Sim", exact=True)).to_be_disabled()
@@ -876,7 +895,7 @@ try:
 
         response = ask("Pato Bragado em 2023")
         expect(response).to_contain_text("0,4997")
-        expect(response.locator('a[href="#contato"]')).to_have_count(0)
+        expect(response.locator('a[href="/contato/#contato"]')).to_have_count(0)
         expect(ask("Pato Bragado em 2023")).to_contain_text("0,0786")
         expect(ask("Pato Bragado melhorou entre 2006 e 2023?")).to_contain_text("0,5491 → 0,4997")
         expect(ask("FF de Farol em 2008")).to_contain_text("Fragilidade fiscal")
@@ -904,7 +923,7 @@ try:
         expect(page.locator("#assistant-disclaimer")).to_be_visible()
         expect(page.locator("#assistant-input")).to_have_value("")
         expect(page.locator("#assistant-messages .assistant-message")).to_have_count(1)
-        expect(page.locator('#assistant-panel a[href="#contato"]')).to_have_count(0)
+        expect(page.locator('#assistant-panel a[href="/contato/#contato"]')).to_have_count(0)
         page.keyboard.press("Escape")
         expect(page.locator("#assistant-panel")).to_be_hidden()
         expect(page.locator("#assistant-launch")).to_be_focused()
