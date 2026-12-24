@@ -274,3 +274,23 @@
 .theme-options strong{font-size:.9rem}.theme-options small{font-size:.78rem;color:var(--muted);margin-top:3px}
 @media(min-width:1400px){.theme-control>summary{font-size:1rem}}
 @media(max-width:1100px){.header .nav .theme-control{width:100%;border-top:1px solid var(--line)}.theme-control>summary{font-size:1rem;padding:10px 0}.theme-options{position:static;width:100%;box-shadow:none;margin-bottom:10px}}
+
+/* Tema sempre disponível no cabeçalho móvel; no desktop continua no menu. */
+.theme-palette{flex:none;width:18px;height:18px;color:var(--blue)}
+.theme-control>summary{gap:6px;justify-content:flex-start}
+@media(max-width:1100px){
+ .header .wrap{position:relative}
+ .header .wrap>.theme-control{display:block;position:static;flex:none;order:1;min-width:0}
+ .header .wrap>.theme-control>summary{min-height:44px;padding:7px 8px;border:1px solid var(--control,#667d91);border-radius:10px;background:var(--surface,#fff);font-size:.875rem;gap:5px}
+ .header .wrap>.theme-control>.theme-options{position:absolute;top:64px;right:0;width:min(258px,100%);margin:0;box-shadow:0 8px 24px #0003;z-index:50}
+ .header .nav-toggle{flex:none;padding-inline:12px}
+}
+@media(max-width:380px){
+ .header .brand{gap:5px;font-size:1.04rem}
+ .header .brand-map{width:34px}
+ .header .brand small{font-size:.54rem;letter-spacing:.18em}
+ .header .wrap{column-gap:5px}
+ .header .nav-toggle{padding-inline:8px;font-size:.875rem}
+ .header .wrap>.theme-control>summary{padding-inline:6px;gap:4px}
+ .theme-palette{width:16px;height:16px}
+}

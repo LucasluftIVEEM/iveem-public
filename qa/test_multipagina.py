@@ -143,17 +143,35 @@ with sync_playwright() as p:
     for route in ROUTES:
         page.goto(BASE+route,wait_until="networkidle")
         expect(page.locator("#nav-toggle")).to_be_visible()
-        page.locator("#nav-toggle").click()
-        expect(page.locator("#main-nav")).to_be_visible()
+        expect(page.locator("#main-nav")).to_be_hidden()
+        expect(page.locator(".header .wrap > #theme-menu")).to_be_visible()
+        expect(page.locator("#theme-menu .theme-palette")).to_be_visible()
         page.locator("#theme-menu summary").click()
         expect(page.locator(".theme-options")).to_be_visible()
         expect(page.locator('#theme-menu input[value="black"]')).to_be_checked()
         page.keyboard.press("Escape")
         expect(page.locator(".theme-options")).to_be_hidden()
-        expect(page.locator("#nav-toggle")).to_have_attribute("aria-expanded", "true")
+        expect(page.locator("#nav-toggle")).to_have_attribute("aria-expanded", "false")
         page.locator("#nav-toggle").click()
-        expect(page.locator("#theme-menu")).to_be_hidden()
+        expect(page.locator("#main-nav")).to_be_visible()
+        page.locator("#nav-toggle").click()
+        expect(page.locator("#theme-menu")).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), route
+    for width in (320, 360, 390, 768, 1100):
+        page.set_viewport_size({"width":width,"height":844})
+        page.goto(BASE+"/",wait_until="networkidle")
+        expect(page.locator("#theme-menu")).to_be_visible()
+        page.locator("#theme-menu summary").click()
+        assert page.evaluate("""() => {
+            const b=document.querySelector('.brand').getBoundingClientRect(),t=document.querySelector('#theme-menu summary').getBoundingClientRect(),n=document.querySelector('#nav-toggle').getBoundingClientRect(),p=document.querySelector('.theme-options').getBoundingClientRect();
+            return b.right<=t.left+0.5 && t.right<=n.left+0.5 && Math.abs(t.top-n.top)<8 && p.left>=0 && p.right<=innerWidth && document.documentElement.scrollWidth<=innerWidth+2;
+        }"""), width
+        page.locator('#theme-menu input[value="system"]').check()
+        expect(page.locator('#theme-menu input[value="system"]')).to_be_checked()
+        page.locator('#theme-menu input[value="black"]').check()
+        page.keyboard.press("Escape")
+    page.set_viewport_size({"width":1440,"height":900})
+    expect(page.locator("#main-nav > #theme-menu")).to_be_visible()
     assert not errors, errors
     browser.close()
 print("OK: integridade, sintaxe, 10 rotas, Marie, mapa, gráficos, comparador, CSV, FAQ, tema e navegação móvel.")
