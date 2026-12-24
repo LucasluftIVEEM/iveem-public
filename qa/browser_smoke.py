@@ -51,7 +51,7 @@ errors = []
 try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        page = browser.new_page(viewport={"width": 1440, "height": 900}, accept_downloads=True)
+        page = browser.new_page(locale="pt-BR", viewport={"width": 1440, "height": 900}, accept_downloads=True)
         page.on("pageerror", lambda error: errors.append(str(error)))
         response = page.goto(base, wait_until="domcontentloaded")
         assert response and response.ok

@@ -15,7 +15,7 @@ for path in ["portal.js", "assets/site-routes.js", "assets/portal-catalogo.js"]:
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
-    context = browser.new_context(viewport={"width":1440,"height":900}, accept_downloads=True)
+    context = browser.new_context(locale="pt-BR", viewport={"width":1440,"height":900}, accept_downloads=True)
     page = context.new_page()
     errors = []
     page.on("pageerror", lambda e: errors.append(str(e)))
@@ -173,5 +173,25 @@ with sync_playwright() as p:
     page.set_viewport_size({"width":1440,"height":900})
     expect(page.locator("#main-nav > #theme-menu")).to_be_visible()
     assert not errors, errors
+    # Independent English locale: no browser translation API is required.
+    intl = browser.new_context(locale="en-GB", viewport={"width":390,"height":844})
+    ip = intl.new_page()
+    ip.goto(BASE+"/",wait_until="networkidle")
+    expect(ip.locator("main h1")).to_have_text("Understand municipal economic vulnerability.")
+    expect(ip.locator("#iveem-language-control")).to_be_visible()
+    ip.locator("#iveem-language-control summary").click()
+    ip.locator("#iveem-language-control select").select_option("pt-PT")
+    expect(ip.locator("main h1")).to_have_text("Compreenda a vulnerabilidade económica municipal.")
+    ip.locator("#iveem-language-control summary").click()
+    ip.locator("#iveem-language-control select").select_option("en-US")
+    expect(ip.locator("main h1")).to_have_text("Understand municipal economic vulnerability.")
+    ip.goto(BASE+"/metodologia/",wait_until="networkidle")
+    expect(ip.locator("main h1")).to_have_text("Methodology.")
+    expect(ip.locator("#metodologia-cp")).to_have_text("1. Productive concentration (CP)")
+    expect(ip.locator(".formula").first).to_contain_text("HHI")
+    ip.locator("#iveem-language-control summary").click()
+    ip.locator("#iveem-language-control select").select_option("pt-BR")
+    expect(ip.locator("main h1")).to_have_text("Metodologia.")
+    intl.close()
     browser.close()
 print("OK: integridade, sintaxe, 10 rotas, Marie, mapa, gráficos, comparador, CSV, FAQ, tema e navegação móvel.")

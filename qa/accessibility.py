@@ -23,7 +23,7 @@ tags = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]
 try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        page = browser.new_page(viewport={"width": 1440, "height": 900})
+        page = browser.new_page(locale="pt-BR", viewport={"width": 1440, "height": 900})
         page.goto(base + "consulta/", wait_until="domcontentloaded")
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
         expect(page.locator("#result-map .map-shape")).to_have_count(399)
