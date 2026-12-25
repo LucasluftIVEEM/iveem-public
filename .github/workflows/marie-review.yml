@@ -1,0 +1,39 @@
+name: Marie — fila de revisão por resposta
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'qa/marie_prepare_review.cjs'
+      - '.github/workflows/marie-review.yml'
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Execução de consolidação I18N
+        type: string
+        default: '51693399629'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: i18n-consolidated-review
+          run-id: ${{ inputs.run_id || '51693399629' }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: i18n-input
+      - run: node qa/marie_prepare_review.cjs i18n-input marie-review
+      - uses: actions/upload-artifact@v4
+        with:
+          name: marie-review-by-record
+          path: marie-review/
+          retention-days: 14
