@@ -7460,3 +7460,786 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M129": {
+    "pt-PT": {
+      "q": "Uma média geométrica alteraria a interpretação do IVEEM?",
+      "a": "A média geométrica reage de forma diferente ao desequilíbrio. Com pontuações de vulnerabilidade, um zero pode anular o produto e ocultar outras fragilidades.",
+      "objection": "Uma alternativa exige justificar orientação, escala, zeros e sensibilidade."
+    },
+    "en-US": {
+      "q": "Would a geometric mean change the interpretation of IVEEM?",
+      "a": "The geometric mean responds differently to imbalances. With vulnerability scores, a zero can collapse the product and conceal other weaknesses.",
+      "objection": "An alternative requires justification of orientation, scale, zeros and sensitivity."
+    },
+    "es": {
+      "q": "¿Una media geométrica cambiaría la interpretación de IVEEM?",
+      "a": "La media geométrica reacciona de forma distinta al desequilibrio. Con puntuaciones de vulnerabilidad, un cero puede anular el producto y ocultar otras fragilidades.",
+      "objection": "Una alternativa exige justificar orientación, escala, ceros y sensibilidad."
+    },
+    "fr": {
+      "q": "Une moyenne géométrique modifierait-elle l’interprétation de l’IVEEM ?",
+      "a": "La moyenne géométrique réagit différemment aux déséquilibres. Avec des scores de vulnérabilité, un zéro peut annuler le produit et masquer d’autres fragilités.",
+      "objection": "Une alternative exige de justifier orientation, échelle, zéros et sensibilité."
+    },
+    "zh": {
+      "q": "几何平均值会改变IVEEM的解释吗？",
+      "a": "几何平均值对不平衡的反应不同。对于脆弱性得分，零值可能使乘积为零并掩盖其他脆弱性。",
+      "objection": "替代方法需要论证方向、尺度、零值处理和敏感性。"
+    },
+    "hi": {
+      "q": "क्या ज्यामितीय माध्य IVEEM की व्याख्या बदल देगा?",
+      "a": "ज्यामितीय माध्य असंतुलन पर अलग प्रतिक्रिया देता है। संवेदनशीलता स्कोर में एक शून्य गुणनफल को शून्य बनाकर अन्य कमजोरियाँ छिपा सकता है।",
+      "objection": "विकल्प के लिए दिशा, पैमाना, शून्य और संवेदनशीलता का औचित्य चाहिए।"
+    },
+    "ar": {
+      "q": "هل يغير المتوسط الهندسي تفسير IVEEM؟",
+      "a": "يتفاعل المتوسط الهندسي مع الاختلال بطريقة مختلفة. وفي درجات الهشاشة قد يجعل الصفر حاصل الضرب صفراً ويخفي مواطن ضعف أخرى.",
+      "objection": "يتطلب البديل تبرير الاتجاه والمقياس ومعالجة الأصفار والحساسية."
+    },
+    "bn": {
+      "q": "জ্যামিতিক গড় কি IVEEM-এর ব্যাখ্যা বদলাবে?",
+      "a": "জ্যামিতিক গড় ভারসাম্যহীনতায় ভিন্ন প্রতিক্রিয়া দেয়। ভঙ্গুরতা স্কোরে শূন্য গুণফল শূন্য করে অন্য দুর্বলতা আড়াল করতে পারে।",
+      "objection": "বিকল্পের জন্য দিক, স্কেল, শূন্য ও সংবেদনশীলতার যুক্তি দরকার।"
+    },
+    "id": {
+      "q": "Apakah rata-rata geometris akan mengubah interpretasi IVEEM?",
+      "a": "Rata-rata geometris bereaksi berbeda terhadap ketimpangan. Pada skor kerentanan, nol dapat membuat hasil kali nol dan menyembunyikan kelemahan lain.",
+      "objection": "Alternatif perlu justifikasi orientasi, skala, nol dan sensitivitas."
+    },
+    "ur": {
+      "q": "کیا ہندسی اوسط IVEEM کی تشریح بدلے گا؟",
+      "a": "ہندسی اوسط عدم توازن پر مختلف ردعمل دیتا ہے۔ کمزوری کے اسکور میں صفر حاصل ضرب صفر کرکے دوسری کمزوریاں چھپا سکتا ہے۔",
+      "objection": "متبادل کے لیے سمت، پیمانے، صفر اور حساسیت کا جواز چاہیے۔"
+    }
+  },
+  "M130": {
+    "pt-PT": {
+      "q": "O que mudaria com a normalização por pontuações z?",
+      "a": "A pontuação z subtrai a média e divide pelo desvio-padrão. Expressa distâncias em desvios-padrão e não fica limitada a zero e um.",
+      "objection": "A média e o desvio-padrão também são sensíveis a extremos; padronizar não valida o índice."
+    },
+    "en-US": {
+      "q": "What would change with z-score normalization?",
+      "a": "A z-score subtracts the mean and divides by the standard deviation. It expresses distance in standard deviations and is not restricted to zero and one.",
+      "objection": "The mean and standard deviation are also sensitive to extremes; standardization does not validate an index."
+    },
+    "es": {
+      "q": "¿Qué cambiaría con la normalización por puntuaciones z?",
+      "a": "La puntuación z resta la media y divide por la desviación estándar. Expresa distancia en desviaciones estándar y no se limita a cero y uno.",
+      "objection": "La media y la desviación estándar también son sensibles a extremos; estandarizar no valida el índice."
+    },
+    "fr": {
+      "q": "Que changerait la normalisation par scores z ?",
+      "a": "Le score z soustrait la moyenne et divise par l’écart-type. Il exprime une distance en écarts-types et n’est pas limité à zéro et un.",
+      "objection": "Moyenne et écart-type sont aussi sensibles aux extrêmes ; standardiser ne valide pas l’indice."
+    },
+    "zh": {
+      "q": "z分数标准化会改变什么？",
+      "a": "z分数先减去均值，再除以标准差，以标准差为单位表示距离，并不局限于零和一之间。",
+      "objection": "均值和标准差也对极端值敏感；标准化不能证明指数有效。"
+    },
+    "hi": {
+      "q": "z-स्कोर सामान्यीकरण से क्या बदलेगा?",
+      "a": "z-स्कोर माध्य घटाकर मानक विचलन से विभाजित करता है। दूरी मानक विचलनों में व्यक्त होती है और शून्य तथा एक तक सीमित नहीं रहती।",
+      "objection": "माध्य और मानक विचलन भी चरम मानों के प्रति संवेदनशील हैं; मानकीकरण वैधता सिद्ध नहीं करता।"
+    },
+    "ar": {
+      "q": "ما الذي يتغير مع التطبيع بدرجات z؟",
+      "a": "تطرح درجة z المتوسط وتقسم على الانحراف المعياري. وتعبر عن المسافة بوحدات الانحراف المعياري ولا تقتصر على الصفر والواحد.",
+      "objection": "المتوسط والانحراف المعياري حساسان أيضاً للقيم المتطرفة؛ والتوحيد لا يثبت صلاحية المؤشر."
+    },
+    "bn": {
+      "q": "z-স্কোর স্বাভাবিকীকরণে কী বদলাবে?",
+      "a": "z-স্কোর গড় বিয়োগ করে প্রমিত বিচ্যুতি দিয়ে ভাগ করে। এটি প্রমিত বিচ্যুতিতে দূরত্ব বোঝায় এবং শূন্য ও একের মধ্যে সীমিত নয়।",
+      "objection": "গড় ও প্রমিত বিচ্যুতিও চরম মানের প্রতি সংবেদনশীল; মানকীকরণ সূচকের বৈধতা প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Apa yang berubah dengan normalisasi skor z?",
+      "a": "Skor z mengurangi rata-rata lalu membagi dengan simpangan baku. Jarak dinyatakan dalam simpangan baku dan tidak terbatas pada nol dan satu.",
+      "objection": "Rata-rata dan simpangan baku juga peka terhadap ekstrem; standardisasi tidak memvalidasi indeks."
+    },
+    "ur": {
+      "q": "z-اسکور نارملائزیشن سے کیا بدلے گا؟",
+      "a": "z-اسکور اوسط منہا کرکے معیاری انحراف سے تقسیم کرتا ہے۔ فاصلہ معیاری انحراف میں ظاہر ہوتا ہے اور صفر و ایک تک محدود نہیں۔",
+      "objection": "اوسط اور معیاری انحراف بھی انتہائی اقدار سے متاثر ہیں؛ معیار بندی اشاریے کی صحت ثابت نہیں کرتی۔"
+    }
+  },
+  "M131": {
+    "pt-PT": {
+      "q": "Quando seria justificável a winsorização?",
+      "a": "A winsorização limita valores nas caudas sem excluir observações. Pode servir de teste de sensibilidade quando extremos dominam a escala. Documente limiares e compare com a base original.",
+      "objection": "Um extremo legítimo pode revelar vulnerabilidade importante; não presuma erro."
+    },
+    "en-US": {
+      "q": "When would winsorization be justified?",
+      "a": "Winsorization caps tail values without excluding observations. It can be a sensitivity test when extremes dominate the scale. Document thresholds and compare with the original dataset.",
+      "objection": "A legitimate extreme may reveal important vulnerability; do not assume error."
+    },
+    "es": {
+      "q": "¿Cuándo se justificaría la winsorización?",
+      "a": "La winsorización limita valores en las colas sin excluir observaciones. Puede servir como prueba de sensibilidad cuando los extremos dominan la escala. Documente umbrales y compare con la base original.",
+      "objection": "Un extremo legítimo puede revelar vulnerabilidad importante; no suponga error."
+    },
+    "fr": {
+      "q": "Quand la winsorisation serait-elle justifiée ?",
+      "a": "La winsorisation borne les valeurs en queue sans exclure d’observations. Elle peut servir de test de sensibilité lorsque les extrêmes dominent l’échelle. Documentez les seuils et comparez avec la base originale.",
+      "objection": "Une valeur extrême légitime peut révéler une vulnérabilité importante ; ne présumez pas une erreur."
+    },
+    "zh": {
+      "q": "何时适合缩尾处理？",
+      "a": "缩尾处理限制分布尾部的数值，但不删除观测。当极端值主导尺度时，可作为敏感性检验。记录阈值并与原始数据比较。",
+      "objection": "真实的极端值可能揭示重要脆弱性，不应预设为错误。"
+    },
+    "hi": {
+      "q": "विंसरीकरण कब उचित होगा?",
+      "a": "विंसरीकरण अवलोकन हटाए बिना वितरण की पूँछ के मान सीमित करता है। जब चरम मान पैमाने पर हावी हों तो संवेदनशीलता परीक्षण हो सकता है। सीमाएँ दर्ज करें और मूल डेटा से तुलना करें।",
+      "objection": "वास्तविक चरम मान महत्वपूर्ण संवेदनशीलता दिखा सकता है; त्रुटि न मानें।"
+    },
+    "ar": {
+      "q": "متى يكون تقليم القيم بطريقة وينسور مبرراً؟",
+      "a": "يحد التقليم من قيم ذيول التوزيع دون حذف المشاهدات. وقد يكون اختبار حساسية عندما تهيمن القيم المتطرفة على المقياس. وثق الحدود وقارن بالبيانات الأصلية.",
+      "objection": "قد تكشف قيمة متطرفة حقيقية هشاشة مهمة؛ لا تفترض الخطأ."
+    },
+    "bn": {
+      "q": "উইনসরাইজেশন কখন যুক্তিসঙ্গত?",
+      "a": "উইনসরাইজেশন পর্যবেক্ষণ বাদ না দিয়ে বণ্টনের প্রান্তের মান সীমিত করে। চরম মান স্কেলে প্রাধান্য দিলে এটি সংবেদনশীলতা পরীক্ষা হতে পারে। সীমা নথিভুক্ত করে মূল উপাত্তের সঙ্গে তুলনা করুন।",
+      "objection": "বৈধ চরম মান গুরুত্বপূর্ণ ভঙ্গুরতা দেখাতে পারে; ভুল ধরে নেবেন না।"
+    },
+    "id": {
+      "q": "Kapan winsorisasi dapat dibenarkan?",
+      "a": "Winsorisasi membatasi nilai ekor tanpa membuang observasi. Ini dapat menjadi uji sensitivitas ketika ekstrem mendominasi skala. Dokumentasikan ambang dan bandingkan dengan dataset asli.",
+      "objection": "Nilai ekstrem yang sah dapat mengungkap kerentanan penting; jangan asumsikan kesalahan."
+    },
+    "ur": {
+      "q": "ونسرائزیشن کب جائز ہوگی؟",
+      "a": "ونسرائزیشن مشاہدات نکالے بغیر تقسیم کے سروں کی اقدار محدود کرتی ہے۔ جب انتہائی اقدار پیمانے پر حاوی ہوں تو یہ حساسیت کی جانچ ہو سکتی ہے۔ حدود درج کریں اور اصل ڈیٹا سے موازنہ کریں۔",
+      "objection": "حقیقی انتہائی قدر اہم کمزوری دکھا سکتی ہے؛ غلطی فرض نہ کریں۔"
+    }
+  },
+  "M132": {
+    "pt-PT": {
+      "q": "O que significa a estabilidade da classificação entre métodos?",
+      "a": "A estabilidade indica que as posições resistem às alternativas testadas. Examine correlações ordinais e mudanças na distribuição das posições.",
+      "objection": "Métodos estáveis podem partilhar enviesamentos; validade conceptual e preditiva exige evidência adicional."
+    },
+    "en-US": {
+      "q": "What does ranking stability across methods mean?",
+      "a": "Stability indicates that ranks withstand the alternatives tested. Examine rank correlations and changes in the distribution of ranks.",
+      "objection": "Stable methods may share bias; conceptual and predictive validity require additional evidence."
+    },
+    "es": {
+      "q": "¿Qué significa estabilidad de clasificación entre métodos?",
+      "a": "La estabilidad indica que las posiciones resisten las alternativas probadas. Examine correlaciones ordinales y cambios en la distribución de posiciones.",
+      "objection": "Métodos estables pueden compartir sesgos; la validez conceptual y predictiva exige evidencia adicional."
+    },
+    "fr": {
+      "q": "Que signifie la stabilité du classement entre méthodes ?",
+      "a": "Elle indique que les rangs résistent aux alternatives testées. Examinez les corrélations ordinales et les variations de la distribution des rangs.",
+      "objection": "Des méthodes stables peuvent partager des biais ; validité conceptuelle et prédictive exigent d’autres preuves."
+    },
+    "zh": {
+      "q": "不同方法之间的排名稳定性意味着什么？",
+      "a": "稳定性表示排名对已检验的替代方案保持稳定。应检查秩相关和排名分布变化。",
+      "objection": "稳定的方法可能共享偏差；概念效度和预测效度需要额外证据。"
+    },
+    "hi": {
+      "q": "विधियों के बीच रैंक स्थिरता का क्या अर्थ है?",
+      "a": "स्थिरता बताती है कि रैंक परीक्षित विकल्पों के प्रति बनी रहती हैं। रैंक सहसंबंध और रैंक वितरण के बदलाव देखें।",
+      "objection": "स्थिर विधियों में साझा पूर्वाग्रह हो सकता है; अवधारणात्मक और पूर्वानुमान वैधता को अतिरिक्त साक्ष्य चाहिए।"
+    },
+    "ar": {
+      "q": "ما معنى استقرار الترتيب بين الطرق؟",
+      "a": "يعني الاستقرار صمود الرتب أمام البدائل المختبرة. افحص ارتباطات الرتب وتغير توزيعها.",
+      "objection": "قد تشترك الطرق المستقرة في تحيز؛ وتتطلب الصلاحية المفاهيمية والتنبؤية أدلة إضافية."
+    },
+    "bn": {
+      "q": "পদ্ধতিগুলির মধ্যে র‌্যাঙ্কিং স্থিতিশীলতা কী বোঝায়?",
+      "a": "স্থিতিশীলতা জানায় যে পরীক্ষিত বিকল্পেও অবস্থান টিকে থাকে। র‌্যাঙ্ক সহসম্পর্ক ও অবস্থানের বণ্টন পরিবর্তন দেখুন।",
+      "objection": "স্থিতিশীল পদ্ধতিতে একই পক্ষপাত থাকতে পারে; ধারণাগত ও পূর্বাভাস বৈধতার অতিরিক্ত প্রমাণ দরকার।"
+    },
+    "id": {
+      "q": "Apa arti stabilitas peringkat antarmetode?",
+      "a": "Stabilitas menunjukkan peringkat bertahan terhadap alternatif yang diuji. Periksa korelasi peringkat dan perubahan distribusinya.",
+      "objection": "Metode stabil dapat berbagi bias; validitas konseptual dan prediktif memerlukan bukti tambahan."
+    },
+    "ur": {
+      "q": "طریقوں کے درمیان درجہ بندی کے استحکام کا کیا مطلب ہے؟",
+      "a": "استحکام بتاتا ہے کہ آزمودہ متبادل میں درجے قائم رہتے ہیں۔ ترتیبی ارتباط اور درجوں کی تقسیم میں تبدیلی دیکھیں۔",
+      "objection": "مستحکم طریقوں میں مشترک تعصب ہو سکتا ہے؛ تصوری اور پیش گوئی کی صحت کے لیے اضافی شواہد چاہییں۔"
+    }
+  },
+  "M133": {
+    "pt-PT": {
+      "q": "Como pode uma análise multicritério complementar o índice?",
+      "a": "Compare perfis completos ou use regras de dominância. Com pontuações orientadas para vulnerabilidade, um perfil domina outro favoravelmente se não for pior em nenhuma dimensão e for melhor em pelo menos uma.",
+      "objection": "Muitos perfis são incomparáveis; impor uma ordem pode ocultar escolhas de valor."
+    },
+    "en-US": {
+      "q": "How can multicriteria analysis complement the index?",
+      "a": "Compare complete profiles or use dominance rules. With vulnerability-oriented scores, a profile favourably dominates another if it is no worse in any dimension and better in at least one.",
+      "objection": "Many profiles are incomparable; forcing an ordering may conceal value judgments."
+    },
+    "es": {
+      "q": "¿Cómo puede un análisis multicriterio complementar el índice?",
+      "a": "Compare perfiles completos o use reglas de dominancia. Con puntuaciones orientadas a vulnerabilidad, un perfil domina favorablemente a otro si no es peor en ninguna dimensión y es mejor en al menos una.",
+      "objection": "Muchos perfiles son incomparables; forzar un orden puede ocultar juicios de valor."
+    },
+    "fr": {
+      "q": "Comment une analyse multicritère peut-elle compléter l’indice ?",
+      "a": "Comparez les profils complets ou utilisez des règles de dominance. Avec des scores orientés vers la vulnérabilité, un profil domine favorablement un autre s’il n’est pire sur aucune dimension et meilleur sur au moins une.",
+      "objection": "De nombreux profils sont incomparables ; imposer un ordre peut masquer des jugements de valeur."
+    },
+    "zh": {
+      "q": "多准则分析如何补充指数？",
+      "a": "比较完整特征组合或采用支配规则。对于脆弱性方向一致的得分，若一个组合在所有维度均不更差且至少一个维度更好，则它有利地支配另一个组合。",
+      "objection": "许多组合不可比较；强制排序可能掩盖价值判断。"
+    },
+    "hi": {
+      "q": "बहुमापदंड विश्लेषण सूचकांक का पूरक कैसे हो सकता है?",
+      "a": "पूर्ण प्रोफाइल की तुलना करें या प्रभुत्व नियम अपनाएँ। संवेदनशीलता-उन्मुख स्कोर में एक प्रोफाइल दूसरे से बेहतर है यदि किसी आयाम में खराब न हो और कम से कम एक में बेहतर हो।",
+      "objection": "कई प्रोफाइल अतुलनीय हैं; जबरन क्रम मूल्य निर्णय छिपा सकता है।"
+    },
+    "ar": {
+      "q": "كيف يكمل التحليل متعدد المعايير المؤشر؟",
+      "a": "قارن الأنماط الكاملة أو استخدم قواعد الهيمنة. ومع درجات موجهة للهشاشة يهيمن نمط إيجابياً على آخر إذا لم يكن أسوأ في أي بُعد وكان أفضل في واحد على الأقل.",
+      "objection": "أنماط كثيرة غير قابلة للمقارنة؛ وقد يخفي فرض ترتيب أحكاماً قيمية."
+    },
+    "bn": {
+      "q": "বহুমাপকাঠি বিশ্লেষণ কীভাবে সূচকের পরিপূরক হতে পারে?",
+      "a": "সম্পূর্ণ প্রোফাইল তুলনা বা আধিপত্য নিয়ম ব্যবহার করুন। ভঙ্গুরতা-নির্দেশিত স্কোরে একটি প্রোফাইল অন্যটির চেয়ে অনুকূল আধিপত্য রাখে যদি কোনো মাত্রায় খারাপ না হয় এবং অন্তত একটিতে ভালো হয়।",
+      "objection": "অনেক প্রোফাইল অতুলনীয়; জোর করে ক্রম বসানো মূল্যবিচার আড়াল করতে পারে।"
+    },
+    "id": {
+      "q": "Bagaimana analisis multikriteria melengkapi indeks?",
+      "a": "Bandingkan profil lengkap atau gunakan aturan dominasi. Dengan skor berorientasi kerentanan, profil mendominasi secara menguntungkan jika tidak lebih buruk pada dimensi mana pun dan lebih baik setidaknya pada satu.",
+      "objection": "Banyak profil tidak dapat dibandingkan; memaksakan urutan dapat menyembunyikan penilaian nilai."
+    },
+    "ur": {
+      "q": "کثیر معیاری تجزیہ اشاریے کی تکمیل کیسے کر سکتا ہے؟",
+      "a": "مکمل خاکوں کا موازنہ یا غلبے کے قواعد استعمال کریں۔ کمزوری کی سمت والے اسکور میں ایک خاکہ دوسرے پر سازگار غلبہ رکھتا ہے اگر کسی بُعد میں بدتر نہ ہو اور کم از کم ایک میں بہتر ہو۔",
+      "objection": "بہت سے خاکے ناقابل موازنہ ہیں؛ جبری ترتیب اقداری فیصلے چھپا سکتی ہے۔"
+    }
+  },
+  "M134": {
+    "pt-PT": {
+      "q": "O que seria uma análise de incerteza de um índice composto?",
+      "a": "Podem variar-se parâmetros plausíveis, tratamentos e agregação e observar a distribuição das pontuações. Separe incerteza de medição de escolhas metodológicas quando possível.",
+      "objection": "Intervalos de simulação não são automaticamente intervalos de confiança."
+    },
+    "en-US": {
+      "q": "What is an uncertainty analysis for a composite index?",
+      "a": "Vary plausible parameters, treatments and aggregation and observe the score distribution. Separate measurement uncertainty from methodological choices when possible.",
+      "objection": "Simulation intervals are not automatically confidence intervals."
+    },
+    "es": {
+      "q": "¿Qué sería un análisis de incertidumbre para un índice compuesto?",
+      "a": "Varíe parámetros plausibles, tratamientos y agregación y observe la distribución de puntuaciones. Separe incertidumbre de medición de elecciones metodológicas cuando sea posible.",
+      "objection": "Los intervalos de simulación no son automáticamente intervalos de confianza."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’une analyse d’incertitude d’un indice composite ?",
+      "a": "Faites varier paramètres plausibles, traitements et agrégation et observez la distribution des scores. Distinguez si possible incertitude de mesure et choix méthodologiques.",
+      "objection": "Les intervalles de simulation ne sont pas automatiquement des intervalles de confiance."
+    },
+    "zh": {
+      "q": "综合指数的不确定性分析是什么？",
+      "a": "改变合理的参数、处理和聚合方法，观察得分分布。尽可能区分测量不确定性与方法选择。",
+      "objection": "模拟区间并不自动等于置信区间。"
+    },
+    "hi": {
+      "q": "समग्र सूचकांक का अनिश्चितता विश्लेषण क्या है?",
+      "a": "संभाव्य पैरामीटर, प्रसंस्करण और समूहन बदलकर स्कोर वितरण देखें। जहाँ संभव हो मापन अनिश्चितता को पद्धतिगत विकल्पों से अलग करें।",
+      "objection": "सिमुलेशन अंतराल स्वतः विश्वास अंतराल नहीं होते।"
+    },
+    "ar": {
+      "q": "ما تحليل عدم اليقين لمؤشر مركب؟",
+      "a": "يمكن تغيير المعلمات والمعالجات وطرق التجميع المعقولة ورصد توزيع الدرجات. وافصل عدم يقين القياس عن الخيارات المنهجية حيث أمكن.",
+      "objection": "فترات المحاكاة ليست فترات ثقة تلقائياً."
+    },
+    "bn": {
+      "q": "যৌগিক সূচকের অনিশ্চয়তা বিশ্লেষণ কী?",
+      "a": "যুক্তিসঙ্গত প্যারামিটার, প্রক্রিয়াকরণ ও সমষ্টিকরণ বদলে স্কোর বণ্টন দেখুন। সম্ভব হলে পরিমাপের অনিশ্চয়তা পদ্ধতিগত নির্বাচন থেকে আলাদা করুন।",
+      "objection": "সিমুলেশন ব্যবধান স্বয়ংক্রিয়ভাবে আস্থা ব্যবধান নয়।"
+    },
+    "id": {
+      "q": "Apa analisis ketidakpastian untuk indeks komposit?",
+      "a": "Variasikan parameter, pengolahan dan agregasi yang masuk akal lalu amati distribusi skor. Pisahkan ketidakpastian pengukuran dari pilihan metodologis jika mungkin.",
+      "objection": "Interval simulasi bukan otomatis interval kepercayaan."
+    },
+    "ur": {
+      "q": "مرکب اشاریے کا غیر یقینی تجزیہ کیا ہے؟",
+      "a": "معقول پیرامیٹرز، پراسیسنگ اور تجمیع بدل کر اسکور کی تقسیم دیکھیں۔ ممکن ہو تو پیمائش کی غیر یقینی کیفیت طریقہ جاتی انتخاب سے الگ کریں۔",
+      "objection": "نقلی تجربے کے وقفے خود بخود اعتماد کے وقفے نہیں۔"
+    }
+  },
+  "M135": {
+    "pt-PT": {
+      "q": "O que é um contrafactual na avaliação de políticas municipais?",
+      "a": "É o resultado que teria ocorrido sem a intervenção para a mesma unidade e período. Como não é observado diretamente, os desenhos de avaliação procuram aproximá-lo.",
+      "objection": "A evolução antes e depois não identifica por si só impacto causal."
+    },
+    "en-US": {
+      "q": "What is a counterfactual in municipal policy evaluation?",
+      "a": "It is the outcome that would have occurred without the intervention for the same unit and period. Because it is not directly observed, evaluation designs seek to approximate it.",
+      "objection": "Before-and-after changes alone do not identify causal impact."
+    },
+    "es": {
+      "q": "¿Qué es un contrafactual en evaluación de política municipal?",
+      "a": "Es el resultado que habría ocurrido sin la intervención para la misma unidad y período. Como no se observa directamente, los diseños de evaluación buscan aproximarlo.",
+      "objection": "La evolución antes y después no identifica por sí sola impacto causal."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’un contrefactuel en évaluation des politiques municipales ?",
+      "a": "C’est le résultat qui se serait produit sans intervention pour la même unité et période. Comme il n’est pas directement observé, les dispositifs d’évaluation cherchent à l’approcher.",
+      "objection": "L’évolution avant-après n’identifie pas à elle seule l’impact causal."
+    },
+    "zh": {
+      "q": "市镇政策评估中的反事实是什么？",
+      "a": "指同一单位在同一时期若未接受干预本会出现的结果。由于无法直接观测，评估设计试图逼近它。",
+      "objection": "仅比较干预前后变化不能识别因果影响。"
+    },
+    "hi": {
+      "q": "नगरपालिका नीति मूल्यांकन में प्रतितथ्य क्या है?",
+      "a": "वह परिणाम है जो समान इकाई और अवधि में हस्तक्षेप के बिना होता। सीधे अवलोकित न होने से मूल्यांकन डिज़ाइन उसका अनुमान लगाने का प्रयास करते हैं।",
+      "objection": "केवल पहले और बाद के बदलाव कारणात्मक प्रभाव नहीं पहचानते।"
+    },
+    "ar": {
+      "q": "ما الواقع المضاد في تقييم السياسة البلدية؟",
+      "a": "هو النتيجة التي كانت ستحدث دون التدخل للوحدة والفترة نفسيهما. ولأنه لا يرصد مباشرة تسعى تصاميم التقييم إلى تقريبه.",
+      "objection": "لا يحدد التغير قبل التدخل وبعده وحده الأثر السببي."
+    },
+    "bn": {
+      "q": "পৌর নীতি মূল্যায়নে প্রতিকল্প কী?",
+      "a": "একই একক ও সময়কালে হস্তক্ষেপ না হলে যে ফল ঘটত। সরাসরি পর্যবেক্ষণ করা যায় না বলে মূল্যায়ন নকশা তার কাছাকাছি যাওয়ার চেষ্টা করে।",
+      "objection": "শুধু আগে-পরে পরিবর্তন কার্যকারণ প্রভাব শনাক্ত করে না।"
+    },
+    "id": {
+      "q": "Apa kontrafaktual dalam evaluasi kebijakan munisipalitas?",
+      "a": "Hasil yang akan terjadi tanpa intervensi pada unit dan periode yang sama. Karena tidak teramati langsung, desain evaluasi berusaha mendekatinya.",
+      "objection": "Perubahan sebelum dan sesudah saja tidak mengidentifikasi dampak kausal."
+    },
+    "ur": {
+      "q": "بلدیاتی پالیسی کی جانچ میں خلاف واقع کیا ہے؟",
+      "a": "وہ نتیجہ جو اسی اکائی اور مدت میں مداخلت کے بغیر ہوتا۔ براہ راست مشاہدہ نہیں ہوتا اس لیے جائزے کے ڈیزائن اس کا تخمینہ لگاتے ہیں۔",
+      "objection": "صرف پہلے اور بعد کی تبدیلی سببی اثر کی شناخت نہیں کرتی۔"
+    }
+  },
+  "M136": {
+    "pt-PT": {
+      "q": "Como utilizar diferenças-em-diferenças em estudos municipais?",
+      "a": "Compara alterações entre unidades tratadas e de comparação. Sob hipóteses como tendências paralelas sem tratamento e ausência de antecipação, pode identificar efeitos. A adoção escalonada exige estimadores adequados.",
+      "objection": "Verifique tendências prévias, choques simultâneos, heterogeneidade e efeitos de transbordamento."
+    },
+    "en-US": {
+      "q": "How could difference-in-differences be used in municipal studies?",
+      "a": "It compares changes across treated and comparison units. Under assumptions such as parallel untreated trends and no anticipation, it can identify effects. Staggered adoption requires suitable estimators.",
+      "objection": "Check pre-trends, simultaneous shocks, heterogeneity and spillovers."
+    },
+    "es": {
+      "q": "¿Cómo utilizar diferencias en diferencias en estudios municipales?",
+      "a": "Compara cambios entre unidades tratadas y de comparación. Bajo supuestos como tendencias paralelas sin tratamiento y ausencia de anticipación, puede identificar efectos. La adopción escalonada requiere estimadores adecuados.",
+      "objection": "Compruebe tendencias previas, choques simultáneos, heterogeneidad y efectos de desbordamiento."
+    },
+    "fr": {
+      "q": "Comment utiliser les doubles différences dans des études communales ?",
+      "a": "Elles comparent les changements entre unités traitées et de comparaison. Sous des hypothèses telles que tendances parallèles sans traitement et absence d’anticipation, elles peuvent identifier des effets. L’adoption échelonnée requiert des estimateurs adaptés.",
+      "objection": "Vérifiez tendances antérieures, chocs simultanés, hétérogénéité et retombées."
+    },
+    "zh": {
+      "q": "双重差分法如何用于市镇研究？",
+      "a": "比较处理组和对照组的变化。在无处理时平行趋势及无预期效应等假设下，可识别效应。分期实施需要合适的估计量。",
+      "objection": "检验事前趋势、同期冲击、异质性和溢出效应。"
+    },
+    "hi": {
+      "q": "नगरपालिका अध्ययन में अंतर-में-अंतर कैसे उपयोग करें?",
+      "a": "उपचारित और तुलना इकाइयों के बदलाव तुलना करता है। उपचार के बिना समानांतर प्रवृत्ति और पूर्वानुमान प्रभाव न होने जैसी मान्यताओं में प्रभाव पहचान सकता है। चरणबद्ध अपनाने में उपयुक्त आकलक चाहिए।",
+      "objection": "पूर्व प्रवृत्तियाँ, समकालिक झटके, विषमता और प्रसार प्रभाव जाँचें।"
+    },
+    "ar": {
+      "q": "كيف تستخدم الفروق في الفروق في الدراسات البلدية؟",
+      "a": "تقارن التغيرات بين الوحدات المعالجة ووحدات المقارنة. ويمكنها تحديد الآثار تحت افتراضات مثل الاتجاهات المتوازية دون معالجة وغياب الاستباق. ويتطلب التطبيق المتدرج مقدرات مناسبة.",
+      "objection": "افحص الاتجاهات السابقة والصدمات المتزامنة والتباين والآثار غير المباشرة."
+    },
+    "bn": {
+      "q": "পৌর গবেষণায় পার্থক্যের পার্থক্য কীভাবে ব্যবহার করা যায়?",
+      "a": "হস্তক্ষেপপ্রাপ্ত ও তুলনামূলক এককের পরিবর্তন তুলনা করে। হস্তক্ষেপ না থাকলে সমান্তরাল প্রবণতা ও আগাম প্রতিক্রিয়া না থাকার মতো অনুমানে প্রভাব শনাক্ত করতে পারে। পর্যায়ক্রমিক গ্রহণে উপযুক্ত অনুমাপক দরকার।",
+      "objection": "পূর্বপ্রবণতা, সমসাময়িক অভিঘাত, বৈচিত্র্য ও ছড়িয়ে পড়ার প্রভাব পরীক্ষা করুন।"
+    },
+    "id": {
+      "q": "Bagaimana difference-in-differences digunakan dalam studi munisipalitas?",
+      "a": "Membandingkan perubahan pada unit perlakuan dan pembanding. Dengan asumsi seperti tren paralel tanpa perlakuan dan tidak ada antisipasi, efek dapat diidentifikasi. Adopsi bertahap memerlukan estimator yang sesuai.",
+      "objection": "Periksa tren awal, guncangan simultan, heterogenitas dan limpahan."
+    },
+    "ur": {
+      "q": "بلدیاتی مطالعات میں فرقوں کا فرق کیسے استعمال ہوگا؟",
+      "a": "زیر علاج اور تقابلی اکائیوں کی تبدیلیوں کا موازنہ کرتا ہے۔ بغیر علاج متوازی رجحانات اور پیشگی اثر نہ ہونے جیسے مفروضوں میں اثر شناخت کر سکتا ہے۔ مرحلہ وار نفاذ کو مناسب تخمینہ کار چاہیے۔",
+      "objection": "سابقہ رجحانات، بیک وقت جھٹکے، تفاوت اور پھیلاؤ کے اثرات جانچیں۔"
+    }
+  },
+  "M137": {
+    "pt-PT": {
+      "q": "O que conseguem controlar os efeitos fixos municipais?",
+      "a": "Os efeitos fixos municipais absorvem características invariantes; os de ano absorvem choques comuns. Não eliminam confundidores variáveis no tempo, simultaneidade ou erro de medição.",
+      "objection": "O modelo continua a exigir hipóteses de identificação e variação adequada."
+    },
+    "en-US": {
+      "q": "What can municipal fixed effects control for?",
+      "a": "Municipal fixed effects absorb time-invariant characteristics; year effects absorb common shocks. They do not eliminate time-varying confounders, simultaneity or measurement error.",
+      "objection": "The model still needs identification assumptions and adequate variation."
+    },
+    "es": {
+      "q": "¿Qué controlan los efectos fijos municipales?",
+      "a": "Absorben características invariantes; los efectos de año absorben choques comunes. No eliminan confusores que varían en el tiempo, simultaneidad o error de medición.",
+      "objection": "El modelo sigue necesitando supuestos de identificación y variación adecuada."
+    },
+    "fr": {
+      "q": "Que contrôlent les effets fixes communaux ?",
+      "a": "Ils absorbent les caractéristiques invariantes ; les effets d’année absorbent les chocs communs. Ils n’éliminent ni facteurs confondants variant dans le temps, ni simultanéité, ni erreurs de mesure.",
+      "objection": "Le modèle exige toujours des hypothèses d’identification et une variation adéquate."
+    },
+    "zh": {
+      "q": "市镇固定效应可以控制什么？",
+      "a": "市镇固定效应吸收时间不变特征；年份效应吸收共同冲击。它们无法消除随时间变化的混杂因素、同时性或测量误差。",
+      "objection": "模型仍需识别假设和充分变异。"
+    },
+    "hi": {
+      "q": "नगरपालिका स्थिर प्रभाव क्या नियंत्रित कर सकते हैं?",
+      "a": "नगरपालिका स्थिर प्रभाव समय-अपरिवर्ती विशेषताएँ सोखते हैं; वर्ष प्रभाव साझा झटके सोखते हैं। समय-परिवर्ती मिश्रकारी कारक, समकालिकता या मापन त्रुटि नहीं हटते।",
+      "objection": "मॉडल को अभी भी पहचान मान्यताएँ और पर्याप्त विविधता चाहिए।"
+    },
+    "ar": {
+      "q": "ما الذي تضبطه الآثار الثابتة البلدية؟",
+      "a": "تمتص الآثار البلدية الثابتة الخصائص غير المتغيرة زمنياً؛ وتمتص آثار السنة الصدمات المشتركة. ولا تزيل العوامل المربكة المتغيرة زمنياً أو التزامن أو خطأ القياس.",
+      "objection": "لا يزال النموذج بحاجة إلى افتراضات تحديد وتباين مناسب."
+    },
+    "bn": {
+      "q": "পৌর স্থির প্রভাব কী নিয়ন্ত্রণ করতে পারে?",
+      "a": "পৌর স্থির প্রভাব সময়ে অপরিবর্তনীয় বৈশিষ্ট্য শোষণ করে; বছর প্রভাব যৌথ অভিঘাত শোষণ করে। সময়ে পরিবর্তনশীল বিভ্রান্তিকারী কারণ, সমকালীনতা বা পরিমাপ ত্রুটি দূর করে না।",
+      "objection": "মডেলের শনাক্তকরণ অনুমান ও যথেষ্ট পরিবর্তন এখনও দরকার।"
+    },
+    "id": {
+      "q": "Apa yang dikontrol efek tetap munisipalitas?",
+      "a": "Efek tetap munisipalitas menyerap karakteristik yang tidak berubah sepanjang waktu; efek tahun menyerap guncangan bersama. Tidak menghilangkan perancu berubah-waktu, simultanitas atau galat pengukuran.",
+      "objection": "Model tetap membutuhkan asumsi identifikasi dan variasi memadai."
+    },
+    "ur": {
+      "q": "بلدیاتی مستقل اثرات کیا کنٹرول کرتے ہیں؟",
+      "a": "بلدیاتی مستقل اثرات وقت کے ساتھ غیر متغیر خصوصیات جذب کرتے ہیں؛ سال کے اثرات مشترک جھٹکے جذب کرتے ہیں۔ وقت کے ساتھ بدلتے مخلوط عوامل، بیک وقت تعین یا پیمائش کی خطا ختم نہیں کرتے۔",
+      "objection": "ماڈل کو پھر بھی شناختی مفروضے اور مناسب تغیر چاہیے۔"
+    }
+  },
+  "M138": {
+    "pt-PT": {
+      "q": "Porquê separar testes exploratórios dos confirmatórios?",
+      "a": "Explorar é legítimo para formular hipóteses. Confirmar exige critérios independentes ou novas evidências. Documente a ordem das decisões e, quando viável, valide em dados reservados.",
+      "objection": "Hipóteses adaptadas aos resultados podem parecer mais fortes quando testadas na mesma amostra."
+    },
+    "en-US": {
+      "q": "Why separate exploratory from confirmatory tests?",
+      "a": "Exploration is legitimate for formulating hypotheses. Confirmation requires independent criteria or new evidence. Document the sequence of decisions and validate on held-out data when feasible.",
+      "objection": "Hypotheses adapted to results may appear stronger when tested on the same sample."
+    },
+    "es": {
+      "q": "¿Por qué separar pruebas exploratorias y confirmatorias?",
+      "a": "Explorar es legítimo para formular hipótesis. Confirmar requiere criterios independientes o nueva evidencia. Documente el orden de decisiones y valide con datos reservados cuando sea viable.",
+      "objection": "Hipótesis adaptadas a resultados pueden parecer más fuertes al probarse en la misma muestra."
+    },
+    "fr": {
+      "q": "Pourquoi séparer tests exploratoires et confirmatoires ?",
+      "a": "L’exploration est légitime pour formuler des hypothèses. La confirmation exige des critères indépendants ou de nouvelles preuves. Documentez l’ordre des décisions et validez sur des données réservées si possible.",
+      "objection": "Des hypothèses adaptées aux résultats peuvent sembler plus solides si testées sur le même échantillon."
+    },
+    "zh": {
+      "q": "为什么要区分探索性与验证性检验？",
+      "a": "探索有助于形成假设。验证需要独立标准或新证据。记录决策顺序，在可行时使用留出数据验证。",
+      "objection": "根据结果调整的假设在同一样本中检验可能显得更强。"
+    },
+    "hi": {
+      "q": "खोजपरक और पुष्टिकारी परीक्षण अलग क्यों करें?",
+      "a": "परिकल्पना बनाने के लिए खोज वैध है। पुष्टि के लिए स्वतंत्र मानदंड या नए साक्ष्य चाहिए। निर्णय क्रम दर्ज करें और संभव होने पर सुरक्षित रखे डेटा पर सत्यापन करें।",
+      "objection": "परिणामों के अनुसार बदली परिकल्पनाएँ उसी नमूने में अधिक मजबूत दिख सकती हैं।"
+    },
+    "ar": {
+      "q": "لماذا نفصل الاختبارات الاستكشافية عن التأكيدية؟",
+      "a": "الاستكشاف مشروع لصياغة الفرضيات. ويتطلب التأكيد معايير مستقلة أو أدلة جديدة. وثق ترتيب القرارات وتحقق ببيانات محجوزة إن أمكن.",
+      "objection": "قد تبدو الفرضيات المعدلة وفق النتائج أقوى إذا اختبرت على العينة نفسها."
+    },
+    "bn": {
+      "q": "অনুসন্ধানমূলক ও নিশ্চিতকরণ পরীক্ষা আলাদা কেন?",
+      "a": "অনুমান তৈরির জন্য অনুসন্ধান বৈধ। নিশ্চিতকরণে স্বাধীন মানদণ্ড বা নতুন প্রমাণ দরকার। সিদ্ধান্তের ক্রম নথিভুক্ত করুন এবং সম্ভব হলে সংরক্ষিত উপাত্তে যাচাই করুন।",
+      "objection": "ফল অনুযায়ী বদলানো অনুমান একই নমুনায় পরীক্ষা করলে শক্তিশালী মনে হতে পারে।"
+    },
+    "id": {
+      "q": "Mengapa memisahkan uji eksploratif dari konfirmatori?",
+      "a": "Eksplorasi sah untuk merumuskan hipotesis. Konfirmasi membutuhkan kriteria independen atau bukti baru. Catat urutan keputusan dan validasi pada data yang disisihkan jika memungkinkan.",
+      "objection": "Hipotesis yang disesuaikan dengan hasil dapat tampak lebih kuat ketika diuji pada sampel sama."
+    },
+    "ur": {
+      "q": "تلاش پر مبنی اور تصدیقی جانچ الگ کیوں کریں؟",
+      "a": "مفروضے بنانے کے لیے تلاش جائز ہے۔ تصدیق کو آزاد معیار یا نئے شواہد چاہییں۔ فیصلوں کی ترتیب درج کریں اور ممکن ہو تو محفوظ رکھے ڈیٹا پر جانچیں۔",
+      "objection": "نتائج کے مطابق بدلے مفروضے اسی نمونے میں زیادہ مضبوط دکھ سکتے ہیں۔"
+    }
+  },
+  "M139": {
+    "pt-PT": {
+      "q": "O que é erro de medição nas variáveis municipais?",
+      "a": "É a diferença entre medida observada e valor de interesse. Pode decorrer da classificação, cobertura, declaração ou alterações metodológicas.",
+      "objection": "O erro não gera necessariamente só atenuação; o enviesamento depende do processo de medição."
+    },
+    "en-US": {
+      "q": "What is measurement error in municipal variables?",
+      "a": "It is the difference between the observed measure and the value of interest. It may arise from classification, coverage, reporting or methodological changes.",
+      "objection": "Error does not necessarily cause only attenuation; bias depends on the measurement process."
+    },
+    "es": {
+      "q": "¿Qué es el error de medición en variables municipales?",
+      "a": "Es la diferencia entre la medida observada y el valor de interés. Puede surgir de clasificación, cobertura, declaración o cambios metodológicos.",
+      "objection": "El error no genera necesariamente solo atenuación; el sesgo depende del proceso de medición."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’une erreur de mesure dans les variables communales ?",
+      "a": "C’est l’écart entre la mesure observée et la valeur d’intérêt. Il peut provenir de classification, couverture, déclaration ou modifications méthodologiques.",
+      "objection": "L’erreur ne produit pas nécessairement une simple atténuation ; le biais dépend du processus de mesure."
+    },
+    "zh": {
+      "q": "市镇变量的测量误差是什么？",
+      "a": "指观测测度与目标值之间的差异，可能来自分类、覆盖、申报或方法变化。",
+      "objection": "误差不一定只造成衰减偏差；偏差取决于测量过程。"
+    },
+    "hi": {
+      "q": "नगरपालिका चरों में मापन त्रुटि क्या है?",
+      "a": "अवलोकित माप और रुचि के वास्तविक मान का अंतर। वर्गीकरण, कवरेज, रिपोर्टिंग या पद्धतिगत बदलाव से उत्पन्न हो सकता है।",
+      "objection": "त्रुटि केवल क्षीणन ही नहीं करती; पूर्वाग्रह मापन प्रक्रिया पर निर्भर है।"
+    },
+    "ar": {
+      "q": "ما خطأ القياس في المتغيرات البلدية؟",
+      "a": "هو الفرق بين القياس المرصود والقيمة محل الاهتمام. وقد ينشأ عن التصنيف أو التغطية أو الإبلاغ أو التغيرات المنهجية.",
+      "objection": "لا يؤدي الخطأ بالضرورة إلى التوهين فقط؛ يعتمد التحيز على عملية القياس."
+    },
+    "bn": {
+      "q": "পৌর চলকে পরিমাপ ত্রুটি কী?",
+      "a": "পর্যবেক্ষিত পরিমাপ ও আগ্রহের মানের পার্থক্য। শ্রেণিবিন্যাস, আওতা, প্রতিবেদন বা পদ্ধতিগত পরিবর্তন থেকে আসতে পারে।",
+      "objection": "ত্রুটি অপরিহার্যভাবে শুধু ক্ষয় ঘটায় না; পক্ষপাত পরিমাপ প্রক্রিয়ার ওপর নির্ভর করে।"
+    },
+    "id": {
+      "q": "Apa galat pengukuran pada variabel munisipalitas?",
+      "a": "Selisih antara ukuran teramati dan nilai yang menjadi perhatian. Dapat timbul dari klasifikasi, cakupan, pelaporan atau perubahan metodologis.",
+      "objection": "Galat tidak selalu hanya menyebabkan atenuasi; bias bergantung pada proses pengukuran."
+    },
+    "ur": {
+      "q": "بلدیاتی متغیرات میں پیمائش کی خطا کیا ہے؟",
+      "a": "مشاہدہ شدہ پیمائش اور مطلوبہ قدر کا فرق۔ درجہ بندی، کوریج، رپورٹنگ یا طریقہ جاتی تبدیلی سے پیدا ہو سکتا ہے۔",
+      "objection": "خطا لازماً صرف اثر گھٹاتی نہیں؛ تعصب پیمائشی عمل پر منحصر ہے۔"
+    }
+  },
+  "M140": {
+    "pt-PT": {
+      "q": "Como interpretar significância sem relevância económica?",
+      "a": "A significância informa sobre evidência contra uma hipótese sob determinadas condições. A relevância económica depende da magnitude, unidade, incerteza, custo e contexto.",
+      "objection": "Um valor-p baixo não prova causalidade nem utilidade política."
+    },
+    "en-US": {
+      "q": "How should significance without economic relevance be interpreted?",
+      "a": "Significance indicates evidence against a hypothesis under certain conditions. Economic relevance depends on magnitude, unit, uncertainty, cost and context.",
+      "objection": "A low p-value does not prove causality or policy usefulness."
+    },
+    "es": {
+      "q": "¿Cómo interpretar significación sin relevancia económica?",
+      "a": "La significación informa sobre evidencia contra una hipótesis bajo ciertas condiciones. La relevancia económica depende de magnitud, unidad, incertidumbre, coste y contexto.",
+      "objection": "Un valor p bajo no demuestra causalidad ni utilidad política."
+    },
+    "fr": {
+      "q": "Comment interpréter la significativité sans pertinence économique ?",
+      "a": "La significativité renseigne sur les preuves contre une hypothèse sous certaines conditions. La pertinence économique dépend de l’ampleur, de l’unité, de l’incertitude, du coût et du contexte.",
+      "objection": "Une faible valeur p ne prouve ni causalité ni utilité politique."
+    },
+    "zh": {
+      "q": "如何理解统计显著但经济意义不大？",
+      "a": "显著性反映一定条件下反对某项假设的证据。经济意义取决于幅度、单位、不确定性、成本和情境。",
+      "objection": "低p值不能证明因果关系或政策实用性。"
+    },
+    "hi": {
+      "q": "आर्थिक प्रासंगिकता के बिना सांख्यिकीय सार्थकता कैसे समझें?",
+      "a": "सार्थकता कुछ शर्तों में परिकल्पना के विरुद्ध साक्ष्य बताती है। आर्थिक प्रासंगिकता परिमाण, इकाई, अनिश्चितता, लागत और संदर्भ पर निर्भर है।",
+      "objection": "कम p-मूल्य कारणात्मकता या नीति उपयोगिता सिद्ध नहीं करता।"
+    },
+    "ar": {
+      "q": "كيف نفسر الدلالة دون أهمية اقتصادية؟",
+      "a": "تدل الدلالة على أدلة ضد فرضية تحت شروط معينة. وتعتمد الأهمية الاقتصادية على المقدار والوحدة وعدم اليقين والتكلفة والسياق.",
+      "objection": "انخفاض القيمة p لا يثبت السببية أو الجدوى السياسية."
+    },
+    "bn": {
+      "q": "অর্থনৈতিক প্রাসঙ্গিকতা ছাড়া তাৎপর্য কীভাবে ব্যাখ্যা করব?",
+      "a": "তাৎপর্য নির্দিষ্ট শর্তে অনুমানের বিরুদ্ধে প্রমাণ নির্দেশ করে। অর্থনৈতিক প্রাসঙ্গিকতা মাত্রা, একক, অনিশ্চয়তা, ব্যয় ও প্রেক্ষাপটের ওপর নির্ভর করে।",
+      "objection": "কম p-মান কার্যকারণ বা নীতি উপযোগিতা প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Bagaimana menafsirkan signifikansi tanpa relevansi ekonomi?",
+      "a": "Signifikansi menunjukkan bukti melawan hipotesis dalam kondisi tertentu. Relevansi ekonomi bergantung pada besaran, satuan, ketidakpastian, biaya dan konteks.",
+      "objection": "Nilai p rendah tidak membuktikan kausalitas atau kegunaan kebijakan."
+    },
+    "ur": {
+      "q": "معاشی اہمیت کے بغیر شماریاتی معنی خیزی کی تشریح کیسے کریں؟",
+      "a": "معنی خیزی مخصوص شرائط میں مفروضے کے خلاف شواہد بتاتی ہے۔ معاشی اہمیت مقدار، اکائی، غیر یقینی، لاگت اور سیاق پر منحصر ہے۔",
+      "objection": "کم p قدر سببیت یا پالیسی افادیت ثابت نہیں کرتی۔"
+    }
+  },
+  "M141": {
+    "pt-PT": {
+      "q": "O que significa avaliar a capacidade discriminatória de um índice?",
+      "a": "A discriminação separa ou ordena unidades com resultados diferentes. A calibração avalia a correspondência entre probabilidades estimadas e frequências observadas. O IVEEM não é uma probabilidade calibrada.",
+      "objection": "A discriminação histórica não garante previsão futura."
+    },
+    "en-US": {
+      "q": "What does assessing an index's discriminatory ability mean?",
+      "a": "Discrimination separates or ranks units with different outcomes. Calibration assesses agreement between estimated probabilities and observed frequencies. IVEEM is not a calibrated probability.",
+      "objection": "Historical discrimination does not guarantee future prediction."
+    },
+    "es": {
+      "q": "¿Qué significa evaluar la capacidad discriminatoria de un índice?",
+      "a": "La discriminación separa u ordena unidades con resultados diferentes. La calibración evalúa la correspondencia entre probabilidades estimadas y frecuencias observadas. IVEEM no es una probabilidad calibrada.",
+      "objection": "La discriminación histórica no garantiza predicción futura."
+    },
+    "fr": {
+      "q": "Que signifie évaluer la capacité discriminante d’un indice ?",
+      "a": "La discrimination sépare ou classe les unités aux résultats différents. La calibration évalue la concordance entre probabilités estimées et fréquences observées. L’IVEEM n’est pas une probabilité calibrée.",
+      "objection": "La discrimination historique ne garantit pas la prévision future."
+    },
+    "zh": {
+      "q": "评价指数区分能力是什么意思？",
+      "a": "区分能力指区分或排序结果不同的单位。校准评价估计概率与观测频率的一致性。IVEEM不是经过校准的概率。",
+      "objection": "历史区分能力不能保证未来预测。"
+    },
+    "hi": {
+      "q": "सूचकांक की विभेदन क्षमता का मूल्यांकन क्या है?",
+      "a": "विभेदन अलग परिणामों वाली इकाइयों को अलग या क्रमबद्ध करता है। अंशांकन अनुमानित संभावनाओं और अवलोकित आवृत्तियों की संगति जाँचता है। IVEEM अंशांकित संभावना नहीं है।",
+      "objection": "ऐतिहासिक विभेदन भविष्य के पूर्वानुमान की गारंटी नहीं देता।"
+    },
+    "ar": {
+      "q": "ما تقييم القدرة التمييزية لمؤشر؟",
+      "a": "يفصل التمييز الوحدات ذات النتائج المختلفة أو يرتبها. وتقيم المعايرة توافق الاحتمالات المقدرة والتكرارات المرصودة. IVEEM ليس احتمالاً معايراً.",
+      "objection": "لا يضمن التمييز التاريخي التنبؤ المستقبلي."
+    },
+    "bn": {
+      "q": "সূচকের পৃথকীকরণ ক্ষমতা মূল্যায়ন কী?",
+      "a": "পৃথকীকরণ ভিন্ন ফলের একককে পৃথক বা ক্রমবদ্ধ করে। ক্যালিব্রেশন অনুমিত সম্ভাবনা ও পর্যবেক্ষিত ঘটনার ঘনত্বের মিল মূল্যায়ন করে। IVEEM ক্যালিব্রেটেড সম্ভাবনা নয়।",
+      "objection": "ঐতিহাসিক পৃথকীকরণ ভবিষ্যৎ পূর্বাভাস নিশ্চিত করে না।"
+    },
+    "id": {
+      "q": "Apa arti menilai kemampuan diskriminasi indeks?",
+      "a": "Diskriminasi memisahkan atau mengurutkan unit dengan hasil berbeda. Kalibrasi menilai kecocokan probabilitas estimasi dan frekuensi teramati. IVEEM bukan probabilitas terkalibrasi.",
+      "objection": "Diskriminasi historis tidak menjamin prediksi mendatang."
+    },
+    "ur": {
+      "q": "اشاریے کی امتیازی صلاحیت کا جائزہ کیا ہے؟",
+      "a": "امتیاز مختلف نتائج والی اکائیوں کو جدا یا ترتیب دیتا ہے۔ کیلیبریشن تخمینی امکانات اور مشاہدہ شدہ تکرار کی مطابقت جانچتی ہے۔ IVEEM کیلیبریٹ شدہ امکان نہیں۔",
+      "objection": "تاریخی امتیاز مستقبل کی پیش گوئی کی ضمانت نہیں۔"
+    }
+  },
+  "M142": {
+    "pt-PT": {
+      "q": "Porquê considerar a dependência entre municípios vizinhos?",
+      "a": "Os vizinhos podem partilhar mercados, infraestruturas e choques. A dependência pode reduzir informação independente e afetar erros-padrão e testes.",
+      "objection": "Detetar dependência não identifica o seu mecanismo causal."
+    },
+    "en-US": {
+      "q": "Why consider dependence between neighbouring municipalities?",
+      "a": "Neighbours may share markets, infrastructure and shocks. Dependence may reduce independent information and affect standard errors and tests.",
+      "objection": "Detecting dependence does not identify its causal mechanism."
+    },
+    "es": {
+      "q": "¿Por qué considerar la dependencia entre municipios vecinos?",
+      "a": "Pueden compartir mercados, infraestructura y choques. La dependencia puede reducir información independiente y afectar errores estándar y pruebas.",
+      "objection": "Detectar dependencia no identifica su mecanismo causal."
+    },
+    "fr": {
+      "q": "Pourquoi considérer la dépendance entre communes voisines ?",
+      "a": "Elles peuvent partager marchés, infrastructures et chocs. La dépendance peut réduire l’information indépendante et affecter erreurs-types et tests.",
+      "objection": "Détecter une dépendance n’identifie pas son mécanisme causal."
+    },
+    "zh": {
+      "q": "为什么考虑邻近市镇之间的依赖性？",
+      "a": "相邻市镇可能共享市场、基础设施和冲击。依赖性可能减少独立信息并影响标准误及检验。",
+      "objection": "检测到依赖性不能识别其因果机制。"
+    },
+    "hi": {
+      "q": "पड़ोसी नगरपालिकाओं की निर्भरता क्यों विचारें?",
+      "a": "पड़ोसी बाजार, बुनियादी ढाँचे और झटके साझा कर सकते हैं। निर्भरता स्वतंत्र सूचना घटाकर मानक त्रुटियों और परीक्षणों को प्रभावित कर सकती है।",
+      "objection": "निर्भरता पहचानना उसके कारणात्मक तंत्र की पहचान नहीं है।"
+    },
+    "ar": {
+      "q": "لماذا نراعي الاعتماد بين البلديات المتجاورة؟",
+      "a": "قد تتشارك البلديات الأسواق والبنية التحتية والصدمات. وقد يقلل الاعتماد المعلومات المستقلة ويؤثر في الأخطاء المعيارية والاختبارات.",
+      "objection": "لا يكشف رصد الاعتماد آليته السببية."
+    },
+    "bn": {
+      "q": "প্রতিবেশী পৌরসভার নির্ভরতা কেন বিবেচনা করা হয়?",
+      "a": "প্রতিবেশীরা বাজার, অবকাঠামো ও অভিঘাত ভাগ করতে পারে। নির্ভরতা স্বাধীন তথ্য কমিয়ে প্রমিত ত্রুটি ও পরীক্ষা প্রভাবিত করতে পারে।",
+      "objection": "নির্ভরতা শনাক্ত করলে তার কার্যকারণ প্রক্রিয়া জানা যায় না।"
+    },
+    "id": {
+      "q": "Mengapa mempertimbangkan ketergantungan antarmunisipalitas bertetangga?",
+      "a": "Tetangga dapat berbagi pasar, infrastruktur dan guncangan. Ketergantungan dapat mengurangi informasi independen serta memengaruhi galat baku dan pengujian.",
+      "objection": "Mendeteksi ketergantungan tidak mengidentifikasi mekanisme kausalnya."
+    },
+    "ur": {
+      "q": "ہمسایہ بلدیات کے درمیان انحصار کیوں دیکھیں؟",
+      "a": "ہمسائے منڈیاں، بنیادی ڈھانچہ اور جھٹکے مشترک رکھ سکتے ہیں۔ انحصار آزاد معلومات کم کرکے معیاری خطاؤں اور جانچ کو متاثر کر سکتا ہے۔",
+      "objection": "انحصار کا پتا چلنا اس کا سببی عمل شناخت نہیں کرتا۔"
+    }
+  },
+  "M143": {
+    "pt-PT": {
+      "q": "O que é um teste de falsificação em investigação económica?",
+      "a": "Verifica implicações que não deveriam surgir sob a interpretação proposta, como certos efeitos anteriores à intervenção. Resultados inesperados podem revelar falhas.",
+      "objection": "Passar num placebo não prova todas as hipóteses; falhar exige investigação."
+    },
+    "en-US": {
+      "q": "What is a falsification test in economic research?",
+      "a": "It checks implications that should not appear under the proposed interpretation, such as certain pre-intervention effects. Unexpected results may reveal flaws.",
+      "objection": "Passing a placebo test does not prove all assumptions; failure requires investigation."
+    },
+    "es": {
+      "q": "¿Qué es una prueba de falsificación en investigación económica?",
+      "a": "Comprueba implicaciones que no deberían aparecer bajo la interpretación propuesta, como ciertos efectos anteriores a la intervención. Resultados inesperados pueden revelar fallos.",
+      "objection": "Superar un placebo no demuestra todos los supuestos; fallarlo requiere investigación."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’un test de falsification en recherche économique ?",
+      "a": "Il vérifie des implications qui ne devraient pas apparaître sous l’interprétation proposée, par exemple certains effets avant l’intervention. Des résultats inattendus peuvent révéler des défauts.",
+      "objection": "Réussir un placebo ne prouve pas toutes les hypothèses ; un échec exige une enquête."
+    },
+    "zh": {
+      "q": "经济研究中的证伪检验是什么？",
+      "a": "检验在提出的解释下不应出现的现象，例如某些干预前效应。意外结果可能揭示缺陷。",
+      "objection": "通过安慰剂检验不能证明所有假设；失败需要进一步研究。"
+    },
+    "hi": {
+      "q": "आर्थिक शोध में खंडन परीक्षण क्या है?",
+      "a": "उन निहितार्थों की जाँच करता है जो प्रस्तावित व्याख्या के तहत नहीं आने चाहिए, जैसे हस्तक्षेप-पूर्व कुछ प्रभाव। अप्रत्याशित परिणाम खामियाँ दिखा सकते हैं।",
+      "objection": "प्लेसिबो परीक्षण पास करना सभी मान्यताएँ सिद्ध नहीं करता; असफलता की जाँच चाहिए।"
+    },
+    "ar": {
+      "q": "ما اختبار الدحض في البحث الاقتصادي؟",
+      "a": "يفحص النتائج التي لا ينبغي ظهورها وفق التفسير المقترح، مثل بعض الآثار السابقة للتدخل. وقد تكشف النتائج غير المتوقعة عيوباً.",
+      "objection": "لا يثبت اجتياز اختبار وهمي جميع الافتراضات؛ ويستدعي الفشل التحقيق."
+    },
+    "bn": {
+      "q": "অর্থনৈতিক গবেষণায় খণ্ডন পরীক্ষা কী?",
+      "a": "প্রস্তাবিত ব্যাখ্যায় যা দেখা যাওয়ার কথা নয় তা পরীক্ষা করে, যেমন হস্তক্ষেপের আগের কিছু প্রভাব। অপ্রত্যাশিত ফল ত্রুটি দেখাতে পারে।",
+      "objection": "প্লাসিবো পরীক্ষায় উত্তীর্ণ হওয়া সব অনুমান প্রমাণ করে না; ব্যর্থতা তদন্ত দাবি করে।"
+    },
+    "id": {
+      "q": "Apa uji falsifikasi dalam riset ekonomi?",
+      "a": "Memeriksa implikasi yang seharusnya tidak muncul menurut interpretasi usulan, seperti efek tertentu sebelum intervensi. Hasil tak terduga dapat mengungkap kelemahan.",
+      "objection": "Lulus uji plasebo tidak membuktikan semua asumsi; kegagalan perlu diselidiki."
+    },
+    "ur": {
+      "q": "معاشی تحقیق میں تردیدی جانچ کیا ہے؟",
+      "a": "وہ نتائج جانچتی ہے جو مجوزہ تشریح کے تحت ظاہر نہیں ہونے چاہییں، مثلاً مداخلت سے پہلے کے کچھ اثرات۔ غیر متوقع نتائج خامیاں ظاہر کر سکتے ہیں۔",
+      "objection": "پلیسیبو جانچ میں کامیابی تمام مفروضے ثابت نہیں کرتی؛ ناکامی تحقیق چاہتی ہے۔"
+    }
+  }
+});
