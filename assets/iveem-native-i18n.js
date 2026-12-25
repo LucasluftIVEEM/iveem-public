@@ -1722,7 +1722,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "(nova aba)": [
     "(new tab)",
-    "(nova aba)"
+    "(novo separador)"
   ],
   "Ainda não há boletins publicados. Acompanhe esta página e o Instagram oficial para conhecer as próximas edições.": [
     "No bulletins have been published yet. Follow this page and the official Instagram account for upcoming issues.",
@@ -3671,6 +3671,26 @@ window.IVEEM_NATIVE_I18N={
   "Seções das informações legais": [
     "Legal information sections",
     "Secções das informações legais"
+  ],
+  "Ler a versão original": [
+    "Read the original version",
+    "Ler a versão original"
+  ],
+  "Não consegui traduzir a pergunta no dispositivo. Tente novamente ou escreva em português.": [
+    "I could not translate the question on your device. Try again or write in Portuguese.",
+    "Não consegui traduzir a pergunta no dispositivo. Tente novamente ou escreva em português."
+  ],
+  "Sim": [
+    "Yes",
+    "Sim"
+  ],
+  "Não": [
+    "No",
+    "Não"
+  ],
+  "Perguntas e respostas": [
+    "Questions and answers",
+    "Perguntas e respostas"
   ]
 };
 window.IVEEM_NATIVE_PATTERNS=[
@@ -3766,6 +3786,10 @@ window.IVEEM_NATIVE_PATTERNS=[
   [
     "^Média municipal: (.+)$",
     "Municipal mean: {1}"
+  ],
+  [
+    "^(\\d+) de 100 perguntas$",
+    "{1} of 100 questions"
   ]
 ];
 window.IVEEM_NATIVE_EXTRA={
@@ -8558,6 +8582,156 @@ window.IVEEM_NATIVE_EXTRA={
     "ar": "المنهجية والقيود",
     "ur": "طریقۂ کار اور حدود",
     "bn": "পদ্ধতি ও সীমাবদ্ধতা"
+  },
+  "(nova aba)": {
+    "es": "(nueva pestaña)",
+    "fr": "(nouvel onglet)",
+    "zh": "（新标签页）",
+    "hi": "(नया टैब)",
+    "ar": "(علامة تبويب جديدة)",
+    "bn": "(নতুন ট্যাব)",
+    "id": "(tab baru)",
+    "ur": "(نیا ٹیب)"
+  },
+  "Ler a versão original": {
+    "es": "Leer la versión original",
+    "fr": "Lire la version originale",
+    "zh": "阅读原版",
+    "hi": "मूल संस्करण पढ़ें",
+    "ar": "اقرأ النسخة الأصلية",
+    "bn": "মূল সংস্করণ পড়ুন",
+    "id": "Baca versi asli",
+    "ur": "اصل نسخہ پڑھیں"
+  },
+  "Não consegui traduzir a pergunta no dispositivo. Tente novamente ou escreva em português.": {
+    "es": "No he podido traducir la pregunta en el dispositivo. Inténtelo de nuevo o escriba en portugués.",
+    "fr": "Je n’ai pas pu traduire la question sur votre appareil. Réessayez ou écrivez en portugais.",
+    "zh": "无法在设备上翻译问题。请重试或使用葡萄牙语提问。",
+    "hi": "डिवाइस पर प्रश्न का अनुवाद नहीं हो सका। फिर प्रयास करें या पुर्तगाली में लिखें।",
+    "ar": "تعذرت ترجمة السؤال على الجهاز. حاول مجدداً أو اكتب بالبرتغالية.",
+    "bn": "ডিভাইসে প্রশ্নটি অনুবাদ করতে পারিনি। আবার চেষ্টা করুন বা পর্তুগিজে লিখুন।",
+    "id": "Saya tidak dapat menerjemahkan pertanyaan di perangkat. Coba lagi atau tulis dalam bahasa Portugis.",
+    "ur": "آلے پر سوال کا ترجمہ نہیں ہو سکا۔ دوبارہ کوشش کریں یا پرتگالی میں لکھیں۔"
+  },
+  "Sim": {
+    "es": "Sí",
+    "fr": "Oui",
+    "zh": "是",
+    "hi": "हाँ",
+    "ar": "نعم",
+    "bn": "হ্যাঁ",
+    "id": "Ya",
+    "ur": "ہاں"
+  },
+  "Não": {
+    "es": "No",
+    "fr": "Non",
+    "zh": "否",
+    "hi": "नहीं",
+    "ar": "لا",
+    "bn": "না",
+    "id": "Tidak",
+    "ur": "نہیں"
+  },
+  "Perguntas e respostas": {
+    "es": "Preguntas y respuestas",
+    "fr": "Questions et réponses",
+    "zh": "问答",
+    "hi": "प्रश्न और उत्तर",
+    "ar": "أسئلة وأجوبة",
+    "bn": "প্রশ্ন ও উত্তর",
+    "id": "Tanya jawab",
+    "ur": "سوال و جواب"
+  },
+  "Considere E": {
+    "es": "Considere E",
+    "fr": "Soit E",
+    "zh": "设E",
+    "hi": "मान लें E",
+    "ar": "ليكن E",
+    "bn": "ধরা যাক E",
+    "id": "Misalkan E",
+    "ur": "فرض کریں E"
+  },
+  "Limites da CP": {
+    "es": "Límites de la CP",
+    "fr": "Limites de la CP",
+    "zh": "CP的局限性",
+    "hi": "CP की सीमाएँ",
+    "ar": "قيود CP",
+    "bn": "CP-এর সীমাবদ্ধতা",
+    "id": "Keterbatasan CP",
+    "ur": "CP کی حدود"
+  },
+  "Limites da FF": {
+    "es": "Límites de la FF",
+    "fr": "Limites de la FF",
+    "zh": "FF的局限性",
+    "hi": "FF की सीमाएँ",
+    "ar": "قيود FF",
+    "bn": "FF-এর সীমাবদ্ধতা",
+    "id": "Keterbatasan FF",
+    "ur": "FF کی حدود"
+  },
+  "Limites da BSOF": {
+    "es": "Límites de la BSOF",
+    "fr": "Limites de la BSOF",
+    "zh": "BSOF的局限性",
+    "hi": "BSOF की सीमाएँ",
+    "ar": "قيود BSOF",
+    "bn": "BSOF-এর সীমাবদ্ধতা",
+    "id": "Keterbatasan BSOF",
+    "ur": "BSOF کی حدود"
+  },
+  "Limites da DEXT": {
+    "es": "Límites de la DEXT",
+    "fr": "Limites de la DEXT",
+    "zh": "DEXT的局限性",
+    "hi": "DEXT की सीमाएँ",
+    "ar": "قيود DEXT",
+    "bn": "DEXT-এর সীমাবদ্ধতা",
+    "id": "Keterbatasan DEXT",
+    "ur": "DEXT کی حدود"
+  },
+  "Voltar às quatro dimensões": {
+    "es": "Volver a las cuatro dimensiones",
+    "fr": "Retour aux quatre dimensions",
+    "zh": "返回四个维度",
+    "hi": "चार आयामों पर लौटें",
+    "ar": "العودة إلى الأبعاد الأربعة",
+    "bn": "চারটি মাত্রায় ফিরুন",
+    "id": "Kembali ke empat dimensi",
+    "ur": "چار ابعاد پر واپس جائیں"
+  },
+  "Consultar resultados municipais": {
+    "es": "Consultar resultados municipales",
+    "fr": "Consulter les résultats municipaux",
+    "zh": "查询市镇结果",
+    "hi": "नगरपालिका परिणाम देखें",
+    "ar": "استعرض نتائج البلديات",
+    "bn": "পৌরসভার ফলাফল দেখুন",
+    "id": "Lihat hasil munisipalitas",
+    "ur": "بلدیاتی نتائج دیکھیں"
+  },
+  "Divisões:": {
+    "es": "Divisiones:",
+    "fr": "Divisions :",
+    "zh": "行业大类：",
+    "hi": "प्रभाग:",
+    "ar": "الأقسام:",
+    "bn": "বিভাগ:",
+    "id": "Divisi:",
+    "ur": "شعبے:"
+  },
+  "Fonte científica: LUFT, Lucas.": {
+    "es": "Fuente científica: LUFT, Lucas.",
+    "fr": "Source scientifique : LUFT, Lucas.",
+    "zh": "科研来源：LUFT, Lucas.",
+    "hi": "वैज्ञानिक स्रोत: LUFT, Lucas.",
+    "ar": "المصدر العلمي: LUFT, Lucas.",
+    "bn": "বৈজ্ঞানিক উৎস: LUFT, Lucas.",
+    "id": "Sumber ilmiah: LUFT, Lucas.",
+    "ur": "علمی ماخذ: LUFT, Lucas."
   }
 };
 window.IVEEM_NATIVE_NOTICES={
@@ -8872,5 +9046,48 @@ window.IVEEM_LOCALIZED_PATTERNS={
     "bn": "{1}-এর ফল চারটি উপসূচকের গড়, প্রতিটির ওজন 25%। একটি মাত্রার বেশি স্কোর অন্য মাত্রার কম স্কোর দিয়ে সমন্বিত হতে পারে।",
     "id": "Hasil {1} adalah rata-rata empat subindeks, masing-masing berbobot 25%. Skor yang lebih tinggi pada satu dimensi dapat diimbangi skor yang lebih rendah pada dimensi lain.",
     "ur": "{1} کا نتیجہ چار ذیلی اشاریوں کا اوسط ہے، ہر ایک کا وزن 25% ہے۔ ایک بُعد کے زیادہ اسکور کی تلافی دوسرے بُعد کے کم اسکور سے ہو سکتی ہے۔"
+  },
+  "^(\\d+) de 100 perguntas$": {
+    "pt-PT": "{1} de 100 perguntas",
+    "es": "{1} de 100 preguntas",
+    "fr": "{1} questions sur 100",
+    "zh": "100个问题中的{1}个",
+    "hi": "100 में से {1} प्रश्न",
+    "ar": "{1} من 100 سؤال",
+    "bn": "100টির মধ্যে {1}টি প্রশ্ন",
+    "id": "{1} dari 100 pertanyaan",
+    "ur": "100 میں سے {1} سوالات"
   }
+};
+window.IVEEM_LANGUAGE_CONTROL_COPY={
+  "zh": [
+    "语言",
+    "自动（浏览器）",
+    "在设备上翻译"
+  ],
+  "hi": [
+    "भाषा",
+    "स्वचालित (ब्राउज़र)",
+    "डिवाइस पर अनुवाद करें"
+  ],
+  "ar": [
+    "اللغة",
+    "تلقائي (المتصفح)",
+    "ترجم على الجهاز"
+  ],
+  "bn": [
+    "ভাষা",
+    "স্বয়ংক্রিয় (ব্রাউজার)",
+    "ডিভাইসে অনুবাদ করুন"
+  ],
+  "id": [
+    "Bahasa",
+    "Otomatis (peramban)",
+    "Terjemahkan di perangkat"
+  ],
+  "ur": [
+    "زبان",
+    "خودکار (براؤزر)",
+    "آلے پر ترجمہ کریں"
+  ]
 };

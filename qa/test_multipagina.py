@@ -225,10 +225,25 @@ with sync_playwright() as p:
         ("fr", "L’IVEEM prévoit-il les crises économiques ?", "Non."),
         ("zh", "IVEEM如何计算？", "25%"),
         ("ar", "كيف يُحسب مؤشر IVEEM؟", "25%"),
+        ("en-GB", "How is IVEEM calculated?", "25%"),
+        ("pt-PT", "O que é valor acrescentado?", "valor que uma atividade acrescenta"),
+        ("hi", "IVEEM की गणना कैसे की जाती है?", "25%"),
+        ("bn", "IVEEM কীভাবে গণনা করা হয়?", "25%"),
+        ("id", "Bagaimana IVEEM dihitung?", "25%"),
+        ("ur", "IVEEM کا حساب کیسے لگایا جاتا ہے؟", "25%"),
     ):
         ip.locator("#iveem-language-control summary").click()
         ip.locator("#iveem-language-control select").select_option(locale)
         ip.goto(BASE+"/perguntas/",wait_until="networkidle")
+        # Every FAQ question and primary answer must have a non-empty native entry.
+        faq_stats = ip.evaluate("""locale => {
+          const original = new DOMParser().parseFromString(window.IVEEM_FAQ_HTML, "text/html");
+          const items = Array.from(original.querySelectorAll(".faq-item"));
+          const en = locale.startsWith("en-");
+          const get = s => en ? window.IVEEM_NATIVE_I18N[s]?.[0] : locale === "pt-PT" ? window.IVEEM_NATIVE_I18N[s]?.[1] : window.IVEEM_NATIVE_EXTRA[s]?.[locale];
+          return {count:items.length, missing:items.filter(el => !get(el.querySelector("summary").textContent.trim()) || !get(el.querySelector("p").textContent.trim())).length};
+        }""",locale)
+        assert faq_stats == {"count":100,"missing":0}, (locale,faq_stats)
         ip.locator("#assistant-launch").click()
         ip.locator("#assistant-input").fill(question)
         ip.locator("#assistant-input").press("Enter")
