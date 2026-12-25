@@ -9289,3 +9289,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "B11": {
+    "pt-PT": {
+      "q": "O IVEEM permite afirmar que maior vulnerabilidade causa perda de emprego?",
+      "a": "Não. Observámos relações estatísticas, mas outros fatores podem influenciar tanto o índice como as perdas de emprego. A causalidade exigiria uma estratégia de investigação que isolasse esses fatores.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 11"
+    },
+    "en-US": {
+      "q": "Can IVEEM establish that higher vulnerability causes job losses?",
+      "a": "No. We observed statistical relationships, but other factors may influence both index values and job losses. Establishing causation would require a research strategy isolating those factors.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 11"
+    },
+    "es": {
+      "q": "¿IVEEM permite afirmar que una mayor vulnerabilidad causa pérdidas de empleo?",
+      "a": "No. Observamos relaciones estadísticas, pero otros factores pueden influir tanto en el índice como en las pérdidas de empleo. La causalidad requeriría una estrategia que aislara esos factores.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 11"
+    },
+    "fr": {
+      "q": "L’IVEEM permet-il d’affirmer qu’une vulnérabilité accrue cause des pertes d’emploi ?",
+      "a": "Non. Nous avons observé des relations statistiques, mais d’autres facteurs peuvent influencer l’indice et les pertes d’emploi. Établir la causalité nécessiterait une stratégie isolant ces facteurs.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 11"
+    },
+    "zh": {
+      "q": "IVEEM能证明更高脆弱性导致就业损失吗？",
+      "a": "不能。我们观察到统计关联，但其他因素可能同时影响指数和就业损失。确定因果关系需要能够隔离这些因素的研究策略。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题11"
+    },
+    "hi": {
+      "q": "क्या IVEEM सिद्ध करता है कि अधिक संवेदनशीलता रोजगार हानि का कारण है?",
+      "a": "नहीं। सांख्यिकीय संबंध देखे गए, लेकिन अन्य कारक सूचकांक और रोजगार हानि दोनों प्रभावित कर सकते हैं। कारणात्मकता के लिए उन कारकों को अलग करने वाली शोध रणनीति चाहिए।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 11"
+    },
+    "ar": {
+      "q": "هل يثبت IVEEM أن الهشاشة الأعلى تسبب فقدان الوظائف؟",
+      "a": "لا. رصدنا علاقات إحصائية، لكن عوامل أخرى قد تؤثر في المؤشر وخسائر العمل معاً. وإثبات السببية يحتاج إلى استراتيجية بحث تعزل تلك العوامل.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 11"
+    },
+    "bn": {
+      "q": "IVEEM কি প্রমাণ করে বেশি ভঙ্গুরতা কর্মসংস্থান ক্ষতির কারণ?",
+      "a": "না। পরিসংখ্যানগত সম্পর্ক দেখা গেছে, কিন্তু অন্য কারণ সূচক ও কর্মসংস্থান ক্ষতি উভয়কে প্রভাবিত করতে পারে। কার্যকারণ প্রতিষ্ঠায় সেসব কারণ বিচ্ছিন্ন করার গবেষণা কৌশল দরকার।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 11"
+    },
+    "id": {
+      "q": "Apakah IVEEM membuktikan kerentanan lebih tinggi menyebabkan kehilangan pekerjaan?",
+      "a": "Tidak. Kami mengamati hubungan statistik, tetapi faktor lain dapat memengaruhi indeks dan kehilangan pekerjaan. Kausalitas membutuhkan strategi riset yang mengisolasi faktor tersebut.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 11"
+    },
+    "ur": {
+      "q": "کیا IVEEM ثابت کرتا ہے کہ زیادہ کمزوری روزگار کے نقصان کا سبب ہے؟",
+      "a": "نہیں۔ شماریاتی تعلقات دیکھے گئے مگر دوسرے عوامل اشاریے اور روزگار کے نقصانات دونوں پر اثر ڈال سکتے ہیں۔ سببیت کے لیے ان عوامل کو الگ کرنے کی تحقیقی حکمت عملی چاہیے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 11"
+    }
+  },
+  "B12": {
+    "pt-PT": {
+      "q": "O IVEEM mede realmente vulnerabilidade estrutural municipal ou apenas características correlacionadas com o conceito?",
+      "a": "Medimos diretamente quatro características observáveis, interpretadas como aspetos da vulnerabilidade estrutural com base na teoria económica. Os testes oferecem evidência parcial, não prova de que se capta toda a vulnerabilidade municipal. É uma aproximação, não uma medida perfeita.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 12"
+    },
+    "en-US": {
+      "q": "Does IVEEM measure structural municipal vulnerability or merely features correlated with that concept?",
+      "a": "We directly measure four observable features, interpreted as aspects of structural vulnerability using economic theory. Tests provide partial support, not proof that we capture all municipal vulnerability. It is an approximation, not a perfect measure.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 12"
+    },
+    "es": {
+      "q": "¿IVEEM mide vulnerabilidad estructural municipal o solo características correlacionadas con el concepto?",
+      "a": "Medimos directamente cuatro características observables, interpretadas como aspectos de vulnerabilidad estructural con apoyo de teoría económica. Las pruebas ofrecen evidencia parcial, no demuestran que captemos toda la vulnerabilidad municipal. Es una aproximación, no una medida perfecta.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 12"
+    },
+    "fr": {
+      "q": "L’IVEEM mesure-t-il la vulnérabilité structurelle communale ou seulement des caractéristiques corrélées au concept ?",
+      "a": "Nous mesurons directement quatre caractéristiques observables, interprétées comme des aspects de vulnérabilité structurelle selon la théorie économique. Les tests apportent des preuves partielles, sans prouver que toute la vulnérabilité est saisie. C’est une approximation, non une mesure parfaite.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 12"
+    },
+    "zh": {
+      "q": "IVEEM真正衡量市镇结构性脆弱性，还是仅衡量与该概念相关的特征？",
+      "a": "我们直接衡量四个可观测特征，并依据经济理论将其解释为结构性脆弱性的方面。检验提供部分证据，但不能证明已涵盖全部市镇脆弱性。这是近似测度，而非完美测量。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题12"
+    },
+    "hi": {
+      "q": "क्या IVEEM वास्तव में नगरपालिका की संरचनात्मक संवेदनशीलता मापता है या केवल उससे संबंधित विशेषताएँ?",
+      "a": "हम चार अवलोकनीय विशेषताएँ सीधे मापते हैं और आर्थिक सिद्धांत के आधार पर उन्हें संरचनात्मक संवेदनशीलता के पहलू मानते हैं। परीक्षण आंशिक साक्ष्य देते हैं, पूरी संवेदनशीलता मापने का प्रमाण नहीं। यह अनुमानित माप है, पूर्ण नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 12"
+    },
+    "ar": {
+      "q": "هل يقيس IVEEM الهشاشة الهيكلية البلدية حقاً أم خصائص مرتبطة بالمفهوم فقط؟",
+      "a": "نقيس أربع خصائص قابلة للرصد مباشرة ونفسرها كجوانب للهشاشة الهيكلية استناداً إلى النظرية الاقتصادية. وتقدم الاختبارات أدلة جزئية لا تثبت أننا أحطنا بكل الهشاشة البلدية. إنه مقياس تقريبي لا مثالي.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 12"
+    },
+    "bn": {
+      "q": "IVEEM কি সত্যিই পৌর কাঠামোগত ভঙ্গুরতা মাপে, নাকি ধারণার সঙ্গে সম্পর্কিত বৈশিষ্ট্য মাত্র?",
+      "a": "চারটি পর্যবেক্ষণযোগ্য বৈশিষ্ট্য সরাসরি মাপি এবং অর্থনৈতিক তত্ত্বের ভিত্তিতে কাঠামোগত ভঙ্গুরতার দিক হিসেবে ব্যাখ্যা করি। পরীক্ষা আংশিক প্রমাণ দেয়, সব পৌর ভঙ্গুরতা মাপার প্রমাণ নয়। এটি আনুমানিক পরিমাপ, নিখুঁত নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 12"
+    },
+    "id": {
+      "q": "Apakah IVEEM mengukur kerentanan struktural munisipalitas atau hanya ciri yang berkorelasi dengan konsep itu?",
+      "a": "Kami mengukur langsung empat ciri teramati dan menafsirkannya sebagai aspek kerentanan struktural berdasarkan teori ekonomi. Pengujian memberi bukti parsial, bukan bukti bahwa seluruh kerentanan tercakup. Ini ukuran pendekatan, bukan sempurna.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 12"
+    },
+    "ur": {
+      "q": "کیا IVEEM واقعی بلدیاتی ساختی کمزوری ناپتا ہے یا صرف تصور سے وابستہ خصوصیات؟",
+      "a": "ہم چار قابل مشاہدہ خصوصیات براہ راست ناپتے اور معاشی نظریے کے تحت ساختی کمزوری کے پہلو سمجھتے ہیں۔ جانچ جزوی شواہد دیتی ہے، تمام بلدیاتی کمزوری ناپنے کا ثبوت نہیں۔ یہ تقریبی پیمائش ہے، کامل نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 12"
+    }
+  },
+  "B13": {
+    "pt-PT": {
+      "q": "O IVEEM é inovador ou reutiliza conceitos e índices conhecidos?",
+      "a": "A inovação é sobretudo aplicada: combinar quatro dimensões numa série anual para os municípios do Paraná, com cálculos reproduzíveis e testes de validação. Os conceitos e vários indicadores já existiam. Não afirmamos que seja uma descoberta inédita no mundo.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 13"
+    },
+    "en-US": {
+      "q": "Is IVEEM innovative or does it reuse known concepts and indices?",
+      "a": "The innovation is mainly applied: combining four dimensions in an annual series for Paraná municipalities with reproducible calculations and validation tests. The concepts and several indicators already existed. We do not claim a globally unprecedented discovery.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 13"
+    },
+    "es": {
+      "q": "¿IVEEM es innovador o reutiliza conceptos e índices conocidos?",
+      "a": "La innovación es principalmente aplicada: combinar cuatro dimensiones en una serie anual para municipios de Paraná, con cálculos reproducibles y pruebas de validación. Los conceptos y varios indicadores ya existían. No afirmamos que sea un descubrimiento inédito en el mundo.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 13"
+    },
+    "fr": {
+      "q": "L’IVEEM est-il innovant ou réutilise-t-il des concepts et indices connus ?",
+      "a": "L’innovation est surtout appliquée : combiner quatre dimensions dans une série annuelle pour les communes du Paraná, avec calculs reproductibles et tests de validation. Les concepts et plusieurs indicateurs existaient déjà. Nous ne revendiquons pas une découverte mondiale inédite.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 13"
+    },
+    "zh": {
+      "q": "IVEEM具有创新性，还是仅重用已有概念和指数？",
+      "a": "创新主要在应用：将四个维度整合为巴拉那州市镇年度序列，提供可复现计算及验证检验。概念及多个指标已存在。我们不声称这是全球前所未有的发现。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题13"
+    },
+    "hi": {
+      "q": "क्या IVEEM नवाचारी है या ज्ञात अवधारणाओं और सूचकांकों का पुनः उपयोग है?",
+      "a": "नवाचार मुख्यतः अनुप्रयुक्त है: पराना की नगरपालिकाओं के लिए चार आयाम वार्षिक शृंखला में जोड़ना, पुनरुत्पाद्य गणना और सत्यापन परीक्षण के साथ। अवधारणाएँ और कई संकेतक पहले से थे। विश्व में अभूतपूर्व खोज का दावा नहीं करते।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 13"
+    },
+    "ar": {
+      "q": "هل IVEEM مبتكر أم يعيد استخدام مفاهيم ومؤشرات معروفة؟",
+      "a": "الابتكار تطبيقي أساساً: جمع أربعة أبعاد في سلسلة سنوية لبلديات بارانا مع حسابات قابلة لإعادة الإنتاج واختبارات تحقق. وكانت المفاهيم وعدة مؤشرات موجودة. ولا ندعي اكتشافاً غير مسبوق عالمياً.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 13"
+    },
+    "bn": {
+      "q": "IVEEM কি উদ্ভাবনী, নাকি পরিচিত ধারণা ও সূচক পুনর্ব্যবহার করে?",
+      "a": "উদ্ভাবন মূলত প্রয়োগে: পারানার পৌরসভার জন্য চার মাত্রা বার্ষিক ধারায় একত্র করা, পুনরুৎপাদনযোগ্য গণনা ও যাচাই পরীক্ষাসহ। ধারণা ও কয়েকটি সূচক আগে থেকেই ছিল। বিশ্বে নজিরবিহীন আবিষ্কারের দাবি করি না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 13"
+    },
+    "id": {
+      "q": "Apakah IVEEM inovatif atau menggunakan kembali konsep dan indeks yang dikenal?",
+      "a": "Inovasi terutama bersifat terapan: menggabungkan empat dimensi dalam seri tahunan untuk munisipalitas Paraná dengan penghitungan yang dapat direproduksi dan uji validasi. Konsep dan beberapa indikator telah ada. Kami tidak mengklaim penemuan yang belum pernah ada di dunia.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 13"
+    },
+    "ur": {
+      "q": "کیا IVEEM اختراعی ہے یا معروف تصورات اور اشاریوں کا دوبارہ استعمال ہے؟",
+      "a": "اختراع بنیادی طور پر اطلاقی ہے: پارانا کی بلدیات کے لیے چار ابعاد کو سالانہ سلسلے میں یکجا کرنا، قابل تکرار حساب اور توثیقی جانچ کے ساتھ۔ تصورات اور کئی اشاریے پہلے سے موجود تھے۔ دنیا میں بے مثال دریافت کا دعویٰ نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 13"
+    }
+  },
+  "B14": {
+    "pt-PT": {
+      "q": "Qual é o limite da aplicação prática do IVEEM?",
+      "a": "Pode ajudar a identificar fragilidades e orientar questões para gestores públicos. Não deve ser usado isoladamente para distribuir recursos ou escolher políticas. É necessário estudar a realidade local, os custos e os efeitos possíveis de cada medida.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 14"
+    },
+    "en-US": {
+      "q": "What are the limits of IVEEM's practical application?",
+      "a": "It can identify weaknesses and guide questions for public managers. It should not be used alone to allocate resources or select policies. Local conditions, costs and possible effects of each measure must be studied.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 14"
+    },
+    "es": {
+      "q": "¿Cuál es el límite de la aplicación práctica de IVEEM?",
+      "a": "Puede identificar fragilidades y orientar preguntas para gestores públicos. No debe utilizarse solo para distribuir recursos o elegir políticas. Es necesario estudiar la realidad local, los costes y posibles efectos de cada medida.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 14"
+    },
+    "fr": {
+      "q": "Quelle est la limite de l’application pratique de l’IVEEM ?",
+      "a": "Il peut identifier des fragilités et orienter les questions des responsables publics. Il ne doit pas servir seul à répartir les ressources ou choisir les politiques. Il faut étudier la réalité locale, les coûts et effets possibles de chaque mesure.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 14"
+    },
+    "zh": {
+      "q": "IVEEM实际应用的边界是什么？",
+      "a": "它可帮助识别脆弱性并为公共管理者提出问题，但不应单独用于资源分配或政策选择。需要研究当地实际情况、成本及各措施的可能影响。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题14"
+    },
+    "hi": {
+      "q": "IVEEM के व्यावहारिक उपयोग की सीमा क्या है?",
+      "a": "यह कमजोरियाँ पहचानने और सार्वजनिक प्रबंधकों के प्रश्नों का मार्गदर्शन कर सकता है। संसाधन बाँटने या नीतियाँ चुनने के लिए अकेले उपयोग नहीं होना चाहिए। स्थानीय स्थिति, लागत और हर उपाय के संभावित प्रभावों का अध्ययन आवश्यक है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 14"
+    },
+    "ar": {
+      "q": "ما حدود التطبيق العملي لـIVEEM؟",
+      "a": "قد يساعد في تحديد مواطن الضعف وتوجيه أسئلة المسؤولين. ولا ينبغي استخدامه وحده لتوزيع الموارد أو اختيار السياسات. يجب دراسة الواقع المحلي والتكاليف والآثار المحتملة لكل إجراء.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 14"
+    },
+    "bn": {
+      "q": "IVEEM-এর বাস্তব প্রয়োগের সীমা কী?",
+      "a": "এটি দুর্বলতা শনাক্ত ও সরকারি পরিচালকদের প্রশ্ন নির্দেশ করতে পারে। সম্পদ বণ্টন বা নীতি বাছতে একা ব্যবহার করা উচিত নয়। স্থানীয় বাস্তবতা, ব্যয় ও প্রতিটি ব্যবস্থার সম্ভাব্য প্রভাব অধ্যয়ন দরকার।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 14"
+    },
+    "id": {
+      "q": "Apa batas penerapan praktis IVEEM?",
+      "a": "Dapat membantu mengidentifikasi kelemahan dan mengarahkan pertanyaan pengelola publik. Jangan gunakan sendiri untuk mengalokasikan sumber daya atau memilih kebijakan. Pelajari kondisi lokal, biaya dan kemungkinan dampak setiap langkah.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 14"
+    },
+    "ur": {
+      "q": "IVEEM کے عملی استعمال کی حد کیا ہے؟",
+      "a": "کمزوریاں شناخت اور سرکاری منتظمین کے سوالات کی رہنمائی کر سکتا ہے۔ وسائل تقسیم یا پالیسیاں منتخب کرنے کے لیے تنہا استعمال نہ کریں۔ مقامی حقیقت، لاگت اور ہر اقدام کے ممکنہ اثرات کا مطالعہ ضروری ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 14"
+    }
+  },
+  "B15": {
+    "pt-PT": {
+      "q": "O estudo é realmente replicável?",
+      "a": "As fórmulas, fontes e procedimentos estão documentados, mas a reprodução integral depende das mesmas versões das bases e dos códigos. O portal divulga a base recuperada R13 e pendências de autenticação, direitos de redistribuição e detalhamento. Reproduzir pontuações públicas não equivale à reprodução independente de toda a cadeia histórica.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 15"
+    },
+    "en-US": {
+      "q": "Is the study genuinely replicable?",
+      "a": "Formulas, sources and procedures are documented, but full reproduction depends on the same data and code versions. The portal publishes the recovered R13 dataset and discloses outstanding authentication, redistribution rights and documentation issues. Reproducing public scores is not independent reproduction of the entire historical chain.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 15"
+    },
+    "es": {
+      "q": "¿El estudio es realmente replicable?",
+      "a": "Fórmulas, fuentes y procedimientos están documentados, pero la reproducción integral depende de las mismas versiones de datos y códigos. El portal publica la base recuperada R13 y explicita cuestiones pendientes de autenticación, derechos de redistribución y detalle. Reproducir puntuaciones públicas no es reproducir independientemente toda la cadena histórica.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 15"
+    },
+    "fr": {
+      "q": "L’étude est-elle réellement réplicable ?",
+      "a": "Formules, sources et procédures sont documentées, mais la reproduction intégrale dépend des mêmes versions des bases et codes. Le portail publie la base récupérée R13 et précise les questions d’authentification, droits de redistribution et détail restant à résoudre. Reproduire les scores publics ne revient pas à reproduire indépendamment toute la chaîne historique.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 15"
+    },
+    "zh": {
+      "q": "该研究真正可复现吗？",
+      "a": "公式、来源和流程已有记录，但完整复现依赖相同数据和代码版本。门户公布恢复的数据集R13，并明确来源验证、再分发权及详细说明的待解决问题。复现公开得分不等于独立复现完整历史处理链。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题15"
+    },
+    "hi": {
+      "q": "क्या अध्ययन वास्तव में प्रतिकृति योग्य है?",
+      "a": "सूत्र, स्रोत और प्रक्रियाएँ प्रलेखित हैं, लेकिन पूर्ण पुनरुत्पादन डेटा और कोड के समान संस्करणों पर निर्भर है। पोर्टल पुनर्प्राप्त R13 डेटासेट और प्रमाणीकरण, पुनर्वितरण अधिकार तथा विवरण की लंबित समस्याएँ प्रकाशित करता है। सार्वजनिक स्कोर दोहराना पूरी ऐतिहासिक शृंखला का स्वतंत्र पुनरुत्पादन नहीं है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 15"
+    },
+    "ar": {
+      "q": "هل الدراسة قابلة لإعادة الإنتاج حقاً؟",
+      "a": "الصيغ والمصادر والإجراءات موثقة، لكن الإعادة الكاملة تعتمد على الإصدارات نفسها للبيانات والشيفرة. ينشر الموقع قاعدة R13 المستعادة ويوضح مسائل التحقق وحقوق إعادة التوزيع والتفاصيل المعلقة. وإعادة إنتاج الدرجات العامة ليست إعادة مستقلة لكامل السلسلة التاريخية.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 15"
+    },
+    "bn": {
+      "q": "গবেষণাটি কি সত্যিই পুনরুৎপাদনযোগ্য?",
+      "a": "সূত্র, উৎস ও প্রক্রিয়া নথিভুক্ত, কিন্তু পূর্ণ পুনরুৎপাদন একই উপাত্ত ও কোড সংস্করণের ওপর নির্ভর করে। পোর্টাল পুনরুদ্ধারকৃত R13 উপাত্তভান্ডার এবং যাচাই, পুনর্বণ্টনের অধিকার ও বিস্তারিত নথির অসম্পূর্ণ বিষয় প্রকাশ করে। প্রকাশ্য স্কোর পুনরুৎপাদন পুরো ঐতিহাসিক প্রক্রিয়ার স্বাধীন পুনরুৎপাদন নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 15"
+    },
+    "id": {
+      "q": "Apakah studi benar-benar dapat direplikasi?",
+      "a": "Rumus, sumber dan prosedur terdokumentasi, tetapi reproduksi penuh bergantung pada versi data dan kode yang sama. Portal menerbitkan dataset R13 yang dipulihkan dan mengungkap masalah autentikasi, hak redistribusi dan perincian. Mereproduksi skor publik bukan reproduksi independen seluruh rantai historis.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 15"
+    },
+    "ur": {
+      "q": "کیا مطالعہ واقعی قابل تکرار ہے؟",
+      "a": "فارمولے، ذرائع اور طریقے دستاویزی ہیں مگر مکمل تکرار ڈیٹا اور کوڈ کے وہی نسخے مانگتی ہے۔ پورٹل بحال شدہ R13 ڈیٹاسیٹ اور تصدیق، دوبارہ تقسیم کے حقوق اور تفصیل کے باقی مسائل ظاہر کرتا ہے۔ عوامی اسکور دہرانا پوری تاریخی زنجیر کی آزاد تکرار نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 15"
+    }
+  },
+  "B16": {
+    "pt-PT": {
+      "q": "Qual é a diferença entre vulnerabilidade e resiliência no trabalho?",
+      "a": "A vulnerabilidade corresponde a fragilidades que existem antes de um choque. A resiliência é a capacidade de resistir, adaptar-se e recuperar. Um município pode ser vulnerável e, ainda assim, responder bem a uma crise.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 16"
+    },
+    "en-US": {
+      "q": "What is the difference between vulnerability and resilience in the study?",
+      "a": "Vulnerability describes weaknesses present before a shock. Resilience is the capacity to withstand, adapt and recover. A municipality can be vulnerable and still respond well to a crisis.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 16"
+    },
+    "es": {
+      "q": "¿Qué diferencia hay entre vulnerabilidad y resiliencia en el estudio?",
+      "a": "Vulnerabilidad describe fragilidades presentes antes de un choque. Resiliencia es capacidad de resistir, adaptarse y recuperarse. Un municipio puede ser vulnerable y responder bien a una crisis.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 16"
+    },
+    "fr": {
+      "q": "Quelle différence entre vulnérabilité et résilience dans l’étude ?",
+      "a": "La vulnérabilité désigne des fragilités préexistantes au choc. La résilience est la capacité de résister, s’adapter et se rétablir. Une commune peut être vulnérable tout en répondant bien à une crise.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 16"
+    },
+    "zh": {
+      "q": "研究中脆弱性与韧性有何区别？",
+      "a": "脆弱性指冲击前已存在的薄弱环节。韧性指抵抗、适应和恢复的能力。市镇可能具有脆弱性，却仍能有效应对危机。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题16"
+    },
+    "hi": {
+      "q": "अध्ययन में संवेदनशीलता और लचीलेपन में क्या अंतर है?",
+      "a": "संवेदनशीलता झटके से पहले की कमजोरियाँ है। लचीलापन प्रतिरोध, अनुकूलन और पुनर्प्राप्ति की क्षमता है। नगरपालिका संवेदनशील होते हुए भी संकट का अच्छी तरह सामना कर सकती है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 16"
+    },
+    "ar": {
+      "q": "ما الفرق بين الهشاشة والقدرة على الصمود في الدراسة؟",
+      "a": "الهشاشة مواطن ضعف قائمة قبل الصدمة. والصمود قدرة على المقاومة والتكيف والتعافي. وقد تكون البلدية هشة ومع ذلك تستجيب جيداً لأزمة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 16"
+    },
+    "bn": {
+      "q": "গবেষণায় ভঙ্গুরতা ও স্থিতিস্থাপকতার পার্থক্য কী?",
+      "a": "ভঙ্গুরতা অভিঘাতের আগেই থাকা দুর্বলতা। স্থিতিস্থাপকতা প্রতিরোধ, অভিযোজন ও পুনরুদ্ধারের ক্ষমতা। পৌরসভা ভঙ্গুর হলেও সংকটে ভালো প্রতিক্রিয়া দিতে পারে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 16"
+    },
+    "id": {
+      "q": "Apa perbedaan kerentanan dan ketahanan dalam studi?",
+      "a": "Kerentanan adalah kelemahan yang ada sebelum guncangan. Ketahanan adalah kemampuan bertahan, menyesuaikan diri dan pulih. Munisipalitas dapat rentan tetapi tetap merespons krisis dengan baik.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 16"
+    },
+    "ur": {
+      "q": "مطالعے میں کمزوری اور لچک میں کیا فرق ہے؟",
+      "a": "کمزوری جھٹکے سے پہلے موجود خامیاں ہیں۔ لچک مزاحمت، موافقت اور بحالی کی صلاحیت ہے۔ بلدیہ کمزور ہو کر بھی بحران کا اچھا جواب دے سکتی ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 16"
+    }
+  },
+  "B17": {
+    "pt-PT": {
+      "q": "Qual é a principal defesa metodológica do trabalho?",
+      "a": "A transparência: fórmula simples, dados identificados e decisões metodológicas explicadas. Testámos outras formas de cálculo e confrontámos resultados com perdas posteriores de emprego. Quando um teste não confirmou a hipótese, apresentámos esse resultado.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 17"
+    },
+    "en-US": {
+      "q": "What is the study's main methodological defense?",
+      "a": "Transparency: a simple formula, identified data and explained methodological decisions. We tested alternative calculations and compared results with subsequent job losses. When a test did not confirm our hypothesis, we reported that result.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 17"
+    },
+    "es": {
+      "q": "¿Cuál es la principal defensa metodológica del estudio?",
+      "a": "La transparencia: fórmula simple, datos identificados y decisiones metodológicas explicadas. Probamos cálculos alternativos y contrastamos resultados con pérdidas posteriores de empleo. Cuando una prueba no confirmó la hipótesis, presentamos ese resultado.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 17"
+    },
+    "fr": {
+      "q": "Quel est le principal argument méthodologique de l’étude ?",
+      "a": "La transparence : formule simple, données identifiées et décisions méthodologiques expliquées. Nous avons testé d’autres calculs et confronté les résultats aux pertes d’emploi ultérieures. Lorsqu’un test n’a pas confirmé notre hypothèse, nous l’avons présenté.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 17"
+    },
+    "zh": {
+      "q": "研究的主要方法论依据是什么？",
+      "a": "透明度：公式简单、数据来源明确、方法决策有说明。我们检验了替代计算方式并将结果与后续就业损失对比。检验未支持假设时也报告了该结果。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题17"
+    },
+    "hi": {
+      "q": "अध्ययन का मुख्य पद्धतिगत बचाव क्या है?",
+      "a": "पारदर्शिता: सरल सूत्र, पहचाना गया डेटा और स्पष्ट पद्धतिगत निर्णय। हमने वैकल्पिक गणनाएँ जाँचीं और बाद की रोजगार हानि से परिणामों की तुलना की। परीक्षण से परिकल्पना पुष्ट न होने पर भी परिणाम बताया।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 17"
+    },
+    "ar": {
+      "q": "ما الدفاع المنهجي الرئيسي للدراسة؟",
+      "a": "الشفافية: صيغة بسيطة وبيانات محددة وقرارات منهجية مشروحة. اختبرنا حسابات بديلة وقارنا النتائج بخسائر العمل اللاحقة. وعندما لم يؤكد اختبار فرضيتنا عرضنا نتيجته.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 17"
+    },
+    "bn": {
+      "q": "গবেষণার প্রধান পদ্ধতিগত সপক্ষ যুক্তি কী?",
+      "a": "স্বচ্ছতা: সরল সূত্র, শনাক্ত উপাত্ত ও ব্যাখ্যাত পদ্ধতিগত সিদ্ধান্ত। বিকল্প গণনা পরীক্ষা ও পরবর্তী কর্মসংস্থান ক্ষতির সঙ্গে ফল তুলনা করেছি। পরীক্ষা অনুমান নিশ্চিত না করলেও ফল প্রকাশ করেছি।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 17"
+    },
+    "id": {
+      "q": "Apa pembelaan metodologis utama studi?",
+      "a": "Transparansi: rumus sederhana, data teridentifikasi dan keputusan metodologis dijelaskan. Kami menguji penghitungan alternatif dan membandingkan hasil dengan kehilangan pekerjaan berikutnya. Ketika uji tidak mendukung hipotesis, hasil itu dilaporkan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 17"
+    },
+    "ur": {
+      "q": "مطالعے کا بنیادی طریقہ جاتی دفاع کیا ہے؟",
+      "a": "شفافیت: سادہ فارمولا، شناخت شدہ ڈیٹا اور واضح طریقہ جاتی فیصلے۔ ہم نے متبادل حساب جانچے اور بعد کے روزگار نقصانات سے نتائج ملائے۔ جب جانچ نے مفروضے کی تصدیق نہ کی تو نتیجہ بھی پیش کیا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 17"
+    }
+  },
+  "B18": {
+    "pt-PT": {
+      "q": "Diversificar é sempre economicamente superior à especialização?",
+      "a": "Não. A especialização pode aumentar eficiência, produtividade e ganhos de escala. A diversificação pode reduzir dependência de poucos setores. Existe uma troca entre benefícios e riscos; o IVEEM não demonstra que diversificar seja sempre a melhor política.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 18"
+    },
+    "en-US": {
+      "q": "Is diversification always economically superior to specialization?",
+      "a": "No. Specialization can increase efficiency, productivity and economies of scale. Diversification can reduce dependence on few sectors. There is a trade-off between benefits and risks; IVEEM does not show diversification is always the best policy.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 18"
+    },
+    "es": {
+      "q": "¿Diversificar siempre es económicamente superior a especializarse?",
+      "a": "No. Especializarse puede aumentar eficiencia, productividad y economías de escala. Diversificar puede reducir dependencia de pocos sectores. Hay una disyuntiva entre beneficios y riesgos; IVEEM no demuestra que diversificar sea siempre la mejor política.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 18"
+    },
+    "fr": {
+      "q": "Diversifier est-il toujours économiquement préférable à se spécialiser ?",
+      "a": "Non. La spécialisation peut accroître efficacité, productivité et économies d’échelle. La diversification peut réduire la dépendance à peu de secteurs. Il existe un arbitrage entre bénéfices et risques ; l’IVEEM ne démontre pas que diversifier soit toujours la meilleure politique.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 18"
+    },
+    "zh": {
+      "q": "多样化在经济上总是优于专业化吗？",
+      "a": "不是。专业化可提高效率、生产率和规模经济。多样化可减少对少数行业的依赖。收益与风险间存在权衡；IVEEM未证明多样化总是最佳政策。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题18"
+    },
+    "hi": {
+      "q": "क्या विविधीकरण हमेशा विशेषज्ञता से आर्थिक रूप से बेहतर है?",
+      "a": "नहीं। विशेषज्ञता दक्षता, उत्पादकता और पैमाने के लाभ बढ़ा सकती है। विविधीकरण कुछ क्षेत्रों पर निर्भरता घटा सकता है। लाभ और जोखिम का संतुलन है; IVEEM विविधीकरण को हमेशा सर्वोत्तम नीति सिद्ध नहीं करता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 18"
+    },
+    "ar": {
+      "q": "هل التنويع أفضل اقتصادياً من التخصص دائماً؟",
+      "a": "لا. قد يزيد التخصص الكفاءة والإنتاجية ووفورات الحجم. وقد يقلل التنويع الاعتماد على قطاعات قليلة. وهناك مفاضلة بين المنافع والمخاطر؛ ولا يثبت IVEEM أن التنويع أفضل سياسة دائماً.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 18"
+    },
+    "bn": {
+      "q": "বৈচিত্র্যায়ন কি সব সময় বিশেষায়নের চেয়ে অর্থনৈতিকভাবে ভালো?",
+      "a": "না। বিশেষায়ন দক্ষতা, উৎপাদনশীলতা ও আকারজনিত সুবিধা বাড়াতে পারে। বৈচিত্র্য অল্প খাতের নির্ভরতা কমাতে পারে। সুবিধা ও ঝুঁকির মধ্যে সমন্বয় দরকার; IVEEM বৈচিত্র্যকে সর্বদা সেরা নীতি প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 18"
+    },
+    "id": {
+      "q": "Apakah diversifikasi selalu secara ekonomi lebih unggul daripada spesialisasi?",
+      "a": "Tidak. Spesialisasi dapat meningkatkan efisiensi, produktivitas dan skala ekonomi. Diversifikasi dapat mengurangi ketergantungan pada sedikit sektor. Ada pertukaran manfaat dan risiko; IVEEM tidak membuktikan diversifikasi selalu kebijakan terbaik.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 18"
+    },
+    "ur": {
+      "q": "کیا تنوع ہمیشہ تخصص سے معاشی طور پر بہتر ہے؟",
+      "a": "نہیں۔ تخصص کارکردگی، پیداواریت اور پیمانے کے فوائد بڑھا سکتا ہے۔ تنوع چند شعبوں پر انحصار گھٹا سکتا ہے۔ فوائد اور خطرات میں سمجھوتہ ہے؛ IVEEM تنوع کو ہمیشہ بہترین پالیسی ثابت نہیں کرتا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 18"
+    }
+  },
+  "B19": {
+    "pt-PT": {
+      "q": "Qual é a diferença entre o IVEEM, o IFDM (Firjan) e o IDHM?",
+      "a": "São complementares. O IFDM da Firjan acompanha emprego e rendimento, educação e saúde; o IDHM avalia longevidade, educação e rendimento. O IVEEM diagnostica concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. Um município desenvolvido pode depender de poucos setores ou de receitas externas à arrecadação própria. Pontuações maiores do IVEEM indicam maior vulnerabilidade medida, não probabilidade de crise. Não substitui os outros índices nem tem superioridade universal demonstrada.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 19"
+    },
+    "en-US": {
+      "q": "What is the difference between IVEEM, IFDM (Firjan) and IDHM?",
+      "a": "They are complementary. Firjan's IFDM tracks municipal development in employment and income, education and health; IDHM assesses longevity, education and income. IVEEM diagnoses productive concentration, fiscal fragility, low sectoral sophistication and external exposure. A developed municipality can depend on few sectors or revenues beyond its own tax collection. Higher IVEEM scores mean higher measured vulnerability, not crisis probability. It does not replace other indices or have demonstrated universal superiority.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 19"
+    },
+    "es": {
+      "q": "¿Qué diferencia hay entre IVEEM, IFDM (Firjan) e IDHM?",
+      "a": "Son complementarios. El IFDM de Firjan sigue empleo e ingresos, educación y salud; el IDHM evalúa longevidad, educación e ingresos. IVEEM diagnostica concentración productiva, fragilidad fiscal, baja sofisticación sectorial y exposición externa. Un municipio desarrollado puede depender de pocos sectores o de ingresos ajenos a su recaudación propia. Un IVEEM mayor indica mayor vulnerabilidad medida, no probabilidad de crisis. No sustituye otros índices ni tiene superioridad universal demostrada.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 19"
+    },
+    "fr": {
+      "q": "Quelle différence entre IVEEM, IFDM (Firjan) et IDHM ?",
+      "a": "Ils sont complémentaires. L’IFDM de Firjan suit emploi et revenu, éducation et santé ; l’IDHM évalue longévité, éducation et revenu. L’IVEEM diagnostique concentration productive, fragilité budgétaire, faible sophistication sectorielle et exposition extérieure. Une commune développée peut dépendre de peu de secteurs ou de recettes autres que ses impôts propres. Un score IVEEM plus élevé indique une vulnérabilité mesurée plus forte, non une probabilité de crise. Il ne remplace pas les autres indices et aucune supériorité universelle n’est démontrée.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 19"
+    },
+    "zh": {
+      "q": "IVEEM、IFDM（Firjan）和IDHM有何区别？",
+      "a": "三者互补。Firjan的IFDM跟踪就业与收入、教育和健康；IDHM评价寿命、教育和收入。IVEEM诊断生产集中度、财政脆弱性、低产业复杂程度和外部暴露。发展水平较高的市镇仍可能依赖少数行业或非自有税收收入。IVEEM得分较高表示测得脆弱性较高，并非危机概率。它不替代其他指数，也未证明普遍优越性。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题19"
+    },
+    "hi": {
+      "q": "IVEEM, IFDM (Firjan) और IDHM में क्या अंतर है?",
+      "a": "ये पूरक हैं। Firjan का IFDM रोजगार व आय, शिक्षा और स्वास्थ्य पर नजर रखता है; IDHM दीर्घायु, शिक्षा और आय जाँचता है। IVEEM उत्पादक संकेंद्रण, राजकोषीय कमजोरी, कम क्षेत्रगत परिष्कार और बाहरी अनावरण का निदान करता है। विकसित नगरपालिका कुछ क्षेत्रों या अपने कर संग्रह से बाहर के राजस्व पर निर्भर हो सकती है। उच्च IVEEM स्कोर अधिक मापी संवेदनशीलता है, संकट संभावना नहीं। यह अन्य सूचकांकों का विकल्प नहीं और सार्वभौमिक श्रेष्ठता सिद्ध नहीं है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 19"
+    },
+    "ar": {
+      "q": "ما الفرق بين IVEEM وIFDM (Firjan) وIDHM؟",
+      "a": "هي مؤشرات متكاملة. يتابع IFDM التابع لـFirjan العمل والدخل والتعليم والصحة؛ ويقيّم IDHM طول العمر والتعليم والدخل. ويشخص IVEEM التركز الإنتاجي والهشاشة المالية وانخفاض التطور القطاعي والتعرض الخارجي. وقد تعتمد بلدية متطورة على قطاعات قليلة أو إيرادات غير تحصيلها الضريبي الذاتي. وتعني درجات IVEEM الأعلى هشاشة مقاسة أكبر لا احتمال أزمة. ولا يحل محل المؤشرات الأخرى ولم تثبت أفضليته العامة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 19"
+    },
+    "bn": {
+      "q": "IVEEM, IFDM (Firjan) ও IDHM-এর পার্থক্য কী?",
+      "a": "এগুলি পরিপূরক। Firjan-এর IFDM কর্মসংস্থান ও আয়, শিক্ষা ও স্বাস্থ্য অনুসরণ করে; IDHM দীর্ঘায়ু, শিক্ষা ও আয় মূল্যায়ন করে। IVEEM উৎপাদন কেন্দ্রীভবন, রাজস্ব ভঙ্গুরতা, কম খাতগত পরিশীলন ও বাহ্যিক সংস্পর্শ নির্ণয় করে। উন্নত পৌরসভাও অল্প খাত বা নিজস্ব করের বাইরে রাজস্বের ওপর নির্ভর করতে পারে। বেশি IVEEM স্কোর বেশি পরিমাপিত ভঙ্গুরতা, সংকটের সম্ভাবনা নয়। অন্য সূচকের বিকল্প নয় এবং সার্বজনীন শ্রেষ্ঠত্ব প্রমাণিত নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 19"
+    },
+    "id": {
+      "q": "Apa perbedaan IVEEM, IFDM (Firjan) dan IDHM?",
+      "a": "Ketiganya saling melengkapi. IFDM Firjan memantau pekerjaan dan pendapatan, pendidikan serta kesehatan; IDHM menilai umur panjang, pendidikan dan pendapatan. IVEEM mendiagnosis konsentrasi produktif, kerapuhan fiskal, kecanggihan sektoral rendah dan paparan eksternal. Munisipalitas maju dapat bergantung pada sedikit sektor atau pendapatan di luar pajak sendiri. Skor IVEEM tinggi berarti kerentanan terukur lebih tinggi, bukan probabilitas krisis. Tidak menggantikan indeks lain atau terbukti unggul secara universal.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 19"
+    },
+    "ur": {
+      "q": "IVEEM، IFDM (Firjan) اور IDHM میں کیا فرق ہے؟",
+      "a": "یہ تکمیلی ہیں۔ Firjan کا IFDM روزگار و آمدنی، تعلیم اور صحت دیکھتا ہے؛ IDHM عمر، تعلیم اور آمدنی جانچتا ہے۔ IVEEM پیداواری ارتکاز، مالیاتی کمزوری، کم شعبہ جاتی ترقی یافتگی اور بیرونی اثرات کی زد کی تشخیص کرتا ہے۔ ترقی یافتہ بلدیہ چند شعبوں یا اپنی ٹیکس وصولی سے باہر آمدنی پر منحصر ہو سکتی ہے۔ زیادہ IVEEM اسکور زیادہ پیمائش شدہ کمزوری ہے، بحران کا امکان نہیں۔ یہ دوسرے اشاریوں کا بدل نہیں اور عالمگیر برتری ثابت نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 19"
+    }
+  },
+  "B20": {
+    "pt-PT": {
+      "q": "Uma cidade com PIB per capita elevado, como Saquarema, pode ser vulnerável?",
+      "a": "Sim, em princípio. Um PIB per capita elevado associado a uma atividade dominante não assegura diversificação nem resiliência. O efeito de um choque depende de emprego, receitas, encadeamentos e adaptação. O IVEEM público abrange o Paraná, não Saquarema; não lhe atribua uma pontuação por analogia.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 20"
+    },
+    "en-US": {
+      "q": "Can a city with high GDP per capita, such as Saquarema, be vulnerable?",
+      "a": "Yes, in principle. High GDP per capita associated with a dominant activity does not ensure diversification or resilience. Shock effects depend on employment structure, revenues, linkages and adaptation. Public IVEEM covers Paraná, not Saquarema; do not assign the city a score by analogy.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 20"
+    },
+    "es": {
+      "q": "¿Una ciudad con PIB per cápita alto, como Saquarema, puede ser vulnerable?",
+      "a": "Sí, en principio. Un PIB per cápita alto asociado a una actividad dominante no garantiza diversificación ni resiliencia. Los efectos de un choque dependen del empleo, ingresos, encadenamientos y adaptación. IVEEM público cubre Paraná, no Saquarema; no se le puede asignar una puntuación por analogía.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 20"
+    },
+    "fr": {
+      "q": "Une ville au PIB par habitant élevé, comme Saquarema, peut-elle être vulnérable ?",
+      "a": "Oui, en principe. Un PIB par habitant élevé associé à une activité dominante ne garantit ni diversification ni résilience. Les effets d’un choc dépendent de l’emploi, des recettes, des liens productifs et de l’adaptation. L’IVEEM public couvre le Paraná, pas Saquarema ; ne lui attribuez pas un score par analogie.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 20"
+    },
+    "zh": {
+      "q": "人均GDP较高的城市（如Saquarema）也可能脆弱吗？",
+      "a": "原则上可以。与主导活动相关的高人均GDP不能保证多样化或韧性。冲击影响取决于就业结构、收入、生产关联和适应能力。公开IVEEM覆盖巴拉那州而非Saquarema，不能通过类比赋予该市得分。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题20"
+    },
+    "hi": {
+      "q": "क्या Saquarema जैसे उच्च प्रति व्यक्ति GDP वाले शहर संवेदनशील हो सकते हैं?",
+      "a": "सिद्धांततः हाँ। प्रमुख गतिविधि से जुड़ा उच्च प्रति व्यक्ति GDP विविधीकरण या लचीलेपन की गारंटी नहीं है। झटके का प्रभाव रोजगार, राजस्व, उत्पादन संबंध और अनुकूलन पर निर्भर है। सार्वजनिक IVEEM पराना को कवर करता है, Saquarema को नहीं; समानता से स्कोर न दें।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 20"
+    },
+    "ar": {
+      "q": "هل يمكن أن تكون مدينة مرتفعة نصيب الفرد من الناتج المحلي الإجمالي مثل Saquarema هشة؟",
+      "a": "نعم من حيث المبدأ. لا يضمن ارتفاع نصيب الفرد من الناتج المرتبط بنشاط مهيمن التنويع أو الصمود. ويعتمد أثر الصدمة على هيكل العمل والإيرادات والروابط والتكيف. يغطي IVEEM العام بارانا لا Saquarema؛ ولا يجوز منح المدينة درجة بالقياس.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 20"
+    },
+    "bn": {
+      "q": "Saquarema-এর মতো বেশি মাথাপিছু GDP-যুক্ত শহর কি ভঙ্গুর হতে পারে?",
+      "a": "নীতিগতভাবে হ্যাঁ। প্রধান কার্যক্রমের সঙ্গে যুক্ত বেশি মাথাপিছু GDP বৈচিত্র্য বা স্থিতিস্থাপকতা নিশ্চিত করে না। অভিঘাতের প্রভাব কর্মসংস্থান, রাজস্ব, উৎপাদন সংযোগ ও অভিযোজনের ওপর নির্ভর করে। প্রকাশ্য IVEEM পারানা অন্তর্ভুক্ত করে, Saquarema নয়; সাদৃশ্য দিয়ে স্কোর দেবেন না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 20"
+    },
+    "id": {
+      "q": "Bisakah kota dengan PDB per kapita tinggi seperti Saquarema rentan?",
+      "a": "Ya, secara prinsip. PDB per kapita tinggi yang terkait aktivitas dominan tidak menjamin diversifikasi atau ketahanan. Dampak guncangan bergantung pada struktur pekerjaan, pendapatan, keterkaitan dan adaptasi. IVEEM publik mencakup Paraná, bukan Saquarema; jangan menetapkan skor lewat analogi.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 20"
+    },
+    "ur": {
+      "q": "کیا Saquarema جیسا زیادہ فی کس GDP والا شہر کمزور ہو سکتا ہے؟",
+      "a": "اصولی طور پر ہاں۔ غالب سرگرمی سے وابستہ زیادہ فی کس GDP تنوع یا لچک کی ضمانت نہیں۔ جھٹکے کا اثر روزگار، آمدنی، پیداواری روابط اور موافقت پر منحصر ہے۔ عوامی IVEEM پارانا کا احاطہ کرتا ہے، Saquarema کا نہیں؛ مشابہت سے اسکور نہ دیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 20"
+    }
+  }
+});
