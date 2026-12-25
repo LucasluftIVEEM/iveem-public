@@ -4501,8 +4501,8 @@ window.IVEEM_NATIVE_EXTRA={
   },
   "IVEEM significa Índice de Vulnerabilidade Econômica Estrutural Municipal. É uma medida criada na pesquisa para estudar características que podem deixar a economia de uma cidade mais exposta a dificuldades.": {
     "es": "IVEEM significa Índice de Vulnerabilidad Económica Estructural Municipal (sigla del nombre original en portugués). Es una medida creada en la investigación para estudiar características que pueden hacer que una economía local esté más expuesta a dificultades.",
-    "fr": "IVEEM signifie Indice de vulnérabilité économique structurelle municipale. Cette mesure a été élaborée pour étudier les caractéristiques susceptibles de rendre une économie locale plus exposée aux difficultés.",
-    "zh": "IVEEM是市镇结构性经济脆弱性指数的葡萄牙语缩写。该指标旨在研究可能使地方经济更容易受到经济困难影响的特征。",
+    "fr": "IVEEM est le sigle portugais de l’Indice de vulnérabilité économique structurelle municipale. Cette mesure a été créée pour étudier les caractéristiques susceptibles d’exposer davantage l’économie locale aux difficultés.",
+    "zh": "IVEEM是市镇结构性经济脆弱性指数的葡萄牙语缩写。该研究开发这一测度，旨在研究可能使地方经济更容易遭遇困难的特征。",
     "hi": "IVEEM नगरपालिका संरचनात्मक आर्थिक संवेदनशीलता सूचकांक का पुर्तगाली संक्षिप्त नाम है। इसे उन विशेषताओं का अध्ययन करने के लिए बनाया गया है जो स्थानीय अर्थव्यवस्था को कठिनाइयों के प्रति अधिक संवेदनशील बना सकती हैं।",
     "ar": "IVEEM هو اختصار برتغالي لمؤشر الهشاشة الاقتصادية الهيكلية للبلديات. وهو مقياس أُنشئ لدراسة الخصائص التي قد تجعل الاقتصاد المحلي أكثر تعرضاً للصعوبات.",
     "bn": "IVEEM পৌরসভার কাঠামোগত অর্থনৈতিক ভঙ্গুরতা সূচকের পর্তুগিজ সংক্ষিপ্ত রূপ। স্থানীয় অর্থনীতিকে অসুবিধার প্রতি বেশি উন্মুক্ত করতে পারে এমন বৈশিষ্ট্য অধ্যয়নের জন্য এটি তৈরি করা হয়েছে।",
@@ -4541,8 +4541,8 @@ window.IVEEM_NATIVE_EXTRA={
   },
   "Na versão principal, os quatro componentes recebem o mesmo peso: 25% cada. Para chegar ao resultado, somamos os quatro valores, que vão de 0 a 1, e dividimos por quatro, seguindo antes as regras de cálculo de cada componente.": {
     "es": "En la versión principal, los cuatro componentes tienen el mismo peso: 25% cada uno. Tras aplicar las reglas de cálculo de cada componente, se suman los cuatro valores, que van de 0 a 1, y se divide entre cuatro.",
-    "fr": "Dans la version principale, les quatre composantes ont le même poids : 25% chacune. Après avoir appliqué les règles de calcul de chaque composante, on additionne les quatre valeurs, comprises entre 0 et 1, puis on divise par quatre.",
-    "zh": "在主要版本中，四个组成部分权重相同，各为25%。先按各组成部分的规则计算，再将四个介于0和1之间的数值相加并除以4。",
+    "fr": "Dans la version principale, les quatre composantes ont le même poids : 25% chacune. Après application de leurs règles de calcul, on additionne les quatre valeurs, comprises entre 0 et 1, puis on divise par quatre.",
+    "zh": "主要版本中的四个组成部分权重相同，各为25%。先按各组成部分的规则计算，再将四个介于0和1之间的数值相加并除以四。",
     "hi": "मुख्य संस्करण में चारों घटकों का भार समान है: प्रत्येक 25%। प्रत्येक घटक की गणना के नियम लागू करने के बाद 0 से 1 तक के चार मान जोड़कर चार से भाग देते हैं।",
     "ar": "في النسخة الأساسية، للمكونات الأربعة أوزان متساوية: 25% لكل منها. بعد تطبيق قواعد حساب كل مكون، تُجمع القيم الأربع التي تتراوح من 0 إلى 1 ثم يُقسم المجموع على أربعة.",
     "bn": "প্রধান সংস্করণে চারটি উপাদানের ওজন সমান: প্রতিটির 25%। প্রতিটি উপাদানের গণনার নিয়ম প্রয়োগের পর 0 থেকে 1-এর মধ্যে থাকা চারটি মান যোগ করে চার দিয়ে ভাগ করা হয়।",
@@ -4561,8 +4561,8 @@ window.IVEEM_NATIVE_EXTRA={
   },
   "Quanto maior o IVEEM, maior a vulnerabilidade estrutural de acordo com as quatro medidas escolhidas. Isso não quer dizer que a cidade esteja em crise, seja pobre ou esteja prestes a enfrentar dificuldades.": {
     "es": "Cuanto mayor es el IVEEM, mayor es la vulnerabilidad estructural según las cuatro medidas elegidas. No significa que la ciudad esté en crisis, sea pobre o esté a punto de afrontar dificultades.",
-    "fr": "Plus l’IVEEM est élevé, plus la vulnérabilité structurelle mesurée selon les quatre indicateurs choisis est élevée. Cela ne signifie pas que la ville est en crise, pauvre ou sur le point de rencontrer des difficultés.",
-    "zh": "IVEEM越高，按照所选四项指标衡量的结构性脆弱性越高。这并不意味着该市镇正处于危机、贫困或即将面临困难。",
+    "fr": "Plus l’IVEEM est élevé, plus la vulnérabilité structurelle mesurée selon les quatre indicateurs retenus est élevée. Cela ne signifie pas que la ville est en crise, pauvre ou sur le point de rencontrer des difficultés.",
+    "zh": "IVEEM越高，按照所选四项测度衡量的结构性脆弱性越高。这并不意味着该市镇正处于危机、贫困或即将遭遇困难。",
     "hi": "IVEEM जितना अधिक होगा, चुने गए चार मापों के अनुसार संरचनात्मक संवेदनशीलता उतनी अधिक होगी। इसका अर्थ यह नहीं कि शहर संकट में है, गरीब है या कठिनाइयों का सामना करने वाला है।",
     "ar": "كلما ارتفع IVEEM زادت الهشاشة الهيكلية وفق المقاييس الأربعة المختارة. ولا يعني ذلك أن البلدية في أزمة أو فقيرة أو على وشك مواجهة صعوبات.",
     "bn": "IVEEM যত বেশি, নির্বাচিত চারটি পরিমাপ অনুযায়ী কাঠামোগত ভঙ্গুরতা তত বেশি। এর অর্থ এই নয় যে শহরটি সংকটে আছে, দরিদ্র বা শীঘ্রই সমস্যায় পড়বে।",
@@ -4582,7 +4582,7 @@ window.IVEEM_NATIVE_EXTRA={
   "Não diretamente. Uma cidade com boa renda pode depender muito de poucas atividades e apresentar vulnerabilidade estrutural elevada. Pobreza e vulnerabilidade não são a mesma coisa.": {
     "es": "No directamente. Una ciudad con ingresos elevados puede depender mucho de pocas actividades y presentar una vulnerabilidad estructural alta. Pobreza y vulnerabilidad no son lo mismo.",
     "fr": "Pas directement. Une ville aux revenus élevés peut dépendre fortement de quelques activités et présenter une vulnérabilité structurelle élevée. Pauvreté et vulnérabilité sont distinctes.",
-    "zh": "不直接衡量。收入较高的市镇也可能严重依赖少数经济活动并具有较高的结构性脆弱性。贫困与脆弱性并不相同。",
+    "zh": "不直接衡量。收入较高的市镇也可能高度依赖少数活动，并具有较高的结构性脆弱性。贫困与脆弱性并不相同。",
     "hi": "सीधे नहीं। अधिक आय वाला शहर कुछ गतिविधियों पर बहुत निर्भर हो सकता है और उसमें उच्च संरचनात्मक संवेदनशीलता हो सकती है। गरीबी और संवेदनशीलता समान नहीं हैं।",
     "ar": "ليس مباشرة. قد تعتمد مدينة ذات دخل مرتفع بشدة على عدد قليل من الأنشطة وتكون هشاشتها الهيكلية مرتفعة. الفقر والهشاشة ليسا الشيء نفسه.",
     "bn": "সরাসরি নয়। উচ্চ আয়ের শহর অল্প কয়েকটি কার্যক্রমের ওপর অনেকটা নির্ভরশীল হতে পারে এবং উচ্চ কাঠামোগত ভঙ্গুরতা দেখাতে পারে। দারিদ্র্য ও ভঙ্গুরতা এক নয়।",
@@ -4601,8 +4601,8 @@ window.IVEEM_NATIVE_EXTRA={
   },
   "Não. O IVEEM foi construído para estudar características que podem deixar municípios mais suscetíveis a dificuldades, não para informar quando uma crise acontecerá ou calcular a chance de ela ocorrer.": {
     "es": "No. El IVEEM se diseñó para estudiar características que pueden hacer que los municipios sean más susceptibles a dificultades, no para indicar cuándo ocurrirá una crisis ni calcular su probabilidad.",
-    "fr": "Non. L’IVEEM a été conçu pour étudier les caractéristiques susceptibles de rendre les communes plus vulnérables aux difficultés, et non pour indiquer quand une crise surviendra ou calculer sa probabilité.",
-    "zh": "不能。IVEEM旨在研究可能使市镇更容易遇到困难的特征，而不是预测危机发生的时间或计算其发生概率。",
+    "fr": "Non. Il a été conçu pour étudier les caractéristiques susceptibles de rendre les communes plus vulnérables aux difficultés, et non pour indiquer quand une crise surviendra ni calculer sa probabilité.",
+    "zh": "不能。IVEEM用于研究可能使市镇更容易遇到困难的特征，而不是预测危机何时发生或计算其发生概率。",
     "hi": "नहीं। IVEEM उन विशेषताओं का अध्ययन करने के लिए बनाया गया है जो नगरपालिकाओं को कठिनाइयों के प्रति अधिक संवेदनशील बना सकती हैं, न कि संकट का समय बताने या उसकी संभावना की गणना करने के लिए।",
     "ar": "لا. صُمم IVEEM لدراسة الخصائص التي قد تجعل البلديات أكثر عرضة للصعوبات، لا لتحديد موعد وقوع أزمة أو حساب احتمال حدوثها.",
     "bn": "না। IVEEM তৈরি করা হয়েছে এমন বৈশিষ্ট্য অধ্যয়নের জন্য যা পৌরসভাগুলিকে অসুবিধার প্রতি বেশি সংবেদনশীল করতে পারে; সংকট কখন ঘটবে বা তার সম্ভাবনা গণনার জন্য নয়।",
@@ -6530,613 +6530,1019 @@ window.IVEEM_NATIVE_EXTRA={
     "ur": "تحقیق کی رہنمائی، خودکار نسخہ نہیں"
   },
   "O que é economia?": {
-    "es": "¿Qué es la economía?"
+    "es": "¿Qué es la economía?",
+    "fr": "Qu’est-ce que l’économie ?",
+    "zh": "什么是经济学？"
   },
   "É o estudo de como pessoas, empresas e governos fazem escolhas diante de recursos limitados. Também ajuda a entender produção, emprego, preços e renda.": {
-    "es": "Es el estudio de cómo las personas, las empresas y los gobiernos toman decisiones ante recursos limitados. También ayuda a comprender la producción, el empleo, los precios y los ingresos."
+    "es": "Es el estudio de cómo las personas, las empresas y los gobiernos toman decisiones ante recursos limitados. También ayuda a comprender la producción, el empleo, los precios y los ingresos.",
+    "fr": "C’est l’étude des choix des personnes, des entreprises et des gouvernements face à des ressources limitées. Elle aide aussi à comprendre la production, l’emploi, les prix et les revenus.",
+    "zh": "经济学研究个人、企业和政府如何在资源有限的情况下作出选择，也帮助理解生产、就业、价格和收入。"
   },
   "O que é uma atividade econômica?": {
-    "es": "¿Qué es una actividad económica?"
+    "es": "¿Qué es una actividad económica?",
+    "fr": "Qu’est-ce qu’une activité économique ?",
+    "zh": "什么是经济活动？"
   },
   "É a produção de bens ou a prestação de serviços, incluindo atividades de comércio e transporte. Plantar soja, fabricar móveis, vender produtos e dar aulas são exemplos.": {
-    "es": "Es la producción de bienes o la prestación de servicios, incluidas las actividades comerciales y de transporte. Cultivar soja, fabricar muebles, vender productos y dar clases son ejemplos."
+    "es": "Es la producción de bienes o la prestación de servicios, incluidas las actividades comerciales y de transporte. Cultivar soja, fabricar muebles, vender productos y dar clases son ejemplos.",
+    "fr": "C’est la production de biens ou la prestation de services, notamment dans le commerce et le transport. Cultiver du soja, fabriquer des meubles, vendre des produits et enseigner en sont des exemples.",
+    "zh": "经济活动是生产商品或提供服务，包括商业和运输活动。例如种植大豆、制造家具、销售商品和授课。"
   },
   "O que são bens e serviços?": {
-    "es": "¿Qué son los bienes y servicios?"
+    "es": "¿Qué son los bienes y servicios?",
+    "fr": "Que sont les biens et services ?",
+    "zh": "什么是商品和服务？"
   },
   "Bens são produtos, como alimentos e roupas. Serviços são atividades realizadas para outras pessoas, como transporte, atendimento médico ou manutenção.": {
-    "es": "Los bienes son productos, como alimentos y ropa. Los servicios son actividades realizadas para otras personas, como el transporte, la atención médica o el mantenimiento."
+    "es": "Los bienes son productos, como alimentos y ropa. Los servicios son actividades realizadas para otras personas, como el transporte, la atención médica o el mantenimiento.",
+    "fr": "Les biens sont des produits, comme les aliments et les vêtements. Les services sont des activités réalisées pour autrui, comme le transport, les soins médicaux ou l’entretien.",
+    "zh": "商品是食品、衣物等产品。服务是为他人提供的活动，例如运输、医疗护理或维修。"
   },
   "O que é a estrutura econômica de um município?": {
-    "es": "¿Qué es la estructura económica de un municipio?"
+    "es": "¿Qué es la estructura económica de un municipio?",
+    "fr": "Qu’est-ce que la structure économique d’une commune ?",
+    "zh": "什么是市镇经济结构？"
   },
   "É a maneira como a economia de uma cidade se organiza: quais atividades existem, onde estão os empregos, de que vivem as empresas e como elas se relacionam.": {
-    "es": "Es la forma en que se organiza la economía de una ciudad: qué actividades existen, dónde están los empleos, de qué viven las empresas y cómo se relacionan."
+    "es": "Es la forma en que se organiza la economía de una ciudad: qué actividades existen, dónde están los empleos, de qué viven las empresas y cómo se relacionan.",
+    "fr": "C’est la manière dont l’économie locale s’organise : quelles activités existent, où se trouvent les emplois, de quoi vivent les entreprises et comment elles interagissent.",
+    "zh": "它是地方经济的组织方式：有哪些经济活动、就业分布在哪里、企业依靠什么获得收入，以及企业之间如何联系。"
   },
   "O que significa um município ter dificuldades econômicas?": {
-    "es": "¿Qué significa que un municipio tenga dificultades económicas?"
+    "es": "¿Qué significa que un municipio tenga dificultades económicas?",
+    "fr": "Que signifie le fait qu’une commune rencontre des difficultés économiques ?",
+    "zh": "市镇面临经济困难意味着什么？"
   },
   "São problemas como perda de empregos, fechamento de empresas, queda nas vendas ou dificuldade de arrecadação da prefeitura. Eles podem ocorrer mesmo quando outros setores continuam funcionando.": {
-    "es": "Son problemas como la pérdida de empleos, el cierre de empresas, la caída de las ventas o las dificultades de recaudación del gobierno municipal. Pueden ocurrir aunque otros sectores sigan funcionando."
+    "es": "Son problemas como la pérdida de empleos, el cierre de empresas, la caída de las ventas o las dificultades de recaudación del gobierno municipal. Pueden ocurrir aunque otros sectores sigan funcionando.",
+    "fr": "Il peut s’agir de pertes d’emplois, de fermetures d’entreprises, de baisses des ventes ou de difficultés de recouvrement des recettes municipales, même si d’autres secteurs continuent à fonctionner.",
+    "zh": "例如就业流失、企业倒闭、销售下降或市政府收入征收困难。即使其他行业仍正常运行，也可能出现这些问题。"
   },
   "O que é um indicador?": {
-    "es": "¿Qué es un indicador?"
+    "es": "¿Qué es un indicador?",
+    "fr": "Qu’est-ce qu’un indicateur ?",
+    "zh": "什么是指标？"
   },
   "É uma medida que ajuda a entender um aspecto da realidade. A temperatura indica o calor ou frio de um lugar; o IVEEM usa medidas econômicas para estudar a vulnerabilidade dos municípios.": {
-    "es": "Es una medida que ayuda a comprender un aspecto de la realidad. La temperatura indica el calor o el frío de un lugar; el IVEEM utiliza medidas económicas para estudiar la vulnerabilidad municipal."
+    "es": "Es una medida que ayuda a comprender un aspecto de la realidad. La temperatura indica el calor o el frío de un lugar; el IVEEM utiliza medidas económicas para estudiar la vulnerabilidad municipal.",
+    "fr": "C’est une mesure qui aide à comprendre un aspect de la réalité. La température indique la chaleur ou le froid d’un lieu ; l’IVEEM utilise des mesures économiques pour étudier la vulnérabilité des communes.",
+    "zh": "指标是一种帮助理解现实某一方面的测度。温度反映一个地方的冷热；IVEEM利用经济指标研究市镇的脆弱性。"
   },
   "O que é um índice composto?": {
-    "es": "¿Qué es un índice compuesto?"
+    "es": "¿Qué es un índice compuesto?",
+    "fr": "Qu’est-ce qu’un indice composite ?",
+    "zh": "什么是综合指数？"
   },
   "É um resultado produzido pela combinação de várias medidas. Para entendê-lo bem, precisamos saber quais medidas entram, como são calculadas e que peso recebem.": {
-    "es": "Es un resultado obtenido al combinar varias medidas. Para comprenderlo debemos saber qué medidas incluye, cómo se calculan y qué peso reciben."
+    "es": "Es un resultado obtenido al combinar varias medidas. Para comprenderlo debemos saber qué medidas incluye, cómo se calculan y qué peso reciben.",
+    "fr": "C’est le résultat de la combinaison de plusieurs mesures. Pour bien le comprendre, il faut savoir lesquelles sont retenues, comment elles sont calculées et quels poids leur sont attribués.",
+    "zh": "综合指数由多个测度组合而成。要正确理解它，需要知道纳入了哪些测度、如何计算以及各自的权重。"
   },
   "O que é um setor econômico?": {
-    "es": "¿Qué es un sector económico?"
+    "es": "¿Qué es un sector económico?",
+    "fr": "Qu’est-ce qu’un secteur économique ?",
+    "zh": "什么是经济部门？"
   },
   "É um conjunto de atividades semelhantes, como agricultura, indústria, comércio ou serviços. Setores podem ser divididos em categorias mais específicas.": {
-    "es": "Es un conjunto de actividades semejantes, como la agricultura, la industria, el comercio o los servicios. Los sectores pueden dividirse en categorías más específicas."
+    "es": "Es un conjunto de actividades semejantes, como la agricultura, la industria, el comercio o los servicios. Los sectores pueden dividirse en categorías más específicas.",
+    "fr": "C’est un ensemble d’activités similaires, comme l’agriculture, l’industrie, le commerce ou les services. Les secteurs peuvent être subdivisés en catégories plus précises.",
+    "zh": "它是相似经济活动的集合，例如农业、工业、商业或服务业。部门可以进一步划分为更具体的类别。"
   },
   "O que é diversificação econômica?": {
-    "es": "¿Qué es la diversificación económica?"
+    "es": "¿Qué es la diversificación económica?",
+    "fr": "Qu’est-ce que la diversification économique ?",
+    "zh": "什么是经济多样化？"
   },
   "É quando a economia de uma cidade tem diferentes atividades relevantes, em vez de depender quase inteiramente de uma só. Isso pode reduzir alguns riscos, embora não proteja de todas as crises.": {
-    "es": "Ocurre cuando una economía local tiene varias actividades relevantes en vez de depender casi por completo de una sola. Puede reducir algunos riesgos, aunque no protege de todas las crisis."
+    "es": "Ocurre cuando una economía local tiene varias actividades relevantes en vez de depender casi por completo de una sola. Puede reducir algunos riesgos, aunque no protege de todas las crisis.",
+    "fr": "Elle existe lorsqu’une économie locale comporte plusieurs activités importantes plutôt que de dépendre presque entièrement d’une seule. Elle peut réduire certains risques sans protéger contre toutes les crises.",
+    "zh": "指地方经济拥有多种重要活动，而不是几乎完全依赖单一活动。它可能降低某些风险，但不能防范所有危机。"
   },
   "O que é concentração produtiva?": {
-    "es": "¿Qué es la concentración productiva?"
+    "es": "¿Qué es la concentración productiva?",
+    "fr": "Qu’est-ce que la concentration productive ?",
+    "zh": "什么是生产集中度？"
   },
   "É quando grande parte dos empregos ou da produção está concentrada em poucas atividades. No IVEEM, essa concentração é medida pela distribuição dos empregos formais entre setores.": {
-    "es": "Ocurre cuando gran parte del empleo o de la producción se concentra en pocas actividades. En el IVEEM, se mide mediante la distribución del empleo formal entre sectores."
+    "es": "Ocurre cuando gran parte del empleo o de la producción se concentra en pocas actividades. En el IVEEM, se mide mediante la distribución del empleo formal entre sectores.",
+    "fr": "Elle désigne la concentration d’une grande partie de l’emploi ou de la production dans quelques activités. Dans l’IVEEM, elle est mesurée par la répartition des emplois formels entre secteurs.",
+    "zh": "指大量就业或生产集中在少数活动中。在IVEEM中，通过正规就业在各部门的分布来衡量这种集中程度。"
   },
   "Uma cidade com muitas empresas está necessariamente diversificada?": {
-    "es": "¿Una ciudad con muchas empresas está necesariamente diversificada?"
+    "es": "¿Una ciudad con muchas empresas está necesariamente diversificada?",
+    "fr": "Une ville comptant de nombreuses entreprises est-elle nécessairement diversifiée ?",
+    "zh": "企业众多的城市一定实现了经济多样化吗？"
   },
   "Não. Muitas empresas podem atuar no mesmo ramo, como uma cidade com numerosas confecções. O que importa é também a distribuição entre diferentes atividades.": {
-    "es": "No. Muchas empresas pueden pertenecer a la misma rama, por ejemplo, numerosas empresas de confección. También importa la distribución entre distintas actividades."
+    "es": "No. Muchas empresas pueden pertenecer a la misma rama, por ejemplo, numerosas empresas de confección. También importa la distribución entre distintas actividades.",
+    "fr": "Non. De nombreuses entreprises peuvent exercer la même activité, par exemple la confection de vêtements. La répartition entre différentes activités compte également.",
+    "zh": "不一定。许多企业可能经营同一行业，例如一个拥有众多服装企业的城市。不同经济活动之间的分布也很重要。"
   },
   "Por que o fechamento de uma empresa pode afetar outras?": {
-    "es": "¿Por qué el cierre de una empresa puede afectar a otras?"
+    "es": "¿Por qué el cierre de una empresa puede afectar a otras?",
+    "fr": "Pourquoi la fermeture d’une entreprise peut-elle en affecter d’autres ?",
+    "zh": "为什么一家企业关闭可能影响其他企业？"
   },
   "O fechamento de uma empresa pode tirar renda dos trabalhadores, reduzir compras no comércio e prejudicar fornecedores. O tamanho desse efeito depende da importância da empresa na economia local.": {
-    "es": "El cierre de una empresa puede reducir los ingresos de los trabajadores y las compras en el comercio, y perjudicar a los proveedores. La magnitud del efecto depende de la importancia de la empresa en la economía local."
+    "es": "El cierre de una empresa puede reducir los ingresos de los trabajadores y las compras en el comercio, y perjudicar a los proveedores. La magnitud del efecto depende de la importancia de la empresa en la economía local.",
+    "fr": "Elle peut réduire les revenus des travailleurs et leurs achats dans les commerces, et pénaliser les fournisseurs. L’ampleur de cet effet dépend de l’importance de l’entreprise dans l’économie locale.",
+    "zh": "企业关闭可能减少劳动者收入和商业消费，并损害供应商利益。影响的大小取决于该企业在地方经济中的重要性。"
   },
   "O que é produtividade?": {
-    "es": "¿Qué es la productividad?"
+    "es": "¿Qué es la productividad?",
+    "fr": "Qu’est-ce que la productivité ?",
+    "zh": "什么是生产率？"
   },
   "É quanto se produz em relação aos recursos utilizados, como horas de trabalho. Se a mesma equipe consegue produzir mais no mesmo tempo, sua produtividade aumentou.": {
-    "es": "Es la cantidad producida en relación con los recursos utilizados, como las horas de trabajo. Si el mismo equipo produce más en el mismo tiempo, su productividad ha aumentado."
+    "es": "Es la cantidad producida en relación con los recursos utilizados, como las horas de trabajo. Si el mismo equipo produce más en el mismo tiempo, su productividad ha aumentado.",
+    "fr": "C’est la quantité produite rapportée aux ressources utilisées, par exemple les heures de travail. Si une même équipe produit davantage dans le même temps, sa productivité augmente.",
+    "zh": "生产率是产出相对于所用资源的比率，例如相对于工作时间的产出。若同一团队在相同时间内生产更多，其生产率就提高了。"
   },
   "O que é valor adicionado?": {
-    "es": "¿Qué es el valor añadido?"
+    "es": "¿Qué es el valor añadido?",
+    "fr": "Qu’est-ce que la valeur ajoutée ?",
+    "zh": "什么是增加值？"
   },
   "É o valor que uma atividade acrescenta durante a produção, descontando os bens e serviços comprados de outras empresas e utilizados nessa etapa. Ajuda a evitar contar a mesma produção várias vezes.": {
-    "es": "Es el valor que una actividad añade durante la producción, descontando los bienes y servicios adquiridos a otras empresas y utilizados en esa etapa. Ayuda a evitar contabilizar la misma producción varias veces."
+    "es": "Es el valor que una actividad añade durante la producción, descontando los bienes y servicios adquiridos a otras empresas y utilizados en esa etapa. Ayuda a evitar contabilizar la misma producción varias veces.",
+    "fr": "C’est la valeur créée au cours de la production, après déduction des biens et services achetés à d’autres entreprises et utilisés à cette étape. Elle aide à éviter de compter plusieurs fois la même production.",
+    "zh": "增加值是某项活动在生产过程中新增的价值，扣除从其他企业购买并在该阶段使用的商品和服务。它有助于避免重复计算同一产出。"
   },
   "O que é renda e como ela difere de produção?": {
-    "es": "¿Qué es el ingreso y cómo se diferencia de la producción?"
+    "es": "¿Qué es el ingreso y cómo se diferencia de la producción?",
+    "fr": "Qu’est-ce que le revenu et en quoi diffère-t-il de la production ?",
+    "zh": "什么是收入？它与生产有何不同？"
   },
   "Produção corresponde aos bens e serviços gerados. Renda é o fluxo de remunerações e outros rendimentos recebidos pelos agentes econômicos. Em contas nacionais, produção, renda e despesa são formas relacionadas de medir a atividade, com conceitos e ajustes próprios.": {
-    "es": "La producción corresponde a los bienes y servicios generados. El ingreso es el flujo de remuneraciones y otras rentas recibidas por los agentes económicos. En las cuentas nacionales, producción, ingreso y gasto son formas relacionadas de medir la actividad, con conceptos y ajustes propios."
+    "es": "La producción corresponde a los bienes y servicios generados. El ingreso es el flujo de remuneraciones y otras rentas recibidas por los agentes económicos. En las cuentas nacionales, producción, ingreso y gasto son formas relacionadas de medir la actividad, con conceptos y ajustes propios.",
+    "fr": "La production correspond aux biens et services générés. Le revenu est le flux de rémunérations et autres revenus reçus par les agents économiques. En comptabilité nationale, production, revenu et dépense sont des approches liées de mesure de l’activité, avec leurs concepts et ajustements propres.",
+    "zh": "生产是所创造的商品和服务。收入是经济主体获得的报酬及其他所得的流量。在国民账户中，生产、收入和支出是衡量经济活动的相关方法，各有特定概念和调整。"
   },
   "O que o IVEEM pretende medir?": {
-    "es": "¿Qué pretende medir el IVEEM?"
+    "es": "¿Qué pretende medir el IVEEM?",
+    "fr": "Que cherche à mesurer l’IVEEM ?",
+    "zh": "IVEEM旨在衡量什么？"
   },
   "O IVEEM reúne quatro características da economia: concentração de empregos, baixa participação de tributos próprios nas receitas municipais, baixa presença de setores mais sofisticados e exposição a mercados externos. Ele não mede todos os problemas locais.": {
-    "es": "El IVEEM reúne cuatro características económicas: concentración del empleo, baja participación de tributos propios en los ingresos municipales, escasa presencia de sectores más sofisticados y exposición a mercados externos. No mide todos los problemas locales."
+    "es": "El IVEEM reúne cuatro características económicas: concentración del empleo, baja participación de tributos propios en los ingresos municipales, escasa presencia de sectores más sofisticados y exposición a mercados externos. No mide todos los problemas locales.",
+    "fr": "Il réunit quatre caractéristiques économiques : concentration de l’emploi, faible part des recettes fiscales propres dans les recettes municipales, faible présence de secteurs plus sophistiqués et exposition aux marchés extérieurs. Il ne mesure pas tous les problèmes locaux.",
+    "zh": "IVEEM综合四种经济特征：就业集中、自有税收占市镇收入的比重较低、较高复杂程度行业的比重较低，以及外部市场暴露程度。它并不衡量地方所有问题。"
   },
   "Por que cada dimensão pesa 25%?": {
-    "es": "¿Por qué cada dimensión tiene un peso del 25%?"
+    "es": "¿Por qué cada dimensión tiene un peso del 25%?",
+    "fr": "Pourquoi chaque dimension a-t-elle un poids de 25% ?",
+    "zh": "为什么每个维度的权重为25%？"
   },
   "Porque não há justificativa suficientemente forte, na metodologia principal, para tratar uma das quatro dimensões como mais importante. Por isso, cada uma entra com 25%, e o estudo também examina outros pesos em testes de robustez.": {
-    "es": "Porque en la metodología principal no existe una justificación suficientemente sólida para considerar una dimensión más importante que las demás. Por ello cada una recibe un 25%, y el estudio también examina otros pesos en pruebas de robustez."
+    "es": "Porque en la metodología principal no existe una justificación suficientemente sólida para considerar una dimensión más importante que las demás. Por ello cada una recibe un 25%, y el estudio también examina otros pesos en pruebas de robustez.",
+    "fr": "La méthodologie principale ne dispose pas d’une justification suffisamment solide pour privilégier l’une des quatre dimensions. Chacune reçoit donc 25%, et l’étude examine aussi d’autres pondérations lors de tests de robustesse.",
+    "zh": "因为主要方法中没有充分理由认为四个维度之一更重要，因此每个维度权重为25%。研究也通过稳健性检验考察其他权重方案。"
   },
   "O IVEEM mede qualidade de vida?": {
-    "es": "¿El IVEEM mide la calidad de vida?"
+    "es": "¿El IVEEM mide la calidad de vida?",
+    "fr": "L’IVEEM mesure-t-il la qualité de vie ?",
+    "zh": "IVEEM衡量生活质量吗？"
   },
   "Não. Saúde, educação, segurança e qualidade de vida precisam de indicadores próprios. O IVEEM oferece uma perspectiva complementar sobre a estrutura econômica.": {
-    "es": "No. La salud, la educación, la seguridad y la calidad de vida necesitan indicadores propios. El IVEEM ofrece una perspectiva complementaria de la estructura económica."
+    "es": "No. La salud, la educación, la seguridad y la calidad de vida necesitan indicadores propios. El IVEEM ofrece una perspectiva complementaria de la estructura económica.",
+    "fr": "Non. La santé, l’éducation, la sécurité et la qualité de vie exigent leurs propres indicateurs. L’IVEEM apporte une perspective complémentaire sur la structure économique.",
+    "zh": "不衡量。健康、教育、安全和生活质量需要各自的指标。IVEEM提供观察经济结构的补充视角。"
   },
   "O IVEEM consegue prever bolhas financeiras ou imobiliárias?": {
-    "es": "¿Puede el IVEEM predecir burbujas financieras o inmobiliarias?"
+    "es": "¿Puede el IVEEM predecir burbujas financieras o inmobiliarias?",
+    "fr": "L’IVEEM peut-il prévoir les bulles financières ou immobilières ?",
+    "zh": "IVEEM能预测金融或房地产泡沫吗？"
   },
   "Não. O IVEEM não usa diretamente preços de imóveis ou ações nem medidas de crédito especulativo, e não foi validado para prever bolhas. Pode ajudar a estudar vulnerabilidades locais, mas não identifica bolhas.": {
-    "es": "No. El IVEEM no utiliza directamente precios de inmuebles o acciones ni medidas de crédito especulativo, y no se ha validado para predecir burbujas. Puede ayudar a estudiar vulnerabilidades locales, pero no identifica burbujas."
+    "es": "No. El IVEEM no utiliza directamente precios de inmuebles o acciones ni medidas de crédito especulativo, y no se ha validado para predecir burbujas. Puede ayudar a estudiar vulnerabilidades locales, pero no identifica burbujas.",
+    "fr": "Non. Il n’utilise pas directement les prix immobiliers ou boursiers ni des mesures de crédit spéculatif, et n’a pas été validé pour prévoir les bulles. Il peut éclairer les vulnérabilités locales mais ne détecte pas les bulles.",
+    "zh": "不能。IVEEM不直接使用房地产或股票价格，也不使用投机性信贷指标，并未经过预测泡沫的验证。它可以帮助研究地方脆弱性，但不能识别泡沫。"
   },
   "Um acontecimento precisa mudar o IVEEM para ser importante?": {
-    "es": "¿Un acontecimiento debe modificar el IVEEM para ser importante?"
+    "es": "¿Un acontecimiento debe modificar el IVEEM para ser importante?",
+    "fr": "Un événement doit-il modifier l’IVEEM pour être important ?",
+    "zh": "某个事件必须改变IVEEM才算重要吗？"
   },
   "Não. Uma enchente, uma guerra ou uma demissão em massa pode ter grande impacto social sem alterar muito a composição das variáveis usadas pelo índice.": {
-    "es": "No. Una inundación, una guerra o un despido masivo puede tener un gran impacto social sin alterar mucho la composición de las variables utilizadas por el índice."
+    "es": "No. Una inundación, una guerra o un despido masivo puede tener un gran impacto social sin alterar mucho la composición de las variables utilizadas por el índice.",
+    "fr": "Non. Une inondation, une guerre ou un licenciement collectif peut avoir des conséquences sociales importantes sans modifier sensiblement la composition des variables de l’indice.",
+    "zh": "不必。洪水、战争或大规模裁员可能造成重大社会影响，却不一定显著改变指数所用变量的构成。"
   },
   "Por que usamos dados de emprego formal?": {
-    "es": "¿Por qué utilizamos datos de empleo formal?"
+    "es": "¿Por qué utilizamos datos de empleo formal?",
+    "fr": "Pourquoi utilisons-nous les données sur l’emploi formel ?",
+    "zh": "为什么使用正规就业数据？"
   },
   "A RAIS registra vínculos formais de trabalho; uma pessoa pode ter mais de um vínculo. A distribuição por atividade permite caracterizar a composição do emprego formal, mas não mede diretamente todo o emprego. Mudanças de cobertura e classificação exigem cautela.": {
-    "es": "La RAIS registra relaciones laborales formales; una persona puede tener más de una. Su distribución por actividad caracteriza la composición del empleo formal, pero no mide directamente todo el empleo. Los cambios de cobertura y clasificación requieren cautela."
+    "es": "La RAIS registra relaciones laborales formales; una persona puede tener más de una. Su distribución por actividad caracteriza la composición del empleo formal, pero no mide directamente todo el empleo. Los cambios de cobertura y clasificación requieren cautela.",
+    "fr": "La RAIS recense les relations d’emploi formelles ; une personne peut en avoir plusieurs. Leur répartition par activité caractérise la composition de l’emploi formel, mais ne mesure pas directement l’ensemble de l’emploi. Les changements de couverture et de classification exigent de la prudence.",
+    "zh": "RAIS记录正规就业关系；一个人可能有多个就业关系。按活动划分的就业分布可以描述正规就业构成，却不直接衡量全部就业。覆盖范围和分类的变化需要谨慎对待。"
   },
   "O que é baixa sofisticação setorial no IVEEM?": {
-    "es": "¿Qué significa la baja sofisticación sectorial en el IVEEM?"
+    "es": "¿Qué significa la baja sofisticación sectorial en el IVEEM?",
+    "fr": "Que signifie la faible sophistication sectorielle dans l’IVEEM ?",
+    "zh": "IVEEM中的低产业复杂程度是什么意思？"
   },
   "No IVEEM, significa que uma parcela pequena dos empregos formais está em atividades classificadas como mais intensivas em tecnologia e conhecimento. Isso não mede a inteligência dos trabalhadores nem o valor social das profissões.": {
-    "es": "En el IVEEM, significa que una pequeña proporción de los empleos formales corresponde a actividades clasificadas como más intensivas en tecnología y conocimiento. No mide la inteligencia de los trabajadores ni el valor social de las profesiones."
+    "es": "En el IVEEM, significa que una pequeña proporción de los empleos formales corresponde a actividades clasificadas como más intensivas en tecnología y conocimiento. No mide la inteligencia de los trabajadores ni el valor social de las profesiones.",
+    "fr": "Elle signifie qu’une faible part des emplois formels relève d’activités classées comme plus intensives en technologie et en connaissances. Elle ne mesure ni l’intelligence des travailleurs ni la valeur sociale des professions.",
+    "zh": "它指正规就业中只有较小比例属于被归类为技术和知识密集程度较高的活动。这并不衡量劳动者的智力或职业的社会价值。"
   },
   "O que significa exposição externa no IVEEM?": {
-    "es": "¿Qué significa la exposición externa en el IVEEM?"
+    "es": "¿Qué significa la exposición externa en el IVEEM?",
+    "fr": "Que signifie l’exposition externe dans l’IVEEM ?",
+    "zh": "IVEEM中的外部暴露程度是什么意思？"
   },
   "No IVEEM, essa dimensão combina a intensidade das exportações com a participação do emprego em atividades expostas aos mercados internacionais. Ela não mede todas as relações econômicas de uma cidade com outros países.": {
-    "es": "Esta dimensión combina la intensidad de las exportaciones con la proporción del empleo en actividades expuestas a los mercados internacionales. No mide todas las relaciones económicas de una ciudad con otros países."
+    "es": "Esta dimensión combina la intensidad de las exportaciones con la proporción del empleo en actividades expuestas a los mercados internacionales. No mide todas las relaciones económicas de una ciudad con otros países.",
+    "fr": "Cette dimension combine l’intensité des exportations et la part de l’emploi dans les activités exposées aux marchés internationaux. Elle ne mesure pas toutes les relations économiques d’une ville avec d’autres pays.",
+    "zh": "该维度综合出口强度与受到国际市场影响的活动中的就业占比。它并不衡量一个城市与其他国家的全部经济关系。"
   },
   "O que é fragilidade fiscal no IVEEM?": {
-    "es": "¿Qué es la fragilidad fiscal en el IVEEM?"
+    "es": "¿Qué es la fragilidad fiscal en el IVEEM?",
+    "fr": "Qu’est-ce que la fragilité budgétaire dans l’IVEEM ?",
+    "zh": "IVEEM中的财政脆弱性是什么？"
   },
   "É a medida usada pelo IVEEM para identificar municípios com menor participação de impostos, taxas e contribuições de melhoria nas receitas correntes. Não significa, por si só, falência, dívida elevada ou má gestão da prefeitura.": {
-    "es": "Es la medida utilizada por el IVEEM para identificar municipios con menor proporción de impuestos, tasas y contribuciones de mejoras en los ingresos corrientes. Por sí sola, no significa quiebra, deuda elevada ni mala gestión municipal."
+    "es": "Es la medida utilizada por el IVEEM para identificar municipios con menor proporción de impuestos, tasas y contribuciones de mejoras en los ingresos corrientes. Por sí sola, no significa quiebra, deuda elevada ni mala gestión municipal.",
+    "fr": "Elle identifie les communes où les impôts, taxes et contributions d’amélioration représentent une moindre part des recettes courantes. Elle n’implique pas, à elle seule, faillite, dette élevée ou mauvaise gestion municipale.",
+    "zh": "这一测度用于识别税、费和改善贡献金占经常性收入比例较低的市镇。仅凭它不能认定破产、高负债或市政管理不善。"
   },
   "Por que o IVEEM varia entre anos?": {
-    "es": "¿Por qué varía el IVEEM entre años?"
+    "es": "¿Por qué varía el IVEEM entre años?",
+    "fr": "Pourquoi l’IVEEM varie-t-il selon les années ?",
+    "zh": "为什么IVEEM会随年份变化？"
   },
   "O IVEEM pode mudar porque variam os empregos por atividade, a receita tributária em relação às receitas correntes e as medidas de exposição internacional. Mudanças na forma de registrar dados também podem prejudicar comparações.": {
-    "es": "El IVEEM puede cambiar al variar el empleo por actividad, los ingresos tributarios respecto a los ingresos corrientes y las medidas de exposición internacional. Los cambios en el registro de datos también pueden dificultar las comparaciones."
+    "es": "El IVEEM puede cambiar al variar el empleo por actividad, los ingresos tributarios respecto a los ingresos corrientes y las medidas de exposición internacional. Los cambios en el registro de datos también pueden dificultar las comparaciones.",
+    "fr": "Les emplois par activité, les recettes fiscales rapportées aux recettes courantes et les mesures d’exposition internationale peuvent changer. Les modifications des méthodes d’enregistrement peuvent aussi nuire à la comparabilité.",
+    "zh": "不同活动的就业、税收收入相对于经常性收入的比例，以及国际市场暴露程度可能发生变化。数据记录方式改变也可能影响可比性。"
   },
   "Posso comparar qualquer município e ano?": {
-    "es": "¿Puedo comparar cualquier municipio y año?"
+    "es": "¿Puedo comparar cualquier municipio y año?",
+    "fr": "Puis-je comparer n’importe quelle commune et année ?",
+    "zh": "可以比较任意市镇和年份吗？"
   },
   "A comparação deve respeitar a cobertura, a versão e as regras de cálculo, bem como as ausências. A transição RAIS/eSocial em 2022–2023 e mudanças contábeis, inclusive em 2018, limitam algumas comparações.": {
-    "es": "La comparación debe respetar la cobertura, la versión, las reglas de cálculo y los datos ausentes. La transición RAIS/eSocial en 2022–2023 y los cambios contables, incluso en 2018, limitan algunas comparaciones."
+    "es": "La comparación debe respetar la cobertura, la versión, las reglas de cálculo y los datos ausentes. La transición RAIS/eSocial en 2022–2023 y los cambios contables, incluso en 2018, limitan algunas comparaciones.",
+    "fr": "La comparaison doit respecter la couverture, la version, les règles de calcul et les données manquantes. La transition RAIS/eSocial en 2022–2023 et les changements comptables, notamment en 2018, limitent certaines comparaisons.",
+    "zh": "比较必须遵守覆盖范围、版本、计算规则及缺失数据方面的限制。2022–2023年的RAIS/eSocial转换以及包括2018年在内的会计变化限制了部分比较。"
   },
   "Posso aplicar o IVEEM a outros estados?": {
-    "es": "¿Puedo aplicar el IVEEM a otros estados?"
+    "es": "¿Puedo aplicar el IVEEM a otros estados?",
+    "fr": "Puis-je appliquer l’IVEEM à d’autres États ?",
+    "zh": "可以将IVEEM应用于其他州吗？"
   },
   "A metodologia pode servir de ponto de partida para outros estados, mas exige conferir se existem dados equivalentes e como manter comparações corretas. Aplicá-la a novos períodos também requer regras explícitas para os limites de normalização.": {
-    "es": "La metodología puede servir de punto de partida, pero es necesario comprobar que existan datos equivalentes y cómo mantener comparaciones válidas. Aplicarla a nuevos períodos también exige reglas explícitas sobre los límites de normalización."
+    "es": "La metodología puede servir de punto de partida, pero es necesario comprobar que existan datos equivalentes y cómo mantener comparaciones válidas. Aplicarla a nuevos períodos también exige reglas explícitas sobre los límites de normalización.",
+    "fr": "La méthodologie peut servir de point de départ, mais il faut vérifier l’existence de données équivalentes et la validité des comparaisons. L’application à de nouvelles périodes exige aussi des règles explicites sur les bornes de normalisation.",
+    "zh": "该方法可以作为起点，但必须核实是否有等效数据以及如何保证比较有效。应用于新时期还需要明确标准化边界的规则。"
   },
   "Posso refazer os cálculos do IVEEM?": {
-    "es": "¿Puedo reproducir los cálculos del IVEEM?"
+    "es": "¿Puedo reproducir los cálculos del IVEEM?",
+    "fr": "Puis-je reproduire les calculs de l’IVEEM ?",
+    "zh": "可以复现IVEEM的计算吗？"
   },
   "A metodologia busca permitir replicação. Ela exige dados e versões de origem, parâmetros, código e regras de tratamento. Os produtos para reprodução pública ainda dependem de revisão e liberação; o portal não afirma que já estejam disponíveis.": {
-    "es": "La metodología busca permitir la replicación. Requiere datos y versiones de origen, parámetros, código y reglas de tratamiento. Los materiales de reproducción pública aún dependen de revisión y publicación; el portal no afirma que ya estén disponibles."
+    "es": "La metodología busca permitir la replicación. Requiere datos y versiones de origen, parámetros, código y reglas de tratamiento. Los materiales de reproducción pública aún dependen de revisión y publicación; el portal no afirma que ya estén disponibles.",
+    "fr": "La méthodologie vise à permettre la réplication. Elle exige les données et versions sources, les paramètres, le code et les règles de traitement. Les matériaux de réplication publique restent soumis à révision et publication ; le portail n’affirme pas qu’ils sont déjà disponibles.",
+    "zh": "研究方法旨在支持复现，需要原始数据及其版本、参数、代码和处理规则。公开复现材料仍需审核和发布；门户网站并不声称它们已可用。"
   },
   "O que é a taxa Selic?": {
-    "es": "¿Qué es la tasa Selic?"
+    "es": "¿Qué es la tasa Selic?",
+    "fr": "Qu’est-ce que le taux Selic ?",
+    "zh": "什么是Selic利率？"
   },
   "A Selic é a taxa básica de juros do Brasil. O Copom define sua meta; a taxa efetiva decorre de operações no mercado de reservas bancárias. A política monetária influencia outras taxas, crédito, demanda e inflação por diferentes canais.": {
-    "es": "La Selic es la tasa de interés básica de Brasil. El Copom fija su objetivo; la tasa efectiva resulta de operaciones en el mercado de reservas bancarias. La política monetaria influye en otras tasas, el crédito, la demanda y la inflación por diversos canales."
+    "es": "La Selic es la tasa de interés básica de Brasil. El Copom fija su objetivo; la tasa efectiva resulta de operaciones en el mercado de reservas bancarias. La política monetaria influye en otras tasas, el crédito, la demanda y la inflación por diversos canales.",
+    "fr": "Le Selic est le taux d’intérêt de référence du Brésil. Le Copom fixe sa cible ; le taux effectif résulte d’opérations sur le marché des réserves bancaires. La politique monétaire influence les autres taux, le crédit, la demande et l’inflation par différents canaux.",
+    "zh": "Selic是巴西的基准利率。Copom设定目标利率，实际利率由银行准备金市场的交易形成。货币政策通过不同渠道影响其他利率、信贷、需求和通胀。"
   },
   "Como a Selic pode afetar o IVEEM?": {
-    "es": "¿Cómo puede la Selic afectar al IVEEM?"
+    "es": "¿Cómo puede la Selic afectar al IVEEM?",
+    "fr": "Comment le Selic peut-il affecter l’IVEEM ?",
+    "zh": "Selic如何影响IVEEM？"
   },
   "A Selic pode mudar os juros, o crédito, o investimento e o emprego de uma cidade. O IVEEM só será afetado se essas mudanças chegarem aos dados usados no seu cálculo; ele não inclui a Selic diretamente.": {
-    "es": "La Selic puede modificar las tasas de interés, el crédito, la inversión y el empleo de una ciudad. El IVEEM solo cambiará si esas modificaciones llegan a los datos utilizados en su cálculo; no incluye directamente la Selic."
+    "es": "La Selic puede modificar las tasas de interés, el crédito, la inversión y el empleo de una ciudad. El IVEEM solo cambiará si esas modificaciones llegan a los datos utilizados en su cálculo; no incluye directamente la Selic.",
+    "fr": "Le Selic peut modifier les taux d’intérêt, le crédit, l’investissement et l’emploi d’une ville. L’IVEEM n’est affecté que si ces changements se répercutent sur ses données de calcul ; il n’inclut pas directement le Selic.",
+    "zh": "Selic可能改变一个城市的利率、信贷、投资和就业。只有这些变化反映在IVEEM计算所用数据中时，指数才会受到影响；它不直接包含Selic。"
   },
   "O que é inflação?": {
-    "es": "¿Qué es la inflación?"
+    "es": "¿Qué es la inflación?",
+    "fr": "Qu’est-ce que l’inflation ?",
+    "zh": "什么是通货膨胀？"
   },
   "Inflação é o aumento persistente e disseminado dos preços de bens e serviços. Quando os preços sobem mais rapidamente que a renda, as famílias perdem poder de compra.": {
-    "es": "Es el aumento persistente y generalizado de los precios de bienes y servicios. Cuando los precios suben más rápidamente que los ingresos, las familias pierden poder adquisitivo."
+    "es": "Es el aumento persistente y generalizado de los precios de bienes y servicios. Cuando los precios suben más rápidamente que los ingresos, las familias pierden poder adquisitivo.",
+    "fr": "C’est la hausse persistante et généralisée des prix des biens et services. Lorsque les prix augmentent plus rapidement que les revenus, les ménages perdent du pouvoir d’achat.",
+    "zh": "通胀是商品和服务价格持续而广泛的上涨。价格上涨快于收入时，家庭购买力下降。"
   },
   "Como a inflação pode afetar o IVEEM?": {
-    "es": "¿Cómo puede la inflación afectar al IVEEM?"
+    "es": "¿Cómo puede la inflación afectar al IVEEM?",
+    "fr": "Comment l’inflation peut-elle affecter l’IVEEM ?",
+    "zh": "通胀如何影响IVEEM？"
   },
   "A inflação pode alterar custos, empregos e receitas da prefeitura, afetando indiretamente alguns componentes do IVEEM. Mas a taxa de inflação não entra diretamente na fórmula, e seu efeito sobre o resultado não é automático.": {
-    "es": "La inflación puede alterar los costos, el empleo y los ingresos municipales, afectando indirectamente a algunos componentes del IVEEM. La tasa de inflación no entra directamente en la fórmula y su efecto no es automático."
+    "es": "La inflación puede alterar los costos, el empleo y los ingresos municipales, afectando indirectamente a algunos componentes del IVEEM. La tasa de inflación no entra directamente en la fórmula y su efecto no es automático.",
+    "fr": "Elle peut modifier les coûts, l’emploi et les recettes municipales, affectant indirectement certaines composantes de l’IVEEM. Le taux d’inflation n’entre pas directement dans la formule et son effet n’est pas automatique.",
+    "zh": "通胀可能改变成本、就业和市政府收入，从而间接影响IVEEM的部分组成指标。通胀率不直接进入计算公式，其影响也并非自动发生。"
   },
   "O que é o IPCA?": {
-    "es": "¿Qué es el IPCA?"
+    "es": "¿Qué es el IPCA?",
+    "fr": "Qu’est-ce que l’IPCA ?",
+    "zh": "什么是IPCA？"
   },
   "O IPCA é um índice do IBGE que acompanha a variação dos preços de uma cesta de bens e serviços consumidos pelas famílias abrangidas pela pesquisa. É a referência do sistema brasileiro de metas de inflação.": {
-    "es": "Es un índice del IBGE que mide la variación de los precios de una cesta de bienes y servicios consumidos por los hogares cubiertos por la encuesta. Es la referencia del sistema brasileño de metas de inflación."
+    "es": "Es un índice del IBGE que mide la variación de los precios de una cesta de bienes y servicios consumidos por los hogares cubiertos por la encuesta. Es la referencia del sistema brasileño de metas de inflación.",
+    "fr": "C’est un indice de l’IBGE qui suit les variations de prix d’un panier de biens et services consommés par les ménages couverts par l’enquête. Il sert de référence au régime brésilien de ciblage de l’inflation.",
+    "zh": "IPCA是IBGE编制的指数，用于跟踪调查覆盖家庭所消费的一篮子商品和服务的价格变化。它是巴西通胀目标制度的参考指标。"
   },
   "O que é PIB?": {
-    "es": "¿Qué es el PIB?"
+    "es": "¿Qué es el PIB?",
+    "fr": "Qu’est-ce que le PIB ?",
+    "zh": "什么是GDP？"
   },
   "O PIB é o valor dos bens e serviços finais produzidos em um país, estado ou município durante certo período. Mostra o tamanho da produção, mas não revela sozinho a distribuição de renda ou a qualidade de vida.": {
-    "es": "El producto interno bruto (PIB) es el valor de los bienes y servicios finales producidos en un país, estado o municipio durante un período. Mide la producción, pero no revela por sí solo la distribución de los ingresos ni la calidad de vida."
+    "es": "El producto interno bruto (PIB) es el valor de los bienes y servicios finales producidos en un país, estado o municipio durante un período. Mide la producción, pero no revela por sí solo la distribución de los ingresos ni la calidad de vida.",
+    "fr": "Le produit intérieur brut est la valeur des biens et services finaux produits dans un pays, un État ou une commune pendant une période donnée. Il mesure la production sans révéler à lui seul la répartition des revenus ni la qualité de vie.",
+    "zh": "国内生产总值（GDP，葡萄牙语缩写PIB）是国家、州或市镇在一定时期内生产的最终商品和服务的价值。它衡量生产规模，但不能单独反映收入分配或生活质量。"
   },
   "Como o PIB pode se relacionar com o IVEEM?": {
-    "es": "¿Cómo puede relacionarse el PIB con el IVEEM?"
+    "es": "¿Cómo puede relacionarse el PIB con el IVEEM?",
+    "fr": "Quel lien peut exister entre le PIB et l’IVEEM ?",
+    "zh": "GDP与IVEEM可能有何关系？"
   },
   "Crescimento ou queda do PIB pode acompanhar mudanças de emprego, arrecadação e exportações. No entanto, o PIB não determina sozinho o IVEEM, que depende das proporções e medidas específicas de seus componentes.": {
-    "es": "El crecimiento o la caída del PIB puede acompañar cambios en el empleo, la recaudación y las exportaciones. Sin embargo, el PIB no determina por sí solo el IVEEM, que depende de las proporciones y medidas específicas de sus componentes."
+    "es": "El crecimiento o la caída del PIB puede acompañar cambios en el empleo, la recaudación y las exportaciones. Sin embargo, el PIB no determina por sí solo el IVEEM, que depende de las proporciones y medidas específicas de sus componentes.",
+    "fr": "La croissance ou la baisse du PIB peut accompagner des changements d’emploi, de recettes et d’exportations. Cependant, le PIB ne détermine pas à lui seul l’IVEEM, qui dépend des ratios et mesures spécifiques de ses composantes.",
+    "zh": "GDP（PIB）的增长或下降可能伴随就业、财政收入和出口变化。但GDP并不能单独决定IVEEM，后者取决于各组成部分的特定比率和测度。"
   },
   "O que é PIB per capita?": {
-    "es": "¿Qué es el PIB per cápita?"
+    "es": "¿Qué es el PIB per cápita?",
+    "fr": "Qu’est-ce que le PIB par habitant ?",
+    "zh": "什么是人均GDP？"
   },
   "É o PIB dividido pela população. Ajuda a comparar a produção média por habitante, mas não revela como a renda está distribuída.": {
-    "es": "Es el PIB dividido por la población. Ayuda a comparar la producción media por habitante, pero no revela cómo se distribuyen los ingresos."
+    "es": "Es el PIB dividido por la población. Ayuda a comparar la producción media por habitante, pero no revela cómo se distribuyen los ingresos.",
+    "fr": "C’est le PIB divisé par la population. Il aide à comparer la production moyenne par habitant, sans révéler la répartition des revenus.",
+    "zh": "GDP（PIB）除以人口数。它有助于比较人均产出，却不能揭示收入如何分配。"
   },
   "O que é uma recessão?": {
-    "es": "¿Qué es una recesión?"
+    "es": "¿Qué es una recesión?",
+    "fr": "Qu’est-ce qu’une récession ?",
+    "zh": "什么是经济衰退？"
   },
   "Recessão é um período de queda significativa e relativamente disseminada da atividade econômica. Não se identifica necessariamente por dois trimestres negativos do PIB: é preciso examinar o conjunto de dados.": {
-    "es": "Es un período de caída significativa y relativamente generalizada de la actividad económica. No se identifica necesariamente por dos trimestres negativos del PIB; es preciso examinar el conjunto de los datos."
+    "es": "Es un período de caída significativa y relativamente generalizada de la actividad económica. No se identifica necesariamente por dos trimestres negativos del PIB; es preciso examinar el conjunto de los datos.",
+    "fr": "C’est une période de baisse significative et relativement généralisée de l’activité économique. Elle ne se définit pas nécessairement par deux trimestres de croissance négative du PIB : il faut examiner l’ensemble des données.",
+    "zh": "指经济活动显著且较广泛下降的时期。不一定以GDP（PIB）连续两个季度负增长来认定，需要考察整体数据。"
   },
   "O que é desemprego?": {
-    "es": "¿Qué es el desempleo?"
+    "es": "¿Qué es el desempleo?",
+    "fr": "Qu’est-ce que le chômage ?",
+    "zh": "什么是失业？"
   },
   "Na definição estatística usual, a pessoa desocupada não estava ocupada no período de referência, procurou trabalho e estava disponível para trabalhar, respeitados os critérios e exceções da pesquisa. Não ter carteira assinada não é sinônimo de desemprego.": {
-    "es": "Según la definición estadística habitual, una persona desempleada no estaba ocupada durante el período de referencia, buscó trabajo y estaba disponible para trabajar, conforme a los criterios y excepciones de la encuesta. No tener un contrato laboral registrado no es sinónimo de desempleo."
+    "es": "Según la definición estadística habitual, una persona desempleada no estaba ocupada durante el período de referencia, buscó trabajo y estaba disponible para trabajar, conforme a los criterios y excepciones de la encuesta. No tener un contrato laboral registrado no es sinónimo de desempleo.",
+    "fr": "Selon la définition statistique habituelle, une personne au chômage n’était pas en emploi durant la période de référence, recherchait un travail et était disponible pour travailler, sous réserve des critères et exceptions de l’enquête. L’absence de contrat de travail enregistré n’est pas synonyme de chômage.",
+    "zh": "按通常统计定义，失业者在参考期内没有就业、正在寻找工作且可以工作，同时须符合调查标准和例外规定。没有登记劳动合同不等于失业。"
   },
   "O que é emprego formal?": {
-    "es": "¿Qué es el empleo formal?"
+    "es": "¿Qué es el empleo formal?",
+    "fr": "Qu’est-ce que l’emploi formel ?",
+    "zh": "什么是正规就业？"
   },
   "É o trabalho com vínculo registrado conforme as regras legais aplicáveis. A RAIS acompanha diferentes vínculos formais, mas não todos os trabalhos realizados na economia, especialmente os informais.": {
-    "es": "Es el trabajo con una relación laboral registrada conforme a las normas legales aplicables. La RAIS registra diversas relaciones laborales formales, pero no todo el trabajo de la economía, especialmente el informal."
+    "es": "Es el trabajo con una relación laboral registrada conforme a las normas legales aplicables. La RAIS registra diversas relaciones laborales formales, pero no todo el trabajo de la economía, especialmente el informal.",
+    "fr": "C’est le travail dont la relation d’emploi est enregistrée conformément aux règles légales applicables. La RAIS recense différentes relations formelles, mais pas tous les emplois, notamment informels.",
+    "zh": "指按照适用法律规则登记就业关系的工作。RAIS记录不同的正规就业关系，但不覆盖经济中的全部工作，尤其是非正规就业。"
   },
   "O que é taxa de câmbio?": {
-    "es": "¿Qué es el tipo de cambio?"
+    "es": "¿Qué es el tipo de cambio?",
+    "fr": "Qu’est-ce qu’un taux de change ?",
+    "zh": "什么是汇率？"
   },
   "É o preço de uma moeda em termos de outra. Por exemplo, quantos reais são necessários para comprar um dólar.": {
-    "es": "Es el precio de una moneda expresado en otra. Por ejemplo, cuántos reales brasileños se necesitan para comprar un dólar."
+    "es": "Es el precio de una moneda expresado en otra. Por ejemplo, cuántos reales brasileños se necesitan para comprar un dólar.",
+    "fr": "C’est le prix d’une monnaie exprimé dans une autre. Par exemple, le nombre de réaux brésiliens nécessaires pour acheter un dollar.",
+    "zh": "汇率是一种货币用另一种货币表示的价格。例如购买一美元需要多少巴西雷亚尔。"
   },
   "Por que o dólar importa se usamos reais?": {
-    "es": "¿Por qué importa el dólar si utilizamos reales brasileños?"
+    "es": "¿Por qué importa el dólar si utilizamos reales brasileños?",
+    "fr": "Pourquoi le dollar importe-t-il si nous utilisons des réaux ?",
+    "zh": "为什么我们使用雷亚尔也要关注美元？"
   },
   "Porque muitos produtos, como petróleo e peças industriais, são negociados internacionalmente em dólar. Mesmo que você pague em reais, mudanças no câmbio podem afetar preços, custos de empresas e exportações.": {
-    "es": "Porque muchos productos, como el petróleo y las piezas industriales, se negocian internacionalmente en dólares. Aunque paguemos en reales, las variaciones del tipo de cambio pueden afectar a los precios, los costos empresariales y las exportaciones."
+    "es": "Porque muchos productos, como el petróleo y las piezas industriales, se negocian internacionalmente en dólares. Aunque paguemos en reales, las variaciones del tipo de cambio pueden afectar a los precios, los costos empresariales y las exportaciones.",
+    "fr": "De nombreux produits, comme le pétrole et les pièces industrielles, sont négociés internationalement en dollars. Même si vous payez en réaux, les variations de change peuvent affecter les prix, les coûts des entreprises et les exportations.",
+    "zh": "许多商品，例如石油和工业零部件，在国际市场上以美元交易。即使以雷亚尔支付，汇率变化也可能影响价格、企业成本和出口。"
   },
   "Por que o governo gastar mais pode afetar o dólar?": {
-    "es": "¿Por qué un mayor gasto público puede afectar al dólar?"
+    "es": "¿Por qué un mayor gasto público puede afectar al dólar?",
+    "fr": "Pourquoi une hausse des dépenses publiques peut-elle affecter le dollar ?",
+    "zh": "为什么政府增加支出可能影响美元汇率？"
   },
   "A política fiscal pode influenciar expectativas de inflação, juros, dívida e fluxos de capitais. O efeito sobre o câmbio depende da forma de financiamento, do ciclo econômico, da reação monetária e das condições externas; maior gasto não implica automaticamente depreciação.": {
-    "es": "La política fiscal puede influir en las expectativas de inflación, las tasas de interés, la deuda y los flujos de capital. El efecto sobre el tipo de cambio depende de la financiación, el ciclo económico, la reacción monetaria y las condiciones externas; un mayor gasto no implica automáticamente depreciación."
+    "es": "La política fiscal puede influir en las expectativas de inflación, las tasas de interés, la deuda y los flujos de capital. El efecto sobre el tipo de cambio depende de la financiación, el ciclo económico, la reacción monetaria y las condiciones externas; un mayor gasto no implica automáticamente depreciación.",
+    "fr": "La politique budgétaire peut influencer les anticipations d’inflation, les taux d’intérêt, la dette et les flux de capitaux. L’effet sur le change dépend du financement, du cycle économique, de la réaction monétaire et des conditions externes ; une hausse des dépenses n’implique pas automatiquement une dépréciation.",
+    "zh": "财政政策可能影响通胀预期、利率、债务和资本流动。汇率效应取决于融资方式、经济周期、货币政策反应和外部条件；支出增加不必然导致本币贬值。"
   },
   "O que são expectativas econômicas?": {
-    "es": "¿Qué son las expectativas económicas?"
+    "es": "¿Qué son las expectativas económicas?",
+    "fr": "Que sont les anticipations économiques ?",
+    "zh": "什么是经济预期？"
   },
   "São ideias e previsões que pessoas e empresas formam sobre o futuro, como inflação, vendas e emprego. Essas expectativas podem estar certas ou erradas, mas já influenciam decisões tomadas hoje.": {
-    "es": "Son ideas y previsiones que las personas y las empresas forman sobre el futuro, como la inflación, las ventas y el empleo. Pueden ser correctas o erróneas, pero ya influyen en las decisiones de hoy."
+    "es": "Son ideas y previsiones que las personas y las empresas forman sobre el futuro, como la inflación, las ventas y el empleo. Pueden ser correctas o erróneas, pero ya influyen en las decisiones de hoy.",
+    "fr": "Ce sont les idées et prévisions que les personnes et entreprises forment sur l’avenir, notamment sur l’inflation, les ventes et l’emploi. Elles peuvent être justes ou erronées, mais influencent déjà les décisions actuelles.",
+    "zh": "指个人和企业对未来的看法和预测，例如通胀、销售和就业。预期可能正确也可能错误，但已经影响今天的决策。"
   },
   "Por que as pessoas formam expectativas?": {
-    "es": "¿Por qué las personas forman expectativas?"
+    "es": "¿Por qué las personas forman expectativas?",
+    "fr": "Pourquoi forme-t-on des anticipations ?",
+    "zh": "为什么人们形成预期？"
   },
   "Porque ninguém conhece com certeza o futuro, mas precisa decidir hoje. Ao contratar, poupar ou investir, as pessoas fazem suposições sobre preços, renda e demanda nos próximos meses ou anos.": {
-    "es": "Porque nadie conoce el futuro con certeza, pero debe decidir hoy. Al contratar, ahorrar o invertir, las personas hacen supuestos sobre precios, ingresos y demanda en los próximos meses o años."
+    "es": "Porque nadie conoce el futuro con certeza, pero debe decidir hoy. Al contratar, ahorrar o invertir, las personas hacen supuestos sobre precios, ingresos y demanda en los próximos meses o años.",
+    "fr": "Parce que personne ne connaît l’avenir avec certitude, mais il faut décider aujourd’hui. En embauchant, épargnant ou investissant, on formule des hypothèses sur les prix, les revenus et la demande des mois ou années à venir.",
+    "zh": "因为没有人能够确定地知道未来，却必须今天作出决定。在招聘、储蓄或投资时，人们会对未来数月或数年的价格、收入和需求作出假设。"
   },
   "Como expectativas podem afetar a economia hoje?": {
-    "es": "¿Cómo pueden las expectativas afectar a la economía actual?"
+    "es": "¿Cómo pueden las expectativas afectar a la economía actual?",
+    "fr": "Comment les anticipations peuvent-elles affecter l’économie aujourd’hui ?",
+    "zh": "预期如何影响今天的经济？"
   },
   "Se muitas empresas esperarem vendas menores, podem adiar contratações e investimentos, reduzindo a atividade hoje. O contrário também pode acontecer, mas expectativas não são garantia de resultados.": {
-    "es": "Si muchas empresas esperan menores ventas, pueden aplazar las contrataciones y las inversiones, reduciendo la actividad actual. También puede ocurrir lo contrario, pero las expectativas no garantizan resultados."
+    "es": "Si muchas empresas esperan menores ventas, pueden aplazar las contrataciones y las inversiones, reduciendo la actividad actual. También puede ocurrir lo contrario, pero las expectativas no garantizan resultados.",
+    "fr": "Si de nombreuses entreprises anticipent une baisse des ventes, elles peuvent reporter les embauches et investissements, réduisant l’activité actuelle. L’inverse est également possible, mais les anticipations ne garantissent pas les résultats.",
+    "zh": "如果许多企业预期销售下降，可能推迟招聘和投资，从而减少当前经济活动。相反情况也可能发生，但预期不能保证结果。"
   },
   "O que é confiança do consumidor?": {
-    "es": "¿Qué es la confianza del consumidor?"
+    "es": "¿Qué es la confianza del consumidor?",
+    "fr": "Qu’est-ce que la confiance des consommateurs ?",
+    "zh": "什么是消费者信心？"
   },
   "É uma medida de como as famílias avaliam sua situação e o futuro da economia. Mudanças de confiança podem afetar decisões de compra, mas não determinam o consumo sozinhas.": {
-    "es": "Es una medida de cómo los hogares evalúan su situación y el futuro de la economía. Los cambios en la confianza pueden afectar a las compras, pero no determinan por sí solos el consumo."
+    "es": "Es una medida de cómo los hogares evalúan su situación y el futuro de la economía. Los cambios en la confianza pueden afectar a las compras, pero no determinan por sí solos el consumo.",
+    "fr": "C’est une mesure de la manière dont les ménages évaluent leur situation et l’avenir de l’économie. Ses variations peuvent affecter les achats, sans déterminer à elles seules la consommation.",
+    "zh": "它衡量家庭如何评价自身状况和经济前景。信心变化可能影响购买决策，但不能单独决定消费。"
   },
   "O que é confiança empresarial?": {
-    "es": "¿Qué es la confianza empresarial?"
+    "es": "¿Qué es la confianza empresarial?",
+    "fr": "Qu’est-ce que la confiance des entreprises ?",
+    "zh": "什么是企业信心？"
   },
   "É a percepção das empresas sobre condições atuais e futuras. Pode influenciar contratações e investimentos, junto com custos, crédito e demanda.": {
-    "es": "Es la percepción de las empresas sobre las condiciones actuales y futuras. Puede influir en las contrataciones y las inversiones, junto con los costos, el crédito y la demanda."
+    "es": "Es la percepción de las empresas sobre las condiciones actuales y futuras. Puede influir en las contrataciones y las inversiones, junto con los costos, el crédito y la demanda.",
+    "fr": "C’est leur perception de la situation présente et future. Elle peut influencer les embauches et les investissements, parallèlement aux coûts, au crédit et à la demande.",
+    "zh": "它是企业对当前及未来状况的看法，可能与成本、信贷和需求一道影响招聘和投资。"
   },
   "O que é uma bolha econômica?": {
-    "es": "¿Qué es una burbuja económica?"
+    "es": "¿Qué es una burbuja económica?",
+    "fr": "Qu’est-ce qu’une bulle économique ?",
+    "zh": "什么是经济泡沫？"
   },
   "Uma bolha pode ocorrer quando o preço de um ativo, como um imóvel ou ação, sobe muito além do que seus fundamentos parecem justificar, frequentemente impulsionado pela expectativa de novas altas. Identificar uma bolha antecipadamente é difícil.": {
-    "es": "Puede ocurrir cuando el precio de un activo, como un inmueble o una acción, aumenta muy por encima de lo que parecen justificar sus fundamentos, a menudo impulsado por expectativas de nuevas subidas. Identificar una burbuja de antemano es difícil."
+    "es": "Puede ocurrir cuando el precio de un activo, como un inmueble o una acción, aumenta muy por encima de lo que parecen justificar sus fundamentos, a menudo impulsado por expectativas de nuevas subidas. Identificar una burbuja de antemano es difícil.",
+    "fr": "Une bulle peut apparaître lorsque le prix d’un actif, comme un logement ou une action, dépasse largement ce que ses fondamentaux semblent justifier, souvent sous l’effet d’anticipations de nouvelles hausses. Il est difficile d’identifier une bulle à l’avance.",
+    "zh": "当房地产或股票等资产价格远高于其基本面似乎能够支持的水平时，可能出现泡沫，往往受到进一步涨价预期的推动。事先识别泡沫很困难。"
   },
   "Por que uma bolha pode crescer?": {
-    "es": "¿Por qué puede crecer una burbuja?"
+    "es": "¿Por qué puede crecer una burbuja?",
+    "fr": "Pourquoi une bulle peut-elle grossir ?",
+    "zh": "为什么泡沫可能扩大？"
   },
   "Porque compradores podem acreditar que conseguirão vender depois por preços ainda maiores. Crédito fácil e comportamento de imitação também podem alimentar o processo.": {
-    "es": "Los compradores pueden creer que podrán vender más adelante a precios todavía mayores. El crédito fácil y el comportamiento de imitación también pueden alimentar el proceso."
+    "es": "Los compradores pueden creer que podrán vender más adelante a precios todavía mayores. El crédito fácil y el comportamiento de imitación también pueden alimentar el proceso.",
+    "fr": "Les acheteurs peuvent croire qu’ils revendront plus tard à des prix encore plus élevés. Le crédit facile et les comportements d’imitation peuvent aussi alimenter le phénomène.",
+    "zh": "购买者可能相信将来可以以更高价格出售。宽松信贷和模仿行为也可能助长这一过程。"
   },
   "O que acontece quando uma bolha estoura?": {
-    "es": "¿Qué ocurre cuando estalla una burbuja?"
+    "es": "¿Qué ocurre cuando estalla una burbuja?",
+    "fr": "Que se passe-t-il lorsqu’une bulle éclate ?",
+    "zh": "泡沫破裂时会发生什么？"
   },
   "Preços de ativos podem cair rapidamente, provocando perdas e dificultando o pagamento de dívidas. Se o problema for grande, empresas, bancos e empregos podem ser afetados.": {
-    "es": "Los precios de los activos pueden caer rápidamente, provocando pérdidas y dificultando el pago de deudas. Si el problema es importante, pueden verse afectados empresas, bancos y empleos."
+    "es": "Los precios de los activos pueden caer rápidamente, provocando pérdidas y dificultando el pago de deudas. Si el problema es importante, pueden verse afectados empresas, bancos y empleos.",
+    "fr": "Les prix des actifs peuvent chuter rapidement, provoquant des pertes et rendant le remboursement des dettes plus difficile. Si le problème est important, les entreprises, banques et emplois peuvent être affectés.",
+    "zh": "资产价格可能迅速下跌，造成损失并增加偿债难度。如果问题规模较大，企业、银行和就业都可能受到影响。"
   },
   "O que é risco econômico?": {
-    "es": "¿Qué es el riesgo económico?"
+    "es": "¿Qué es el riesgo económico?",
+    "fr": "Qu’est-ce que le risque économique ?",
+    "zh": "什么是经济风险？"
   },
   "Risco é a possibilidade de um resultado diferente do esperado, inclusive de perdas. Ter risco não significa que o prejuízo certamente acontecerá.": {
-    "es": "Es la posibilidad de un resultado distinto del esperado, incluidas pérdidas. La existencia de riesgo no implica que se produzca necesariamente una pérdida."
+    "es": "Es la posibilidad de un resultado distinto del esperado, incluidas pérdidas. La existencia de riesgo no implica que se produzca necesariamente una pérdida.",
+    "fr": "C’est la possibilité d’un résultat différent de celui attendu, y compris des pertes. L’existence d’un risque ne signifie pas qu’une perte se produira nécessairement.",
+    "zh": "风险是结果偏离预期的可能性，包括发生损失的可能性。有风险不意味着损失一定发生。"
   },
   "Qual é a diferença entre risco e incerteza?": {
-    "es": "¿Cuál es la diferencia entre riesgo e incertidumbre?"
+    "es": "¿Cuál es la diferencia entre riesgo e incertidumbre?",
+    "fr": "Quelle est la différence entre risque et incertitude ?",
+    "zh": "风险和不确定性有什么区别？"
   },
   "Em geral, falamos em risco quando conseguimos estimar probabilidades para resultados. Em situações de incerteza profunda, é difícil saber quais resultados são possíveis ou quanto cada um é provável.": {
-    "es": "En general, hablamos de riesgo cuando podemos estimar probabilidades para los resultados. En situaciones de incertidumbre profunda, es difícil conocer qué resultados son posibles o qué probabilidad tiene cada uno."
+    "es": "En general, hablamos de riesgo cuando podemos estimar probabilidades para los resultados. En situaciones de incertidumbre profunda, es difícil conocer qué resultados son posibles o qué probabilidad tiene cada uno.",
+    "fr": "On parle généralement de risque lorsque les probabilités des résultats peuvent être estimées. En situation d’incertitude profonde, il est difficile de connaître les résultats possibles ou leur probabilité.",
+    "zh": "一般而言，能够估计各种结果概率时称为风险。在深度不确定性下，很难知道哪些结果可能出现及各自的概率。"
   },
   "O que é o Relatório Focus?": {
-    "es": "¿Qué es el Informe Focus?"
+    "es": "¿Qué es el Informe Focus?",
+    "fr": "Qu’est-ce que le rapport Focus ?",
+    "zh": "什么是Focus报告？"
   },
   "O Focus é um relatório do Banco Central que apresenta previsões reunidas de participantes do mercado para inflação, juros, câmbio e PIB. Essas estimativas não são previsões oficiais do próprio Banco Central.": {
-    "es": "Es un informe del Banco Central de Brasil que presenta previsiones recogidas de participantes del mercado sobre inflación, tasas de interés, tipo de cambio y PIB. Estas estimaciones no son previsiones oficiales del propio Banco Central."
+    "es": "Es un informe del Banco Central de Brasil que presenta previsiones recogidas de participantes del mercado sobre inflación, tasas de interés, tipo de cambio y PIB. Estas estimaciones no son previsiones oficiales del propio Banco Central.",
+    "fr": "C’est un rapport de la Banque centrale du Brésil présentant les prévisions recueillies auprès d’acteurs du marché sur l’inflation, les taux d’intérêt, le change et le PIB. Ce ne sont pas les prévisions officielles de la Banque centrale elle-même.",
+    "zh": "Focus是巴西中央银行的报告，汇总市场参与者对通胀、利率、汇率和GDP（PIB）的预测。这些估计并非中央银行自身的官方预测。"
   },
   "O que é exportar?": {
-    "es": "¿Qué significa exportar?"
+    "es": "¿Qué significa exportar?",
+    "fr": "Que signifie exporter ?",
+    "zh": "什么是出口？"
   },
   "Exportar é vender bens ou serviços a compradores de outros países. Essas vendas podem gerar receitas e sustentar empregos, mas também deixar algumas atividades expostas à demanda externa.": {
-    "es": "Es vender bienes o servicios a compradores de otros países. Estas ventas pueden generar ingresos y sostener empleos, pero también exponer algunas actividades a la demanda externa."
+    "es": "Es vender bienes o servicios a compradores de otros países. Estas ventas pueden generar ingresos y sostener empleos, pero también exponer algunas actividades a la demanda externa.",
+    "fr": "Vendre des biens ou services à des acheteurs étrangers. Ces ventes peuvent générer des recettes et soutenir l’emploi, mais aussi exposer certaines activités à la demande extérieure.",
+    "zh": "向其他国家的买家出售商品或服务。这些销售可能产生收入并维持就业，也会使某些活动受到外部需求的影响。"
   },
   "O que é importar?": {
-    "es": "¿Qué significa importar?"
+    "es": "¿Qué significa importar?",
+    "fr": "Que signifie importer ?",
+    "zh": "什么是进口？"
   },
   "Importar é comprar bens ou serviços de outros países. Pode incluir alimentos, máquinas e componentes usados pelas empresas brasileiras; isso cria opções de consumo e produção, mas também dependências externas.": {
-    "es": "Es comprar bienes o servicios de otros países. Puede incluir alimentos, maquinaria y componentes utilizados por empresas brasileñas; esto crea opciones de consumo y producción, pero también dependencias externas."
+    "es": "Es comprar bienes o servicios de otros países. Puede incluir alimentos, maquinaria y componentes utilizados por empresas brasileñas; esto crea opciones de consumo y producción, pero también dependencias externas.",
+    "fr": "Acheter des biens ou services provenant d’autres pays. Il peut s’agir d’aliments, de machines et de composants utilisés par les entreprises brésiliennes, ce qui crée des possibilités de consommation et de production mais aussi des dépendances externes.",
+    "zh": "从其他国家购买商品或服务，包括巴西企业使用的食品、机械和零部件等。这增加了消费和生产选择，也可能造成外部依赖。"
   },
   "Uma cidade que não exporta depende do exterior?": {
-    "es": "¿Una ciudad que no exporta depende del exterior?"
+    "es": "¿Una ciudad que no exporta depende del exterior?",
+    "fr": "Une ville qui n’exporte pas dépend-elle de l’étranger ?",
+    "zh": "不出口的城市也可能依赖外国市场吗？"
   },
   "Pode depender. Mesmo sem exportações registradas no município, atividades locais podem utilizar insumos importados ou integrar cadeias que exportam por outra localidade. Ausência de registro não demonstra ausência de exposição externa.": {
-    "es": "Puede depender. Incluso sin exportaciones registradas en el municipio, las actividades locales pueden utilizar insumos importados o integrar cadenas que exportan desde otra localidad. La ausencia de registros no demuestra ausencia de exposición externa."
+    "es": "Puede depender. Incluso sin exportaciones registradas en el municipio, las actividades locales pueden utilizar insumos importados o integrar cadenas que exportan desde otra localidad. La ausencia de registros no demuestra ausencia de exposición externa.",
+    "fr": "Elle peut en dépendre. Même sans exportations enregistrées dans la commune, les activités locales peuvent utiliser des intrants importés ou appartenir à des chaînes exportant depuis un autre lieu. L’absence d’enregistrement ne prouve pas l’absence d’exposition externe.",
+    "zh": "可能。即使市镇没有记录出口，本地活动也可能使用进口投入品，或处于通过其他地点出口的供应链中。没有出口记录并不证明不存在外部暴露。"
   },
   "Por que uma guerra distante pode afetar meu município?": {
-    "es": "¿Por qué una guerra lejana puede afectar a mi municipio?"
+    "es": "¿Por qué una guerra lejana puede afectar a mi municipio?",
+    "fr": "Pourquoi une guerre lointaine peut-elle affecter ma commune ?",
+    "zh": "遥远的战争为什么会影响我的市镇？"
   },
   "Uma guerra pode alterar a oferta ou o preço de combustíveis, alimentos e fertilizantes. Esses efeitos podem chegar a empresas e famílias brasileiras por compras internacionais, transporte e cadeias de produção.": {
-    "es": "Una guerra puede alterar la oferta o el precio de combustibles, alimentos y fertilizantes. Estos efectos pueden llegar a empresas y hogares brasileños a través de las compras internacionales, el transporte y las cadenas productivas."
+    "es": "Una guerra puede alterar la oferta o el precio de combustibles, alimentos y fertilizantes. Estos efectos pueden llegar a empresas y hogares brasileños a través de las compras internacionales, el transporte y las cadenas productivas.",
+    "fr": "Elle peut modifier l’offre ou le prix des carburants, des aliments et des engrais. Ces effets peuvent atteindre les entreprises et ménages brésiliens par les achats internationaux, le transport et les chaînes de production.",
+    "zh": "战争可能改变燃料、食品和化肥的供给或价格。影响可通过国际采购、运输和生产链传导至巴西企业和家庭。"
   },
   "O que são commodities?": {
-    "es": "¿Qué son las materias primas comercializadas como commodities?"
+    "es": "¿Qué son las materias primas comercializadas como commodities?",
+    "fr": "Que sont les matières premières standardisées (commodities) ?",
+    "zh": "什么是大宗商品？"
   },
   "Commodities são mercadorias relativamente padronizadas, vendidas em grande escala, como soja, milho, petróleo e minério de ferro. Seus preços são muito influenciados pela oferta e demanda mundial.": {
-    "es": "Son mercancías relativamente estandarizadas, comercializadas a gran escala, como la soja, el maíz, el petróleo y el mineral de hierro. Sus precios están muy influidos por la oferta y la demanda mundial."
+    "es": "Son mercancías relativamente estandarizadas, comercializadas a gran escala, como la soja, el maíz, el petróleo y el mineral de hierro. Sus precios están muy influidos por la oferta y la demanda mundial.",
+    "fr": "Ce sont des marchandises relativement standardisées échangées à grande échelle, comme le soja, le maïs, le pétrole ou le minerai de fer. Leurs prix sont fortement influencés par l’offre et la demande mondiales.",
+    "zh": "指大规模交易的相对标准化商品，例如大豆、玉米、石油和铁矿石。其价格受到全球供需的强烈影响。"
   },
   "Como o preço da soja pode afetar uma cidade?": {
-    "es": "¿Cómo puede el precio de la soja afectar a una ciudad?"
+    "es": "¿Cómo puede el precio de la soja afectar a una ciudad?",
+    "fr": "Comment le prix du soja peut-il affecter une ville ?",
+    "zh": "大豆价格如何影响城市？"
   },
   "Em cidades ligadas à soja, mudanças no preço podem afetar renda dos produtores, compras de máquinas e insumos e vendas do comércio. O efeito final depende também da safra e dos custos de produção.": {
-    "es": "En ciudades vinculadas a la soja, los cambios de precios pueden afectar a los ingresos de los productores, las compras de maquinaria e insumos y las ventas comerciales. El efecto final depende también de la cosecha y los costos de producción."
+    "es": "En ciudades vinculadas a la soja, los cambios de precios pueden afectar a los ingresos de los productores, las compras de maquinaria e insumos y las ventas comerciales. El efecto final depende también de la cosecha y los costos de producción.",
+    "fr": "Dans les villes liées au soja, les variations de prix peuvent affecter les revenus des producteurs, les achats de machines et d’intrants, ainsi que les ventes des commerces. L’effet final dépend aussi des récoltes et des coûts de production.",
+    "zh": "在与大豆产业相关的城市，价格变化可能影响生产者收入、机械和投入品采购以及商业销售。最终影响也取决于收成和生产成本。"
   },
   "Por que decisões dos Estados Unidos podem afetar o Brasil?": {
-    "es": "¿Por qué las decisiones de Estados Unidos pueden afectar a Brasil?"
+    "es": "¿Por qué las decisiones de Estados Unidos pueden afectar a Brasil?",
+    "fr": "Pourquoi les décisions des États-Unis peuvent-elles affecter le Brésil ?",
+    "zh": "为什么美国的决策可能影响巴西？"
   },
   "Os Estados Unidos influenciam os mercados financeiros internacionais. Mudanças nos juros de lá podem alterar a entrada de investimentos no Brasil, o valor do real e o custo do crédito.": {
-    "es": "Estados Unidos influye en los mercados financieros internacionales. Los cambios de sus tasas de interés pueden alterar la entrada de inversiones en Brasil, el valor del real y el costo del crédito."
+    "es": "Estados Unidos influye en los mercados financieros internacionales. Los cambios de sus tasas de interés pueden alterar la entrada de inversiones en Brasil, el valor del real y el costo del crédito.",
+    "fr": "Les États-Unis influencent les marchés financiers internationaux. Les variations de leurs taux d’intérêt peuvent modifier les entrées d’investissements au Brésil, la valeur du réal et le coût du crédit.",
+    "zh": "美国影响国际金融市场。美国利率变化可能改变流入巴西的投资、雷亚尔价值和信贷成本。"
   },
   "Como a China pode influenciar municípios paranaenses?": {
-    "es": "¿Cómo puede China influir en los municipios de Paraná?"
+    "es": "¿Cómo puede China influir en los municipios de Paraná?",
+    "fr": "Comment la Chine peut-elle influencer les communes du Paraná ?",
+    "zh": "中国如何影响巴拉那州的市镇？"
   },
   "A China compra produtos brasileiros e participa de cadeias de produção mundiais. Quando sua demanda muda, os preços e as vendas de algumas empresas brasileiras também podem mudar.": {
-    "es": "China compra productos brasileños y participa en cadenas de producción mundiales. Cuando cambia su demanda, también pueden cambiar los precios y las ventas de algunas empresas brasileñas."
+    "es": "China compra productos brasileños y participa en cadenas de producción mundiales. Cuando cambia su demanda, también pueden cambiar los precios y las ventas de algunas empresas brasileñas.",
+    "fr": "La Chine achète des produits brésiliens et participe aux chaînes mondiales de production. Lorsque sa demande change, les prix et les ventes de certaines entreprises brésiliennes peuvent aussi changer.",
+    "zh": "中国购买巴西产品并参与全球生产链。当中国需求变化时，一些巴西企业的价格和销售额也可能变化。"
   },
   "O que é uma cadeia produtiva?": {
-    "es": "¿Qué es una cadena productiva?"
+    "es": "¿Qué es una cadena productiva?",
+    "fr": "Qu’est-ce qu’une chaîne de production ?",
+    "zh": "什么是生产链？"
   },
   "É o conjunto de etapas necessárias para produzir e entregar um produto, desde insumos e fábricas até transporte e venda. Um problema em uma etapa pode afetar várias empresas.": {
-    "es": "Es el conjunto de etapas necesarias para producir y entregar un producto, desde los insumos y las fábricas hasta el transporte y la venta. Un problema en una etapa puede afectar a varias empresas."
+    "es": "Es el conjunto de etapas necesarias para producir y entregar un producto, desde los insumos y las fábricas hasta el transporte y la venta. Un problema en una etapa puede afectar a varias empresas.",
+    "fr": "C’est l’ensemble des étapes nécessaires à la production et à la livraison d’un produit, des intrants et usines jusqu’au transport et à la vente. Un problème à une étape peut affecter plusieurs entreprises.",
+    "zh": "生产链是生产并交付产品所需的各个阶段，从投入品和工厂到运输和销售。某一阶段出现问题可能影响多家企业。"
   },
   "O que é um choque externo?": {
-    "es": "¿Qué es un choque externo?"
+    "es": "¿Qué es un choque externo?",
+    "fr": "Qu’est-ce qu’un choc externe ?",
+    "zh": "什么是外部冲击？"
   },
   "É uma mudança econômica importante que vem de fora do lugar analisado, como uma guerra, uma crise internacional ou uma alta do petróleo. Seu efeito depende das ligações da cidade com outros mercados.": {
-    "es": "Es un cambio económico importante originado fuera del lugar analizado, como una guerra, una crisis internacional o una subida del precio del petróleo. Su efecto depende de los vínculos de la ciudad con otros mercados."
+    "es": "Es un cambio económico importante originado fuera del lugar analizado, como una guerra, una crisis internacional o una subida del precio del petróleo. Su efecto depende de los vínculos de la ciudad con otros mercados.",
+    "fr": "C’est un changement économique important provenant de l’extérieur du lieu étudié, comme une guerre, une crise internationale ou une hausse du prix du pétrole. Son effet dépend des liens de la ville avec les autres marchés.",
+    "zh": "指源于研究地区之外的重大经济变化，例如战争、国际危机或油价上涨。影响取决于城市与其他市场的联系。"
   },
   "Como outra cidade pode afetar a economia da minha?": {
-    "es": "¿Cómo puede otra ciudad afectar a la economía de la mía?"
+    "es": "¿Cómo puede otra ciudad afectar a la economía de la mía?",
+    "fr": "Comment une autre ville peut-elle affecter l’économie de la mienne ?",
+    "zh": "其他城市如何影响我的城市经济？"
   },
   "Cidades compram e vendem produtos entre si e compartilham trabalhadores, fornecedores e consumidores. O fechamento de uma fábrica vizinha, por exemplo, pode prejudicar famílias e empresas do seu município.": {
-    "es": "Las ciudades compran y venden productos entre sí y comparten trabajadores, proveedores y consumidores. El cierre de una fábrica cercana, por ejemplo, puede perjudicar a familias y empresas de su municipio."
+    "es": "Las ciudades compran y venden productos entre sí y comparten trabajadores, proveedores y consumidores. El cierre de una fábrica cercana, por ejemplo, puede perjudicar a familias y empresas de su municipio.",
+    "fr": "Les villes échangent des produits et partagent travailleurs, fournisseurs et consommateurs. La fermeture d’une usine voisine, par exemple, peut pénaliser les ménages et entreprises de votre commune.",
+    "zh": "城市之间交易商品，共享劳动者、供应商和消费者。例如附近工厂关闭可能损害本市镇家庭和企业的利益。"
   },
   "O que é dependência externa?": {
-    "es": "¿Qué es la dependencia externa?"
+    "es": "¿Qué es la dependencia externa?",
+    "fr": "Qu’est-ce que la dépendance externe ?",
+    "zh": "什么是外部依赖？"
   },
   "É quando a economia depende, em alguma medida, de compradores, fornecedores ou preços de outros países. Essas relações podem trazer oportunidades, mas também aumentar a exposição a problemas externos.": {
-    "es": "Ocurre cuando una economía depende en cierta medida de compradores, proveedores o precios de otros países. Estas relaciones pueden crear oportunidades, pero también aumentar la exposición a problemas externos."
+    "es": "Ocurre cuando una economía depende en cierta medida de compradores, proveedores o precios de otros países. Estas relaciones pueden crear oportunidades, pero también aumentar la exposición a problemas externos.",
+    "fr": "Elle existe lorsqu’une économie dépend dans une certaine mesure d’acheteurs, de fournisseurs ou de prix d’autres pays. Ces relations peuvent créer des opportunités mais aussi accroître l’exposition aux problèmes externes.",
+    "zh": "指经济在一定程度上依赖其他国家的买家、供应商或价格。这些联系可能带来机会，也可能增加受到外部问题影响的程度。"
   },
   "O que é El Niño?": {
-    "es": "¿Qué es El Niño?"
+    "es": "¿Qué es El Niño?",
+    "fr": "Qu’est-ce qu’El Niño ?",
+    "zh": "什么是厄尔尼诺（El Niño）？"
   },
   "El Niño é um fenômeno natural associado ao aquecimento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Ele pode alterar chuvas e temperaturas em diferentes regiões.": {
-    "es": "Es un fenómeno natural asociado al calentamiento superior a lo normal de las aguas del Pacífico ecuatorial y a cambios atmosféricos. Puede alterar las precipitaciones y temperaturas en distintas regiones."
+    "es": "Es un fenómeno natural asociado al calentamiento superior a lo normal de las aguas del Pacífico ecuatorial y a cambios atmosféricos. Puede alterar las precipitaciones y temperaturas en distintas regiones.",
+    "fr": "C’est un phénomène naturel associé à un réchauffement supérieur à la normale des eaux du Pacifique équatorial et à des changements atmosphériques. Il peut modifier les précipitations et les températures de différentes régions.",
+    "zh": "厄尔尼诺是与赤道太平洋海水异常偏暖及大气变化相关的自然现象。它可能改变不同地区的降雨和温度。"
   },
   "O que é La Niña?": {
-    "es": "¿Qué es La Niña?"
+    "es": "¿Qué es La Niña?",
+    "fr": "Qu’est-ce que La Niña ?",
+    "zh": "什么是拉尼娜（La Niña）？"
   },
   "La Niña é um fenômeno natural associado ao resfriamento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Seus efeitos sobre chuvas e temperaturas variam por região.": {
-    "es": "Es un fenómeno natural asociado al enfriamiento de las aguas del Pacífico ecuatorial por debajo de lo normal y a cambios atmosféricos. Sus efectos sobre las precipitaciones y temperaturas varían según la región."
+    "es": "Es un fenómeno natural asociado al enfriamiento de las aguas del Pacífico ecuatorial por debajo de lo normal y a cambios atmosféricos. Sus efectos sobre las precipitaciones y temperaturas varían según la región.",
+    "fr": "C’est un phénomène naturel associé à un refroidissement anormal des eaux du Pacifique équatorial et à des changements atmosphériques. Ses effets sur les précipitations et les températures varient selon les régions.",
+    "zh": "拉尼娜是与赤道太平洋海水异常偏冷及大气变化相关的自然现象。其对降雨和温度的影响因地区而异。"
   },
   "Como El Niño e La Niña podem afetar o IVEEM?": {
-    "es": "¿Cómo pueden El Niño y La Niña afectar al IVEEM?"
+    "es": "¿Cómo pueden El Niño y La Niña afectar al IVEEM?",
+    "fr": "Comment El Niño et La Niña peuvent-ils affecter l’IVEEM ?",
+    "zh": "厄尔尼诺和拉尼娜如何影响IVEEM？"
   },
   "El Niño e La Niña podem afetar safras, transportes e empregos. O IVEEM só muda se essas consequências aparecerem nos dados que o compõem, como a distribuição dos empregos formais ou a participação de tributos próprios nas receitas.": {
-    "es": "Pueden afectar a las cosechas, el transporte y el empleo. El IVEEM solo cambia si estas consecuencias aparecen en los datos que lo componen, como la distribución del empleo formal o la proporción de tributos propios en los ingresos."
+    "es": "Pueden afectar a las cosechas, el transporte y el empleo. El IVEEM solo cambia si estas consecuencias aparecen en los datos que lo componen, como la distribución del empleo formal o la proporción de tributos propios en los ingresos.",
+    "fr": "Ils peuvent affecter les récoltes, les transports et l’emploi. L’IVEEM ne change que si ces conséquences apparaissent dans ses données, comme la répartition des emplois formels ou la part des recettes fiscales propres.",
+    "zh": "它们可能影响收成、运输和就业。只有这些后果反映在组成指数的数据中，例如正规就业分布或自有税收占收入的比例，IVEEM才会改变。"
   },
   "O El Niño sempre causa enchentes no Paraná?": {
-    "es": "¿El Niño siempre causa inundaciones en Paraná?"
+    "es": "¿El Niño siempre causa inundaciones en Paraná?",
+    "fr": "El Niño provoque-t-il toujours des inondations au Paraná ?",
+    "zh": "厄尔尼诺一定会导致巴拉那州洪水吗？"
   },
   "Não. O El Niño costuma favorecer chuvas mais intensas em partes do Sul, mas isso não significa enchente garantida em todo município do Paraná. Também importam a intensidade das chuvas e as condições locais.": {
-    "es": "No. El Niño suele favorecer lluvias más intensas en partes del sur de Brasil, pero no garantiza inundaciones en todos los municipios de Paraná. También importan la intensidad de las lluvias y las condiciones locales."
+    "es": "No. El Niño suele favorecer lluvias más intensas en partes del sur de Brasil, pero no garantiza inundaciones en todos los municipios de Paraná. También importan la intensidad de las lluvias y las condiciones locales.",
+    "fr": "Non. Il tend à favoriser des pluies plus intenses dans certaines parties du sud du Brésil, mais ne garantit pas des inondations dans toutes les communes du Paraná. L’intensité des pluies et les conditions locales comptent aussi.",
+    "zh": "不会。厄尔尼诺通常有利于巴西南部部分地区降雨增加，但并不意味着巴拉那州每个市镇都会发生洪水。降雨强度和当地条件也很重要。"
   },
   "O que é uma seca e por que ela afeta a economia?": {
-    "es": "¿Qué es una sequía y por qué afecta a la economía?"
+    "es": "¿Qué es una sequía y por qué afecta a la economía?",
+    "fr": "Qu’est-ce qu’une sécheresse et pourquoi affecte-t-elle l’économie ?",
+    "zh": "什么是干旱？为什么它影响经济？"
   },
   "Seca é uma falta prolongada de água ou chuva em relação às condições normais de uma região. Ela pode reduzir safras, elevar custos e afetar abastecimento e produção de energia.": {
-    "es": "Es una falta prolongada de agua o lluvia respecto a las condiciones normales de una región. Puede reducir las cosechas, elevar los costos y afectar al abastecimiento y la producción de energía."
+    "es": "Es una falta prolongada de agua o lluvia respecto a las condiciones normales de una región. Puede reducir las cosechas, elevar los costos y afectar al abastecimiento y la producción de energía.",
+    "fr": "C’est un manque prolongé d’eau ou de pluie par rapport aux conditions normales d’une région. Elle peut réduire les récoltes, accroître les coûts et affecter l’approvisionnement et la production d’énergie.",
+    "zh": "干旱是相对于地区正常状况而言的长期缺水或降雨不足。它可能减少收成、提高成本并影响供水和能源生产。"
   },
   "Por que uma enchente pode afetar empregos?": {
-    "es": "¿Por qué una inundación puede afectar al empleo?"
+    "es": "¿Por qué una inundación puede afectar al empleo?",
+    "fr": "Pourquoi une inondation peut-elle affecter l’emploi ?",
+    "zh": "洪水为什么可能影响就业？"
   },
   "A água pode danificar lojas, propriedades rurais, estradas e fábricas, interrompendo produção e vendas. Alguns empregos podem ser afetados temporariamente ou perdidos, dependendo da recuperação das atividades.": {
-    "es": "El agua puede dañar comercios, propiedades rurales, carreteras y fábricas, interrumpiendo la producción y las ventas. Algunos empleos pueden verse afectados temporalmente o perderse, según la recuperación de las actividades."
+    "es": "El agua puede dañar comercios, propiedades rurales, carreteras y fábricas, interrumpiendo la producción y las ventas. Algunos empleos pueden verse afectados temporalmente o perderse, según la recuperación de las actividades.",
+    "fr": "L’eau peut endommager les commerces, exploitations rurales, routes et usines, interrompant la production et les ventes. Certains emplois peuvent être temporairement affectés ou perdus, selon la reprise des activités.",
+    "zh": "洪水可能损坏商店、农场、道路和工厂，中断生产与销售。根据活动恢复情况，部分就业可能暂时受到影响或永久流失。"
   },
   "O IVEEM é um índice de risco climático?": {
-    "es": "¿Es el IVEEM un índice de riesgo climático?"
+    "es": "¿Es el IVEEM un índice de riesgo climático?",
+    "fr": "L’IVEEM est-il un indice de risque climatique ?",
+    "zh": "IVEEM是气候风险指数吗？"
   },
   "Não. O IVEEM não mede diretamente secas, enchentes, temperatura ou áreas expostas a desastres. Ele pode ser estudado junto com indicadores climáticos, mas não os substitui.": {
-    "es": "No. El IVEEM no mide directamente sequías, inundaciones, temperaturas ni áreas expuestas a desastres. Puede estudiarse junto con indicadores climáticos, pero no los sustituye."
+    "es": "No. El IVEEM no mide directamente sequías, inundaciones, temperaturas ni áreas expuestas a desastres. Puede estudiarse junto con indicadores climáticos, pero no los sustituye.",
+    "fr": "Non. Il ne mesure pas directement les sécheresses, les inondations, la température ou les zones exposées aux catastrophes. Il peut être étudié avec des indicateurs climatiques mais ne les remplace pas.",
+    "zh": "不是。IVEEM不直接衡量干旱、洪水、温度或灾害暴露区域。它可以与气候指标结合研究，但不能取代它们。"
   },
   "Como o clima pode mudar o preço dos alimentos?": {
-    "es": "¿Cómo puede el clima modificar el precio de los alimentos?"
+    "es": "¿Cómo puede el clima modificar el precio de los alimentos?",
+    "fr": "Comment le climat peut-il modifier les prix alimentaires ?",
+    "zh": "气候如何改变食品价格？"
   },
   "Secas ou chuvas excessivas podem reduzir a oferta de determinados produtos e elevar preços. Isso depende também dos estoques, importações, transporte e demanda.": {
-    "es": "Las sequías o las lluvias excesivas pueden reducir la oferta de ciertos productos y elevar los precios. También depende de las existencias, las importaciones, el transporte y la demanda."
+    "es": "Las sequías o las lluvias excesivas pueden reducir la oferta de ciertos productos y elevar los precios. También depende de las existencias, las importaciones, el transporte y la demanda.",
+    "fr": "Les sécheresses ou les pluies excessives peuvent réduire l’offre de certains produits et faire monter les prix. Cela dépend aussi des stocks, des importations, du transport et de la demande.",
+    "zh": "干旱或过量降雨可能减少某些产品的供给并推高价格。这也取决于库存、进口、运输和需求。"
   },
   "O que é vulnerabilidade climática e como ela difere da econômica?": {
-    "es": "¿Qué es la vulnerabilidad climática y en qué se diferencia de la económica?"
+    "es": "¿Qué es la vulnerabilidad climática y en qué se diferencia de la económica?",
+    "fr": "Qu’est-ce que la vulnérabilité climatique et en quoi diffère-t-elle de la vulnérabilité économique ?",
+    "zh": "什么是气候脆弱性？它与经济脆弱性有何区别？"
   },
   "Vulnerabilidade climática é a propensão a sofrer danos, considerando sensibilidade e capacidade de adaptação; exposição a eventos climáticos é um conceito relacionado, mas distinto em estruturas usuais de avaliação de risco. A vulnerabilidade econômica do IVEEM diz respeito a características estruturais medidas pelo índice.": {
-    "es": "La vulnerabilidad climática es la propensión a sufrir daños, considerando la sensibilidad y la capacidad de adaptación. La exposición a fenómenos climáticos es un concepto relacionado, pero distinto en los marcos habituales de evaluación del riesgo. La vulnerabilidad económica del IVEEM se refiere a características estructurales medidas por el índice."
+    "es": "La vulnerabilidad climática es la propensión a sufrir daños, considerando la sensibilidad y la capacidad de adaptación. La exposición a fenómenos climáticos es un concepto relacionado, pero distinto en los marcos habituales de evaluación del riesgo. La vulnerabilidad económica del IVEEM se refiere a características estructurales medidas por el índice.",
+    "fr": "La vulnérabilité climatique est la propension à subir des dommages, compte tenu de la sensibilité et de la capacité d’adaptation. L’exposition aux événements climatiques est une notion liée mais distincte dans les cadres usuels d’évaluation du risque. La vulnérabilité économique de l’IVEEM concerne les caractéristiques structurelles mesurées par l’indice.",
+    "zh": "气候脆弱性是遭受损害的倾向，考虑敏感性和适应能力；在通常的风险评估框架中，气候事件暴露程度与之相关但概念不同。IVEEM中的经济脆弱性涉及指数衡量的结构特征。"
   },
   "O que é receita pública?": {
-    "es": "¿Qué son los ingresos públicos?"
+    "es": "¿Qué son los ingresos públicos?",
+    "fr": "Que sont les recettes publiques ?",
+    "zh": "什么是公共收入？"
   },
   "Receita pública é o recurso que o governo arrecada ou recebe, como tributos e transferências. Existem tipos diferentes de receita, e nem todo dinheiro que entra em caixa representa receita orçamentária.": {
-    "es": "Son los recursos que el gobierno recauda o recibe, como tributos y transferencias. Existen distintos tipos de ingresos y no toda entrada de dinero en caja constituye un ingreso presupuestario."
+    "es": "Son los recursos que el gobierno recauda o recibe, como tributos y transferencias. Existen distintos tipos de ingresos y no toda entrada de dinero en caja constituye un ingreso presupuestario.",
+    "fr": "Ce sont les ressources perçues ou reçues par les pouvoirs publics, comme les prélèvements et les transferts. Il existe différents types de recettes ; toute entrée de trésorerie n’est pas une recette budgétaire.",
+    "zh": "公共收入是政府征收或收到的资源，例如税费和转移支付。收入有不同类型，并非所有现金流入都属于预算收入。"
   },
   "O que é despesa pública?": {
-    "es": "¿Qué es el gasto público?"
+    "es": "¿Qué es el gasto público?",
+    "fr": "Qu’est-ce que la dépense publique ?",
+    "zh": "什么是公共支出？"
   },
   "Despesa pública é o gasto feito pelo governo para prestar serviços, pagar pessoal, comprar materiais ou investir. Sua realização segue etapas e regras do orçamento e da contabilidade pública.": {
-    "es": "Es el gasto realizado por el gobierno para prestar servicios, pagar al personal, adquirir materiales o invertir. Su ejecución sigue las etapas y reglas presupuestarias y de contabilidad pública."
+    "es": "Es el gasto realizado por el gobierno para prestar servicios, pagar al personal, adquirir materiales o invertir. Su ejecución sigue las etapas y reglas presupuestarias y de contabilidad pública.",
+    "fr": "C’est la dépense engagée par les pouvoirs publics pour fournir des services, rémunérer le personnel, acheter des fournitures ou investir. Elle suit les étapes et règles du budget et de la comptabilité publique.",
+    "zh": "政府为提供服务、支付人员费用、购买材料或投资而进行的支出。其执行遵守预算和公共会计的程序与规则。"
   },
   "O que é imposto?": {
-    "es": "¿Qué es un impuesto?"
+    "es": "¿Qué es un impuesto?",
+    "fr": "Qu’est-ce qu’un impôt ?",
+    "zh": "什么是税（imposto）？"
   },
   "Imposto é um tipo de tributo cobrado por lei, sem depender de uma prestação específica do governo a quem paga. É diferente, por exemplo, de certas taxas cobradas por serviços públicos específicos.": {
-    "es": "Es un tipo de tributo exigido por ley sin depender de una prestación específica del gobierno a quien lo paga. Se diferencia, por ejemplo, de ciertas tasas por servicios públicos específicos."
+    "es": "Es un tipo de tributo exigido por ley sin depender de una prestación específica del gobierno a quien lo paga. Se diferencia, por ejemplo, de ciertas tasas por servicios públicos específicos.",
+    "fr": "Dans le droit brésilien, c’est un prélèvement obligatoire institué par la loi, indépendant d’une prestation spécifique de l’État au contribuable. Il se distingue, par exemple, de certaines taxes liées à des services publics spécifiques.",
+    "zh": "在巴西法律中，imposto是依法强制征收的一类税款，不以政府向纳税人提供特定服务为条件。例如，它不同于针对特定公共服务征收的某些费用。"
   },
   "O que são transferências aos municípios?": {
-    "es": "¿Qué son las transferencias a los municipios?"
+    "es": "¿Qué son las transferencias a los municipios?",
+    "fr": "Que sont les transferts aux communes ?",
+    "zh": "什么是对市镇的转移支付？"
   },
   "São recursos que a prefeitura recebe da União ou do estado, conforme regras legais ou acordos. Podem ajudar a financiar serviços e reduzir desigualdades entre municípios.": {
-    "es": "Son recursos que el gobierno municipal recibe del gobierno federal o estatal según normas legales o acuerdos. Pueden ayudar a financiar servicios y reducir desigualdades entre municipios."
+    "es": "Son recursos que el gobierno municipal recibe del gobierno federal o estatal según normas legales o acuerdos. Pueden ayudar a financiar servicios y reducir desigualdades entre municipios.",
+    "fr": "Ce sont des ressources reçues par les communes de l’Union ou de l’État fédéré selon des règles légales ou des accords. Ils peuvent financer les services et réduire les inégalités entre communes.",
+    "zh": "指市政府根据法律规则或协议从联邦政府或州政府获得的资源。这些资源可用于资助服务和减少市镇之间的不平等。"
   },
   "O que significa autonomia tributária?": {
-    "es": "¿Qué significa autonomía tributaria?"
+    "es": "¿Qué significa autonomía tributaria?",
+    "fr": "Que signifie l’autonomie fiscale ?",
+    "zh": "什么是税收自主性？"
   },
   "No IVEEM, a proxy de autonomia tributária é a razão entre receita tributária realizada e receita corrente realizada, conforme o recorte contábil da pesquisa. A fragilidade fiscal é seu complemento, sem equivaler automaticamente a insolvência.": {
-    "es": "En el IVEEM, la aproximación a la autonomía tributaria es el cociente entre los ingresos tributarios realizados y los ingresos corrientes realizados, según el ámbito contable de la investigación. La fragilidad fiscal es su complemento y no equivale automáticamente a insolvencia."
+    "es": "En el IVEEM, la aproximación a la autonomía tributaria es el cociente entre los ingresos tributarios realizados y los ingresos corrientes realizados, según el ámbito contable de la investigación. La fragilidad fiscal es su complemento y no equivale automáticamente a insolvencia.",
+    "fr": "Dans l’IVEEM, l’indicateur approximatif d’autonomie fiscale est le rapport entre les recettes fiscales réalisées et les recettes courantes réalisées, selon le périmètre comptable de l’étude. La fragilité budgétaire en est le complément, sans équivaloir automatiquement à l’insolvabilité.",
+    "zh": "在IVEEM中，税收自主性的代理指标是实际税收收入与实际经常性收入之比，遵循研究的会计范围。财政脆弱性是其补数，并不自动等同于资不抵债。"
   },
   "Uma prefeitura com pouca receita própria está falida?": {
-    "es": "¿Un gobierno municipal con pocos ingresos propios está en quiebra?"
+    "es": "¿Un gobierno municipal con pocos ingresos propios está en quiebra?",
+    "fr": "Une commune disposant de faibles recettes propres est-elle en faillite ?",
+    "zh": "自有收入较少的市政府破产了吗？"
   },
   "Não. Muitos municípios recebem parte importante de suas receitas da União e do estado. Ter pequena arrecadação própria não prova falência nem má gestão; é preciso analisar outras informações financeiras.": {
-    "es": "No. Muchos municipios reciben una parte importante de sus ingresos de los gobiernos federal y estatal. Una baja recaudación propia no demuestra quiebra ni mala gestión; es necesario analizar otra información financiera."
+    "es": "No. Muchos municipios reciben una parte importante de sus ingresos de los gobiernos federal y estatal. Una baja recaudación propia no demuestra quiebra ni mala gestión; es necesario analizar otra información financiera.",
+    "fr": "Non. De nombreuses communes reçoivent une part importante de leurs recettes de l’Union et de l’État fédéré. De faibles recettes propres ne prouvent ni faillite ni mauvaise gestion ; d’autres informations financières doivent être analysées.",
+    "zh": "不一定。许多市镇的相当一部分收入来自联邦和州政府。自有收入少并不能证明破产或管理不善，需要分析其他财务信息。"
   },
   "O que é déficit público?": {
-    "es": "¿Qué es el déficit público?"
+    "es": "¿Qué es el déficit público?",
+    "fr": "Qu’est-ce que le déficit public ?",
+    "zh": "什么是公共赤字？"
   },
   "Déficit ocorre quando uma medida de gastos supera a medida de receitas correspondente em certo período. Existem vários tipos de resultado fiscal, por isso precisamos saber qual deles está sendo comparado.": {
-    "es": "El déficit ocurre cuando una medida de gasto supera la medida correspondiente de ingresos durante un período. Existen distintos tipos de saldo fiscal, por lo que debemos identificar cuál se compara."
+    "es": "El déficit ocurre cuando una medida de gasto supera la medida correspondiente de ingresos durante un período. Existen distintos tipos de saldo fiscal, por lo que debemos identificar cuál se compara.",
+    "fr": "Il survient lorsqu’une mesure des dépenses dépasse la mesure correspondante des recettes durant une période donnée. Il existe plusieurs types de soldes budgétaires ; il faut préciser celui qui est comparé.",
+    "zh": "在一定时期内，某一支出测度超过相应收入测度时即出现赤字。财政余额有多种定义，因此必须说明所比较的具体指标。"
   },
   "O que é dívida pública?": {
-    "es": "¿Qué es la deuda pública?"
+    "es": "¿Qué es la deuda pública?",
+    "fr": "Qu’est-ce que la dette publique ?",
+    "zh": "什么是公共债务？"
   },
   "Dívida pública é o conjunto de obrigações financeiras do governo, como empréstimos e títulos. Para avaliá-la, importam seu valor, os prazos, os juros e a capacidade de pagamento.": {
-    "es": "Es el conjunto de obligaciones financieras del gobierno, como préstamos y títulos. Para evaluarla importan su importe, los vencimientos, las tasas de interés y la capacidad de pago."
+    "es": "Es el conjunto de obligaciones financieras del gobierno, como préstamos y títulos. Para evaluarla importan su importe, los vencimientos, las tasas de interés y la capacidad de pago.",
+    "fr": "C’est l’ensemble des obligations financières des pouvoirs publics, comme les emprunts et les titres. Son évaluation dépend du montant, des échéances, des taux d’intérêt et de la capacité de remboursement.",
+    "zh": "指政府的金融债务义务，例如贷款和债券。评估债务需要考虑金额、期限、利率和偿还能力。"
   },
   "O que é orçamento municipal?": {
-    "es": "¿Qué es el presupuesto municipal?"
+    "es": "¿Qué es el presupuesto municipal?",
+    "fr": "Qu’est-ce qu’un budget municipal ?",
+    "zh": "什么是市镇预算？"
   },
   "A Lei Orçamentária Anual (LOA) estima receitas e fixa despesas do município para o exercício, conforme as regras aplicáveis e os instrumentos de planejamento.": {
-    "es": "En Brasil, la Ley Presupuestaria Anual (LOA) estima los ingresos y fija los gastos del municipio para el ejercicio, conforme a las normas aplicables y a los instrumentos de planificación."
+    "es": "En Brasil, la Ley Presupuestaria Anual (LOA) estima los ingresos y fija los gastos del municipio para el ejercicio, conforme a las normas aplicables y a los instrumentos de planificación.",
+    "fr": "Au Brésil, la loi budgétaire annuelle (LOA) estime les recettes et fixe les dépenses de la commune pour l’exercice, conformément aux règles applicables et aux instruments de planification.",
+    "zh": "巴西的年度预算法（LOA）根据适用规则和规划工具，估算财政年度的市镇收入并确定支出。"
   },
   "O que significa empenho, liquidação e pagamento?": {
-    "es": "¿Qué significan compromiso de gasto, liquidación y pago?"
+    "es": "¿Qué significan compromiso de gasto, liquidación y pago?",
+    "fr": "Que signifient engagement, liquidation et paiement ?",
+    "zh": "支出承诺、清算与支付是什么意思？"
   },
   "Empenho é o ato que cria obrigação de pagamento para o Estado, pendente ou não de implemento de condição; liquidação verifica o direito adquirido pelo credor; pagamento quita a obrigação após a liquidação regular.": {
-    "es": "En la contabilidad pública brasileña, el compromiso de gasto (empenho) crea una obligación de pago para el Estado, sujeta o no al cumplimiento de una condición; la liquidación verifica el derecho adquirido por el acreedor; el pago extingue la obligación tras la liquidación regular."
+    "es": "En la contabilidad pública brasileña, el compromiso de gasto (empenho) crea una obligación de pago para el Estado, sujeta o no al cumplimiento de una condición; la liquidación verifica el derecho adquirido por el acreedor; el pago extingue la obligación tras la liquidación regular.",
+    "fr": "En comptabilité publique brésilienne, l’engagement (empenho) crée une obligation de paiement pour l’État, conditionnelle ou non ; la liquidation vérifie le droit acquis du créancier ; le paiement éteint l’obligation après liquidation régulière.",
+    "zh": "在巴西公共会计中，支出承诺（empenho）为国家设立有条件或无条件的支付义务；清算（liquidação）核实债权人已经取得的权利；支付（pagamento）在合法清算后履行并消除该义务。"
   },
   "O que é política pública?": {
-    "es": "¿Qué es una política pública?"
+    "es": "¿Qué es una política pública?",
+    "fr": "Qu’est-ce qu’une politique publique ?",
+    "zh": "什么是公共政策？"
   },
   "Política pública é um conjunto de decisões, instrumentos e ações voltados a problemas públicos. Pode envolver governos e outros atores; sua efetividade exige avaliação.": {
-    "es": "Es un conjunto de decisiones, instrumentos y acciones orientados a problemas públicos. Puede involucrar a gobiernos y otros actores; su efectividad exige evaluación."
+    "es": "Es un conjunto de decisiones, instrumentos y acciones orientados a problemas públicos. Puede involucrar a gobiernos y otros actores; su efectividad exige evaluación.",
+    "fr": "C’est un ensemble de décisions, d’instruments et d’actions visant des problèmes publics. Elle peut mobiliser des gouvernements et d’autres acteurs ; son efficacité doit être évaluée.",
+    "zh": "指面向公共问题的一系列决策、工具和行动。政府和其他主体均可参与，其有效性需要评估。"
   },
   "Como a prefeitura pode usar o IVEEM?": {
-    "es": "¿Cómo puede el gobierno municipal utilizar el IVEEM?"
+    "es": "¿Cómo puede el gobierno municipal utilizar el IVEEM?",
+    "fr": "Comment une commune peut-elle utiliser l’IVEEM ?",
+    "zh": "市政府如何使用IVEEM？"
   },
   "A prefeitura pode usar o IVEEM para identificar características econômicas que merecem análise e acompanhar mudanças. O índice não substitui estudo local, participação da população nem avaliação dos resultados das políticas.": {
-    "es": "Puede utilizarlo para identificar características económicas que merecen análisis y seguir los cambios. El índice no sustituye el estudio local, la participación de la población ni la evaluación de los resultados de las políticas."
+    "es": "Puede utilizarlo para identificar características económicas que merecen análisis y seguir los cambios. El índice no sustituye el estudio local, la participación de la población ni la evaluación de los resultados de las políticas.",
+    "fr": "Elle peut l’utiliser pour repérer les caractéristiques économiques qui méritent une analyse et suivre leur évolution. L’indice ne remplace ni l’étude locale, ni la participation de la population, ni l’évaluation des résultats des politiques.",
+    "zh": "市政府可用它识别值得分析的经济特征并跟踪变化。指数不能代替地方研究、公众参与或政策结果评估。"
   },
   "O que é resiliência econômica?": {
-    "es": "¿Qué es la resiliencia económica?"
+    "es": "¿Qué es la resiliencia económica?",
+    "fr": "Qu’est-ce que la résilience économique ?",
+    "zh": "什么是经济韧性？"
   },
   "Resiliência econômica é a capacidade de uma economia resistir a choques, recuperar-se ou se adaptar depois deles. Não é o mesmo que vulnerabilidade, embora as duas ideias estejam relacionadas.": {
-    "es": "Es la capacidad de una economía para resistir choques, recuperarse o adaptarse después de ellos. No es lo mismo que vulnerabilidad, aunque ambos conceptos están relacionados."
+    "es": "Es la capacidad de una economía para resistir choques, recuperarse o adaptarse después de ellos. No es lo mismo que vulnerabilidad, aunque ambos conceptos están relacionados.",
+    "fr": "C’est la capacité d’une économie à résister aux chocs, à se rétablir ou à s’adapter ensuite. Elle n’est pas identique à la vulnérabilité, bien que les notions soient liées.",
+    "zh": "指经济抵御冲击、恢复或适应冲击后的能力。它与脆弱性并不相同，尽管两者相关。"
   },
   "Como uma cidade pode diversificar sua economia?": {
-    "es": "¿Cómo puede una ciudad diversificar su economía?"
+    "es": "¿Cómo puede una ciudad diversificar su economía?",
+    "fr": "Comment une ville peut-elle diversifier son économie ?",
+    "zh": "城市如何实现经济多样化？"
   },
   "Uma cidade pode facilitar novas atividades por meio de infraestrutura, educação profissional, melhores serviços e conexões entre empresas. Mas não existe uma receita única, e cada proposta precisa ser avaliada.": {
-    "es": "Puede facilitar nuevas actividades mediante infraestructura, formación profesional, mejores servicios y vínculos entre empresas. No existe una receta universal y cada propuesta debe evaluarse."
+    "es": "Puede facilitar nuevas actividades mediante infraestructura, formación profesional, mejores servicios y vínculos entre empresas. No existe una receta universal y cada propuesta debe evaluarse.",
+    "fr": "Elle peut faciliter de nouvelles activités grâce aux infrastructures, à la formation professionnelle, à de meilleurs services et aux liens entre entreprises. Il n’existe pas de recette universelle et chaque proposition doit être évaluée.",
+    "zh": "城市可以通过基础设施、职业教育、改善服务和企业间联系促进新活动。但不存在通用方案，每项建议都需要评估。"
   },
   "Uma fábrica nova sempre reduz o IVEEM?": {
-    "es": "¿Una fábrica nueva siempre reduce el IVEEM?"
+    "es": "¿Una fábrica nueva siempre reduce el IVEEM?",
+    "fr": "Une nouvelle usine réduit-elle toujours l’IVEEM ?",
+    "zh": "新工厂一定降低IVEEM吗？"
   },
   "Não. Uma nova fábrica pode criar empregos, mas também aumentar a concentração deles em um setor. O IVEEM depende dessa distribuição e das outras três dimensões.": {
-    "es": "No. Puede crear empleos, pero también aumentar su concentración en un sector. El IVEEM depende de esa distribución y de las otras tres dimensiones."
+    "es": "No. Puede crear empleos, pero también aumentar su concentración en un sector. El IVEEM depende de esa distribución y de las otras tres dimensiones.",
+    "fr": "Non. Elle peut créer des emplois mais aussi accroître leur concentration dans un secteur. L’IVEEM dépend de cette répartition et des trois autres dimensions.",
+    "zh": "不一定。新工厂可能创造就业，也可能增加就业在某一行业的集中程度。IVEEM取决于这种分布及其他三个维度。"
   },
   "Criar empregos sempre reduz a vulnerabilidade?": {
-    "es": "¿Crear empleos siempre reduce la vulnerabilidad?"
+    "es": "¿Crear empleos siempre reduce la vulnerabilidad?",
+    "fr": "La création d’emplois réduit-elle toujours la vulnérabilité ?",
+    "zh": "创造就业一定降低脆弱性吗？"
   },
   "Não necessariamente. Se os empregos novos ficarem concentrados em uma única atividade, a dependência local pode aumentar. Importa observar onde as vagas surgem e o que acontece com as demais dimensões.": {
-    "es": "No necesariamente. Si los nuevos empleos se concentran en una sola actividad, la dependencia local puede aumentar. Importa observar dónde surgen los empleos y qué ocurre con las demás dimensiones."
+    "es": "No necesariamente. Si los nuevos empleos se concentran en una sola actividad, la dependencia local puede aumentar. Importa observar dónde surgen los empleos y qué ocurre con las demás dimensiones.",
+    "fr": "Pas nécessairement. Si les nouveaux emplois se concentrent dans une seule activité, la dépendance locale peut augmenter. Il faut examiner où ils apparaissent et l’évolution des autres dimensions.",
+    "zh": "不一定。若新增就业集中于单一活动，地方依赖程度可能上升。需要观察就业出现在哪些活动中以及其他维度如何变化。"
   },
   "O que é planejamento de longo prazo?": {
-    "es": "¿Qué es la planificación a largo plazo?"
+    "es": "¿Qué es la planificación a largo plazo?",
+    "fr": "Qu’est-ce que la planification à long terme ?",
+    "zh": "什么是长期规划？"
   },
   "É planejar ações considerando necessidades e resultados de vários anos, e não apenas os problemas imediatos. Envolve objetivos, metas, recursos e acompanhamento.": {
-    "es": "Es planificar acciones considerando necesidades y resultados de varios años, no solo problemas inmediatos. Incluye objetivos, metas, recursos y seguimiento."
+    "es": "Es planificar acciones considerando necesidades y resultados de varios años, no solo problemas inmediatos. Incluye objetivos, metas, recursos y seguimiento.",
+    "fr": "C’est planifier des actions en tenant compte des besoins et résultats sur plusieurs années, et non uniquement des problèmes immédiats. Elle implique objectifs, cibles, ressources et suivi.",
+    "zh": "指在规划行动时考虑多年需求和结果，而不仅是眼前问题。它涉及目标、具体指标、资源及跟踪监测。"
   },
   "O que é avaliação de política pública?": {
-    "es": "¿Qué es la evaluación de políticas públicas?"
+    "es": "¿Qué es la evaluación de políticas públicas?",
+    "fr": "Qu’est-ce que l’évaluation des politiques publiques ?",
+    "zh": "什么是公共政策评估？"
   },
   "É investigar o que uma ação do governo conseguiu produzir e a que custo. Para concluir que ela causou determinado resultado, é preciso examinar outras explicações possíveis.": {
-    "es": "Es investigar qué ha conseguido una acción gubernamental y a qué costo. Para concluir que causó un determinado resultado es necesario examinar otras explicaciones posibles."
+    "es": "Es investigar qué ha conseguido una acción gubernamental y a qué costo. Para concluir que causó un determinado resultado es necesario examinar otras explicaciones posibles.",
+    "fr": "C’est étudier ce qu’une action publique a produit et à quel coût. Pour conclure qu’elle a causé un résultat donné, il faut examiner les autres explications possibles.",
+    "zh": "研究政府行动取得了什么结果以及付出了何种成本。若要断定某项行动造成特定结果，需要考察其他可能的解释。"
   },
   "Correlação significa que uma coisa causou outra?": {
-    "es": "¿La correlación significa que una cosa causó otra?"
+    "es": "¿La correlación significa que una cosa causó otra?",
+    "fr": "Une corrélation signifie-t-elle qu’un phénomène en cause un autre ?",
+    "zh": "相关性意味着一件事导致另一件事吗？"
   },
   "Não. Duas coisas podem acontecer juntas sem que uma cause a outra. Pode existir um terceiro fator ou uma relação inversa; para demonstrar causa, são necessários métodos adequados.": {
-    "es": "No. Dos hechos pueden ocurrir juntos sin que uno cause el otro. Puede existir un tercer factor o una relación inversa; para demostrar causalidad se requieren métodos adecuados."
+    "es": "No. Dos hechos pueden ocurrir juntos sin que uno cause el otro. Puede existir un tercer factor o una relación inversa; para demostrar causalidad se requieren métodos adecuados.",
+    "fr": "Non. Deux phénomènes peuvent survenir ensemble sans lien causal. Un troisième facteur ou une relation inverse peut exister ; démontrer une causalité exige des méthodes appropriées.",
+    "zh": "不意味着。两种现象可能同时出现而不具有因果关系，可能存在第三个因素或反向关系。证明因果关系需要适当的方法。"
   },
   "O que um cidadão deve fazer ao interpretar o IVEEM?": {
-    "es": "¿Qué debe hacer un ciudadano al interpretar el IVEEM?"
+    "es": "¿Qué debe hacer un ciudadano al interpretar el IVEEM?",
+    "fr": "Que doit faire un citoyen pour interpréter l’IVEEM ?",
+    "zh": "公民在解读IVEEM时应该怎么做？"
   },
   "Confira o município e o ano, observe as quatro dimensões e leia as limitações. O IVEEM resume apenas parte da estrutura econômica, por isso deve ser interpretado junto com outros dados.": {
-    "es": "Verifique el municipio y el año, examine las cuatro dimensiones y lea las limitaciones. El IVEEM resume solo una parte de la estructura económica, por lo que debe interpretarse junto con otros datos."
+    "es": "Verifique el municipio y el año, examine las cuatro dimensiones y lea las limitaciones. El IVEEM resume solo una parte de la estructura económica, por lo que debe interpretarse junto con otros datos.",
+    "fr": "Vérifiez la commune et l’année, examinez les quatre dimensions et lisez les limites. L’IVEEM ne résume qu’une partie de la structure économique et doit être interprété avec d’autres données.",
+    "zh": "核对市镇和年份，查看四个维度并阅读局限性说明。IVEEM只概括经济结构的一部分，因此应结合其他数据解读。"
   },
   "Conceitos básicos": {
-    "es": "Conceptos básicos"
+    "es": "Conceptos básicos",
+    "fr": "Notions de base",
+    "zh": "基础概念"
   },
   "IVEEM e metodologia": {
-    "es": "IVEEM y metodología"
+    "es": "IVEEM y metodología",
+    "fr": "IVEEM et méthodologie",
+    "zh": "IVEEM与研究方法"
   },
   "Macroeconomia": {
-    "es": "Macroeconomía"
+    "es": "Macroeconomía",
+    "fr": "Macroéconomie",
+    "zh": "宏观经济学"
   },
   "Expectativas e bolhas": {
-    "es": "Expectativas y burbujas"
+    "es": "Expectativas y burbujas",
+    "fr": "Anticipations et bulles",
+    "zh": "经济预期与泡沫"
   },
   "Economia internacional": {
-    "es": "Economía internacional"
+    "es": "Economía internacional",
+    "fr": "Économie internationale",
+    "zh": "国际经济学"
   },
   "Clima e agropecuária": {
-    "es": "Clima y agricultura y ganadería"
+    "es": "Clima y agricultura y ganadería",
+    "fr": "Climat et agriculture",
+    "zh": "气候与农业"
   },
   "Finanças públicas e contabilidade": {
-    "es": "Finanzas públicas y contabilidad"
+    "es": "Finanzas públicas y contabilidad",
+    "fr": "Finances publiques et comptabilité",
+    "zh": "公共财政与会计"
   },
   "Gestão e políticas públicas": {
-    "es": "Gestión y políticas públicas"
+    "es": "Gestión y políticas públicas",
+    "fr": "Gestion et politiques publiques",
+    "zh": "公共管理与政策"
   },
   "100 perguntas disponíveis": {
-    "es": "100 preguntas disponibles"
+    "es": "100 preguntas disponibles",
+    "fr": "100 questions disponibles",
+    "zh": "100个可用问题"
   },
   "Nenhuma pergunta encontrada. Tente outra palavra ou escolha todos os assuntos.": {
-    "es": "No se encontraron preguntas. Pruebe otra palabra o seleccione todos los temas."
+    "es": "No se encontraron preguntas. Pruebe otra palabra o seleccione todos los temas.",
+    "fr": "Aucune question trouvée. Essayez un autre mot ou sélectionnez tous les thèmes.",
+    "zh": "未找到问题。请尝试其他关键词或选择所有主题。"
   },
   "100 perguntas de economia e do IVEEM, organizadas em oito temas. As explicações gerais são introdutórias; exemplos de mecanismos econômicos não representam resultados causais do índice.": {
-    "es": "100 preguntas de economía y del IVEEM, organizadas en ocho temas. Las explicaciones generales son introductorias; los ejemplos de mecanismos económicos no representan resultados causales del índice."
+    "es": "100 preguntas de economía y del IVEEM, organizadas en ocho temas. Las explicaciones generales son introductorias; los ejemplos de mecanismos económicos no representan resultados causales del índice.",
+    "fr": "100 questions sur l’économie et l’IVEEM, réparties en huit thèmes. Les explications générales sont introductives ; les exemples de mécanismes économiques ne constituent pas des résultats causaux de l’indice.",
+    "zh": "100个经济学与IVEEM相关问题，分为八个主题。一般说明属于入门介绍；经济机制示例并不代表该指数的因果研究结果。"
   },
   "Pesquise uma dúvida ou escolha um assunto para abrir os resultados automaticamente. Se preferir, explore todas as perguntas abaixo.": {
-    "es": "Busque una pregunta o seleccione un tema para abrir los resultados automáticamente. Si lo prefiere, explore todas las preguntas de abajo."
+    "es": "Busque una pregunta o seleccione un tema para abrir los resultados automáticamente. Si lo prefiere, explore todas las preguntas de abajo.",
+    "fr": "Recherchez une question ou choisissez un thème pour ouvrir automatiquement les résultats. Vous pouvez aussi parcourir toutes les questions ci-dessous.",
+    "zh": "搜索问题或选择主题以自动展开结果，也可以浏览下方所有问题。"
   },
   "Leitura complementar:": {
-    "es": "Lectura complementaria:"
+    "es": "Lectura complementaria:",
+    "fr": "Lectures complémentaires :",
+    "zh": "延伸阅读："
   },
   "Referência: Luft (2026), monografia em Ciências Econômicas, UEPG;": {
-    "es": "Referencia: Luft (2026), trabajo de fin de grado en Economía, UEPG;"
+    "es": "Referencia: Luft (2026), trabajo de fin de grado en Economía, UEPG;",
+    "fr": "Référence : Luft (2026), mémoire de licence en économie, UEPG ;",
+    "zh": "参考文献：Luft（2026），UEPG经济学本科毕业论文；"
   },
   "metodologia e limitações": {
-    "es": "metodología y limitaciones"
+    "es": "metodología y limitaciones",
+    "fr": "méthodologie et limites",
+    "zh": "研究方法与局限性"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
