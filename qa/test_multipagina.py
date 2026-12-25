@@ -251,6 +251,30 @@ with sync_playwright() as p:
         expect(reply).not_to_have_attribute("aria-busy","true",timeout=12000)
         expect(reply).to_contain_text(expected)
         ip.locator("#assistant-close").click()
+    # Verify native specialized knowledge and a follow-up in every locale, with no Translator API.
+    ml = browser.new_context(locale="en-US")
+    ml.add_init_script("Object.defineProperty(window, 'Translator', {value: undefined, configurable: true});")
+    mp = ml.new_page()
+    mp.goto(BASE+"/",wait_until="networkidle")
+    for locale in ["pt-PT","en-US","en-GB","es","fr","zh","hi","ar","bn","id","ur"]:
+        mp.locator("#iveem-language-control summary").click()
+        mp.locator("#iveem-language-control select").select_option(locale)
+        record = mp.evaluate("l => window.IVEEM_MARIE_MATCHER.record('M082',l)",locale)
+        copy = mp.evaluate("l => window.IVEEM_MARIE_MATCHER.copy(l)",locale)
+        mp.locator("#assistant-launch").click()
+        mp.locator("#assistant-reset").click()
+        mp.locator("#assistant-input").fill(record["q"])
+        mp.locator("#assistant-input").press("Enter")
+        answer = mp.locator("#assistant-messages .bot").last
+        expect(answer).not_to_have_attribute("aria-busy","true",timeout=12000)
+        expect(answer.locator("p")).to_have_text(record["a"])
+        mp.locator("#assistant-input").fill(copy["debate"][0])
+        mp.locator("#assistant-input").press("Enter")
+        answer = mp.locator("#assistant-messages .bot").last
+        expect(answer).not_to_have_attribute("aria-busy","true",timeout=12000)
+        expect(answer.locator("p")).to_have_text(record["objection"])
+        mp.locator("#assistant-close").click()
+    ml.close()
     # Simulate supported and unsupported browser translation APIs without downloading models.
     hybrid = browser.new_context(locale="en-US")
     hybrid.add_init_script("""window.Translator = {
