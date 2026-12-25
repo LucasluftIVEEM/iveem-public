@@ -5527,3 +5527,890 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M009": {
+    "pt-PT": {
+      "q": "O IVEEM foi manipulado?",
+      "a": "Não tenho evidência de manipulação. Avalie fontes, regras de tratamento, fórmulas e resultados, incluindo os desfavoráveis à hipótese. O portal documenta verificações e pendências.",
+      "objection": "Uma acusação exige evidência específica; não deduza intenção de uma divergência."
+    },
+    "en-US": {
+      "q": "Has IVEEM been manipulated?",
+      "a": "I have no evidence of manipulation. Assess sources, processing rules, formulas and results, including those unfavourable to the hypothesis. The portal documents checks and outstanding issues.",
+      "objection": "An allegation requires specific evidence; do not infer intent from a discrepancy."
+    },
+    "es": {
+      "q": "¿IVEEM fue manipulado?",
+      "a": "No tengo evidencia de manipulación. Evalúe fuentes, reglas de tratamiento, fórmulas y resultados, incluidos los desfavorables a la hipótesis. El portal documenta comprobaciones y cuestiones pendientes.",
+      "objection": "Una acusación exige evidencia específica; no deduzca intención de una discrepancia."
+    },
+    "fr": {
+      "q": "L’IVEEM a-t-il été manipulé ?",
+      "a": "Je n’ai pas de preuve de manipulation. Évaluez sources, règles de traitement, formules et résultats, y compris ceux défavorables à l’hypothèse. Le portail documente les contrôles et points en suspens.",
+      "objection": "Une accusation exige des preuves précises ; ne déduisez pas une intention d’un écart."
+    },
+    "zh": {
+      "q": "IVEEM受到操纵了吗？",
+      "a": "我没有操纵的证据。请评价数据来源、处理规则、公式和结果，包括不支持假设的结果。门户记录检查及待解决问题。",
+      "objection": "指控需要具体证据；不能根据差异推断意图。"
+    },
+    "hi": {
+      "q": "क्या IVEEM में हेरफेर हुआ है?",
+      "a": "मेरे पास हेरफेर का प्रमाण नहीं है। स्रोत, प्रसंस्करण नियम, सूत्र और परिकल्पना के प्रतिकूल परिणाम भी जाँचें। पोर्टल जाँच और शेष प्रश्न दर्ज करता है।",
+      "objection": "आरोप के लिए विशिष्ट प्रमाण चाहिए; अंतर से इरादा न मानें।"
+    },
+    "ar": {
+      "q": "هل جرى التلاعب بـIVEEM؟",
+      "a": "لا أملك دليلاً على التلاعب. قيّم المصادر وقواعد المعالجة والصيغ والنتائج، بما فيها المخالفة للفرضية. يوثق الموقع الفحوص والمسائل المعلقة.",
+      "objection": "يتطلب الاتهام دليلاً محدداً؛ لا تستنتج النية من اختلاف."
+    },
+    "bn": {
+      "q": "IVEEM কি কারসাজি করা হয়েছে?",
+      "a": "কারসাজির প্রমাণ আমার কাছে নেই। উৎস, প্রক্রিয়াকরণ নিয়ম, সূত্র ও অনুমানের বিপরীত ফলও মূল্যায়ন করুন। পোর্টাল যাচাই ও অসম্পূর্ণ বিষয় নথিভুক্ত করে।",
+      "objection": "অভিযোগে নির্দিষ্ট প্রমাণ দরকার; অমিল থেকে উদ্দেশ্য অনুমান করবেন না।"
+    },
+    "id": {
+      "q": "Apakah IVEEM dimanipulasi?",
+      "a": "Saya tidak memiliki bukti manipulasi. Nilai sumber, aturan pengolahan, rumus dan hasil, termasuk yang tidak mendukung hipotesis. Portal mendokumentasikan pemeriksaan dan persoalan tertunda.",
+      "objection": "Tuduhan membutuhkan bukti spesifik; jangan menyimpulkan niat dari perbedaan."
+    },
+    "ur": {
+      "q": "کیا IVEEM میں ہیر پھیر ہوئی؟",
+      "a": "میرے پاس ہیر پھیر کا ثبوت نہیں۔ ذرائع، پراسیسنگ قواعد، فارمولے اور مفروضے کے خلاف نتائج بھی جانچیں۔ پورٹل جانچ اور باقی مسائل درج کرتا ہے۔",
+      "objection": "الزام کے لیے مخصوص شواہد چاہییں؛ اختلاف سے نیت اخذ نہ کریں۔"
+    }
+  },
+  "M011": {
+    "pt-PT": {
+      "q": "Como refutar o IVEEM?",
+      "a": "Pode demonstrar-se que as pontuações não reproduzem as fórmulas, que as aproximações não representam o construto ou que não há validade em testes relevantes. São questões distintas.",
+      "objection": "Não redefina a hipótese só para acomodar resultados desfavoráveis."
+    },
+    "en-US": {
+      "q": "How can IVEEM be refuted?",
+      "a": "One can show that scores do not reproduce the formulas, proxies do not represent the construct, or validity is absent in relevant tests. These are distinct questions.",
+      "objection": "Do not redefine the hypothesis merely to accommodate unfavourable results."
+    },
+    "es": {
+      "q": "¿Cómo refutar IVEEM?",
+      "a": "Puede demostrarse que las puntuaciones no reproducen las fórmulas, que los proxies no representan el constructo o que no existe validez en pruebas pertinentes. Son preguntas distintas.",
+      "objection": "No redefina la hipótesis solo para acomodar resultados desfavorables."
+    },
+    "fr": {
+      "q": "Comment réfuter l’IVEEM ?",
+      "a": "On peut montrer que les scores ne reproduisent pas les formules, que les approximations ne représentent pas le construit ou que la validité manque dans des tests pertinents. Ce sont des questions distinctes.",
+      "objection": "Ne redéfinissez pas l’hypothèse uniquement pour accommoder des résultats défavorables."
+    },
+    "zh": {
+      "q": "如何证伪IVEEM？",
+      "a": "可以证明得分未复现公式、代理测度不能代表构念，或相关检验缺乏效度。这是不同问题。",
+      "objection": "不要仅为适应不利结果而重新定义假设。"
+    },
+    "hi": {
+      "q": "IVEEM का खंडन कैसे करें?",
+      "a": "दिखाया जा सकता है कि स्कोर सूत्रों को पुनरुत्पादित नहीं करते, प्रॉक्सी अवधारणा का प्रतिनिधित्व नहीं करते या प्रासंगिक परीक्षणों में वैधता नहीं है। ये अलग प्रश्न हैं।",
+      "objection": "प्रतिकूल परिणामों के अनुरूप बनाने मात्र के लिए परिकल्पना पुनर्परिभाषित न करें।"
+    },
+    "ar": {
+      "q": "كيف يمكن دحض IVEEM؟",
+      "a": "يمكن إظهار أن الدرجات لا تعيد إنتاج الصيغ، أو أن المقاييس التقريبية لا تمثل المفهوم، أو غياب الصلاحية في اختبارات ملائمة. وهذه أسئلة مختلفة.",
+      "objection": "لا تعد تعريف الفرضية لمجرد استيعاب النتائج المخالفة."
+    },
+    "bn": {
+      "q": "IVEEM কীভাবে খণ্ডন করা যায়?",
+      "a": "দেখানো যায় স্কোর সূত্র পুনরুৎপাদন করে না, প্রক্সি ধারণা প্রতিনিধিত্ব করে না বা প্রাসঙ্গিক পরীক্ষায় বৈধতা নেই। এগুলি পৃথক প্রশ্ন।",
+      "objection": "প্রতিকূল ফল মেলাতে শুধু অনুমান পুনর্সংজ্ঞায়িত করবেন না।"
+    },
+    "id": {
+      "q": "Bagaimana membantah IVEEM?",
+      "a": "Dapat ditunjukkan bahwa skor tidak mereproduksi rumus, proksi tidak mewakili konstruk atau validitas tidak ditemukan dalam uji relevan. Ini pertanyaan berbeda.",
+      "objection": "Jangan mendefinisikan ulang hipotesis sekadar menyesuaikan hasil yang tidak mendukung."
+    },
+    "ur": {
+      "q": "IVEEM کی تردید کیسے کریں؟",
+      "a": "دکھایا جا سکتا ہے کہ اسکور فارمولے نہیں دہراتے، تقریبی پیمائشیں تصور کی نمائندگی نہیں کرتیں یا متعلقہ جانچ میں صحت نہیں۔ یہ الگ سوالات ہیں۔",
+      "objection": "محض مخالف نتائج کو موافق بنانے کے لیے مفروضہ دوبارہ متعین نہ کریں۔"
+    }
+  },
+  "M029": {
+    "pt-PT": {
+      "q": "Uma diferença de 0,01 é importante?",
+      "a": "Depende da distribuição, qualidade dos dados e dimensão alterada. 0,01 é uma diferença de pontuação, não um ponto percentual de risco.",
+      "objection": "Não sobreinterprete pequenas diferenças de posição."
+    },
+    "en-US": {
+      "q": "Is a difference of 0,01 important?",
+      "a": "It depends on the distribution, data quality and dimension changed. 0,01 is a score difference, not a percentage point of risk.",
+      "objection": "Do not overinterpret small rank differences."
+    },
+    "es": {
+      "q": "¿Una diferencia de 0,01 es importante?",
+      "a": "Depende de la distribución, calidad de datos y dimensión modificada. 0,01 es diferencia de puntuación, no un punto porcentual de riesgo.",
+      "objection": "No sobreinterprete pequeñas diferencias de posición."
+    },
+    "fr": {
+      "q": "Un écart de 0,01 est-il important ?",
+      "a": "Cela dépend de la distribution, de la qualité des données et de la dimension modifiée. 0,01 est un écart de score, non un point de pourcentage de risque.",
+      "objection": "Ne surinterprétez pas de faibles écarts de rang."
+    },
+    "zh": {
+      "q": "0,01的差异重要吗？",
+      "a": "取决于分布、数据质量及发生变化的维度。0,01是得分差异，而不是风险的一个百分点。",
+      "objection": "不要过度解读微小排名差异。"
+    },
+    "hi": {
+      "q": "क्या 0,01 का अंतर महत्वपूर्ण है?",
+      "a": "यह वितरण, डेटा गुणवत्ता और बदले हुए आयाम पर निर्भर है। 0,01 स्कोर का अंतर है, जोखिम का प्रतिशत अंक नहीं।",
+      "objection": "रैंक के छोटे अंतर की अतिव्याख्या न करें।"
+    },
+    "ar": {
+      "q": "هل فرق 0,01 مهم؟",
+      "a": "يعتمد على التوزيع وجودة البيانات والبُعد المتغير. 0,01 فرق في الدرجة وليس نقطة مئوية من المخاطر.",
+      "objection": "لا تبالغ في تفسير فروق الترتيب الصغيرة."
+    },
+    "bn": {
+      "q": "0,01 পার্থক্য কি গুরুত্বপূর্ণ?",
+      "a": "বণ্টন, উপাত্তের মান ও পরিবর্তিত মাত্রার ওপর নির্ভর করে। 0,01 স্কোরের পার্থক্য, ঝুঁকির শতাংশ পয়েন্ট নয়।",
+      "objection": "অবস্থানের ছোট পার্থক্য অতিরঞ্জিত করবেন না।"
+    },
+    "id": {
+      "q": "Apakah selisih 0,01 penting?",
+      "a": "Bergantung pada distribusi, mutu data dan dimensi yang berubah. 0,01 adalah selisih skor, bukan poin persentase risiko.",
+      "objection": "Jangan menafsirkan berlebihan selisih peringkat kecil."
+    },
+    "ur": {
+      "q": "کیا 0,01 کا فرق اہم ہے؟",
+      "a": "تقسیم، ڈیٹا کے معیار اور بدلے ہوئے بُعد پر منحصر ہے۔ 0,01 اسکور کا فرق ہے، خطرے کا فیصدی پوائنٹ نہیں۔",
+      "objection": "درجہ بندی کے چھوٹے فرق کی مبالغہ آمیز تشریح نہ کریں۔"
+    }
+  },
+  "M080": {
+    "pt-PT": {
+      "q": "Que fontes continuam a necessitar de autenticação?",
+      "a": "Subsistem questões de proveniência histórica de Comex e VAF, ficheiros cambiais e questões fiscais. As médias cambiais consultadas novamente concordaram.",
+      "objection": "Não existe homologação integral das fontes."
+    },
+    "en-US": {
+      "q": "Which sources still need authentication?",
+      "a": "Outstanding issues concern historical Comex and VAF provenance, exchange-rate files and fiscal questions. Rechecked exchange-rate averages agreed.",
+      "objection": "There is no complete certification of sources."
+    },
+    "es": {
+      "q": "¿Qué fuentes aún necesitan autenticación?",
+      "a": "Quedan cuestiones de procedencia histórica de Comex y VAF, archivos cambiarios y cuestiones fiscales. Los promedios cambiarios consultados nuevamente coincidieron.",
+      "objection": "No hay homologación integral de las fuentes."
+    },
+    "fr": {
+      "q": "Quelles sources restent à authentifier ?",
+      "a": "Des questions de provenance historique de Comex et VAF, de fichiers de change et de données fiscales restent ouvertes. Les moyennes de change revérifiées concordaient.",
+      "objection": "Il n’existe pas de validation intégrale des sources."
+    },
+    "zh": {
+      "q": "哪些来源仍需验证？",
+      "a": "Comex和VAF的历史来源追溯、汇率文件及财政问题仍待解决。重新查询的平均汇率一致。",
+      "objection": "尚未全面认证所有来源。"
+    },
+    "hi": {
+      "q": "किन स्रोतों का प्रमाणीकरण बाकी है?",
+      "a": "Comex और VAF की ऐतिहासिक स्रोत-प्रामाणिकता, विनिमय दर फाइलें और राजकोषीय प्रश्न बाकी हैं। दोबारा जाँचे गए औसत विनिमय दर मेल खाते थे।",
+      "objection": "स्रोतों का पूर्ण प्रमाणीकरण नहीं हुआ है।"
+    },
+    "ar": {
+      "q": "ما المصادر التي لا تزال بحاجة إلى التحقق؟",
+      "a": "تظل مسائل منشأ Comex وVAF التاريخي وملفات الصرف والمسائل المالية قائمة. وتطابقت متوسطات الصرف عند إعادة فحصها.",
+      "objection": "لا توجد مصادقة شاملة على المصادر."
+    },
+    "bn": {
+      "q": "কোন উৎসগুলির সত্যতা যাচাই বাকি?",
+      "a": "Comex ও VAF-এর ঐতিহাসিক উৎস, বিনিময় হার ফাইল ও রাজস্ব বিষয় বাকি। পুনরায় যাচাইকৃত গড় বিনিময় হার মিলেছে।",
+      "objection": "সব উৎসের পূর্ণ অনুমোদন নেই।"
+    },
+    "id": {
+      "q": "Sumber mana yang masih perlu diautentikasi?",
+      "a": "Masih ada persoalan asal-usul historis Comex dan VAF, berkas kurs dan masalah fiskal. Rata-rata kurs yang diperiksa ulang sesuai.",
+      "objection": "Belum ada pengesahan menyeluruh sumber."
+    },
+    "ur": {
+      "q": "کن ذرائع کی تصدیق باقی ہے؟",
+      "a": "Comex اور VAF کے تاریخی ماخذ، شرح مبادلہ فائلوں اور مالیاتی مسائل کی تصدیق باقی ہے۔ دوبارہ جانچی گئی اوسط شرحیں مطابقت رکھتی تھیں۔",
+      "objection": "ذرائع کی مکمل توثیق نہیں ہوئی۔"
+    }
+  },
+  "M103": {
+    "pt-PT": {
+      "q": "Como criar empregos mais resilientes?",
+      "a": "Investigue qualificações, infraestruturas, inovação, fornecedores e mercados diversificados e capacidade fiscal.",
+      "objection": "Não são prescrições causalmente demonstradas pelo índice."
+    },
+    "en-US": {
+      "q": "How can more resilient jobs be created?",
+      "a": "Investigate skills, infrastructure, innovation, diversified suppliers and markets, and fiscal capacity.",
+      "objection": "These are not prescriptions causally demonstrated by the index."
+    },
+    "es": {
+      "q": "¿Cómo crear empleos más resilientes?",
+      "a": "Investigue cualificación, infraestructura, innovación, proveedores y mercados diversificados y capacidad fiscal.",
+      "objection": "No son prescripciones demostradas causalmente por el índice."
+    },
+    "fr": {
+      "q": "Comment créer des emplois plus résilients ?",
+      "a": "Étudiez les compétences, infrastructures, innovation, fournisseurs et marchés diversifiés, et capacité fiscale.",
+      "objection": "Ce ne sont pas des prescriptions dont l’efficacité causale est démontrée par l’indice."
+    },
+    "zh": {
+      "q": "如何创造更具韧性的就业？",
+      "a": "研究技能、基础设施、创新、多元供应商与市场以及财政能力。",
+      "objection": "这些并非指数已通过因果证据证明有效的措施。"
+    },
+    "hi": {
+      "q": "अधिक लचीले रोजगार कैसे बनाएँ?",
+      "a": "कौशल, बुनियादी ढाँचे, नवाचार, विविध आपूर्तिकर्ता और बाजार तथा राजकोषीय क्षमता की जाँच करें।",
+      "objection": "ये सूचकांक से कारणात्मक रूप से सिद्ध निर्देश नहीं हैं।"
+    },
+    "ar": {
+      "q": "كيف يمكن خلق وظائف أكثر قدرة على الصمود؟",
+      "a": "ادرس المهارات والبنية التحتية والابتكار وتنويع الموردين والأسواق والقدرة المالية.",
+      "objection": "ليست وصفات أثبت المؤشر فعاليتها سببياً."
+    },
+    "bn": {
+      "q": "কীভাবে বেশি স্থিতিস্থাপক কর্মসংস্থান তৈরি করা যায়?",
+      "a": "দক্ষতা, অবকাঠামো, উদ্ভাবন, বৈচিত্র্যময় সরবরাহকারী ও বাজার এবং রাজস্ব সক্ষমতা তদন্ত করুন।",
+      "objection": "এগুলি সূচক দ্বারা কার্যকারণগতভাবে প্রমাণিত নির্দেশ নয়।"
+    },
+    "id": {
+      "q": "Bagaimana menciptakan pekerjaan yang lebih tangguh?",
+      "a": "Teliti keterampilan, infrastruktur, inovasi, pemasok dan pasar yang beragam, serta kapasitas fiskal.",
+      "objection": "Ini bukan resep yang dibuktikan secara kausal oleh indeks."
+    },
+    "ur": {
+      "q": "زیادہ لچکدار روزگار کیسے بنائیں؟",
+      "a": "مہارت، بنیادی ڈھانچہ، جدت، متنوع سپلائرز و منڈیاں اور مالیاتی صلاحیت کی تحقیق کریں۔",
+      "objection": "یہ اشاریے سے سببی طور پر ثابت شدہ نسخے نہیں۔"
+    }
+  },
+  "M104": {
+    "pt-PT": {
+      "q": "Como avaliar uma política de diversificação?",
+      "a": "Defina objetivos, linha de base, comparação plausível e medidas de emprego, rendimento e produtividade.",
+      "objection": "A descida isolada da CP não identifica sucesso."
+    },
+    "en-US": {
+      "q": "How can a diversification policy be evaluated?",
+      "a": "Define objectives, a baseline, a plausible comparison, and employment, income and productivity measures.",
+      "objection": "A decrease in CP alone does not identify success."
+    },
+    "es": {
+      "q": "¿Cómo evaluar una política de diversificación?",
+      "a": "Defina objetivos, línea de base, comparación plausible y medidas de empleo, ingreso y productividad.",
+      "objection": "Una caída de CP aislada no identifica éxito."
+    },
+    "fr": {
+      "q": "Comment évaluer une politique de diversification ?",
+      "a": "Définissez objectifs, situation initiale, comparaison plausible et mesures d’emploi, de revenu et de productivité.",
+      "objection": "Une baisse isolée de CP ne permet pas d’identifier un succès."
+    },
+    "zh": {
+      "q": "如何评价多样化政策？",
+      "a": "明确目标、基线、合理的比较对象，以及就业、收入和生产率指标。",
+      "objection": "CP单独下降不能证明政策成功。"
+    },
+    "hi": {
+      "q": "विविधीकरण नीति का मूल्यांकन कैसे करें?",
+      "a": "उद्देश्य, आधाररेखा, उचित तुलना और रोजगार, आय तथा उत्पादकता के माप तय करें।",
+      "objection": "केवल CP में गिरावट सफलता की पहचान नहीं करती।"
+    },
+    "ar": {
+      "q": "كيف نقيّم سياسة تنويع؟",
+      "a": "حدد الأهداف وخط الأساس ومقارنة معقولة ومقاييس العمل والدخل والإنتاجية.",
+      "objection": "لا يحدد انخفاض CP وحده النجاح."
+    },
+    "bn": {
+      "q": "বৈচিত্র্যায়ন নীতি কীভাবে মূল্যায়ন করা যায়?",
+      "a": "উদ্দেশ্য, ভিত্তিরেখা, যুক্তিসঙ্গত তুলনা এবং কর্মসংস্থান, আয় ও উৎপাদনশীলতার পরিমাপ নির্ধারণ করুন।",
+      "objection": "শুধু CP কমা সাফল্য শনাক্ত করে না।"
+    },
+    "id": {
+      "q": "Bagaimana mengevaluasi kebijakan diversifikasi?",
+      "a": "Tentukan tujuan, garis dasar, pembanding masuk akal, dan ukuran pekerjaan, pendapatan serta produktivitas.",
+      "objection": "Penurunan CP saja tidak menunjukkan keberhasilan."
+    },
+    "ur": {
+      "q": "تنوع کی پالیسی کی جانچ کیسے کریں؟",
+      "a": "مقاصد، بنیادی سطح، معقول موازنہ اور روزگار، آمدنی و پیداواریت کی پیمائشیں طے کریں۔",
+      "objection": "صرف CP میں کمی کامیابی کی شناخت نہیں کرتی۔"
+    }
+  },
+  "M105": {
+    "pt-PT": {
+      "q": "O IVEEM pode medir a desigualdade?",
+      "a": "Não diretamente. A desigualdade exige medidas distributivas do rendimento, património ou acesso a serviços.",
+      "objection": "Estruturas semelhantes podem ter desigualdades diferentes."
+    },
+    "en-US": {
+      "q": "Can IVEEM measure inequality?",
+      "a": "Not directly. Inequality requires distributive measures of income, wealth or access to services.",
+      "objection": "Similar structures may have different inequalities."
+    },
+    "es": {
+      "q": "¿IVEEM puede medir desigualdad?",
+      "a": "No directamente. La desigualdad exige medidas distributivas de ingreso, patrimonio o acceso a servicios.",
+      "objection": "Estructuras semejantes pueden tener desigualdades distintas."
+    },
+    "fr": {
+      "q": "L’IVEEM peut-il mesurer les inégalités ?",
+      "a": "Pas directement. Les inégalités exigent des mesures distributives du revenu, du patrimoine ou de l’accès aux services.",
+      "objection": "Des structures similaires peuvent présenter des inégalités différentes."
+    },
+    "zh": {
+      "q": "IVEEM能衡量不平等吗？",
+      "a": "不能直接衡量。不平等需要收入、财富或服务获取的分布指标。",
+      "objection": "相似结构可能存在不同程度的不平等。"
+    },
+    "hi": {
+      "q": "क्या IVEEM असमानता माप सकता है?",
+      "a": "सीधे नहीं। असमानता के लिए आय, संपत्ति या सेवाओं तक पहुँच के वितरणात्मक माप चाहिए।",
+      "objection": "समान संरचनाओं में अलग असमानता हो सकती है।"
+    },
+    "ar": {
+      "q": "هل يمكن لـIVEEM قياس عدم المساواة؟",
+      "a": "ليس مباشرة. يتطلب عدم المساواة مقاييس توزيعية للدخل والثروة أو الوصول إلى الخدمات.",
+      "objection": "قد تكون للهياكل المتشابهة مستويات مختلفة من عدم المساواة."
+    },
+    "bn": {
+      "q": "IVEEM কি বৈষম্য মাপতে পারে?",
+      "a": "সরাসরি নয়। বৈষম্যে আয়, সম্পদ বা সেবায় প্রবেশের বণ্টনমূলক পরিমাপ দরকার।",
+      "objection": "একই ধরনের গঠনে ভিন্ন বৈষম্য থাকতে পারে।"
+    },
+    "id": {
+      "q": "Bisakah IVEEM mengukur ketimpangan?",
+      "a": "Tidak langsung. Ketimpangan memerlukan ukuran distribusi pendapatan, kekayaan atau akses layanan.",
+      "objection": "Struktur serupa dapat memiliki ketimpangan berbeda."
+    },
+    "ur": {
+      "q": "کیا IVEEM عدم مساوات ناپ سکتا ہے؟",
+      "a": "براہ راست نہیں۔ عدم مساوات کے لیے آمدنی، دولت یا خدمات تک رسائی کی تقسیمی پیمائش درکار ہے۔",
+      "objection": "مشابہ ساخت میں مختلف عدم مساوات ہو سکتی ہے۔"
+    }
+  },
+  "M106": {
+    "pt-PT": {
+      "q": "Um município rico pode ser vulnerável?",
+      "a": "Sim. Um rendimento elevado pode coexistir com concentração e exposição externa.",
+      "objection": "Verifique as relações com indicadores adequados."
+    },
+    "en-US": {
+      "q": "Can a wealthy municipality be vulnerable?",
+      "a": "Yes. High income can coexist with concentration and external exposure.",
+      "objection": "Check relationships using appropriate indicators."
+    },
+    "es": {
+      "q": "¿Un municipio rico puede ser vulnerable?",
+      "a": "Sí. Ingresos altos pueden coexistir con concentración y exposición externa.",
+      "objection": "Compruebe relaciones con indicadores adecuados."
+    },
+    "fr": {
+      "q": "Une commune riche peut-elle être vulnérable ?",
+      "a": "Oui. Un revenu élevé peut coexister avec la concentration et l’exposition extérieure.",
+      "objection": "Vérifiez les relations avec des indicateurs appropriés."
+    },
+    "zh": {
+      "q": "富裕市镇也可能脆弱吗？",
+      "a": "可以。高收入可能与集中和外部暴露并存。",
+      "objection": "应利用合适指标检验相关关系。"
+    },
+    "hi": {
+      "q": "क्या समृद्ध नगरपालिका संवेदनशील हो सकती है?",
+      "a": "हाँ। अधिक आय संकेंद्रण और बाहरी अनावरण के साथ हो सकती है।",
+      "objection": "उपयुक्त संकेतकों से संबंध जाँचें।"
+    },
+    "ar": {
+      "q": "هل يمكن أن تكون بلدية غنية هشة؟",
+      "a": "نعم. قد يتعايش الدخل المرتفع مع التركز والتعرض الخارجي.",
+      "objection": "تحقق من العلاقات بمؤشرات ملائمة."
+    },
+    "bn": {
+      "q": "ধনী পৌরসভা কি ভঙ্গুর হতে পারে?",
+      "a": "হ্যাঁ। উচ্চ আয় কেন্দ্রীভবন ও বাহ্যিক সংস্পর্শের সঙ্গে সহাবস্থান করতে পারে।",
+      "objection": "উপযুক্ত সূচক দিয়ে সম্পর্ক যাচাই করুন।"
+    },
+    "id": {
+      "q": "Bisakah munisipalitas kaya rentan?",
+      "a": "Bisa. Pendapatan tinggi dapat berjalan bersama konsentrasi dan paparan eksternal.",
+      "objection": "Periksa hubungan dengan indikator yang tepat."
+    },
+    "ur": {
+      "q": "کیا امیر بلدیہ کمزور ہو سکتی ہے؟",
+      "a": "ہاں۔ زیادہ آمدنی ارتکاز اور بیرونی اثرات کی زد کے ساتھ موجود ہو سکتی ہے۔",
+      "objection": "مناسب اشاریوں سے تعلقات جانچیں۔"
+    }
+  },
+  "M107": {
+    "pt-PT": {
+      "q": "O IVEEM tem orientação partidária?",
+      "a": "O objetivo declarado é o diagnóstico económico e a divulgação científica, não o apoio partidário.",
+      "objection": "Avaliar governos exige critérios e evidência próprios."
+    },
+    "en-US": {
+      "q": "Does IVEEM have a partisan orientation?",
+      "a": "Its stated purpose is economic diagnosis and scientific outreach, not partisan support.",
+      "objection": "Assessing governments requires its own criteria and evidence."
+    },
+    "es": {
+      "q": "¿IVEEM tiene orientación partidista?",
+      "a": "Su propósito declarado es el diagnóstico económico y la divulgación científica, no el apoyo partidista.",
+      "objection": "Evaluar gobiernos exige criterios y evidencias propios."
+    },
+    "fr": {
+      "q": "L’IVEEM a-t-il une orientation partisane ?",
+      "a": "Son objectif déclaré est le diagnostic économique et la diffusion scientifique, non le soutien partisan.",
+      "objection": "Évaluer les gouvernements exige des critères et preuves propres."
+    },
+    "zh": {
+      "q": "IVEEM具有党派倾向吗？",
+      "a": "其声明的目标是经济诊断和科学传播，而非支持党派。",
+      "objection": "评价政府需要专门的标准和证据。"
+    },
+    "hi": {
+      "q": "क्या IVEEM का पक्षपाती राजनीतिक झुकाव है?",
+      "a": "घोषित उद्देश्य आर्थिक निदान और वैज्ञानिक प्रसार है, दलगत समर्थन नहीं।",
+      "objection": "सरकारों का मूल्यांकन अलग मानदंड और साक्ष्य चाहता है।"
+    },
+    "ar": {
+      "q": "هل لـIVEEM توجه حزبي؟",
+      "a": "هدفه المعلن التشخيص الاقتصادي والتثقيف العلمي، لا الدعم الحزبي.",
+      "objection": "يتطلب تقييم الحكومات معايير وأدلة خاصة."
+    },
+    "bn": {
+      "q": "IVEEM-এর কি দলীয় অভিমুখ আছে?",
+      "a": "ঘোষিত উদ্দেশ্য অর্থনৈতিক নির্ণয় ও বিজ্ঞান প্রচার, দলীয় সমর্থন নয়।",
+      "objection": "সরকার মূল্যায়নে নিজস্ব মানদণ্ড ও প্রমাণ দরকার।"
+    },
+    "id": {
+      "q": "Apakah IVEEM berorientasi partisan?",
+      "a": "Tujuan yang dinyatakan adalah diagnosis ekonomi dan diseminasi ilmiah, bukan dukungan partisan.",
+      "objection": "Penilaian pemerintah membutuhkan kriteria dan bukti tersendiri."
+    },
+    "ur": {
+      "q": "کیا IVEEM کی جماعتی وابستگی ہے؟",
+      "a": "اعلانیہ مقصد معاشی تشخیص اور علمی آگاہی ہے، جماعتی حمایت نہیں۔",
+      "objection": "حکومتوں کی جانچ کے لیے الگ معیار اور شواہد ضروری ہیں۔"
+    }
+  },
+  "M108": {
+    "pt-PT": {
+      "q": "O índice pode ser utilizado em sala de aula?",
+      "a": "Sim, como recurso didático de estrutura económica, finanças e interpretação de indicadores.",
+      "objection": "Distinga exemplos hipotéticos de dados observados."
+    },
+    "en-US": {
+      "q": "Can the index be used in class?",
+      "a": "Yes, as a teaching resource for economic structure, finance and indicator interpretation.",
+      "objection": "Distinguish hypothetical examples from observed data."
+    },
+    "es": {
+      "q": "¿Puede utilizarse el índice en clase?",
+      "a": "Sí, como recurso didáctico de estructura económica, finanzas e interpretación de indicadores.",
+      "objection": "Distinga ejemplos hipotéticos de datos observados."
+    },
+    "fr": {
+      "q": "L’indice peut-il être utilisé en classe ?",
+      "a": "Oui, comme ressource pédagogique sur la structure économique, les finances et l’interprétation des indicateurs.",
+      "objection": "Distinguez exemples hypothétiques et données observées."
+    },
+    "zh": {
+      "q": "该指数可以用于课堂教学吗？",
+      "a": "可以，作为经济结构、财政及指标解读的教学资源。",
+      "objection": "应区分假设示例与观测数据。"
+    },
+    "hi": {
+      "q": "क्या सूचकांक कक्षा में उपयोग हो सकता है?",
+      "a": "हाँ, आर्थिक संरचना, वित्त और संकेतक व्याख्या के शिक्षण संसाधन के रूप में।",
+      "objection": "काल्पनिक उदाहरणों और अवलोकित डेटा में अंतर करें।"
+    },
+    "ar": {
+      "q": "هل يمكن استخدام المؤشر في الفصل الدراسي؟",
+      "a": "نعم، مورداً تعليمياً للهيكل الاقتصادي والمالية وتفسير المؤشرات.",
+      "objection": "ميز بين الأمثلة الافتراضية والبيانات المرصودة."
+    },
+    "bn": {
+      "q": "সূচকটি কি শ্রেণিকক্ষে ব্যবহার করা যায়?",
+      "a": "হ্যাঁ, অর্থনৈতিক গঠন, অর্থব্যবস্থা ও সূচক ব্যাখ্যার শিক্ষাসম্পদ হিসেবে।",
+      "objection": "কাল্পনিক উদাহরণ ও পর্যবেক্ষিত উপাত্ত আলাদা করুন।"
+    },
+    "id": {
+      "q": "Bisakah indeks digunakan di kelas?",
+      "a": "Ya, sebagai sumber pembelajaran struktur ekonomi, keuangan dan interpretasi indikator.",
+      "objection": "Bedakan contoh hipotetis dari data yang diamati."
+    },
+    "ur": {
+      "q": "کیا اشاریہ کلاس میں استعمال ہو سکتا ہے؟",
+      "a": "ہاں، معاشی ساخت، مالیات اور اشاریوں کی تشریح کے تدریسی وسیلے کے طور پر۔",
+      "objection": "فرضی مثالوں اور مشاہدہ شدہ ڈیٹا میں فرق کریں۔"
+    }
+  },
+  "M109": {
+    "pt-PT": {
+      "q": "Posso utilizar o IVEEM na minha monografia?",
+      "a": "Pode utilizar resultados agregados nos termos da licença. Cite a versão, formule uma questão própria e avalie identificação e limitações.",
+      "objection": "Não presuma validade causal automática."
+    },
+    "en-US": {
+      "q": "Can I use IVEEM in my undergraduate thesis?",
+      "a": "You may use aggregate results under the license. Cite the version, formulate your own question and assess identification and limitations.",
+      "objection": "Do not assume automatic causal validity."
+    },
+    "es": {
+      "q": "¿Puedo utilizar IVEEM en mi trabajo de grado?",
+      "a": "Puede utilizar resultados agregados conforme a la licencia. Cite la versión, formule una pregunta propia y evalúe identificación y limitaciones.",
+      "objection": "No suponga validez causal automática."
+    },
+    "fr": {
+      "q": "Puis-je utiliser l’IVEEM dans mon mémoire ?",
+      "a": "Vous pouvez utiliser les résultats agrégés selon la licence. Citez la version, formulez votre propre question et évaluez identification et limites.",
+      "objection": "Ne supposez pas une validité causale automatique."
+    },
+    "zh": {
+      "q": "我可以在本科论文中使用IVEEM吗？",
+      "a": "可依据许可证使用汇总结果。引用版本、提出自己的研究问题并评价识别与局限。",
+      "objection": "不要自动假定具有因果效度。"
+    },
+    "hi": {
+      "q": "क्या मैं अपने स्नातक शोध-प्रबंध में IVEEM उपयोग कर सकता हूँ?",
+      "a": "लाइसेंस के अनुसार समग्र परिणाम उपयोग कर सकते हैं। संस्करण उद्धृत करें, अपना प्रश्न बनाएँ और पहचान व सीमाएँ जाँचें।",
+      "objection": "स्वतः कारणात्मक वैधता न मानें।"
+    },
+    "ar": {
+      "q": "هل يمكنني استخدام IVEEM في بحث تخرجي؟",
+      "a": "يمكنك استخدام النتائج المجمعة وفق الترخيص. اذكر الإصدار وصغ سؤالاً خاصاً وقيّم التحديد والقيود.",
+      "objection": "لا تفترض الصلاحية السببية تلقائياً."
+    },
+    "bn": {
+      "q": "আমি কি স্নাতক গবেষণাপত্রে IVEEM ব্যবহার করতে পারি?",
+      "a": "লাইসেন্স অনুযায়ী সমষ্টিগত ফল ব্যবহার করতে পারেন। সংস্করণ উদ্ধৃত করুন, নিজস্ব প্রশ্ন তৈরি করুন ও শনাক্তকরণ এবং সীমা মূল্যায়ন করুন।",
+      "objection": "স্বয়ংক্রিয় কার্যকারণ বৈধতা অনুমান করবেন না।"
+    },
+    "id": {
+      "q": "Bisakah saya menggunakan IVEEM untuk skripsi?",
+      "a": "Anda dapat memakai hasil agregat sesuai lisensi. Kutip versi, rumuskan pertanyaan sendiri, dan nilai identifikasi serta keterbatasan.",
+      "objection": "Jangan mengasumsikan validitas kausal otomatis."
+    },
+    "ur": {
+      "q": "کیا میں اپنے انڈرگریجویٹ مقالے میں IVEEM استعمال کر سکتا ہوں؟",
+      "a": "لائسنس کے مطابق مجموعی نتائج استعمال کر سکتے ہیں۔ نسخہ کا حوالہ دیں، اپنا سوال بنائیں اور شناخت و حدود جانچیں۔",
+      "objection": "خودکار سببی صحت فرض نہ کریں۔"
+    }
+  },
+  "M110": {
+    "pt-PT": {
+      "q": "Posso sugerir uma parceria?",
+      "a": "Envie o objetivo, o âmbito e a contribuição pretendida através do endereço eletrónico público.",
+      "objection": "Enviar uma proposta não constitui aceitação ou compromisso institucional."
+    },
+    "en-US": {
+      "q": "Can I suggest a partnership?",
+      "a": "Send the objective, scope and intended contribution through the public email address.",
+      "objection": "Submitting a proposal does not constitute acceptance or institutional commitment."
+    },
+    "es": {
+      "q": "¿Puedo sugerir una colaboración?",
+      "a": "Envíe objetivo, alcance y contribución prevista por el correo público.",
+      "objection": "Enviar una propuesta no constituye aceptación ni compromiso institucional."
+    },
+    "fr": {
+      "q": "Puis-je proposer un partenariat ?",
+      "a": "Envoyez l’objectif, le périmètre et la contribution envisagée par l’adresse électronique publique.",
+      "objection": "Envoyer une proposition ne constitue ni acceptation ni engagement institutionnel."
+    },
+    "zh": {
+      "q": "我可以提出合作建议吗？",
+      "a": "请通过公开电子邮箱发送目标、范围和拟作出的贡献。",
+      "objection": "提交提案不代表被接受或形成机构承诺。"
+    },
+    "hi": {
+      "q": "क्या मैं साझेदारी सुझा सकता हूँ?",
+      "a": "सार्वजनिक ईमेल पर उद्देश्य, दायरा और इच्छित योगदान भेजें।",
+      "objection": "प्रस्ताव भेजना स्वीकृति या संस्थागत प्रतिबद्धता नहीं है।"
+    },
+    "ar": {
+      "q": "هل يمكنني اقتراح شراكة؟",
+      "a": "أرسل الهدف والنطاق والمساهمة المقترحة إلى البريد الإلكتروني العام.",
+      "objection": "لا يشكل إرسال المقترح قبولاً أو التزاماً مؤسسياً."
+    },
+    "bn": {
+      "q": "আমি কি অংশীদারত্ব প্রস্তাব করতে পারি?",
+      "a": "প্রকাশ্য ইমেইলে উদ্দেশ্য, পরিধি ও কাঙ্ক্ষিত অবদান পাঠান।",
+      "objection": "প্রস্তাব পাঠানো গ্রহণ বা প্রাতিষ্ঠানিক অঙ্গীকার নয়।"
+    },
+    "id": {
+      "q": "Bisakah saya mengusulkan kemitraan?",
+      "a": "Kirim tujuan, cakupan dan kontribusi yang diinginkan melalui surel publik.",
+      "objection": "Pengajuan usulan bukan penerimaan atau komitmen institusional."
+    },
+    "ur": {
+      "q": "کیا میں شراکت داری تجویز کر سکتا ہوں؟",
+      "a": "عوامی ای میل کے ذریعے مقصد، دائرہ اور مطلوبہ حصہ بھیجیں۔",
+      "objection": "تجویز بھیجنا قبولیت یا ادارہ جاتی عہد نہیں۔"
+    }
+  },
+  "M111": {
+    "pt-PT": {
+      "q": "Qual é o papel da Marie?",
+      "a": "Sou a Marie, embaixadora digital do IVEEM e do percurso profissional de Lucas Luft. 🦉 Explico a investigação, facilito consultas e acolho questões. Sou uma assistente local baseada em regras.",
+      "objection": "Não sou avaliadora independente nem disponho de conhecimento ilimitado."
+    },
+    "en-US": {
+      "q": "What is Marie's role?",
+      "a": "I'm Marie, the digital ambassador of IVEEM and Lucas Luft's professional journey. 🦉 I explain the research, help with queries and welcome questions. I'm a local rule-based assistant.",
+      "objection": "I'm not an independent evaluator and do not have unlimited knowledge."
+    },
+    "es": {
+      "q": "¿Cuál es el papel de Marie?",
+      "a": "Soy Marie, embajadora digital de IVEEM y de la trayectoria profesional de Lucas Luft. 🦉 Explico la investigación, facilito consultas y recibo preguntas. Soy una asistente local basada en reglas.",
+      "objection": "No soy evaluadora independiente ni tengo conocimiento ilimitado."
+    },
+    "fr": {
+      "q": "Quel est le rôle de Marie ?",
+      "a": "Je suis Marie, ambassadrice numérique de l’IVEEM et du parcours professionnel de Lucas Luft. 🦉 J’explique la recherche, facilite les consultations et accueille les questions. Je suis une assistante locale fondée sur des règles.",
+      "objection": "Je ne suis pas évaluatrice indépendante et mes connaissances ne sont pas illimitées."
+    },
+    "zh": {
+      "q": "Marie的职责是什么？",
+      "a": "我是Marie，IVEEM及Lucas Luft职业历程的数字大使。🦉 我解释研究、协助查询并欢迎提问。我是本地运行的规则型助手。",
+      "objection": "我不是独立评估者，知识也并非无限。"
+    },
+    "hi": {
+      "q": "Marie की भूमिका क्या है?",
+      "a": "मैं Marie हूँ, IVEEM और Lucas Luft की पेशेवर यात्रा की डिजिटल प्रतिनिधि। 🦉 मैं शोध समझाती हूँ, खोज में मदद करती हूँ और प्रश्नों का स्वागत करती हूँ। मैं स्थानीय नियम-आधारित सहायक हूँ।",
+      "objection": "मैं स्वतंत्र मूल्यांकनकर्ता नहीं हूँ और मेरा ज्ञान असीमित नहीं है।"
+    },
+    "ar": {
+      "q": "ما دور Marie؟",
+      "a": "أنا Marie، السفيرة الرقمية لمشروع IVEEM والمسيرة المهنية لـLucas Luft. 🦉 أشرح البحث وأيسر الاستعلامات وأرحب بالأسئلة. وأنا مساعدة محلية قائمة على القواعد.",
+      "objection": "لست مقيّمة مستقلة ولا أملك معرفة غير محدودة."
+    },
+    "bn": {
+      "q": "Marie-এর ভূমিকা কী?",
+      "a": "আমি Marie, IVEEM ও Lucas Luft-এর পেশাগত যাত্রার ডিজিটাল দূত। 🦉 গবেষণা ব্যাখ্যা করি, অনুসন্ধানে সহায়তা করি এবং প্রশ্নকে স্বাগত জানাই। আমি স্থানীয়ভাবে চলা নিয়মভিত্তিক সহকারী।",
+      "objection": "আমি স্বাধীন মূল্যায়নকারী নই এবং আমার জ্ঞান সীমাহীন নয়।"
+    },
+    "id": {
+      "q": "Apa peran Marie?",
+      "a": "Saya Marie, duta digital IVEEM dan perjalanan profesional Lucas Luft. 🦉 Saya menjelaskan penelitian, membantu pencarian dan menyambut pertanyaan. Saya asisten lokal berbasis aturan.",
+      "objection": "Saya bukan penilai independen dan pengetahuan saya tidak tak terbatas."
+    },
+    "ur": {
+      "q": "Marie کا کردار کیا ہے؟",
+      "a": "میں Marie ہوں، IVEEM اور Lucas Luft کے پیشہ ورانہ سفر کی ڈیجیٹل سفیر۔ 🦉 تحقیق سمجھاتی ہوں، تلاش میں مدد دیتی ہوں اور سوالات کا خیر مقدم کرتی ہوں۔ میں مقامی قواعد پر مبنی معاون ہوں۔",
+      "objection": "میں آزاد جائزہ کار نہیں اور میرا علم لامحدود نہیں۔"
+    }
+  },
+  "M112": {
+    "pt-PT": {
+      "q": "A Marie é imparcial em relação ao autor?",
+      "a": "O portal é da iniciativa do autor e a minha função inclui divulgar o trabalho e o percurso profissional de Lucas Luft. Essa relação deve ser transparente.",
+      "objection": "Conheça o currículo, as fontes e o trabalho e faça a sua própria avaliação."
+    },
+    "en-US": {
+      "q": "Is Marie impartial about the author?",
+      "a": "The portal is the author's initiative and my role includes publicizing Lucas Luft's work and professional journey. This relationship should be transparent.",
+      "objection": "Review the CV, sources and work and make your own assessment."
+    },
+    "es": {
+      "q": "¿Marie es imparcial respecto al autor?",
+      "a": "El portal es iniciativa del autor y mi función incluye divulgar el trabajo y la trayectoria profesional de Lucas Luft. Esta relación debe ser transparente.",
+      "objection": "Conozca el currículo, las fuentes y el trabajo y haga su propia evaluación."
+    },
+    "fr": {
+      "q": "Marie est-elle impartiale à l’égard de l’auteur ?",
+      "a": "Le portail est une initiative de l’auteur et ma fonction inclut la diffusion du travail et du parcours professionnel de Lucas Luft. Cette relation doit être transparente.",
+      "objection": "Examinez le CV, les sources et les travaux et faites votre propre évaluation."
+    },
+    "zh": {
+      "q": "Marie对作者持中立态度吗？",
+      "a": "门户由作者发起，我的职责包括介绍Lucas Luft的工作和职业历程。这种关系应保持透明。",
+      "objection": "请了解履历、来源和研究，自行评价。"
+    },
+    "hi": {
+      "q": "क्या Marie लेखक के बारे में निष्पक्ष है?",
+      "a": "पोर्टल लेखक की पहल है और मेरी भूमिका में Lucas Luft के काम और पेशेवर यात्रा का प्रसार शामिल है। यह संबंध पारदर्शी होना चाहिए।",
+      "objection": "जीवनवृत्त, स्रोत और काम देखें तथा अपना मूल्यांकन करें।"
+    },
+    "ar": {
+      "q": "هل Marie محايدة تجاه المؤلف؟",
+      "a": "الموقع مبادرة المؤلف، وتشمل وظيفتي التعريف بعمل Lucas Luft ومسيرته المهنية. وينبغي أن تكون هذه العلاقة شفافة.",
+      "objection": "اطلع على السيرة والمصادر والعمل وأجر تقييمك الخاص."
+    },
+    "bn": {
+      "q": "Marie কি লেখকের বিষয়ে নিরপেক্ষ?",
+      "a": "পোর্টাল লেখকের উদ্যোগ এবং আমার ভূমিকার মধ্যে Lucas Luft-এর কাজ ও পেশাগত যাত্রা প্রচার অন্তর্ভুক্ত। এই সম্পর্ক স্বচ্ছ হওয়া উচিত।",
+      "objection": "জীবনবৃত্তান্ত, উৎস ও কাজ দেখে নিজে মূল্যায়ন করুন।"
+    },
+    "id": {
+      "q": "Apakah Marie tidak memihak tentang penulis?",
+      "a": "Portal merupakan inisiatif penulis dan peran saya mencakup memperkenalkan karya dan perjalanan profesional Lucas Luft. Hubungan ini harus transparan.",
+      "objection": "Pelajari CV, sumber dan karya, lalu buat penilaian sendiri."
+    },
+    "ur": {
+      "q": "کیا Marie مصنف کے بارے میں غیر جانبدار ہے؟",
+      "a": "پورٹل مصنف کی پہل ہے اور میرے کردار میں Lucas Luft کے کام اور پیشہ ورانہ سفر کی تشہیر شامل ہے۔ یہ تعلق شفاف ہونا چاہیے۔",
+      "objection": "سوانح، ذرائع اور کام دیکھ کر اپنا جائزہ لیں۔"
+    }
+  },
+  "M116": {
+    "pt-PT": {
+      "q": "Qual é o legado do IVEEM?",
+      "a": "Tornar a informação económica e os métodos acessíveis, gratuitamente e de forma didática, a cidadãos, estudantes e investigadores.",
+      "objection": "Simplificar não deve distorcer a evidência."
+    },
+    "en-US": {
+      "q": "What is IVEEM's legacy?",
+      "a": "Making economic information and methods accessible, free and educational for citizens, students and researchers.",
+      "objection": "Simplification should not distort evidence."
+    },
+    "es": {
+      "q": "¿Cuál es el legado de IVEEM?",
+      "a": "Hacer accesibles la información económica y los métodos, gratuitamente y de forma didáctica, para ciudadanos, estudiantes e investigadores.",
+      "objection": "Simplificar no debe distorsionar la evidencia."
+    },
+    "fr": {
+      "q": "Quel est l’héritage de l’IVEEM ?",
+      "a": "Rendre l’information économique et les méthodes accessibles, gratuitement et de manière pédagogique, aux citoyens, étudiants et chercheurs.",
+      "objection": "Simplifier ne doit pas déformer les preuves."
+    },
+    "zh": {
+      "q": "IVEEM希望留下什么？",
+      "a": "以免费且易懂的方式，让公民、学生和研究人员获取经济信息及方法。",
+      "objection": "简化不应扭曲证据。"
+    },
+    "hi": {
+      "q": "IVEEM की विरासत क्या है?",
+      "a": "नागरिकों, छात्रों और शोधकर्ताओं को आर्थिक जानकारी और विधियाँ निःशुल्क और शिक्षाप्रद ढंग से सुलभ बनाना।",
+      "objection": "सरलीकरण से साक्ष्य विकृत नहीं होने चाहिए।"
+    },
+    "ar": {
+      "q": "ما إرث IVEEM؟",
+      "a": "إتاحة المعلومات الاقتصادية والمناهج مجاناً وبأسلوب تعليمي للمواطنين والطلاب والباحثين.",
+      "objection": "لا ينبغي أن يشوه التبسيط الأدلة."
+    },
+    "bn": {
+      "q": "IVEEM-এর উত্তরাধিকার কী?",
+      "a": "নাগরিক, শিক্ষার্থী ও গবেষকদের কাছে অর্থনৈতিক তথ্য ও পদ্ধতি বিনামূল্যে ও শিক্ষামূলকভাবে পৌঁছে দেওয়া।",
+      "objection": "সরলীকরণে প্রমাণ বিকৃত করা উচিত নয়।"
+    },
+    "id": {
+      "q": "Apa warisan IVEEM?",
+      "a": "Membuat informasi ekonomi dan metode mudah diakses, gratis dan edukatif bagi warga, mahasiswa dan peneliti.",
+      "objection": "Penyederhanaan tidak boleh mendistorsi bukti."
+    },
+    "ur": {
+      "q": "IVEEM کی میراث کیا ہے؟",
+      "a": "شہریوں، طلبہ اور محققین کے لیے معاشی معلومات اور طریقے مفت اور تدریسی انداز میں قابل رسائی بنانا۔",
+      "objection": "سادہ کرنے سے شواہد بگڑنے نہیں چاہییں۔"
+    }
+  },
+  "M118": {
+    "pt-PT": {
+      "q": "O Lucas está a escrever um livro?",
+      "a": "Lucas relata estar a escrever um livro sobre o seu percurso para transmitir às gerações futuras uma mensagem de educação, perseverança e possibilidades de transformação. Não há título, data de publicação ou disponibilidade comercial confirmados.",
+      "objection": "Não invento informações sobre uma obra em preparação."
+    },
+    "en-US": {
+      "q": "Is Lucas writing a book?",
+      "a": "Lucas reports writing a book about his life journey to convey to future generations a message of education, perseverance and possibilities for change. No title, publication date or commercial availability has been confirmed.",
+      "objection": "I do not invent information about a work in progress."
+    },
+    "es": {
+      "q": "¿Lucas está escribiendo un libro?",
+      "a": "Lucas relata estar escribiendo un libro sobre su trayectoria para transmitir a futuras generaciones un mensaje de educación, perseverancia y posibilidades de transformación. No hay título, fecha de publicación ni disponibilidad comercial confirmados.",
+      "objection": "No invento información sobre una obra en preparación."
+    },
+    "fr": {
+      "q": "Lucas écrit-il un livre ?",
+      "a": "Lucas indique écrire un livre sur son parcours afin de transmettre aux générations futures un message d’éducation, de persévérance et de possibilités de transformation. Aucun titre, date de publication ou disponibilité commerciale n’est confirmé.",
+      "objection": "Je n’invente pas d’informations sur un ouvrage en préparation."
+    },
+    "zh": {
+      "q": "Lucas正在写书吗？",
+      "a": "Lucas表示正撰写一本关于其人生历程的书，希望向后代传递教育、坚持与改变可能性的信息。书名、出版日期及商业供应情况均未确认。",
+      "objection": "我不会编造关于创作中作品的信息。"
+    },
+    "hi": {
+      "q": "क्या Lucas पुस्तक लिख रहे हैं?",
+      "a": "Lucas बताते हैं कि वे अपनी जीवन यात्रा पर पुस्तक लिख रहे हैं, ताकि भविष्य की पीढ़ियों तक शिक्षा, दृढ़ता और परिवर्तन की संभावनाओं का संदेश पहुँचे। शीर्षक, प्रकाशन तिथि या व्यावसायिक उपलब्धता की पुष्टि नहीं है।",
+      "objection": "तैयार हो रही रचना के बारे में जानकारी नहीं गढ़ती।"
+    },
+    "ar": {
+      "q": "هل يكتب Lucas كتاباً؟",
+      "a": "يذكر Lucas أنه يكتب كتاباً عن مسيرته لينقل إلى الأجيال المقبلة رسالة عن التعليم والمثابرة وإمكانات التغيير. ولم يتأكد العنوان أو تاريخ النشر أو التوفر التجاري.",
+      "objection": "لا أختلق معلومات عن عمل قيد الإعداد."
+    },
+    "bn": {
+      "q": "Lucas কি বই লিখছেন?",
+      "a": "Lucas জানান নিজের জীবনযাত্রা নিয়ে একটি বই লিখছেন, ভবিষ্যৎ প্রজন্মের কাছে শিক্ষা, অধ্যবসায় ও পরিবর্তনের সম্ভাবনার বার্তা পৌঁছাতে। শিরোনাম, প্রকাশের তারিখ বা বাণিজ্যিক প্রাপ্যতা নিশ্চিত নয়।",
+      "objection": "প্রস্তুত হতে থাকা কাজ সম্পর্কে তথ্য বানাই না।"
+    },
+    "id": {
+      "q": "Apakah Lucas sedang menulis buku?",
+      "a": "Lucas menyatakan sedang menulis buku tentang perjalanan hidupnya untuk menyampaikan pesan pendidikan, ketekunan dan kemungkinan perubahan kepada generasi mendatang. Judul, tanggal publikasi dan ketersediaan komersial belum dikonfirmasi.",
+      "objection": "Saya tidak mengarang informasi tentang karya yang masih disusun."
+    },
+    "ur": {
+      "q": "کیا Lucas کتاب لکھ رہے ہیں؟",
+      "a": "Lucas بتاتے ہیں کہ اپنی زندگی کے سفر پر کتاب لکھ رہے ہیں تاکہ آئندہ نسلوں تک تعلیم، استقامت اور تبدیلی کے امکانات کا پیغام پہنچے۔ عنوان، تاریخ اشاعت یا تجارتی دستیابی کی تصدیق نہیں۔",
+      "objection": "زیر تیاری کام کے بارے میں معلومات نہیں گھڑتی۔"
+    }
+  },
+  "M163": {
+    "pt-PT": {
+      "q": "O que faz a Marie quando não tem evidência suficiente?",
+      "a": "Sou uma assistente baseada em regras e respostas preparadas. Posso apresentar contrapontos previstos, esclarecer conceitos e indicar documentação, mas não leio artigos enviados em tempo real nem avalio livremente todas as hipóteses inéditas. Quando falta suporte, reconheço a limitação e encaminho a questão ao autor.",
+      "objection": "Uma resposta confiante não substitui a verificação. Cordialidade não significa concordância científica."
+    },
+    "en-US": {
+      "q": "What does Marie do when evidence is insufficient?",
+      "a": "I'm an assistant based on rules and prepared answers. I can present anticipated counterpoints, explain concepts and point to documentation, but I do not read submitted articles in real time or freely evaluate every novel hypothesis. When support is insufficient, I acknowledge the limitation and refer the question to the author.",
+      "objection": "A confident answer does not replace verification. Courtesy does not imply scientific agreement."
+    },
+    "es": {
+      "q": "¿Qué hace Marie cuando no hay evidencia suficiente?",
+      "a": "Soy una asistente basada en reglas y respuestas preparadas. Puedo presentar contrapuntos previstos, aclarar conceptos e indicar documentación, pero no leo artículos enviados en tiempo real ni evalúo libremente todas las hipótesis inéditas. Cuando falta respaldo, reconozco la limitación y remito la pregunta al autor.",
+      "objection": "Una respuesta segura no sustituye la verificación. La cordialidad no implica acuerdo científico."
+    },
+    "fr": {
+      "q": "Que fait Marie lorsque les preuves sont insuffisantes ?",
+      "a": "Je suis une assistante fondée sur des règles et des réponses préparées. Je peux présenter des contre-arguments prévus, expliquer les concepts et orienter vers la documentation, mais je ne lis pas les articles soumis en temps réel et n’évalue pas librement toutes les hypothèses inédites. Lorsque les éléments manquent, je reconnais la limite et renvoie la question à l’auteur.",
+      "objection": "Une réponse assurée ne remplace pas la vérification. La courtoisie n’implique pas l’accord scientifique."
+    },
+    "zh": {
+      "q": "证据不足时Marie会怎么做？",
+      "a": "我是基于规则和预先编写答案的助手。我可以提供预设的反方观点、解释概念并指向文档，但不会实时阅读提交的论文，也不能自由评估所有新假设。支持证据不足时，我会承认局限并建议向作者咨询。",
+      "objection": "自信的回答不能替代核实。友善不代表科学上的认同。"
+    },
+    "hi": {
+      "q": "पर्याप्त साक्ष्य न होने पर Marie क्या करती है?",
+      "a": "मैं नियमों और तैयार उत्तरों पर आधारित सहायक हूँ। पहले से निर्धारित प्रतितर्क, अवधारणाओं की व्याख्या और दस्तावेज़ बता सकती हूँ, लेकिन भेजे गए लेख वास्तविक समय में नहीं पढ़ती और सभी नई परिकल्पनाओं का स्वतंत्र मूल्यांकन नहीं करती। पर्याप्त आधार न होने पर सीमा स्वीकारती हूँ और लेखक से संपर्क का सुझाव देती हूँ।",
+      "objection": "आत्मविश्वासपूर्ण उत्तर सत्यापन का विकल्प नहीं। विनम्रता वैज्ञानिक सहमति नहीं है।"
+    },
+    "ar": {
+      "q": "ماذا تفعل Marie عندما لا تتوفر أدلة كافية؟",
+      "a": "أنا مساعدة تعتمد على القواعد والإجابات المعدة. يمكنني تقديم الاعتراضات المتوقعة وشرح المفاهيم والإحالة إلى الوثائق، لكنني لا أقرأ المقالات المرسلة فوراً ولا أقيم كل فرضية جديدة بحرية. وعند نقص الأدلة أعترف بالحدود وأحيل السؤال إلى المؤلف.",
+      "objection": "الإجابة الواثقة لا تغني عن التحقق. واللطف لا يعني الاتفاق العلمي."
+    },
+    "bn": {
+      "q": "যথেষ্ট প্রমাণ না থাকলে Marie কী করে?",
+      "a": "আমি নিয়ম ও প্রস্তুত উত্তরভিত্তিক সহকারী। পূর্বনির্ধারিত পাল্টা যুক্তি, ধারণার ব্যাখ্যা ও নথি নির্দেশ করতে পারি, কিন্তু পাঠানো প্রবন্ধ তাৎক্ষণিকভাবে পড়ি না বা সব নতুন অনুমান স্বাধীনভাবে মূল্যায়ন করি না। পর্যাপ্ত সমর্থন না থাকলে সীমাবদ্ধতা স্বীকার করি ও লেখকের কাছে প্রশ্ন পাঠানোর পরামর্শ দিই।",
+      "objection": "আত্মবিশ্বাসী উত্তর যাচাইয়ের বিকল্প নয়। সৌজন্য বৈজ্ঞানিক সম্মতি বোঝায় না।"
+    },
+    "id": {
+      "q": "Apa yang Marie lakukan ketika bukti tidak cukup?",
+      "a": "Saya asisten berbasis aturan dan jawaban yang disiapkan. Saya dapat memberi sanggahan yang telah diantisipasi, menjelaskan konsep dan menunjuk dokumentasi, tetapi tidak membaca artikel yang dikirim secara langsung atau menilai setiap hipotesis baru secara bebas. Ketika dukungan tidak cukup, saya mengakui keterbatasan dan mengarahkan pertanyaan kepada penulis.",
+      "objection": "Jawaban yang meyakinkan bukan pengganti verifikasi. Kesopanan bukan persetujuan ilmiah."
+    },
+    "ur": {
+      "q": "جب شواہد ناکافی ہوں تو Marie کیا کرتی ہے؟",
+      "a": "میں قواعد اور تیار جوابات پر مبنی معاون ہوں۔ پیشگی متبادل دلائل، تصورات کی وضاحت اور دستاویزات کی نشاندہی کر سکتی ہوں، مگر بھیجے گئے مضامین حقیقی وقت میں نہیں پڑھتی اور ہر نئے مفروضے کا آزاد جائزہ نہیں لیتی۔ ناکافی شواہد پر حد تسلیم کرتی ہوں اور مصنف سے رجوع کا مشورہ دیتی ہوں۔",
+      "objection": "پراعتماد جواب تصدیق کا متبادل نہیں۔ خوش اخلاقی علمی اتفاق نہیں۔"
+    }
+  }
+});
