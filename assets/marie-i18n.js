@@ -8243,3 +8243,682 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M144": {
+    "pt-PT": {
+      "q": "O que é diversidade relacionada entre atividades?",
+      "a": "Atividades relacionadas partilham competências e podem facilitar aprendizagem e mobilidade. A diversidade não relacionada pode reduzir exposição a choques comuns.",
+      "objection": "Setores relacionados também podem sofrer o mesmo choque; o HHI não distingue essas relações."
+    },
+    "en-US": {
+      "q": "What is related variety among activities?",
+      "a": "Related activities share capabilities and can facilitate learning and mobility. Unrelated variety may reduce exposure to common shocks.",
+      "objection": "Related sectors may also experience the same shock; HHI does not distinguish these relationships."
+    },
+    "es": {
+      "q": "¿Qué es la variedad relacionada entre actividades?",
+      "a": "Las actividades relacionadas comparten capacidades y pueden facilitar aprendizaje y movilidad. La variedad no relacionada puede reducir exposición a choques comunes.",
+      "objection": "Sectores relacionados también pueden sufrir el mismo choque; HHI no distingue esas relaciones."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la variété apparentée entre activités ?",
+      "a": "Les activités apparentées partagent des compétences et peuvent faciliter apprentissage et mobilité. La variété non apparentée peut réduire l’exposition aux chocs communs.",
+      "objection": "Les secteurs apparentés peuvent aussi subir un même choc ; HHI ne distingue pas ces relations."
+    },
+    "zh": {
+      "q": "什么是产业活动之间的相关多样性？",
+      "a": "相关活动共享能力，可促进学习和流动。非相关多样性可能降低共同冲击的暴露程度。",
+      "objection": "相关行业也可能遭遇同一冲击；HHI不能区分这些关系。"
+    },
+    "hi": {
+      "q": "गतिविधियों के बीच संबंधित विविधता क्या है?",
+      "a": "संबंधित गतिविधियाँ क्षमताएँ साझा करती हैं और सीखने व गतिशीलता में मदद कर सकती हैं। असंबंधित विविधता साझा झटकों का अनावरण घटा सकती है।",
+      "objection": "संबंधित क्षेत्रों को भी एक ही झटका लग सकता है; HHI इन संबंधों में अंतर नहीं करता।"
+    },
+    "ar": {
+      "q": "ما التنوع المرتبط بين الأنشطة؟",
+      "a": "تتشارك الأنشطة المرتبطة القدرات وقد تسهل التعلم والتنقل. وقد يقلل التنوع غير المرتبط التعرض للصدمات المشتركة.",
+      "objection": "قد تتعرض القطاعات المرتبطة أيضاً للصدمة نفسها؛ ولا يميز HHI هذه العلاقات."
+    },
+    "bn": {
+      "q": "কার্যক্রমের মধ্যে সম্পর্কিত বৈচিত্র্য কী?",
+      "a": "সম্পর্কিত কার্যক্রম দক্ষতা ভাগ করে এবং শেখা ও গতিশীলতা সহজ করতে পারে। অসম্পর্কিত বৈচিত্র্য যৌথ অভিঘাতের সংস্পর্শ কমাতে পারে।",
+      "objection": "সম্পর্কিত খাতও একই অভিঘাতে পড়তে পারে; HHI এই সম্পর্কগুলি আলাদা করে না।"
+    },
+    "id": {
+      "q": "Apa keragaman terkait antaraktivitas?",
+      "a": "Aktivitas terkait berbagi kemampuan dan dapat memudahkan pembelajaran dan mobilitas. Keragaman tak terkait dapat mengurangi paparan guncangan bersama.",
+      "objection": "Sektor terkait juga dapat mengalami guncangan sama; HHI tidak membedakan hubungan ini."
+    },
+    "ur": {
+      "q": "سرگرمیوں میں متعلقہ تنوع کیا ہے؟",
+      "a": "متعلقہ سرگرمیاں صلاحیتیں مشترک رکھتی ہیں اور سیکھنے اور نقل و حرکت میں سہولت دے سکتی ہیں۔ غیر متعلقہ تنوع مشترک جھٹکوں کی زد گھٹا سکتا ہے۔",
+      "objection": "متعلقہ شعبوں کو بھی ایک ہی جھٹکا لگ سکتا ہے؛ HHI ان تعلقات میں فرق نہیں کرتا۔"
+    }
+  },
+  "M145": {
+    "pt-PT": {
+      "q": "O que são economias de aglomeração?",
+      "a": "A proximidade facilita fornecedores, trabalho especializado e conhecimento, mas pode criar dependência e congestionamento.",
+      "objection": "Desconcentrar atividades não é necessariamente eficiente; compare benefícios e riscos."
+    },
+    "en-US": {
+      "q": "What are agglomeration economies?",
+      "a": "Proximity facilitates access to suppliers, specialized labor and knowledge, but may create dependence and congestion.",
+      "objection": "Dispersing activities is not necessarily efficient; compare benefits and risks."
+    },
+    "es": {
+      "q": "¿Qué son las economías de aglomeración?",
+      "a": "La proximidad facilita proveedores, trabajo especializado y conocimiento, pero puede crear dependencia y congestión.",
+      "objection": "Desconcentrar actividades no es necesariamente eficiente; compare beneficios y riesgos."
+    },
+    "fr": {
+      "q": "Que sont les économies d’agglomération ?",
+      "a": "La proximité facilite l’accès aux fournisseurs, au travail spécialisé et aux connaissances, mais peut créer dépendance et congestion.",
+      "objection": "Disperser les activités n’est pas nécessairement efficace ; comparez bénéfices et risques."
+    },
+    "zh": {
+      "q": "什么是集聚经济？",
+      "a": "地理接近有助于获得供应商、专业劳动力与知识，但也可能造成依赖和拥挤。",
+      "objection": "分散活动并不一定有效率；应比较收益和风险。"
+    },
+    "hi": {
+      "q": "समूहन की अर्थव्यवस्थाएँ क्या हैं?",
+      "a": "निकटता आपूर्तिकर्ताओं, विशेष श्रम और ज्ञान तक पहुँच आसान करती है, पर निर्भरता और भीड़ पैदा कर सकती है।",
+      "objection": "गतिविधियाँ फैलाना जरूरी नहीं कि कुशल हो; लाभ और जोखिम तुलना करें।"
+    },
+    "ar": {
+      "q": "ما اقتصاديات التكتل؟",
+      "a": "يسهل التقارب الوصول إلى الموردين والعمل المتخصص والمعرفة، لكنه قد يخلق الاعتماد والازدحام.",
+      "objection": "ليس تشتيت الأنشطة فعالاً بالضرورة؛ قارن المنافع والمخاطر."
+    },
+    "bn": {
+      "q": "সমাবেশজনিত অর্থনৈতিক সুবিধা কী?",
+      "a": "নৈকট্য সরবরাহকারী, বিশেষায়িত শ্রম ও জ্ঞানে প্রবেশ সহজ করে, কিন্তু নির্ভরতা ও জট সৃষ্টি করতে পারে।",
+      "objection": "কার্যক্রম ছড়িয়ে দেওয়া অপরিহার্যভাবে দক্ষ নয়; সুবিধা ও ঝুঁকি তুলনা করুন।"
+    },
+    "id": {
+      "q": "Apa ekonomi aglomerasi?",
+      "a": "Kedekatan memudahkan akses pemasok, tenaga kerja khusus dan pengetahuan, tetapi dapat menciptakan ketergantungan dan kemacetan.",
+      "objection": "Menyebarkan kegiatan belum tentu efisien; bandingkan manfaat dan risiko."
+    },
+    "ur": {
+      "q": "اجتماعی قربت کے معاشی فوائد کیا ہیں؟",
+      "a": "قربت سپلائرز، خصوصی محنت اور علم تک رسائی آسان کرتی ہے مگر انحصار اور ازدحام پیدا کر سکتی ہے۔",
+      "objection": "سرگرمیاں منتشر کرنا لازماً مؤثر نہیں؛ فوائد اور خطرات کا موازنہ کریں۔"
+    }
+  },
+  "M146": {
+    "pt-PT": {
+      "q": "Como difere a concentração numa grande empresa da concentração setorial?",
+      "a": "O HHI por CNAE mede a distribuição setorial dos vínculos, não por estabelecimento ou grupo económico. Um setor dominante pode ter muitas empresas ou apenas uma.",
+      "objection": "A dependência de empregadores exige dados por empresa com proteção adequada."
+    },
+    "en-US": {
+      "q": "How does concentration in one large firm differ from sectoral concentration?",
+      "a": "HHI by CNAE measures sectoral distribution of employment relationships, not by establishment or business group. A dominant sector may have many firms or just one.",
+      "objection": "Employer dependence requires firm-level data with appropriate protections."
+    },
+    "es": {
+      "q": "¿Cómo difiere la concentración en una gran empresa de la concentración sectorial?",
+      "a": "HHI por CNAE mide la distribución sectorial de relaciones laborales, no por establecimiento o grupo económico. Un sector dominante puede tener muchas empresas o una sola.",
+      "objection": "La dependencia de empleadores requiere datos por empresa con protección adecuada."
+    },
+    "fr": {
+      "q": "En quoi la concentration dans une grande entreprise diffère-t-elle de la concentration sectorielle ?",
+      "a": "HHI par CNAE mesure la répartition sectorielle des relations d’emploi, non par établissement ou groupe économique. Un secteur dominant peut compter de nombreuses entreprises ou une seule.",
+      "objection": "La dépendance aux employeurs exige des données par entreprise correctement protégées."
+    },
+    "zh": {
+      "q": "一家大型企业的集中与行业集中有何不同？",
+      "a": "按CNAE计算的HHI衡量就业关系的行业分布，而非按经营单位或企业集团分布。主导行业可能有许多企业，也可能只有一家。",
+      "objection": "衡量雇主依赖需要有适当保护的企业层面数据。"
+    },
+    "hi": {
+      "q": "एक बड़ी कंपनी में संकेंद्रण क्षेत्रगत संकेंद्रण से कैसे अलग है?",
+      "a": "CNAE के अनुसार HHI रोजगार संबंधों का क्षेत्रगत वितरण मापता है, प्रतिष्ठान या आर्थिक समूह के अनुसार नहीं। प्रमुख क्षेत्र में कई कंपनियाँ या केवल एक हो सकती है।",
+      "objection": "नियोक्ता निर्भरता के लिए उचित संरक्षण वाला कंपनी-स्तरीय डेटा चाहिए।"
+    },
+    "ar": {
+      "q": "كيف يختلف التركز في شركة كبيرة عن التركز القطاعي؟",
+      "a": "يقيس HHI حسب CNAE التوزيع القطاعي لعلاقات العمل لا حسب المنشأة أو المجموعة الاقتصادية. وقد يضم القطاع المهيمن شركات كثيرة أو واحدة فقط.",
+      "objection": "يتطلب الاعتماد على أصحاب العمل بيانات الشركات مع الحماية المناسبة."
+    },
+    "bn": {
+      "q": "একটি বড় প্রতিষ্ঠানে কেন্দ্রীভবন খাতগত কেন্দ্রীভবন থেকে কীভাবে আলাদা?",
+      "a": "CNAE অনুযায়ী HHI কর্মসংস্থান সম্পর্কের খাতগত বণ্টন মাপে, প্রতিষ্ঠান বা অর্থনৈতিক গোষ্ঠী অনুযায়ী নয়। প্রধান খাতে বহু প্রতিষ্ঠান বা মাত্র একটি থাকতে পারে।",
+      "objection": "নিয়োগকর্তার ওপর নির্ভরতা মাপতে যথাযথ সুরক্ষিত প্রতিষ্ঠানভিত্তিক উপাত্ত দরকার।"
+    },
+    "id": {
+      "q": "Bagaimana konsentrasi pada satu perusahaan besar berbeda dari konsentrasi sektoral?",
+      "a": "HHI menurut CNAE mengukur distribusi sektoral hubungan kerja, bukan menurut unit usaha atau kelompok ekonomi. Sektor dominan bisa memiliki banyak perusahaan atau hanya satu.",
+      "objection": "Ketergantungan pemberi kerja memerlukan data tingkat perusahaan dengan perlindungan tepat."
+    },
+    "ur": {
+      "q": "ایک بڑی کمپنی میں ارتکاز شعبہ جاتی ارتکاز سے کیسے مختلف ہے؟",
+      "a": "CNAE کے لحاظ سے HHI روزگاری تعلقات کی شعبہ جاتی تقسیم ناپتا ہے، ادارے یا معاشی گروپ کے لحاظ سے نہیں۔ غالب شعبے میں بہت سی کمپنیاں یا صرف ایک ہو سکتی ہے۔",
+      "objection": "آجروں پر انحصار کے لیے مناسب تحفظ کے ساتھ کمپنی سطح کا ڈیٹا چاہیے۔"
+    }
+  },
+  "M147": {
+    "pt-PT": {
+      "q": "O que é um encadeamento produtivo local?",
+      "a": "Os encadeamentos são relações de compra, venda e dependência entre atividades. Choques numa indústria podem atingir fornecedores e serviços locais.",
+      "objection": "O IVEEM não estima multiplicadores nem fluxos completos entre setores."
+    },
+    "en-US": {
+      "q": "What are local production linkages?",
+      "a": "Linkages are purchasing, selling and dependency relationships among activities. Shocks in an industry may affect suppliers and local services.",
+      "objection": "IVEEM does not estimate multipliers or complete intersectoral flows."
+    },
+    "es": {
+      "q": "¿Qué es un encadenamiento productivo local?",
+      "a": "Son relaciones de compra, venta y dependencia entre actividades. Choques en una industria pueden afectar a proveedores y servicios locales.",
+      "objection": "IVEEM no estima multiplicadores ni flujos completos entre sectores."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’un lien productif local ?",
+      "a": "Les liens sont des relations d’achat, de vente et de dépendance entre activités. Les chocs dans une industrie peuvent toucher fournisseurs et services locaux.",
+      "objection": "L’IVEEM n’estime ni multiplicateurs ni flux intersectoriels complets."
+    },
+    "zh": {
+      "q": "什么是地方生产关联？",
+      "a": "生产关联是活动之间的购买、销售和依赖关系。某行业的冲击可能影响供应商和本地服务。",
+      "objection": "IVEEM不估计乘数或完整的行业间流量。"
+    },
+    "hi": {
+      "q": "स्थानीय उत्पादन संबंध क्या हैं?",
+      "a": "गतिविधियों के बीच खरीद, बिक्री और निर्भरता के संबंध हैं। एक उद्योग के झटके आपूर्तिकर्ताओं और स्थानीय सेवाओं को प्रभावित कर सकते हैं।",
+      "objection": "IVEEM गुणक या पूर्ण अंतरक्षेत्रीय प्रवाह का अनुमान नहीं लगाता।"
+    },
+    "ar": {
+      "q": "ما الروابط الإنتاجية المحلية؟",
+      "a": "هي علاقات الشراء والبيع والاعتماد بين الأنشطة. وقد تؤثر صدمات صناعة في الموردين والخدمات المحلية.",
+      "objection": "لا يقدر IVEEM المضاعفات أو التدفقات الكاملة بين القطاعات."
+    },
+    "bn": {
+      "q": "স্থানীয় উৎপাদন সংযোগ কী?",
+      "a": "কার্যক্রমের মধ্যে ক্রয়, বিক্রয় ও নির্ভরতার সম্পর্ক। একটি শিল্পের অভিঘাত সরবরাহকারী ও স্থানীয় সেবায় প্রভাব ফেলতে পারে।",
+      "objection": "IVEEM গুণক বা পূর্ণ আন্তঃখাত প্রবাহ অনুমান করে না।"
+    },
+    "id": {
+      "q": "Apa keterkaitan produksi lokal?",
+      "a": "Hubungan pembelian, penjualan dan ketergantungan antaraktivitas. Guncangan dalam suatu industri dapat memengaruhi pemasok dan layanan lokal.",
+      "objection": "IVEEM tidak memperkirakan pengganda atau arus antarsektor lengkap."
+    },
+    "ur": {
+      "q": "مقامی پیداواری روابط کیا ہیں؟",
+      "a": "سرگرمیوں کے درمیان خرید، فروخت اور انحصار کے تعلقات ہیں۔ ایک صنعت کا جھٹکا سپلائرز اور مقامی خدمات کو متاثر کر سکتا ہے۔",
+      "objection": "IVEEM ضربی اثرات یا شعبوں کے درمیان مکمل بہاؤ کا تخمینہ نہیں لگاتا۔"
+    }
+  },
+  "M148": {
+    "pt-PT": {
+      "q": "Uma transferência pública pode funcionar como estabilizador?",
+      "a": "Transferências previsíveis podem sustentar serviços e amortecer a queda das receitas próprias. A estabilidade depende das regras e bases de arrecadação.",
+      "objection": "Dependência fiscal e volatilidade são conceitos distintos; FF não mede capacidade financeira imediata."
+    },
+    "en-US": {
+      "q": "Can a public transfer act as a stabilizer?",
+      "a": "Predictable transfers can sustain services and cushion falling own-source revenues. Stability depends on rules and revenue bases.",
+      "objection": "Fiscal dependence and volatility are distinct; FF does not measure immediate financial capacity."
+    },
+    "es": {
+      "q": "¿Una transferencia pública puede funcionar como estabilizador?",
+      "a": "Las transferencias previsibles pueden sostener servicios y amortiguar la caída de ingresos propios. La estabilidad depende de reglas y bases de recaudación.",
+      "objection": "Dependencia fiscal y volatilidad son conceptos distintos; FF no mide capacidad financiera inmediata."
+    },
+    "fr": {
+      "q": "Un transfert public peut-il servir de stabilisateur ?",
+      "a": "Les transferts prévisibles peuvent soutenir les services et amortir la baisse des recettes propres. La stabilité dépend des règles et des bases de recettes.",
+      "objection": "Dépendance budgétaire et volatilité sont distinctes ; FF ne mesure pas la capacité financière immédiate."
+    },
+    "zh": {
+      "q": "公共转移支付能发挥稳定器作用吗？",
+      "a": "可预测的转移支付可以维持服务并缓冲自有收入下降。稳定性取决于规则和收入基础。",
+      "objection": "财政依赖与波动性不同；FF不衡量即时财务能力。"
+    },
+    "hi": {
+      "q": "क्या सार्वजनिक हस्तांतरण स्थिरकारी हो सकता है?",
+      "a": "पूर्वानुमेय हस्तांतरण सेवाएँ बनाए रख सकते हैं और स्वयं के राजस्व में गिरावट कम कर सकते हैं। स्थिरता नियमों और राजस्व आधार पर निर्भर है।",
+      "objection": "राजकोषीय निर्भरता और अस्थिरता अलग हैं; FF तत्काल वित्तीय क्षमता नहीं मापता।"
+    },
+    "ar": {
+      "q": "هل يمكن للتحويل العام أن يعمل كمثبت؟",
+      "a": "قد تدعم التحويلات المتوقعة الخدمات وتخفف انخفاض الإيرادات الذاتية. ويعتمد الاستقرار على القواعد وقواعد التحصيل.",
+      "objection": "الاعتماد المالي والتقلب مفهومان مختلفان؛ ولا يقيس FF القدرة المالية الفورية."
+    },
+    "bn": {
+      "q": "সরকারি হস্তান্তর কি স্থিতিকারক হতে পারে?",
+      "a": "পূর্বানুমেয় হস্তান্তর সেবা বজায় রাখতে ও নিজস্ব রাজস্বের পতন সামলাতে পারে। স্থিতিশীলতা নিয়ম ও রাজস্বভিত্তির ওপর নির্ভর করে।",
+      "objection": "রাজস্ব নির্ভরতা ও অস্থিরতা পৃথক ধারণা; FF তাৎক্ষণিক আর্থিক সক্ষমতা মাপে না।"
+    },
+    "id": {
+      "q": "Bisakah transfer publik berfungsi sebagai stabilisator?",
+      "a": "Transfer yang dapat diprediksi dapat menopang layanan dan meredam penurunan pendapatan sendiri. Stabilitas bergantung pada aturan dan basis penerimaan.",
+      "objection": "Ketergantungan fiskal dan volatilitas berbeda; FF tidak mengukur kapasitas finansial segera."
+    },
+    "ur": {
+      "q": "کیا سرکاری منتقلی استحکام فراہم کر سکتی ہے؟",
+      "a": "قابل پیش گوئی منتقلیاں خدمات قائم رکھ سکتی اور اپنی آمدنی میں کمی کا اثر گھٹا سکتی ہیں۔ استحکام قواعد اور آمدنی کی بنیادوں پر منحصر ہے۔",
+      "objection": "مالیاتی انحصار اور اتار چڑھاؤ الگ تصورات ہیں؛ FF فوری مالی صلاحیت نہیں ناپتا۔"
+    }
+  },
+  "M149": {
+    "pt-PT": {
+      "q": "Porque são diferentes a capacidade fiscal e o esforço tributário?",
+      "a": "A capacidade depende da base económica e das regras. O esforço descreve quanto dessa capacidade é mobilizado. A receita observada combina fatores administrativos e conjunturais.",
+      "objection": "Não atribua fragilidade à incompetência dos gestores sem evidência."
+    },
+    "en-US": {
+      "q": "Why are fiscal capacity and tax effort different?",
+      "a": "Capacity depends on the economic base and rules. Effort describes how much of that capacity is mobilized. Observed revenue combines administrative and cyclical factors.",
+      "objection": "Do not attribute fragility to managers' incompetence without evidence."
+    },
+    "es": {
+      "q": "¿Por qué son diferentes capacidad fiscal y esfuerzo tributario?",
+      "a": "La capacidad depende de la base económica y las reglas. El esfuerzo describe cuánto de esa capacidad se moviliza. Los ingresos observados combinan factores administrativos y coyunturales.",
+      "objection": "No atribuya fragilidad a incompetencia de gestores sin evidencia."
+    },
+    "fr": {
+      "q": "Pourquoi capacité fiscale et effort fiscal diffèrent-ils ?",
+      "a": "La capacité dépend de la base économique et des règles. L’effort décrit la part de cette capacité mobilisée. Les recettes observées combinent facteurs administratifs et conjoncturels.",
+      "objection": "N’attribuez pas la fragilité à l’incompétence des responsables sans preuve."
+    },
+    "zh": {
+      "q": "为什么财政能力与税收努力不同？",
+      "a": "财政能力取决于经济基础和规则；税收努力描述该能力被动员的程度。观测收入由行政和经济周期因素共同决定。",
+      "objection": "无证据不应将脆弱性归因于管理者无能。"
+    },
+    "hi": {
+      "q": "राजकोषीय क्षमता और कर प्रयास अलग क्यों हैं?",
+      "a": "क्षमता आर्थिक आधार और नियमों पर निर्भर है। प्रयास बताता है कि उस क्षमता का कितना हिस्सा जुटाया गया। देखा गया राजस्व प्रशासनिक और चक्रीय कारकों का मेल है।",
+      "objection": "बिना साक्ष्य कमजोरी को प्रबंधकों की अक्षमता से न जोड़ें।"
+    },
+    "ar": {
+      "q": "لماذا تختلف القدرة المالية والجهد الضريبي؟",
+      "a": "تعتمد القدرة على القاعدة الاقتصادية والقواعد. ويصف الجهد مقدار ما يُعبأ من تلك القدرة. وتجمع الإيرادات المرصودة عوامل إدارية وظرفية.",
+      "objection": "لا تعز الهشاشة إلى عدم كفاءة المسؤولين دون دليل."
+    },
+    "bn": {
+      "q": "রাজস্ব সক্ষমতা ও কর প্রচেষ্টা কেন আলাদা?",
+      "a": "সক্ষমতা অর্থনৈতিক ভিত্তি ও নিয়মের ওপর নির্ভর করে। প্রচেষ্টা বোঝায় তার কতটা কাজে লাগানো হয়েছে। পর্যবেক্ষিত রাজস্ব প্রশাসনিক ও চক্রগত কারণের সমন্বয়।",
+      "objection": "প্রমাণ ছাড়া দুর্বলতাকে পরিচালকদের অদক্ষতার ফল বলবেন না।"
+    },
+    "id": {
+      "q": "Mengapa kapasitas fiskal dan upaya pajak berbeda?",
+      "a": "Kapasitas bergantung pada basis ekonomi dan aturan. Upaya menggambarkan berapa banyak kapasitas dimobilisasi. Pendapatan teramati menggabungkan faktor administratif dan siklis.",
+      "objection": "Jangan mengaitkan kerapuhan dengan ketidakmampuan pengelola tanpa bukti."
+    },
+    "ur": {
+      "q": "مالیاتی صلاحیت اور ٹیکس کوشش مختلف کیوں ہیں؟",
+      "a": "صلاحیت معاشی بنیاد اور قواعد پر منحصر ہے۔ کوشش بتاتی ہے اس صلاحیت کا کتنا حصہ بروئے کار آیا۔ مشاہدہ شدہ آمدنی انتظامی اور دورانی عوامل کا مجموعہ ہے۔",
+      "objection": "بغیر شواہد کمزوری کو منتظمین کی نااہلی سے منسوب نہ کریں۔"
+    }
+  },
+  "M150": {
+    "pt-PT": {
+      "q": "O IVEEM mede a liquidez da autarquia?",
+      "a": "FF é estrutural, não um balanço de liquidez, dívida ou solvência. Consulte demonstrações fiscais, disponibilidades e passivos para avaliar obrigações.",
+      "objection": "Não diagnostique insolvência apenas pelo índice."
+    },
+    "en-US": {
+      "q": "Does IVEEM measure municipal liquidity?",
+      "a": "FF is structural, not a statement of liquidity, debt or solvency. Examine fiscal statements, cash and liabilities to assess obligations.",
+      "objection": "Do not diagnose insolvency from the index alone."
+    },
+    "es": {
+      "q": "¿IVEEM mide la liquidez municipal?",
+      "a": "FF es estructural, no un balance de liquidez, deuda o solvencia. Consulte estados fiscales, efectivo y pasivos para evaluar obligaciones.",
+      "objection": "No diagnostique insolvencia solo por el índice."
+    },
+    "fr": {
+      "q": "L’IVEEM mesure-t-il la liquidité de la commune ?",
+      "a": "FF est structurelle, non un état de liquidité, dette ou solvabilité. Consultez états budgétaires, trésorerie et passifs pour évaluer les obligations.",
+      "objection": "Ne diagnostiquez pas l’insolvabilité à partir du seul indice."
+    },
+    "zh": {
+      "q": "IVEEM衡量市镇政府流动性吗？",
+      "a": "FF是结构性指标，而非流动性、债务或偿付能力报表。应查阅财政报表、现金及负债来评估偿付义务。",
+      "objection": "不要仅凭指数诊断资不抵债。"
+    },
+    "hi": {
+      "q": "क्या IVEEM नगरपालिका की तरलता मापता है?",
+      "a": "FF संरचनात्मक है, तरलता, ऋण या भुगतान क्षमता का विवरण नहीं। दायित्व जाँचने के लिए राजकोषीय विवरण, नकदी और देनदारियाँ देखें।",
+      "objection": "केवल सूचकांक से दिवालियापन का निदान न करें।"
+    },
+    "ar": {
+      "q": "هل يقيس IVEEM سيولة البلدية؟",
+      "a": "FF مقياس هيكلي لا بيان للسيولة أو الدين أو الملاءة. راجع القوائم المالية والنقد والالتزامات لتقييم الواجبات المالية.",
+      "objection": "لا تشخص الإعسار بالمؤشر وحده."
+    },
+    "bn": {
+      "q": "IVEEM কি পৌরসভার তারল্য মাপে?",
+      "a": "FF কাঠামোগত, তারল্য, ঋণ বা সচ্ছলতার বিবরণ নয়। দায় মূল্যায়নে রাজস্ব বিবরণী, নগদ ও দায়সমূহ দেখুন।",
+      "objection": "শুধু সূচক দিয়ে দেউলিয়াত্ব নির্ণয় করবেন না।"
+    },
+    "id": {
+      "q": "Apakah IVEEM mengukur likuiditas pemerintah munisipalitas?",
+      "a": "FF bersifat struktural, bukan neraca likuiditas, utang atau solvabilitas. Periksa laporan fiskal, kas dan kewajiban untuk menilai tanggungan.",
+      "objection": "Jangan mendiagnosis insolvensi dari indeks saja."
+    },
+    "ur": {
+      "q": "کیا IVEEM بلدیہ کی نقدی صلاحیت ناپتا ہے؟",
+      "a": "FF ساختی پیمائش ہے، نقدی، قرض یا ادائیگی کی اہلیت کا حساب نہیں۔ ذمہ داریوں کی جانچ کے لیے مالیاتی گوشوارے، نقدی اور واجبات دیکھیں۔",
+      "objection": "صرف اشاریے سے دیوالیہ پن کی تشخیص نہ کریں۔"
+    }
+  },
+  "M151": {
+    "pt-PT": {
+      "q": "É sempre desejável aumentar as receitas próprias?",
+      "a": "As receitas próprias podem ampliar autonomia, mas os tributos têm custos distributivos e económicos. Alternativas incluem melhorar cadastro, conformidade e eficiência, respeitando a lei.",
+      "objection": "Avalie bem-estar, equidade e custo, não só o índice."
+    },
+    "en-US": {
+      "q": "Is increasing own-source revenues always desirable?",
+      "a": "Own-source revenues can expand autonomy, but taxation has distributional and economic costs. Alternatives include improving registries, compliance and efficiency while respecting the law.",
+      "objection": "Assess welfare, equity and cost, not only the index."
+    },
+    "es": {
+      "q": "¿Aumentar los ingresos propios es siempre deseable?",
+      "a": "Pueden ampliar la autonomía, pero los tributos tienen costes distributivos y económicos. Las alternativas incluyen mejorar registros, cumplimiento y eficiencia, respetando la ley.",
+      "objection": "Evalúe bienestar, equidad y coste, no solo el índice."
+    },
+    "fr": {
+      "q": "Augmenter les recettes propres est-il toujours souhaitable ?",
+      "a": "Elles peuvent accroître l’autonomie, mais les prélèvements ont des coûts distributifs et économiques. D’autres options incluent l’amélioration des registres, de la conformité et de l’efficacité dans le respect de la loi.",
+      "objection": "Évaluez bien-être, équité et coût, non le seul indice."
+    },
+    "zh": {
+      "q": "增加自有收入总是可取的吗？",
+      "a": "自有收入可能提高自主性，但税收具有分配和经济成本。替代措施包括依法改善登记、合规和效率。",
+      "objection": "应评价福祉、公平及成本，而非仅关注指数。"
+    },
+    "hi": {
+      "q": "क्या स्वयं के राजस्व बढ़ाना हमेशा वांछनीय है?",
+      "a": "स्वयं के राजस्व स्वायत्तता बढ़ा सकते हैं, पर करों की वितरणात्मक और आर्थिक लागत होती है। कानून का पालन करते हुए पंजीकरण, अनुपालन और दक्षता में सुधार विकल्प हैं।",
+      "objection": "कल्याण, समानता और लागत जाँचें, केवल सूचकांक नहीं।"
+    },
+    "ar": {
+      "q": "هل زيادة الإيرادات الذاتية مرغوبة دائماً؟",
+      "a": "قد توسع الاستقلالية، لكن الضرائب لها تكاليف توزيعية واقتصادية. وتشمل البدائل تحسين السجلات والامتثال والكفاءة مع احترام القانون.",
+      "objection": "قيّم الرفاه والإنصاف والتكلفة لا المؤشر وحده."
+    },
+    "bn": {
+      "q": "নিজস্ব রাজস্ব বাড়ানো কি সব সময় কাম্য?",
+      "a": "নিজস্ব রাজস্ব স্বায়ত্তশাসন বাড়াতে পারে, কিন্তু করের বণ্টনগত ও অর্থনৈতিক ব্যয় আছে। আইন মেনে নিবন্ধন, অনুবর্তিতা ও দক্ষতা উন্নত করা বিকল্প।",
+      "objection": "শুধু সূচক নয়, কল্যাণ, ন্যায্যতা ও ব্যয় মূল্যায়ন করুন।"
+    },
+    "id": {
+      "q": "Apakah meningkatkan pendapatan sendiri selalu diinginkan?",
+      "a": "Pendapatan sendiri dapat memperluas otonomi, tetapi pajak memiliki biaya distributif dan ekonomi. Alternatif termasuk memperbaiki registrasi, kepatuhan dan efisiensi sesuai hukum.",
+      "objection": "Nilai kesejahteraan, keadilan dan biaya, bukan hanya indeks."
+    },
+    "ur": {
+      "q": "کیا اپنی آمدنی بڑھانا ہمیشہ مطلوب ہے؟",
+      "a": "اپنی آمدنی خودمختاری بڑھا سکتی ہے مگر ٹیکس کے تقسیمی اور معاشی اخراجات ہیں۔ قانون کا احترام کرتے ہوئے رجسٹری، تعمیل اور کارکردگی بہتر کرنا متبادل ہیں۔",
+      "objection": "صرف اشاریہ نہیں، فلاح، انصاف اور لاگت جانچیں۔"
+    }
+  },
+  "M152": {
+    "pt-PT": {
+      "q": "Diversificar mercados de exportação reduz todos os riscos?",
+      "a": "Diversificar destinos pode reduzir a dependência de compradores, mas não elimina choques comuns de preços, logística ou procura. Diversificar produtos é outra dimensão.",
+      "objection": "Observe a composição e os destinos das exportações; DEXT não mede todo o risco específico."
+    },
+    "en-US": {
+      "q": "Does diversifying export markets reduce all risks?",
+      "a": "Diversifying destinations can reduce buyer dependence, but does not eliminate common price, logistics or demand shocks. Product diversification is another dimension.",
+      "objection": "Examine export composition and destinations; DEXT does not measure every specific risk."
+    },
+    "es": {
+      "q": "¿Diversificar mercados de exportación reduce todos los riesgos?",
+      "a": "Diversificar destinos puede reducir dependencia de compradores, pero no elimina choques comunes de precios, logística o demanda. Diversificar productos es otra dimensión.",
+      "objection": "Observe composición y destinos de exportaciones; DEXT no mide todo riesgo específico."
+    },
+    "fr": {
+      "q": "Diversifier les marchés d’exportation réduit-il tous les risques ?",
+      "a": "Diversifier les destinations peut réduire la dépendance aux acheteurs, mais n’élimine pas les chocs communs de prix, logistique ou demande. La diversification des produits est une autre dimension.",
+      "objection": "Examinez composition et destinations des exportations ; DEXT ne mesure pas chaque risque spécifique."
+    },
+    "zh": {
+      "q": "出口市场多样化能降低所有风险吗？",
+      "a": "出口目的地多样化可能降低对买家的依赖，但不能消除共同价格、物流或需求冲击。产品多样化是另一维度。",
+      "objection": "应查看出口构成与目的地；DEXT不衡量所有特定风险。"
+    },
+    "hi": {
+      "q": "क्या निर्यात बाजार विविधीकृत करना सभी जोखिम घटाता है?",
+      "a": "गंतव्य विविधीकरण खरीदार पर निर्भरता घटा सकता है, लेकिन साझा कीमत, लॉजिस्टिक्स या मांग झटके समाप्त नहीं करता। उत्पाद विविधीकरण अलग आयाम है।",
+      "objection": "निर्यात की संरचना और गंतव्य देखें; DEXT हर विशिष्ट जोखिम नहीं मापता।"
+    },
+    "ar": {
+      "q": "هل يقلل تنويع أسواق التصدير جميع المخاطر؟",
+      "a": "قد يقلل تنويع الوجهات الاعتماد على المشترين لكنه لا يزيل الصدمات المشتركة للأسعار أو الخدمات اللوجستية أو الطلب. وتنويع المنتجات بُعد آخر.",
+      "objection": "افحص تركيب الصادرات ووجهاتها؛ لا يقيس DEXT كل خطر محدد."
+    },
+    "bn": {
+      "q": "রপ্তানি বাজার বৈচিত্র্যময় করলে কি সব ঝুঁকি কমে?",
+      "a": "গন্তব্য বৈচিত্র্য ক্রেতার ওপর নির্ভরতা কমাতে পারে, কিন্তু যৌথ মূল্য, সরবরাহ বা চাহিদা অভিঘাত দূর করে না। পণ্য বৈচিত্র্য অন্য মাত্রা।",
+      "objection": "রপ্তানির গঠন ও গন্তব্য দেখুন; DEXT সব নির্দিষ্ট ঝুঁকি মাপে না।"
+    },
+    "id": {
+      "q": "Apakah diversifikasi pasar ekspor mengurangi semua risiko?",
+      "a": "Diversifikasi tujuan dapat mengurangi ketergantungan pada pembeli, tetapi tidak menghilangkan guncangan bersama harga, logistik atau permintaan. Diversifikasi produk dimensi lain.",
+      "objection": "Periksa komposisi dan tujuan ekspor; DEXT tidak mengukur semua risiko spesifik."
+    },
+    "ur": {
+      "q": "کیا برآمدی منڈیوں کا تنوع تمام خطرات گھٹاتا ہے؟",
+      "a": "منزلوں کا تنوع خریداروں پر انحصار گھٹا سکتا ہے مگر مشترک قیمت، نقل و حمل یا طلب کے جھٹکے ختم نہیں کرتا۔ مصنوعات کا تنوع الگ بُعد ہے۔",
+      "objection": "برآمدات کی ساخت اور منزلیں دیکھیں؛ DEXT ہر مخصوص خطرہ نہیں ناپتا۔"
+    }
+  },
+  "M153": {
+    "pt-PT": {
+      "q": "Como afetam os preços internacionais uma economia exportadora?",
+      "a": "Os preços afetam a receita das exportações mesmo com volume constante. Os efeitos sobre produção, emprego e arrecadação dependem de contratos, custos, câmbio e encadeamentos.",
+      "objection": "Uma variação do valor exportado não prova mudança de volume ou causalidade."
+    },
+    "en-US": {
+      "q": "How do international prices affect an exporting economy?",
+      "a": "Prices affect export revenue even with constant volume. Effects on production, jobs and revenues depend on contracts, costs, exchange rates and linkages.",
+      "objection": "A change in export value does not prove a volume change or causality."
+    },
+    "es": {
+      "q": "¿Cómo afectan los precios internacionales a una economía exportadora?",
+      "a": "Afectan ingresos de exportación incluso con volumen constante. Los efectos en producción, empleo y recaudación dependen de contratos, costes, tipo de cambio y encadenamientos.",
+      "objection": "Variar el valor exportado no demuestra cambio de volumen ni causalidad."
+    },
+    "fr": {
+      "q": "Comment les prix internationaux affectent-ils une économie exportatrice ?",
+      "a": "Ils affectent les recettes d’exportation même à volume constant. Les effets sur production, emploi et recettes fiscales dépendent des contrats, coûts, changes et liens productifs.",
+      "objection": "Une variation de la valeur exportée ne prouve ni variation du volume ni causalité."
+    },
+    "zh": {
+      "q": "国际价格如何影响出口经济？",
+      "a": "即使出口数量不变，价格也影响出口收入。对生产、就业和税收的影响取决于合同、成本、汇率与生产关联。",
+      "objection": "出口额变化不能证明数量变化或因果关系。"
+    },
+    "hi": {
+      "q": "अंतरराष्ट्रीय कीमतें निर्यात अर्थव्यवस्था को कैसे प्रभावित करती हैं?",
+      "a": "स्थिर मात्रा पर भी कीमतें निर्यात आय को प्रभावित करती हैं। उत्पादन, रोजगार और राजस्व पर प्रभाव अनुबंध, लागत, विनिमय दर और उत्पादन संबंध पर निर्भर हैं।",
+      "objection": "निर्यात मूल्य बदलना मात्रा बदलाव या कारणात्मकता सिद्ध नहीं करता।"
+    },
+    "ar": {
+      "q": "كيف تؤثر الأسعار الدولية في اقتصاد مصدر؟",
+      "a": "تؤثر الأسعار في إيرادات التصدير حتى مع ثبات الحجم. وتعتمد الآثار على الإنتاج والعمل والتحصيل على العقود والتكاليف وسعر الصرف والروابط الإنتاجية.",
+      "objection": "لا يثبت تغير قيمة الصادرات تغير الحجم أو السببية."
+    },
+    "bn": {
+      "q": "আন্তর্জাতিক মূল্য রপ্তানিকারক অর্থনীতিতে কীভাবে প্রভাব ফেলে?",
+      "a": "পরিমাণ স্থির থাকলেও মূল্য রপ্তানি আয়ে প্রভাব ফেলে। উৎপাদন, কর্মসংস্থান ও রাজস্বের প্রভাব চুক্তি, ব্যয়, বিনিময় হার ও উৎপাদন সংযোগের ওপর নির্ভর করে।",
+      "objection": "রপ্তানি মূল্য বদল পরিমাণ বদল বা কার্যকারণ প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Bagaimana harga internasional memengaruhi ekonomi eksportir?",
+      "a": "Harga memengaruhi pendapatan ekspor meskipun volume tetap. Dampak pada produksi, pekerjaan dan penerimaan bergantung pada kontrak, biaya, kurs dan keterkaitan.",
+      "objection": "Perubahan nilai ekspor tidak membuktikan perubahan volume atau kausalitas."
+    },
+    "ur": {
+      "q": "بین الاقوامی قیمتیں برآمدی معیشت کو کیسے متاثر کرتی ہیں؟",
+      "a": "مقدار برقرار ہو تب بھی قیمتیں برآمدی آمدنی متاثر کرتی ہیں۔ پیداوار، روزگار اور آمدنی پر اثر معاہدوں، لاگت، شرح مبادلہ اور پیداواری روابط پر منحصر ہے۔",
+      "objection": "برآمدی قدر میں تبدیلی مقدار کی تبدیلی یا سببیت ثابت نہیں کرتی۔"
+    }
+  },
+  "M154": {
+    "pt-PT": {
+      "q": "Porque é heterogénea a exposição cambial das empresas?",
+      "a": "A depreciação pode elevar receitas em reais dos exportadores, mas também custos de insumos importados e dívidas em moeda estrangeira. O efeito depende de contratos e quantidades.",
+      "objection": "DEXT não identifica exposição cambial líquida por empresa."
+    },
+    "en-US": {
+      "q": "Why does exchange-rate exposure vary among firms?",
+      "a": "Depreciation may increase exporters' revenue in reais, but also the cost of imported inputs and foreign-currency debts. Effects depend on contracts and quantities.",
+      "objection": "DEXT does not identify net currency exposure by firm."
+    },
+    "es": {
+      "q": "¿Por qué es heterogénea la exposición cambiaria empresarial?",
+      "a": "La depreciación puede elevar ingresos en reales de exportadores, pero también costes de insumos importados y deudas en moneda extranjera. El efecto depende de contratos y cantidades.",
+      "objection": "DEXT no identifica exposición cambiaria neta por empresa."
+    },
+    "fr": {
+      "q": "Pourquoi l’exposition au change varie-t-elle entre entreprises ?",
+      "a": "La dépréciation peut accroître les recettes en réaux des exportateurs, mais aussi le coût des intrants importés et des dettes en devises. L’effet dépend des contrats et quantités.",
+      "objection": "DEXT n’identifie pas l’exposition nette au change par entreprise."
+    },
+    "zh": {
+      "q": "为什么企业汇率暴露具有异质性？",
+      "a": "货币贬值可能增加出口商以雷亚尔计的收入，也可能增加进口投入品成本和外币债务负担。效应取决于合同和数量。",
+      "objection": "DEXT不能识别企业净汇率暴露。"
+    },
+    "hi": {
+      "q": "कंपनियों का विनिमय दर अनावरण भिन्न क्यों है?",
+      "a": "मुद्रा अवमूल्यन निर्यातकों की रियाल आय बढ़ा सकता है, लेकिन आयातित इनपुट और विदेशी मुद्रा ऋण की लागत भी। प्रभाव अनुबंध और मात्रा पर निर्भर है।",
+      "objection": "DEXT कंपनी का शुद्ध मुद्रा अनावरण नहीं पहचानता।"
+    },
+    "ar": {
+      "q": "لماذا يختلف التعرض لسعر الصرف بين الشركات؟",
+      "a": "قد يزيد انخفاض العملة إيرادات المصدرين بالريال، لكنه يزيد أيضاً تكلفة المدخلات المستوردة والديون بالعملة الأجنبية. ويعتمد الأثر على العقود والكميات.",
+      "objection": "لا يحدد DEXT صافي التعرض للعملات لكل شركة."
+    },
+    "bn": {
+      "q": "প্রতিষ্ঠানের বিনিময় হার সংস্পর্শ ভিন্ন কেন?",
+      "a": "মুদ্রার অবমূল্যায়ন রপ্তানিকারকের রিয়াল আয় বাড়াতে পারে, কিন্তু আমদানিকৃত উপকরণ ও বৈদেশিক মুদ্রা ঋণের ব্যয়ও বাড়ায়। প্রভাব চুক্তি ও পরিমাণের ওপর নির্ভর করে।",
+      "objection": "DEXT প্রতিষ্ঠানভিত্তিক নিট মুদ্রা সংস্পর্শ শনাক্ত করে না।"
+    },
+    "id": {
+      "q": "Mengapa paparan kurs berbeda antarperusahaan?",
+      "a": "Depresiasi dapat meningkatkan pendapatan eksportir dalam real, tetapi juga biaya input impor dan utang valuta asing. Dampaknya bergantung pada kontrak dan kuantitas.",
+      "objection": "DEXT tidak mengidentifikasi paparan mata uang bersih per perusahaan."
+    },
+    "ur": {
+      "q": "کمپنیوں کی شرح مبادلہ کی زد مختلف کیوں ہے؟",
+      "a": "کرنسی کی قدر میں کمی برآمد کنندگان کی ریال آمدنی بڑھا سکتی ہے مگر درآمدی مواد اور غیر ملکی کرنسی قرض کی لاگت بھی۔ اثر معاہدوں اور مقدار پر منحصر ہے۔",
+      "objection": "DEXT کمپنی کی خالص کرنسی زد شناخت نہیں کرتا۔"
+    }
+  },
+  "M155": {
+    "pt-PT": {
+      "q": "O que é a capacidade tecnológica de uma região?",
+      "a": "Envolve competências, processos, equipamentos e conhecimento. A classificação setorial é uma aproximação e não observa toda a variação entre empresas.",
+      "objection": "Não utilize a classificação de sofisticação para julgar competências individuais."
+    },
+    "en-US": {
+      "q": "What is a region's technological capacity?",
+      "a": "It involves skills, processes, equipment and knowledge. Sectoral classification is a proxy and does not capture all variation among firms.",
+      "objection": "Do not use sophistication classification to judge individual competence."
+    },
+    "es": {
+      "q": "¿Qué es la capacidad tecnológica de una región?",
+      "a": "Incluye capacidades, procesos, equipos y conocimiento. La clasificación sectorial es una aproximación y no observa toda variación entre empresas.",
+      "objection": "No use la clasificación de sofisticación para juzgar competencias individuales."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la capacité technologique d’une région ?",
+      "a": "Elle comprend compétences, processus, équipements et connaissances. La classification sectorielle est une approximation qui ne capte pas toute la variation entre entreprises.",
+      "objection": "N’utilisez pas la sophistication sectorielle pour juger les compétences individuelles."
+    },
+    "zh": {
+      "q": "区域技术能力是什么？",
+      "a": "涉及技能、流程、设备和知识。行业分类是代理测度，不能捕捉企业间所有差异。",
+      "objection": "不要利用产业复杂程度分类判断个人能力。"
+    },
+    "hi": {
+      "q": "क्षेत्र की तकनीकी क्षमता क्या है?",
+      "a": "इसमें कौशल, प्रक्रियाएँ, उपकरण और ज्ञान शामिल हैं। क्षेत्रगत वर्गीकरण एक प्रॉक्सी है और कंपनियों का पूरा अंतर नहीं दर्शाता।",
+      "objection": "परिष्कार वर्गीकरण से व्यक्तिगत योग्यता का निर्णय न करें।"
+    },
+    "ar": {
+      "q": "ما القدرة التكنولوجية لمنطقة؟",
+      "a": "تشمل المهارات والعمليات والمعدات والمعرفة. والتصنيف القطاعي مقياس تقريبي لا يرصد كل التباين بين الشركات.",
+      "objection": "لا تستخدم تصنيف التطور القطاعي للحكم على الكفاءة الفردية."
+    },
+    "bn": {
+      "q": "অঞ্চলের প্রযুক্তিগত সক্ষমতা কী?",
+      "a": "দক্ষতা, প্রক্রিয়া, যন্ত্রপাতি ও জ্ঞান জড়িত। খাতগত শ্রেণিবিন্যাস প্রক্সি এবং প্রতিষ্ঠানগুলির সব পার্থক্য ধরে না।",
+      "objection": "ব্যক্তিগত দক্ষতা বিচার করতে পরিশীলনের শ্রেণিবিন্যাস ব্যবহার করবেন না।"
+    },
+    "id": {
+      "q": "Apa kapasitas teknologi suatu wilayah?",
+      "a": "Meliputi keterampilan, proses, peralatan dan pengetahuan. Klasifikasi sektoral adalah proksi dan tidak menangkap seluruh variasi antarperusahaan.",
+      "objection": "Jangan gunakan klasifikasi kecanggihan untuk menilai kompetensi individu."
+    },
+    "ur": {
+      "q": "علاقے کی تکنیکی صلاحیت کیا ہے؟",
+      "a": "اس میں مہارتیں، عمل، آلات اور علم شامل ہیں۔ شعبہ جاتی درجہ بندی تقریبی پیمائش ہے اور کمپنیوں کے تمام فرق نہیں دیکھتی۔",
+      "objection": "انفرادی صلاحیت جانچنے کے لیے ترقی یافتگی کی درجہ بندی استعمال نہ کریں۔"
+    }
+  },
+  "M156": {
+    "pt-PT": {
+      "q": "Porque não garante a diversificação produtiva a sofisticação?",
+      "a": "A diversificação descreve a distribuição entre atividades; a sofisticação considera outra característica da composição. Uma cidade diversificada pode ter predominância de setores menos sofisticados.",
+      "objection": "As dimensões podem divergir e têm limitações próprias."
+    },
+    "en-US": {
+      "q": "Why does productive diversification not guarantee sophistication?",
+      "a": "Diversification describes distribution across activities; sophistication considers another characteristic of the composition. A diversified city may be dominated by less sophisticated sectors.",
+      "objection": "The dimensions can diverge and have their own limitations."
+    },
+    "es": {
+      "q": "¿Por qué la diversificación productiva no garantiza sofisticación?",
+      "a": "La diversificación describe la distribución entre actividades; la sofisticación considera otra característica de la composición. Una ciudad diversificada puede tener predominio de sectores menos sofisticados.",
+      "objection": "Las dimensiones pueden divergir y tienen limitaciones propias."
+    },
+    "fr": {
+      "q": "Pourquoi la diversification productive ne garantit-elle pas la sophistication ?",
+      "a": "La diversification décrit la répartition entre activités ; la sophistication considère une autre caractéristique de la composition. Une ville diversifiée peut être dominée par des secteurs moins sophistiqués.",
+      "objection": "Les dimensions peuvent diverger et ont leurs propres limites."
+    },
+    "zh": {
+      "q": "为什么生产多样化不能保证产业复杂程度？",
+      "a": "多样化描述不同活动之间的分布；复杂程度考虑构成的另一特征。多样化城市也可能以低复杂程度行业为主。",
+      "objection": "各维度可能出现不同变化，并有各自的局限。"
+    },
+    "hi": {
+      "q": "उत्पादक विविधीकरण परिष्कार की गारंटी क्यों नहीं देता?",
+      "a": "विविधीकरण गतिविधियों का वितरण बताता है; परिष्कार संरचना की दूसरी विशेषता देखता है। विविधीकृत शहर में कम परिष्कृत क्षेत्रों का प्रभुत्व हो सकता है।",
+      "objection": "आयाम अलग हो सकते हैं और उनकी अपनी सीमाएँ हैं।"
+    },
+    "ar": {
+      "q": "لماذا لا يضمن التنويع الإنتاجي التطور القطاعي؟",
+      "a": "يصف التنويع التوزيع بين الأنشطة، بينما ينظر التطور إلى خاصية أخرى للتركيب. وقد تسود القطاعات الأقل تطوراً في مدينة متنوعة.",
+      "objection": "قد تختلف الأبعاد ولكل منها قيودها."
+    },
+    "bn": {
+      "q": "উৎপাদন বৈচিত্র্য কেন পরিশীলন নিশ্চিত করে না?",
+      "a": "বৈচিত্র্য কার্যক্রমের বণ্টন বোঝায়; পরিশীলন গঠনের অন্য বৈশিষ্ট্য বিবেচনা করে। বৈচিত্র্যময় শহরে কম পরিশীলিত খাতের প্রাধান্য থাকতে পারে।",
+      "objection": "মাত্রাগুলি ভিন্ন হতে পারে এবং নিজস্ব সীমাবদ্ধতা আছে।"
+    },
+    "id": {
+      "q": "Mengapa diversifikasi produktif tidak menjamin kecanggihan?",
+      "a": "Diversifikasi menggambarkan distribusi aktivitas; kecanggihan mempertimbangkan ciri komposisi lain. Kota terdiversifikasi dapat didominasi sektor yang kurang canggih.",
+      "objection": "Dimensi dapat berbeda dan memiliki keterbatasan tersendiri."
+    },
+    "ur": {
+      "q": "پیداواری تنوع ترقی یافتگی کی ضمانت کیوں نہیں دیتا؟",
+      "a": "تنوع سرگرمیوں کی تقسیم بیان کرتا ہے؛ ترقی یافتگی ساخت کی دوسری خصوصیت دیکھتی ہے۔ متنوع شہر میں کم ترقی یافتہ شعبے غالب ہو سکتے ہیں۔",
+      "objection": "ابعاد مختلف ہو سکتے ہیں اور اپنی حدود رکھتے ہیں۔"
+    }
+  }
+});

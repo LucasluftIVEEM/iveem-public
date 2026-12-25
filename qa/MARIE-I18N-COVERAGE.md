@@ -5,75 +5,75 @@ This report measures native source-catalog coverage, not independent linguistic 
 - Original specialized records: 257 (163 repertoire, 94 defense).
 - Original public FAQ: 100.
 - Distinct normalized original formulations from these lists (including aliases): 1001.
-- Specialized native record translations: 153 per non-original locale. Canonical translations and Portuguese aliases are recognized; full target-language alias translations are still pending.
+- Specialized native record translations: 166 per non-original locale. Canonical translations and Portuguese aliases are recognized; full target-language alias translations are still pending.
 - Browser translator can translate unreviewed answers locally, subject to numeric and acronym checks, but that does not certify semantics.
 
 ```json
 {
   "pt-PT": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "en-US": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "es": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "fr": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "zh": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "hi": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "ar": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "bn": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "id": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "ur": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   },
   "en-GB": {
     "faq": 100,
-    "specialized": 153,
-    "exact": 253,
+    "specialized": 166,
+    "exact": 266,
     "ambiguous": 0
   }
 }
