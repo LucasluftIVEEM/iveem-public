@@ -8922,3 +8922,370 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M117": {
+    "pt-PT": {
+      "q": "Como se relaciona o percurso de Lucas com o IVEEM?",
+      "a": "Segundo o autor, crescer no interior do Paraná, perder a mãe aos quatro anos e trabalhar desde cedo contribuíram para valorizar a educação e o acesso ao conhecimento. Pretende mostrar que as adversidades não têm de determinar todo o futuro.",
+      "objection": "Nenhuma criança deveria trabalhar para sobreviver; superar adversidades não elimina desigualdades de oportunidades."
+    },
+    "en-US": {
+      "q": "How does Lucas's life relate to IVEEM?",
+      "a": "According to the author, growing up in rural Paraná, losing his mother at age four and working from an early age helped him value education and access to knowledge. He wants to show that adversity need not determine one's entire future.",
+      "objection": "No child should have to work to survive; overcoming adversity does not eliminate unequal opportunities."
+    },
+    "es": {
+      "q": "¿Cómo se relaciona la trayectoria de Lucas con IVEEM?",
+      "a": "Según el autor, crecer en el interior de Paraná, perder a su madre a los cuatro años y trabajar desde temprano contribuyeron a valorar la educación y el acceso al conocimiento. Desea mostrar que las adversidades no tienen por qué determinar todo el futuro.",
+      "objection": "Ningún niño debería trabajar para sobrevivir; superar adversidades no elimina las desigualdades de oportunidades."
+    },
+    "fr": {
+      "q": "Quel lien existe entre le parcours de Lucas et l’IVEEM ?",
+      "a": "Selon l’auteur, grandir dans l’intérieur du Paraná, perdre sa mère à quatre ans et travailler dès son jeune âge ont contribué à valoriser l’éducation et l’accès au savoir. Il souhaite montrer que les épreuves ne doivent pas déterminer tout l’avenir.",
+      "objection": "Aucun enfant ne devrait travailler pour survivre ; surmonter les épreuves n’élimine pas les inégalités de chances."
+    },
+    "zh": {
+      "q": "Lucas的人生经历与IVEEM有什么关系？",
+      "a": "据作者介绍，在巴拉那州内陆长大、四岁时失去母亲以及从小工作，使他更加重视教育和获取知识的机会。他希望表明逆境不必决定整个未来。",
+      "objection": "任何儿童都不应为了生存而工作；克服逆境并不能消除机会不平等。"
+    },
+    "hi": {
+      "q": "Lucas का जीवन IVEEM से कैसे जुड़ा है?",
+      "a": "लेखक के अनुसार पराना के ग्रामीण क्षेत्र में बड़ा होना, चार वर्ष की उम्र में माँ को खोना और कम उम्र से काम करना शिक्षा और ज्ञान तक पहुँच का महत्व समझने में सहायक रहा। वे दिखाना चाहते हैं कि विपरीत परिस्थितियाँ पूरा भविष्य निर्धारित नहीं करतीं।",
+      "objection": "किसी बच्चे को जीवित रहने के लिए काम नहीं करना चाहिए; संघर्ष से उबरना अवसरों की असमानता मिटाता नहीं।"
+    },
+    "ar": {
+      "q": "ما علاقة مسيرة Lucas بمؤشر IVEEM؟",
+      "a": "وفقاً للمؤلف، أسهم نشوؤه في المناطق الداخلية من بارانا وفقدانه والدته في سن الرابعة وعمله منذ الصغر في تقديره للتعليم والوصول إلى المعرفة. ويريد إظهار أن الشدائد لا يلزم أن تحدد المستقبل كله.",
+      "objection": "لا ينبغي لأي طفل أن يعمل للبقاء على قيد الحياة؛ ولا يزيل تجاوز الشدائد تفاوت الفرص."
+    },
+    "bn": {
+      "q": "Lucas-এর জীবনপথ IVEEM-এর সঙ্গে কীভাবে সম্পর্কিত?",
+      "a": "লেখকের মতে পারানার অভ্যন্তরে বেড়ে ওঠা, চার বছর বয়সে মাকে হারানো এবং অল্প বয়স থেকে কাজ করা শিক্ষা ও জ্ঞানলাভের মূল্য বুঝতে সাহায্য করেছে। তিনি দেখাতে চান প্রতিকূলতা পুরো ভবিষ্যৎ নির্ধারণ করতে বাধ্য নয়।",
+      "objection": "বেঁচে থাকার জন্য কোনো শিশুর কাজ করতে হওয়া উচিত নয়; প্রতিকূলতা জয় সুযোগের অসমতা দূর করে না।"
+    },
+    "id": {
+      "q": "Bagaimana perjalanan hidup Lucas berkaitan dengan IVEEM?",
+      "a": "Menurut penulis, tumbuh di pedalaman Paraná, kehilangan ibu pada usia empat tahun dan bekerja sejak dini membuatnya menghargai pendidikan dan akses pengetahuan. Ia ingin menunjukkan bahwa kesulitan tidak harus menentukan seluruh masa depan.",
+      "objection": "Tidak ada anak yang semestinya bekerja untuk bertahan hidup; mengatasi kesulitan tidak menghapus ketimpangan kesempatan."
+    },
+    "ur": {
+      "q": "Lucas کی زندگی کا IVEEM سے کیا تعلق ہے؟",
+      "a": "مصنف کے مطابق پارانا کے اندرونی علاقے میں پرورش، چار برس کی عمر میں والدہ کی وفات اور کم عمری سے کام نے تعلیم اور علم تک رسائی کی قدر سکھائی۔ وہ دکھانا چاہتے ہیں کہ مشکلات کو پورے مستقبل کا فیصلہ کرنا ضروری نہیں۔",
+      "objection": "کسی بچے کو زندہ رہنے کے لیے کام نہیں کرنا چاہیے؛ مشکلات پر قابو پانا مواقع کی عدم مساوات ختم نہیں کرتا۔"
+    }
+  },
+  "M157": {
+    "pt-PT": {
+      "q": "Como distinguir uma revisão estatística de um erro científico?",
+      "a": "As revisões podem corrigir declarações, classificações ou cálculos. Documente origem, data, método, impacto e versão. Corrija erros com transparência.",
+      "objection": "Uma revisão pode alterar conclusões; não presuma intenção fraudulenta."
+    },
+    "en-US": {
+      "q": "How can a statistical revision be distinguished from a scientific error?",
+      "a": "Revisions can correct reports, classifications or calculations. Document provenance, date, method, impact and version. Correct errors transparently.",
+      "objection": "A revision may change conclusions; do not assume fraudulent intent."
+    },
+    "es": {
+      "q": "¿Cómo distinguir una revisión estadística de un error científico?",
+      "a": "Las revisiones pueden corregir declaraciones, clasificaciones o cálculos. Documente origen, fecha, método, impacto y versión. Corrija errores con transparencia.",
+      "objection": "Una revisión puede alterar conclusiones; no suponga intención fraudulenta."
+    },
+    "fr": {
+      "q": "Comment distinguer une révision statistique d’une erreur scientifique ?",
+      "a": "Les révisions peuvent corriger déclarations, classifications ou calculs. Documentez provenance, date, méthode, impact et version. Corrigez les erreurs avec transparence.",
+      "objection": "Une révision peut modifier les conclusions ; ne présumez pas une intention frauduleuse."
+    },
+    "zh": {
+      "q": "如何区分统计修订与科学错误？",
+      "a": "修订可以更正申报、分类或计算。记录来源、日期、方法、影响和版本。透明地纠正错误。",
+      "objection": "修订可能改变结论；不应预设存在欺诈意图。"
+    },
+    "hi": {
+      "q": "सांख्यिकीय संशोधन और वैज्ञानिक त्रुटि में अंतर कैसे करें?",
+      "a": "संशोधन रिपोर्ट, वर्गीकरण या गणनाएँ सुधार सकता है। स्रोत, तिथि, विधि, प्रभाव और संस्करण दर्ज करें। त्रुटियाँ पारदर्शी ढंग से सुधारें।",
+      "objection": "संशोधन निष्कर्ष बदल सकता है; धोखाधड़ी की मंशा न मानें।"
+    },
+    "ar": {
+      "q": "كيف نميز المراجعة الإحصائية عن الخطأ العلمي؟",
+      "a": "قد تصحح المراجعات البيانات المصرح بها أو التصنيف أو الحسابات. وثق المصدر والتاريخ والطريقة والأثر والإصدار. صحح الأخطاء بشفافية.",
+      "objection": "قد تغير المراجعة الاستنتاجات؛ لا تفترض نية الاحتيال."
+    },
+    "bn": {
+      "q": "পরিসংখ্যানগত সংশোধন ও বৈজ্ঞানিক ভুল কীভাবে আলাদা করা যায়?",
+      "a": "সংশোধন প্রতিবেদন, শ্রেণিবিন্যাস বা গণনা ঠিক করতে পারে। উৎস, তারিখ, পদ্ধতি, প্রভাব ও সংস্করণ নথিভুক্ত করুন। স্বচ্ছভাবে ভুল সংশোধন করুন।",
+      "objection": "সংশোধনে সিদ্ধান্ত বদলাতে পারে; প্রতারণার উদ্দেশ্য ধরে নেবেন না।"
+    },
+    "id": {
+      "q": "Bagaimana membedakan revisi statistik dari kesalahan ilmiah?",
+      "a": "Revisi dapat memperbaiki laporan, klasifikasi atau penghitungan. Dokumentasikan asal, tanggal, metode, dampak dan versi. Perbaiki kesalahan secara transparan.",
+      "objection": "Revisi dapat mengubah kesimpulan; jangan mengasumsikan niat curang."
+    },
+    "ur": {
+      "q": "شماریاتی نظرثانی اور سائنسی غلطی میں فرق کیسے کریں؟",
+      "a": "نظرثانی رپورٹ، درجہ بندی یا حساب درست کر سکتی ہے۔ ماخذ، تاریخ، طریقہ، اثر اور نسخہ درج کریں۔ غلطیوں کو شفافیت سے درست کریں۔",
+      "objection": "نظرثانی نتائج بدل سکتی ہے؛ دھوکہ دہی کی نیت فرض نہ کریں۔"
+    }
+  },
+  "M158": {
+    "pt-PT": {
+      "q": "O que deve conter um pacote de replicação?",
+      "a": "Inclua fontes acessíveis, dicionário, scripts, dependências, versões, instruções, tratamentos e resultados esperados, respeitando as restrições legais.",
+      "objection": "A disponibilidade parcial de ficheiros não comprova replicabilidade integral."
+    },
+    "en-US": {
+      "q": "What should a replication package contain?",
+      "a": "Include accessible sources, a data dictionary, scripts, dependencies, versions, instructions, processing steps and expected results, respecting legal restrictions.",
+      "objection": "Partial file availability does not establish full replicability."
+    },
+    "es": {
+      "q": "¿Qué debe contener un paquete de replicación?",
+      "a": "Incluya fuentes accesibles, diccionario, scripts, dependencias, versiones, instrucciones, tratamientos y resultados esperados, respetando restricciones legales.",
+      "objection": "La disponibilidad parcial de archivos no demuestra replicabilidad integral."
+    },
+    "fr": {
+      "q": "Que doit contenir un dossier de réplication ?",
+      "a": "Incluez sources accessibles, dictionnaire, scripts, dépendances, versions, instructions, traitements et résultats attendus, dans le respect des restrictions légales.",
+      "objection": "La disponibilité partielle de fichiers ne prouve pas une réplication intégrale."
+    },
+    "zh": {
+      "q": "复现材料包应包含什么？",
+      "a": "包含可访问的数据来源、数据字典、脚本、依赖项、版本、说明、处理步骤和预期结果，并遵守法律限制。",
+      "objection": "仅提供部分文件不能证明完全可复现。"
+    },
+    "hi": {
+      "q": "प्रतिकृति पैकेज में क्या होना चाहिए?",
+      "a": "कानूनी सीमाओं का सम्मान करते हुए सुलभ स्रोत, डेटा शब्दकोश, स्क्रिप्ट, निर्भरताएँ, संस्करण, निर्देश, प्रसंस्करण और अपेक्षित परिणाम शामिल करें।",
+      "objection": "कुछ फाइलें उपलब्ध होना पूर्ण प्रतिकृति सिद्ध नहीं करता।"
+    },
+    "ar": {
+      "q": "ماذا يجب أن تتضمن حزمة إعادة الإنتاج؟",
+      "a": "أدرج المصادر المتاحة وقاموس البيانات والبرامج والاعتماديات والإصدارات والتعليمات والمعالجات والنتائج المتوقعة مع احترام القيود القانونية.",
+      "objection": "لا يثبت توفر بعض الملفات قابلية إعادة الإنتاج بالكامل."
+    },
+    "bn": {
+      "q": "পুনরুৎপাদন প্যাকেজে কী থাকা উচিত?",
+      "a": "আইনি সীমা মেনে প্রবেশযোগ্য উৎস, উপাত্ত অভিধান, স্ক্রিপ্ট, নির্ভরতা, সংস্করণ, নির্দেশনা, প্রক্রিয়াকরণ ও প্রত্যাশিত ফল অন্তর্ভুক্ত করুন।",
+      "objection": "কিছু ফাইলের প্রাপ্যতা পূর্ণ পুনরুৎপাদনযোগ্যতা প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Apa yang harus ada dalam paket replikasi?",
+      "a": "Sertakan sumber yang dapat diakses, kamus data, skrip, dependensi, versi, petunjuk, langkah pengolahan dan hasil yang diharapkan, dengan mematuhi batasan hukum.",
+      "objection": "Ketersediaan sebagian berkas tidak membuktikan replikabilitas penuh."
+    },
+    "ur": {
+      "q": "نقل پذیری کے پیکیج میں کیا ہونا چاہیے؟",
+      "a": "قانونی پابندیوں کی رعایت کرتے ہوئے قابل رسائی ذرائع، ڈیٹا لغت، اسکرپٹس، انحصارات، نسخے، ہدایات، پروسیسنگ اور متوقع نتائج شامل کریں۔",
+      "objection": "کچھ فائلوں کی دستیابی مکمل نقل پذیری ثابت نہیں کرتی۔"
+    }
+  },
+  "M159": {
+    "pt-PT": {
+      "q": "O que é a rastreabilidade dos dados públicos?",
+      "a": "Liga o resultado à fonte, data de extração, filtros, transformações, versões e identificadores. Permite investigar divergências.",
+      "objection": "O hash verifica a integridade dos bytes, mas não autentica por si só a origem ou correção."
+    },
+    "en-US": {
+      "q": "What is public data traceability?",
+      "a": "It connects results to the source, extraction date, filters, transformations, versions and identifiers. It enables investigation of discrepancies.",
+      "objection": "A hash checks byte integrity but alone does not authenticate provenance or correctness."
+    },
+    "es": {
+      "q": "¿Qué es la trazabilidad de datos públicos?",
+      "a": "Conecta el resultado con la fuente, fecha de extracción, filtros, transformaciones, versiones e identificadores. Permite investigar discrepancias.",
+      "objection": "El hash verifica integridad de bytes, pero por sí solo no autentica origen ni corrección."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la traçabilité des données publiques ?",
+      "a": "Elle relie le résultat à la source, date d’extraction, filtres, transformations, versions et identifiants. Elle permet d’examiner les divergences.",
+      "objection": "Un hachage vérifie l’intégrité des octets, mais n’authentifie pas à lui seul la provenance ou l’exactitude."
+    },
+    "zh": {
+      "q": "什么是公共数据可追溯性？",
+      "a": "将结果与来源、提取日期、筛选条件、转换过程、版本及标识符关联起来，从而能够调查差异。",
+      "objection": "哈希校验字节完整性，但单独不能验证来源或正确性。"
+    },
+    "hi": {
+      "q": "सार्वजनिक डेटा की अनुरेखणीयता क्या है?",
+      "a": "परिणाम को स्रोत, निष्कर्षण तिथि, फिल्टर, रूपांतरण, संस्करण और पहचानकर्ताओं से जोड़ना। इससे विसंगतियों की जाँच संभव होती है।",
+      "objection": "हैश बाइट अखंडता जाँचता है, पर अकेले स्रोत या शुद्धता प्रमाणित नहीं करता।"
+    },
+    "ar": {
+      "q": "ما قابلية تتبع البيانات العامة؟",
+      "a": "تربط النتائج بالمصدر وتاريخ الاستخراج والمرشحات والتحويلات والإصدارات والمعرفات، وتتيح التحقيق في الاختلافات.",
+      "objection": "تتحقق البصمة الرقمية من سلامة البايتات لكنها لا تثبت وحدها المصدر أو الصحة."
+    },
+    "bn": {
+      "q": "সরকারি উপাত্তের অনুসরণযোগ্যতা কী?",
+      "a": "ফলকে উৎস, আহরণের তারিখ, ফিল্টার, রূপান্তর, সংস্করণ ও শনাক্তকারীর সঙ্গে যুক্ত করে। এতে অমিল তদন্ত করা যায়।",
+      "objection": "হ্যাশ বাইটের অখণ্ডতা যাচাই করে, কিন্তু একা উৎস বা শুদ্ধতা প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Apa keterlacakan data publik?",
+      "a": "Menghubungkan hasil dengan sumber, tanggal ekstraksi, filter, transformasi, versi dan pengenal. Memungkinkan penyelidikan perbedaan.",
+      "objection": "Hash memeriksa integritas byte, tetapi tidak sendiri mengautentikasi asal atau kebenaran."
+    },
+    "ur": {
+      "q": "عوامی ڈیٹا کی قابل سراغ ہونے کی خاصیت کیا ہے؟",
+      "a": "نتیجے کو ماخذ، اخذ کی تاریخ، فلٹر، تبدیلی، نسخے اور شناخت کنندگان سے جوڑنا؛ اس سے اختلافات کی تحقیق ممکن ہوتی ہے۔",
+      "objection": "ہیش بائٹس کی سالمیت جانچتا ہے مگر تنہا ماخذ یا درستگی کی تصدیق نہیں کرتا۔"
+    }
+  },
+  "M160": {
+    "pt-PT": {
+      "q": "Como priorizar intervenções com um orçamento municipal limitado?",
+      "a": "Utilize indicadores para levantar hipóteses, avalie necessidades, competência legal, eficácia, custo, capacidade administrativa e impactos distributivos. Compare alternativas, incluindo não agir de imediato.",
+      "objection": "A maior dimensão não é necessariamente a de maior retorno marginal."
+    },
+    "en-US": {
+      "q": "How can interventions be prioritized with a limited municipal budget?",
+      "a": "Use indicators to formulate hypotheses; assess needs, legal authority, effectiveness, costs, administrative capacity and distributional effects. Compare alternatives, including not acting immediately.",
+      "objection": "The highest-scoring dimension does not necessarily offer the greatest marginal return."
+    },
+    "es": {
+      "q": "¿Cómo priorizar intervenciones con presupuesto municipal limitado?",
+      "a": "Use indicadores para plantear hipótesis; evalúe necesidades, competencia legal, eficacia, costes, capacidad administrativa e impactos distributivos. Compare alternativas, incluso no actuar inmediatamente.",
+      "objection": "La dimensión de mayor puntuación no es necesariamente la de mayor retorno marginal."
+    },
+    "fr": {
+      "q": "Comment prioriser les interventions avec un budget communal limité ?",
+      "a": "Utilisez les indicateurs pour formuler des hypothèses ; évaluez besoins, compétence légale, efficacité, coûts, capacité administrative et effets distributifs. Comparez les alternatives, y compris ne pas agir immédiatement.",
+      "objection": "La dimension au score le plus élevé n’offre pas nécessairement le rendement marginal le plus élevé."
+    },
+    "zh": {
+      "q": "市镇预算有限时如何确定干预优先级？",
+      "a": "利用指标提出假设；评估需求、法定权限、有效性、成本、行政能力和分配影响。比较不同方案，包括不立即行动。",
+      "objection": "得分最高的维度不一定具有最高边际回报。"
+    },
+    "hi": {
+      "q": "सीमित नगरपालिका बजट में हस्तक्षेपों को प्राथमिकता कैसे दें?",
+      "a": "संकेतकों से परिकल्पनाएँ बनाएँ; जरूरत, कानूनी अधिकार, प्रभावशीलता, लागत, प्रशासनिक क्षमता और वितरणात्मक प्रभाव जाँचें। तुरंत कार्रवाई न करने सहित विकल्प तुलना करें।",
+      "objection": "सबसे अधिक स्कोर वाला आयाम जरूरी नहीं कि सर्वाधिक सीमांत प्रतिफल दे।"
+    },
+    "ar": {
+      "q": "كيف نحدد أولويات التدخل بميزانية بلدية محدودة؟",
+      "a": "استخدم المؤشرات لصياغة فرضيات، وقيّم الاحتياجات والصلاحية القانونية والفعالية والتكلفة والقدرة الإدارية والآثار التوزيعية. قارن البدائل بما فيها عدم التدخل فوراً.",
+      "objection": "البُعد الأعلى درجة ليس بالضرورة الأعلى عائداً هامشياً."
+    },
+    "bn": {
+      "q": "সীমিত পৌর বাজেটে হস্তক্ষেপের অগ্রাধিকার কীভাবে ঠিক করব?",
+      "a": "সূচক দিয়ে অনুমান গঠন করুন; প্রয়োজন, আইনি এখতিয়ার, কার্যকারিতা, ব্যয়, প্রশাসনিক সক্ষমতা ও বণ্টনগত প্রভাব মূল্যায়ন করুন। অবিলম্বে ব্যবস্থা না নেওয়াসহ বিকল্প তুলনা করুন।",
+      "objection": "সর্বোচ্চ স্কোরের মাত্রা অপরিহার্যভাবে সর্বোচ্চ প্রান্তিক প্রতিফল দেয় না।"
+    },
+    "id": {
+      "q": "Bagaimana memprioritaskan intervensi dengan anggaran munisipalitas terbatas?",
+      "a": "Gunakan indikator untuk menyusun hipotesis; nilai kebutuhan, kewenangan hukum, efektivitas, biaya, kapasitas administratif dan dampak distributif. Bandingkan alternatif, termasuk tidak segera bertindak.",
+      "objection": "Dimensi dengan skor tertinggi belum tentu memberi imbal hasil marginal terbesar."
+    },
+    "ur": {
+      "q": "محدود بلدیاتی بجٹ میں مداخلتوں کو ترجیح کیسے دیں؟",
+      "a": "اشاریوں سے مفروضے بنائیں؛ ضروریات، قانونی اختیار، مؤثریت، لاگت، انتظامی صلاحیت اور تقسیمی اثرات جانچیں۔ فوری اقدام نہ کرنے سمیت متبادل دیکھیں۔",
+      "objection": "سب سے زیادہ اسکور والا بُعد لازماً سب سے زیادہ حاشیائی فائدہ نہیں دیتا۔"
+    }
+  },
+  "M161": {
+    "pt-PT": {
+      "q": "Como acompanhar uma política sem confundir monitorização com avaliação causal?",
+      "a": "A monitorização regista execução e resultados. O impacto exige estimar o contrafactual. Defina linha de base, metas, indicadores intermédios e horizonte.",
+      "objection": "Uma melhoria posterior pode resultar de tendências, outros programas ou choques."
+    },
+    "en-US": {
+      "q": "How can policy be tracked without confusing monitoring with causal evaluation?",
+      "a": "Monitoring records implementation and outcomes. Impact requires estimating the counterfactual. Define a baseline, targets, intermediate indicators and a time horizon.",
+      "objection": "Later improvement may arise from trends, other programs or shocks."
+    },
+    "es": {
+      "q": "¿Cómo seguir una política sin confundir monitoreo con evaluación causal?",
+      "a": "El monitoreo registra ejecución y resultados. El impacto exige estimar el contrafactual. Defina línea de base, metas, indicadores intermedios y horizonte.",
+      "objection": "Una mejora posterior puede deberse a tendencias, otros programas o choques."
+    },
+    "fr": {
+      "q": "Comment suivre une politique sans confondre suivi et évaluation causale ?",
+      "a": "Le suivi enregistre la mise en œuvre et les résultats. L’impact exige d’estimer le contrefactuel. Définissez situation initiale, objectifs, indicateurs intermédiaires et horizon.",
+      "objection": "Une amélioration ultérieure peut résulter de tendances, d’autres programmes ou de chocs."
+    },
+    "zh": {
+      "q": "如何跟踪政策而不混淆监测与因果评估？",
+      "a": "监测记录实施过程与结果。评估影响需要估计反事实。确定基线、目标、中间指标和时间范围。",
+      "objection": "后续改善可能源于趋势、其他项目或冲击。"
+    },
+    "hi": {
+      "q": "निगरानी और कारणात्मक मूल्यांकन को मिलाए बिना नीति का अनुसरण कैसे करें?",
+      "a": "निगरानी कार्यान्वयन और परिणाम दर्ज करती है। प्रभाव के लिए प्रतितथ्य का अनुमान चाहिए। आधाररेखा, लक्ष्य, मध्यवर्ती संकेतक और समयावधि तय करें।",
+      "objection": "बाद का सुधार प्रवृत्तियों, अन्य कार्यक्रमों या झटकों से हो सकता है।"
+    },
+    "ar": {
+      "q": "كيف نتابع سياسة دون الخلط بين الرصد والتقييم السببي؟",
+      "a": "يسجل الرصد التنفيذ والنتائج. ويتطلب تقييم الأثر تقدير الواقع المضاد. حدد خط الأساس والأهداف والمؤشرات الوسيطة والأفق الزمني.",
+      "objection": "قد ينتج التحسن اللاحق عن الاتجاهات أو برامج أخرى أو صدمات."
+    },
+    "bn": {
+      "q": "পর্যবেক্ষণকে কার্যকারণ মূল্যায়নের সঙ্গে না গুলিয়ে নীতি কীভাবে অনুসরণ করব?",
+      "a": "পর্যবেক্ষণ বাস্তবায়ন ও ফল নথিভুক্ত করে। প্রভাব মূল্যায়নে প্রতিকল্প অনুমান দরকার। ভিত্তিরেখা, লক্ষ্য, মধ্যবর্তী সূচক ও সময়সীমা নির্ধারণ করুন।",
+      "objection": "পরের উন্নতি প্রবণতা, অন্য কর্মসূচি বা অভিঘাত থেকে আসতে পারে।"
+    },
+    "id": {
+      "q": "Bagaimana memantau kebijakan tanpa mencampuradukkan pemantauan dan evaluasi kausal?",
+      "a": "Pemantauan mencatat pelaksanaan dan hasil. Dampak memerlukan estimasi kontrafaktual. Tetapkan garis dasar, sasaran, indikator antara dan horizon waktu.",
+      "objection": "Perbaikan berikutnya dapat berasal dari tren, program lain atau guncangan."
+    },
+    "ur": {
+      "q": "نگرانی کو سببی جائزے سے ملائے بغیر پالیسی کیسے دیکھیں؟",
+      "a": "نگرانی عمل درآمد اور نتائج درج کرتی ہے۔ اثر کے لیے خلاف واقع کا تخمینہ چاہیے۔ بنیادی سطح، اہداف، درمیانی اشاریے اور مدت طے کریں۔",
+      "objection": "بعد کی بہتری رجحانات، دوسرے پروگراموں یا جھٹکوں سے آ سکتی ہے۔"
+    }
+  },
+  "M162": {
+    "pt-PT": {
+      "q": "Como apresentar uma crítica científica construtiva ao IVEEM?",
+      "a": "Críticas fundamentadas são bem-vindas! Identifique a afirmação ou fórmula, explique o mecanismo alternativo, indique evidências verificáveis e proponha um teste que distinga hipóteses. Pode enviar a crítica ao autor.",
+      "objection": "Não precisa de aceitar a interpretação do autor; evidência contrária pode exigir revisão."
+    },
+    "en-US": {
+      "q": "How can I present constructive scientific criticism of IVEEM?",
+      "a": "Evidence-based criticism is welcome! Identify the claim or formula, explain the alternative mechanism, cite verifiable evidence and propose a test that distinguishes hypotheses. You may send your criticism to the author.",
+      "objection": "You need not accept the author's interpretation; contrary evidence may require revision."
+    },
+    "es": {
+      "q": "¿Cómo presentar una crítica científica constructiva a IVEEM?",
+      "a": "¡Las críticas fundamentadas son bienvenidas! Identifique la afirmación o fórmula, explique el mecanismo alternativo, indique evidencias verificables y proponga una prueba que distinga hipótesis. Puede enviar la crítica al autor.",
+      "objection": "No es necesario aceptar la interpretación del autor; evidencia contraria puede exigir revisión."
+    },
+    "fr": {
+      "q": "Comment présenter une critique scientifique constructive de l’IVEEM ?",
+      "a": "Les critiques étayées sont bienvenues ! Identifiez l’affirmation ou la formule, expliquez le mécanisme alternatif, indiquez des preuves vérifiables et proposez un test distinguant les hypothèses. Vous pouvez adresser votre critique à l’auteur.",
+      "objection": "Vous n’avez pas à accepter son interprétation ; des preuves contraires peuvent exiger une révision."
+    },
+    "zh": {
+      "q": "如何对IVEEM提出建设性的科学批评？",
+      "a": "欢迎有依据的批评！指出具体论断或公式，解释替代机制，提供可核实证据，并提出能区分不同假设的检验。可向作者发送批评意见。",
+      "objection": "不必接受作者的解释；相反证据可能要求修订。"
+    },
+    "hi": {
+      "q": "IVEEM की रचनात्मक वैज्ञानिक आलोचना कैसे प्रस्तुत करें?",
+      "a": "साक्ष्य-आधारित आलोचना का स्वागत है! दावे या सूत्र की पहचान करें, वैकल्पिक तंत्र समझाएँ, सत्यापन योग्य साक्ष्य दें और परिकल्पनाओं में अंतर करने वाला परीक्षण सुझाएँ। लेखक को आलोचना भेज सकते हैं।",
+      "objection": "लेखक की व्याख्या स्वीकारना जरूरी नहीं; विपरीत साक्ष्य संशोधन की माँग कर सकते हैं।"
+    },
+    "ar": {
+      "q": "كيف أقدم نقداً علمياً بناءً لـIVEEM؟",
+      "a": "نرحب بالنقد المدعوم بالأدلة! حدد الادعاء أو الصيغة واشرح الآلية البديلة وقدم أدلة قابلة للتحقق واقترح اختباراً يميز الفرضيات. يمكنك إرسال نقدك للمؤلف.",
+      "objection": "لا يلزم قبول تفسير المؤلف؛ وقد تستلزم الأدلة المخالفة مراجعة."
+    },
+    "bn": {
+      "q": "IVEEM-এর গঠনমূলক বৈজ্ঞানিক সমালোচনা কীভাবে করব?",
+      "a": "প্রমাণভিত্তিক সমালোচনা স্বাগত! দাবি বা সূত্র শনাক্ত করুন, বিকল্প প্রক্রিয়া ব্যাখ্যা করুন, যাচাইযোগ্য প্রমাণ দিন এবং অনুমানগুলি পৃথক করার পরীক্ষা প্রস্তাব করুন। লেখককে সমালোচনা পাঠাতে পারেন।",
+      "objection": "লেখকের ব্যাখ্যা গ্রহণ বাধ্যতামূলক নয়; বিপরীত প্রমাণ সংশোধন দাবি করতে পারে।"
+    },
+    "id": {
+      "q": "Bagaimana menyampaikan kritik ilmiah konstruktif terhadap IVEEM?",
+      "a": "Kritik berbasis bukti disambut! Identifikasi klaim atau rumus, jelaskan mekanisme alternatif, tunjukkan bukti yang dapat diverifikasi dan usulkan uji yang membedakan hipotesis. Kritik dapat dikirim kepada penulis.",
+      "objection": "Tidak perlu menerima interpretasi penulis; bukti berlawanan mungkin memerlukan revisi."
+    },
+    "ur": {
+      "q": "IVEEM پر تعمیری سائنسی تنقید کیسے کریں؟",
+      "a": "شواہد پر مبنی تنقید کا خیرمقدم ہے! دعوے یا فارمولے کی شناخت، متبادل عمل کی وضاحت، قابل تصدیق شواہد اور مفروضوں میں فرق کرنے والی جانچ تجویز کریں۔ مصنف کو تنقید بھیج سکتے ہیں۔",
+      "objection": "مصنف کی تشریح قبول کرنا ضروری نہیں؛ مخالف شواہد نظرثانی کا تقاضا کر سکتے ہیں۔"
+    }
+  }
+});
