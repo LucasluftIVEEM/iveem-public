@@ -4504,10 +4504,10 @@ window.IVEEM_NATIVE_EXTRA={
     "fr": "IVEEM est le sigle portugais de l’Indice de vulnérabilité économique structurelle municipale. Cette mesure a été créée pour étudier les caractéristiques susceptibles d’exposer davantage l’économie locale aux difficultés.",
     "zh": "IVEEM是市镇结构性经济脆弱性指数的葡萄牙语缩写。该研究开发这一测度，旨在研究可能使地方经济更容易遭遇困难的特征。",
     "hi": "IVEEM नगरपालिका संरचनात्मक आर्थिक संवेदनशीलता सूचकांक का पुर्तगाली संक्षिप्त नाम है। यह उन विशेषताओं का अध्ययन करने के लिए बनाया गया है जो स्थानीय अर्थव्यवस्था को कठिनाइयों के प्रति अधिक संवेदनशील बना सकती हैं।",
-    "ar": "IVEEM هو اختصار برتغالي لمؤشر الهشاشة الاقتصادية الهيكلية للبلديات. وهو مقياس أُنشئ لدراسة الخصائص التي قد تجعل الاقتصاد المحلي أكثر تعرضاً للصعوبات.",
+    "ar": "هو الاختصار البرتغالي لمؤشر الهشاشة الاقتصادية الهيكلية للبلديات. وقد أُنشئ لدراسة الخصائص التي قد تجعل الاقتصاد المحلي أكثر تعرضاً للصعوبات.",
     "bn": "IVEEM পৌরসভার কাঠামোগত অর্থনৈতিক ভঙ্গুরতা সূচকের পর্তুগিজ সংক্ষিপ্ত রূপ। স্থানীয় অর্থনীতিকে অসুবিধার প্রতি বেশি উন্মুক্ত করতে পারে এমন বৈশিষ্ট্য অধ্যয়নের জন্য এটি তৈরি করা হয়েছে।",
     "id": "IVEEM adalah singkatan bahasa Portugis untuk Indeks Kerentanan Ekonomi Struktural Munisipalitas. Ukuran ini dibuat dalam penelitian untuk mempelajari ciri yang dapat membuat ekonomi daerah lebih rentan terhadap kesulitan.",
-    "ur": "IVEEM بلدیاتی ساختی معاشی کمزوری کے اشاریے کا پرتگالی مخفف ہے۔ یہ ان خصوصیات کا مطالعہ کرنے کے لیے بنایا گیا ہے جو مقامی معیشت کو مشکلات سے زیادہ متاثر کر سکتی ہیں۔"
+    "ur": "IVEEM بلدیاتی ساختی معاشی کمزوری کے اشاریے کا پرتگالی مخفف ہے۔ اسے ان خصوصیات کے مطالعے کے لیے بنایا گیا ہے جو مقامی معیشت کو مشکلات سے زیادہ متاثر کر سکتی ہیں۔"
   },
   "Quais são as quatro dimensões do IVEEM?": {
     "es": "¿Cuáles son las cuatro dimensiones del IVEEM?",
@@ -4524,7 +4524,7 @@ window.IVEEM_NATIVE_EXTRA={
     "fr": "Concentration productive, fragilité budgétaire, faible sophistication sectorielle et exposition externe. Ce sont des perspectives distinctes sur la structure économique municipale.",
     "zh": "生产集中度、财政脆弱性、低产业复杂程度和外部暴露程度。这是观察市镇经济结构的四个不同角度。",
     "hi": "उत्पादन संकेंद्रण, राजकोषीय कमजोरी, क्षेत्रगत परिष्कार का निम्न स्तर और बाहरी जोखिमों के प्रति अनावरण। ये नगरपालिका की आर्थिक संरचना को देखने के अलग-अलग दृष्टिकोण हैं।",
-    "ar": "التركز الإنتاجي والهشاشة المالية العامة وانخفاض التطور القطاعي والتعرض للعوامل الخارجية. وهي جوانب مختلفة للنظر إلى الهيكل الاقتصادي للبلدية.",
+    "ar": "التركز الإنتاجي، والهشاشة المالية العامة، وانخفاض التطور القطاعي، والتعرض للعوامل الخارجية. وهي جوانب مختلفة للنظر إلى الهيكل الاقتصادي للبلدية.",
     "bn": "উৎপাদন কেন্দ্রীভবন, রাজস্বগত ভঙ্গুরতা, খাতগত পরিশীলনের নিম্ন মাত্রা এবং বাহ্যিক প্রভাবের সংস্পর্শ। এগুলি পৌরসভার অর্থনৈতিক কাঠামো দেখার ভিন্ন দৃষ্টিভঙ্গি।",
     "id": "Konsentrasi produksi, kerapuhan fiskal, rendahnya kecanggihan sektoral, dan paparan eksternal. Ini adalah sudut pandang yang berbeda terhadap struktur ekonomi munisipalitas.",
     "ur": "پیداواری ارتکاز، مالیاتی کمزوری، شعبہ جاتی ترقی یافتگی کی کم سطح اور بیرونی عوامل سے متاثر ہونے کی سطح۔ یہ بلدیاتی معاشی ساخت کو دیکھنے کے مختلف زاویے ہیں۔"
@@ -4544,7 +4544,7 @@ window.IVEEM_NATIVE_EXTRA={
     "fr": "Dans la version principale, les quatre composantes ont le même poids : 25% chacune. Après application de leurs règles de calcul, on additionne les quatre valeurs, comprises entre 0 et 1, puis on divise par quatre.",
     "zh": "主要版本中的四个组成部分权重相同，各为25%。先按各组成部分的规则计算，再将四个介于0和1之间的数值相加并除以四。",
     "hi": "मुख्य संस्करण में चारों घटकों का भार समान है: प्रत्येक 25%। प्रत्येक घटक की गणना के नियम लागू करके 0 से 1 तक के चार मानों को जोड़ते हैं और चार से भाग देते हैं।",
-    "ar": "في النسخة الأساسية، للمكونات الأربعة أوزان متساوية: 25% لكل منها. بعد تطبيق قواعد حساب كل مكون، تُجمع القيم الأربع التي تتراوح من 0 إلى 1 ثم يُقسم المجموع على أربعة.",
+    "ar": "في النسخة الأساسية تتساوى أوزان المكونات الأربعة، بنسبة 25% لكل منها. وبعد تطبيق قواعد حساب كل مكون، تُجمع القيم الأربع التي تتراوح بين 0 و1 ويُقسم المجموع على أربعة.",
     "bn": "প্রধান সংস্করণে চারটি উপাদানের ওজন সমান: প্রতিটির 25%। প্রতিটি উপাদানের গণনার নিয়ম প্রয়োগের পর 0 থেকে 1-এর মধ্যে থাকা চারটি মান যোগ করে চার দিয়ে ভাগ করা হয়।",
     "id": "Dalam versi utama, keempat komponen berbobot sama: masing-masing 25%. Setelah mengikuti aturan penghitungan tiap komponen, jumlahkan keempat nilai dari 0 hingga 1 dan bagi dengan empat.",
     "ur": "بنیادی نسخے میں چاروں اجزا کا وزن برابر ہے: ہر ایک 25%۔ ہر جز کے حساب کے قواعد لاگو کرنے کے بعد 0 سے 1 تک کی چار اقدار جمع کرکے چار پر تقسیم کی جاتی ہیں۔"
@@ -4564,10 +4564,10 @@ window.IVEEM_NATIVE_EXTRA={
     "fr": "Plus l’IVEEM est élevé, plus la vulnérabilité structurelle mesurée selon les quatre indicateurs retenus est élevée. Cela ne signifie pas que la ville est en crise, pauvre ou sur le point de rencontrer des difficultés.",
     "zh": "IVEEM越高，按照所选四项测度衡量的结构性脆弱性越高。这并不意味着该市镇正处于危机、贫困或即将遭遇困难。",
     "hi": "IVEEM जितना अधिक होगा, चुने गए चार मापों के अनुसार संरचनात्मक संवेदनशीलता उतनी अधिक होगी। इसका अर्थ यह नहीं कि शहर संकट में है, गरीब है या कठिनाइयों का सामना करने वाला है।",
-    "ar": "كلما ارتفع IVEEM زادت الهشاشة الهيكلية وفق المقاييس الأربعة المختارة. ولا يعني ذلك أن البلدية في أزمة أو فقيرة أو على وشك مواجهة صعوبات.",
+    "ar": "كلما ارتفع المؤشر زادت الهشاشة الهيكلية وفق المقاييس الأربعة المختارة. ولا يعني ذلك أن المدينة في أزمة أو فقيرة أو على وشك مواجهة صعوبات.",
     "bn": "IVEEM যত বেশি, নির্বাচিত চারটি পরিমাপ অনুযায়ী কাঠামোগত ভঙ্গুরতা তত বেশি। এর অর্থ এই নয় যে শহরটি সংকটে আছে, দরিদ্র বা শীঘ্রই সমস্যায় পড়বে।",
     "id": "Semakin tinggi IVEEM, semakin tinggi kerentanan struktural menurut empat ukuran terpilih. Ini tidak berarti kota sedang mengalami krisis, miskin, atau akan segera mengalami kesulitan.",
-    "ur": "IVEEM جتنا زیادہ ہو، منتخب چار پیمانوں کے مطابق ساختی کمزوری اتنی زیادہ ہے۔ اس کا مطلب یہ نہیں کہ شہر بحران میں ہے، غریب ہے یا جلد مشکلات کا سامنا کرے گا۔"
+    "ur": "IVEEM جتنا زیادہ ہو، منتخب چار پیمائشوں کے مطابق ساختی کمزوری اتنی زیادہ ہے۔ اس کا مطلب یہ نہیں کہ شہر بحران میں ہے، غریب ہے یا جلد مشکلات کا سامنا کرے گا۔"
   },
   "O IVEEM mede pobreza?": {
     "es": "¿El IVEEM mide la pobreza?",
@@ -4584,7 +4584,7 @@ window.IVEEM_NATIVE_EXTRA={
     "fr": "Pas directement. Une ville aux revenus élevés peut dépendre fortement de quelques activités et présenter une vulnérabilité structurelle élevée. Pauvreté et vulnérabilité sont distinctes.",
     "zh": "不直接衡量。收入较高的市镇也可能高度依赖少数活动，并具有较高的结构性脆弱性。贫困与脆弱性并不相同。",
     "hi": "सीधे नहीं। अधिक आय वाला शहर कुछ गतिविधियों पर बहुत निर्भर हो सकता है और उसमें उच्च संरचनात्मक संवेदनशीलता हो सकती है। गरीबी और संवेदनशीलता समान नहीं हैं।",
-    "ar": "ليس مباشرة. قد تعتمد مدينة ذات دخل مرتفع بشدة على عدد قليل من الأنشطة وتكون هشاشتها الهيكلية مرتفعة. الفقر والهشاشة ليسا الشيء نفسه.",
+    "ar": "ليس مباشرة. قد تعتمد مدينة مرتفعة الدخل بشدة على أنشطة قليلة وتكون هشاشتها الهيكلية مرتفعة. الفقر والهشاشة ليسا الشيء نفسه.",
     "bn": "সরাসরি নয়। উচ্চ আয়ের শহর অল্প কয়েকটি কার্যক্রমের ওপর অনেকটা নির্ভরশীল হতে পারে এবং উচ্চ কাঠামোগত ভঙ্গুরতা দেখাতে পারে। দারিদ্র্য ও ভঙ্গুরতা এক নয়।",
     "id": "Tidak secara langsung. Kota berpendapatan tinggi dapat sangat bergantung pada sedikit kegiatan dan memiliki kerentanan struktural tinggi. Kemiskinan dan kerentanan berbeda.",
     "ur": "براہ راست نہیں۔ زیادہ آمدنی والا شہر چند سرگرمیوں پر بہت منحصر ہو سکتا ہے اور اس کی ساختی کمزوری زیادہ ہو سکتی ہے۔ غربت اور کمزوری ایک ہی چیز نہیں ہیں۔"
@@ -4604,10 +4604,10 @@ window.IVEEM_NATIVE_EXTRA={
     "fr": "Non. Il a été conçu pour étudier les caractéristiques susceptibles de rendre les communes plus vulnérables aux difficultés, et non pour indiquer quand une crise surviendra ni calculer sa probabilité.",
     "zh": "不能。IVEEM用于研究可能使市镇更容易遇到困难的特征，而不是预测危机何时发生或计算其发生概率。",
     "hi": "नहीं। इसे उन विशेषताओं के अध्ययन के लिए बनाया गया है जो नगरपालिकाओं को कठिनाइयों के प्रति अधिक संवेदनशील बना सकती हैं, न कि संकट का समय बताने या उसकी संभावना की गणना करने के लिए।",
-    "ar": "لا. صُمم IVEEM لدراسة الخصائص التي قد تجعل البلديات أكثر عرضة للصعوبات، لا لتحديد موعد وقوع أزمة أو حساب احتمال حدوثها.",
+    "ar": "لا. صُمم لدراسة الخصائص التي قد تجعل البلديات أكثر عرضة للصعوبات، وليس لتحديد وقت وقوع أزمة أو حساب احتمالها.",
     "bn": "না। IVEEM তৈরি করা হয়েছে এমন বৈশিষ্ট্য অধ্যয়নের জন্য যা পৌরসভাগুলিকে অসুবিধার প্রতি বেশি সংবেদনশীল করতে পারে; সংকট কখন ঘটবে বা তার সম্ভাবনা গণনার জন্য নয়।",
     "id": "Tidak. IVEEM dirancang untuk mempelajari ciri yang membuat munisipalitas lebih rentan terhadap kesulitan, bukan menentukan kapan krisis terjadi atau menghitung peluangnya.",
-    "ur": "نہیں۔ IVEEM ان خصوصیات کے مطالعے کے لیے بنایا گیا ہے جو بلدیات کو مشکلات سے زیادہ متاثر کر سکتی ہیں، نہ کہ یہ بتانے کے لیے کہ بحران کب آئے گا یا اس کا امکان کیا ہے۔"
+    "ur": "نہیں۔ اسے ان خصوصیات کے مطالعے کے لیے بنایا گیا ہے جو بلدیات کو مشکلات سے زیادہ متاثر کر سکتی ہیں، نہ کہ یہ بتانے کے لیے کہ بحران کب آئے گا یا اس کا امکان کیا ہے۔"
   },
   "Perguntas frequentes": {
     "es": "Preguntas frecuentes",
@@ -6534,1421 +6534,1827 @@ window.IVEEM_NATIVE_EXTRA={
     "fr": "Qu’est-ce que l’économie ?",
     "zh": "什么是经济学？",
     "id": "Apa itu ilmu ekonomi?",
-    "hi": "अर्थशास्त्र क्या है?"
+    "hi": "अर्थशास्त्र क्या है?",
+    "ar": "ما علم الاقتصاد؟",
+    "ur": "معاشیات کیا ہے؟"
   },
   "É o estudo de como pessoas, empresas e governos fazem escolhas diante de recursos limitados. Também ajuda a entender produção, emprego, preços e renda.": {
     "es": "Es el estudio de cómo las personas, las empresas y los gobiernos toman decisiones ante recursos limitados. También ayuda a comprender la producción, el empleo, los precios y los ingresos.",
     "fr": "C’est l’étude des choix des personnes, des entreprises et des gouvernements face à des ressources limitées. Elle aide aussi à comprendre la production, l’emploi, les prix et les revenus.",
     "zh": "经济学研究个人、企业和政府如何在资源有限的情况下作出选择，也帮助理解生产、就业、价格和收入。",
     "id": "Ilmu ekonomi mempelajari bagaimana orang, perusahaan, dan pemerintah membuat pilihan ketika sumber daya terbatas. Ilmu ini juga membantu memahami produksi, pekerjaan, harga, dan pendapatan.",
-    "hi": "यह अध्ययन करता है कि सीमित संसाधनों के सामने लोग, कंपनियाँ और सरकारें कैसे चुनाव करती हैं। यह उत्पादन, रोजगार, कीमतों और आय को समझने में भी मदद करता है।"
+    "hi": "यह अध्ययन करता है कि सीमित संसाधनों के सामने लोग, कंपनियाँ और सरकारें कैसे चुनाव करती हैं। यह उत्पादन, रोजगार, कीमतों और आय को समझने में भी मदद करता है।",
+    "ar": "هو دراسة كيفية اتخاذ الأفراد والشركات والحكومات قراراتهم في ظل محدودية الموارد. ويساعد أيضاً على فهم الإنتاج والعمل والأسعار والدخل.",
+    "ur": "یہ اس بات کا مطالعہ ہے کہ محدود وسائل کے ہوتے ہوئے افراد، کاروبار اور حکومتیں فیصلے کیسے کرتی ہیں۔ یہ پیداوار، روزگار، قیمتوں اور آمدنی کو سمجھنے میں بھی مدد دیتا ہے۔"
   },
   "O que é uma atividade econômica?": {
     "es": "¿Qué es una actividad económica?",
     "fr": "Qu’est-ce qu’une activité économique ?",
     "zh": "什么是经济活动？",
     "id": "Apa itu kegiatan ekonomi?",
-    "hi": "आर्थिक गतिविधि क्या है?"
+    "hi": "आर्थिक गतिविधि क्या है?",
+    "ar": "ما النشاط الاقتصادي؟",
+    "ur": "معاشی سرگرمی کیا ہے؟"
   },
   "É a produção de bens ou a prestação de serviços, incluindo atividades de comércio e transporte. Plantar soja, fabricar móveis, vender produtos e dar aulas são exemplos.": {
     "es": "Es la producción de bienes o la prestación de servicios, incluidas las actividades comerciales y de transporte. Cultivar soja, fabricar muebles, vender productos y dar clases son ejemplos.",
     "fr": "C’est la production de biens ou la prestation de services, notamment dans le commerce et le transport. Cultiver du soja, fabriquer des meubles, vendre des produits et enseigner en sont des exemples.",
     "zh": "经济活动是生产商品或提供服务，包括商业和运输活动。例如种植大豆、制造家具、销售商品和授课。",
     "id": "Kegiatan ekonomi adalah produksi barang atau penyediaan jasa, termasuk perdagangan dan transportasi. Menanam kedelai, membuat furnitur, menjual produk, dan mengajar adalah contohnya.",
-    "hi": "वस्तुओं का उत्पादन या सेवाओं का प्रदान करना, जिसमें व्यापार और परिवहन भी शामिल हैं। सोयाबीन उगाना, फर्नीचर बनाना, उत्पाद बेचना और पढ़ाना इसके उदाहरण हैं।"
+    "hi": "वस्तुओं का उत्पादन या सेवाओं का प्रदान करना, जिसमें व्यापार और परिवहन भी शामिल हैं। सोयाबीन उगाना, फर्नीचर बनाना, उत्पाद बेचना और पढ़ाना इसके उदाहरण हैं।",
+    "ar": "هو إنتاج السلع أو تقديم الخدمات، بما يشمل التجارة والنقل. ومن أمثلته زراعة فول الصويا وصناعة الأثاث وبيع المنتجات والتدريس.",
+    "ur": "اشیا کی پیداوار یا خدمات کی فراہمی، جس میں تجارت اور نقل و حمل بھی شامل ہیں۔ سویابین اگانا، فرنیچر بنانا، مصنوعات بیچنا اور تدریس اس کی مثالیں ہیں۔"
   },
   "O que são bens e serviços?": {
     "es": "¿Qué son los bienes y servicios?",
     "fr": "Que sont les biens et services ?",
     "zh": "什么是商品和服务？",
     "id": "Apa itu barang dan jasa?",
-    "hi": "वस्तुएँ और सेवाएँ क्या हैं?"
+    "hi": "वस्तुएँ और सेवाएँ क्या हैं?",
+    "ar": "ما السلع والخدمات؟",
+    "ur": "اشیا اور خدمات کیا ہیں؟"
   },
   "Bens são produtos, como alimentos e roupas. Serviços são atividades realizadas para outras pessoas, como transporte, atendimento médico ou manutenção.": {
     "es": "Los bienes son productos, como alimentos y ropa. Los servicios son actividades realizadas para otras personas, como el transporte, la atención médica o el mantenimiento.",
     "fr": "Les biens sont des produits, comme les aliments et les vêtements. Les services sont des activités réalisées pour autrui, comme le transport, les soins médicaux ou l’entretien.",
     "zh": "商品是食品、衣物等产品。服务是为他人提供的活动，例如运输、医疗护理或维修。",
     "id": "Barang adalah produk seperti makanan dan pakaian. Jasa adalah kegiatan yang dilakukan untuk orang lain, seperti transportasi, perawatan medis, atau pemeliharaan.",
-    "hi": "वस्तुएँ भोजन और कपड़ों जैसे उत्पाद हैं। सेवाएँ दूसरों के लिए की जाने वाली गतिविधियाँ हैं, जैसे परिवहन, चिकित्सा देखभाल या रखरखाव।"
+    "hi": "वस्तुएँ भोजन और कपड़ों जैसे उत्पाद हैं। सेवाएँ दूसरों के लिए की जाने वाली गतिविधियाँ हैं, जैसे परिवहन, चिकित्सा देखभाल या रखरखाव।",
+    "ar": "السلع منتجات مثل الغذاء والملابس. والخدمات أنشطة تُؤدى للآخرين، مثل النقل والرعاية الطبية والصيانة.",
+    "ur": "اشیا کھانے پینے کی چیزوں اور کپڑوں جیسی مصنوعات ہیں۔ خدمات دوسروں کے لیے انجام دی جانے والی سرگرمیاں ہیں، مثلاً نقل و حمل، طبی نگہداشت اور مرمت۔"
   },
   "O que é a estrutura econômica de um município?": {
     "es": "¿Qué es la estructura económica de un municipio?",
     "fr": "Qu’est-ce que la structure économique d’une commune ?",
     "zh": "什么是市镇经济结构？",
     "id": "Apa itu struktur ekonomi munisipalitas?",
-    "hi": "नगरपालिका की आर्थिक संरचना क्या है?"
+    "hi": "नगरपालिका की आर्थिक संरचना क्या है?",
+    "ar": "ما الهيكل الاقتصادي للبلدية؟",
+    "ur": "بلدیہ کی معاشی ساخت کیا ہے؟"
   },
   "É a maneira como a economia de uma cidade se organiza: quais atividades existem, onde estão os empregos, de que vivem as empresas e como elas se relacionam.": {
     "es": "Es la forma en que se organiza la economía de una ciudad: qué actividades existen, dónde están los empleos, de qué viven las empresas y cómo se relacionan.",
     "fr": "C’est la manière dont l’économie locale s’organise : quelles activités existent, où se trouvent les emplois, de quoi vivent les entreprises et comment elles interagissent.",
     "zh": "它是地方经济的组织方式：有哪些经济活动、就业分布在哪里、企业依靠什么获得收入，以及企业之间如何联系。",
     "id": "Struktur ekonomi adalah cara ekonomi daerah tersusun: kegiatan apa yang ada, di mana pekerjaan berada, bagaimana perusahaan memperoleh pendapatan, dan bagaimana mereka saling berhubungan.",
-    "hi": "यह स्थानीय अर्थव्यवस्था की व्यवस्था है: कौन-सी गतिविधियाँ हैं, रोजगार कहाँ हैं, कंपनियाँ किससे आय प्राप्त करती हैं और आपस में कैसे जुड़ी हैं।"
+    "hi": "यह स्थानीय अर्थव्यवस्था की व्यवस्था है: कौन-सी गतिविधियाँ हैं, रोजगार कहाँ हैं, कंपनियाँ किससे आय प्राप्त करती हैं और आपस में कैसे जुड़ी हैं।",
+    "ar": "هو كيفية تنظيم الاقتصاد المحلي: الأنشطة الموجودة، ومواقع الوظائف، ومصادر دخل الشركات، والعلاقات فيما بينها.",
+    "ur": "یہ مقامی معیشت کی تنظیم کا طریقہ ہے: کون سی سرگرمیاں موجود ہیں، روزگار کہاں ہے، کاروبار آمدنی کیسے حاصل کرتے ہیں اور ان کے باہمی تعلقات کیا ہیں۔"
   },
   "O que significa um município ter dificuldades econômicas?": {
     "es": "¿Qué significa que un municipio tenga dificultades económicas?",
     "fr": "Que signifie le fait qu’une commune rencontre des difficultés économiques ?",
     "zh": "市镇面临经济困难意味着什么？",
     "id": "Apa artinya munisipalitas mengalami kesulitan ekonomi?",
-    "hi": "नगरपालिका में आर्थिक कठिनाइयों का क्या अर्थ है?"
+    "hi": "नगरपालिका में आर्थिक कठिनाइयों का क्या अर्थ है?",
+    "ar": "ماذا يعني أن تواجه البلدية صعوبات اقتصادية؟",
+    "ur": "بلدیہ کو معاشی مشکلات پیش آنے کا کیا مطلب ہے؟"
   },
   "São problemas como perda de empregos, fechamento de empresas, queda nas vendas ou dificuldade de arrecadação da prefeitura. Eles podem ocorrer mesmo quando outros setores continuam funcionando.": {
     "es": "Son problemas como la pérdida de empleos, el cierre de empresas, la caída de las ventas o las dificultades de recaudación del gobierno municipal. Pueden ocurrir aunque otros sectores sigan funcionando.",
     "fr": "Il peut s’agir de pertes d’emplois, de fermetures d’entreprises, de baisses des ventes ou de difficultés de recouvrement des recettes municipales, même si d’autres secteurs continuent à fonctionner.",
     "zh": "例如就业流失、企业倒闭、销售下降或市政府收入征收困难。即使其他行业仍正常运行，也可能出现这些问题。",
     "id": "Contohnya kehilangan pekerjaan, penutupan perusahaan, penurunan penjualan, atau kesulitan pemerintah daerah mengumpulkan pendapatan. Hal itu dapat terjadi meskipun sektor lain tetap berjalan.",
-    "hi": "जैसे रोजगार का नुकसान, कंपनियों का बंद होना, बिक्री में गिरावट या नगरपालिका को राजस्व जुटाने में कठिनाई। अन्य क्षेत्र काम करते रहने पर भी ये समस्याएँ हो सकती हैं।"
+    "hi": "जैसे रोजगार का नुकसान, कंपनियों का बंद होना, बिक्री में गिरावट या नगरपालिका को राजस्व जुटाने में कठिनाई। अन्य क्षेत्र काम करते रहने पर भी ये समस्याएँ हो सकती हैं।",
+    "ar": "تشمل الصعوبات فقدان الوظائف وإغلاق الشركات وتراجع المبيعات أو صعوبة تحصيل إيرادات البلدية. وقد تحدث رغم استمرار قطاعات أخرى في العمل.",
+    "ur": "مثلاً روزگار کا نقصان، کاروبار بند ہونا، فروخت میں کمی یا بلدیاتی آمدنی جمع کرنے میں دشواری۔ دوسرے شعبے کام کرتے رہیں تب بھی یہ مسائل ہو سکتے ہیں۔"
   },
   "O que é um indicador?": {
     "es": "¿Qué es un indicador?",
     "fr": "Qu’est-ce qu’un indicateur ?",
     "zh": "什么是指标？",
     "id": "Apa itu indikator?",
-    "hi": "संकेतक क्या है?"
+    "hi": "संकेतक क्या है?",
+    "ar": "ما المؤشر؟",
+    "ur": "اشاریہ کیا ہے؟"
   },
   "É uma medida que ajuda a entender um aspecto da realidade. A temperatura indica o calor ou frio de um lugar; o IVEEM usa medidas econômicas para estudar a vulnerabilidade dos municípios.": {
     "es": "Es una medida que ayuda a comprender un aspecto de la realidad. La temperatura indica el calor o el frío de un lugar; el IVEEM utiliza medidas económicas para estudiar la vulnerabilidad municipal.",
     "fr": "C’est une mesure qui aide à comprendre un aspect de la réalité. La température indique la chaleur ou le froid d’un lieu ; l’IVEEM utilise des mesures économiques pour étudier la vulnérabilité des communes.",
     "zh": "指标是一种帮助理解现实某一方面的测度。温度反映一个地方的冷热；IVEEM利用经济指标研究市镇的脆弱性。",
     "id": "Indikator adalah ukuran yang membantu memahami suatu aspek kenyataan. Suhu menunjukkan panas atau dinginnya suatu tempat; IVEEM menggunakan ukuran ekonomi untuk mempelajari kerentanan munisipalitas.",
-    "hi": "यह वास्तविकता के किसी पहलू को समझने का माप है। तापमान किसी स्थान की गर्मी या ठंड दर्शाता है; IVEEM नगरपालिकाओं की आर्थिक संवेदनशीलता का अध्ययन करने के लिए आर्थिक माप उपयोग करता है।"
+    "hi": "यह वास्तविकता के किसी पहलू को समझने का माप है। तापमान किसी स्थान की गर्मी या ठंड दर्शाता है; IVEEM नगरपालिकाओं की आर्थिक संवेदनशीलता का अध्ययन करने के लिए आर्थिक माप उपयोग करता है।",
+    "ar": "هو مقياس يساعد على فهم جانب من الواقع. فدرجة الحرارة تبين حرارة المكان أو برودته؛ ويستخدم IVEEM مقاييس اقتصادية لدراسة هشاشة البلديات.",
+    "ur": "یہ ایک پیمانہ ہے جو حقیقت کے کسی پہلو کو سمجھنے میں مدد دیتا ہے۔ درجہ حرارت کسی جگہ کی گرمی یا سردی ظاہر کرتا ہے؛ IVEEM بلدیات کی معاشی کمزوری کے مطالعے کے لیے معاشی پیمائشیں استعمال کرتا ہے۔"
   },
   "O que é um índice composto?": {
     "es": "¿Qué es un índice compuesto?",
     "fr": "Qu’est-ce qu’un indice composite ?",
     "zh": "什么是综合指数？",
     "id": "Apa itu indeks komposit?",
-    "hi": "समग्र सूचकांक क्या है?"
+    "hi": "समग्र सूचकांक क्या है?",
+    "ar": "ما المؤشر المركب؟",
+    "ur": "مرکب اشاریہ کیا ہے؟"
   },
   "É um resultado produzido pela combinação de várias medidas. Para entendê-lo bem, precisamos saber quais medidas entram, como são calculadas e que peso recebem.": {
     "es": "Es un resultado obtenido al combinar varias medidas. Para comprenderlo debemos saber qué medidas incluye, cómo se calculan y qué peso reciben.",
     "fr": "C’est le résultat de la combinaison de plusieurs mesures. Pour bien le comprendre, il faut savoir lesquelles sont retenues, comment elles sont calculées et quels poids leur sont attribués.",
     "zh": "综合指数由多个测度组合而成。要正确理解它，需要知道纳入了哪些测度、如何计算以及各自的权重。",
     "id": "Indeks komposit adalah hasil penggabungan beberapa ukuran. Untuk memahaminya, kita perlu mengetahui ukuran yang digunakan, cara penghitungannya, dan bobotnya.",
-    "hi": "कई मापों के संयोजन से बना परिणाम। इसे समझने के लिए जानना आवश्यक है कि कौन-से माप शामिल हैं, उनकी गणना कैसे होती है और उनका भार क्या है।"
+    "hi": "कई मापों के संयोजन से बना परिणाम। इसे समझने के लिए जानना आवश्यक है कि कौन-से माप शामिल हैं, उनकी गणना कैसे होती है और उनका भार क्या है।",
+    "ar": "هو نتيجة جمع عدة مقاييس. ولفهمه ينبغي معرفة المقاييس المدرجة وكيفية حسابها والأوزان المخصصة لها.",
+    "ur": "متعدد پیمائشوں کو ملا کر حاصل کیا گیا نتیجہ۔ اسے سمجھنے کے لیے یہ جاننا ضروری ہے کہ کون سی پیمائشیں شامل ہیں، ان کا حساب کیسے ہوتا ہے اور ان کا وزن کیا ہے۔"
   },
   "O que é um setor econômico?": {
     "es": "¿Qué es un sector económico?",
     "fr": "Qu’est-ce qu’un secteur économique ?",
     "zh": "什么是经济部门？",
     "id": "Apa itu sektor ekonomi?",
-    "hi": "आर्थिक क्षेत्र क्या है?"
+    "hi": "आर्थिक क्षेत्र क्या है?",
+    "ar": "ما القطاع الاقتصادي؟",
+    "ur": "معاشی شعبہ کیا ہے؟"
   },
   "É um conjunto de atividades semelhantes, como agricultura, indústria, comércio ou serviços. Setores podem ser divididos em categorias mais específicas.": {
     "es": "Es un conjunto de actividades semejantes, como la agricultura, la industria, el comercio o los servicios. Los sectores pueden dividirse en categorías más específicas.",
     "fr": "C’est un ensemble d’activités similaires, comme l’agriculture, l’industrie, le commerce ou les services. Les secteurs peuvent être subdivisés en catégories plus précises.",
     "zh": "它是相似经济活动的集合，例如农业、工业、商业或服务业。部门可以进一步划分为更具体的类别。",
     "id": "Sektor ekonomi adalah kelompok kegiatan serupa, seperti pertanian, industri, perdagangan, atau jasa. Sektor dapat dibagi menjadi kategori yang lebih khusus.",
-    "hi": "समान गतिविधियों का समूह, जैसे कृषि, उद्योग, व्यापार या सेवाएँ। क्षेत्रों को अधिक विशिष्ट श्रेणियों में बाँटा जा सकता है।"
+    "hi": "समान गतिविधियों का समूह, जैसे कृषि, उद्योग, व्यापार या सेवाएँ। क्षेत्रों को अधिक विशिष्ट श्रेणियों में बाँटा जा सकता है।",
+    "ar": "هو مجموعة من الأنشطة المتشابهة كالزراعة والصناعة والتجارة والخدمات. ويمكن تقسيم القطاعات إلى فئات أكثر تحديداً.",
+    "ur": "ملتی جلتی سرگرمیوں کا مجموعہ، جیسے زراعت، صنعت، تجارت یا خدمات۔ شعبوں کو مزید مخصوص زمروں میں تقسیم کیا جا سکتا ہے۔"
   },
   "O que é diversificação econômica?": {
     "es": "¿Qué es la diversificación económica?",
     "fr": "Qu’est-ce que la diversification économique ?",
     "zh": "什么是经济多样化？",
     "id": "Apa itu diversifikasi ekonomi?",
-    "hi": "आर्थिक विविधीकरण क्या है?"
+    "hi": "आर्थिक विविधीकरण क्या है?",
+    "ar": "ما التنويع الاقتصادي؟",
+    "ur": "معاشی تنوع کیا ہے؟"
   },
   "É quando a economia de uma cidade tem diferentes atividades relevantes, em vez de depender quase inteiramente de uma só. Isso pode reduzir alguns riscos, embora não proteja de todas as crises.": {
     "es": "Ocurre cuando una economía local tiene varias actividades relevantes en vez de depender casi por completo de una sola. Puede reducir algunos riesgos, aunque no protege de todas las crisis.",
     "fr": "Elle existe lorsqu’une économie locale comporte plusieurs activités importantes plutôt que de dépendre presque entièrement d’une seule. Elle peut réduire certains risques sans protéger contre toutes les crises.",
     "zh": "指地方经济拥有多种重要活动，而不是几乎完全依赖单一活动。它可能降低某些风险，但不能防范所有危机。",
     "id": "Diversifikasi terjadi ketika ekonomi daerah mempunyai beberapa kegiatan penting, bukan hampir sepenuhnya bergantung pada satu kegiatan. Hal ini dapat mengurangi risiko tertentu, tetapi tidak melindungi dari semua krisis.",
-    "hi": "जब स्थानीय अर्थव्यवस्था लगभग पूरी तरह एक गतिविधि पर निर्भर रहने के बजाय कई महत्वपूर्ण गतिविधियाँ रखती है। इससे कुछ जोखिम कम हो सकते हैं, लेकिन सभी संकटों से सुरक्षा नहीं मिलती।"
+    "hi": "जब स्थानीय अर्थव्यवस्था लगभग पूरी तरह एक गतिविधि पर निर्भर रहने के बजाय कई महत्वपूर्ण गतिविधियाँ रखती है। इससे कुछ जोखिम कम हो सकते हैं, लेकिन सभी संकटों से सुरक्षा नहीं मिलती।",
+    "ar": "هو وجود عدة أنشطة مهمة في الاقتصاد المحلي بدلاً من الاعتماد شبه الكامل على نشاط واحد. وقد يقلل بعض المخاطر دون الحماية من كل الأزمات.",
+    "ur": "جب مقامی معیشت تقریباً مکمل طور پر ایک سرگرمی پر منحصر ہونے کے بجائے کئی اہم سرگرمیاں رکھتی ہو۔ اس سے کچھ خطرات کم ہو سکتے ہیں، مگر تمام بحرانوں سے تحفظ نہیں ملتا۔"
   },
   "O que é concentração produtiva?": {
     "es": "¿Qué es la concentración productiva?",
     "fr": "Qu’est-ce que la concentration productive ?",
     "zh": "什么是生产集中度？",
     "id": "Apa itu konsentrasi produksi?",
-    "hi": "उत्पादन संकेंद्रण क्या है?"
+    "hi": "उत्पादन संकेंद्रण क्या है?",
+    "ar": "ما التركز الإنتاجي؟",
+    "ur": "پیداواری ارتکاز کیا ہے؟"
   },
   "É quando grande parte dos empregos ou da produção está concentrada em poucas atividades. No IVEEM, essa concentração é medida pela distribuição dos empregos formais entre setores.": {
     "es": "Ocurre cuando gran parte del empleo o de la producción se concentra en pocas actividades. En el IVEEM, se mide mediante la distribución del empleo formal entre sectores.",
     "fr": "Elle désigne la concentration d’une grande partie de l’emploi ou de la production dans quelques activités. Dans l’IVEEM, elle est mesurée par la répartition des emplois formels entre secteurs.",
     "zh": "指大量就业或生产集中在少数活动中。在IVEEM中，通过正规就业在各部门的分布来衡量这种集中程度。",
     "id": "Konsentrasi terjadi ketika sebagian besar pekerjaan atau produksi terkumpul pada sedikit kegiatan. Dalam IVEEM, konsentrasi diukur melalui distribusi pekerjaan formal antar sektor.",
-    "hi": "जब रोजगार या उत्पादन का बड़ा हिस्सा कुछ गतिविधियों में केंद्रित होता है। IVEEM में इसे विभिन्न क्षेत्रों के बीच औपचारिक रोजगार के वितरण से मापा जाता है।"
+    "hi": "जब रोजगार या उत्पादन का बड़ा हिस्सा कुछ गतिविधियों में केंद्रित होता है। IVEEM में इसे विभिन्न क्षेत्रों के बीच औपचारिक रोजगार के वितरण से मापा जाता है।",
+    "ar": "هو تركز نسبة كبيرة من الوظائف أو الإنتاج في عدد قليل من الأنشطة. ويقاس في IVEEM بتوزيع العمل الرسمي بين القطاعات.",
+    "ur": "جب روزگار یا پیداوار کا بڑا حصہ چند سرگرمیوں میں مرتکز ہو۔ IVEEM میں اسے مختلف شعبوں میں رسمی روزگار کی تقسیم سے ناپا جاتا ہے۔"
   },
   "Uma cidade com muitas empresas está necessariamente diversificada?": {
     "es": "¿Una ciudad con muchas empresas está necesariamente diversificada?",
     "fr": "Une ville comptant de nombreuses entreprises est-elle nécessairement diversifiée ?",
     "zh": "企业众多的城市一定实现了经济多样化吗？",
     "id": "Apakah kota dengan banyak perusahaan pasti terdiversifikasi?",
-    "hi": "क्या अनेक कंपनियों वाला शहर आवश्यक रूप से विविधीकृत है?"
+    "hi": "क्या अनेक कंपनियों वाला शहर आवश्यक रूप से विविधीकृत है?",
+    "ar": "هل المدينة التي تضم شركات كثيرة متنوعة اقتصادياً بالضرورة؟",
+    "ur": "کیا بہت سی کمپنیوں والا شہر لازماً متنوع ہوتا ہے؟"
   },
   "Não. Muitas empresas podem atuar no mesmo ramo, como uma cidade com numerosas confecções. O que importa é também a distribuição entre diferentes atividades.": {
     "es": "No. Muchas empresas pueden pertenecer a la misma rama, por ejemplo, numerosas empresas de confección. También importa la distribución entre distintas actividades.",
     "fr": "Non. De nombreuses entreprises peuvent exercer la même activité, par exemple la confection de vêtements. La répartition entre différentes activités compte également.",
     "zh": "不一定。许多企业可能经营同一行业，例如一个拥有众多服装企业的城市。不同经济活动之间的分布也很重要。",
     "id": "Tidak. Banyak perusahaan dapat beroperasi dalam bidang yang sama, misalnya industri pakaian. Distribusi kegiatan yang berbeda juga penting.",
-    "hi": "नहीं। कई कंपनियाँ एक ही उद्योग में हो सकती हैं, जैसे वस्त्र बनाने वाली कंपनियाँ। विभिन्न गतिविधियों के बीच वितरण भी महत्वपूर्ण है।"
+    "hi": "नहीं। कई कंपनियाँ एक ही उद्योग में हो सकती हैं, जैसे वस्त्र बनाने वाली कंपनियाँ। विभिन्न गतिविधियों के बीच वितरण भी महत्वपूर्ण है।",
+    "ar": "لا. قد تعمل شركات كثيرة في المجال نفسه، مثل صناعة الملابس. ويهم أيضاً توزيعها بين الأنشطة المختلفة.",
+    "ur": "نہیں۔ بہت سی کمپنیاں ایک ہی شعبے میں کام کر سکتی ہیں، جیسے کپڑے بنانے والی کمپنیاں۔ مختلف سرگرمیوں کے درمیان تقسیم بھی اہم ہے۔"
   },
   "Por que o fechamento de uma empresa pode afetar outras?": {
     "es": "¿Por qué el cierre de una empresa puede afectar a otras?",
     "fr": "Pourquoi la fermeture d’une entreprise peut-elle en affecter d’autres ?",
     "zh": "为什么一家企业关闭可能影响其他企业？",
     "id": "Mengapa penutupan satu perusahaan dapat memengaruhi perusahaan lain?",
-    "hi": "एक कंपनी के बंद होने से अन्य कंपनियाँ क्यों प्रभावित हो सकती हैं?"
+    "hi": "एक कंपनी के बंद होने से अन्य कंपनियाँ क्यों प्रभावित हो सकती हैं?",
+    "ar": "لماذا قد يؤثر إغلاق شركة في شركات أخرى؟",
+    "ur": "ایک کمپنی کی بندش دوسری کمپنیوں کو کیوں متاثر کر سکتی ہے؟"
   },
   "O fechamento de uma empresa pode tirar renda dos trabalhadores, reduzir compras no comércio e prejudicar fornecedores. O tamanho desse efeito depende da importância da empresa na economia local.": {
     "es": "El cierre de una empresa puede reducir los ingresos de los trabajadores y las compras en el comercio, y perjudicar a los proveedores. La magnitud del efecto depende de la importancia de la empresa en la economía local.",
     "fr": "Elle peut réduire les revenus des travailleurs et leurs achats dans les commerces, et pénaliser les fournisseurs. L’ampleur de cet effet dépend de l’importance de l’entreprise dans l’économie locale.",
     "zh": "企业关闭可能减少劳动者收入和商业消费，并损害供应商利益。影响的大小取决于该企业在地方经济中的重要性。",
     "id": "Penutupan dapat mengurangi pendapatan pekerja dan belanja mereka di perdagangan serta merugikan pemasok. Besarnya dampak bergantung pada peran perusahaan dalam ekonomi setempat.",
-    "hi": "कंपनी बंद होने से श्रमिकों की आय और दुकानों में खरीद घट सकती है तथा आपूर्तिकर्ताओं को नुकसान हो सकता है। प्रभाव का आकार स्थानीय अर्थव्यवस्था में कंपनी के महत्व पर निर्भर है।"
+    "hi": "कंपनी बंद होने से श्रमिकों की आय और दुकानों में खरीद घट सकती है तथा आपूर्तिकर्ताओं को नुकसान हो सकता है। प्रभाव का आकार स्थानीय अर्थव्यवस्था में कंपनी के महत्व पर निर्भर है।",
+    "ar": "قد يحرم العمال من الدخل ويخفض المشتريات من المتاجر ويضر الموردين. ويتوقف حجم الأثر على أهمية الشركة في الاقتصاد المحلي.",
+    "ur": "بندش کارکنوں کی آمدنی اور دکانوں سے خریداری کم کر سکتی ہے اور سپلائرز کو نقصان پہنچا سکتی ہے۔ اثر کی شدت مقامی معیشت میں کمپنی کی اہمیت پر منحصر ہے۔"
   },
   "O que é produtividade?": {
     "es": "¿Qué es la productividad?",
     "fr": "Qu’est-ce que la productivité ?",
     "zh": "什么是生产率？",
     "id": "Apa itu produktivitas?",
-    "hi": "उत्पादकता क्या है?"
+    "hi": "उत्पादकता क्या है?",
+    "ar": "ما الإنتاجية؟",
+    "ur": "پیداواریت کیا ہے؟"
   },
   "É quanto se produz em relação aos recursos utilizados, como horas de trabalho. Se a mesma equipe consegue produzir mais no mesmo tempo, sua produtividade aumentou.": {
     "es": "Es la cantidad producida en relación con los recursos utilizados, como las horas de trabajo. Si el mismo equipo produce más en el mismo tiempo, su productividad ha aumentado.",
     "fr": "C’est la quantité produite rapportée aux ressources utilisées, par exemple les heures de travail. Si une même équipe produit davantage dans le même temps, sa productivité augmente.",
     "zh": "生产率是产出相对于所用资源的比率，例如相对于工作时间的产出。若同一团队在相同时间内生产更多，其生产率就提高了。",
     "id": "Produktivitas adalah hasil produksi relatif terhadap sumber daya yang digunakan, seperti jam kerja. Jika tim yang sama menghasilkan lebih banyak dalam waktu yang sama, produktivitasnya meningkat.",
-    "hi": "उपयोग किए गए संसाधनों, जैसे काम के घंटों, के सापेक्ष उत्पादन। यदि वही दल उसी समय में अधिक उत्पादन करता है, तो उसकी उत्पादकता बढ़ी है।"
+    "hi": "उपयोग किए गए संसाधनों, जैसे काम के घंटों, के सापेक्ष उत्पादन। यदि वही दल उसी समय में अधिक उत्पादन करता है, तो उसकी उत्पादकता बढ़ी है।",
+    "ar": "هي مقدار الإنتاج بالنسبة إلى الموارد المستخدمة، مثل ساعات العمل. فإذا أنتج الفريق نفسه المزيد في الوقت نفسه، ارتفعت إنتاجيته.",
+    "ur": "استعمال شدہ وسائل، مثلاً کام کے گھنٹوں، کے مقابلے میں پیداوار کی مقدار۔ اگر وہی ٹیم اسی وقت میں زیادہ پیدا کرے تو اس کی پیداواریت بڑھ گئی ہے۔"
   },
   "O que é valor adicionado?": {
     "es": "¿Qué es el valor añadido?",
     "fr": "Qu’est-ce que la valeur ajoutée ?",
     "zh": "什么是增加值？",
     "id": "Apa itu nilai tambah?",
-    "hi": "मूल्य वर्धन क्या है?"
+    "hi": "मूल्य वर्धन क्या है?",
+    "ar": "ما القيمة المضافة؟",
+    "ur": "اضافی قدر کیا ہے؟"
   },
   "É o valor que uma atividade acrescenta durante a produção, descontando os bens e serviços comprados de outras empresas e utilizados nessa etapa. Ajuda a evitar contar a mesma produção várias vezes.": {
     "es": "Es el valor que una actividad añade durante la producción, descontando los bienes y servicios adquiridos a otras empresas y utilizados en esa etapa. Ayuda a evitar contabilizar la misma producción varias veces.",
     "fr": "C’est la valeur créée au cours de la production, après déduction des biens et services achetés à d’autres entreprises et utilisés à cette étape. Elle aide à éviter de compter plusieurs fois la même production.",
     "zh": "增加值是某项活动在生产过程中新增的价值，扣除从其他企业购买并在该阶段使用的商品和服务。它有助于避免重复计算同一产出。",
     "id": "Nilai tambah adalah nilai yang diciptakan suatu kegiatan selama produksi, setelah dikurangi barang dan jasa yang dibeli dari perusahaan lain dan digunakan pada tahap tersebut. Ini membantu menghindari penghitungan produksi yang sama berulang kali.",
-    "hi": "उत्पादन के दौरान किसी गतिविधि द्वारा जोड़ा गया मूल्य, जिसमें उस चरण में उपयोग की गई अन्य कंपनियों से खरीदी गई वस्तुओं और सेवाओं का मूल्य घटाया जाता है। इससे एक ही उत्पादन की बार-बार गणना से बचने में मदद मिलती है।"
+    "hi": "उत्पादन के दौरान किसी गतिविधि द्वारा जोड़ा गया मूल्य, जिसमें उस चरण में उपयोग की गई अन्य कंपनियों से खरीदी गई वस्तुओं और सेवाओं का मूल्य घटाया जाता है। इससे एक ही उत्पादन की बार-बार गणना से बचने में मदद मिलती है।",
+    "ar": "هي القيمة التي يضيفها النشاط أثناء الإنتاج بعد خصم السلع والخدمات المشتراة من شركات أخرى والمستخدمة في تلك المرحلة. وتساعد على تجنب حساب الإنتاج نفسه مرات عدة.",
+    "ur": "پیداوار کے دوران کسی سرگرمی کی پیدا کردہ قدر، جس میں دوسری کمپنیوں سے خریدی گئی اور اس مرحلے میں استعمال شدہ اشیا اور خدمات کی قیمت منہا ہوتی ہے۔ اس سے ایک ہی پیداوار کو کئی بار شمار کرنے سے بچنے میں مدد ملتی ہے۔"
   },
   "O que é renda e como ela difere de produção?": {
     "es": "¿Qué es el ingreso y cómo se diferencia de la producción?",
     "fr": "Qu’est-ce que le revenu et en quoi diffère-t-il de la production ?",
     "zh": "什么是收入？它与生产有何不同？",
     "id": "Apa itu pendapatan dan apa bedanya dengan produksi?",
-    "hi": "आय क्या है और उत्पादन से कैसे भिन्न है?"
+    "hi": "आय क्या है और उत्पादन से कैसे भिन्न है?",
+    "ar": "ما الدخل وكيف يختلف عن الإنتاج؟",
+    "ur": "آمدنی کیا ہے اور پیداوار سے کیسے مختلف ہے؟"
   },
   "Produção corresponde aos bens e serviços gerados. Renda é o fluxo de remunerações e outros rendimentos recebidos pelos agentes econômicos. Em contas nacionais, produção, renda e despesa são formas relacionadas de medir a atividade, com conceitos e ajustes próprios.": {
     "es": "La producción corresponde a los bienes y servicios generados. El ingreso es el flujo de remuneraciones y otras rentas recibidas por los agentes económicos. En las cuentas nacionales, producción, ingreso y gasto son formas relacionadas de medir la actividad, con conceptos y ajustes propios.",
     "fr": "La production correspond aux biens et services générés. Le revenu est le flux de rémunérations et autres revenus reçus par les agents économiques. En comptabilité nationale, production, revenu et dépense sont des approches liées de mesure de l’activité, avec leurs concepts et ajustements propres.",
     "zh": "生产是所创造的商品和服务。收入是经济主体获得的报酬及其他所得的流量。在国民账户中，生产、收入和支出是衡量经济活动的相关方法，各有特定概念和调整。",
     "id": "Produksi adalah barang dan jasa yang dihasilkan. Pendapatan adalah aliran imbalan dan penghasilan lain yang diterima pelaku ekonomi. Dalam neraca nasional, produksi, pendapatan, dan pengeluaran merupakan cara terkait untuk mengukur kegiatan, dengan konsep dan penyesuaian masing-masing.",
-    "hi": "उत्पादन से वस्तुएँ और सेवाएँ उत्पन्न होती हैं। आय आर्थिक अभिकर्ताओं द्वारा प्राप्त पारिश्रमिक और अन्य प्राप्तियों का प्रवाह है। राष्ट्रीय खातों में उत्पादन, आय और व्यय गतिविधि मापने के संबंधित तरीके हैं, जिनकी अपनी अवधारणाएँ और समायोजन हैं।"
+    "hi": "उत्पादन से वस्तुएँ और सेवाएँ उत्पन्न होती हैं। आय आर्थिक अभिकर्ताओं द्वारा प्राप्त पारिश्रमिक और अन्य प्राप्तियों का प्रवाह है। राष्ट्रीय खातों में उत्पादन, आय और व्यय गतिविधि मापने के संबंधित तरीके हैं, जिनकी अपनी अवधारणाएँ और समायोजन हैं।",
+    "ar": "الإنتاج هو السلع والخدمات الناتجة. والدخل تدفق الأجور وغيرها من العوائد التي يتلقاها الفاعلون الاقتصاديون. وفي الحسابات القومية، الإنتاج والدخل والإنفاق طرق مترابطة لقياس النشاط، لكل منها مفاهيم وتسويات خاصة.",
+    "ur": "پیداوار حاصل شدہ اشیا اور خدمات ہے۔ آمدنی معاشی فریقوں کو ملنے والے معاوضوں اور دیگر آمدنیوں کا بہاؤ ہے۔ قومی حسابات میں پیداوار، آمدنی اور اخراجات معاشی سرگرمی کی پیمائش کے متعلقہ طریقے ہیں، جن کے اپنے تصورات اور تعدیلات ہیں۔"
   },
   "O que o IVEEM pretende medir?": {
     "es": "¿Qué pretende medir el IVEEM?",
     "fr": "Que cherche à mesurer l’IVEEM ?",
     "zh": "IVEEM旨在衡量什么？",
     "id": "Apa yang hendak diukur IVEEM?",
-    "hi": "IVEEM क्या मापना चाहता है?"
+    "hi": "IVEEM क्या मापना चाहता है?",
+    "ar": "ما الذي يسعى IVEEM إلى قياسه؟",
+    "ur": "IVEEM کس چیز کی پیمائش کرنا چاہتا ہے؟"
   },
   "O IVEEM reúne quatro características da economia: concentração de empregos, baixa participação de tributos próprios nas receitas municipais, baixa presença de setores mais sofisticados e exposição a mercados externos. Ele não mede todos os problemas locais.": {
     "es": "El IVEEM reúne cuatro características económicas: concentración del empleo, baja participación de tributos propios en los ingresos municipales, escasa presencia de sectores más sofisticados y exposición a mercados externos. No mide todos los problemas locales.",
     "fr": "Il réunit quatre caractéristiques économiques : concentration de l’emploi, faible part des recettes fiscales propres dans les recettes municipales, faible présence de secteurs plus sophistiqués et exposition aux marchés extérieurs. Il ne mesure pas tous les problèmes locaux.",
     "zh": "IVEEM综合四种经济特征：就业集中、自有税收占市镇收入的比重较低、较高复杂程度行业的比重较低，以及外部市场暴露程度。它并不衡量地方所有问题。",
     "id": "IVEEM menggabungkan empat ciri ekonomi: konsentrasi pekerjaan, rendahnya porsi pajak sendiri dalam pendapatan daerah, rendahnya keberadaan sektor yang lebih canggih, dan paparan pasar eksternal. Indeks tidak mengukur semua masalah daerah.",
-    "hi": "IVEEM चार आर्थिक विशेषताएँ जोड़ता है: रोजगार संकेंद्रण, नगरपालिका राजस्व में अपने करों का कम हिस्सा, अधिक परिष्कृत क्षेत्रों की कम उपस्थिति और बाहरी बाजारों के प्रति जोखिम-संपर्क। यह सभी स्थानीय समस्याएँ नहीं मापता।"
+    "hi": "IVEEM चार आर्थिक विशेषताएँ जोड़ता है: रोजगार संकेंद्रण, नगरपालिका राजस्व में अपने करों का कम हिस्सा, अधिक परिष्कृत क्षेत्रों की कम उपस्थिति और बाहरी बाजारों के प्रति जोखिम-संपर्क। यह सभी स्थानीय समस्याएँ नहीं मापता।",
+    "ar": "يجمع أربع خصائص اقتصادية: تركز الوظائف، وانخفاض حصة الضرائب الذاتية من إيرادات البلدية، وضعف حضور القطاعات الأكثر تطوراً، والتعرض للأسواق الخارجية. ولا يقيس جميع المشكلات المحلية.",
+    "ur": "یہ چار معاشی خصوصیات جمع کرتا ہے: روزگار کا ارتکاز، بلدیاتی آمدنی میں اپنے ٹیکسوں کا کم حصہ، نسبتاً ترقی یافتہ شعبوں کی کم موجودگی اور بیرونی منڈیوں سے متاثر ہونے کی سطح۔ یہ تمام مقامی مسائل نہیں ناپتا۔"
   },
   "Por que cada dimensão pesa 25%?": {
     "es": "¿Por qué cada dimensión tiene un peso del 25%?",
     "fr": "Pourquoi chaque dimension a-t-elle un poids de 25% ?",
     "zh": "为什么每个维度的权重为25%？",
     "id": "Mengapa tiap dimensi berbobot 25%?",
-    "hi": "प्रत्येक आयाम का भार 25% क्यों है?"
+    "hi": "प्रत्येक आयाम का भार 25% क्यों है?",
+    "ar": "لماذا يبلغ وزن كل بُعد 25%؟",
+    "ur": "ہر بُعد کا وزن 25% کیوں ہے؟"
   },
   "Porque não há justificativa suficientemente forte, na metodologia principal, para tratar uma das quatro dimensões como mais importante. Por isso, cada uma entra com 25%, e o estudo também examina outros pesos em testes de robustez.": {
     "es": "Porque en la metodología principal no existe una justificación suficientemente sólida para considerar una dimensión más importante que las demás. Por ello cada una recibe un 25%, y el estudio también examina otros pesos en pruebas de robustez.",
     "fr": "La méthodologie principale ne dispose pas d’une justification suffisamment solide pour privilégier l’une des quatre dimensions. Chacune reçoit donc 25%, et l’étude examine aussi d’autres pondérations lors de tests de robustesse.",
     "zh": "因为主要方法中没有充分理由认为四个维度之一更重要，因此每个维度权重为25%。研究也通过稳健性检验考察其他权重方案。",
     "id": "Metodologi utama tidak memiliki alasan yang cukup kuat untuk mengutamakan salah satu dari empat dimensi. Karena itu setiap dimensi berbobot 25%, dan penelitian juga menguji bobot alternatif dalam uji ketahanan hasil.",
-    "hi": "मुख्य कार्यप्रणाली में चार आयामों में से किसी को अधिक महत्वपूर्ण मानने का पर्याप्त मजबूत आधार नहीं है। इसलिए प्रत्येक का भार 25% है, और अध्ययन सुदृढ़ता परीक्षणों में अन्य भारों की भी जाँच करता है।"
+    "hi": "मुख्य कार्यप्रणाली में चार आयामों में से किसी को अधिक महत्वपूर्ण मानने का पर्याप्त मजबूत आधार नहीं है। इसलिए प्रत्येक का भार 25% है, और अध्ययन सुदृढ़ता परीक्षणों में अन्य भारों की भी जाँच करता है।",
+    "ar": "لأن المنهجية الأساسية لا تتضمن مبرراً قوياً بما يكفي لمنح أحد الأبعاد الأربعة أهمية أكبر. لذلك يبلغ وزن كل منها 25%، وتدرس الدراسة أوزاناً بديلة في اختبارات المتانة.",
+    "ur": "بنیادی طریقۂ کار میں چار ابعاد میں سے کسی ایک کو زیادہ اہم قرار دینے کی کافی مضبوط دلیل نہیں ہے۔ اس لیے ہر ایک کا وزن 25% ہے، اور تحقیق مضبوطی کی جانچ میں دیگر اوزان بھی پرکھتی ہے۔"
   },
   "O IVEEM mede qualidade de vida?": {
     "es": "¿El IVEEM mide la calidad de vida?",
     "fr": "L’IVEEM mesure-t-il la qualité de vie ?",
     "zh": "IVEEM衡量生活质量吗？",
     "id": "Apakah IVEEM mengukur kualitas hidup?",
-    "hi": "क्या IVEEM जीवन की गुणवत्ता मापता है?"
+    "hi": "क्या IVEEM जीवन की गुणवत्ता मापता है?",
+    "ar": "هل يقيس IVEEM جودة الحياة؟",
+    "ur": "کیا IVEEM معیار زندگی ناپتا ہے؟"
   },
   "Não. Saúde, educação, segurança e qualidade de vida precisam de indicadores próprios. O IVEEM oferece uma perspectiva complementar sobre a estrutura econômica.": {
     "es": "No. La salud, la educación, la seguridad y la calidad de vida necesitan indicadores propios. El IVEEM ofrece una perspectiva complementaria de la estructura económica.",
     "fr": "Non. La santé, l’éducation, la sécurité et la qualité de vie exigent leurs propres indicateurs. L’IVEEM apporte une perspective complémentaire sur la structure économique.",
     "zh": "不衡量。健康、教育、安全和生活质量需要各自的指标。IVEEM提供观察经济结构的补充视角。",
     "id": "Tidak. Kesehatan, pendidikan, keamanan, dan kualitas hidup memerlukan indikator tersendiri. IVEEM memberi perspektif pelengkap mengenai struktur ekonomi.",
-    "hi": "नहीं। स्वास्थ्य, शिक्षा, सुरक्षा और जीवन की गुणवत्ता के अपने संकेतक चाहिए। IVEEM आर्थिक संरचना पर एक पूरक दृष्टिकोण देता है।"
+    "hi": "नहीं। स्वास्थ्य, शिक्षा, सुरक्षा और जीवन की गुणवत्ता के अपने संकेतक चाहिए। IVEEM आर्थिक संरचना पर एक पूरक दृष्टिकोण देता है।",
+    "ar": "لا. تحتاج الصحة والتعليم والأمن وجودة الحياة إلى مؤشرات خاصة بها. ويقدم IVEEM منظوراً مكملاً للهيكل الاقتصادي.",
+    "ur": "نہیں۔ صحت، تعلیم، تحفظ اور معیار زندگی کے لیے الگ اشاریے درکار ہیں۔ IVEEM معاشی ساخت پر ایک تکمیلی نقطۂ نظر فراہم کرتا ہے۔"
   },
   "O IVEEM consegue prever bolhas financeiras ou imobiliárias?": {
     "es": "¿Puede el IVEEM predecir burbujas financieras o inmobiliarias?",
     "fr": "L’IVEEM peut-il prévoir les bulles financières ou immobilières ?",
     "zh": "IVEEM能预测金融或房地产泡沫吗？",
     "id": "Apakah IVEEM dapat memprediksi gelembung keuangan atau properti?",
-    "hi": "क्या IVEEM वित्तीय या अचल संपत्ति के बुलबुले की भविष्यवाणी कर सकता है?"
+    "hi": "क्या IVEEM वित्तीय या अचल संपत्ति के बुलबुले की भविष्यवाणी कर सकता है?",
+    "ar": "هل يستطيع IVEEM التنبؤ بالفقاعات المالية أو العقارية؟",
+    "ur": "کیا IVEEM مالیاتی یا جائیداد کے بلبلوں کی پیش گوئی کر سکتا ہے؟"
   },
   "Não. O IVEEM não usa diretamente preços de imóveis ou ações nem medidas de crédito especulativo, e não foi validado para prever bolhas. Pode ajudar a estudar vulnerabilidades locais, mas não identifica bolhas.": {
     "es": "No. El IVEEM no utiliza directamente precios de inmuebles o acciones ni medidas de crédito especulativo, y no se ha validado para predecir burbujas. Puede ayudar a estudiar vulnerabilidades locales, pero no identifica burbujas.",
     "fr": "Non. Il n’utilise pas directement les prix immobiliers ou boursiers ni des mesures de crédit spéculatif, et n’a pas été validé pour prévoir les bulles. Il peut éclairer les vulnérabilités locales mais ne détecte pas les bulles.",
     "zh": "不能。IVEEM不直接使用房地产或股票价格，也不使用投机性信贷指标，并未经过预测泡沫的验证。它可以帮助研究地方脆弱性，但不能识别泡沫。",
     "id": "Tidak. IVEEM tidak langsung menggunakan harga properti atau saham maupun ukuran kredit spekulatif, dan belum divalidasi untuk memprediksi gelembung. IVEEM membantu mempelajari kerentanan daerah, tetapi tidak mengidentifikasi gelembung.",
-    "hi": "नहीं। IVEEM सीधे संपत्ति या शेयर की कीमतों अथवा सट्टा ऋण के मापों का उपयोग नहीं करता और बुलबुले की भविष्यवाणी के लिए सत्यापित नहीं है। यह स्थानीय संवेदनशीलताओं के अध्ययन में मदद कर सकता है, लेकिन बुलबुले की पहचान नहीं करता।"
+    "hi": "नहीं। IVEEM सीधे संपत्ति या शेयर की कीमतों अथवा सट्टा ऋण के मापों का उपयोग नहीं करता और बुलबुले की भविष्यवाणी के लिए सत्यापित नहीं है। यह स्थानीय संवेदनशीलताओं के अध्ययन में मदद कर सकता है, लेकिन बुलबुले की पहचान नहीं करता।",
+    "ar": "لا. لا يستخدم مباشرة أسعار العقارات أو الأسهم أو مقاييس الائتمان المضاربي، ولم يُتحقق من صلاحيته للتنبؤ بالفقاعات. وقد يساعد على دراسة الهشاشة المحلية لكنه لا يكشف الفقاعات.",
+    "ur": "نہیں۔ یہ جائیداد یا حصص کی قیمتیں یا قیاس آرائی پر مبنی قرض کی پیمائشیں براہ راست استعمال نہیں کرتا اور بلبلوں کی پیش گوئی کے لیے اس کی توثیق نہیں ہوئی۔ یہ مقامی کمزوریوں کے مطالعے میں مدد دے سکتا ہے، مگر بلبلوں کی شناخت نہیں کرتا۔"
   },
   "Um acontecimento precisa mudar o IVEEM para ser importante?": {
     "es": "¿Un acontecimiento debe modificar el IVEEM para ser importante?",
     "fr": "Un événement doit-il modifier l’IVEEM pour être important ?",
     "zh": "某个事件必须改变IVEEM才算重要吗？",
     "id": "Apakah suatu peristiwa harus mengubah IVEEM agar penting?",
-    "hi": "क्या किसी घटना का महत्वपूर्ण होना IVEEM में बदलाव पर निर्भर है?"
+    "hi": "क्या किसी घटना का महत्वपूर्ण होना IVEEM में बदलाव पर निर्भर है?",
+    "ar": "هل يجب أن يغير الحدث IVEEM حتى يكون مهماً؟",
+    "ur": "کیا کسی واقعے کا اہم ہونا IVEEM کی تبدیلی پر منحصر ہے؟"
   },
   "Não. Uma enchente, uma guerra ou uma demissão em massa pode ter grande impacto social sem alterar muito a composição das variáveis usadas pelo índice.": {
     "es": "No. Una inundación, una guerra o un despido masivo puede tener un gran impacto social sin alterar mucho la composición de las variables utilizadas por el índice.",
     "fr": "Non. Une inondation, une guerre ou un licenciement collectif peut avoir des conséquences sociales importantes sans modifier sensiblement la composition des variables de l’indice.",
     "zh": "不必。洪水、战争或大规模裁员可能造成重大社会影响，却不一定显著改变指数所用变量的构成。",
     "id": "Tidak. Banjir, perang, atau pemutusan hubungan kerja massal dapat berdampak sosial besar tanpa banyak mengubah komposisi variabel indeks.",
-    "hi": "नहीं। बाढ़, युद्ध या सामूहिक छँटनी का बड़ा सामाजिक प्रभाव हो सकता है, भले ही सूचकांक में प्रयुक्त चरों की संरचना बहुत कम बदले।"
+    "hi": "नहीं। बाढ़, युद्ध या सामूहिक छँटनी का बड़ा सामाजिक प्रभाव हो सकता है, भले ही सूचकांक में प्रयुक्त चरों की संरचना बहुत कम बदले।",
+    "ar": "لا. قد يكون لفيضان أو حرب أو تسريح جماعي أثر اجتماعي كبير دون تغيير كبير في تركيب متغيرات المؤشر.",
+    "ur": "نہیں۔ سیلاب، جنگ یا بڑے پیمانے پر برطرفی کا سماجی اثر بڑا ہو سکتا ہے، چاہے اشاریے کے متغیرات کی ساخت زیادہ نہ بدلے۔"
   },
   "Por que usamos dados de emprego formal?": {
     "es": "¿Por qué utilizamos datos de empleo formal?",
     "fr": "Pourquoi utilisons-nous les données sur l’emploi formel ?",
     "zh": "为什么使用正规就业数据？",
     "id": "Mengapa kita menggunakan data pekerjaan formal?",
-    "hi": "हम औपचारिक रोजगार के डेटा का उपयोग क्यों करते हैं?"
+    "hi": "हम औपचारिक रोजगार के डेटा का उपयोग क्यों करते हैं?",
+    "ar": "لماذا نستخدم بيانات العمل الرسمي؟",
+    "ur": "ہم رسمی روزگار کے اعداد و شمار کیوں استعمال کرتے ہیں؟"
   },
   "A RAIS registra vínculos formais de trabalho; uma pessoa pode ter mais de um vínculo. A distribuição por atividade permite caracterizar a composição do emprego formal, mas não mede diretamente todo o emprego. Mudanças de cobertura e classificação exigem cautela.": {
     "es": "La RAIS registra relaciones laborales formales; una persona puede tener más de una. Su distribución por actividad caracteriza la composición del empleo formal, pero no mide directamente todo el empleo. Los cambios de cobertura y clasificación requieren cautela.",
     "fr": "La RAIS recense les relations d’emploi formelles ; une personne peut en avoir plusieurs. Leur répartition par activité caractérise la composition de l’emploi formel, mais ne mesure pas directement l’ensemble de l’emploi. Les changements de couverture et de classification exigent de la prudence.",
     "zh": "RAIS记录正规就业关系；一个人可能有多个就业关系。按活动划分的就业分布可以描述正规就业构成，却不直接衡量全部就业。覆盖范围和分类的变化需要谨慎对待。",
     "id": "RAIS mencatat hubungan kerja formal; satu orang dapat memiliki lebih dari satu hubungan kerja. Distribusinya menurut kegiatan menggambarkan komposisi pekerjaan formal, tetapi tidak langsung mengukur seluruh pekerjaan. Perubahan cakupan dan klasifikasi perlu disikapi hati-hati.",
-    "hi": "RAIS औपचारिक रोजगार संबंध दर्ज करता है; एक व्यक्ति के कई रोजगार संबंध हो सकते हैं। गतिविधियों के अनुसार वितरण औपचारिक रोजगार की संरचना दर्शाता है, लेकिन पूरे रोजगार को सीधे नहीं मापता। कवरेज और वर्गीकरण के बदलावों में सावधानी चाहिए।"
+    "hi": "RAIS औपचारिक रोजगार संबंध दर्ज करता है; एक व्यक्ति के कई रोजगार संबंध हो सकते हैं। गतिविधियों के अनुसार वितरण औपचारिक रोजगार की संरचना दर्शाता है, लेकिन पूरे रोजगार को सीधे नहीं मापता। कवरेज और वर्गीकरण के बदलावों में सावधानी चाहिए।",
+    "ar": "تسجل RAIS علاقات العمل الرسمية؛ وقد تكون للشخص عدة علاقات عمل. ويصف توزيعها حسب النشاط تركيب العمل الرسمي لكنه لا يقيس كل العمالة مباشرة. وتستدعي تغيرات التغطية والتصنيف الحذر.",
+    "ur": "RAIS رسمی روزگاری تعلقات درج کرتا ہے؛ ایک شخص کے کئی تعلقات ہو سکتے ہیں۔ سرگرمیوں کے لحاظ سے ان کی تقسیم رسمی روزگار کی ساخت دکھاتی ہے، مگر تمام روزگار کو براہ راست نہیں ناپتی۔ کوریج اور درجہ بندی میں تبدیلیوں کے لیے احتیاط ضروری ہے۔"
   },
   "O que é baixa sofisticação setorial no IVEEM?": {
     "es": "¿Qué significa la baja sofisticación sectorial en el IVEEM?",
     "fr": "Que signifie la faible sophistication sectorielle dans l’IVEEM ?",
     "zh": "IVEEM中的低产业复杂程度是什么意思？",
     "id": "Apa arti rendahnya kecanggihan sektoral dalam IVEEM?",
-    "hi": "IVEEM में क्षेत्रगत परिष्कार का निम्न स्तर क्या है?"
+    "hi": "IVEEM में क्षेत्रगत परिष्कार का निम्न स्तर क्या है?",
+    "ar": "ما انخفاض التطور القطاعي في IVEEM؟",
+    "ur": "IVEEM میں شعبہ جاتی ترقی یافتگی کی کم سطح کیا ہے؟"
   },
   "No IVEEM, significa que uma parcela pequena dos empregos formais está em atividades classificadas como mais intensivas em tecnologia e conhecimento. Isso não mede a inteligência dos trabalhadores nem o valor social das profissões.": {
     "es": "En el IVEEM, significa que una pequeña proporción de los empleos formales corresponde a actividades clasificadas como más intensivas en tecnología y conocimiento. No mide la inteligencia de los trabajadores ni el valor social de las profesiones.",
     "fr": "Elle signifie qu’une faible part des emplois formels relève d’activités classées comme plus intensives en technologie et en connaissances. Elle ne mesure ni l’intelligence des travailleurs ni la valeur sociale des professions.",
     "zh": "它指正规就业中只有较小比例属于被归类为技术和知识密集程度较高的活动。这并不衡量劳动者的智力或职业的社会价值。",
     "id": "Artinya hanya sedikit pekerjaan formal berada dalam kegiatan yang diklasifikasikan lebih intensif teknologi dan pengetahuan. Ini tidak mengukur kecerdasan pekerja atau nilai sosial profesi.",
-    "hi": "इसका अर्थ है औपचारिक रोजगार का छोटा हिस्सा उन गतिविधियों में है जिन्हें अधिक प्रौद्योगिकी और ज्ञान-सघन वर्गीकृत किया गया है। यह श्रमिकों की बुद्धिमत्ता या पेशों के सामाजिक मूल्य को नहीं मापता।"
+    "hi": "इसका अर्थ है औपचारिक रोजगार का छोटा हिस्सा उन गतिविधियों में है जिन्हें अधिक प्रौद्योगिकी और ज्ञान-सघन वर्गीकृत किया गया है। यह श्रमिकों की बुद्धिमत्ता या पेशों के सामाजिक मूल्य को नहीं मापता।",
+    "ar": "يعني أن حصة صغيرة من الوظائف الرسمية تقع في أنشطة مصنفة بأنها أكثر كثافة في التكنولوجيا والمعرفة. ولا يقيس ذكاء العمال أو القيمة الاجتماعية للمهن.",
+    "ur": "اس کا مطلب ہے کہ رسمی روزگار کا چھوٹا حصہ ان سرگرمیوں میں ہے جنہیں ٹیکنالوجی اور علم کے لحاظ سے زیادہ کثیف قرار دیا گیا ہے۔ یہ کارکنوں کی ذہانت یا پیشوں کی سماجی قدر نہیں ناپتا۔"
   },
   "O que significa exposição externa no IVEEM?": {
     "es": "¿Qué significa la exposición externa en el IVEEM?",
     "fr": "Que signifie l’exposition externe dans l’IVEEM ?",
     "zh": "IVEEM中的外部暴露程度是什么意思？",
     "id": "Apa arti paparan eksternal dalam IVEEM?",
-    "hi": "IVEEM में बाहरी जोखिमों के प्रति अनावरण क्या है?"
+    "hi": "IVEEM में बाहरी जोखिमों के प्रति अनावरण क्या है?",
+    "ar": "ماذا يعني التعرض الخارجي في IVEEM؟",
+    "ur": "IVEEM میں بیرونی عوامل سے متاثر ہونے کا کیا مطلب ہے؟"
   },
   "No IVEEM, essa dimensão combina a intensidade das exportações com a participação do emprego em atividades expostas aos mercados internacionais. Ela não mede todas as relações econômicas de uma cidade com outros países.": {
     "es": "Esta dimensión combina la intensidad de las exportaciones con la proporción del empleo en actividades expuestas a los mercados internacionales. No mide todas las relaciones económicas de una ciudad con otros países.",
     "fr": "Cette dimension combine l’intensité des exportations et la part de l’emploi dans les activités exposées aux marchés internationaux. Elle ne mesure pas toutes les relations économiques d’une ville avec d’autres pays.",
     "zh": "该维度综合出口强度与受到国际市场影响的活动中的就业占比。它并不衡量一个城市与其他国家的全部经济关系。",
     "id": "Dimensi ini menggabungkan intensitas ekspor dengan porsi pekerjaan dalam kegiatan yang terpapar pasar internasional. Ini tidak mengukur seluruh hubungan ekonomi kota dengan negara lain.",
-    "hi": "यह आयाम निर्यात तीव्रता और अंतरराष्ट्रीय बाजारों के संपर्क वाली गतिविधियों में रोजगार के हिस्से को जोड़ता है। यह शहर और दूसरे देशों के सभी आर्थिक संबंध नहीं मापता।"
+    "hi": "यह आयाम निर्यात तीव्रता और अंतरराष्ट्रीय बाजारों के संपर्क वाली गतिविधियों में रोजगार के हिस्से को जोड़ता है। यह शहर और दूसरे देशों के सभी आर्थिक संबंध नहीं मापता।",
+    "ar": "يجمع هذا البُعد كثافة الصادرات وحصة العمل في الأنشطة المعرضة للأسواق الدولية. ولا يقيس جميع العلاقات الاقتصادية للمدينة مع البلدان الأخرى.",
+    "ur": "یہ بُعد برآمدات کی شدت اور بین الاقوامی منڈیوں سے متاثر ہونے والی سرگرمیوں میں روزگار کا حصہ ملاتا ہے۔ یہ دوسرے ممالک سے شہر کے تمام معاشی تعلقات نہیں ناپتا۔"
   },
   "O que é fragilidade fiscal no IVEEM?": {
     "es": "¿Qué es la fragilidad fiscal en el IVEEM?",
     "fr": "Qu’est-ce que la fragilité budgétaire dans l’IVEEM ?",
     "zh": "IVEEM中的财政脆弱性是什么？",
     "id": "Apa itu kerapuhan fiskal dalam IVEEM?",
-    "hi": "IVEEM में राजकोषीय कमजोरी क्या है?"
+    "hi": "IVEEM में राजकोषीय कमजोरी क्या है?",
+    "ar": "ما الهشاشة المالية العامة في IVEEM؟",
+    "ur": "IVEEM میں مالیاتی کمزوری کیا ہے؟"
   },
   "É a medida usada pelo IVEEM para identificar municípios com menor participação de impostos, taxas e contribuições de melhoria nas receitas correntes. Não significa, por si só, falência, dívida elevada ou má gestão da prefeitura.": {
     "es": "Es la medida utilizada por el IVEEM para identificar municipios con menor proporción de impuestos, tasas y contribuciones de mejoras en los ingresos corrientes. Por sí sola, no significa quiebra, deuda elevada ni mala gestión municipal.",
     "fr": "Elle identifie les communes où les impôts, taxes et contributions d’amélioration représentent une moindre part des recettes courantes. Elle n’implique pas, à elle seule, faillite, dette élevée ou mauvaise gestion municipale.",
     "zh": "这一测度用于识别税、费和改善贡献金占经常性收入比例较低的市镇。仅凭它不能认定破产、高负债或市政管理不善。",
     "id": "Ini mengidentifikasi munisipalitas dengan porsi pajak, retribusi, dan kontribusi perbaikan yang lebih rendah dalam pendapatan berjalan. Ini tidak dengan sendirinya berarti kebangkrutan, utang tinggi, atau pengelolaan daerah yang buruk.",
-    "hi": "यह उन नगरपालिकाओं की पहचान करता है जिनके चालू राजस्व में करों, शुल्कों और सुधार अंशदानों का हिस्सा कम है। अपने आप में यह दिवालियापन, ऊँचा ऋण या नगरपालिका के खराब प्रबंधन का प्रमाण नहीं है।"
+    "hi": "यह उन नगरपालिकाओं की पहचान करता है जिनके चालू राजस्व में करों, शुल्कों और सुधार अंशदानों का हिस्सा कम है। अपने आप में यह दिवालियापन, ऊँचा ऋण या नगरपालिका के खराब प्रबंधन का प्रमाण नहीं है।",
+    "ar": "تحدد البلديات التي تشكل الضرائب والرسوم ومساهمات التحسين فيها حصة أقل من الإيرادات الجارية. ولا تعني وحدها الإفلاس أو ارتفاع الدين أو سوء الإدارة البلدية.",
+    "ur": "یہ ان بلدیات کی شناخت کرتا ہے جن کی جاری آمدنی میں ٹیکسوں، فیسوں اور بہتری کے لیے عائد واجبات کا حصہ کم ہے۔ یہ بذات خود دیوالیہ پن، زیادہ قرض یا ناقص بلدیاتی انتظام کا ثبوت نہیں۔"
   },
   "Por que o IVEEM varia entre anos?": {
     "es": "¿Por qué varía el IVEEM entre años?",
     "fr": "Pourquoi l’IVEEM varie-t-il selon les années ?",
     "zh": "为什么IVEEM会随年份变化？",
     "id": "Mengapa IVEEM berubah antar tahun?",
-    "hi": "IVEEM वर्षों के बीच क्यों बदलता है?"
+    "hi": "IVEEM वर्षों के बीच क्यों बदलता है?",
+    "ar": "لماذا يتغير IVEEM بين السنوات؟",
+    "ur": "IVEEM سالوں کے درمیان کیوں بدلتا ہے؟"
   },
   "O IVEEM pode mudar porque variam os empregos por atividade, a receita tributária em relação às receitas correntes e as medidas de exposição internacional. Mudanças na forma de registrar dados também podem prejudicar comparações.": {
     "es": "El IVEEM puede cambiar al variar el empleo por actividad, los ingresos tributarios respecto a los ingresos corrientes y las medidas de exposición internacional. Los cambios en el registro de datos también pueden dificultar las comparaciones.",
     "fr": "Les emplois par activité, les recettes fiscales rapportées aux recettes courantes et les mesures d’exposition internationale peuvent changer. Les modifications des méthodes d’enregistrement peuvent aussi nuire à la comparabilité.",
     "zh": "不同活动的就业、税收收入相对于经常性收入的比例，以及国际市场暴露程度可能发生变化。数据记录方式改变也可能影响可比性。",
     "id": "Pekerjaan menurut kegiatan, pendapatan pajak relatif terhadap pendapatan berjalan, dan ukuran paparan internasional dapat berubah. Perubahan pencatatan data juga dapat mengurangi keterbandingan.",
-    "hi": "गतिविधि अनुसार रोजगार, चालू राजस्व के सापेक्ष कर राजस्व और अंतरराष्ट्रीय अनावरण के माप बदल सकते हैं। डेटा दर्ज करने के तरीके में बदलाव तुलना को भी प्रभावित कर सकते हैं।"
+    "hi": "गतिविधि अनुसार रोजगार, चालू राजस्व के सापेक्ष कर राजस्व और अंतरराष्ट्रीय अनावरण के माप बदल सकते हैं। डेटा दर्ज करने के तरीके में बदलाव तुलना को भी प्रभावित कर सकते हैं।",
+    "ar": "قد تتغير الوظائف حسب النشاط، والإيرادات الضريبية نسبة إلى الإيرادات الجارية، ومقاييس التعرض الدولي. وقد تؤثر تغيرات تسجيل البيانات في قابلية المقارنة.",
+    "ur": "سرگرمی کے لحاظ سے روزگار، جاری آمدنی کے مقابلے میں ٹیکس آمدنی اور بین الاقوامی اثرات کی پیمائشیں بدل سکتی ہیں۔ ڈیٹا درج کرنے کے طریقے کی تبدیلی بھی موازنے کو متاثر کر سکتی ہے۔"
   },
   "Posso comparar qualquer município e ano?": {
     "es": "¿Puedo comparar cualquier municipio y año?",
     "fr": "Puis-je comparer n’importe quelle commune et année ?",
     "zh": "可以比较任意市镇和年份吗？",
     "id": "Dapatkah saya membandingkan munisipalitas dan tahun mana saja?",
-    "hi": "क्या किसी भी नगरपालिका और वर्ष की तुलना कर सकता हूँ?"
+    "hi": "क्या किसी भी नगरपालिका और वर्ष की तुलना कर सकता हूँ?",
+    "ar": "هل يمكن مقارنة أي بلدية وأي سنة؟",
+    "ur": "کیا میں کسی بھی بلدیہ اور سال کا موازنہ کر سکتا ہوں؟"
   },
   "A comparação deve respeitar a cobertura, a versão e as regras de cálculo, bem como as ausências. A transição RAIS/eSocial em 2022–2023 e mudanças contábeis, inclusive em 2018, limitam algumas comparações.": {
     "es": "La comparación debe respetar la cobertura, la versión, las reglas de cálculo y los datos ausentes. La transición RAIS/eSocial en 2022–2023 y los cambios contables, incluso en 2018, limitan algunas comparaciones.",
     "fr": "La comparaison doit respecter la couverture, la version, les règles de calcul et les données manquantes. La transition RAIS/eSocial en 2022–2023 et les changements comptables, notamment en 2018, limitent certaines comparaisons.",
     "zh": "比较必须遵守覆盖范围、版本、计算规则及缺失数据方面的限制。2022–2023年的RAIS/eSocial转换以及包括2018年在内的会计变化限制了部分比较。",
     "id": "Perbandingan harus mengikuti cakupan, versi, aturan penghitungan, dan data yang hilang. Peralihan RAIS/eSocial pada 2022–2023 serta perubahan akuntansi, termasuk pada 2018, membatasi beberapa perbandingan.",
-    "hi": "तुलना में कवरेज, संस्करण, गणना नियम और अनुपलब्ध डेटा का ध्यान रखना चाहिए। 2022–2023 में RAIS/eSocial परिवर्तन और 2018 सहित लेखांकन बदलाव कुछ तुलनाओं को सीमित करते हैं।"
+    "hi": "तुलना में कवरेज, संस्करण, गणना नियम और अनुपलब्ध डेटा का ध्यान रखना चाहिए। 2022–2023 में RAIS/eSocial परिवर्तन और 2018 सहित लेखांकन बदलाव कुछ तुलनाओं को सीमित करते हैं।",
+    "ar": "يجب مراعاة التغطية والإصدار وقواعد الحساب والبيانات المفقودة. ويحد الانتقال من RAIS إلى eSocial في 2022–2023 والتغيرات المحاسبية، ومنها تغيرات 2018، من بعض المقارنات.",
+    "ur": "موازنے میں کوریج، نسخے، حساب کے قواعد اور مفقود ڈیٹا کا خیال رکھنا چاہیے۔ 2022–2023 میں RAIS/eSocial کی منتقلی اور 2018 سمیت حسابداری میں تبدیلیاں بعض موازنوں کو محدود کرتی ہیں۔"
   },
   "Posso aplicar o IVEEM a outros estados?": {
     "es": "¿Puedo aplicar el IVEEM a otros estados?",
     "fr": "Puis-je appliquer l’IVEEM à d’autres États ?",
     "zh": "可以将IVEEM应用于其他州吗？",
     "id": "Dapatkah IVEEM diterapkan pada negara bagian lain?",
-    "hi": "क्या IVEEM दूसरे राज्यों में लागू कर सकता हूँ?"
+    "hi": "क्या IVEEM दूसरे राज्यों में लागू कर सकता हूँ?",
+    "ar": "هل يمكن تطبيق IVEEM على ولايات أخرى؟",
+    "ur": "کیا IVEEM دوسری ریاستوں پر لاگو ہو سکتا ہے؟"
   },
   "A metodologia pode servir de ponto de partida para outros estados, mas exige conferir se existem dados equivalentes e como manter comparações corretas. Aplicá-la a novos períodos também requer regras explícitas para os limites de normalização.": {
     "es": "La metodología puede servir de punto de partida, pero es necesario comprobar que existan datos equivalentes y cómo mantener comparaciones válidas. Aplicarla a nuevos períodos también exige reglas explícitas sobre los límites de normalización.",
     "fr": "La méthodologie peut servir de point de départ, mais il faut vérifier l’existence de données équivalentes et la validité des comparaisons. L’application à de nouvelles périodes exige aussi des règles explicites sur les bornes de normalisation.",
     "zh": "该方法可以作为起点，但必须核实是否有等效数据以及如何保证比较有效。应用于新时期还需要明确标准化边界的规则。",
     "id": "Metodologi dapat menjadi titik awal, tetapi perlu memeriksa kesetaraan data dan validitas perbandingan. Penerapan pada periode baru juga memerlukan aturan eksplisit tentang batas normalisasi.",
-    "hi": "कार्यप्रणाली एक आरंभिक आधार हो सकती है, लेकिन समान डेटा और वैध तुलना की पुष्टि आवश्यक है। नई अवधियों में इसे लागू करने के लिए सामान्यीकरण की सीमाओं के स्पष्ट नियम भी चाहिए।"
+    "hi": "कार्यप्रणाली एक आरंभिक आधार हो सकती है, लेकिन समान डेटा और वैध तुलना की पुष्टि आवश्यक है। नई अवधियों में इसे लागू करने के लिए सामान्यीकरण की सीमाओं के स्पष्ट नियम भी चाहिए।",
+    "ar": "قد تكون المنهجية نقطة انطلاق، لكن يجب التحقق من توفر بيانات مكافئة وصحة المقارنات. ويتطلب تطبيقها على فترات جديدة قواعد واضحة لحدود التطبيع.",
+    "ur": "طریقۂ کار ابتدائی بنیاد بن سکتا ہے، مگر مساوی ڈیٹا کی دستیابی اور درست موازنے کی تصدیق ضروری ہے۔ نئے ادوار کے لیے نارملائزیشن کی حدود کے واضح قواعد بھی درکار ہیں۔"
   },
   "Posso refazer os cálculos do IVEEM?": {
     "es": "¿Puedo reproducir los cálculos del IVEEM?",
     "fr": "Puis-je reproduire les calculs de l’IVEEM ?",
     "zh": "可以复现IVEEM的计算吗？",
     "id": "Dapatkah saya mereplikasi penghitungan IVEEM?",
-    "hi": "क्या IVEEM की गणना दोहरा सकता हूँ?"
+    "hi": "क्या IVEEM की गणना दोहरा सकता हूँ?",
+    "ar": "هل يمكنني إعادة إجراء حسابات IVEEM؟",
+    "ur": "کیا میں IVEEM کے حسابات دوبارہ کر سکتا ہوں؟"
   },
   "A metodologia busca permitir replicação. Ela exige dados e versões de origem, parâmetros, código e regras de tratamento. Os produtos para reprodução pública ainda dependem de revisão e liberação; o portal não afirma que já estejam disponíveis.": {
     "es": "La metodología busca permitir la replicación. Requiere datos y versiones de origen, parámetros, código y reglas de tratamiento. Los materiales de reproducción pública aún dependen de revisión y publicación; el portal no afirma que ya estén disponibles.",
     "fr": "La méthodologie vise à permettre la réplication. Elle exige les données et versions sources, les paramètres, le code et les règles de traitement. Les matériaux de réplication publique restent soumis à révision et publication ; le portail n’affirme pas qu’ils sont déjà disponibles.",
     "zh": "研究方法旨在支持复现，需要原始数据及其版本、参数、代码和处理规则。公开复现材料仍需审核和发布；门户网站并不声称它们已可用。",
     "id": "Metodologi bertujuan memungkinkan replikasi. Diperlukan data dan versi sumber, parameter, kode, serta aturan pengolahan. Bahan replikasi publik masih perlu ditinjau dan dirilis; portal tidak menyatakan bahwa bahan itu sudah tersedia.",
-    "hi": "कार्यप्रणाली पुनरुत्पादन संभव बनाने का प्रयास करती है। इसके लिए मूल डेटा और संस्करण, पैरामीटर, कोड और प्रसंस्करण नियम चाहिए। सार्वजनिक पुनरुत्पादन सामग्री अभी समीक्षा और प्रकाशन पर निर्भर है; पोर्टल उसे उपलब्ध नहीं बताता।"
+    "hi": "कार्यप्रणाली पुनरुत्पादन संभव बनाने का प्रयास करती है। इसके लिए मूल डेटा और संस्करण, पैरामीटर, कोड और प्रसंस्करण नियम चाहिए। सार्वजनिक पुनरुत्पादन सामग्री अभी समीक्षा और प्रकाशन पर निर्भर है; पोर्टल उसे उपलब्ध नहीं बताता।",
+    "ar": "تسعى المنهجية إلى إتاحة إعادة الإنتاج، وهو ما يتطلب البيانات المصدرية وإصداراتها والمعلمات والشيفرة وقواعد المعالجة. ولا تزال مواد إعادة الإنتاج العامة رهن المراجعة والنشر؛ ولا يدعي الموقع أنها متاحة بالفعل.",
+    "ur": "طریقۂ کار کا مقصد حساب کو قابل تکرار بنانا ہے۔ اس کے لیے اصل ڈیٹا اور نسخے، پیرامیٹرز، کوڈ اور پراسیسنگ کے قواعد درکار ہیں۔ عوامی تکرار کے مواد کی جانچ اور اشاعت باقی ہے؛ پورٹل یہ دعویٰ نہیں کرتا کہ یہ پہلے ہی دستیاب ہیں۔"
   },
   "O que é a taxa Selic?": {
     "es": "¿Qué es la tasa Selic?",
     "fr": "Qu’est-ce que le taux Selic ?",
     "zh": "什么是Selic利率？",
     "id": "Apa itu suku bunga Selic?",
-    "hi": "Selic दर क्या है?"
+    "hi": "Selic दर क्या है?",
+    "ar": "ما سعر الفائدة Selic؟",
+    "ur": "Selic شرح کیا ہے؟"
   },
   "A Selic é a taxa básica de juros do Brasil. O Copom define sua meta; a taxa efetiva decorre de operações no mercado de reservas bancárias. A política monetária influencia outras taxas, crédito, demanda e inflação por diferentes canais.": {
     "es": "La Selic es la tasa de interés básica de Brasil. El Copom fija su objetivo; la tasa efectiva resulta de operaciones en el mercado de reservas bancarias. La política monetaria influye en otras tasas, el crédito, la demanda y la inflación por diversos canales.",
     "fr": "Le Selic est le taux d’intérêt de référence du Brésil. Le Copom fixe sa cible ; le taux effectif résulte d’opérations sur le marché des réserves bancaires. La politique monétaire influence les autres taux, le crédit, la demande et l’inflation par différents canaux.",
     "zh": "Selic是巴西的基准利率。Copom设定目标利率，实际利率由银行准备金市场的交易形成。货币政策通过不同渠道影响其他利率、信贷、需求和通胀。",
     "id": "Selic adalah suku bunga acuan Brasil. Copom menetapkan targetnya; suku bunga efektif berasal dari transaksi pasar cadangan bank. Kebijakan moneter memengaruhi suku bunga lain, kredit, permintaan, dan inflasi melalui berbagai saluran.",
-    "hi": "Selic ब्राजील की बुनियादी ब्याज दर है। Copom इसका लक्ष्य निर्धारित करता है; प्रभावी दर बैंक रिजर्व बाजार के लेन-देन से बनती है। मौद्रिक नीति विभिन्न माध्यमों से अन्य दरों, ऋण, मांग और मुद्रास्फीति को प्रभावित करती है।"
+    "hi": "Selic ब्राजील की बुनियादी ब्याज दर है। Copom इसका लक्ष्य निर्धारित करता है; प्रभावी दर बैंक रिजर्व बाजार के लेन-देन से बनती है। मौद्रिक नीति विभिन्न माध्यमों से अन्य दरों, ऋण, मांग और मुद्रास्फीति को प्रभावित करती है।",
+    "ar": "هو سعر الفائدة الأساسي في البرازيل. وتحدد لجنة Copom هدفه؛ وينتج السعر الفعلي عن عمليات سوق الاحتياطيات المصرفية. وتؤثر السياسة النقدية عبر قنوات مختلفة في الفوائد الأخرى والائتمان والطلب والتضخم.",
+    "ur": "Selic برازیل کی بنیادی شرح سود ہے۔ Copom اس کا ہدف مقرر کرتا ہے؛ حقیقی نافذ شرح بینک ذخائر کی منڈی کے لین دین سے بنتی ہے۔ مالیاتی پالیسی مختلف ذرائع سے دوسری شرحوں، قرض، طلب اور افراط زر کو متاثر کرتی ہے۔"
   },
   "Como a Selic pode afetar o IVEEM?": {
     "es": "¿Cómo puede la Selic afectar al IVEEM?",
     "fr": "Comment le Selic peut-il affecter l’IVEEM ?",
     "zh": "Selic如何影响IVEEM？",
     "id": "Bagaimana Selic dapat memengaruhi IVEEM?",
-    "hi": "Selic IVEEM को कैसे प्रभावित कर सकती है?"
+    "hi": "Selic IVEEM को कैसे प्रभावित कर सकती है?",
+    "ar": "كيف يمكن أن يؤثر Selic في IVEEM؟",
+    "ur": "Selic کس طرح IVEEM کو متاثر کر سکتی ہے؟"
   },
   "A Selic pode mudar os juros, o crédito, o investimento e o emprego de uma cidade. O IVEEM só será afetado se essas mudanças chegarem aos dados usados no seu cálculo; ele não inclui a Selic diretamente.": {
     "es": "La Selic puede modificar las tasas de interés, el crédito, la inversión y el empleo de una ciudad. El IVEEM solo cambiará si esas modificaciones llegan a los datos utilizados en su cálculo; no incluye directamente la Selic.",
     "fr": "Le Selic peut modifier les taux d’intérêt, le crédit, l’investissement et l’emploi d’une ville. L’IVEEM n’est affecté que si ces changements se répercutent sur ses données de calcul ; il n’inclut pas directement le Selic.",
     "zh": "Selic可能改变一个城市的利率、信贷、投资和就业。只有这些变化反映在IVEEM计算所用数据中时，指数才会受到影响；它不直接包含Selic。",
     "id": "Selic dapat mengubah suku bunga, kredit, investasi, dan pekerjaan di kota. IVEEM hanya terpengaruh jika perubahan itu tercermin dalam data penghitungannya; Selic tidak masuk secara langsung.",
-    "hi": "Selic शहर की ब्याज दरों, ऋण, निवेश और रोजगार को बदल सकती है। IVEEM तभी प्रभावित होगा जब बदलाव गणना में प्रयुक्त डेटा तक पहुँचें; Selic सीधे सूत्र में शामिल नहीं है।"
+    "hi": "Selic शहर की ब्याज दरों, ऋण, निवेश और रोजगार को बदल सकती है। IVEEM तभी प्रभावित होगा जब बदलाव गणना में प्रयुक्त डेटा तक पहुँचें; Selic सीधे सूत्र में शामिल नहीं है।",
+    "ar": "قد يغير Selic أسعار الفائدة والائتمان والاستثمار والعمل في المدينة. ولا يتأثر IVEEM إلا إذا انعكست هذه التغيرات على البيانات المستخدمة في حسابه؛ فهو لا يتضمن Selic مباشرة.",
+    "ur": "Selic کسی شہر کی شرح سود، قرض، سرمایہ کاری اور روزگار بدل سکتی ہے۔ IVEEM صرف تب متاثر ہوگا جب یہ تبدیلیاں حساب کے ڈیٹا میں ظاہر ہوں؛ Selic اس کے فارمولے میں براہ راست شامل نہیں۔"
   },
   "O que é inflação?": {
     "es": "¿Qué es la inflación?",
     "fr": "Qu’est-ce que l’inflation ?",
     "zh": "什么是通货膨胀？",
     "id": "Apa itu inflasi?",
-    "hi": "मुद्रास्फीति क्या है?"
+    "hi": "मुद्रास्फीति क्या है?",
+    "ar": "ما التضخم؟",
+    "ur": "افراط زر کیا ہے؟"
   },
   "Inflação é o aumento persistente e disseminado dos preços de bens e serviços. Quando os preços sobem mais rapidamente que a renda, as famílias perdem poder de compra.": {
     "es": "Es el aumento persistente y generalizado de los precios de bienes y servicios. Cuando los precios suben más rápidamente que los ingresos, las familias pierden poder adquisitivo.",
     "fr": "C’est la hausse persistante et généralisée des prix des biens et services. Lorsque les prix augmentent plus rapidement que les revenus, les ménages perdent du pouvoir d’achat.",
     "zh": "通胀是商品和服务价格持续而广泛的上涨。价格上涨快于收入时，家庭购买力下降。",
     "id": "Inflasi adalah kenaikan harga barang dan jasa yang persisten dan meluas. Ketika harga naik lebih cepat daripada pendapatan, daya beli rumah tangga turun.",
-    "hi": "वस्तुओं और सेवाओं की कीमतों में लगातार और व्यापक वृद्धि। कीमतें आय से तेज बढ़ने पर परिवारों की क्रय शक्ति घटती है।"
+    "hi": "वस्तुओं और सेवाओं की कीमतों में लगातार और व्यापक वृद्धि। कीमतें आय से तेज बढ़ने पर परिवारों की क्रय शक्ति घटती है।",
+    "ar": "هو ارتفاع مستمر وواسع النطاق في أسعار السلع والخدمات. وعندما ترتفع الأسعار أسرع من الدخل، تفقد الأسر قدرتها الشرائية.",
+    "ur": "اشیا اور خدمات کی قیمتوں میں مسلسل اور وسیع اضافہ۔ قیمتیں آمدنی سے تیز بڑھیں تو گھرانوں کی قوت خرید کم ہوتی ہے۔"
   },
   "Como a inflação pode afetar o IVEEM?": {
     "es": "¿Cómo puede la inflación afectar al IVEEM?",
     "fr": "Comment l’inflation peut-elle affecter l’IVEEM ?",
     "zh": "通胀如何影响IVEEM？",
     "id": "Bagaimana inflasi dapat memengaruhi IVEEM?",
-    "hi": "मुद्रास्फीति IVEEM को कैसे प्रभावित कर सकती है?"
+    "hi": "मुद्रास्फीति IVEEM को कैसे प्रभावित कर सकती है?",
+    "ar": "كيف يمكن أن يؤثر التضخم في IVEEM؟",
+    "ur": "افراط زر IVEEM کو کیسے متاثر کر سکتا ہے؟"
   },
   "A inflação pode alterar custos, empregos e receitas da prefeitura, afetando indiretamente alguns componentes do IVEEM. Mas a taxa de inflação não entra diretamente na fórmula, e seu efeito sobre o resultado não é automático.": {
     "es": "La inflación puede alterar los costos, el empleo y los ingresos municipales, afectando indirectamente a algunos componentes del IVEEM. La tasa de inflación no entra directamente en la fórmula y su efecto no es automático.",
     "fr": "Elle peut modifier les coûts, l’emploi et les recettes municipales, affectant indirectement certaines composantes de l’IVEEM. Le taux d’inflation n’entre pas directement dans la formule et son effet n’est pas automatique.",
     "zh": "通胀可能改变成本、就业和市政府收入，从而间接影响IVEEM的部分组成指标。通胀率不直接进入计算公式，其影响也并非自动发生。",
     "id": "Inflasi dapat mengubah biaya, pekerjaan, dan pendapatan pemerintah daerah, sehingga secara tidak langsung memengaruhi beberapa komponen IVEEM. Tingkat inflasi tidak langsung masuk rumus dan pengaruhnya tidak otomatis.",
-    "hi": "यह लागत, रोजगार और नगरपालिका राजस्व बदलकर IVEEM के कुछ घटकों को अप्रत्यक्ष रूप से प्रभावित कर सकती है। मुद्रास्फीति दर सीधे सूत्र में नहीं आती और प्रभाव स्वतः नहीं होता।"
+    "hi": "यह लागत, रोजगार और नगरपालिका राजस्व बदलकर IVEEM के कुछ घटकों को अप्रत्यक्ष रूप से प्रभावित कर सकती है। मुद्रास्फीति दर सीधे सूत्र में नहीं आती और प्रभाव स्वतः नहीं होता।",
+    "ar": "قد يغير التكاليف والوظائف وإيرادات البلدية، فيؤثر بصورة غير مباشرة في بعض المكونات. ولا يدخل معدل التضخم مباشرة في الصيغة، وأثره ليس آلياً.",
+    "ur": "یہ لاگت، روزگار اور بلدیاتی آمدنی بدل کر کچھ اجزا کو بالواسطہ متاثر کر سکتا ہے۔ افراط زر کی شرح فارمولے میں براہ راست شامل نہیں، اور اثر خودکار نہیں۔"
   },
   "O que é o IPCA?": {
     "es": "¿Qué es el IPCA?",
     "fr": "Qu’est-ce que l’IPCA ?",
     "zh": "什么是IPCA？",
     "id": "Apa itu IPCA?",
-    "hi": "IPCA क्या है?"
+    "hi": "IPCA क्या है?",
+    "ar": "ما IPCA؟",
+    "ur": "IPCA کیا ہے؟"
   },
   "O IPCA é um índice do IBGE que acompanha a variação dos preços de uma cesta de bens e serviços consumidos pelas famílias abrangidas pela pesquisa. É a referência do sistema brasileiro de metas de inflação.": {
     "es": "Es un índice del IBGE que mide la variación de los precios de una cesta de bienes y servicios consumidos por los hogares cubiertos por la encuesta. Es la referencia del sistema brasileño de metas de inflación.",
     "fr": "C’est un indice de l’IBGE qui suit les variations de prix d’un panier de biens et services consommés par les ménages couverts par l’enquête. Il sert de référence au régime brésilien de ciblage de l’inflation.",
     "zh": "IPCA是IBGE编制的指数，用于跟踪调查覆盖家庭所消费的一篮子商品和服务的价格变化。它是巴西通胀目标制度的参考指标。",
     "id": "IPCA adalah indeks IBGE yang melacak perubahan harga sekeranjang barang dan jasa yang dikonsumsi rumah tangga dalam cakupan survei. Indeks ini menjadi acuan sistem sasaran inflasi Brasil.",
-    "hi": "IPCA, IBGE का सूचकांक है जो सर्वेक्षण में शामिल परिवारों द्वारा उपभोग की जाने वाली वस्तुओं और सेवाओं की टोकरी की कीमतों में बदलाव मापता है। यह ब्राजील की मुद्रास्फीति लक्ष्य प्रणाली का संदर्भ है।"
+    "hi": "IPCA, IBGE का सूचकांक है जो सर्वेक्षण में शामिल परिवारों द्वारा उपभोग की जाने वाली वस्तुओं और सेवाओं की टोकरी की कीमतों में बदलाव मापता है। यह ब्राजील की मुद्रास्फीति लक्ष्य प्रणाली का संदर्भ है।",
+    "ar": "هو مؤشر يصدره IBGE لرصد تغير أسعار سلة السلع والخدمات التي تستهلكها الأسر المشمولة بالمسح. وهو مرجع نظام استهداف التضخم البرازيلي.",
+    "ur": "یہ IBGE کا اشاریہ ہے جو سروے میں شامل گھرانوں کی استعمال کردہ اشیا اور خدمات کی ایک ٹوکری کی قیمتوں میں تبدیلی ناپتا ہے۔ یہ برازیل کے افراط زر کے اہداف کے نظام کا حوالہ ہے۔"
   },
   "O que é PIB?": {
     "es": "¿Qué es el PIB?",
     "fr": "Qu’est-ce que le PIB ?",
     "zh": "什么是GDP？",
     "id": "Apa itu PDB?",
-    "hi": "GDP क्या है?"
+    "hi": "GDP क्या है?",
+    "ar": "ما الناتج المحلي الإجمالي (GDP)؟",
+    "ur": "GDP کیا ہے؟"
   },
   "O PIB é o valor dos bens e serviços finais produzidos em um país, estado ou município durante certo período. Mostra o tamanho da produção, mas não revela sozinho a distribuição de renda ou a qualidade de vida.": {
     "es": "El producto interno bruto (PIB) es el valor de los bienes y servicios finales producidos en un país, estado o municipio durante un período. Mide la producción, pero no revela por sí solo la distribución de los ingresos ni la calidad de vida.",
     "fr": "Le produit intérieur brut est la valeur des biens et services finaux produits dans un pays, un État ou une commune pendant une période donnée. Il mesure la production sans révéler à lui seul la répartition des revenus ni la qualité de vie.",
     "zh": "国内生产总值（GDP，葡萄牙语缩写PIB）是国家、州或市镇在一定时期内生产的最终商品和服务的价值。它衡量生产规模，但不能单独反映收入分配或生活质量。",
     "id": "Produk domestik bruto (PDB, PIB dalam bahasa Portugis) adalah nilai barang dan jasa akhir yang dihasilkan di suatu negara, negara bagian, atau munisipalitas selama periode tertentu. PDB mengukur produksi, tetapi tidak sendirian menunjukkan distribusi pendapatan atau kualitas hidup.",
-    "hi": "सकल घरेलू उत्पाद (GDP, पुर्तगाली में PIB) किसी देश, राज्य या नगरपालिका में निश्चित अवधि में उत्पादित अंतिम वस्तुओं और सेवाओं का मूल्य है। यह उत्पादन का आकार दिखाता है, पर अकेले आय वितरण या जीवन की गुणवत्ता नहीं बताता।"
+    "hi": "सकल घरेलू उत्पाद (GDP, पुर्तगाली में PIB) किसी देश, राज्य या नगरपालिका में निश्चित अवधि में उत्पादित अंतिम वस्तुओं और सेवाओं का मूल्य है। यह उत्पादन का आकार दिखाता है, पर अकेले आय वितरण या जीवन की गुणवत्ता नहीं बताता।",
+    "ar": "هو قيمة السلع والخدمات النهائية المنتجة في بلد أو ولاية أو بلدية خلال فترة معينة، ويعرف في البرازيل بالاختصار PIB. ويقيس حجم الإنتاج، لكنه لا يبين وحده توزيع الدخل أو جودة الحياة.",
+    "ur": "مجموعی ملکی پیداوار (GDP، پرتگالی میں PIB) ایک ملک، ریاست یا بلدیہ میں ایک مدت کے دوران پیدا شدہ حتمی اشیا اور خدمات کی قدر ہے۔ یہ پیداوار کا حجم ناپتی ہے، مگر اکیلے آمدنی کی تقسیم یا معیار زندگی نہیں بتاتی۔"
   },
   "Como o PIB pode se relacionar com o IVEEM?": {
     "es": "¿Cómo puede relacionarse el PIB con el IVEEM?",
     "fr": "Quel lien peut exister entre le PIB et l’IVEEM ?",
     "zh": "GDP与IVEEM可能有何关系？",
     "id": "Bagaimana PDB berkaitan dengan IVEEM?",
-    "hi": "GDP का IVEEM से क्या संबंध हो सकता है?"
+    "hi": "GDP का IVEEM से क्या संबंध हो सकता है?",
+    "ar": "كيف يمكن أن يرتبط الناتج المحلي الإجمالي بـ IVEEM؟",
+    "ur": "GDP کا IVEEM سے کیا تعلق ہو سکتا ہے؟"
   },
   "Crescimento ou queda do PIB pode acompanhar mudanças de emprego, arrecadação e exportações. No entanto, o PIB não determina sozinho o IVEEM, que depende das proporções e medidas específicas de seus componentes.": {
     "es": "El crecimiento o la caída del PIB puede acompañar cambios en el empleo, la recaudación y las exportaciones. Sin embargo, el PIB no determina por sí solo el IVEEM, que depende de las proporciones y medidas específicas de sus componentes.",
     "fr": "La croissance ou la baisse du PIB peut accompagner des changements d’emploi, de recettes et d’exportations. Cependant, le PIB ne détermine pas à lui seul l’IVEEM, qui dépend des ratios et mesures spécifiques de ses composantes.",
     "zh": "GDP（PIB）的增长或下降可能伴随就业、财政收入和出口变化。但GDP并不能单独决定IVEEM，后者取决于各组成部分的特定比率和测度。",
     "id": "Pertumbuhan atau penurunan PDB (PIB) dapat menyertai perubahan pekerjaan, pendapatan publik, dan ekspor. Namun PDB tidak sendirian menentukan IVEEM, yang bergantung pada rasio dan ukuran khusus komponennya.",
-    "hi": "GDP (PIB) की वृद्धि या गिरावट के साथ रोजगार, राजस्व और निर्यात में बदलाव हो सकते हैं। लेकिन GDP अकेले IVEEM निर्धारित नहीं करता; वह घटकों के विशिष्ट अनुपात और मापों पर निर्भर है।"
+    "hi": "GDP (PIB) की वृद्धि या गिरावट के साथ रोजगार, राजस्व और निर्यात में बदलाव हो सकते हैं। लेकिन GDP अकेले IVEEM निर्धारित नहीं करता; वह घटकों के विशिष्ट अनुपात और मापों पर निर्भर है।",
+    "ar": "قد يصاحب نمو الناتج المحلي الإجمالي (PIB) أو انخفاضه تغيرات في العمل والإيرادات والصادرات. لكنه لا يحدد وحده IVEEM، الذي يعتمد على النسب والمقاييس الخاصة بمكوناته.",
+    "ur": "GDP (PIB) میں اضافہ یا کمی روزگار، آمدنی کی وصولی اور برآمدات میں تبدیلی کے ساتھ ہو سکتی ہے۔ تاہم GDP اکیلے IVEEM متعین نہیں کرتی، جو اپنے اجزا کے مخصوص تناسب اور پیمائشوں پر منحصر ہے۔"
   },
   "O que é PIB per capita?": {
     "es": "¿Qué es el PIB per cápita?",
     "fr": "Qu’est-ce que le PIB par habitant ?",
     "zh": "什么是人均GDP？",
     "id": "Apa itu PDB per kapita?",
-    "hi": "प्रति व्यक्ति GDP क्या है?"
+    "hi": "प्रति व्यक्ति GDP क्या है?",
+    "ar": "ما نصيب الفرد من الناتج المحلي الإجمالي؟",
+    "ur": "فی کس GDP کیا ہے؟"
   },
   "É o PIB dividido pela população. Ajuda a comparar a produção média por habitante, mas não revela como a renda está distribuída.": {
     "es": "Es el PIB dividido por la población. Ayuda a comparar la producción media por habitante, pero no revela cómo se distribuyen los ingresos.",
     "fr": "C’est le PIB divisé par la population. Il aide à comparer la production moyenne par habitant, sans révéler la répartition des revenus.",
     "zh": "GDP（PIB）除以人口数。它有助于比较人均产出，却不能揭示收入如何分配。",
     "id": "PDB (PIB) dibagi jumlah penduduk. Ini membantu membandingkan rata-rata produksi per penduduk, tetapi tidak menunjukkan distribusi pendapatan.",
-    "hi": "GDP (PIB) को जनसंख्या से भाग देने पर प्राप्त मान। इससे प्रति निवासी औसत उत्पादन की तुलना होती है, लेकिन आय वितरण नहीं पता चलता।"
+    "hi": "GDP (PIB) को जनसंख्या से भाग देने पर प्राप्त मान। इससे प्रति निवासी औसत उत्पादन की तुलना होती है, लेकिन आय वितरण नहीं पता चलता।",
+    "ar": "هو الناتج المحلي الإجمالي (PIB) مقسوماً على عدد السكان. ويساعد على مقارنة متوسط الإنتاج للفرد دون بيان توزيع الدخل.",
+    "ur": "GDP (PIB) کو آبادی پر تقسیم کیا جاتا ہے۔ اس سے فی باشندہ اوسط پیداوار کا موازنہ ہوتا ہے مگر آمدنی کی تقسیم ظاہر نہیں ہوتی۔"
   },
   "O que é uma recessão?": {
     "es": "¿Qué es una recesión?",
     "fr": "Qu’est-ce qu’une récession ?",
     "zh": "什么是经济衰退？",
     "id": "Apa itu resesi?",
-    "hi": "मंदी क्या है?"
+    "hi": "मंदी क्या है?",
+    "ar": "ما الركود الاقتصادي؟",
+    "ur": "معاشی کساد بازاری کیا ہے؟"
   },
   "Recessão é um período de queda significativa e relativamente disseminada da atividade econômica. Não se identifica necessariamente por dois trimestres negativos do PIB: é preciso examinar o conjunto de dados.": {
     "es": "Es un período de caída significativa y relativamente generalizada de la actividad económica. No se identifica necesariamente por dos trimestres negativos del PIB; es preciso examinar el conjunto de los datos.",
     "fr": "C’est une période de baisse significative et relativement généralisée de l’activité économique. Elle ne se définit pas nécessairement par deux trimestres de croissance négative du PIB : il faut examiner l’ensemble des données.",
     "zh": "指经济活动显著且较广泛下降的时期。不一定以GDP（PIB）连续两个季度负增长来认定，需要考察整体数据。",
     "id": "Resesi adalah periode penurunan kegiatan ekonomi yang signifikan dan cukup meluas. Resesi tidak selalu diidentifikasi melalui pertumbuhan PDB (PIB) negatif selama dua kuartal; keseluruhan data perlu diperiksa.",
-    "hi": "आर्थिक गतिविधि में महत्वपूर्ण और अपेक्षाकृत व्यापक गिरावट की अवधि। इसे आवश्यक रूप से GDP (PIB) की लगातार दो तिमाहियों की नकारात्मक वृद्धि से नहीं पहचाना जाता; समग्र डेटा देखना चाहिए।"
+    "hi": "आर्थिक गतिविधि में महत्वपूर्ण और अपेक्षाकृत व्यापक गिरावट की अवधि। इसे आवश्यक रूप से GDP (PIB) की लगातार दो तिमाहियों की नकारात्मक वृद्धि से नहीं पहचाना जाता; समग्र डेटा देखना चाहिए।",
+    "ar": "هو فترة انخفاض ملحوظ وواسع نسبياً في النشاط الاقتصادي. ولا يُعرّف بالضرورة بربعين متتاليين من النمو السلبي للناتج المحلي الإجمالي (PIB)؛ بل يجب فحص مجموعة البيانات.",
+    "ur": "معاشی سرگرمی میں نمایاں اور نسبتاً وسیع کمی کا دور۔ ضروری نہیں کہ اسے GDP (PIB) کے مسلسل دو سہ ماہیوں کے منفی نمو سے شناخت کیا جائے؛ تمام متعلقہ ڈیٹا دیکھنا چاہیے۔"
   },
   "O que é desemprego?": {
     "es": "¿Qué es el desempleo?",
     "fr": "Qu’est-ce que le chômage ?",
     "zh": "什么是失业？",
     "id": "Apa itu pengangguran?",
-    "hi": "बेरोजगारी क्या है?"
+    "hi": "बेरोजगारी क्या है?",
+    "ar": "ما البطالة؟",
+    "ur": "بے روزگاری کیا ہے؟"
   },
   "Na definição estatística usual, a pessoa desocupada não estava ocupada no período de referência, procurou trabalho e estava disponível para trabalhar, respeitados os critérios e exceções da pesquisa. Não ter carteira assinada não é sinônimo de desemprego.": {
     "es": "Según la definición estadística habitual, una persona desempleada no estaba ocupada durante el período de referencia, buscó trabajo y estaba disponible para trabajar, conforme a los criterios y excepciones de la encuesta. No tener un contrato laboral registrado no es sinónimo de desempleo.",
     "fr": "Selon la définition statistique habituelle, une personne au chômage n’était pas en emploi durant la période de référence, recherchait un travail et était disponible pour travailler, sous réserve des critères et exceptions de l’enquête. L’absence de contrat de travail enregistré n’est pas synonyme de chômage.",
     "zh": "按通常统计定义，失业者在参考期内没有就业、正在寻找工作且可以工作，同时须符合调查标准和例外规定。没有登记劳动合同不等于失业。",
     "id": "Menurut definisi statistik umum, penganggur tidak bekerja pada periode acuan, mencari pekerjaan, dan tersedia untuk bekerja, sesuai kriteria serta pengecualian survei. Tidak memiliki kontrak kerja terdaftar tidak sama dengan menganggur.",
-    "hi": "सामान्य सांख्यिकीय परिभाषा में बेरोजगार व्यक्ति संदर्भ अवधि में रोजगार में नहीं था, काम खोज रहा था और काम के लिए उपलब्ध था, सर्वेक्षण के नियमों और अपवादों के अनुसार। पंजीकृत रोजगार अनुबंध न होना बेरोजगारी के समान नहीं है।"
+    "hi": "सामान्य सांख्यिकीय परिभाषा में बेरोजगार व्यक्ति संदर्भ अवधि में रोजगार में नहीं था, काम खोज रहा था और काम के लिए उपलब्ध था, सर्वेक्षण के नियमों और अपवादों के अनुसार। पंजीकृत रोजगार अनुबंध न होना बेरोजगारी के समान नहीं है।",
+    "ar": "وفق التعريف الإحصائي المعتاد، يكون العاطل بلا عمل في الفترة المرجعية ويبحث عن عمل ومستعداً للعمل وفق معايير المسح واستثناءاته. وعدم وجود عقد عمل مسجل لا يعني البطالة.",
+    "ur": "معمول کی شماریاتی تعریف کے مطابق بے روزگار فرد حوالہ جاتی مدت میں روزگار میں نہیں تھا، کام تلاش کر رہا تھا اور کام کے لیے دستیاب تھا، سروے کی شرائط اور استثناؤں کے مطابق۔ رجسٹرڈ ملازمت کا معاہدہ نہ ہونا بے روزگاری کے مترادف نہیں۔"
   },
   "O que é emprego formal?": {
     "es": "¿Qué es el empleo formal?",
     "fr": "Qu’est-ce que l’emploi formel ?",
     "zh": "什么是正规就业？",
     "id": "Apa itu pekerjaan formal?",
-    "hi": "औपचारिक रोजगार क्या है?"
+    "hi": "औपचारिक रोजगार क्या है?",
+    "ar": "ما العمل الرسمي؟",
+    "ur": "رسمی روزگار کیا ہے؟"
   },
   "É o trabalho com vínculo registrado conforme as regras legais aplicáveis. A RAIS acompanha diferentes vínculos formais, mas não todos os trabalhos realizados na economia, especialmente os informais.": {
     "es": "Es el trabajo con una relación laboral registrada conforme a las normas legales aplicables. La RAIS registra diversas relaciones laborales formales, pero no todo el trabajo de la economía, especialmente el informal.",
     "fr": "C’est le travail dont la relation d’emploi est enregistrée conformément aux règles légales applicables. La RAIS recense différentes relations formelles, mais pas tous les emplois, notamment informels.",
     "zh": "指按照适用法律规则登记就业关系的工作。RAIS记录不同的正规就业关系，但不覆盖经济中的全部工作，尤其是非正规就业。",
     "id": "Pekerjaan dengan hubungan kerja yang terdaftar sesuai ketentuan hukum. RAIS mencatat berbagai hubungan kerja formal, tetapi tidak seluruh pekerjaan dalam ekonomi, terutama pekerjaan informal.",
-    "hi": "लागू कानूनी नियमों के अनुसार पंजीकृत रोजगार संबंध वाला काम। RAIS विभिन्न औपचारिक रोजगार संबंध दर्ज करता है, लेकिन अर्थव्यवस्था के सभी काम, विशेषकर अनौपचारिक काम, नहीं।"
+    "hi": "लागू कानूनी नियमों के अनुसार पंजीकृत रोजगार संबंध वाला काम। RAIS विभिन्न औपचारिक रोजगार संबंध दर्ज करता है, लेकिन अर्थव्यवस्था के सभी काम, विशेषकर अनौपचारिक काम, नहीं।",
+    "ar": "هو العمل الذي تُسجل علاقته وفق القواعد القانونية المعمول بها. وتتابع RAIS علاقات العمل الرسمية المختلفة، لا كل الأعمال في الاقتصاد، وخصوصاً غير الرسمية.",
+    "ur": "قابل اطلاق قانونی قواعد کے تحت درج شدہ روزگاری تعلق والا کام۔ RAIS مختلف رسمی تعلقات درج کرتا ہے، مگر معیشت کے تمام کام، خصوصاً غیر رسمی کام، نہیں۔"
   },
   "O que é taxa de câmbio?": {
     "es": "¿Qué es el tipo de cambio?",
     "fr": "Qu’est-ce qu’un taux de change ?",
     "zh": "什么是汇率？",
     "id": "Apa itu nilai tukar?",
-    "hi": "विनिमय दर क्या है?"
+    "hi": "विनिमय दर क्या है?",
+    "ar": "ما سعر الصرف؟",
+    "ur": "شرح مبادلہ کیا ہے؟"
   },
   "É o preço de uma moeda em termos de outra. Por exemplo, quantos reais são necessários para comprar um dólar.": {
     "es": "Es el precio de una moneda expresado en otra. Por ejemplo, cuántos reales brasileños se necesitan para comprar un dólar.",
     "fr": "C’est le prix d’une monnaie exprimé dans une autre. Par exemple, le nombre de réaux brésiliens nécessaires pour acheter un dollar.",
     "zh": "汇率是一种货币用另一种货币表示的价格。例如购买一美元需要多少巴西雷亚尔。",
     "id": "Nilai tukar adalah harga suatu mata uang dalam mata uang lain. Misalnya jumlah real Brasil untuk membeli satu dolar.",
-    "hi": "एक मुद्रा की दूसरी मुद्रा में कीमत। जैसे एक डॉलर खरीदने के लिए कितने ब्राजीली रियाल चाहिए।"
+    "hi": "एक मुद्रा की दूसरी मुद्रा में कीमत। जैसे एक डॉलर खरीदने के लिए कितने ब्राजीली रियाल चाहिए।",
+    "ar": "هو سعر عملة معبراً عنه بعملة أخرى، مثل عدد الريالات البرازيلية اللازمة لشراء دولار واحد.",
+    "ur": "ایک کرنسی کی دوسری کرنسی میں قیمت۔ مثلاً ایک ڈالر خریدنے کے لیے کتنے برازیلی ریال درکار ہیں۔"
   },
   "Por que o dólar importa se usamos reais?": {
     "es": "¿Por qué importa el dólar si utilizamos reales brasileños?",
     "fr": "Pourquoi le dollar importe-t-il si nous utilisons des réaux ?",
     "zh": "为什么我们使用雷亚尔也要关注美元？",
     "id": "Mengapa dolar penting jika kita menggunakan real?",
-    "hi": "रियाल का उपयोग करने पर भी डॉलर क्यों महत्वपूर्ण है?"
+    "hi": "रियाल का उपयोग करने पर भी डॉलर क्यों महत्वपूर्ण है?",
+    "ar": "لماذا يهم الدولار مع أننا نستخدم الريال؟",
+    "ur": "اگر ہم ریال استعمال کرتے ہیں تو ڈالر کیوں اہم ہے؟"
   },
   "Porque muitos produtos, como petróleo e peças industriais, são negociados internacionalmente em dólar. Mesmo que você pague em reais, mudanças no câmbio podem afetar preços, custos de empresas e exportações.": {
     "es": "Porque muchos productos, como el petróleo y las piezas industriales, se negocian internacionalmente en dólares. Aunque paguemos en reales, las variaciones del tipo de cambio pueden afectar a los precios, los costos empresariales y las exportaciones.",
     "fr": "De nombreux produits, comme le pétrole et les pièces industrielles, sont négociés internationalement en dollars. Même si vous payez en réaux, les variations de change peuvent affecter les prix, les coûts des entreprises et les exportations.",
     "zh": "许多商品，例如石油和工业零部件，在国际市场上以美元交易。即使以雷亚尔支付，汇率变化也可能影响价格、企业成本和出口。",
     "id": "Banyak produk, seperti minyak dan komponen industri, diperdagangkan secara internasional dalam dolar. Walaupun pembayaran dilakukan dalam real, perubahan nilai tukar dapat memengaruhi harga, biaya perusahaan, dan ekspor.",
-    "hi": "तेल और औद्योगिक पुर्जों जैसे कई उत्पादों का अंतरराष्ट्रीय व्यापार डॉलर में होता है। रियाल में भुगतान करने पर भी विनिमय दर के बदलाव कीमतों, कंपनियों की लागत और निर्यात को प्रभावित कर सकते हैं।"
+    "hi": "तेल और औद्योगिक पुर्जों जैसे कई उत्पादों का अंतरराष्ट्रीय व्यापार डॉलर में होता है। रियाल में भुगतान करने पर भी विनिमय दर के बदलाव कीमतों, कंपनियों की लागत और निर्यात को प्रभावित कर सकते हैं।",
+    "ar": "لأن منتجات عديدة كالنفط والقطع الصناعية تُتداول دولياً بالدولار. وحتى عند الدفع بالريال قد تؤثر تغيرات الصرف في الأسعار وتكاليف الشركات والصادرات.",
+    "ur": "بہت سی مصنوعات، مثلاً تیل اور صنعتی پرزے، عالمی سطح پر ڈالر میں خریدی اور بیچی جاتی ہیں۔ ریال میں ادائیگی کرنے پر بھی شرح مبادلہ کی تبدیلی قیمتوں، کاروباری لاگت اور برآمدات کو متاثر کر سکتی ہے۔"
   },
   "Por que o governo gastar mais pode afetar o dólar?": {
     "es": "¿Por qué un mayor gasto público puede afectar al dólar?",
     "fr": "Pourquoi une hausse des dépenses publiques peut-elle affecter le dollar ?",
     "zh": "为什么政府增加支出可能影响美元汇率？",
     "id": "Mengapa kenaikan pengeluaran pemerintah dapat memengaruhi dolar?",
-    "hi": "सरकारी व्यय बढ़ने से डॉलर क्यों प्रभावित हो सकता है?"
+    "hi": "सरकारी व्यय बढ़ने से डॉलर क्यों प्रभावित हो सकता है?",
+    "ar": "لماذا قد يؤثر ارتفاع الإنفاق الحكومي في الدولار؟",
+    "ur": "حکومت کے زیادہ اخراجات ڈالر کو کیوں متاثر کر سکتے ہیں؟"
   },
   "A política fiscal pode influenciar expectativas de inflação, juros, dívida e fluxos de capitais. O efeito sobre o câmbio depende da forma de financiamento, do ciclo econômico, da reação monetária e das condições externas; maior gasto não implica automaticamente depreciação.": {
     "es": "La política fiscal puede influir en las expectativas de inflación, las tasas de interés, la deuda y los flujos de capital. El efecto sobre el tipo de cambio depende de la financiación, el ciclo económico, la reacción monetaria y las condiciones externas; un mayor gasto no implica automáticamente depreciación.",
     "fr": "La politique budgétaire peut influencer les anticipations d’inflation, les taux d’intérêt, la dette et les flux de capitaux. L’effet sur le change dépend du financement, du cycle économique, de la réaction monétaire et des conditions externes ; une hausse des dépenses n’implique pas automatiquement une dépréciation.",
     "zh": "财政政策可能影响通胀预期、利率、债务和资本流动。汇率效应取决于融资方式、经济周期、货币政策反应和外部条件；支出增加不必然导致本币贬值。",
     "id": "Kebijakan fiskal dapat memengaruhi ekspektasi inflasi, suku bunga, utang, dan arus modal. Dampak pada nilai tukar bergantung pada pembiayaan, siklus ekonomi, respons moneter, dan kondisi eksternal; kenaikan pengeluaran tidak otomatis menyebabkan depresiasi.",
-    "hi": "राजकोषीय नीति मुद्रास्फीति की अपेक्षाओं, ब्याज दरों, ऋण और पूंजी प्रवाह को प्रभावित कर सकती है। विनिमय दर पर प्रभाव वित्तपोषण, आर्थिक चक्र, मौद्रिक प्रतिक्रिया और बाहरी परिस्थितियों पर निर्भर है; बढ़ा व्यय अपने आप मुद्रा अवमूल्यन नहीं करता।"
+    "hi": "राजकोषीय नीति मुद्रास्फीति की अपेक्षाओं, ब्याज दरों, ऋण और पूंजी प्रवाह को प्रभावित कर सकती है। विनिमय दर पर प्रभाव वित्तपोषण, आर्थिक चक्र, मौद्रिक प्रतिक्रिया और बाहरी परिस्थितियों पर निर्भर है; बढ़ा व्यय अपने आप मुद्रा अवमूल्यन नहीं करता।",
+    "ar": "قد تؤثر السياسة المالية في توقعات التضخم وأسعار الفائدة والدين وتدفقات رأس المال. ويتوقف أثرها على الصرف على التمويل والدورة الاقتصادية ورد السياسة النقدية والظروف الخارجية؛ ولا يسبب ارتفاع الإنفاق انخفاض قيمة العملة تلقائياً.",
+    "ur": "مالیاتی پالیسی افراط زر کی توقعات، شرح سود، قرض اور سرمائے کے بہاؤ کو متاثر کر سکتی ہے۔ شرح مبادلہ پر اثر مالی فراہمی، معاشی چکر، مالیاتی پالیسی کے ردعمل اور بیرونی حالات پر منحصر ہے؛ زیادہ اخراجات خود بخود کرنسی کی قدر نہیں گھٹاتے۔"
   },
   "O que são expectativas econômicas?": {
     "es": "¿Qué son las expectativas económicas?",
     "fr": "Que sont les anticipations économiques ?",
     "zh": "什么是经济预期？",
     "id": "Apa itu ekspektasi ekonomi?",
-    "hi": "आर्थिक अपेक्षाएँ क्या हैं?"
+    "hi": "आर्थिक अपेक्षाएँ क्या हैं?",
+    "ar": "ما التوقعات الاقتصادية؟",
+    "ur": "معاشی توقعات کیا ہیں؟"
   },
   "São ideias e previsões que pessoas e empresas formam sobre o futuro, como inflação, vendas e emprego. Essas expectativas podem estar certas ou erradas, mas já influenciam decisões tomadas hoje.": {
     "es": "Son ideas y previsiones que las personas y las empresas forman sobre el futuro, como la inflación, las ventas y el empleo. Pueden ser correctas o erróneas, pero ya influyen en las decisiones de hoy.",
     "fr": "Ce sont les idées et prévisions que les personnes et entreprises forment sur l’avenir, notamment sur l’inflation, les ventes et l’emploi. Elles peuvent être justes ou erronées, mais influencent déjà les décisions actuelles.",
     "zh": "指个人和企业对未来的看法和预测，例如通胀、销售和就业。预期可能正确也可能错误，但已经影响今天的决策。",
     "id": "Ekspektasi adalah pandangan dan perkiraan orang dan perusahaan mengenai masa depan, seperti inflasi, penjualan, dan pekerjaan. Ekspektasi dapat benar atau salah, tetapi sudah memengaruhi keputusan sekarang.",
-    "hi": "भविष्य के बारे में लोगों और कंपनियों के विचार और पूर्वानुमान, जैसे मुद्रास्फीति, बिक्री और रोजगार। वे सही या गलत हो सकते हैं, लेकिन आज के निर्णयों को पहले से प्रभावित करते हैं।"
+    "hi": "भविष्य के बारे में लोगों और कंपनियों के विचार और पूर्वानुमान, जैसे मुद्रास्फीति, बिक्री और रोजगार। वे सही या गलत हो सकते हैं, लेकिन आज के निर्णयों को पहले से प्रभावित करते हैं।",
+    "ar": "هي أفكار وتنبؤات الأفراد والشركات عن المستقبل، كالتضخم والمبيعات والعمل. وقد تصيب أو تخطئ، لكنها تؤثر بالفعل في القرارات الحالية.",
+    "ur": "مستقبل کے بارے میں افراد اور کاروبار کے خیالات اور پیش گوئیاں، جیسے افراط زر، فروخت اور روزگار۔ یہ درست یا غلط ہو سکتی ہیں، مگر موجودہ فیصلوں کو پہلے سے متاثر کرتی ہیں۔"
   },
   "Por que as pessoas formam expectativas?": {
     "es": "¿Por qué las personas forman expectativas?",
     "fr": "Pourquoi forme-t-on des anticipations ?",
     "zh": "为什么人们形成预期？",
     "id": "Mengapa orang membentuk ekspektasi?",
-    "hi": "लोग अपेक्षाएँ क्यों बनाते हैं?"
+    "hi": "लोग अपेक्षाएँ क्यों बनाते हैं?",
+    "ar": "لماذا يشكل الناس توقعات؟",
+    "ur": "لوگ توقعات کیوں قائم کرتے ہیں؟"
   },
   "Porque ninguém conhece com certeza o futuro, mas precisa decidir hoje. Ao contratar, poupar ou investir, as pessoas fazem suposições sobre preços, renda e demanda nos próximos meses ou anos.": {
     "es": "Porque nadie conoce el futuro con certeza, pero debe decidir hoy. Al contratar, ahorrar o invertir, las personas hacen supuestos sobre precios, ingresos y demanda en los próximos meses o años.",
     "fr": "Parce que personne ne connaît l’avenir avec certitude, mais il faut décider aujourd’hui. En embauchant, épargnant ou investissant, on formule des hypothèses sur les prix, les revenus et la demande des mois ou années à venir.",
     "zh": "因为没有人能够确定地知道未来，却必须今天作出决定。在招聘、储蓄或投资时，人们会对未来数月或数年的价格、收入和需求作出假设。",
     "id": "Tidak ada orang yang mengetahui masa depan dengan pasti, tetapi keputusan harus dibuat hari ini. Ketika merekrut, menabung, atau berinvestasi, orang membuat asumsi tentang harga, pendapatan, dan permintaan dalam beberapa bulan atau tahun mendatang.",
-    "hi": "क्योंकि भविष्य किसी को निश्चित रूप से नहीं पता, लेकिन निर्णय आज लेने होते हैं। भर्ती, बचत या निवेश करते समय लोग आने वाले महीनों या वर्षों की कीमतों, आय और मांग के बारे में धारणाएँ बनाते हैं।"
+    "hi": "क्योंकि भविष्य किसी को निश्चित रूप से नहीं पता, लेकिन निर्णय आज लेने होते हैं। भर्ती, बचत या निवेश करते समय लोग आने वाले महीनों या वर्षों की कीमतों, आय और मांग के बारे में धारणाएँ बनाते हैं।",
+    "ar": "لأن المستقبل غير معلوم بيقين بينما يجب اتخاذ القرارات اليوم. وعند التوظيف أو الادخار أو الاستثمار، يفترض الناس أسعاراً ودخولاً وطلباً في الأشهر أو السنوات المقبلة.",
+    "ur": "کیونکہ مستقبل یقینی طور پر معلوم نہیں، مگر فیصلے آج کرنے ہوتے ہیں۔ بھرتی، بچت یا سرمایہ کاری کرتے وقت لوگ آنے والے مہینوں یا سالوں کی قیمتوں، آمدنی اور طلب کے بارے میں مفروضے بناتے ہیں۔"
   },
   "Como expectativas podem afetar a economia hoje?": {
     "es": "¿Cómo pueden las expectativas afectar a la economía actual?",
     "fr": "Comment les anticipations peuvent-elles affecter l’économie aujourd’hui ?",
     "zh": "预期如何影响今天的经济？",
     "id": "Bagaimana ekspektasi dapat memengaruhi ekonomi saat ini?",
-    "hi": "अपेक्षाएँ आज की अर्थव्यवस्था को कैसे प्रभावित कर सकती हैं?"
+    "hi": "अपेक्षाएँ आज की अर्थव्यवस्था को कैसे प्रभावित कर सकती हैं?",
+    "ar": "كيف تؤثر التوقعات في الاقتصاد اليوم؟",
+    "ur": "توقعات آج کی معیشت کو کیسے متاثر کر سکتی ہیں؟"
   },
   "Se muitas empresas esperarem vendas menores, podem adiar contratações e investimentos, reduzindo a atividade hoje. O contrário também pode acontecer, mas expectativas não são garantia de resultados.": {
     "es": "Si muchas empresas esperan menores ventas, pueden aplazar las contrataciones y las inversiones, reduciendo la actividad actual. También puede ocurrir lo contrario, pero las expectativas no garantizan resultados.",
     "fr": "Si de nombreuses entreprises anticipent une baisse des ventes, elles peuvent reporter les embauches et investissements, réduisant l’activité actuelle. L’inverse est également possible, mais les anticipations ne garantissent pas les résultats.",
     "zh": "如果许多企业预期销售下降，可能推迟招聘和投资，从而减少当前经济活动。相反情况也可能发生，但预期不能保证结果。",
     "id": "Jika banyak perusahaan memperkirakan penjualan turun, mereka dapat menunda perekrutan dan investasi sehingga kegiatan saat ini berkurang. Kebalikannya juga mungkin terjadi, tetapi ekspektasi tidak menjamin hasil.",
-    "hi": "यदि कई कंपनियाँ कम बिक्री की अपेक्षा करती हैं, तो भर्ती और निवेश टाल सकती हैं, जिससे आज की गतिविधि घट सकती है। उलटा भी हो सकता है, पर अपेक्षाएँ परिणामों की गारंटी नहीं हैं।"
+    "hi": "यदि कई कंपनियाँ कम बिक्री की अपेक्षा करती हैं, तो भर्ती और निवेश टाल सकती हैं, जिससे आज की गतिविधि घट सकती है। उलटा भी हो सकता है, पर अपेक्षाएँ परिणामों की गारंटी नहीं हैं।",
+    "ar": "إذا توقعت شركات كثيرة انخفاض المبيعات، فقد تؤجل التوظيف والاستثمار، فينخفض النشاط الحالي. وقد يحدث العكس، لكن التوقعات لا تضمن النتائج.",
+    "ur": "اگر بہت سی کمپنیوں کو فروخت میں کمی کی توقع ہو تو وہ بھرتی اور سرمایہ کاری مؤخر کر سکتی ہیں، جس سے موجودہ سرگرمی کم ہوتی ہے۔ الٹ بھی ہو سکتا ہے، لیکن توقعات نتائج کی ضمانت نہیں۔"
   },
   "O que é confiança do consumidor?": {
     "es": "¿Qué es la confianza del consumidor?",
     "fr": "Qu’est-ce que la confiance des consommateurs ?",
     "zh": "什么是消费者信心？",
     "id": "Apa itu kepercayaan konsumen?",
-    "hi": "उपभोक्ता विश्वास क्या है?"
+    "hi": "उपभोक्ता विश्वास क्या है?",
+    "ar": "ما ثقة المستهلك؟",
+    "ur": "صارفین کا اعتماد کیا ہے؟"
   },
   "É uma medida de como as famílias avaliam sua situação e o futuro da economia. Mudanças de confiança podem afetar decisões de compra, mas não determinam o consumo sozinhas.": {
     "es": "Es una medida de cómo los hogares evalúan su situación y el futuro de la economía. Los cambios en la confianza pueden afectar a las compras, pero no determinan por sí solos el consumo.",
     "fr": "C’est une mesure de la manière dont les ménages évaluent leur situation et l’avenir de l’économie. Ses variations peuvent affecter les achats, sans déterminer à elles seules la consommation.",
     "zh": "它衡量家庭如何评价自身状况和经济前景。信心变化可能影响购买决策，但不能单独决定消费。",
     "id": "Ini mengukur bagaimana rumah tangga menilai situasinya dan masa depan ekonomi. Perubahannya dapat memengaruhi keputusan pembelian, tetapi tidak sendirian menentukan konsumsi.",
-    "hi": "यह मापता है कि परिवार अपनी स्थिति और अर्थव्यवस्था के भविष्य का आकलन कैसे करते हैं। विश्वास में बदलाव खरीद के निर्णय प्रभावित कर सकते हैं, लेकिन अकेले उपभोग निर्धारित नहीं करते।"
+    "hi": "यह मापता है कि परिवार अपनी स्थिति और अर्थव्यवस्था के भविष्य का आकलन कैसे करते हैं। विश्वास में बदलाव खरीद के निर्णय प्रभावित कर सकते हैं, लेकिन अकेले उपभोग निर्धारित नहीं करते।",
+    "ar": "هي مقياس لطريقة تقييم الأسر وضعها ومستقبل الاقتصاد. وقد تغير قرارات الشراء، لكنها لا تحدد الاستهلاك وحدها.",
+    "ur": "یہ پیمائش ہے کہ گھرانے اپنی صورت حال اور معیشت کے مستقبل کا اندازہ کیسے لگاتے ہیں۔ اعتماد میں تبدیلی خریداری کے فیصلے متاثر کر سکتی ہے، مگر اکیلے کھپت متعین نہیں کرتی۔"
   },
   "O que é confiança empresarial?": {
     "es": "¿Qué es la confianza empresarial?",
     "fr": "Qu’est-ce que la confiance des entreprises ?",
     "zh": "什么是企业信心？",
     "id": "Apa itu kepercayaan bisnis?",
-    "hi": "व्यावसायिक विश्वास क्या है?"
+    "hi": "व्यावसायिक विश्वास क्या है?",
+    "ar": "ما ثقة الشركات؟",
+    "ur": "کاروباری اعتماد کیا ہے؟"
   },
   "É a percepção das empresas sobre condições atuais e futuras. Pode influenciar contratações e investimentos, junto com custos, crédito e demanda.": {
     "es": "Es la percepción de las empresas sobre las condiciones actuales y futuras. Puede influir en las contrataciones y las inversiones, junto con los costos, el crédito y la demanda.",
     "fr": "C’est leur perception de la situation présente et future. Elle peut influencer les embauches et les investissements, parallèlement aux coûts, au crédit et à la demande.",
     "zh": "它是企业对当前及未来状况的看法，可能与成本、信贷和需求一道影响招聘和投资。",
     "id": "Ini adalah persepsi perusahaan mengenai kondisi saat ini dan masa depan. Persepsi tersebut dapat memengaruhi perekrutan dan investasi, bersama biaya, kredit, dan permintaan.",
-    "hi": "कंपनियों की वर्तमान और भविष्य की परिस्थितियों के बारे में धारणा। लागत, ऋण और मांग के साथ यह भर्ती और निवेश को प्रभावित कर सकती है।"
+    "hi": "कंपनियों की वर्तमान और भविष्य की परिस्थितियों के बारे में धारणा। लागत, ऋण और मांग के साथ यह भर्ती और निवेश को प्रभावित कर सकती है।",
+    "ar": "هي تصور الشركات للظروف الحالية والمستقبلية. وقد تؤثر في التوظيف والاستثمار إلى جانب التكاليف والائتمان والطلب.",
+    "ur": "موجودہ اور مستقبل کے حالات کے بارے میں کمپنیوں کا تصور۔ یہ لاگت، قرض اور طلب کے ساتھ بھرتی اور سرمایہ کاری کو متاثر کر سکتا ہے۔"
   },
   "O que é uma bolha econômica?": {
     "es": "¿Qué es una burbuja económica?",
     "fr": "Qu’est-ce qu’une bulle économique ?",
     "zh": "什么是经济泡沫？",
     "id": "Apa itu gelembung ekonomi?",
-    "hi": "आर्थिक बुलबुला क्या है?"
+    "hi": "आर्थिक बुलबुला क्या है?",
+    "ar": "ما الفقاعة الاقتصادية؟",
+    "ur": "معاشی بلبلہ کیا ہے؟"
   },
   "Uma bolha pode ocorrer quando o preço de um ativo, como um imóvel ou ação, sobe muito além do que seus fundamentos parecem justificar, frequentemente impulsionado pela expectativa de novas altas. Identificar uma bolha antecipadamente é difícil.": {
     "es": "Puede ocurrir cuando el precio de un activo, como un inmueble o una acción, aumenta muy por encima de lo que parecen justificar sus fundamentos, a menudo impulsado por expectativas de nuevas subidas. Identificar una burbuja de antemano es difícil.",
     "fr": "Une bulle peut apparaître lorsque le prix d’un actif, comme un logement ou une action, dépasse largement ce que ses fondamentaux semblent justifier, souvent sous l’effet d’anticipations de nouvelles hausses. Il est difficile d’identifier une bulle à l’avance.",
     "zh": "当房地产或股票等资产价格远高于其基本面似乎能够支持的水平时，可能出现泡沫，往往受到进一步涨价预期的推动。事先识别泡沫很困难。",
     "id": "Gelembung dapat terjadi ketika harga aset, seperti properti atau saham, naik jauh melebihi nilai yang tampaknya dapat dibenarkan oleh fundamentalnya, sering didorong ekspektasi kenaikan lebih lanjut. Gelembung sulit diidentifikasi sebelumnya.",
-    "hi": "जब संपत्ति, जैसे मकान या शेयर, की कीमत उसके मूलभूत आधारों से उचित प्रतीत होने वाले स्तर से बहुत ऊपर बढ़ती है, तो बुलबुला हो सकता है। अक्सर आगे वृद्धि की अपेक्षा इसे बढ़ाती है। पहले से इसकी पहचान कठिन है।"
+    "hi": "जब संपत्ति, जैसे मकान या शेयर, की कीमत उसके मूलभूत आधारों से उचित प्रतीत होने वाले स्तर से बहुत ऊपर बढ़ती है, तो बुलबुला हो सकता है। अक्सर आगे वृद्धि की अपेक्षा इसे बढ़ाती है। पहले से इसकी पहचान कठिन है।",
+    "ar": "قد تنشأ عندما يرتفع سعر أصل، كعقار أو سهم، كثيراً فوق ما يبدو مبرراً بأساسياته، مدفوعاً غالباً بتوقع زيادات أخرى. ويصعب تحديد الفقاعة مسبقاً.",
+    "ur": "جب کسی اثاثے، جیسے جائیداد یا حصص، کی قیمت اس کے بنیادی عوامل سے جائز معلوم ہونے والی قدر سے بہت اوپر بڑھ جائے تو بلبلہ بن سکتا ہے، اکثر مزید اضافے کی توقع سے۔ پیشگی شناخت مشکل ہے۔"
   },
   "Por que uma bolha pode crescer?": {
     "es": "¿Por qué puede crecer una burbuja?",
     "fr": "Pourquoi une bulle peut-elle grossir ?",
     "zh": "为什么泡沫可能扩大？",
     "id": "Mengapa gelembung dapat membesar?",
-    "hi": "बुलबुला क्यों बढ़ सकता है?"
+    "hi": "बुलबुला क्यों बढ़ सकता है?",
+    "ar": "لماذا قد تتضخم الفقاعة؟",
+    "ur": "بلبلہ کیوں بڑھ سکتا ہے؟"
   },
   "Porque compradores podem acreditar que conseguirão vender depois por preços ainda maiores. Crédito fácil e comportamento de imitação também podem alimentar o processo.": {
     "es": "Los compradores pueden creer que podrán vender más adelante a precios todavía mayores. El crédito fácil y el comportamiento de imitación también pueden alimentar el proceso.",
     "fr": "Les acheteurs peuvent croire qu’ils revendront plus tard à des prix encore plus élevés. Le crédit facile et les comportements d’imitation peuvent aussi alimenter le phénomène.",
     "zh": "购买者可能相信将来可以以更高价格出售。宽松信贷和模仿行为也可能助长这一过程。",
     "id": "Pembeli dapat percaya bahwa kelak mereka mampu menjual dengan harga lebih tinggi. Kredit mudah dan perilaku ikut-ikutan dapat memperkuat proses ini.",
-    "hi": "खरीदार मान सकते हैं कि बाद में और ऊँची कीमत पर बेच पाएँगे। आसान ऋण और नकल करने का व्यवहार भी प्रक्रिया को बढ़ा सकते हैं।"
+    "hi": "खरीदार मान सकते हैं कि बाद में और ऊँची कीमत पर बेच पाएँगे। आसान ऋण और नकल करने का व्यवहार भी प्रक्रिया को बढ़ा सकते हैं।",
+    "ar": "قد يعتقد المشترون أنهم سيبيعون لاحقاً بأسعار أعلى. كما قد يغذيها سهولة الائتمان وتقليد الآخرين.",
+    "ur": "خریدار سمجھ سکتے ہیں کہ بعد میں اور زیادہ قیمت پر بیچ سکیں گے۔ آسان قرض اور دوسروں کی نقل بھی اس عمل کو بڑھا سکتے ہیں۔"
   },
   "O que acontece quando uma bolha estoura?": {
     "es": "¿Qué ocurre cuando estalla una burbuja?",
     "fr": "Que se passe-t-il lorsqu’une bulle éclate ?",
     "zh": "泡沫破裂时会发生什么？",
     "id": "Apa yang terjadi ketika gelembung pecah?",
-    "hi": "बुलबुला फूटने पर क्या होता है?"
+    "hi": "बुलबुला फूटने पर क्या होता है?",
+    "ar": "ماذا يحدث عندما تنفجر الفقاعة؟",
+    "ur": "بلبلہ پھٹنے پر کیا ہوتا ہے؟"
   },
   "Preços de ativos podem cair rapidamente, provocando perdas e dificultando o pagamento de dívidas. Se o problema for grande, empresas, bancos e empregos podem ser afetados.": {
     "es": "Los precios de los activos pueden caer rápidamente, provocando pérdidas y dificultando el pago de deudas. Si el problema es importante, pueden verse afectados empresas, bancos y empleos.",
     "fr": "Les prix des actifs peuvent chuter rapidement, provoquant des pertes et rendant le remboursement des dettes plus difficile. Si le problème est important, les entreprises, banques et emplois peuvent être affectés.",
     "zh": "资产价格可能迅速下跌，造成损失并增加偿债难度。如果问题规模较大，企业、银行和就业都可能受到影响。",
     "id": "Harga aset dapat turun cepat, menyebabkan kerugian dan mempersulit pembayaran utang. Jika masalahnya besar, perusahaan, bank, dan pekerjaan dapat terdampak.",
-    "hi": "संपत्तियों की कीमतें तेजी से गिर सकती हैं, जिससे नुकसान और ऋण चुकाने में कठिनाई हो सकती है। समस्या बड़ी हो तो कंपनियाँ, बैंक और रोजगार प्रभावित हो सकते हैं।"
+    "hi": "संपत्तियों की कीमतें तेजी से गिर सकती हैं, जिससे नुकसान और ऋण चुकाने में कठिनाई हो सकती है। समस्या बड़ी हो तो कंपनियाँ, बैंक और रोजगार प्रभावित हो सकते हैं।",
+    "ar": "قد تهبط أسعار الأصول بسرعة، مسببة خسائر وصعوبة في سداد الديون. وإذا كبرت المشكلة فقد تتأثر الشركات والمصارف والوظائف.",
+    "ur": "اثاثوں کی قیمتیں تیزی سے گر سکتی ہیں، نقصان اور قرض کی ادائیگی میں دشواری ہو سکتی ہے۔ مسئلہ بڑا ہو تو کمپنیاں، بینک اور روزگار متاثر ہو سکتے ہیں۔"
   },
   "O que é risco econômico?": {
     "es": "¿Qué es el riesgo económico?",
     "fr": "Qu’est-ce que le risque économique ?",
     "zh": "什么是经济风险？",
     "id": "Apa itu risiko ekonomi?",
-    "hi": "आर्थिक जोखिम क्या है?"
+    "hi": "आर्थिक जोखिम क्या है?",
+    "ar": "ما المخاطر الاقتصادية؟",
+    "ur": "معاشی خطرہ کیا ہے؟"
   },
   "Risco é a possibilidade de um resultado diferente do esperado, inclusive de perdas. Ter risco não significa que o prejuízo certamente acontecerá.": {
     "es": "Es la posibilidad de un resultado distinto del esperado, incluidas pérdidas. La existencia de riesgo no implica que se produzca necesariamente una pérdida.",
     "fr": "C’est la possibilité d’un résultat différent de celui attendu, y compris des pertes. L’existence d’un risque ne signifie pas qu’une perte se produira nécessairement.",
     "zh": "风险是结果偏离预期的可能性，包括发生损失的可能性。有风险不意味着损失一定发生。",
     "id": "Risiko adalah kemungkinan hasil yang berbeda dari perkiraan, termasuk kerugian. Adanya risiko tidak berarti kerugian pasti terjadi.",
-    "hi": "अपेक्षा से अलग परिणाम की संभावना, जिसमें नुकसान भी शामिल है। जोखिम होने का अर्थ यह नहीं कि नुकसान अवश्य होगा।"
+    "hi": "अपेक्षा से अलग परिणाम की संभावना, जिसमें नुकसान भी शामिल है। जोखिम होने का अर्थ यह नहीं कि नुकसान अवश्य होगा।",
+    "ar": "هي احتمال نتيجة تختلف عما هو متوقع، بما في ذلك الخسائر. ووجود خطر لا يعني تحقق الخسارة حتماً.",
+    "ur": "متوقع نتیجے سے مختلف نتیجے کا امکان، جس میں نقصان بھی شامل ہے۔ خطرہ ہونے کا مطلب یہ نہیں کہ نقصان ضرور ہوگا۔"
   },
   "Qual é a diferença entre risco e incerteza?": {
     "es": "¿Cuál es la diferencia entre riesgo e incertidumbre?",
     "fr": "Quelle est la différence entre risque et incertitude ?",
     "zh": "风险和不确定性有什么区别？",
     "id": "Apa perbedaan risiko dan ketidakpastian?",
-    "hi": "जोखिम और अनिश्चितता में क्या अंतर है?"
+    "hi": "जोखिम और अनिश्चितता में क्या अंतर है?",
+    "ar": "ما الفرق بين المخاطر وعدم اليقين؟",
+    "ur": "خطرے اور غیر یقینی میں کیا فرق ہے؟"
   },
   "Em geral, falamos em risco quando conseguimos estimar probabilidades para resultados. Em situações de incerteza profunda, é difícil saber quais resultados são possíveis ou quanto cada um é provável.": {
     "es": "En general, hablamos de riesgo cuando podemos estimar probabilidades para los resultados. En situaciones de incertidumbre profunda, es difícil conocer qué resultados son posibles o qué probabilidad tiene cada uno.",
     "fr": "On parle généralement de risque lorsque les probabilités des résultats peuvent être estimées. En situation d’incertitude profonde, il est difficile de connaître les résultats possibles ou leur probabilité.",
     "zh": "一般而言，能够估计各种结果概率时称为风险。在深度不确定性下，很难知道哪些结果可能出现及各自的概率。",
     "id": "Umumnya risiko digunakan ketika probabilitas hasil dapat diperkirakan. Dalam ketidakpastian mendalam, sulit mengetahui hasil apa yang mungkin atau probabilitas masing-masing hasil.",
-    "hi": "आम तौर पर जोखिम तब कहते हैं जब परिणामों की संभावनाओं का अनुमान लगाया जा सकता है। गहरी अनिश्चितता में यह जानना कठिन है कि कौन-से परिणाम संभव हैं और उनकी संभावनाएँ क्या हैं।"
+    "hi": "आम तौर पर जोखिम तब कहते हैं जब परिणामों की संभावनाओं का अनुमान लगाया जा सकता है। गहरी अनिश्चितता में यह जानना कठिन है कि कौन-से परिणाम संभव हैं और उनकी संभावनाएँ क्या हैं।",
+    "ar": "نتحدث عادة عن المخاطر عندما يمكن تقدير احتمالات النتائج. وفي حالات عدم اليقين العميق يصعب معرفة النتائج الممكنة أو احتمال كل منها.",
+    "ur": "عام طور پر خطرہ تب کہا جاتا ہے جب نتائج کے امکانات کا اندازہ لگایا جا سکے۔ گہری غیر یقینی میں ممکنہ نتائج یا ان کے امکانات معلوم کرنا مشکل ہوتا ہے۔"
   },
   "O que é o Relatório Focus?": {
     "es": "¿Qué es el Informe Focus?",
     "fr": "Qu’est-ce que le rapport Focus ?",
     "zh": "什么是Focus报告？",
     "id": "Apa itu Laporan Focus?",
-    "hi": "Focus रिपोर्ट क्या है?"
+    "hi": "Focus रिपोर्ट क्या है?",
+    "ar": "ما تقرير Focus؟",
+    "ur": "Focus رپورٹ کیا ہے؟"
   },
   "O Focus é um relatório do Banco Central que apresenta previsões reunidas de participantes do mercado para inflação, juros, câmbio e PIB. Essas estimativas não são previsões oficiais do próprio Banco Central.": {
     "es": "Es un informe del Banco Central de Brasil que presenta previsiones recogidas de participantes del mercado sobre inflación, tasas de interés, tipo de cambio y PIB. Estas estimaciones no son previsiones oficiales del propio Banco Central.",
     "fr": "C’est un rapport de la Banque centrale du Brésil présentant les prévisions recueillies auprès d’acteurs du marché sur l’inflation, les taux d’intérêt, le change et le PIB. Ce ne sont pas les prévisions officielles de la Banque centrale elle-même.",
     "zh": "Focus是巴西中央银行的报告，汇总市场参与者对通胀、利率、汇率和GDP（PIB）的预测。这些估计并非中央银行自身的官方预测。",
     "id": "Focus adalah laporan Bank Sentral Brasil yang menyajikan perkiraan peserta pasar mengenai inflasi, suku bunga, nilai tukar, dan PDB (PIB). Perkiraan itu bukan proyeksi resmi bank sentral sendiri.",
-    "hi": "यह ब्राजील के केंद्रीय बैंक की रिपोर्ट है जिसमें बाजार प्रतिभागियों से एकत्र मुद्रास्फीति, ब्याज दर, विनिमय दर और GDP (PIB) के पूर्वानुमान दिए जाते हैं। ये केंद्रीय बैंक के स्वयं के आधिकारिक पूर्वानुमान नहीं हैं।"
+    "hi": "यह ब्राजील के केंद्रीय बैंक की रिपोर्ट है जिसमें बाजार प्रतिभागियों से एकत्र मुद्रास्फीति, ब्याज दर, विनिमय दर और GDP (PIB) के पूर्वानुमान दिए जाते हैं। ये केंद्रीय बैंक के स्वयं के आधिकारिक पूर्वानुमान नहीं हैं।",
+    "ar": "هو تقرير البنك المركزي البرازيلي الذي يعرض توقعات جمعها من المشاركين في السوق بشأن التضخم والفائدة والصرف والناتج المحلي الإجمالي (PIB). وهذه ليست توقعات البنك المركزي الرسمية.",
+    "ur": "یہ برازیل کے مرکزی بینک کی رپورٹ ہے جس میں منڈی کے شرکا سے حاصل افراط زر، شرح سود، شرح مبادلہ اور GDP (PIB) کی پیش گوئیاں پیش کی جاتی ہیں۔ یہ خود مرکزی بینک کی سرکاری پیش گوئیاں نہیں۔"
   },
   "O que é exportar?": {
     "es": "¿Qué significa exportar?",
     "fr": "Que signifie exporter ?",
     "zh": "什么是出口？",
     "id": "Apa arti ekspor?",
-    "hi": "निर्यात क्या है?"
+    "hi": "निर्यात क्या है?",
+    "ar": "ما التصدير؟",
+    "ur": "برآمد کیا ہے؟"
   },
   "Exportar é vender bens ou serviços a compradores de outros países. Essas vendas podem gerar receitas e sustentar empregos, mas também deixar algumas atividades expostas à demanda externa.": {
     "es": "Es vender bienes o servicios a compradores de otros países. Estas ventas pueden generar ingresos y sostener empleos, pero también exponer algunas actividades a la demanda externa.",
     "fr": "Vendre des biens ou services à des acheteurs étrangers. Ces ventes peuvent générer des recettes et soutenir l’emploi, mais aussi exposer certaines activités à la demande extérieure.",
     "zh": "向其他国家的买家出售商品或服务。这些销售可能产生收入并维持就业，也会使某些活动受到外部需求的影响。",
     "id": "Ekspor adalah menjual barang atau jasa kepada pembeli di negara lain. Penjualan ini dapat menghasilkan pendapatan dan mendukung pekerjaan, tetapi juga membuat kegiatan tertentu terpapar permintaan eksternal.",
-    "hi": "दूसरे देशों के खरीदारों को वस्तुएँ या सेवाएँ बेचना। इससे राजस्व और रोजगार मिल सकते हैं, लेकिन कुछ गतिविधियाँ बाहरी मांग के संपर्क में भी आती हैं।"
+    "hi": "दूसरे देशों के खरीदारों को वस्तुएँ या सेवाएँ बेचना। इससे राजस्व और रोजगार मिल सकते हैं, लेकिन कुछ गतिविधियाँ बाहरी मांग के संपर्क में भी आती हैं।",
+    "ar": "هو بيع السلع أو الخدمات لمشترين في بلدان أخرى. وقد يولد إيرادات ويدعم الوظائف، لكنه يعرض بعض الأنشطة للطلب الخارجي.",
+    "ur": "دوسرے ممالک کے خریداروں کو اشیا یا خدمات فروخت کرنا۔ اس سے آمدنی اور روزگار پیدا ہو سکتے ہیں، مگر بعض سرگرمیاں بیرونی طلب سے متاثر بھی ہو سکتی ہیں۔"
   },
   "O que é importar?": {
     "es": "¿Qué significa importar?",
     "fr": "Que signifie importer ?",
     "zh": "什么是进口？",
     "id": "Apa arti impor?",
-    "hi": "आयात क्या है?"
+    "hi": "आयात क्या है?",
+    "ar": "ما الاستيراد؟",
+    "ur": "درآمد کیا ہے؟"
   },
   "Importar é comprar bens ou serviços de outros países. Pode incluir alimentos, máquinas e componentes usados pelas empresas brasileiras; isso cria opções de consumo e produção, mas também dependências externas.": {
     "es": "Es comprar bienes o servicios de otros países. Puede incluir alimentos, maquinaria y componentes utilizados por empresas brasileñas; esto crea opciones de consumo y producción, pero también dependencias externas.",
     "fr": "Acheter des biens ou services provenant d’autres pays. Il peut s’agir d’aliments, de machines et de composants utilisés par les entreprises brésiliennes, ce qui crée des possibilités de consommation et de production mais aussi des dépendances externes.",
     "zh": "从其他国家购买商品或服务，包括巴西企业使用的食品、机械和零部件等。这增加了消费和生产选择，也可能造成外部依赖。",
     "id": "Impor adalah membeli barang atau jasa dari negara lain, termasuk makanan, mesin, dan komponen yang digunakan perusahaan Brasil. Ini menciptakan pilihan konsumsi dan produksi, tetapi juga ketergantungan eksternal.",
-    "hi": "दूसरे देशों से वस्तुएँ या सेवाएँ खरीदना, जैसे ब्राजीली कंपनियों द्वारा इस्तेमाल भोजन, मशीनें और पुर्जे। इससे उपभोग और उत्पादन के विकल्प बनते हैं, लेकिन बाहरी निर्भरता भी हो सकती है।"
+    "hi": "दूसरे देशों से वस्तुएँ या सेवाएँ खरीदना, जैसे ब्राजीली कंपनियों द्वारा इस्तेमाल भोजन, मशीनें और पुर्जे। इससे उपभोग और उत्पादन के विकल्प बनते हैं, लेकिन बाहरी निर्भरता भी हो सकती है।",
+    "ar": "هو شراء السلع أو الخدمات من بلدان أخرى، ومنها الأغذية والآلات والمكونات المستخدمة في الشركات البرازيلية. ويوفر خيارات للاستهلاك والإنتاج، لكنه قد ينشئ تبعية خارجية.",
+    "ur": "دوسرے ممالک سے اشیا یا خدمات خریدنا، مثلاً برازیلی کمپنیوں کے استعمال کی غذائیں، مشینیں اور پرزے۔ اس سے کھپت اور پیداوار کے اختیارات پیدا ہوتے ہیں، لیکن بیرونی انحصار بھی۔"
   },
   "Uma cidade que não exporta depende do exterior?": {
     "es": "¿Una ciudad que no exporta depende del exterior?",
     "fr": "Une ville qui n’exporte pas dépend-elle de l’étranger ?",
     "zh": "不出口的城市也可能依赖外国市场吗？",
     "id": "Dapatkah kota yang tidak mengekspor bergantung pada luar negeri?",
-    "hi": "क्या निर्यात न करने वाला शहर विदेशों पर निर्भर हो सकता है?"
+    "hi": "क्या निर्यात न करने वाला शहर विदेशों पर निर्भर हो सकता है?",
+    "ar": "هل يمكن أن تعتمد مدينة لا تصدر على الخارج؟",
+    "ur": "کیا برآمد نہ کرنے والا شہر بیرون ملک پر منحصر ہو سکتا ہے؟"
   },
   "Pode depender. Mesmo sem exportações registradas no município, atividades locais podem utilizar insumos importados ou integrar cadeias que exportam por outra localidade. Ausência de registro não demonstra ausência de exposição externa.": {
     "es": "Puede depender. Incluso sin exportaciones registradas en el municipio, las actividades locales pueden utilizar insumos importados o integrar cadenas que exportan desde otra localidad. La ausencia de registros no demuestra ausencia de exposición externa.",
     "fr": "Elle peut en dépendre. Même sans exportations enregistrées dans la commune, les activités locales peuvent utiliser des intrants importés ou appartenir à des chaînes exportant depuis un autre lieu. L’absence d’enregistrement ne prouve pas l’absence d’exposition externe.",
     "zh": "可能。即使市镇没有记录出口，本地活动也可能使用进口投入品，或处于通过其他地点出口的供应链中。没有出口记录并不证明不存在外部暴露。",
     "id": "Bisa. Walaupun tidak ada ekspor yang tercatat di munisipalitas, kegiatan lokal dapat memakai input impor atau menjadi bagian rantai produksi yang mengekspor dari tempat lain. Tidak adanya catatan tidak membuktikan tidak adanya paparan eksternal.",
-    "hi": "हाँ। नगरपालिका में निर्यात दर्ज न होने पर भी स्थानीय गतिविधियाँ आयातित इनपुट उपयोग कर सकती हैं या किसी अन्य स्थान से निर्यात करने वाली उत्पादन श्रृंखलाओं का हिस्सा हो सकती हैं। रिकॉर्ड का अभाव बाहरी अनावरण के अभाव का प्रमाण नहीं है।"
+    "hi": "हाँ। नगरपालिका में निर्यात दर्ज न होने पर भी स्थानीय गतिविधियाँ आयातित इनपुट उपयोग कर सकती हैं या किसी अन्य स्थान से निर्यात करने वाली उत्पादन श्रृंखलाओं का हिस्सा हो सकती हैं। रिकॉर्ड का अभाव बाहरी अनावरण के अभाव का प्रमाण नहीं है।",
+    "ar": "نعم. حتى إن لم تسجل صادرات للبلدية، فقد تستخدم الأنشطة المحلية مدخلات مستوردة أو تكون جزءاً من سلاسل تصدر من مكان آخر. وغياب التسجيل لا يثبت غياب التعرض الخارجي.",
+    "ur": "ہاں۔ بلدیہ میں برآمدات درج نہ ہونے کے باوجود مقامی سرگرمیاں درآمد شدہ خام مال استعمال کر سکتی ہیں یا دوسرے مقام سے برآمد کرنے والی پیداواری زنجیروں کا حصہ ہو سکتی ہیں۔ ریکارڈ نہ ہونا بیرونی اثرات نہ ہونے کا ثبوت نہیں۔"
   },
   "Por que uma guerra distante pode afetar meu município?": {
     "es": "¿Por qué una guerra lejana puede afectar a mi municipio?",
     "fr": "Pourquoi une guerre lointaine peut-elle affecter ma commune ?",
     "zh": "遥远的战争为什么会影响我的市镇？",
     "id": "Mengapa perang yang jauh dapat memengaruhi munisipalitas saya?",
-    "hi": "दूर का युद्ध मेरी नगरपालिका को क्यों प्रभावित कर सकता है?"
+    "hi": "दूर का युद्ध मेरी नगरपालिका को क्यों प्रभावित कर सकता है?",
+    "ar": "لماذا قد تؤثر حرب بعيدة في بلديتي؟",
+    "ur": "دور کی جنگ میری بلدیہ کو کیوں متاثر کر سکتی ہے؟"
   },
   "Uma guerra pode alterar a oferta ou o preço de combustíveis, alimentos e fertilizantes. Esses efeitos podem chegar a empresas e famílias brasileiras por compras internacionais, transporte e cadeias de produção.": {
     "es": "Una guerra puede alterar la oferta o el precio de combustibles, alimentos y fertilizantes. Estos efectos pueden llegar a empresas y hogares brasileños a través de las compras internacionales, el transporte y las cadenas productivas.",
     "fr": "Elle peut modifier l’offre ou le prix des carburants, des aliments et des engrais. Ces effets peuvent atteindre les entreprises et ménages brésiliens par les achats internationaux, le transport et les chaînes de production.",
     "zh": "战争可能改变燃料、食品和化肥的供给或价格。影响可通过国际采购、运输和生产链传导至巴西企业和家庭。",
     "id": "Perang dapat mengubah pasokan atau harga bahan bakar, makanan, dan pupuk. Pengaruhnya dapat mencapai perusahaan dan rumah tangga Brasil melalui pembelian internasional, transportasi, dan rantai produksi.",
-    "hi": "युद्ध ईंधन, भोजन और उर्वरकों की आपूर्ति या कीमत बदल सकता है। प्रभाव अंतरराष्ट्रीय खरीद, परिवहन और उत्पादन श्रृंखलाओं से ब्राजीली कंपनियों और परिवारों तक पहुँच सकते हैं।"
+    "hi": "युद्ध ईंधन, भोजन और उर्वरकों की आपूर्ति या कीमत बदल सकता है। प्रभाव अंतरराष्ट्रीय खरीद, परिवहन और उत्पादन श्रृंखलाओं से ब्राजीली कंपनियों और परिवारों तक पहुँच सकते हैं।",
+    "ar": "قد تغير الحرب عرض الوقود والأغذية والأسمدة أو أسعارها. وقد تصل الآثار إلى الشركات والأسر البرازيلية عبر المشتريات الدولية والنقل وسلاسل الإنتاج.",
+    "ur": "جنگ ایندھن، خوراک اور کھاد کی رسد یا قیمت بدل سکتی ہے۔ اثرات بین الاقوامی خریداری، نقل و حمل اور پیداواری زنجیروں سے برازیلی کاروبار اور گھرانوں تک پہنچ سکتے ہیں۔"
   },
   "O que são commodities?": {
     "es": "¿Qué son las materias primas comercializadas como commodities?",
     "fr": "Que sont les matières premières standardisées (commodities) ?",
     "zh": "什么是大宗商品？",
     "id": "Apa itu komoditas?",
-    "hi": "कमोडिटी क्या हैं?"
+    "hi": "कमोडिटी क्या हैं?",
+    "ar": "ما السلع الأساسية المتداولة (commodities)؟",
+    "ur": "کموڈٹیز کیا ہیں؟"
   },
   "Commodities são mercadorias relativamente padronizadas, vendidas em grande escala, como soja, milho, petróleo e minério de ferro. Seus preços são muito influenciados pela oferta e demanda mundial.": {
     "es": "Son mercancías relativamente estandarizadas, comercializadas a gran escala, como la soja, el maíz, el petróleo y el mineral de hierro. Sus precios están muy influidos por la oferta y la demanda mundial.",
     "fr": "Ce sont des marchandises relativement standardisées échangées à grande échelle, comme le soja, le maïs, le pétrole ou le minerai de fer. Leurs prix sont fortement influencés par l’offre et la demande mondiales.",
     "zh": "指大规模交易的相对标准化商品，例如大豆、玉米、石油和铁矿石。其价格受到全球供需的强烈影响。",
     "id": "Komoditas adalah barang yang relatif terstandardisasi dan diperdagangkan dalam skala besar, seperti kedelai, jagung, minyak, dan bijih besi. Harganya sangat dipengaruhi penawaran dan permintaan dunia.",
-    "hi": "बड़े पैमाने पर कारोबार होने वाली अपेक्षाकृत मानकीकृत वस्तुएँ, जैसे सोयाबीन, मक्का, तेल और लौह अयस्क। उनकी कीमतें वैश्विक आपूर्ति और मांग से बहुत प्रभावित होती हैं।"
+    "hi": "बड़े पैमाने पर कारोबार होने वाली अपेक्षाकृत मानकीकृत वस्तुएँ, जैसे सोयाबीन, मक्का, तेल और लौह अयस्क। उनकी कीमतें वैश्विक आपूर्ति और मांग से बहुत प्रभावित होती हैं।",
+    "ar": "هي سلع موحدة نسبياً تُتداول بكميات كبيرة، مثل فول الصويا والذرة والنفط وخام الحديد. وتتأثر أسعارها بشدة بالعرض والطلب العالميين.",
+    "ur": "بڑے پیمانے پر خریدی بیچی جانے والی نسبتاً معیاری اشیا، جیسے سویابین، مکئی، تیل اور خام لوہا۔ ان کی قیمتیں عالمی رسد اور طلب سے بہت متاثر ہوتی ہیں۔"
   },
   "Como o preço da soja pode afetar uma cidade?": {
     "es": "¿Cómo puede el precio de la soja afectar a una ciudad?",
     "fr": "Comment le prix du soja peut-il affecter une ville ?",
     "zh": "大豆价格如何影响城市？",
     "id": "Bagaimana harga kedelai dapat memengaruhi kota?",
-    "hi": "सोयाबीन की कीमत शहर को कैसे प्रभावित कर सकती है?"
+    "hi": "सोयाबीन की कीमत शहर को कैसे प्रभावित कर सकती है?",
+    "ar": "كيف قد يؤثر سعر فول الصويا في مدينة؟",
+    "ur": "سویابین کی قیمت شہر کو کیسے متاثر کر سکتی ہے؟"
   },
   "Em cidades ligadas à soja, mudanças no preço podem afetar renda dos produtores, compras de máquinas e insumos e vendas do comércio. O efeito final depende também da safra e dos custos de produção.": {
     "es": "En ciudades vinculadas a la soja, los cambios de precios pueden afectar a los ingresos de los productores, las compras de maquinaria e insumos y las ventas comerciales. El efecto final depende también de la cosecha y los costos de producción.",
     "fr": "Dans les villes liées au soja, les variations de prix peuvent affecter les revenus des producteurs, les achats de machines et d’intrants, ainsi que les ventes des commerces. L’effet final dépend aussi des récoltes et des coûts de production.",
     "zh": "在与大豆产业相关的城市，价格变化可能影响生产者收入、机械和投入品采购以及商业销售。最终影响也取决于收成和生产成本。",
     "id": "Di kota yang terkait dengan kedelai, perubahan harga dapat memengaruhi pendapatan produsen, pembelian mesin dan input, serta penjualan perdagangan. Dampak akhir juga bergantung pada panen dan biaya produksi.",
-    "hi": "सोयाबीन से जुड़े शहरों में कीमतें उत्पादकों की आय, मशीनों और इनपुट की खरीद तथा व्यापार की बिक्री को प्रभावित कर सकती हैं। अंतिम प्रभाव फसल और उत्पादन लागत पर भी निर्भर है।"
+    "hi": "सोयाबीन से जुड़े शहरों में कीमतें उत्पादकों की आय, मशीनों और इनपुट की खरीद तथा व्यापार की बिक्री को प्रभावित कर सकती हैं। अंतिम प्रभाव फसल और उत्पादन लागत पर भी निर्भर है।",
+    "ar": "في المدن المرتبطة بفول الصويا، قد تؤثر تغيرات السعر في دخل المنتجين وشراء الآلات والمدخلات ومبيعات التجارة. ويتوقف الأثر النهائي أيضاً على المحصول وتكاليف الإنتاج.",
+    "ur": "سویابین سے وابستہ شہروں میں قیمت کی تبدیلی پیدا کنندگان کی آمدنی، مشینوں اور خام مال کی خریداری اور تجارتی فروخت کو متاثر کر سکتی ہے۔ حتمی اثر فصل اور پیداواری لاگت پر بھی منحصر ہے۔"
   },
   "Por que decisões dos Estados Unidos podem afetar o Brasil?": {
     "es": "¿Por qué las decisiones de Estados Unidos pueden afectar a Brasil?",
     "fr": "Pourquoi les décisions des États-Unis peuvent-elles affecter le Brésil ?",
     "zh": "为什么美国的决策可能影响巴西？",
     "id": "Mengapa keputusan Amerika Serikat dapat memengaruhi Brasil?",
-    "hi": "अमेरिका के निर्णय ब्राजील को क्यों प्रभावित कर सकते हैं?"
+    "hi": "अमेरिका के निर्णय ब्राजील को क्यों प्रभावित कर सकते हैं?",
+    "ar": "لماذا قد تؤثر قرارات الولايات المتحدة في البرازيل؟",
+    "ur": "امریکہ کے فیصلے برازیل کو کیوں متاثر کر سکتے ہیں؟"
   },
   "Os Estados Unidos influenciam os mercados financeiros internacionais. Mudanças nos juros de lá podem alterar a entrada de investimentos no Brasil, o valor do real e o custo do crédito.": {
     "es": "Estados Unidos influye en los mercados financieros internacionales. Los cambios de sus tasas de interés pueden alterar la entrada de inversiones en Brasil, el valor del real y el costo del crédito.",
     "fr": "Les États-Unis influencent les marchés financiers internationaux. Les variations de leurs taux d’intérêt peuvent modifier les entrées d’investissements au Brésil, la valeur du réal et le coût du crédit.",
     "zh": "美国影响国际金融市场。美国利率变化可能改变流入巴西的投资、雷亚尔价值和信贷成本。",
     "id": "Amerika Serikat memengaruhi pasar keuangan internasional. Perubahan suku bunga di sana dapat mengubah arus masuk investasi ke Brasil, nilai real, dan biaya kredit.",
-    "hi": "अमेरिका अंतरराष्ट्रीय वित्तीय बाजारों को प्रभावित करता है। वहाँ ब्याज दर बदलने से ब्राजील में निवेश का प्रवाह, रियाल का मूल्य और ऋण की लागत बदल सकती है।"
+    "hi": "अमेरिका अंतरराष्ट्रीय वित्तीय बाजारों को प्रभावित करता है। वहाँ ब्याज दर बदलने से ब्राजील में निवेश का प्रवाह, रियाल का मूल्य और ऋण की लागत बदल सकती है।",
+    "ar": "تؤثر الولايات المتحدة في الأسواق المالية الدولية. وقد تغير أسعار الفائدة فيها تدفقات الاستثمار إلى البرازيل وقيمة الريال وتكلفة الائتمان.",
+    "ur": "امریکہ عالمی مالیاتی منڈیوں کو متاثر کرتا ہے۔ وہاں شرح سود کی تبدیلی برازیل میں سرمایہ کاری کی آمد، ریال کی قدر اور قرض کی لاگت بدل سکتی ہے۔"
   },
   "Como a China pode influenciar municípios paranaenses?": {
     "es": "¿Cómo puede China influir en los municipios de Paraná?",
     "fr": "Comment la Chine peut-elle influencer les communes du Paraná ?",
     "zh": "中国如何影响巴拉那州的市镇？",
     "id": "Bagaimana Tiongkok dapat memengaruhi munisipalitas Paraná?",
-    "hi": "चीन पराना की नगरपालिकाओं को कैसे प्रभावित कर सकता है?"
+    "hi": "चीन पराना की नगरपालिकाओं को कैसे प्रभावित कर सकता है?",
+    "ar": "كيف يمكن أن تؤثر الصين في بلديات بارانا؟",
+    "ur": "چین پارانا کی بلدیات کو کیسے متاثر کر سکتا ہے؟"
   },
   "A China compra produtos brasileiros e participa de cadeias de produção mundiais. Quando sua demanda muda, os preços e as vendas de algumas empresas brasileiras também podem mudar.": {
     "es": "China compra productos brasileños y participa en cadenas de producción mundiales. Cuando cambia su demanda, también pueden cambiar los precios y las ventas de algunas empresas brasileñas.",
     "fr": "La Chine achète des produits brésiliens et participe aux chaînes mondiales de production. Lorsque sa demande change, les prix et les ventes de certaines entreprises brésiliennes peuvent aussi changer.",
     "zh": "中国购买巴西产品并参与全球生产链。当中国需求变化时，一些巴西企业的价格和销售额也可能变化。",
     "id": "Tiongkok membeli produk Brasil dan berpartisipasi dalam rantai produksi global. Ketika permintaannya berubah, harga dan penjualan beberapa perusahaan Brasil juga dapat berubah.",
-    "hi": "चीन ब्राजीली उत्पाद खरीदता है और वैश्विक उत्पादन श्रृंखलाओं में भाग लेता है। उसकी मांग बदलने पर कुछ ब्राजीली कंपनियों की कीमतें और बिक्री भी बदल सकती हैं।"
+    "hi": "चीन ब्राजीली उत्पाद खरीदता है और वैश्विक उत्पादन श्रृंखलाओं में भाग लेता है। उसकी मांग बदलने पर कुछ ब्राजीली कंपनियों की कीमतें और बिक्री भी बदल सकती हैं।",
+    "ar": "تشتري الصين المنتجات البرازيلية وتشارك في سلاسل الإنتاج العالمية. وعندما يتغير طلبها قد تتغير أسعار ومبيعات بعض الشركات البرازيلية.",
+    "ur": "چین برازیلی مصنوعات خریدتا ہے اور عالمی پیداواری زنجیروں میں شریک ہے۔ اس کی طلب بدلنے پر بعض برازیلی کمپنیوں کی قیمتیں اور فروخت بھی بدل سکتی ہیں۔"
   },
   "O que é uma cadeia produtiva?": {
     "es": "¿Qué es una cadena productiva?",
     "fr": "Qu’est-ce qu’une chaîne de production ?",
     "zh": "什么是生产链？",
     "id": "Apa itu rantai produksi?",
-    "hi": "उत्पादन श्रृंखला क्या है?"
+    "hi": "उत्पादन श्रृंखला क्या है?",
+    "ar": "ما سلسلة الإنتاج؟",
+    "ur": "پیداواری زنجیر کیا ہے؟"
   },
   "É o conjunto de etapas necessárias para produzir e entregar um produto, desde insumos e fábricas até transporte e venda. Um problema em uma etapa pode afetar várias empresas.": {
     "es": "Es el conjunto de etapas necesarias para producir y entregar un producto, desde los insumos y las fábricas hasta el transporte y la venta. Un problema en una etapa puede afectar a varias empresas.",
     "fr": "C’est l’ensemble des étapes nécessaires à la production et à la livraison d’un produit, des intrants et usines jusqu’au transport et à la vente. Un problème à une étape peut affecter plusieurs entreprises.",
     "zh": "生产链是生产并交付产品所需的各个阶段，从投入品和工厂到运输和销售。某一阶段出现问题可能影响多家企业。",
     "id": "Rantai produksi mencakup tahap yang diperlukan untuk menghasilkan dan mengirimkan produk, dari input dan pabrik hingga transportasi dan penjualan. Masalah pada satu tahap dapat memengaruhi beberapa perusahaan.",
-    "hi": "किसी उत्पाद को बनाने और पहुँचाने के लिए आवश्यक चरणों का समूह, इनपुट और कारखानों से परिवहन और बिक्री तक। एक चरण में समस्या कई कंपनियों को प्रभावित कर सकती है।"
+    "hi": "किसी उत्पाद को बनाने और पहुँचाने के लिए आवश्यक चरणों का समूह, इनपुट और कारखानों से परिवहन और बिक्री तक। एक चरण में समस्या कई कंपनियों को प्रभावित कर सकती है।",
+    "ar": "هي مجموعة المراحل اللازمة لإنتاج منتج وتسليمه، من المدخلات والمصانع إلى النقل والبيع. وقد تؤثر مشكلة في مرحلة واحدة في شركات عدة.",
+    "ur": "کسی مصنوعات کی تیاری اور فراہمی کے لیے ضروری مراحل، خام مال اور کارخانوں سے نقل و حمل اور فروخت تک۔ ایک مرحلے کا مسئلہ کئی کمپنیوں کو متاثر کر سکتا ہے۔"
   },
   "O que é um choque externo?": {
     "es": "¿Qué es un choque externo?",
     "fr": "Qu’est-ce qu’un choc externe ?",
     "zh": "什么是外部冲击？",
     "id": "Apa itu guncangan eksternal?",
-    "hi": "बाहरी झटका क्या है?"
+    "hi": "बाहरी झटका क्या है?",
+    "ar": "ما الصدمة الخارجية؟",
+    "ur": "بیرونی جھٹکا کیا ہے؟"
   },
   "É uma mudança econômica importante que vem de fora do lugar analisado, como uma guerra, uma crise internacional ou uma alta do petróleo. Seu efeito depende das ligações da cidade com outros mercados.": {
     "es": "Es un cambio económico importante originado fuera del lugar analizado, como una guerra, una crisis internacional o una subida del precio del petróleo. Su efecto depende de los vínculos de la ciudad con otros mercados.",
     "fr": "C’est un changement économique important provenant de l’extérieur du lieu étudié, comme une guerre, une crise internationale ou une hausse du prix du pétrole. Son effet dépend des liens de la ville avec les autres marchés.",
     "zh": "指源于研究地区之外的重大经济变化，例如战争、国际危机或油价上涨。影响取决于城市与其他市场的联系。",
     "id": "Ini adalah perubahan ekonomi penting yang berasal dari luar wilayah yang dianalisis, seperti perang, krisis internasional, atau kenaikan harga minyak. Dampaknya bergantung pada hubungan kota dengan pasar lain.",
-    "hi": "विश्लेषित क्षेत्र के बाहर से आने वाला महत्वपूर्ण आर्थिक बदलाव, जैसे युद्ध, अंतरराष्ट्रीय संकट या तेल की कीमत में वृद्धि। प्रभाव शहर के अन्य बाजारों से संबंधों पर निर्भर है।"
+    "hi": "विश्लेषित क्षेत्र के बाहर से आने वाला महत्वपूर्ण आर्थिक बदलाव, जैसे युद्ध, अंतरराष्ट्रीय संकट या तेल की कीमत में वृद्धि। प्रभाव शहर के अन्य बाजारों से संबंधों पर निर्भर है।",
+    "ar": "هي تغير اقتصادي مهم ينشأ خارج المنطقة المدروسة، مثل حرب أو أزمة دولية أو ارتفاع سعر النفط. ويعتمد أثرها على روابط المدينة بالأسواق الأخرى.",
+    "ur": "زیر مطالعہ علاقے کے باہر سے پیدا ہونے والی اہم معاشی تبدیلی، جیسے جنگ، عالمی بحران یا تیل کی قیمت میں اضافہ۔ اثر شہر کے دیگر منڈیوں سے تعلقات پر منحصر ہے۔"
   },
   "Como outra cidade pode afetar a economia da minha?": {
     "es": "¿Cómo puede otra ciudad afectar a la economía de la mía?",
     "fr": "Comment une autre ville peut-elle affecter l’économie de la mienne ?",
     "zh": "其他城市如何影响我的城市经济？",
     "id": "Bagaimana kota lain dapat memengaruhi ekonomi kota saya?",
-    "hi": "दूसरा शहर मेरे शहर की अर्थव्यवस्था को कैसे प्रभावित कर सकता है?"
+    "hi": "दूसरा शहर मेरे शहर की अर्थव्यवस्था को कैसे प्रभावित कर सकता है?",
+    "ar": "كيف يمكن أن تؤثر مدينة أخرى في اقتصاد مدينتي؟",
+    "ur": "دوسرا شہر میرے شہر کی معیشت کو کیسے متاثر کر سکتا ہے؟"
   },
   "Cidades compram e vendem produtos entre si e compartilham trabalhadores, fornecedores e consumidores. O fechamento de uma fábrica vizinha, por exemplo, pode prejudicar famílias e empresas do seu município.": {
     "es": "Las ciudades compran y venden productos entre sí y comparten trabajadores, proveedores y consumidores. El cierre de una fábrica cercana, por ejemplo, puede perjudicar a familias y empresas de su municipio.",
     "fr": "Les villes échangent des produits et partagent travailleurs, fournisseurs et consommateurs. La fermeture d’une usine voisine, par exemple, peut pénaliser les ménages et entreprises de votre commune.",
     "zh": "城市之间交易商品，共享劳动者、供应商和消费者。例如附近工厂关闭可能损害本市镇家庭和企业的利益。",
     "id": "Kota saling memperdagangkan produk dan berbagi pekerja, pemasok, serta konsumen. Penutupan pabrik terdekat, misalnya, dapat merugikan rumah tangga dan perusahaan di munisipalitas Anda.",
-    "hi": "शहर आपस में उत्पादों का व्यापार करते हैं तथा श्रमिकों, आपूर्तिकर्ताओं और उपभोक्ताओं को साझा करते हैं। पास का कारखाना बंद होने से आपकी नगरपालिका के परिवारों और कंपनियों को नुकसान हो सकता है।"
+    "hi": "शहर आपस में उत्पादों का व्यापार करते हैं तथा श्रमिकों, आपूर्तिकर्ताओं और उपभोक्ताओं को साझा करते हैं। पास का कारखाना बंद होने से आपकी नगरपालिका के परिवारों और कंपनियों को नुकसान हो सकता है।",
+    "ar": "تتبادل المدن المنتجات وتتشارك العمال والموردين والمستهلكين. فإغلاق مصنع مجاور مثلاً قد يضر أسر وشركات بلديتك.",
+    "ur": "شہر ایک دوسرے سے مصنوعات خریدتے بیچتے ہیں اور کارکنوں، سپلائرز اور صارفین کو مشترک رکھتے ہیں۔ قریبی کارخانے کی بندش مثلاً آپ کی بلدیہ کے گھرانوں اور کاروباروں کو نقصان پہنچا سکتی ہے۔"
   },
   "O que é dependência externa?": {
     "es": "¿Qué es la dependencia externa?",
     "fr": "Qu’est-ce que la dépendance externe ?",
     "zh": "什么是外部依赖？",
     "id": "Apa itu ketergantungan eksternal?",
-    "hi": "बाहरी निर्भरता क्या है?"
+    "hi": "बाहरी निर्भरता क्या है?",
+    "ar": "ما الاعتماد الخارجي؟",
+    "ur": "بیرونی انحصار کیا ہے؟"
   },
   "É quando a economia depende, em alguma medida, de compradores, fornecedores ou preços de outros países. Essas relações podem trazer oportunidades, mas também aumentar a exposição a problemas externos.": {
     "es": "Ocurre cuando una economía depende en cierta medida de compradores, proveedores o precios de otros países. Estas relaciones pueden crear oportunidades, pero también aumentar la exposición a problemas externos.",
     "fr": "Elle existe lorsqu’une économie dépend dans une certaine mesure d’acheteurs, de fournisseurs ou de prix d’autres pays. Ces relations peuvent créer des opportunités mais aussi accroître l’exposition aux problèmes externes.",
     "zh": "指经济在一定程度上依赖其他国家的买家、供应商或价格。这些联系可能带来机会，也可能增加受到外部问题影响的程度。",
     "id": "Ketergantungan terjadi ketika ekonomi bergantung sampai taraf tertentu pada pembeli, pemasok, atau harga dari negara lain. Hubungan itu dapat menciptakan peluang, tetapi juga menambah paparan terhadap masalah eksternal.",
-    "hi": "जब अर्थव्यवस्था कुछ हद तक दूसरे देशों के खरीदारों, आपूर्तिकर्ताओं या कीमतों पर निर्भर करती है। ये संबंध अवसर ला सकते हैं, लेकिन बाहरी समस्याओं के प्रति अनावरण भी बढ़ा सकते हैं।"
+    "hi": "जब अर्थव्यवस्था कुछ हद तक दूसरे देशों के खरीदारों, आपूर्तिकर्ताओं या कीमतों पर निर्भर करती है। ये संबंध अवसर ला सकते हैं, लेकिन बाहरी समस्याओं के प्रति अनावरण भी बढ़ा सकते हैं।",
+    "ar": "هو اعتماد الاقتصاد إلى حد ما على مشترين أو موردين أو أسعار في دول أخرى. وقد تتيح هذه العلاقات فرصاً وتزيد أيضاً التعرض للمشكلات الخارجية.",
+    "ur": "جب معیشت کسی حد تک دوسرے ممالک کے خریداروں، سپلائرز یا قیمتوں پر منحصر ہو۔ یہ تعلقات مواقع پیدا کر سکتے ہیں، مگر بیرونی مسائل سے متاثر ہونے کی سطح بھی بڑھا سکتے ہیں۔"
   },
   "O que é El Niño?": {
     "es": "¿Qué es El Niño?",
     "fr": "Qu’est-ce qu’El Niño ?",
     "zh": "什么是厄尔尼诺（El Niño）？",
     "id": "Apa itu El Niño?",
-    "hi": "El Niño क्या है?"
+    "hi": "El Niño क्या है?",
+    "ar": "ما ظاهرة El Niño؟",
+    "ur": "El Niño کیا ہے؟"
   },
   "El Niño é um fenômeno natural associado ao aquecimento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Ele pode alterar chuvas e temperaturas em diferentes regiões.": {
     "es": "Es un fenómeno natural asociado al calentamiento superior a lo normal de las aguas del Pacífico ecuatorial y a cambios atmosféricos. Puede alterar las precipitaciones y temperaturas en distintas regiones.",
     "fr": "C’est un phénomène naturel associé à un réchauffement supérieur à la normale des eaux du Pacifique équatorial et à des changements atmosphériques. Il peut modifier les précipitations et les températures de différentes régions.",
     "zh": "厄尔尼诺是与赤道太平洋海水异常偏暖及大气变化相关的自然现象。它可能改变不同地区的降雨和温度。",
     "id": "El Niño adalah fenomena alam yang terkait pemanasan di atas normal perairan Pasifik ekuatorial dan perubahan atmosfer. Fenomena ini dapat mengubah curah hujan dan suhu di berbagai wilayah.",
-    "hi": "यह भूमध्यरेखीय प्रशांत महासागर के पानी के सामान्य से अधिक गर्म होने और वायुमंडलीय बदलावों से जुड़ी प्राकृतिक घटना है। यह अलग-अलग क्षेत्रों की वर्षा और तापमान बदल सकती है।"
+    "hi": "यह भूमध्यरेखीय प्रशांत महासागर के पानी के सामान्य से अधिक गर्म होने और वायुमंडलीय बदलावों से जुड़ी प्राकृतिक घटना है। यह अलग-अलग क्षेत्रों की वर्षा और तापमान बदल सकती है।",
+    "ar": "هي ظاهرة طبيعية ترتبط بارتفاع حرارة مياه المحيط الهادئ الاستوائي فوق المعتاد وتغيرات في الغلاف الجوي. وقد تغير الأمطار والحرارة في مناطق مختلفة.",
+    "ur": "یہ خط استوا کے بحرالکاہل کے پانی کے معمول سے زیادہ گرم ہونے اور فضائی تبدیلیوں سے وابستہ قدرتی مظہر ہے۔ یہ مختلف علاقوں کی بارش اور درجہ حرارت بدل سکتا ہے۔"
   },
   "O que é La Niña?": {
     "es": "¿Qué es La Niña?",
     "fr": "Qu’est-ce que La Niña ?",
     "zh": "什么是拉尼娜（La Niña）？",
     "id": "Apa itu La Niña?",
-    "hi": "La Niña क्या है?"
+    "hi": "La Niña क्या है?",
+    "ar": "ما ظاهرة La Niña؟",
+    "ur": "La Niña کیا ہے؟"
   },
   "La Niña é um fenômeno natural associado ao resfriamento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Seus efeitos sobre chuvas e temperaturas variam por região.": {
     "es": "Es un fenómeno natural asociado al enfriamiento de las aguas del Pacífico ecuatorial por debajo de lo normal y a cambios atmosféricos. Sus efectos sobre las precipitaciones y temperaturas varían según la región.",
     "fr": "C’est un phénomène naturel associé à un refroidissement anormal des eaux du Pacifique équatorial et à des changements atmosphériques. Ses effets sur les précipitations et les températures varient selon les régions.",
     "zh": "拉尼娜是与赤道太平洋海水异常偏冷及大气变化相关的自然现象。其对降雨和温度的影响因地区而异。",
     "id": "La Niña adalah fenomena alam yang terkait pendinginan perairan Pasifik ekuatorial hingga di bawah normal dan perubahan atmosfer. Dampaknya pada hujan dan suhu berbeda menurut wilayah.",
-    "hi": "यह भूमध्यरेखीय प्रशांत महासागर के पानी के सामान्य से अधिक ठंडा होने और वायुमंडलीय बदलावों से जुड़ी प्राकृतिक घटना है। वर्षा और तापमान पर प्रभाव क्षेत्र के अनुसार बदलता है।"
+    "hi": "यह भूमध्यरेखीय प्रशांत महासागर के पानी के सामान्य से अधिक ठंडा होने और वायुमंडलीय बदलावों से जुड़ी प्राकृतिक घटना है। वर्षा और तापमान पर प्रभाव क्षेत्र के अनुसार बदलता है।",
+    "ar": "هي ظاهرة طبيعية ترتبط بانخفاض حرارة مياه المحيط الهادئ الاستوائي عن المعتاد وتغيرات في الغلاف الجوي. وتختلف آثارها على الأمطار والحرارة حسب المنطقة.",
+    "ur": "یہ خط استوا کے بحرالکاہل کے پانی کے معمول سے زیادہ ٹھنڈا ہونے اور فضائی تبدیلیوں سے وابستہ قدرتی مظہر ہے۔ بارش اور درجہ حرارت پر اثرات علاقے کے مطابق مختلف ہوتے ہیں۔"
   },
   "Como El Niño e La Niña podem afetar o IVEEM?": {
     "es": "¿Cómo pueden El Niño y La Niña afectar al IVEEM?",
     "fr": "Comment El Niño et La Niña peuvent-ils affecter l’IVEEM ?",
     "zh": "厄尔尼诺和拉尼娜如何影响IVEEM？",
     "id": "Bagaimana El Niño dan La Niña dapat memengaruhi IVEEM?",
-    "hi": "El Niño और La Niña IVEEM को कैसे प्रभावित कर सकते हैं?"
+    "hi": "El Niño और La Niña IVEEM को कैसे प्रभावित कर सकते हैं?",
+    "ar": "كيف قد تؤثر El Niño وLa Niña في IVEEM؟",
+    "ur": "El Niño اور La Niña IVEEM کو کیسے متاثر کر سکتے ہیں؟"
   },
   "El Niño e La Niña podem afetar safras, transportes e empregos. O IVEEM só muda se essas consequências aparecerem nos dados que o compõem, como a distribuição dos empregos formais ou a participação de tributos próprios nas receitas.": {
     "es": "Pueden afectar a las cosechas, el transporte y el empleo. El IVEEM solo cambia si estas consecuencias aparecen en los datos que lo componen, como la distribución del empleo formal o la proporción de tributos propios en los ingresos.",
     "fr": "Ils peuvent affecter les récoltes, les transports et l’emploi. L’IVEEM ne change que si ces conséquences apparaissent dans ses données, comme la répartition des emplois formels ou la part des recettes fiscales propres.",
     "zh": "它们可能影响收成、运输和就业。只有这些后果反映在组成指数的数据中，例如正规就业分布或自有税收占收入的比例，IVEEM才会改变。",
     "id": "Keduanya dapat memengaruhi panen, transportasi, dan pekerjaan. IVEEM hanya berubah jika dampaknya muncul dalam data komponen, seperti distribusi pekerjaan formal atau porsi pajak sendiri dalam pendapatan.",
-    "hi": "वे फसल, परिवहन और रोजगार को प्रभावित कर सकते हैं। IVEEM तभी बदलता है जब ये परिणाम इसके घटक डेटा में दिखें, जैसे औपचारिक रोजगार का वितरण या राजस्व में अपने करों का हिस्सा।"
+    "hi": "वे फसल, परिवहन और रोजगार को प्रभावित कर सकते हैं। IVEEM तभी बदलता है जब ये परिणाम इसके घटक डेटा में दिखें, जैसे औपचारिक रोजगार का वितरण या राजस्व में अपने करों का हिस्सा।",
+    "ar": "قد تؤثران في المحاصيل والنقل والعمل. ولا يتغير IVEEM إلا إذا ظهرت النتائج في بيانات مكوناته، مثل توزيع العمل الرسمي أو حصة الضرائب الذاتية في الإيرادات.",
+    "ur": "یہ فصلوں، نقل و حمل اور روزگار کو متاثر کر سکتے ہیں۔ IVEEM صرف تب بدلتا ہے جب اثرات اس کے اجزا کے ڈیٹا میں ظاہر ہوں، مثلاً رسمی روزگار کی تقسیم یا آمدنی میں اپنے ٹیکسوں کا حصہ۔"
   },
   "O El Niño sempre causa enchentes no Paraná?": {
     "es": "¿El Niño siempre causa inundaciones en Paraná?",
     "fr": "El Niño provoque-t-il toujours des inondations au Paraná ?",
     "zh": "厄尔尼诺一定会导致巴拉那州洪水吗？",
     "id": "Apakah El Niño selalu menyebabkan banjir di Paraná?",
-    "hi": "क्या El Niño पराना में हमेशा बाढ़ लाता है?"
+    "hi": "क्या El Niño पराना में हमेशा बाढ़ लाता है?",
+    "ar": "هل تسبب El Niño دائماً فيضانات في بارانا؟",
+    "ur": "کیا El Niño پارانا میں ہمیشہ سیلاب لاتا ہے؟"
   },
   "Não. O El Niño costuma favorecer chuvas mais intensas em partes do Sul, mas isso não significa enchente garantida em todo município do Paraná. Também importam a intensidade das chuvas e as condições locais.": {
     "es": "No. El Niño suele favorecer lluvias más intensas en partes del sur de Brasil, pero no garantiza inundaciones en todos los municipios de Paraná. También importan la intensidad de las lluvias y las condiciones locales.",
     "fr": "Non. Il tend à favoriser des pluies plus intenses dans certaines parties du sud du Brésil, mais ne garantit pas des inondations dans toutes les communes du Paraná. L’intensité des pluies et les conditions locales comptent aussi.",
     "zh": "不会。厄尔尼诺通常有利于巴西南部部分地区降雨增加，但并不意味着巴拉那州每个市镇都会发生洪水。降雨强度和当地条件也很重要。",
     "id": "Tidak. El Niño cenderung mendorong hujan lebih lebat di sebagian Brasil selatan, tetapi tidak menjamin banjir di setiap munisipalitas Paraná. Intensitas hujan dan kondisi setempat juga penting.",
-    "hi": "नहीं। यह दक्षिणी ब्राजील के कुछ भागों में अधिक वर्षा को बढ़ावा देता है, लेकिन पराना की हर नगरपालिका में बाढ़ की गारंटी नहीं है। वर्षा की तीव्रता और स्थानीय परिस्थितियाँ भी महत्वपूर्ण हैं।"
+    "hi": "नहीं। यह दक्षिणी ब्राजील के कुछ भागों में अधिक वर्षा को बढ़ावा देता है, लेकिन पराना की हर नगरपालिका में बाढ़ की गारंटी नहीं है। वर्षा की तीव्रता और स्थानीय परिस्थितियाँ भी महत्वपूर्ण हैं।",
+    "ar": "لا. تميل إلى زيادة الأمطار في أجزاء من جنوب البرازيل، لكنها لا تضمن فيضانات في كل بلدية في بارانا. كما تهم شدة الأمطار والظروف المحلية.",
+    "ur": "نہیں۔ یہ جنوبی برازیل کے بعض حصوں میں زیادہ بارش کی طرف رجحان پیدا کرتا ہے، مگر پارانا کی ہر بلدیہ میں سیلاب کی ضمانت نہیں۔ بارش کی شدت اور مقامی حالات بھی اہم ہیں۔"
   },
   "O que é uma seca e por que ela afeta a economia?": {
     "es": "¿Qué es una sequía y por qué afecta a la economía?",
     "fr": "Qu’est-ce qu’une sécheresse et pourquoi affecte-t-elle l’économie ?",
     "zh": "什么是干旱？为什么它影响经济？",
     "id": "Apa itu kekeringan dan mengapa memengaruhi ekonomi?",
-    "hi": "सूखा क्या है और अर्थव्यवस्था पर इसका प्रभाव क्यों पड़ता है?"
+    "hi": "सूखा क्या है और अर्थव्यवस्था पर इसका प्रभाव क्यों पड़ता है?",
+    "ar": "ما الجفاف ولماذا يؤثر في الاقتصاد؟",
+    "ur": "خشک سالی کیا ہے اور یہ معیشت کو کیوں متاثر کرتی ہے؟"
   },
   "Seca é uma falta prolongada de água ou chuva em relação às condições normais de uma região. Ela pode reduzir safras, elevar custos e afetar abastecimento e produção de energia.": {
     "es": "Es una falta prolongada de agua o lluvia respecto a las condiciones normales de una región. Puede reducir las cosechas, elevar los costos y afectar al abastecimiento y la producción de energía.",
     "fr": "C’est un manque prolongé d’eau ou de pluie par rapport aux conditions normales d’une région. Elle peut réduire les récoltes, accroître les coûts et affecter l’approvisionnement et la production d’énergie.",
     "zh": "干旱是相对于地区正常状况而言的长期缺水或降雨不足。它可能减少收成、提高成本并影响供水和能源生产。",
     "id": "Kekeringan adalah kekurangan air atau hujan berkepanjangan relatif terhadap kondisi normal daerah. Ini dapat mengurangi hasil panen, menaikkan biaya, serta memengaruhi pasokan air dan produksi energi.",
-    "hi": "किसी क्षेत्र की सामान्य परिस्थितियों के सापेक्ष लंबे समय तक पानी या वर्षा की कमी। इससे फसल घट सकती है, लागत बढ़ सकती है और जल आपूर्ति तथा ऊर्जा उत्पादन प्रभावित हो सकते हैं।"
+    "hi": "किसी क्षेत्र की सामान्य परिस्थितियों के सापेक्ष लंबे समय तक पानी या वर्षा की कमी। इससे फसल घट सकती है, लागत बढ़ सकती है और जल आपूर्ति तथा ऊर्जा उत्पादन प्रभावित हो सकते हैं।",
+    "ar": "هو نقص طويل الأمد في المياه أو الأمطار بالنسبة إلى الظروف المعتادة في منطقة ما. وقد يقلل المحاصيل ويرفع التكاليف ويؤثر في الإمدادات وإنتاج الطاقة.",
+    "ur": "کسی علاقے کے معمول کے حالات کے مقابلے میں طویل عرصے تک پانی یا بارش کی کمی۔ یہ فصلیں کم، لاگت زیادہ اور پانی کی فراہمی و توانائی کی پیداوار متاثر کر سکتی ہے۔"
   },
   "Por que uma enchente pode afetar empregos?": {
     "es": "¿Por qué una inundación puede afectar al empleo?",
     "fr": "Pourquoi une inondation peut-elle affecter l’emploi ?",
     "zh": "洪水为什么可能影响就业？",
     "id": "Mengapa banjir dapat memengaruhi pekerjaan?",
-    "hi": "बाढ़ रोजगार को क्यों प्रभावित कर सकती है?"
+    "hi": "बाढ़ रोजगार को क्यों प्रभावित कर सकती है?",
+    "ar": "لماذا قد تؤثر الفيضانات في الوظائف؟",
+    "ur": "سیلاب روزگار کو کیوں متاثر کر سکتا ہے؟"
   },
   "A água pode danificar lojas, propriedades rurais, estradas e fábricas, interrompendo produção e vendas. Alguns empregos podem ser afetados temporariamente ou perdidos, dependendo da recuperação das atividades.": {
     "es": "El agua puede dañar comercios, propiedades rurales, carreteras y fábricas, interrumpiendo la producción y las ventas. Algunos empleos pueden verse afectados temporalmente o perderse, según la recuperación de las actividades.",
     "fr": "L’eau peut endommager les commerces, exploitations rurales, routes et usines, interrompant la production et les ventes. Certains emplois peuvent être temporairement affectés ou perdus, selon la reprise des activités.",
     "zh": "洪水可能损坏商店、农场、道路和工厂，中断生产与销售。根据活动恢复情况，部分就业可能暂时受到影响或永久流失。",
     "id": "Air dapat merusak toko, lahan pertanian, jalan, dan pabrik, sehingga produksi dan penjualan terhenti. Beberapa pekerjaan dapat terdampak sementara atau hilang, tergantung pada pemulihan kegiatan.",
-    "hi": "पानी दुकानों, ग्रामीण संपत्तियों, सड़कों और कारखानों को नुकसान पहुँचाकर उत्पादन और बिक्री बाधित कर सकता है। गतिविधियों की बहाली के अनुसार कुछ रोजगार अस्थायी रूप से प्रभावित या समाप्त हो सकते हैं।"
+    "hi": "पानी दुकानों, ग्रामीण संपत्तियों, सड़कों और कारखानों को नुकसान पहुँचाकर उत्पादन और बिक्री बाधित कर सकता है। गतिविधियों की बहाली के अनुसार कुछ रोजगार अस्थायी रूप से प्रभावित या समाप्त हो सकते हैं।",
+    "ar": "قد تتلف المياه المتاجر والمزارع والطرق والمصانع، فتوقف الإنتاج والمبيعات. وقد تتأثر وظائف مؤقتاً أو تضيع بحسب تعافي الأنشطة.",
+    "ur": "پانی دکانوں، زرعی املاک، سڑکوں اور کارخانوں کو نقصان پہنچا سکتا ہے، جس سے پیداوار اور فروخت رک سکتی ہے۔ سرگرمیوں کی بحالی کے مطابق بعض روزگار عارضی طور پر متاثر یا ختم ہو سکتے ہیں۔"
   },
   "O IVEEM é um índice de risco climático?": {
     "es": "¿Es el IVEEM un índice de riesgo climático?",
     "fr": "L’IVEEM est-il un indice de risque climatique ?",
     "zh": "IVEEM是气候风险指数吗？",
     "id": "Apakah IVEEM indeks risiko iklim?",
-    "hi": "क्या IVEEM जलवायु जोखिम सूचकांक है?"
+    "hi": "क्या IVEEM जलवायु जोखिम सूचकांक है?",
+    "ar": "هل IVEEM مؤشر للمخاطر المناخية؟",
+    "ur": "کیا IVEEM موسمیاتی خطرے کا اشاریہ ہے؟"
   },
   "Não. O IVEEM não mede diretamente secas, enchentes, temperatura ou áreas expostas a desastres. Ele pode ser estudado junto com indicadores climáticos, mas não os substitui.": {
     "es": "No. El IVEEM no mide directamente sequías, inundaciones, temperaturas ni áreas expuestas a desastres. Puede estudiarse junto con indicadores climáticos, pero no los sustituye.",
     "fr": "Non. Il ne mesure pas directement les sécheresses, les inondations, la température ou les zones exposées aux catastrophes. Il peut être étudié avec des indicateurs climatiques mais ne les remplace pas.",
     "zh": "不是。IVEEM不直接衡量干旱、洪水、温度或灾害暴露区域。它可以与气候指标结合研究，但不能取代它们。",
     "id": "Tidak. IVEEM tidak langsung mengukur kekeringan, banjir, suhu, atau daerah terpapar bencana. IVEEM dapat dikaji bersama indikator iklim tetapi tidak menggantikannya.",
-    "hi": "नहीं। यह सीधे सूखा, बाढ़, तापमान या आपदा के संपर्क वाले क्षेत्रों को नहीं मापता। जलवायु संकेतकों के साथ इसका अध्ययन किया जा सकता है, लेकिन यह उनका विकल्प नहीं है।"
+    "hi": "नहीं। यह सीधे सूखा, बाढ़, तापमान या आपदा के संपर्क वाले क्षेत्रों को नहीं मापता। जलवायु संकेतकों के साथ इसका अध्ययन किया जा सकता है, लेकिन यह उनका विकल्प नहीं है।",
+    "ar": "لا. لا يقيس مباشرة الجفاف أو الفيضانات أو الحرارة أو المناطق المعرضة للكوارث. ويمكن دراسته بجانب المؤشرات المناخية لكنه لا يحل محلها.",
+    "ur": "نہیں۔ یہ خشک سالی، سیلاب، درجہ حرارت یا آفات سے متاثر ہونے والے علاقوں کو براہ راست نہیں ناپتا۔ اسے موسمیاتی اشاریوں کے ساتھ پڑھا جا سکتا ہے مگر یہ ان کا متبادل نہیں۔"
   },
   "Como o clima pode mudar o preço dos alimentos?": {
     "es": "¿Cómo puede el clima modificar el precio de los alimentos?",
     "fr": "Comment le climat peut-il modifier les prix alimentaires ?",
     "zh": "气候如何改变食品价格？",
     "id": "Bagaimana cuaca dapat mengubah harga pangan?",
-    "hi": "मौसम खाद्य कीमतों को कैसे बदल सकता है?"
+    "hi": "मौसम खाद्य कीमतों को कैसे बदल सकता है?",
+    "ar": "كيف قد يغير المناخ أسعار الغذاء؟",
+    "ur": "موسم خوراک کی قیمت کیسے بدل سکتا ہے؟"
   },
   "Secas ou chuvas excessivas podem reduzir a oferta de determinados produtos e elevar preços. Isso depende também dos estoques, importações, transporte e demanda.": {
     "es": "Las sequías o las lluvias excesivas pueden reducir la oferta de ciertos productos y elevar los precios. También depende de las existencias, las importaciones, el transporte y la demanda.",
     "fr": "Les sécheresses ou les pluies excessives peuvent réduire l’offre de certains produits et faire monter les prix. Cela dépend aussi des stocks, des importations, du transport et de la demande.",
     "zh": "干旱或过量降雨可能减少某些产品的供给并推高价格。这也取决于库存、进口、运输和需求。",
     "id": "Kekeringan atau hujan berlebihan dapat mengurangi pasokan produk tertentu dan meningkatkan harga. Hal ini juga bergantung pada persediaan, impor, transportasi, dan permintaan.",
-    "hi": "सूखा या अत्यधिक वर्षा कुछ उत्पादों की आपूर्ति घटाकर कीमतें बढ़ा सकते हैं। प्रभाव भंडार, आयात, परिवहन और मांग पर भी निर्भर है।"
+    "hi": "सूखा या अत्यधिक वर्षा कुछ उत्पादों की आपूर्ति घटाकर कीमतें बढ़ा सकते हैं। प्रभाव भंडार, आयात, परिवहन और मांग पर भी निर्भर है।",
+    "ar": "قد يقلل الجفاف أو فرط الأمطار عرض بعض المنتجات ويرفع أسعارها. ويعتمد ذلك أيضاً على المخزون والواردات والنقل والطلب.",
+    "ur": "خشک سالی یا ضرورت سے زیادہ بارش بعض مصنوعات کی رسد کم کرکے قیمتیں بڑھا سکتی ہے۔ اثر ذخائر، درآمدات، نقل و حمل اور طلب پر بھی منحصر ہے۔"
   },
   "O que é vulnerabilidade climática e como ela difere da econômica?": {
     "es": "¿Qué es la vulnerabilidad climática y en qué se diferencia de la económica?",
     "fr": "Qu’est-ce que la vulnérabilité climatique et en quoi diffère-t-elle de la vulnérabilité économique ?",
     "zh": "什么是气候脆弱性？它与经济脆弱性有何区别？",
     "id": "Apa itu kerentanan iklim dan apa bedanya dengan kerentanan ekonomi?",
-    "hi": "जलवायु संवेदनशीलता क्या है और आर्थिक संवेदनशीलता से कैसे भिन्न है?"
+    "hi": "जलवायु संवेदनशीलता क्या है और आर्थिक संवेदनशीलता से कैसे भिन्न है?",
+    "ar": "ما الهشاشة المناخية وكيف تختلف عن الاقتصادية؟",
+    "ur": "موسمیاتی کمزوری کیا ہے اور معاشی کمزوری سے کیسے مختلف ہے؟"
   },
   "Vulnerabilidade climática é a propensão a sofrer danos, considerando sensibilidade e capacidade de adaptação; exposição a eventos climáticos é um conceito relacionado, mas distinto em estruturas usuais de avaliação de risco. A vulnerabilidade econômica do IVEEM diz respeito a características estruturais medidas pelo índice.": {
     "es": "La vulnerabilidad climática es la propensión a sufrir daños, considerando la sensibilidad y la capacidad de adaptación. La exposición a fenómenos climáticos es un concepto relacionado, pero distinto en los marcos habituales de evaluación del riesgo. La vulnerabilidad económica del IVEEM se refiere a características estructurales medidas por el índice.",
     "fr": "La vulnérabilité climatique est la propension à subir des dommages, compte tenu de la sensibilité et de la capacité d’adaptation. L’exposition aux événements climatiques est une notion liée mais distincte dans les cadres usuels d’évaluation du risque. La vulnérabilité économique de l’IVEEM concerne les caractéristiques structurelles mesurées par l’indice.",
     "zh": "气候脆弱性是遭受损害的倾向，考虑敏感性和适应能力；在通常的风险评估框架中，气候事件暴露程度与之相关但概念不同。IVEEM中的经济脆弱性涉及指数衡量的结构特征。",
     "id": "Kerentanan iklim adalah kecenderungan mengalami kerugian dengan mempertimbangkan sensitivitas dan kemampuan adaptasi. Paparan peristiwa iklim terkait tetapi berbeda dalam kerangka penilaian risiko yang umum. Kerentanan ekonomi IVEEM menyangkut karakteristik struktural yang diukur indeks.",
-    "hi": "जलवायु संवेदनशीलता नुकसान उठाने की प्रवृत्ति है, जिसमें संवेदनशीलता और अनुकूलन क्षमता पर विचार किया जाता है। सामान्य जोखिम आकलन ढाँचों में जलवायु घटनाओं के संपर्क की अवधारणा संबंधित लेकिन अलग है। IVEEM की आर्थिक संवेदनशीलता सूचकांक द्वारा मापी गई संरचनात्मक विशेषताओं से संबंधित है।"
+    "hi": "जलवायु संवेदनशीलता नुकसान उठाने की प्रवृत्ति है, जिसमें संवेदनशीलता और अनुकूलन क्षमता पर विचार किया जाता है। सामान्य जोखिम आकलन ढाँचों में जलवायु घटनाओं के संपर्क की अवधारणा संबंधित लेकिन अलग है। IVEEM की आर्थिक संवेदनशीलता सूचकांक द्वारा मापी गई संरचनात्मक विशेषताओं से संबंधित है।",
+    "ar": "الهشاشة المناخية هي الميل إلى التعرض للضرر مع مراعاة الحساسية والقدرة على التكيف. والتعرض للأحداث المناخية مفهوم مرتبط لكنه متميز في أطر تقييم المخاطر المعتادة. أما الهشاشة الاقتصادية في IVEEM فتتعلق بالخصائص الهيكلية التي يقيسها المؤشر.",
+    "ur": "موسمیاتی کمزوری نقصان اٹھانے کا رجحان ہے، جس میں حساسیت اور موافقت کی صلاحیت شامل ہیں۔ خطرے کے عام تشخیصی فریم ورک میں موسمی واقعات سے متاثر ہونے کی سطح ایک متعلقہ مگر الگ تصور ہے۔ IVEEM کی معاشی کمزوری اشاریے کی ناپی گئی ساختی خصوصیات سے متعلق ہے۔"
   },
   "O que é receita pública?": {
     "es": "¿Qué son los ingresos públicos?",
     "fr": "Que sont les recettes publiques ?",
     "zh": "什么是公共收入？",
     "id": "Apa itu pendapatan publik?",
-    "hi": "सार्वजनिक राजस्व क्या है?"
+    "hi": "सार्वजनिक राजस्व क्या है?",
+    "ar": "ما الإيرادات العامة؟",
+    "ur": "سرکاری آمدنی کیا ہے؟"
   },
   "Receita pública é o recurso que o governo arrecada ou recebe, como tributos e transferências. Existem tipos diferentes de receita, e nem todo dinheiro que entra em caixa representa receita orçamentária.": {
     "es": "Son los recursos que el gobierno recauda o recibe, como tributos y transferencias. Existen distintos tipos de ingresos y no toda entrada de dinero en caja constituye un ingreso presupuestario.",
     "fr": "Ce sont les ressources perçues ou reçues par les pouvoirs publics, comme les prélèvements et les transferts. Il existe différents types de recettes ; toute entrée de trésorerie n’est pas une recette budgétaire.",
     "zh": "公共收入是政府征收或收到的资源，例如税费和转移支付。收入有不同类型，并非所有现金流入都属于预算收入。",
     "id": "Pendapatan publik adalah sumber daya yang dipungut atau diterima pemerintah, seperti pajak dan transfer. Ada beberapa jenis pendapatan, dan tidak setiap penerimaan kas merupakan pendapatan anggaran.",
-    "hi": "सरकार द्वारा वसूले या प्राप्त संसाधन, जैसे कर और हस्तांतरण। राजस्व के कई प्रकार हैं, और नकद की हर प्राप्ति बजटीय राजस्व नहीं होती।"
+    "hi": "सरकार द्वारा वसूले या प्राप्त संसाधन, जैसे कर और हस्तांतरण। राजस्व के कई प्रकार हैं, और नकद की हर प्राप्ति बजटीय राजस्व नहीं होती।",
+    "ar": "هي الموارد التي تحصلها أو تتلقاها الحكومة، مثل الضرائب والتحويلات. ولها أنواع مختلفة، وليست كل تدفقات النقد الداخلة إيرادات موازنية.",
+    "ur": "حکومت کے جمع کردہ یا وصول کردہ وسائل، جیسے ٹیکس اور منتقلیاں۔ آمدنی کی مختلف اقسام ہیں؛ نقد رقم کی ہر وصولی بجٹ کی آمدنی نہیں ہوتی۔"
   },
   "O que é despesa pública?": {
     "es": "¿Qué es el gasto público?",
     "fr": "Qu’est-ce que la dépense publique ?",
     "zh": "什么是公共支出？",
     "id": "Apa itu pengeluaran publik?",
-    "hi": "सार्वजनिक व्यय क्या है?"
+    "hi": "सार्वजनिक व्यय क्या है?",
+    "ar": "ما الإنفاق العام؟",
+    "ur": "سرکاری خرچ کیا ہے؟"
   },
   "Despesa pública é o gasto feito pelo governo para prestar serviços, pagar pessoal, comprar materiais ou investir. Sua realização segue etapas e regras do orçamento e da contabilidade pública.": {
     "es": "Es el gasto realizado por el gobierno para prestar servicios, pagar al personal, adquirir materiales o invertir. Su ejecución sigue las etapas y reglas presupuestarias y de contabilidad pública.",
     "fr": "C’est la dépense engagée par les pouvoirs publics pour fournir des services, rémunérer le personnel, acheter des fournitures ou investir. Elle suit les étapes et règles du budget et de la comptabilité publique.",
     "zh": "政府为提供服务、支付人员费用、购买材料或投资而进行的支出。其执行遵守预算和公共会计的程序与规则。",
     "id": "Pengeluaran pemerintah untuk menyediakan layanan, membayar pegawai, membeli bahan, atau berinvestasi. Pelaksanaannya mengikuti tahapan dan aturan anggaran serta akuntansi publik.",
-    "hi": "सेवाएँ देने, कर्मचारियों को भुगतान करने, सामग्री खरीदने या निवेश के लिए सरकारी खर्च। इसका निष्पादन बजट और सार्वजनिक लेखांकन के चरणों तथा नियमों के अनुसार होता है।"
+    "hi": "सेवाएँ देने, कर्मचारियों को भुगतान करने, सामग्री खरीदने या निवेश के लिए सरकारी खर्च। इसका निष्पादन बजट और सार्वजनिक लेखांकन के चरणों तथा नियमों के अनुसार होता है।",
+    "ar": "هو إنفاق الحكومة لتقديم الخدمات ودفع أجور الموظفين وشراء المواد أو الاستثمار. ويخضع تنفيذه لمراحل وقواعد الموازنة والمحاسبة العامة.",
+    "ur": "خدمات کی فراہمی، ملازمین کی ادائیگی، مواد کی خریداری یا سرمایہ کاری کے لیے حکومتی اخراجات۔ اس کا اجرا بجٹ اور سرکاری حسابداری کے مراحل اور قواعد کی پیروی کرتا ہے۔"
   },
   "O que é imposto?": {
     "es": "¿Qué es un impuesto?",
     "fr": "Qu’est-ce qu’un impôt ?",
     "zh": "什么是税（imposto）？",
     "id": "Apa itu pajak (imposto)?",
-    "hi": "कर (imposto) क्या है?"
+    "hi": "कर (imposto) क्या है?",
+    "ar": "ما الضريبة (imposto)؟",
+    "ur": "ٹیکس (imposto) کیا ہے؟"
   },
   "Imposto é um tipo de tributo cobrado por lei, sem depender de uma prestação específica do governo a quem paga. É diferente, por exemplo, de certas taxas cobradas por serviços públicos específicos.": {
     "es": "Es un tipo de tributo exigido por ley sin depender de una prestación específica del gobierno a quien lo paga. Se diferencia, por ejemplo, de ciertas tasas por servicios públicos específicos.",
     "fr": "Dans le droit brésilien, c’est un prélèvement obligatoire institué par la loi, indépendant d’une prestation spécifique de l’État au contribuable. Il se distingue, par exemple, de certaines taxes liées à des services publics spécifiques.",
     "zh": "在巴西法律中，imposto是依法强制征收的一类税款，不以政府向纳税人提供特定服务为条件。例如，它不同于针对特定公共服务征收的某些费用。",
     "id": "Dalam hukum Brasil, imposto adalah jenis pungutan wajib berdasarkan undang-undang yang tidak bergantung pada layanan pemerintah tertentu kepada pembayar. Ini berbeda, misalnya, dari retribusi atas layanan publik khusus.",
-    "hi": "ब्राजीली कानून में imposto कानून द्वारा अनिवार्य एक प्रकार का कर है, जो भुगतानकर्ता को कोई विशिष्ट सरकारी सेवा प्रदान करने पर निर्भर नहीं है। यह विशिष्ट सार्वजनिक सेवाओं के लिए लिए गए कुछ शुल्कों से अलग है।"
+    "hi": "ब्राजीली कानून में imposto कानून द्वारा अनिवार्य एक प्रकार का कर है, जो भुगतानकर्ता को कोई विशिष्ट सरकारी सेवा प्रदान करने पर निर्भर नहीं है। यह विशिष्ट सार्वजनिक सेवाओं के लिए लिए गए कुछ शुल्कों से अलग है।",
+    "ar": "في القانون البرازيلي هي نوع من الجباية الإلزامية المقررة قانوناً دون أن تتوقف على خدمة حكومية محددة للمكلف. وتختلف مثلاً عن بعض الرسوم المفروضة لخدمات عامة معينة.",
+    "ur": "برازیلی قانون میں imposto قانون کے تحت عائد لازمی محصول کی ایک قسم ہے جو ادا کرنے والے کو کسی خاص سرکاری خدمت کی فراہمی پر منحصر نہیں۔ یہ مثلاً مخصوص عوامی خدمات کی بعض فیسوں سے مختلف ہے۔"
   },
   "O que são transferências aos municípios?": {
     "es": "¿Qué son las transferencias a los municipios?",
     "fr": "Que sont les transferts aux communes ?",
     "zh": "什么是对市镇的转移支付？",
     "id": "Apa itu transfer kepada munisipalitas?",
-    "hi": "नगरपालिकाओं को हस्तांतरण क्या हैं?"
+    "hi": "नगरपालिकाओं को हस्तांतरण क्या हैं?",
+    "ar": "ما التحويلات إلى البلديات؟",
+    "ur": "بلدیات کو منتقلیاں کیا ہیں؟"
   },
   "São recursos que a prefeitura recebe da União ou do estado, conforme regras legais ou acordos. Podem ajudar a financiar serviços e reduzir desigualdades entre municípios.": {
     "es": "Son recursos que el gobierno municipal recibe del gobierno federal o estatal según normas legales o acuerdos. Pueden ayudar a financiar servicios y reducir desigualdades entre municipios.",
     "fr": "Ce sont des ressources reçues par les communes de l’Union ou de l’État fédéré selon des règles légales ou des accords. Ils peuvent financer les services et réduire les inégalités entre communes.",
     "zh": "指市政府根据法律规则或协议从联邦政府或州政府获得的资源。这些资源可用于资助服务和减少市镇之间的不平等。",
     "id": "Sumber daya yang diterima pemerintah daerah dari pemerintah federal atau negara bagian berdasarkan ketentuan hukum atau perjanjian. Transfer dapat mendanai layanan dan mengurangi ketimpangan antar munisipalitas.",
-    "hi": "कानूनी नियमों या समझौतों के अनुसार संघीय या राज्य सरकार से नगरपालिका को मिले संसाधन। वे सेवाओं का वित्तपोषण और नगरपालिकाओं के बीच असमानता कम करने में मदद कर सकते हैं।"
+    "hi": "कानूनी नियमों या समझौतों के अनुसार संघीय या राज्य सरकार से नगरपालिका को मिले संसाधन। वे सेवाओं का वित्तपोषण और नगरपालिकाओं के बीच असमानता कम करने में मदद कर सकते हैं।",
+    "ar": "هي موارد تتلقاها البلدية من الحكومة الاتحادية أو حكومة الولاية وفق قواعد قانونية أو اتفاقات. وقد تساعد في تمويل الخدمات وتقليل الفوارق بين البلديات.",
+    "ur": "وفاقی یا ریاستی حکومت سے قانونی قواعد یا معاہدوں کے مطابق بلدیات کو ملنے والے وسائل۔ یہ خدمات کی مالی فراہمی اور بلدیات کے درمیان عدم مساوات کم کرنے میں مدد دے سکتے ہیں۔"
   },
   "O que significa autonomia tributária?": {
     "es": "¿Qué significa autonomía tributaria?",
     "fr": "Que signifie l’autonomie fiscale ?",
     "zh": "什么是税收自主性？",
     "id": "Apa arti otonomi pajak?",
-    "hi": "कर स्वायत्तता का क्या अर्थ है?"
+    "hi": "कर स्वायत्तता का क्या अर्थ है?",
+    "ar": "ماذا تعني الاستقلالية الضريبية؟",
+    "ur": "ٹیکس خودمختاری کا کیا مطلب ہے؟"
   },
   "No IVEEM, a proxy de autonomia tributária é a razão entre receita tributária realizada e receita corrente realizada, conforme o recorte contábil da pesquisa. A fragilidade fiscal é seu complemento, sem equivaler automaticamente a insolvência.": {
     "es": "En el IVEEM, la aproximación a la autonomía tributaria es el cociente entre los ingresos tributarios realizados y los ingresos corrientes realizados, según el ámbito contable de la investigación. La fragilidad fiscal es su complemento y no equivale automáticamente a insolvencia.",
     "fr": "Dans l’IVEEM, l’indicateur approximatif d’autonomie fiscale est le rapport entre les recettes fiscales réalisées et les recettes courantes réalisées, selon le périmètre comptable de l’étude. La fragilité budgétaire en est le complément, sans équivaloir automatiquement à l’insolvabilité.",
     "zh": "在IVEEM中，税收自主性的代理指标是实际税收收入与实际经常性收入之比，遵循研究的会计范围。财政脆弱性是其补数，并不自动等同于资不抵债。",
     "id": "Dalam IVEEM, proksi otonomi pajak adalah rasio realisasi pendapatan pajak terhadap realisasi pendapatan berjalan, sesuai lingkup akuntansi penelitian. Kerapuhan fiskal adalah komplemennya, bukan otomatis insolvensi.",
-    "hi": "IVEEM में कर स्वायत्तता का प्रॉक्सी अध्ययन के लेखांकन दायरे में वास्तविक प्राप्त कर राजस्व और वास्तविक प्राप्त चालू राजस्व का अनुपात है। राजकोषीय कमजोरी उसका पूरक है, अपने आप दिवालियापन के समान नहीं।"
+    "hi": "IVEEM में कर स्वायत्तता का प्रॉक्सी अध्ययन के लेखांकन दायरे में वास्तविक प्राप्त कर राजस्व और वास्तविक प्राप्त चालू राजस्व का अनुपात है। राजकोषीय कमजोरी उसका पूरक है, अपने आप दिवालियापन के समान नहीं।",
+    "ar": "في IVEEM، مقياسها التقريبي هو نسبة الإيرادات الضريبية المحصلة إلى الإيرادات الجارية المحصلة وفق النطاق المحاسبي للدراسة. والهشاشة المالية العامة هي مكملها، ولا تعادل الإعسار تلقائياً.",
+    "ur": "IVEEM میں ٹیکس خودمختاری کی تقریبی پیمائش تحقیق کے حسابداری دائرے کے مطابق وصول شدہ ٹیکس آمدنی اور وصول شدہ جاری آمدنی کا تناسب ہے۔ مالیاتی کمزوری اس کا تکملہ ہے، خود بخود دیوالیہ پن نہیں۔"
   },
   "Uma prefeitura com pouca receita própria está falida?": {
     "es": "¿Un gobierno municipal con pocos ingresos propios está en quiebra?",
     "fr": "Une commune disposant de faibles recettes propres est-elle en faillite ?",
     "zh": "自有收入较少的市政府破产了吗？",
     "id": "Apakah pemerintah daerah berpendapatan sendiri rendah bangkrut?",
-    "hi": "क्या कम स्वयं के राजस्व वाली नगरपालिका दिवालिया है?"
+    "hi": "क्या कम स्वयं के राजस्व वाली नगरपालिका दिवालिया है?",
+    "ar": "هل البلدية ذات الإيرادات الذاتية المنخفضة مفلسة؟",
+    "ur": "کیا کم اپنی آمدنی والی بلدیاتی حکومت دیوالیہ ہے؟"
   },
   "Não. Muitos municípios recebem parte importante de suas receitas da União e do estado. Ter pequena arrecadação própria não prova falência nem má gestão; é preciso analisar outras informações financeiras.": {
     "es": "No. Muchos municipios reciben una parte importante de sus ingresos de los gobiernos federal y estatal. Una baja recaudación propia no demuestra quiebra ni mala gestión; es necesario analizar otra información financiera.",
     "fr": "Non. De nombreuses communes reçoivent une part importante de leurs recettes de l’Union et de l’État fédéré. De faibles recettes propres ne prouvent ni faillite ni mauvaise gestion ; d’autres informations financières doivent être analysées.",
     "zh": "不一定。许多市镇的相当一部分收入来自联邦和州政府。自有收入少并不能证明破产或管理不善，需要分析其他财务信息。",
     "id": "Tidak. Banyak munisipalitas menerima porsi besar pendapatan dari pemerintah federal dan negara bagian. Rendahnya pendapatan sendiri tidak membuktikan kebangkrutan atau pengelolaan buruk; informasi keuangan lain perlu dianalisis.",
-    "hi": "नहीं। अनेक नगरपालिकाओं को राजस्व का बड़ा हिस्सा संघीय और राज्य सरकारों से मिलता है। कम स्वयं का राजस्व दिवालियापन या खराब प्रबंधन सिद्ध नहीं करता; अन्य वित्तीय जानकारी का विश्लेषण चाहिए।"
+    "hi": "नहीं। अनेक नगरपालिकाओं को राजस्व का बड़ा हिस्सा संघीय और राज्य सरकारों से मिलता है। कम स्वयं का राजस्व दिवालियापन या खराब प्रबंधन सिद्ध नहीं करता; अन्य वित्तीय जानकारी का विश्लेषण चाहिए।",
+    "ar": "لا. تتلقى بلديات عديدة جزءاً مهماً من إيراداتها من الحكومة الاتحادية والولاية. ولا يثبت انخفاض التحصيل الذاتي الإفلاس أو سوء الإدارة؛ بل يجب تحليل معلومات مالية أخرى.",
+    "ur": "نہیں۔ بہت سی بلدیات آمدنی کا بڑا حصہ وفاقی اور ریاستی حکومت سے لیتی ہیں۔ کم اپنی آمدنی دیوالیہ پن یا ناقص انتظام ثابت نہیں کرتی؛ دیگر مالی معلومات کا تجزیہ ضروری ہے۔"
   },
   "O que é déficit público?": {
     "es": "¿Qué es el déficit público?",
     "fr": "Qu’est-ce que le déficit public ?",
     "zh": "什么是公共赤字？",
     "id": "Apa itu defisit publik?",
-    "hi": "सार्वजनिक घाटा क्या है?"
+    "hi": "सार्वजनिक घाटा क्या है?",
+    "ar": "ما العجز العام؟",
+    "ur": "سرکاری خسارہ کیا ہے؟"
   },
   "Déficit ocorre quando uma medida de gastos supera a medida de receitas correspondente em certo período. Existem vários tipos de resultado fiscal, por isso precisamos saber qual deles está sendo comparado.": {
     "es": "El déficit ocurre cuando una medida de gasto supera la medida correspondiente de ingresos durante un período. Existen distintos tipos de saldo fiscal, por lo que debemos identificar cuál se compara.",
     "fr": "Il survient lorsqu’une mesure des dépenses dépasse la mesure correspondante des recettes durant une période donnée. Il existe plusieurs types de soldes budgétaires ; il faut préciser celui qui est comparé.",
     "zh": "在一定时期内，某一支出测度超过相应收入测度时即出现赤字。财政余额有多种定义，因此必须说明所比较的具体指标。",
     "id": "Defisit terjadi ketika suatu ukuran pengeluaran melebihi ukuran pendapatan yang sesuai selama periode tertentu. Ada beberapa ukuran saldo fiskal, sehingga harus jelas ukuran mana yang dibandingkan.",
-    "hi": "जब किसी अवधि में व्यय का कोई माप संबंधित राजस्व माप से अधिक हो जाता है। राजकोषीय संतुलन के कई प्रकार हैं, इसलिए तुलना किए जाने वाले माप की पहचान करनी चाहिए।"
+    "hi": "जब किसी अवधि में व्यय का कोई माप संबंधित राजस्व माप से अधिक हो जाता है। राजकोषीय संतुलन के कई प्रकार हैं, इसलिए तुलना किए जाने वाले माप की पहचान करनी चाहिए।",
+    "ar": "يحدث عندما يتجاوز مقياس الإنفاق مقياس الإيرادات المقابل خلال فترة معينة. وتوجد مقاييس مختلفة للرصيد المالي، لذا يجب تحديد المقياس المقارن.",
+    "ur": "جب کسی مدت میں اخراجات کی ایک پیمائش متعلقہ آمدنی کی پیمائش سے زیادہ ہو۔ مالی توازن کی مختلف تعریفیں ہیں، اس لیے موازنے کی پیمائش واضح ہونی چاہیے۔"
   },
   "O que é dívida pública?": {
     "es": "¿Qué es la deuda pública?",
     "fr": "Qu’est-ce que la dette publique ?",
     "zh": "什么是公共债务？",
     "id": "Apa itu utang publik?",
-    "hi": "सार्वजनिक ऋण क्या है?"
+    "hi": "सार्वजनिक ऋण क्या है?",
+    "ar": "ما الدين العام؟",
+    "ur": "سرکاری قرض کیا ہے؟"
   },
   "Dívida pública é o conjunto de obrigações financeiras do governo, como empréstimos e títulos. Para avaliá-la, importam seu valor, os prazos, os juros e a capacidade de pagamento.": {
     "es": "Es el conjunto de obligaciones financieras del gobierno, como préstamos y títulos. Para evaluarla importan su importe, los vencimientos, las tasas de interés y la capacidad de pago.",
     "fr": "C’est l’ensemble des obligations financières des pouvoirs publics, comme les emprunts et les titres. Son évaluation dépend du montant, des échéances, des taux d’intérêt et de la capacité de remboursement.",
     "zh": "指政府的金融债务义务，例如贷款和债券。评估债务需要考虑金额、期限、利率和偿还能力。",
     "id": "Utang publik mencakup kewajiban keuangan pemerintah, seperti pinjaman dan surat utang. Penilaiannya memerlukan nilai utang, jatuh tempo, suku bunga, dan kemampuan membayar.",
-    "hi": "सरकार के वित्तीय दायित्व, जैसे ऋण और प्रतिभूतियाँ। आकलन के लिए राशि, परिपक्वता, ब्याज दरों और भुगतान क्षमता पर विचार आवश्यक है।"
+    "hi": "सरकार के वित्तीय दायित्व, जैसे ऋण और प्रतिभूतियाँ। आकलन के लिए राशि, परिपक्वता, ब्याज दरों और भुगतान क्षमता पर विचार आवश्यक है।",
+    "ar": "هو الالتزامات المالية للحكومة مثل القروض والسندات. ويتطلب تقييمه النظر في قيمته وآجاله وأسعار الفائدة والقدرة على السداد.",
+    "ur": "حکومت کی مالی ذمہ داریاں، مثلاً قرضے اور قرض کی سکیورٹیز۔ تشخیص میں رقم، مدت، شرح سود اور ادائیگی کی صلاحیت اہم ہیں۔"
   },
   "O que é orçamento municipal?": {
     "es": "¿Qué es el presupuesto municipal?",
     "fr": "Qu’est-ce qu’un budget municipal ?",
     "zh": "什么是市镇预算？",
     "id": "Apa itu anggaran munisipalitas?",
-    "hi": "नगरपालिका बजट क्या है?"
+    "hi": "नगरपालिका बजट क्या है?",
+    "ar": "ما موازنة البلدية؟",
+    "ur": "بلدیاتی بجٹ کیا ہے؟"
   },
   "A Lei Orçamentária Anual (LOA) estima receitas e fixa despesas do município para o exercício, conforme as regras aplicáveis e os instrumentos de planejamento.": {
     "es": "En Brasil, la Ley Presupuestaria Anual (LOA) estima los ingresos y fija los gastos del municipio para el ejercicio, conforme a las normas aplicables y a los instrumentos de planificación.",
     "fr": "Au Brésil, la loi budgétaire annuelle (LOA) estime les recettes et fixe les dépenses de la commune pour l’exercice, conformément aux règles applicables et aux instruments de planification.",
     "zh": "巴西的年度预算法（LOA）根据适用规则和规划工具，估算财政年度的市镇收入并确定支出。",
     "id": "Di Brasil, Undang-Undang Anggaran Tahunan (LOA) memperkirakan pendapatan dan menetapkan pengeluaran munisipalitas untuk tahun anggaran menurut aturan dan instrumen perencanaan yang berlaku.",
-    "hi": "ब्राजील का वार्षिक बजट कानून (LOA) लागू नियमों और योजना साधनों के अनुसार वित्तीय वर्ष के लिए नगरपालिका राजस्व का अनुमान और व्यय तय करता है।"
+    "hi": "ब्राजील का वार्षिक बजट कानून (LOA) लागू नियमों और योजना साधनों के अनुसार वित्तीय वर्ष के लिए नगरपालिका राजस्व का अनुमान और व्यय तय करता है।",
+    "ar": "في البرازيل، يقدر قانون الموازنة السنوية (LOA) إيرادات البلدية ويحدد نفقاتها للسنة المالية وفق القواعد وأدوات التخطيط المعمول بها.",
+    "ur": "برازیل کا سالانہ بجٹ قانون (LOA) قابل اطلاق قواعد اور منصوبہ بندی کے ذرائع کے مطابق مالی سال کے لیے بلدیہ کی آمدنی کا تخمینہ اور اخراجات مقرر کرتا ہے۔"
   },
   "O que significa empenho, liquidação e pagamento?": {
     "es": "¿Qué significan compromiso de gasto, liquidación y pago?",
     "fr": "Que signifient engagement, liquidation et paiement ?",
     "zh": "支出承诺、清算与支付是什么意思？",
     "id": "Apa arti komitmen belanja, verifikasi, dan pembayaran?",
-    "hi": "व्यय प्रतिबद्धता, सत्यापन और भुगतान क्या हैं?"
+    "hi": "व्यय प्रतिबद्धता, सत्यापन और भुगतान क्या हैं?",
+    "ar": "ماذا يعني الالتزام بالنفقة والتحقق والدفع؟",
+    "ur": "اخراجات کا عہد، تصدیق اور ادائیگی کیا ہیں؟"
   },
   "Empenho é o ato que cria obrigação de pagamento para o Estado, pendente ou não de implemento de condição; liquidação verifica o direito adquirido pelo credor; pagamento quita a obrigação após a liquidação regular.": {
     "es": "En la contabilidad pública brasileña, el compromiso de gasto (empenho) crea una obligación de pago para el Estado, sujeta o no al cumplimiento de una condición; la liquidación verifica el derecho adquirido por el acreedor; el pago extingue la obligación tras la liquidación regular.",
     "fr": "En comptabilité publique brésilienne, l’engagement (empenho) crée une obligation de paiement pour l’État, conditionnelle ou non ; la liquidation vérifie le droit acquis du créancier ; le paiement éteint l’obligation après liquidation régulière.",
     "zh": "在巴西公共会计中，支出承诺（empenho）为国家设立有条件或无条件的支付义务；清算（liquidação）核实债权人已经取得的权利；支付（pagamento）在合法清算后履行并消除该义务。",
     "id": "Dalam akuntansi publik Brasil, komitmen belanja (empenho) menciptakan kewajiban pembayaran negara, bersyarat atau tidak; verifikasi (liquidação) memastikan hak yang telah diperoleh kreditur; pembayaran (pagamento) melunasi kewajiban setelah verifikasi yang sah.",
-    "hi": "ब्राजीली सार्वजनिक लेखांकन में व्यय प्रतिबद्धता (empenho) राज्य के लिए सशर्त या बिना शर्त भुगतान दायित्व बनाती है; सत्यापन (liquidação) लेनदार के प्राप्त अधिकार की पुष्टि करता है; भुगतान नियमित सत्यापन के बाद दायित्व पूरा करता है।"
+    "hi": "ब्राजीली सार्वजनिक लेखांकन में व्यय प्रतिबद्धता (empenho) राज्य के लिए सशर्त या बिना शर्त भुगतान दायित्व बनाती है; सत्यापन (liquidação) लेनदार के प्राप्त अधिकार की पुष्टि करता है; भुगतान नियमित सत्यापन के बाद दायित्व पूरा करता है।",
+    "ar": "في المحاسبة العامة البرازيلية، ينشئ الالتزام بالنفقة (empenho) التزاماً على الدولة بالدفع مشروطاً أو غير مشروط؛ ويتحقق إجراء liquidação من الحق المكتسب للدائن؛ ويسدد الدفع الالتزام بعد التحقق النظامي.",
+    "ur": "برازیلی سرکاری حسابداری میں عہد (empenho) ریاست کی مشروط یا غیر مشروط ادائیگی کی ذمہ داری پیدا کرتا ہے؛ تصدیق (liquidação) قرض خواہ کے حاصل شدہ حق کی جانچ کرتی ہے؛ ادائیگی باقاعدہ تصدیق کے بعد ذمہ داری پوری کرتی ہے۔"
   },
   "O que é política pública?": {
     "es": "¿Qué es una política pública?",
     "fr": "Qu’est-ce qu’une politique publique ?",
     "zh": "什么是公共政策？",
     "id": "Apa itu kebijakan publik?",
-    "hi": "सार्वजनिक नीति क्या है?"
+    "hi": "सार्वजनिक नीति क्या है?",
+    "ar": "ما السياسة العامة؟",
+    "ur": "عوامی پالیسی کیا ہے؟"
   },
   "Política pública é um conjunto de decisões, instrumentos e ações voltados a problemas públicos. Pode envolver governos e outros atores; sua efetividade exige avaliação.": {
     "es": "Es un conjunto de decisiones, instrumentos y acciones orientados a problemas públicos. Puede involucrar a gobiernos y otros actores; su efectividad exige evaluación.",
     "fr": "C’est un ensemble de décisions, d’instruments et d’actions visant des problèmes publics. Elle peut mobiliser des gouvernements et d’autres acteurs ; son efficacité doit être évaluée.",
     "zh": "指面向公共问题的一系列决策、工具和行动。政府和其他主体均可参与，其有效性需要评估。",
     "id": "Kebijakan publik adalah kumpulan keputusan, instrumen, dan tindakan yang ditujukan pada masalah publik. Kebijakan dapat melibatkan pemerintah dan pihak lain; efektivitasnya perlu dievaluasi.",
-    "hi": "सार्वजनिक समस्याओं की ओर निर्देशित निर्णयों, साधनों और कार्यों का समूह। इसमें सरकारों और अन्य पक्षों की भागीदारी हो सकती है; प्रभावशीलता का मूल्यांकन आवश्यक है।"
+    "hi": "सार्वजनिक समस्याओं की ओर निर्देशित निर्णयों, साधनों और कार्यों का समूह। इसमें सरकारों और अन्य पक्षों की भागीदारी हो सकती है; प्रभावशीलता का मूल्यांकन आवश्यक है।",
+    "ar": "هي مجموعة قرارات وأدوات وإجراءات موجهة إلى المشكلات العامة. وقد تشمل الحكومات وجهات أخرى، وتتطلب فعاليتها التقييم.",
+    "ur": "عوامی مسائل کے حل کی طرف مبذول فیصلوں، ذرائع اور اقدامات کا مجموعہ۔ حکومتیں اور دیگر فریق شامل ہو سکتے ہیں؛ مؤثریت کی جانچ ضروری ہے۔"
   },
   "Como a prefeitura pode usar o IVEEM?": {
     "es": "¿Cómo puede el gobierno municipal utilizar el IVEEM?",
     "fr": "Comment une commune peut-elle utiliser l’IVEEM ?",
     "zh": "市政府如何使用IVEEM？",
     "id": "Bagaimana pemerintah daerah dapat menggunakan IVEEM?",
-    "hi": "नगरपालिका IVEEM का उपयोग कैसे कर सकती है?"
+    "hi": "नगरपालिका IVEEM का उपयोग कैसे कर सकती है?",
+    "ar": "كيف يمكن للبلدية استخدام IVEEM؟",
+    "ur": "بلدیاتی حکومت IVEEM کیسے استعمال کر سکتی ہے؟"
   },
   "A prefeitura pode usar o IVEEM para identificar características econômicas que merecem análise e acompanhar mudanças. O índice não substitui estudo local, participação da população nem avaliação dos resultados das políticas.": {
     "es": "Puede utilizarlo para identificar características económicas que merecen análisis y seguir los cambios. El índice no sustituye el estudio local, la participación de la población ni la evaluación de los resultados de las políticas.",
     "fr": "Elle peut l’utiliser pour repérer les caractéristiques économiques qui méritent une analyse et suivre leur évolution. L’indice ne remplace ni l’étude locale, ni la participation de la population, ni l’évaluation des résultats des politiques.",
     "zh": "市政府可用它识别值得分析的经济特征并跟踪变化。指数不能代替地方研究、公众参与或政策结果评估。",
     "id": "IVEEM dapat digunakan untuk mengidentifikasi karakteristik ekonomi yang layak dianalisis dan memantau perubahan. Indeks tidak menggantikan kajian lokal, partisipasi masyarakat, atau evaluasi hasil kebijakan.",
-    "hi": "विश्लेषण योग्य आर्थिक विशेषताओं की पहचान और बदलावों की निगरानी के लिए। सूचकांक स्थानीय अध्ययन, जनभागीदारी या नीति परिणामों के मूल्यांकन का स्थान नहीं लेता।"
+    "hi": "विश्लेषण योग्य आर्थिक विशेषताओं की पहचान और बदलावों की निगरानी के लिए। सूचकांक स्थानीय अध्ययन, जनभागीदारी या नीति परिणामों के मूल्यांकन का स्थान नहीं लेता।",
+    "ar": "يمكن استخدامه لتحديد الخصائص الاقتصادية الجديرة بالتحليل ومتابعة التغيرات. ولا يحل المؤشر محل الدراسة المحلية أو مشاركة السكان أو تقييم نتائج السياسات.",
+    "ur": "قابل تجزیہ معاشی خصوصیات کی شناخت اور تبدیلیوں کی نگرانی کے لیے۔ اشاریہ مقامی مطالعے، عوامی شرکت یا پالیسی نتائج کی جانچ کا متبادل نہیں۔"
   },
   "O que é resiliência econômica?": {
     "es": "¿Qué es la resiliencia económica?",
     "fr": "Qu’est-ce que la résilience économique ?",
     "zh": "什么是经济韧性？",
     "id": "Apa itu ketahanan ekonomi?",
-    "hi": "आर्थिक लचीलापन क्या है?"
+    "hi": "आर्थिक लचीलापन क्या है?",
+    "ar": "ما المرونة الاقتصادية؟",
+    "ur": "معاشی لچک کیا ہے؟"
   },
   "Resiliência econômica é a capacidade de uma economia resistir a choques, recuperar-se ou se adaptar depois deles. Não é o mesmo que vulnerabilidade, embora as duas ideias estejam relacionadas.": {
     "es": "Es la capacidad de una economía para resistir choques, recuperarse o adaptarse después de ellos. No es lo mismo que vulnerabilidad, aunque ambos conceptos están relacionados.",
     "fr": "C’est la capacité d’une économie à résister aux chocs, à se rétablir ou à s’adapter ensuite. Elle n’est pas identique à la vulnérabilité, bien que les notions soient liées.",
     "zh": "指经济抵御冲击、恢复或适应冲击后的能力。它与脆弱性并不相同，尽管两者相关。",
     "id": "Kemampuan ekonomi untuk menahan guncangan, pulih, atau beradaptasi sesudahnya. Ketahanan berbeda dari kerentanan, walaupun keduanya berkaitan.",
-    "hi": "अर्थव्यवस्था की झटकों का सामना करने, उबरने या उनके बाद अनुकूल होने की क्षमता। यह संवेदनशीलता के समान नहीं है, यद्यपि दोनों संबंधित हैं।"
+    "hi": "अर्थव्यवस्था की झटकों का सामना करने, उबरने या उनके बाद अनुकूल होने की क्षमता। यह संवेदनशीलता के समान नहीं है, यद्यपि दोनों संबंधित हैं।",
+    "ar": "هي قدرة الاقتصاد على تحمل الصدمات والتعافي أو التكيف بعدها. وهي تختلف عن الهشاشة وإن ارتبط المفهومان.",
+    "ur": "معیشت کی جھٹکوں کو برداشت کرنے، بحال ہونے یا بعد میں موافق ہونے کی صلاحیت۔ یہ کمزوری کے مترادف نہیں، اگرچہ دونوں متعلق ہیں۔"
   },
   "Como uma cidade pode diversificar sua economia?": {
     "es": "¿Cómo puede una ciudad diversificar su economía?",
     "fr": "Comment une ville peut-elle diversifier son économie ?",
     "zh": "城市如何实现经济多样化？",
     "id": "Bagaimana kota dapat mendiversifikasi ekonominya?",
-    "hi": "शहर अपनी अर्थव्यवस्था का विविधीकरण कैसे कर सकता है?"
+    "hi": "शहर अपनी अर्थव्यवस्था का विविधीकरण कैसे कर सकता है?",
+    "ar": "كيف يمكن لمدينة تنويع اقتصادها؟",
+    "ur": "شہر اپنی معیشت کو متنوع کیسے بنا سکتا ہے؟"
   },
   "Uma cidade pode facilitar novas atividades por meio de infraestrutura, educação profissional, melhores serviços e conexões entre empresas. Mas não existe uma receita única, e cada proposta precisa ser avaliada.": {
     "es": "Puede facilitar nuevas actividades mediante infraestructura, formación profesional, mejores servicios y vínculos entre empresas. No existe una receta universal y cada propuesta debe evaluarse.",
     "fr": "Elle peut faciliter de nouvelles activités grâce aux infrastructures, à la formation professionnelle, à de meilleurs services et aux liens entre entreprises. Il n’existe pas de recette universelle et chaque proposition doit être évaluée.",
     "zh": "城市可以通过基础设施、职业教育、改善服务和企业间联系促进新活动。但不存在通用方案，每项建议都需要评估。",
     "id": "Kota dapat mendukung kegiatan baru melalui infrastruktur, pendidikan vokasional, layanan yang lebih baik, dan hubungan antarbisnis. Tidak ada resep universal, dan tiap usulan perlu dievaluasi.",
-    "hi": "बुनियादी ढाँचे, व्यावसायिक शिक्षा, बेहतर सेवाओं और कंपनियों के बीच संबंधों से नई गतिविधियों को सुगम बना सकता है। कोई सार्वभौमिक उपाय नहीं है; हर प्रस्ताव का मूल्यांकन जरूरी है।"
+    "hi": "बुनियादी ढाँचे, व्यावसायिक शिक्षा, बेहतर सेवाओं और कंपनियों के बीच संबंधों से नई गतिविधियों को सुगम बना सकता है। कोई सार्वभौमिक उपाय नहीं है; हर प्रस्ताव का मूल्यांकन जरूरी है।",
+    "ar": "قد تسهل أنشطة جديدة بالبنية التحتية والتدريب المهني وتحسين الخدمات والروابط بين الشركات. ولا توجد وصفة واحدة للجميع، ويجب تقييم كل مقترح.",
+    "ur": "بنیادی ڈھانچے، پیشہ ورانہ تعلیم، بہتر خدمات اور کاروباروں کے روابط سے نئی سرگرمیاں آسان بنا سکتا ہے۔ کوئی ایک عالمی نسخہ نہیں؛ ہر تجویز کی جانچ ضروری ہے۔"
   },
   "Uma fábrica nova sempre reduz o IVEEM?": {
     "es": "¿Una fábrica nueva siempre reduce el IVEEM?",
     "fr": "Une nouvelle usine réduit-elle toujours l’IVEEM ?",
     "zh": "新工厂一定降低IVEEM吗？",
     "id": "Apakah pabrik baru selalu menurunkan IVEEM?",
-    "hi": "क्या नया कारखाना हमेशा IVEEM घटाता है?"
+    "hi": "क्या नया कारखाना हमेशा IVEEM घटाता है?",
+    "ar": "هل يخفض مصنع جديد IVEEM دائماً؟",
+    "ur": "کیا نیا کارخانہ ہمیشہ IVEEM کم کرتا ہے؟"
   },
   "Não. Uma nova fábrica pode criar empregos, mas também aumentar a concentração deles em um setor. O IVEEM depende dessa distribuição e das outras três dimensões.": {
     "es": "No. Puede crear empleos, pero también aumentar su concentración en un sector. El IVEEM depende de esa distribución y de las otras tres dimensiones.",
     "fr": "Non. Elle peut créer des emplois mais aussi accroître leur concentration dans un secteur. L’IVEEM dépend de cette répartition et des trois autres dimensions.",
     "zh": "不一定。新工厂可能创造就业，也可能增加就业在某一行业的集中程度。IVEEM取决于这种分布及其他三个维度。",
     "id": "Tidak. Pabrik dapat menciptakan pekerjaan, tetapi juga meningkatkan konsentrasinya pada satu sektor. IVEEM bergantung pada distribusi tersebut dan tiga dimensi lainnya.",
-    "hi": "नहीं। यह रोजगार सृजित कर सकता है, लेकिन एक क्षेत्र में उनका संकेंद्रण भी बढ़ा सकता है। IVEEM इस वितरण और अन्य तीन आयामों पर निर्भर है।"
+    "hi": "नहीं। यह रोजगार सृजित कर सकता है, लेकिन एक क्षेत्र में उनका संकेंद्रण भी बढ़ा सकता है। IVEEM इस वितरण और अन्य तीन आयामों पर निर्भर है।",
+    "ar": "لا. قد يخلق وظائف لكنه قد يزيد تركزها في قطاع واحد. ويعتمد IVEEM على توزيع الوظائف والأبعاد الثلاثة الأخرى.",
+    "ur": "نہیں۔ وہ روزگار پیدا کر سکتا ہے مگر کسی ایک شعبے میں ان کا ارتکاز بھی بڑھا سکتا ہے۔ IVEEM اس تقسیم اور باقی تین ابعاد پر منحصر ہے۔"
   },
   "Criar empregos sempre reduz a vulnerabilidade?": {
     "es": "¿Crear empleos siempre reduce la vulnerabilidad?",
     "fr": "La création d’emplois réduit-elle toujours la vulnérabilité ?",
     "zh": "创造就业一定降低脆弱性吗？",
     "id": "Apakah penciptaan pekerjaan selalu mengurangi kerentanan?",
-    "hi": "क्या रोजगार सृजन हमेशा संवेदनशीलता घटाता है?"
+    "hi": "क्या रोजगार सृजन हमेशा संवेदनशीलता घटाता है?",
+    "ar": "هل يقلل خلق الوظائف الهشاشة دائماً؟",
+    "ur": "کیا روزگار کی تخلیق ہمیشہ کمزوری گھٹاتی ہے؟"
   },
   "Não necessariamente. Se os empregos novos ficarem concentrados em uma única atividade, a dependência local pode aumentar. Importa observar onde as vagas surgem e o que acontece com as demais dimensões.": {
     "es": "No necesariamente. Si los nuevos empleos se concentran en una sola actividad, la dependencia local puede aumentar. Importa observar dónde surgen los empleos y qué ocurre con las demás dimensiones.",
     "fr": "Pas nécessairement. Si les nouveaux emplois se concentrent dans une seule activité, la dépendance locale peut augmenter. Il faut examiner où ils apparaissent et l’évolution des autres dimensions.",
     "zh": "不一定。若新增就业集中于单一活动，地方依赖程度可能上升。需要观察就业出现在哪些活动中以及其他维度如何变化。",
     "id": "Tidak selalu. Jika pekerjaan baru terkonsentrasi pada satu kegiatan, ketergantungan lokal dapat meningkat. Penting melihat di mana pekerjaan muncul dan perubahan pada dimensi lain.",
-    "hi": "जरूरी नहीं। नए रोजगार एक ही गतिविधि में केंद्रित होने पर स्थानीय निर्भरता बढ़ सकती है। देखना चाहिए कि रोजगार कहाँ पैदा हुए और अन्य आयामों में क्या हुआ।"
+    "hi": "जरूरी नहीं। नए रोजगार एक ही गतिविधि में केंद्रित होने पर स्थानीय निर्भरता बढ़ सकती है। देखना चाहिए कि रोजगार कहाँ पैदा हुए और अन्य आयामों में क्या हुआ।",
+    "ar": "ليس بالضرورة. إذا تركزت الوظائف الجديدة في نشاط واحد فقد يزداد الاعتماد المحلي. ويهم معرفة أين تنشأ الوظائف وما يحدث للأبعاد الأخرى.",
+    "ur": "ضروری نہیں۔ نئے روزگار ایک سرگرمی میں مرتکز ہوں تو مقامی انحصار بڑھ سکتا ہے۔ دیکھنا چاہیے روزگار کہاں پیدا ہوتے ہیں اور دیگر ابعاد میں کیا تبدیلی ہوتی ہے۔"
   },
   "O que é planejamento de longo prazo?": {
     "es": "¿Qué es la planificación a largo plazo?",
     "fr": "Qu’est-ce que la planification à long terme ?",
     "zh": "什么是长期规划？",
     "id": "Apa itu perencanaan jangka panjang?",
-    "hi": "दीर्घकालीन योजना क्या है?"
+    "hi": "दीर्घकालीन योजना क्या है?",
+    "ar": "ما التخطيط طويل الأجل؟",
+    "ur": "طویل مدتی منصوبہ بندی کیا ہے؟"
   },
   "É planejar ações considerando necessidades e resultados de vários anos, e não apenas os problemas imediatos. Envolve objetivos, metas, recursos e acompanhamento.": {
     "es": "Es planificar acciones considerando necesidades y resultados de varios años, no solo problemas inmediatos. Incluye objetivos, metas, recursos y seguimiento.",
     "fr": "C’est planifier des actions en tenant compte des besoins et résultats sur plusieurs années, et non uniquement des problèmes immédiats. Elle implique objectifs, cibles, ressources et suivi.",
     "zh": "指在规划行动时考虑多年需求和结果，而不仅是眼前问题。它涉及目标、具体指标、资源及跟踪监测。",
     "id": "Merencanakan tindakan dengan mempertimbangkan kebutuhan dan hasil selama beberapa tahun, bukan hanya masalah segera. Ini melibatkan tujuan, sasaran, sumber daya, dan pemantauan.",
-    "hi": "केवल तत्काल समस्याओं के बजाय कई वर्षों की जरूरतों और परिणामों को ध्यान में रखकर कार्यों की योजना बनाना। इसमें उद्देश्य, लक्ष्य, संसाधन और निगरानी शामिल हैं।"
+    "hi": "केवल तत्काल समस्याओं के बजाय कई वर्षों की जरूरतों और परिणामों को ध्यान में रखकर कार्यों की योजना बनाना। इसमें उद्देश्य, लक्ष्य, संसाधन और निगरानी शामिल हैं।",
+    "ar": "هو تخطيط الإجراءات مع مراعاة احتياجات ونتائج سنوات عدة، وليس المشكلات الفورية فقط. ويشمل الأهداف والمستهدفات والموارد والمتابعة.",
+    "ur": "صرف فوری مسائل کے بجائے کئی سالوں کی ضروریات اور نتائج سامنے رکھ کر اقدامات کی منصوبہ بندی۔ اس میں مقاصد، اہداف، وسائل اور نگرانی شامل ہیں۔"
   },
   "O que é avaliação de política pública?": {
     "es": "¿Qué es la evaluación de políticas públicas?",
     "fr": "Qu’est-ce que l’évaluation des politiques publiques ?",
     "zh": "什么是公共政策评估？",
     "id": "Apa itu evaluasi kebijakan publik?",
-    "hi": "सार्वजनिक नीति मूल्यांकन क्या है?"
+    "hi": "सार्वजनिक नीति मूल्यांकन क्या है?",
+    "ar": "ما تقييم السياسات العامة؟",
+    "ur": "عوامی پالیسی کی جانچ کیا ہے؟"
   },
   "É investigar o que uma ação do governo conseguiu produzir e a que custo. Para concluir que ela causou determinado resultado, é preciso examinar outras explicações possíveis.": {
     "es": "Es investigar qué ha conseguido una acción gubernamental y a qué costo. Para concluir que causó un determinado resultado es necesario examinar otras explicaciones posibles.",
     "fr": "C’est étudier ce qu’une action publique a produit et à quel coût. Pour conclure qu’elle a causé un résultat donné, il faut examiner les autres explications possibles.",
     "zh": "研究政府行动取得了什么结果以及付出了何种成本。若要断定某项行动造成特定结果，需要考察其他可能的解释。",
     "id": "Meneliti hasil suatu tindakan pemerintah dan biayanya. Untuk menyimpulkan bahwa tindakan tersebut menyebabkan hasil tertentu, penjelasan alternatif perlu diperiksa.",
-    "hi": "जाँच करना कि सरकारी कार्रवाई से क्या परिणाम निकला और किस लागत पर। किसी परिणाम का कारण कार्रवाई को मानने के लिए अन्य संभावित व्याख्याओं की जाँच जरूरी है।"
+    "hi": "जाँच करना कि सरकारी कार्रवाई से क्या परिणाम निकला और किस लागत पर। किसी परिणाम का कारण कार्रवाई को मानने के लिए अन्य संभावित व्याख्याओं की जाँच जरूरी है।",
+    "ar": "هو دراسة ما حققه إجراء حكومي وبتكلفة كم. وللاستنتاج بأنه تسبب في نتيجة معينة يجب فحص التفسيرات البديلة.",
+    "ur": "یہ جانچنا کہ حکومتی اقدام سے کیا حاصل ہوا اور کس لاگت پر۔ کسی نتیجے کا سبب وہ اقدام قرار دینے کے لیے دیگر ممکنہ وضاحتوں کی جانچ ضروری ہے۔"
   },
   "Correlação significa que uma coisa causou outra?": {
     "es": "¿La correlación significa que una cosa causó otra?",
     "fr": "Une corrélation signifie-t-elle qu’un phénomène en cause un autre ?",
     "zh": "相关性意味着一件事导致另一件事吗？",
     "id": "Apakah korelasi berarti satu hal menyebabkan hal lain?",
-    "hi": "क्या सहसंबंध का अर्थ है कि एक चीज दूसरी का कारण बनी?"
+    "hi": "क्या सहसंबंध का अर्थ है कि एक चीज दूसरी का कारण बनी?",
+    "ar": "هل يعني الارتباط أن شيئاً تسبب في شيء آخر؟",
+    "ur": "کیا ارتباط کا مطلب ہے ایک چیز دوسری کا سبب بنی؟"
   },
   "Não. Duas coisas podem acontecer juntas sem que uma cause a outra. Pode existir um terceiro fator ou uma relação inversa; para demonstrar causa, são necessários métodos adequados.": {
     "es": "No. Dos hechos pueden ocurrir juntos sin que uno cause el otro. Puede existir un tercer factor o una relación inversa; para demostrar causalidad se requieren métodos adecuados.",
     "fr": "Non. Deux phénomènes peuvent survenir ensemble sans lien causal. Un troisième facteur ou une relation inverse peut exister ; démontrer une causalité exige des méthodes appropriées.",
     "zh": "不意味着。两种现象可能同时出现而不具有因果关系，可能存在第三个因素或反向关系。证明因果关系需要适当的方法。",
     "id": "Tidak. Dua hal dapat terjadi bersama tanpa hubungan sebab akibat. Mungkin ada faktor ketiga atau hubungan terbalik; pembuktian kausalitas membutuhkan metode yang sesuai.",
-    "hi": "नहीं। दो बातें साथ हो सकती हैं बिना एक के दूसरे का कारण बने। तीसरा कारक या उलटा संबंध हो सकता है; कारणात्मकता सिद्ध करने के लिए उपयुक्त विधियाँ आवश्यक हैं।"
+    "hi": "नहीं। दो बातें साथ हो सकती हैं बिना एक के दूसरे का कारण बने। तीसरा कारक या उलटा संबंध हो सकता है; कारणात्मकता सिद्ध करने के लिए उपयुक्त विधियाँ आवश्यक हैं।",
+    "ar": "لا. قد يحدث أمران معاً دون أن يسبب أحدهما الآخر. وقد يوجد عامل ثالث أو علاقة عكسية؛ وإثبات السببية يتطلب طرقاً مناسبة.",
+    "ur": "نہیں۔ دو چیزیں ساتھ ہو سکتی ہیں مگر ایک دوسری کا سبب نہ ہو۔ تیسرا عامل یا الٹا تعلق ہو سکتا ہے؛ سببیت ثابت کرنے کے لیے مناسب طریقے درکار ہیں۔"
   },
   "O que um cidadão deve fazer ao interpretar o IVEEM?": {
     "es": "¿Qué debe hacer un ciudadano al interpretar el IVEEM?",
     "fr": "Que doit faire un citoyen pour interpréter l’IVEEM ?",
     "zh": "公民在解读IVEEM时应该怎么做？",
     "id": "Apa yang harus dilakukan warga ketika menafsirkan IVEEM?",
-    "hi": "IVEEM की व्याख्या करते समय नागरिक को क्या करना चाहिए?"
+    "hi": "IVEEM की व्याख्या करते समय नागरिक को क्या करना चाहिए?",
+    "ar": "ماذا ينبغي للمواطن فعله عند تفسير IVEEM؟",
+    "ur": "IVEEM کی تشریح کرتے ہوئے شہری کو کیا کرنا چاہیے؟"
   },
   "Confira o município e o ano, observe as quatro dimensões e leia as limitações. O IVEEM resume apenas parte da estrutura econômica, por isso deve ser interpretado junto com outros dados.": {
     "es": "Verifique el municipio y el año, examine las cuatro dimensiones y lea las limitaciones. El IVEEM resume solo una parte de la estructura económica, por lo que debe interpretarse junto con otros datos.",
     "fr": "Vérifiez la commune et l’année, examinez les quatre dimensions et lisez les limites. L’IVEEM ne résume qu’une partie de la structure économique et doit être interprété avec d’autres données.",
     "zh": "核对市镇和年份，查看四个维度并阅读局限性说明。IVEEM只概括经济结构的一部分，因此应结合其他数据解读。",
     "id": "Periksa munisipalitas dan tahun, amati keempat dimensi, dan baca keterbatasannya. IVEEM merangkum hanya sebagian struktur ekonomi dan harus ditafsirkan bersama data lain.",
-    "hi": "नगरपालिका और वर्ष जाँचें, चार आयाम देखें और सीमाएँ पढ़ें। IVEEM आर्थिक संरचना के केवल एक हिस्से का सार प्रस्तुत करता है, इसलिए अन्य डेटा के साथ उसकी व्याख्या करनी चाहिए।"
+    "hi": "नगरपालिका और वर्ष जाँचें, चार आयाम देखें और सीमाएँ पढ़ें। IVEEM आर्थिक संरचना के केवल एक हिस्से का सार प्रस्तुत करता है, इसलिए अन्य डेटा के साथ उसकी व्याख्या करनी चाहिए।",
+    "ar": "تحقق من البلدية والسنة، وافحص الأبعاد الأربعة واقرأ القيود. ويلخص IVEEM جزءاً من الهيكل الاقتصادي فقط، لذا ينبغي تفسيره مع بيانات أخرى.",
+    "ur": "بلدیہ اور سال کی تصدیق کریں، چار ابعاد دیکھیں اور حدود پڑھیں۔ IVEEM معاشی ساخت کے صرف ایک حصے کا خلاصہ ہے، اس لیے اسے دیگر ڈیٹا کے ساتھ سمجھنا چاہیے۔"
   },
   "Conceitos básicos": {
     "es": "Conceptos básicos",
     "fr": "Notions de base",
     "zh": "基础概念",
     "id": "Konsep dasar",
-    "hi": "बुनियादी अवधारणाएँ"
+    "hi": "बुनियादी अवधारणाएँ",
+    "ar": "المفاهيم الأساسية",
+    "ur": "بنیادی تصورات"
   },
   "IVEEM e metodologia": {
     "es": "IVEEM y metodología",
     "fr": "IVEEM et méthodologie",
     "zh": "IVEEM与研究方法",
     "id": "IVEEM dan metodologi",
-    "hi": "IVEEM और कार्यप्रणाली"
+    "hi": "IVEEM और कार्यप्रणाली",
+    "ar": "IVEEM والمنهجية",
+    "ur": "IVEEM اور طریقۂ کار"
   },
   "Macroeconomia": {
     "es": "Macroeconomía",
     "fr": "Macroéconomie",
     "zh": "宏观经济学",
     "id": "Makroekonomi",
-    "hi": "समष्टि अर्थशास्त्र"
+    "hi": "समष्टि अर्थशास्त्र",
+    "ar": "الاقتصاد الكلي",
+    "ur": "کلان معاشیات"
   },
   "Expectativas e bolhas": {
     "es": "Expectativas y burbujas",
     "fr": "Anticipations et bulles",
     "zh": "经济预期与泡沫",
     "id": "Ekspektasi dan gelembung",
-    "hi": "अपेक्षाएँ और बुलबुले"
+    "hi": "अपेक्षाएँ और बुलबुले",
+    "ar": "التوقعات والفقاعات",
+    "ur": "توقعات اور بلبلے"
   },
   "Economia internacional": {
     "es": "Economía internacional",
     "fr": "Économie internationale",
     "zh": "国际经济学",
     "id": "Ekonomi internasional",
-    "hi": "अंतरराष्ट्रीय अर्थशास्त्र"
+    "hi": "अंतरराष्ट्रीय अर्थशास्त्र",
+    "ar": "الاقتصاد الدولي",
+    "ur": "بین الاقوامی معاشیات"
   },
   "Clima e agropecuária": {
     "es": "Clima y agricultura y ganadería",
     "fr": "Climat et agriculture",
     "zh": "气候与农业",
     "id": "Iklim dan pertanian",
-    "hi": "जलवायु और कृषि"
+    "hi": "जलवायु और कृषि",
+    "ar": "المناخ والزراعة",
+    "ur": "موسم اور زراعت"
   },
   "Finanças públicas e contabilidade": {
     "es": "Finanzas públicas y contabilidad",
     "fr": "Finances publiques et comptabilité",
     "zh": "公共财政与会计",
     "id": "Keuangan publik dan akuntansi",
-    "hi": "सार्वजनिक वित्त और लेखांकन"
+    "hi": "सार्वजनिक वित्त और लेखांकन",
+    "ar": "المالية العامة والمحاسبة",
+    "ur": "سرکاری مالیات اور حسابداری"
   },
   "Gestão e políticas públicas": {
     "es": "Gestión y políticas públicas",
     "fr": "Gestion et politiques publiques",
     "zh": "公共管理与政策",
     "id": "Manajemen dan kebijakan publik",
-    "hi": "प्रबंधन और सार्वजनिक नीतियाँ"
+    "hi": "प्रबंधन और सार्वजनिक नीतियाँ",
+    "ar": "الإدارة والسياسات العامة",
+    "ur": "انتظام اور عوامی پالیسیاں"
   },
   "100 perguntas disponíveis": {
     "es": "100 preguntas disponibles",
     "fr": "100 questions disponibles",
     "zh": "100个可用问题",
     "id": "100 pertanyaan tersedia",
-    "hi": "100 प्रश्न उपलब्ध"
+    "hi": "100 प्रश्न उपलब्ध",
+    "ar": "100 سؤال متاح",
+    "ur": "100 سوالات دستیاب"
   },
   "Nenhuma pergunta encontrada. Tente outra palavra ou escolha todos os assuntos.": {
     "es": "No se encontraron preguntas. Pruebe otra palabra o seleccione todos los temas.",
     "fr": "Aucune question trouvée. Essayez un autre mot ou sélectionnez tous les thèmes.",
     "zh": "未找到问题。请尝试其他关键词或选择所有主题。",
     "id": "Tidak ada pertanyaan ditemukan. Coba kata lain atau pilih semua topik.",
-    "hi": "कोई प्रश्न नहीं मिला। दूसरा शब्द आज़माएँ या सभी विषय चुनें।"
+    "hi": "कोई प्रश्न नहीं मिला। दूसरा शब्द आज़माएँ या सभी विषय चुनें।",
+    "ar": "لم يُعثر على أسئلة. جرّب كلمة أخرى أو اختر كل المواضيع.",
+    "ur": "کوئی سوال نہیں ملا۔ دوسرا لفظ آزمائیں یا تمام موضوعات منتخب کریں۔"
   },
   "100 perguntas de economia e do IVEEM, organizadas em oito temas. As explicações gerais são introdutórias; exemplos de mecanismos econômicos não representam resultados causais do índice.": {
     "es": "100 preguntas de economía y del IVEEM, organizadas en ocho temas. Las explicaciones generales son introductorias; los ejemplos de mecanismos económicos no representan resultados causales del índice.",
     "fr": "100 questions sur l’économie et l’IVEEM, réparties en huit thèmes. Les explications générales sont introductives ; les exemples de mécanismes économiques ne constituent pas des résultats causaux de l’indice.",
     "zh": "100个经济学与IVEEM相关问题，分为八个主题。一般说明属于入门介绍；经济机制示例并不代表该指数的因果研究结果。",
     "id": "100 pertanyaan tentang ekonomi dan IVEEM yang dibagi dalam delapan topik. Penjelasan umum bersifat pengantar; contoh mekanisme ekonomi bukan hasil kausal indeks.",
-    "hi": "अर्थशास्त्र और IVEEM पर 100 प्रश्न आठ विषयों में व्यवस्थित हैं। सामान्य व्याख्याएँ परिचयात्मक हैं; आर्थिक तंत्रों के उदाहरण सूचकांक के कारणात्मक परिणाम नहीं हैं।"
+    "hi": "अर्थशास्त्र और IVEEM पर 100 प्रश्न आठ विषयों में व्यवस्थित हैं। सामान्य व्याख्याएँ परिचयात्मक हैं; आर्थिक तंत्रों के उदाहरण सूचकांक के कारणात्मक परिणाम नहीं हैं।",
+    "ar": "100 سؤال عن الاقتصاد ومؤشر IVEEM موزعة على ثمانية مواضيع. الشروح العامة تمهيدية؛ وأمثلة الآليات الاقتصادية لا تمثل نتائج سببية للمؤشر.",
+    "ur": "معاشیات اور IVEEM کے 100 سوالات آٹھ موضوعات میں منظم ہیں۔ عمومی وضاحتیں تعارفی ہیں؛ معاشی طریقوں کی مثالیں اشاریے کے سببی نتائج نہیں۔"
   },
   "Pesquise uma dúvida ou escolha um assunto para abrir os resultados automaticamente. Se preferir, explore todas as perguntas abaixo.": {
     "es": "Busque una pregunta o seleccione un tema para abrir los resultados automáticamente. Si lo prefiere, explore todas las preguntas de abajo.",
     "fr": "Recherchez une question ou choisissez un thème pour ouvrir automatiquement les résultats. Vous pouvez aussi parcourir toutes les questions ci-dessous.",
     "zh": "搜索问题或选择主题以自动展开结果，也可以浏览下方所有问题。",
     "id": "Cari pertanyaan atau pilih topik untuk membuka hasil secara otomatis. Anda juga dapat menjelajahi seluruh pertanyaan di bawah.",
-    "hi": "प्रश्न खोजें या परिणाम स्वतः खोलने के लिए विषय चुनें। आप नीचे सभी प्रश्न भी देख सकते हैं।"
+    "hi": "प्रश्न खोजें या परिणाम स्वतः खोलने के लिए विषय चुनें। आप नीचे सभी प्रश्न भी देख सकते हैं।",
+    "ar": "ابحث عن سؤال أو اختر موضوعاً لفتح النتائج تلقائياً. ويمكنك تصفح جميع الأسئلة أدناه.",
+    "ur": "سوال تلاش کریں یا نتائج خودکار طور پر کھولنے کے لیے موضوع منتخب کریں۔ آپ نیچے تمام سوالات بھی دیکھ سکتے ہیں۔"
   },
   "Leitura complementar:": {
     "es": "Lectura complementaria:",
     "fr": "Lectures complémentaires :",
     "zh": "延伸阅读：",
     "id": "Bacaan tambahan:",
-    "hi": "अतिरिक्त पठन:"
+    "hi": "अतिरिक्त पठन:",
+    "ar": "قراءات إضافية:",
+    "ur": "اضافی مطالعہ:"
   },
   "Referência: Luft (2026), monografia em Ciências Econômicas, UEPG;": {
     "es": "Referencia: Luft (2026), trabajo de fin de grado en Economía, UEPG;",
     "fr": "Référence : Luft (2026), mémoire de licence en économie, UEPG ;",
     "zh": "参考文献：Luft（2026），UEPG经济学本科毕业论文；",
     "id": "Rujukan: Luft (2026), skripsi sarjana Ekonomi, UEPG;",
-    "hi": "संदर्भ: Luft (2026), अर्थशास्त्र का स्नातक शोध-प्रबंध, UEPG;"
+    "hi": "संदर्भ: Luft (2026), अर्थशास्त्र का स्नातक शोध-प्रबंध, UEPG;",
+    "ar": "المرجع: Luft (2026)، بحث تخرج في الاقتصاد، UEPG؛",
+    "ur": "حوالہ: Luft (2026)، معاشیات کا انڈرگریجویٹ تحقیقی مقالہ، UEPG؛"
   },
   "metodologia e limitações": {
     "es": "metodología y limitaciones",
     "fr": "méthodologie et limites",
     "zh": "研究方法与局限性",
     "id": "metodologi dan keterbatasan",
-    "hi": "कार्यप्रणाली और सीमाएँ"
+    "hi": "कार्यप्रणाली और सीमाएँ",
+    "ar": "المنهجية والقيود",
+    "ur": "طریقۂ کار اور حدود"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
