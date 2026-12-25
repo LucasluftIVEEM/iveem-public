@@ -273,6 +273,13 @@ with sync_playwright() as p:
         answer = mp.locator("#assistant-messages .bot").last
         expect(answer).not_to_have_attribute("aria-busy","true",timeout=12000)
         expect(answer.locator("p")).to_have_text(record["objection"])
+        defense = mp.evaluate("l => window.IVEEM_MARIE_MATCHER.record('B01',l)",locale)
+        mp.locator("#assistant-input").fill(defense["q"])
+        mp.locator("#assistant-input").press("Enter")
+        answer = mp.locator("#assistant-messages .bot").last
+        expect(answer).not_to_have_attribute("aria-busy","true",timeout=12000)
+        expect(answer).to_contain_text(defense["a"])
+        expect(answer).to_contain_text(defense["source"])
         mp.locator("#assistant-close").click()
     ml.close()
     # Simulate supported and unsupported browser translation APIs without downloading models.

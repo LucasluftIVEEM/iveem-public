@@ -10,6 +10,8 @@ on:
       - 'assets/iveem-language.js'
       - 'portal.js'
       - 'qa/marie_i18n.cjs'
+      - 'qa/marie_coverage.cjs'
+      - 'perguntas/index.html'
       - '.github/workflows/marie-i18n.yml'
   workflow_dispatch:
 permissions:
@@ -28,3 +30,9 @@ jobs:
       - run: node --check assets/iveem-language.js
       - run: node --check portal.js
       - run: node qa/marie_i18n.cjs
+      - run: node qa/marie_coverage.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: marie-native-coverage
+          path: marie-coverage/report.json
+          retention-days: 14
