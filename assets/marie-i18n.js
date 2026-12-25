@@ -6414,3 +6414,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M119": {
+    "pt-PT": {
+      "q": "Porque podem divergir a vulnerabilidade e a pobreza?",
+      "a": "A pobreza descreve insuficiência de recursos; a vulnerabilidade estrutural descreve características que podem ampliar perdas perante choques. Uma cidade pobre pode ser diversificada e uma rica depender de poucos setores.",
+      "objection": "Nenhum conceito substitui o outro. Examine medidas de rendimento e pobreza em conjunto."
+    },
+    "en-US": {
+      "q": "Why can vulnerability and poverty diverge?",
+      "a": "Poverty describes insufficient resources; structural vulnerability describes features that may amplify losses from shocks. A poor city can be diversified and a wealthy one can depend on few sectors.",
+      "objection": "Neither concept replaces the other. Examine income and poverty measures together."
+    },
+    "es": {
+      "q": "¿Por qué pueden divergir vulnerabilidad y pobreza?",
+      "a": "La pobreza describe insuficiencia de recursos; la vulnerabilidad estructural describe características que pueden ampliar pérdidas ante choques. Una ciudad pobre puede estar diversificada y una rica depender de pocos sectores.",
+      "objection": "Ningún concepto sustituye al otro. Examine conjuntamente las medidas de ingresos y pobreza."
+    },
+    "fr": {
+      "q": "Pourquoi vulnérabilité et pauvreté peuvent-elles diverger ?",
+      "a": "La pauvreté décrit une insuffisance de ressources ; la vulnérabilité structurelle décrit des caractéristiques susceptibles d’amplifier les pertes face aux chocs. Une ville pauvre peut être diversifiée et une ville riche dépendre de peu de secteurs.",
+      "objection": "Aucun concept ne remplace l’autre. Examinez ensemble les mesures du revenu et de la pauvreté."
+    },
+    "zh": {
+      "q": "为什么脆弱性与贫困可能不同？",
+      "a": "贫困描述资源不足；结构性脆弱性描述可能放大冲击损失的特征。贫困城市可能具有多样化产业，富裕城市也可能依赖少数行业。",
+      "objection": "两者不能互相替代。应结合收入和贫困指标分析。"
+    },
+    "hi": {
+      "q": "संवेदनशीलता और गरीबी अलग क्यों हो सकती हैं?",
+      "a": "गरीबी संसाधनों की अपर्याप्तता बताती है; संरचनात्मक संवेदनशीलता उन विशेषताओं को बताती है जो झटकों से हानि बढ़ा सकती हैं। गरीब शहर विविधीकृत हो सकता है और समृद्ध शहर कुछ क्षेत्रों पर निर्भर।",
+      "objection": "कोई अवधारणा दूसरी का विकल्प नहीं है। आय और गरीबी के माप साथ देखें।"
+    },
+    "ar": {
+      "q": "لماذا قد تختلف الهشاشة والفقر؟",
+      "a": "يصف الفقر نقص الموارد؛ وتصف الهشاشة الهيكلية خصائص قد تضخم الخسائر عند الصدمات. وقد تكون مدينة فقيرة متنوعة وغنية معتمدة على قطاعات قليلة.",
+      "objection": "لا يحل أحد المفهومين محل الآخر. افحص مقاييس الدخل والفقر معاً."
+    },
+    "bn": {
+      "q": "ভঙ্গুরতা ও দারিদ্র্য কেন ভিন্ন হতে পারে?",
+      "a": "দারিদ্র্য সম্পদের অভাব বোঝায়; কাঠামোগত ভঙ্গুরতা অভিঘাতে ক্ষতি বাড়াতে পারে এমন বৈশিষ্ট্য বোঝায়। দরিদ্র শহর বৈচিত্র্যময় হতে পারে এবং ধনী শহর অল্প খাতের ওপর নির্ভরশীল হতে পারে।",
+      "objection": "কোনো ধারণাই অন্যটির বিকল্প নয়। আয় ও দারিদ্র্যের পরিমাপ একসঙ্গে দেখুন।"
+    },
+    "id": {
+      "q": "Mengapa kerentanan dan kemiskinan dapat berbeda?",
+      "a": "Kemiskinan menggambarkan kekurangan sumber daya; kerentanan struktural menggambarkan ciri yang dapat memperbesar kerugian akibat guncangan. Kota miskin dapat terdiversifikasi dan kota kaya bergantung pada sedikit sektor.",
+      "objection": "Keduanya tidak saling menggantikan. Periksa ukuran pendapatan dan kemiskinan bersama."
+    },
+    "ur": {
+      "q": "کمزوری اور غربت مختلف کیوں ہو سکتی ہیں؟",
+      "a": "غربت وسائل کی کمی بیان کرتی ہے؛ ساختی کمزوری وہ خصوصیات بیان کرتی ہے جو جھٹکوں سے نقصان بڑھا سکتی ہیں۔ غریب شہر متنوع اور امیر شہر چند شعبوں پر منحصر ہو سکتا ہے۔",
+      "objection": "کوئی تصور دوسرے کا متبادل نہیں۔ آمدنی اور غربت کی پیمائشیں ساتھ دیکھیں۔"
+    }
+  },
+  "M120": {
+    "pt-PT": {
+      "q": "O IVEEM distingue exposição, sensibilidade e adaptação?",
+      "a": "Exposição é o contacto com um choque, sensibilidade é a resposta potencial e adaptação envolve capacidade de ajuste. As quatro dimensões são aproximações estruturais, não medidas completas destes componentes.",
+      "objection": "Sem medida direta da adaptação, não se pode concluir quanto tempo demoraria a recuperação."
+    },
+    "en-US": {
+      "q": "Does IVEEM distinguish exposure, sensitivity and adaptation?",
+      "a": "Exposure means contact with a shock, sensitivity is the potential response, and adaptation involves adjustment capacity. The four dimensions are structural proxies, not complete measures of these components.",
+      "objection": "Without a direct adaptation measure, recovery time cannot be inferred."
+    },
+    "es": {
+      "q": "¿IVEEM distingue exposición, sensibilidad y adaptación?",
+      "a": "Exposición es el contacto con un choque, sensibilidad es la respuesta potencial y adaptación implica capacidad de ajuste. Las cuatro dimensiones son aproximaciones estructurales, no medidas completas de estos componentes.",
+      "objection": "Sin medir directamente la adaptación, no puede deducirse cuánto duraría la recuperación."
+    },
+    "fr": {
+      "q": "L’IVEEM distingue-t-il exposition, sensibilité et adaptation ?",
+      "a": "L’exposition est le contact avec un choc, la sensibilité la réaction potentielle et l’adaptation implique une capacité d’ajustement. Les quatre dimensions sont des approximations structurelles, non des mesures complètes de ces composantes.",
+      "objection": "Sans mesure directe de l’adaptation, on ne peut déduire la durée du rétablissement."
+    },
+    "zh": {
+      "q": "IVEEM区分暴露、敏感性和适应能力吗？",
+      "a": "暴露指接触冲击，敏感性指潜在反应，适应涉及调整能力。四个维度是结构性代理测度，而不是这些组成部分的完整测量。",
+      "objection": "没有适应能力的直接测量，无法推断恢复时间。"
+    },
+    "hi": {
+      "q": "क्या IVEEM अनावरण, संवेदनशीलता और अनुकूलन में अंतर करता है?",
+      "a": "अनावरण झटके से संपर्क है, संवेदनशीलता संभावित प्रतिक्रिया और अनुकूलन में समायोजन क्षमता शामिल है। चार आयाम संरचनात्मक प्रॉक्सी हैं, इन घटकों के पूर्ण माप नहीं।",
+      "objection": "अनुकूलन के प्रत्यक्ष माप के बिना सुधार में लगने वाला समय ज्ञात नहीं हो सकता।"
+    },
+    "ar": {
+      "q": "هل يميز IVEEM بين التعرض والحساسية والتكيف؟",
+      "a": "التعرض هو ملامسة الصدمة، والحساسية هي الاستجابة المحتملة، والتكيف يتضمن القدرة على التعديل. والأبعاد الأربعة مقاييس تقريبية هيكلية لا قياسات كاملة لهذه المكونات.",
+      "objection": "دون قياس مباشر للتكيف لا يمكن استنتاج مدة التعافي."
+    },
+    "bn": {
+      "q": "IVEEM কি বাহ্যিক সংস্পর্শ, সংবেদনশীলতা ও অভিযোজন আলাদা করে?",
+      "a": "সংস্পর্শ হলো অভিঘাতের মুখোমুখি হওয়া, সংবেদনশীলতা সম্ভাব্য প্রতিক্রিয়া এবং অভিযোজনে সমন্বয়ক্ষমতা জড়িত। চারটি মাত্রা কাঠামোগত প্রক্সি, এসব উপাদানের পূর্ণ পরিমাপ নয়।",
+      "objection": "অভিযোজনের সরাসরি পরিমাপ ছাড়া পুনরুদ্ধারের সময় নির্ণয় করা যায় না।"
+    },
+    "id": {
+      "q": "Apakah IVEEM membedakan paparan, sensitivitas dan adaptasi?",
+      "a": "Paparan adalah kontak dengan guncangan, sensitivitas adalah respons potensial, dan adaptasi mencakup kapasitas penyesuaian. Empat dimensi merupakan proksi struktural, bukan ukuran lengkap komponen tersebut.",
+      "objection": "Tanpa ukuran adaptasi langsung, waktu pemulihan tidak dapat disimpulkan."
+    },
+    "ur": {
+      "q": "کیا IVEEM بیرونی اثرات کی زد، حساسیت اور موافقت میں فرق کرتا ہے؟",
+      "a": "زد جھٹکے سے رابطہ ہے، حساسیت ممکنہ ردعمل اور موافقت میں ایڈجسٹمنٹ کی صلاحیت شامل ہے۔ چار ابعاد ساختی تقریبی پیمائشیں ہیں، ان اجزا کی مکمل پیمائش نہیں۔",
+      "objection": "موافقت کی براہ راست پیمائش کے بغیر بحالی کی مدت معلوم نہیں ہو سکتی۔"
+    }
+  },
+  "M121": {
+    "pt-PT": {
+      "q": "Como distinguir vulnerabilidade de volatilidade observada?",
+      "a": "A volatilidade descreve flutuações observadas. O IVEEM agrega características que podem estar associadas a resultados adversos. Uma economia pode permanecer estável durante anos apesar da dependência setorial.",
+      "objection": "A associação entre estrutura e volatilidade exige um teste empírico."
+    },
+    "en-US": {
+      "q": "How does vulnerability differ from observed volatility?",
+      "a": "Volatility describes observed fluctuations. IVEEM aggregates characteristics that may be associated with adverse outcomes. An economy can remain stable for years despite sectoral dependence.",
+      "objection": "The association between structure and volatility requires empirical testing."
+    },
+    "es": {
+      "q": "¿Cómo distinguir vulnerabilidad de volatilidad observada?",
+      "a": "La volatilidad describe fluctuaciones observadas. IVEEM agrega características que pueden asociarse con resultados adversos. Una economía puede permanecer estable durante años pese a la dependencia sectorial.",
+      "objection": "La asociación entre estructura y volatilidad requiere una prueba empírica."
+    },
+    "fr": {
+      "q": "Comment distinguer vulnérabilité et volatilité observée ?",
+      "a": "La volatilité décrit les fluctuations observées. L’IVEEM agrège des caractéristiques potentiellement associées à des résultats défavorables. Une économie peut rester stable pendant des années malgré sa dépendance sectorielle.",
+      "objection": "L’association entre structure et volatilité exige un test empirique."
+    },
+    "zh": {
+      "q": "如何区分脆弱性与观测到的波动性？",
+      "a": "波动性描述观测到的波动。IVEEM汇总可能与不利结果有关的特征。经济体即使依赖少数行业，也可能多年保持稳定。",
+      "objection": "结构与波动性的关联需要实证检验。"
+    },
+    "hi": {
+      "q": "संवेदनशीलता और देखी गई अस्थिरता में क्या अंतर है?",
+      "a": "अस्थिरता देखे गए उतार-चढ़ाव बताती है। IVEEM प्रतिकूल परिणामों से संबंधित हो सकने वाली विशेषताएँ जोड़ता है। क्षेत्रगत निर्भरता के बावजूद अर्थव्यवस्था वर्षों तक स्थिर रह सकती है।",
+      "objection": "संरचना और अस्थिरता के संबंध की अनुभवजन्य जाँच आवश्यक है।"
+    },
+    "ar": {
+      "q": "كيف نميز الهشاشة عن التقلب المرصود؟",
+      "a": "يصف التقلب التغيرات المرصودة. ويجمع IVEEM خصائص قد ترتبط بنتائج سلبية. وقد يبقى الاقتصاد مستقراً لسنوات رغم الاعتماد القطاعي.",
+      "objection": "يتطلب الارتباط بين الهيكل والتقلب اختباراً تجريبياً."
+    },
+    "bn": {
+      "q": "ভঙ্গুরতা ও পর্যবেক্ষিত অস্থিরতা কীভাবে আলাদা?",
+      "a": "অস্থিরতা পর্যবেক্ষিত ওঠানামা বোঝায়। IVEEM প্রতিকূল ফলের সঙ্গে যুক্ত হতে পারে এমন বৈশিষ্ট্য একত্র করে। খাতগত নির্ভরতা সত্ত্বেও অর্থনীতি বহু বছর স্থিতিশীল থাকতে পারে।",
+      "objection": "গঠন ও অস্থিরতার সম্পর্কের অভিজ্ঞতাভিত্তিক পরীক্ষা প্রয়োজন।"
+    },
+    "id": {
+      "q": "Bagaimana membedakan kerentanan dari volatilitas teramati?",
+      "a": "Volatilitas menggambarkan fluktuasi teramati. IVEEM mengagregasi karakteristik yang mungkin terkait hasil buruk. Ekonomi dapat tetap stabil bertahun-tahun meskipun bergantung pada sektor tertentu.",
+      "objection": "Hubungan struktur dan volatilitas membutuhkan pengujian empiris."
+    },
+    "ur": {
+      "q": "کمزوری اور مشاہدہ شدہ اتار چڑھاؤ میں کیا فرق ہے؟",
+      "a": "اتار چڑھاؤ مشاہدہ شدہ تبدیلیاں بیان کرتا ہے۔ IVEEM وہ خصوصیات جمع کرتا ہے جو منفی نتائج سے وابستہ ہو سکتی ہیں۔ شعبہ جاتی انحصار کے باوجود معیشت برسوں مستحکم رہ سکتی ہے۔",
+      "objection": "ساخت اور اتار چڑھاؤ کے تعلق کی تجرباتی جانچ ضروری ہے۔"
+    }
+  },
+  "M122": {
+    "pt-PT": {
+      "q": "O que fazer quando as quatro dimensões evoluem em sentidos opostos?",
+      "a": "Compare primeiro os níveis e alterações de cada dimensão. A descida de uma pode compensar a subida de outra no agregado. Depois investigue os dados de origem.",
+      "objection": "O agregado pode ocultar deterioração relevante; não demonstra a causa da alteração."
+    },
+    "en-US": {
+      "q": "What if the four dimensions move in opposite directions?",
+      "a": "First compare levels and changes of each dimension. A decrease in one may offset an increase in another in the aggregate. Then investigate the raw inputs.",
+      "objection": "The aggregate may conceal important deterioration; it does not demonstrate what caused the change."
+    },
+    "es": {
+      "q": "¿Qué hacer cuando las cuatro dimensiones evolucionan en direcciones opuestas?",
+      "a": "Compare primero niveles y cambios de cada dimensión. La caída de una puede compensar el aumento de otra en el agregado. Después investigue los datos originales.",
+      "objection": "El agregado puede ocultar un deterioro relevante; no demuestra la causa del cambio."
+    },
+    "fr": {
+      "q": "Que faire lorsque les quatre dimensions évoluent en sens opposés ?",
+      "a": "Comparez d’abord les niveaux et variations de chaque dimension. La baisse de l’une peut compenser la hausse d’une autre dans l’agrégat. Étudiez ensuite les données brutes.",
+      "objection": "L’agrégat peut masquer une détérioration importante ; il ne démontre pas la cause du changement."
+    },
+    "zh": {
+      "q": "四个维度变化方向相反时怎么办？",
+      "a": "首先比较各维度的水平和变化。一项下降可能在综合得分中抵消另一项上升。随后研究原始输入数据。",
+      "objection": "综合得分可能掩盖重要恶化，不能证明变化的原因。"
+    },
+    "hi": {
+      "q": "चारों आयाम विपरीत दिशाओं में बदलें तो क्या करें?",
+      "a": "पहले प्रत्येक आयाम के स्तर और बदलाव की तुलना करें। समग्र मान में एक की कमी दूसरे की वृद्धि की भरपाई कर सकती है। फिर मूल इनपुट जाँचें।",
+      "objection": "समग्र मान महत्वपूर्ण गिरावट छिपा सकता है; बदलाव का कारण सिद्ध नहीं करता।"
+    },
+    "ar": {
+      "q": "ماذا نفعل عندما تتحرك الأبعاد الأربعة في اتجاهات متعاكسة؟",
+      "a": "قارن أولاً مستويات كل بُعد وتغيراته. قد يعوض انخفاض أحدها ارتفاع الآخر في القيمة المجمعة. ثم ادرس المدخلات الخام.",
+      "objection": "قد يخفي التجميع تدهوراً مهماً ولا يثبت سبب التغير."
+    },
+    "bn": {
+      "q": "চারটি মাত্রা বিপরীত দিকে বদলালে কী করব?",
+      "a": "প্রথমে প্রতিটি মাত্রার স্তর ও পরিবর্তন তুলনা করুন। সমষ্টিগত মানে একটির হ্রাস অন্যটির বৃদ্ধি ক্ষতিপূরণ করতে পারে। এরপর মূল উপাত্ত তদন্ত করুন।",
+      "objection": "সমষ্টিগত মান গুরুত্বপূর্ণ অবনতি আড়াল করতে পারে; পরিবর্তনের কারণ প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Apa yang dilakukan jika empat dimensi bergerak berlawanan arah?",
+      "a": "Bandingkan dahulu tingkat dan perubahan tiap dimensi. Penurunan satu dimensi dapat mengimbangi kenaikan lainnya dalam agregat. Kemudian teliti input mentah.",
+      "objection": "Agregat dapat menyembunyikan kemerosotan penting; tidak membuktikan penyebab perubahan."
+    },
+    "ur": {
+      "q": "اگر چار ابعاد مخالف سمتوں میں بدلیں تو کیا کریں؟",
+      "a": "پہلے ہر بُعد کی سطح اور تبدیلی کا موازنہ کریں۔ مجموعی قدر میں ایک کی کمی دوسرے کے اضافے کی تلافی کر سکتی ہے۔ پھر خام مواد جانچیں۔",
+      "objection": "مجموعی قدر اہم بگاڑ چھپا سکتی ہے؛ تبدیلی کی وجہ ثابت نہیں کرتی۔"
+    }
+  },
+  "M123": {
+    "pt-PT": {
+      "q": "Uma pontuação menor pode resultar da deterioração noutros municípios?",
+      "a": "Se os parâmetros min-max forem recalculados noutra base, as pontuações podem mudar mesmo com dados locais constantes. Dentro da mesma versão, examine a referência documentada e os dados brutos.",
+      "objection": "Alterações entre versões não equivalem automaticamente a alterações económicas."
+    },
+    "en-US": {
+      "q": "Can a lower score result from deterioration in other municipalities?",
+      "a": "If min-max parameters are recalculated on a different dataset, scores can change even with unchanged local inputs. Within the same version, examine the documented reference and raw data.",
+      "objection": "Changes between versions do not automatically equal economic changes."
+    },
+    "es": {
+      "q": "¿Una puntuación menor puede resultar del deterioro en otros municipios?",
+      "a": "Si se recalculan los parámetros min-max en otra base, las puntuaciones pueden cambiar incluso con insumos locales constantes. Dentro de la misma versión, examine la referencia documentada y los datos brutos.",
+      "objection": "Los cambios entre versiones no equivalen automáticamente a cambios económicos."
+    },
+    "fr": {
+      "q": "Un score plus faible peut-il résulter d’une détérioration dans d’autres communes ?",
+      "a": "Si les paramètres min-max sont recalculés sur une autre base, les scores peuvent changer même avec des données locales constantes. Dans une même version, examinez la référence documentée et les données brutes.",
+      "objection": "Les variations entre versions ne correspondent pas automatiquement à des changements économiques."
+    },
+    "zh": {
+      "q": "其他市镇恶化可能导致本市镇得分降低吗？",
+      "a": "若在另一数据集上重新计算min-max参数，即使本地输入不变，得分也可能变化。在同一版本内，应检查记录的参考范围和原始数据。",
+      "objection": "不同版本间的变化不自动等于经济变化。"
+    },
+    "hi": {
+      "q": "क्या अन्य नगरपालिकाओं की गिरावट से स्कोर कम हो सकता है?",
+      "a": "यदि min-max पैरामीटर दूसरे डेटासेट पर पुनर्गणित हों, तो स्थानीय इनपुट स्थिर रहते हुए भी स्कोर बदल सकते हैं। समान संस्करण में प्रलेखित संदर्भ और मूल डेटा जाँचें।",
+      "objection": "संस्करणों के बीच परिवर्तन स्वतः आर्थिक बदलाव नहीं होते।"
+    },
+    "ar": {
+      "q": "هل قد تنتج درجة أقل عن تدهور بلديات أخرى؟",
+      "a": "إذا أعيد حساب معلمات min-max على قاعدة أخرى، فقد تتغير الدرجات حتى مع ثبات المدخلات المحلية. وفي الإصدار نفسه افحص المرجع الموثق والبيانات الخام.",
+      "objection": "لا تعادل التغيرات بين الإصدارات تلقائياً تغيرات اقتصادية."
+    },
+    "bn": {
+      "q": "অন্য পৌরসভার অবনতিতে কি স্কোর কমতে পারে?",
+      "a": "অন্য উপাত্তভান্ডারে min-max প্যারামিটার পুনর্গণনা করলে স্থানীয় উপাত্ত অপরিবর্তিত থাকলেও স্কোর বদলাতে পারে। একই সংস্করণে নথিভুক্ত রেফারেন্স ও মূল উপাত্ত দেখুন।",
+      "objection": "সংস্করণগত পরিবর্তন স্বয়ংক্রিয়ভাবে অর্থনৈতিক পরিবর্তন নয়।"
+    },
+    "id": {
+      "q": "Bisakah skor lebih rendah terjadi akibat kemerosotan munisipalitas lain?",
+      "a": "Jika parameter min-max dihitung ulang pada dataset lain, skor dapat berubah meski input lokal tetap. Dalam versi yang sama, periksa referensi terdokumentasi dan data mentah.",
+      "objection": "Perubahan antarversi tidak otomatis merupakan perubahan ekonomi."
+    },
+    "ur": {
+      "q": "کیا دوسری بلدیات کی خرابی سے اسکور کم ہو سکتا ہے؟",
+      "a": "اگر min-max پیرامیٹرز دوسرے ڈیٹاسیٹ پر دوبارہ نکالے جائیں تو مقامی مواد برقرار ہونے پر بھی اسکور بدل سکتے ہیں۔ ایک ہی نسخے میں دستاویزی حوالہ اور خام ڈیٹا دیکھیں۔",
+      "objection": "نسخوں کے درمیان تبدیلی خود بخود معاشی تبدیلی نہیں۔"
+    }
+  },
+  "M124": {
+    "pt-PT": {
+      "q": "Como interpretar uma pequena alteração sem sobrestimar a sua importância?",
+      "a": "Examine magnitude, qualidade dos dados, trajetória e dimensões responsáveis. A pontuação não tem unidade monetária nem tradução automática em empregos.",
+      "objection": "Sem análise de incerteza ou sensibilidade, pequenas diferenças podem não ser robustas."
+    },
+    "en-US": {
+      "q": "How can a small change be interpreted without overstating its importance?",
+      "a": "Examine magnitude, data quality, trajectory and contributing dimensions. The score has no monetary unit or automatic translation into jobs.",
+      "objection": "Without uncertainty or sensitivity analysis, small differences may not be robust."
+    },
+    "es": {
+      "q": "¿Cómo interpretar un cambio pequeño sin exagerar su importancia?",
+      "a": "Examine magnitud, calidad de datos, trayectoria y dimensiones responsables. La puntuación no tiene unidad monetaria ni traducción automática en empleos.",
+      "objection": "Sin análisis de incertidumbre o sensibilidad, pequeñas diferencias pueden no ser robustas."
+    },
+    "fr": {
+      "q": "Comment interpréter un petit changement sans surestimer son importance ?",
+      "a": "Examinez son ampleur, la qualité des données, la trajectoire et les dimensions contributrices. Le score n’a ni unité monétaire ni traduction automatique en emplois.",
+      "objection": "Sans analyse d’incertitude ou de sensibilité, les petits écarts peuvent manquer de robustesse."
+    },
+    "zh": {
+      "q": "如何解读微小变化而不夸大其意义？",
+      "a": "检查变化幅度、数据质量、趋势及贡献维度。得分没有货币单位，也不能自动换算为就业数量。",
+      "objection": "没有不确定性或敏感性分析，小差异可能不稳健。"
+    },
+    "hi": {
+      "q": "छोटे बदलाव का महत्व बढ़ा-चढ़ाकर बताए बिना कैसे व्याख्या करें?",
+      "a": "परिमाण, डेटा गुणवत्ता, प्रक्षेपपथ और योगदान देने वाले आयाम देखें। स्कोर की मुद्रा इकाई नहीं है और इसे स्वतः रोजगार में नहीं बदला जा सकता।",
+      "objection": "अनिश्चितता या संवेदनशीलता विश्लेषण के बिना छोटे अंतर मजबूत नहीं हो सकते।"
+    },
+    "ar": {
+      "q": "كيف نفسر تغيراً صغيراً دون المبالغة في أهميته؟",
+      "a": "افحص المقدار وجودة البيانات والمسار والأبعاد المساهمة. لا وحدة نقدية للدرجة ولا تحويل تلقائي لها إلى وظائف.",
+      "objection": "دون تحليل عدم اليقين أو الحساسية قد لا تكون الفروق الصغيرة متينة."
+    },
+    "bn": {
+      "q": "ছোট পরিবর্তনের গুরুত্ব অতিরঞ্জিত না করে কীভাবে ব্যাখ্যা করব?",
+      "a": "মাত্রা, উপাত্তের মান, গতিপথ ও অবদানকারী মাত্রা পরীক্ষা করুন। স্কোরের মুদ্রাগত একক নেই এবং স্বয়ংক্রিয়ভাবে কর্মসংস্থানে রূপান্তর হয় না।",
+      "objection": "অনিশ্চয়তা বা সংবেদনশীলতা বিশ্লেষণ ছাড়া ছোট পার্থক্য দৃঢ় নাও হতে পারে।"
+    },
+    "id": {
+      "q": "Bagaimana menafsirkan perubahan kecil tanpa melebihkan kepentingannya?",
+      "a": "Periksa besaran, mutu data, lintasan dan dimensi yang berkontribusi. Skor tidak memiliki satuan moneter atau konversi otomatis ke jumlah pekerjaan.",
+      "objection": "Tanpa analisis ketidakpastian atau sensitivitas, selisih kecil mungkin tidak kokoh."
+    },
+    "ur": {
+      "q": "چھوٹی تبدیلی کی اہمیت بڑھائے بغیر تشریح کیسے کریں؟",
+      "a": "مقدار، ڈیٹا کے معیار، رجحان اور حصہ ڈالنے والے ابعاد جانچیں۔ اسکور کی کوئی مالی اکائی یا روزگار میں خودکار تبدیلی نہیں۔",
+      "objection": "غیر یقینی یا حساسیت کے تجزیے کے بغیر چھوٹے فرق مضبوط نہیں ہو سکتے۔"
+    }
+  },
+  "M125": {
+    "pt-PT": {
+      "q": "Posso comparar uma capital com uma cidade pequena?",
+      "a": "É possível comparar pontuações da mesma metodologia, mas considere a dimensão, estrutura setorial e integração regional. Examine também municípios semelhantes.",
+      "objection": "Uma escala comum não elimina a heterogeneidade estrutural."
+    },
+    "en-US": {
+      "q": "Can I compare a capital with a small city?",
+      "a": "Scores from the same methodology can be compared, but consider size, sectoral structure and regional integration. Also examine similar municipalities.",
+      "objection": "A common scale does not eliminate structural heterogeneity."
+    },
+    "es": {
+      "q": "¿Puedo comparar una capital con una ciudad pequeña?",
+      "a": "Es posible comparar puntuaciones de la misma metodología, pero considere tamaño, estructura sectorial e integración regional. Examine también municipios similares.",
+      "objection": "Una escala común no elimina la heterogeneidad estructural."
+    },
+    "fr": {
+      "q": "Puis-je comparer une capitale avec une petite ville ?",
+      "a": "On peut comparer des scores issus de la même méthodologie, mais considérez la taille, la structure sectorielle et l’intégration régionale. Examinez aussi des communes similaires.",
+      "objection": "Une échelle commune n’élimine pas l’hétérogénéité structurelle."
+    },
+    "zh": {
+      "q": "可以将首府与小城市比较吗？",
+      "a": "可以比较采用同一方法的得分，但需考虑规模、行业结构和区域融合程度。也应比较相似市镇。",
+      "objection": "统一尺度不能消除结构异质性。"
+    },
+    "hi": {
+      "q": "क्या राजधानी की तुलना छोटे शहर से कर सकते हैं?",
+      "a": "समान कार्यप्रणाली के स्कोर की तुलना संभव है, लेकिन आकार, क्षेत्रगत संरचना और क्षेत्रीय एकीकरण पर विचार करें। समान नगरपालिकाएँ भी देखें।",
+      "objection": "समान पैमाना संरचनात्मक विषमता समाप्त नहीं करता।"
+    },
+    "ar": {
+      "q": "هل يمكن مقارنة عاصمة بمدينة صغيرة؟",
+      "a": "يمكن مقارنة درجات المنهجية نفسها، لكن راع الحجم والهيكل القطاعي والتكامل الإقليمي. وافحص بلديات متشابهة أيضاً.",
+      "objection": "لا يزيل المقياس المشترك التباين الهيكلي."
+    },
+    "bn": {
+      "q": "রাজধানীর সঙ্গে ছোট শহরের তুলনা করা যায়?",
+      "a": "একই পদ্ধতির স্কোর তুলনা সম্ভব, তবে আকার, খাতগত গঠন ও আঞ্চলিক সংযোগ বিবেচনা করুন। অনুরূপ পৌরসভাও দেখুন।",
+      "objection": "সাধারণ স্কেল কাঠামোগত বৈচিত্র্য দূর করে না।"
+    },
+    "id": {
+      "q": "Bisakah saya membandingkan ibu kota dengan kota kecil?",
+      "a": "Skor dari metodologi sama dapat dibandingkan, tetapi pertimbangkan ukuran, struktur sektoral dan integrasi regional. Periksa juga munisipalitas serupa.",
+      "objection": "Skala bersama tidak menghilangkan heterogenitas struktural."
+    },
+    "ur": {
+      "q": "کیا دارالحکومت کا چھوٹے شہر سے موازنہ ممکن ہے؟",
+      "a": "ایک ہی طریقے کے اسکور کا موازنہ ممکن ہے، مگر حجم، شعبہ جاتی ساخت اور علاقائی انضمام دیکھیں۔ مشابہ بلدیات بھی جانچیں۔",
+      "objection": "مشترک پیمانہ ساختی تفاوت ختم نہیں کرتا۔"
+    }
+  },
+  "M126": {
+    "pt-PT": {
+      "q": "A média estadual representa o município típico?",
+      "a": "A média municipal não ponderada atribui peso igual aos municípios com pontuação disponível. Não equivale à mediana, à média populacional ou a um índice calculado com dados estaduais agregados.",
+      "objection": "Consulte a distribuição e a dispersão; nenhum município tem necessariamente o valor médio."
+    },
+    "en-US": {
+      "q": "Does the state average represent the typical municipality?",
+      "a": "The unweighted municipal mean gives equal weight to municipalities with available scores. It is not the median, a population-weighted mean, or an index computed from aggregate state inputs.",
+      "objection": "Examine the distribution and dispersion; no municipality necessarily has the mean value."
+    },
+    "es": {
+      "q": "¿La media estatal representa al municipio típico?",
+      "a": "La media municipal no ponderada da igual peso a municipios con puntuación disponible. No equivale a la mediana, a la media ponderada por población ni a un índice calculado con insumos estatales agregados.",
+      "objection": "Consulte distribución y dispersión; ningún municipio tiene necesariamente el valor medio."
+    },
+    "fr": {
+      "q": "La moyenne de l’État représente-t-elle la commune typique ?",
+      "a": "La moyenne communale non pondérée donne le même poids aux communes disposant d’un score. Elle n’équivaut ni à la médiane, ni à la moyenne pondérée par population, ni à un indice calculé sur des données agrégées de l’État.",
+      "objection": "Examinez distribution et dispersion ; aucune commune n’a nécessairement la valeur moyenne."
+    },
+    "zh": {
+      "q": "州平均值代表典型市镇吗？",
+      "a": "市镇非加权平均值对有得分的市镇赋予相同权重。它不等于中位数、人口加权平均值或根据全州汇总输入计算的指数。",
+      "objection": "应查看分布和离散程度；不一定有任何市镇恰好等于平均值。"
+    },
+    "hi": {
+      "q": "क्या राज्य का औसत सामान्य नगरपालिका का प्रतिनिधित्व करता है?",
+      "a": "अभारित नगरपालिका माध्य उपलब्ध स्कोर वाली नगरपालिकाओं को समान भार देता है। यह माध्यिका, जनसंख्या-भारित माध्य या राज्य के समग्र इनपुट से निकाला सूचकांक नहीं है।",
+      "objection": "वितरण और प्रसार देखें; किसी नगरपालिका का मान औसत होना आवश्यक नहीं।"
+    },
+    "ar": {
+      "q": "هل يمثل متوسط الولاية البلدية النموذجية؟",
+      "a": "يعطي المتوسط البلدي غير المرجح وزناً متساوياً للبلديات ذات الدرجات المتاحة. ولا يعادل الوسيط أو المتوسط المرجح بالسكان أو مؤشراً محسوباً من مدخلات الولاية المجمعة.",
+      "objection": "افحص التوزيع والتشتت؛ ليس من الضروري أن توجد بلدية بقيمة المتوسط."
+    },
+    "bn": {
+      "q": "রাজ্যের গড় কি সাধারণ পৌরসভাকে প্রতিনিধিত্ব করে?",
+      "a": "অভারিত পৌর গড় উপলব্ধ স্কোরযুক্ত পৌরসভাকে সমান ওজন দেয়। এটি মধ্যক, জনসংখ্যা-ভারিত গড় বা রাজ্যের সমষ্টিগত উপাত্ত থেকে গণিত সূচকের সমান নয়।",
+      "objection": "বণ্টন ও বিচ্ছুরণ দেখুন; কোনো পৌরসভার মান গড়ের সমান হতেই হবে না।"
+    },
+    "id": {
+      "q": "Apakah rata-rata negara bagian mewakili munisipalitas tipikal?",
+      "a": "Rata-rata munisipalitas tanpa bobot memberi bobot sama pada munisipalitas dengan skor tersedia. Ini bukan median, rata-rata berbobot populasi, atau indeks dari input agregat negara bagian.",
+      "objection": "Periksa distribusi dan dispersi; tidak harus ada munisipalitas dengan nilai rata-rata."
+    },
+    "ur": {
+      "q": "کیا ریاستی اوسط عام بلدیہ کی نمائندگی کرتا ہے؟",
+      "a": "غیر وزنی بلدیاتی اوسط دستیاب اسکور والی بلدیات کو برابر وزن دیتا ہے۔ یہ وسطانیہ، آبادی کے لحاظ سے وزنی اوسط یا ریاستی مجموعی مواد سے حساب شدہ اشاریہ نہیں۔",
+      "objection": "تقسیم اور پھیلاؤ دیکھیں؛ کسی بلدیہ کی قدر لازماً اوسط نہیں ہوتی۔"
+    }
+  },
+  "M127": {
+    "pt-PT": {
+      "q": "Porque merece atenção uma correlação elevada entre dimensões?",
+      "a": "Uma correlação elevada pode indicar mecanismos partilhados ou redundância. Examine teoria, correlações, pesos efetivos e exclusão de componentes.",
+      "objection": "Uma correlação baixa também não prova validade ou independência."
+    },
+    "en-US": {
+      "q": "Why does high correlation between dimensions warrant attention?",
+      "a": "High correlation may indicate shared mechanisms or redundancy. Examine theory, correlations, effective weights and component exclusion.",
+      "objection": "Low correlation also does not establish validity or independence."
+    },
+    "es": {
+      "q": "¿Por qué merece atención una alta correlación entre dimensiones?",
+      "a": "Una alta correlación puede indicar mecanismos compartidos o redundancia. Examine teoría, correlaciones, pesos efectivos y exclusión de componentes.",
+      "objection": "Una baja correlación tampoco demuestra validez o independencia."
+    },
+    "fr": {
+      "q": "Pourquoi une forte corrélation entre dimensions mérite-t-elle attention ?",
+      "a": "Une forte corrélation peut indiquer des mécanismes partagés ou une redondance. Examinez théorie, corrélations, pondérations effectives et exclusion de composantes.",
+      "objection": "Une faible corrélation ne prouve pas non plus la validité ou l’indépendance."
+    },
+    "zh": {
+      "q": "为什么维度间高相关值得关注？",
+      "a": "高相关可能意味着共同机制或冗余。应检查理论、相关系数、有效权重及删除组成部分的结果。",
+      "objection": "低相关同样不能证明效度或独立性。"
+    },
+    "hi": {
+      "q": "आयामों के बीच उच्च सहसंबंध क्यों महत्वपूर्ण है?",
+      "a": "उच्च सहसंबंध साझा तंत्र या पुनरावृत्ति का संकेत दे सकता है। सिद्धांत, सहसंबंध, प्रभावी भार और घटक हटाने की जाँच करें।",
+      "objection": "कम सहसंबंध भी वैधता या स्वतंत्रता सिद्ध नहीं करता।"
+    },
+    "ar": {
+      "q": "لماذا يستحق الارتباط المرتفع بين الأبعاد الاهتمام؟",
+      "a": "قد يشير إلى آليات مشتركة أو تكرار. افحص النظرية والارتباطات والأوزان الفعلية واستبعاد المكونات.",
+      "objection": "كما لا يثبت الارتباط المنخفض الصلاحية أو الاستقلال."
+    },
+    "bn": {
+      "q": "মাত্রাগুলির উচ্চ সহসম্পর্ক কেন গুরুত্বপূর্ণ?",
+      "a": "উচ্চ সহসম্পর্ক যৌথ প্রক্রিয়া বা পুনরাবৃত্তি নির্দেশ করতে পারে। তত্ত্ব, সহসম্পর্ক, কার্যকর ওজন ও উপাদান বাদ দেওয়া পরীক্ষা করুন।",
+      "objection": "কম সহসম্পর্কও বৈধতা বা স্বাধীনতা প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Mengapa korelasi tinggi antardimensi perlu diperhatikan?",
+      "a": "Korelasi tinggi dapat menunjukkan mekanisme bersama atau redundansi. Periksa teori, korelasi, bobot efektif dan penghapusan komponen.",
+      "objection": "Korelasi rendah juga tidak membuktikan validitas atau independensi."
+    },
+    "ur": {
+      "q": "ابعاد کے درمیان زیادہ ارتباط توجہ کیوں چاہتا ہے؟",
+      "a": "زیادہ ارتباط مشترک عمل یا تکرار ظاہر کر سکتا ہے۔ نظریہ، ارتباط، مؤثر اوزان اور اجزا کا اخراج جانچیں۔",
+      "objection": "کم ارتباط بھی صحت یا آزادی ثابت نہیں کرتا۔"
+    }
+  },
+  "M128": {
+    "pt-PT": {
+      "q": "Qual é a diferença entre peso nominal e influência efetiva?",
+      "a": "O peso nominal é o coeficiente de agregação. A influência na dispersão depende também das variâncias e covariâncias dos componentes.",
+      "objection": "A influência estatística não equivale a prioridade económica ou política."
+    },
+    "en-US": {
+      "q": "What is the difference between nominal weight and effective influence?",
+      "a": "The nominal weight is the aggregation coefficient. Influence on dispersion also depends on the variances and covariances of components.",
+      "objection": "Statistical influence is not equivalent to economic or policy priority."
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia entre peso nominal e influencia efectiva?",
+      "a": "El peso nominal es el coeficiente de agregación. La influencia en la dispersión depende también de las varianzas y covarianzas de los componentes.",
+      "objection": "Influencia estadística no equivale a prioridad económica o política."
+    },
+    "fr": {
+      "q": "Quelle différence entre poids nominal et influence effective ?",
+      "a": "Le poids nominal est le coefficient d’agrégation. L’influence sur la dispersion dépend aussi des variances et covariances des composantes.",
+      "objection": "L’influence statistique n’équivaut pas à une priorité économique ou politique."
+    },
+    "zh": {
+      "q": "名义权重与实际影响有何区别？",
+      "a": "名义权重是聚合系数。对离散程度的影响还取决于组成部分的方差和协方差。",
+      "objection": "统计影响不等于经济或政策优先级。"
+    },
+    "hi": {
+      "q": "नाममात्र भार और प्रभावी प्रभाव में क्या अंतर है?",
+      "a": "नाममात्र भार समूहन गुणांक है। प्रसार पर प्रभाव घटकों के विचरण और सहविचरण पर भी निर्भर करता है।",
+      "objection": "सांख्यिकीय प्रभाव आर्थिक या नीतिगत प्राथमिकता के समान नहीं है।"
+    },
+    "ar": {
+      "q": "ما الفرق بين الوزن الاسمي والتأثير الفعلي؟",
+      "a": "الوزن الاسمي هو معامل التجميع. ويعتمد التأثير في التشتت أيضاً على تباينات المكونات وتغايراتها.",
+      "objection": "لا يعادل التأثير الإحصائي أولوية اقتصادية أو سياسية."
+    },
+    "bn": {
+      "q": "নামমাত্র ওজন ও কার্যকর প্রভাবের পার্থক্য কী?",
+      "a": "নামমাত্র ওজন সমষ্টিকরণের সহগ। বিচ্ছুরণের ওপর প্রভাব উপাদানের ভ্যারিয়েন্স ও কোভ্যারিয়েন্সের ওপরও নির্ভর করে।",
+      "objection": "পরিসংখ্যানগত প্রভাব অর্থনৈতিক বা নীতিগত অগ্রাধিকারের সমান নয়।"
+    },
+    "id": {
+      "q": "Apa perbedaan bobot nominal dan pengaruh efektif?",
+      "a": "Bobot nominal merupakan koefisien agregasi. Pengaruh pada dispersi juga bergantung pada varians dan kovarians komponen.",
+      "objection": "Pengaruh statistik tidak sama dengan prioritas ekonomi atau kebijakan."
+    },
+    "ur": {
+      "q": "اسمی وزن اور مؤثر اثر میں کیا فرق ہے؟",
+      "a": "اسمی وزن تجمیع کا عددی عامل ہے۔ پھیلاؤ پر اثر اجزا کے تغیرات اور مشترک تغیرات پر بھی منحصر ہے۔",
+      "objection": "شماریاتی اثر معاشی یا پالیسی ترجیح کے برابر نہیں۔"
+    }
+  }
+});
