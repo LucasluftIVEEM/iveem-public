@@ -8739,7 +8739,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "IVEEM由Lucas Luft在UEPG经济学本科毕业论文（2026）中开发，导师为Augusta Pelinski Raiher教授，旨在研究巴拉那州399个市镇在2006至2023年间的结构性经济脆弱性。分析单位为市镇—年份。",
     "hi": "IVEEM का विकास Lucas Luft ने UEPG में अर्थशास्त्र के स्नातक शोध-प्रबंध (2026) में प्रोफेसर Augusta Pelinski Raiher के मार्गदर्शन में किया, ताकि 2006 से 2023 के बीच पराना की 399 नगरपालिकाओं की संरचनात्मक आर्थिक संवेदनशीलता का अध्ययन किया जा सके। विश्लेषण की इकाई नगरपालिका-वर्ष है।",
     "ar": "طوّر Lucas Luft مؤشر IVEEM في بحث تخرجه في الاقتصاد بجامعة UEPG عام 2026، بإشراف الأستاذة Augusta Pelinski Raiher، لدراسة الهشاشة الاقتصادية الهيكلية في 399 بلدية في بارانا بين 2006 و2023. وحدة التحليل هي البلدية والسنة.",
-    "id": "IVEEM dikembangkan oleh Lucas Luft dalam skripsi sarjana Ekonomi di UEPG (2026), dibimbing Profesor Augusta Pelinski Raiher, untuk mempelajari kerentanan ekonomi struktural 399 munisipalitas Paraná antara 2006 dan 2023. Unit analisisnya adalah munisipalitas-tahun."
+    "id": "IVEEM dikembangkan oleh Lucas Luft dalam skripsi sarjana Ekonomi di UEPG (2026), dibimbing Profesor Augusta Pelinski Raiher, untuk mempelajari kerentanan ekonomi struktural 399 munisipalitas Paraná antara 2006 dan 2023. Unit analisisnya adalah munisipalitas-tahun.",
+    "bn": "Lucas Luft UEPG-তে অর্থনীতির স্নাতক গবেষণাপত্রে (2026), অধ্যাপক Augusta Pelinski Raiher-এর তত্ত্বাবধানে IVEEM তৈরি করেন, 2006 থেকে 2023 পর্যন্ত পারানার 399টি পৌরসভার কাঠামোগত অর্থনৈতিক ভঙ্গুরতা অধ্যয়নের জন্য। বিশ্লেষণের একক পৌরসভা-বছর।",
+    "ur": "Lucas Luft نے UEPG میں معاشیات کے انڈرگریجویٹ تحقیقی مقالے (2026) میں پروفیسر Augusta Pelinski Raiher کی نگرانی میں IVEEM تیار کیا، تاکہ 2006 سے 2023 تک پارانا کی 399 بلدیات کی ساختی معاشی کمزوری کا مطالعہ ہو۔ تجزیے کی اکائی بلدیہ-سال ہے۔"
   },
   "Uma economia municipal pode depender fortemente de uma única atividade ou distribuir seus empregos entre várias. Se uma atividade dominante sofrer um choque, a concentração pode aumentar a exposição do mercado de trabalho local. A CP mede essa concentração entre divisões econômicas, usando o índice Herfindahl-Hirschman (HHI). Ela não mede diretamente o impacto de uma crise.": {
     "es": "Una economía municipal puede depender mucho de una sola actividad o distribuir sus empleos entre varias. Si una actividad dominante sufre un choque, la concentración puede aumentar la exposición del mercado laboral local. La CP mide esa concentración entre divisiones económicas mediante el índice Herfindahl-Hirschman (HHI). No mide directamente el impacto de una crisis.",
@@ -8747,7 +8749,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "市镇经济可能高度依赖单一活动，也可能将就业分布于多种活动。若主导活动受到冲击，集中程度可能增加当地劳动力市场的暴露程度。CP利用赫芬达尔—赫希曼指数（HHI）衡量经济行业大类之间的集中程度。它不直接衡量危机影响。",
     "hi": "नगरपालिका की अर्थव्यवस्था किसी एक गतिविधि पर अत्यधिक निर्भर हो सकती है या रोजगार कई गतिविधियों में वितरित कर सकती है। प्रमुख गतिविधि पर झटका लगने से संकेंद्रण स्थानीय श्रम बाजार का अनावरण बढ़ा सकता है। CP हर्फिंडाल-हिर्शमन सूचकांक (HHI) द्वारा आर्थिक प्रभागों के बीच यह संकेंद्रण मापता है। यह संकट के प्रभाव को सीधे नहीं मापता।",
     "ar": "قد يعتمد اقتصاد البلدية بشدة على نشاط واحد أو يوزع الوظائف على عدة أنشطة. وإذا تعرض نشاط مهيمن لصدمة، فقد يزيد التركز تعرض سوق العمل المحلي. يقيس CP هذا التركز بين الأقسام الاقتصادية باستخدام مؤشر هيرفندال-هيرشمان (HHI). ولا يقيس أثر الأزمة مباشرة.",
-    "id": "Ekonomi daerah dapat sangat bergantung pada satu kegiatan atau mendistribusikan pekerjaan ke beberapa kegiatan. Jika kegiatan dominan terkena guncangan, konsentrasi dapat meningkatkan paparan pasar kerja lokal. CP mengukur konsentrasi antar divisi ekonomi menggunakan indeks Herfindahl-Hirschman (HHI). CP tidak langsung mengukur dampak krisis."
+    "id": "Ekonomi daerah dapat sangat bergantung pada satu kegiatan atau mendistribusikan pekerjaan ke beberapa kegiatan. Jika kegiatan dominan terkena guncangan, konsentrasi dapat meningkatkan paparan pasar kerja lokal. CP mengukur konsentrasi antar divisi ekonomi menggunakan indeks Herfindahl-Hirschman (HHI). CP tidak langsung mengukur dampak krisis.",
+    "bn": "পৌর অর্থনীতি একটি কার্যক্রমের ওপর ব্যাপকভাবে নির্ভর করতে পারে বা একাধিক কার্যক্রমে কর্মসংস্থান বণ্টন করতে পারে। প্রভাবশালী কার্যক্রমে অভিঘাত এলে কেন্দ্রীভবন স্থানীয় শ্রমবাজারের বাহ্যিক প্রভাবের সংস্পর্শ বাড়াতে পারে। CP হারফিন্ডাল-হার্শম্যান সূচক (HHI) দিয়ে অর্থনৈতিক বিভাগগুলির মধ্যে এই কেন্দ্রীভবন মাপে। এটি সংকটের প্রভাব সরাসরি মাপে না।",
+    "ur": "بلدیاتی معیشت ایک سرگرمی پر بہت زیادہ منحصر ہو سکتی ہے یا روزگار کئی سرگرمیوں میں تقسیم کر سکتی ہے۔ غالب سرگرمی کو جھٹکا لگے تو ارتکاز مقامی لیبر مارکیٹ کو زیادہ متاثر ہونے کی زد میں لا سکتا ہے۔ CP معاشی شعبوں کے درمیان اس ارتکاز کو ہرفنڈال-ہرشمن اشاریے (HHI) سے ناپتا ہے۔ یہ بحران کے اثر کو براہ راست نہیں ناپتا۔"
   },
   "o estoque de vínculos formais ativos na divisão s da CNAE 2.0 e E o estoque total elegível, excluída a divisão 84. A soma considera as 86 divisões elegíveis, inclusive as com participação zero.": {
     "es": "el número de relaciones laborales formales activas en la división s de la CNAE 2.0 y E el total elegible, excluida la división 84. La suma incluye las 86 divisiones elegibles, incluso aquellas con participación cero.",
@@ -8755,7 +8759,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "CNAE 2.0行业大类s的在岗正规就业关系存量，E为符合条件的总存量，不包括大类84。求和涵盖86个符合条件的大类，包括占比为零的类别。",
     "hi": "CNAE 2.0 के प्रभाग s में सक्रिय औपचारिक रोजगार संबंधों का स्टॉक और E कुल पात्र स्टॉक है, जिसमें प्रभाग 84 शामिल नहीं है। योग में सभी 86 पात्र प्रभाग शामिल हैं, जिनका हिस्सा शून्य है वे भी।",
     "ar": "رصيد علاقات العمل الرسمية النشطة في القسم s من CNAE 2.0، وE هو إجمالي الرصيد المؤهل باستثناء القسم 84. ويشمل المجموع الأقسام المؤهلة البالغ عددها 86، بما فيها الأقسام ذات الحصة الصفرية.",
-    "id": "stok hubungan kerja formal aktif pada divisi s CNAE 2.0 dan E adalah total stok yang memenuhi syarat, tanpa divisi 84. Penjumlahan mencakup 86 divisi yang memenuhi syarat, termasuk divisi dengan bagian nol."
+    "id": "stok hubungan kerja formal aktif pada divisi s CNAE 2.0 dan E adalah total stok yang memenuhi syarat, tanpa divisi 84. Penjumlahan mencakup 86 divisi yang memenuhi syarat, termasuk divisi dengan bagian nol.",
+    "bn": "CNAE 2.0-এর s বিভাগে সক্রিয় আনুষ্ঠানিক কর্মসংস্থান সম্পর্কের সংখ্যা এবং E হলো মোট যোগ্য সংখ্যা, বিভাগ 84 বাদে। যোগফলে 86টি যোগ্য বিভাগ রয়েছে, শূন্য অংশবিশিষ্ট বিভাগগুলিও।",
+    "ur": "CNAE 2.0 کے شعبے s میں فعال رسمی روزگاری تعلقات کی تعداد، اور E اہل تعلقات کی کل تعداد ہے، شعبہ 84 کو چھوڑ کر۔ مجموعے میں تمام 86 اہل شعبے شامل ہیں، بشمول صفر حصے والے۔"
   },
   "Usam-se limites teóricos, não mínimos e máximos anuais observados. CP próxima de um indica concentração do emprego formal em poucas divisões; não mede participação de cada atividade no PIB. Fonte: RAIS/MTE.": {
     "es": "Se utilizan límites teóricos, no los mínimos y máximos anuales observados. Una CP cercana a uno indica concentración del empleo formal en pocas divisiones; no mide la participación de cada actividad en el PIB. Fuente: RAIS/MTE.",
@@ -8763,7 +8769,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "采用理论边界，而非观察到的年度最小值和最大值。CP接近一意味着正规就业集中于少数行业大类；它不衡量各活动占GDP（PIB）的比重。来源：RAIS/MTE。",
     "hi": "सैद्धांतिक सीमाएँ उपयोग होती हैं, न कि देखे गए वार्षिक न्यूनतम और अधिकतम। CP का एक के निकट होना कुछ प्रभागों में औपचारिक रोजगार का संकेंद्रण बताता है; यह GDP (PIB) में प्रत्येक गतिविधि का हिस्सा नहीं मापता। स्रोत: RAIS/MTE।",
     "ar": "تُستخدم الحدود النظرية لا القيم الدنيا والعليا السنوية المرصودة. ويشير اقتراب CP من الواحد إلى تركز العمل الرسمي في أقسام قليلة؛ ولا يقيس حصة كل نشاط في الناتج المحلي الإجمالي (PIB). المصدر: RAIS/MTE.",
-    "id": "Batas teoretis digunakan, bukan minimum dan maksimum tahunan yang diamati. CP mendekati satu menunjukkan konsentrasi pekerjaan formal pada sedikit divisi; CP tidak mengukur bagian setiap kegiatan dalam PDB (PIB). Sumber: RAIS/MTE."
+    "id": "Batas teoretis digunakan, bukan minimum dan maksimum tahunan yang diamati. CP mendekati satu menunjukkan konsentrasi pekerjaan formal pada sedikit divisi; CP tidak mengukur bagian setiap kegiatan dalam PDB (PIB). Sumber: RAIS/MTE.",
+    "bn": "পর্যবেক্ষিত বার্ষিক সর্বনিম্ন ও সর্বোচ্চ নয়, তাত্ত্বিক সীমা ব্যবহার করা হয়। CP একের কাছাকাছি হলে আনুষ্ঠানিক কর্মসংস্থান অল্প কয়েকটি বিভাগে কেন্দ্রীভূত; এটি GDP (PIB)-তে প্রতিটি কার্যক্রমের অংশ মাপে না। উৎস: RAIS/MTE।",
+    "ur": "نظریاتی حدود استعمال ہوتی ہیں، مشاہدہ شدہ سالانہ کم سے کم اور زیادہ سے زیادہ نہیں۔ CP کا ایک کے قریب ہونا چند شعبوں میں رسمی روزگار کا ارتکاز ظاہر کرتا ہے؛ یہ GDP (PIB) میں ہر سرگرمی کا حصہ نہیں ناپتا۔ ماخذ: RAIS/MTE۔"
   },
   "Imagine 100 vínculos elegíveis: 50 em uma atividade e 50 em outra; as demais divisões não têm vínculos. As participações são 0,5 e 0,5.": {
     "es": "Imagine 100 relaciones laborales elegibles: 50 en una actividad y 50 en otra; las demás divisiones no tienen relaciones laborales. Las proporciones son 0,5 y 0,5.",
@@ -8771,7 +8779,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "假设有100个符合条件的就业关系：50个属于一种活动，50个属于另一种活动；其余行业大类没有就业关系。占比分别为0,5和0,5。",
     "hi": "मान लें 100 पात्र रोजगार संबंध हैं: 50 एक गतिविधि में और 50 दूसरी में; शेष प्रभागों में कोई रोजगार संबंध नहीं है। हिस्से 0,5 और 0,5 हैं।",
     "ar": "لنفترض وجود 100 علاقة عمل مؤهلة: 50 في نشاط و50 في نشاط آخر، ولا توجد علاقات عمل في الأقسام المتبقية. الحصتان هما 0,5 و0,5.",
-    "id": "Bayangkan 100 hubungan kerja yang memenuhi syarat: 50 pada satu kegiatan dan 50 pada kegiatan lain; divisi lainnya tidak memiliki hubungan kerja. Bagiannya adalah 0,5 dan 0,5."
+    "id": "Bayangkan 100 hubungan kerja yang memenuhi syarat: 50 pada satu kegiatan dan 50 pada kegiatan lain; divisi lainnya tidak memiliki hubungan kerja. Bagiannya adalah 0,5 dan 0,5.",
+    "bn": "ধরা যাক 100টি যোগ্য কর্মসংস্থান সম্পর্ক রয়েছে: 50টি একটি কার্যক্রমে এবং 50টি অন্যটিতে; বাকি বিভাগগুলিতে কোনো সম্পর্ক নেই। অংশগুলি 0,5 ও 0,5।",
+    "ur": "فرض کریں 100 اہل روزگاری تعلقات ہیں: 50 ایک سرگرمی میں اور 50 دوسری میں؛ باقی شعبوں میں کوئی تعلق نہیں۔ حصے 0,5 اور 0,5 ہیں۔"
   },
   "Se todos os vínculos estivessem em uma só divisão, CP = 1. Se fossem igualmente distribuídos pelas 86 divisões, CP = 0.": {
     "es": "Si todas las relaciones laborales estuvieran en una sola división, CP = 1. Si estuvieran distribuidas de manera uniforme entre las 86 divisiones, CP = 0.",
@@ -8779,7 +8789,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "若所有就业关系集中在一个行业大类，CP = 1。若均匀分布于86个大类，CP = 0。",
     "hi": "यदि सभी रोजगार संबंध एक प्रभाग में हों, CP = 1। यदि वे 86 प्रभागों में समान रूप से वितरित हों, CP = 0।",
     "ar": "إذا كانت جميع علاقات العمل في قسم واحد، فإن CP = 1. وإذا توزعت بالتساوي على 86 قسماً، فإن CP = 0.",
-    "id": "Jika seluruh hubungan kerja berada dalam satu divisi, CP = 1. Jika terdistribusi merata pada 86 divisi, CP = 0."
+    "id": "Jika seluruh hubungan kerja berada dalam satu divisi, CP = 1. Jika terdistribusi merata pada 86 divisi, CP = 0.",
+    "bn": "সব কর্মসংস্থান সম্পর্ক একটি বিভাগে থাকলে CP = 1। 86টি বিভাগে সমানভাবে বণ্টিত হলে CP = 0।",
+    "ur": "تمام تعلقات ایک شعبے میں ہوں تو CP = 1۔ اگر 86 شعبوں میں یکساں تقسیم ہوں تو CP = 0۔"
   },
   "Um valor maior indica maior concentração medida; um valor menor indica maior dispersão dos vínculos. Nenhum dos dois representa diretamente a probabilidade de uma crise.": {
     "es": "Un valor mayor indica mayor concentración medida; un valor menor indica mayor dispersión de las relaciones laborales. Ninguno representa directamente la probabilidad de una crisis.",
@@ -8787,7 +8799,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "数值越高，测得的集中程度越高；数值越低，就业关系越分散。两者均不直接代表危机发生概率。",
     "hi": "अधिक मान अधिक मापे गए संकेंद्रण को दर्शाता है; कम मान रोजगार संबंधों के अधिक फैलाव को दर्शाता है। कोई भी सीधे संकट की संभावना नहीं दर्शाता।",
     "ar": "تشير القيمة الأعلى إلى تركز مقاس أكبر، وتشير القيمة الأقل إلى تشتت أكبر لعلاقات العمل. ولا تمثل أي منهما احتمال الأزمة مباشرة.",
-    "id": "Nilai lebih tinggi menunjukkan konsentrasi terukur lebih besar; nilai lebih rendah menunjukkan hubungan kerja lebih tersebar. Keduanya tidak langsung menunjukkan probabilitas krisis."
+    "id": "Nilai lebih tinggi menunjukkan konsentrasi terukur lebih besar; nilai lebih rendah menunjukkan hubungan kerja lebih tersebar. Keduanya tidak langsung menunjukkan probabilitas krisis.",
+    "bn": "উচ্চ মান অধিক পরিমাপিত কেন্দ্রীভবন নির্দেশ করে; কম মান কর্মসংস্থান সম্পর্কের বেশি বিচ্ছুরণ নির্দেশ করে। কোনোটিই সংকটের সম্ভাবনা সরাসরি নির্দেশ করে না।",
+    "ur": "زیادہ قدر زیادہ پیمائش شدہ ارتکاز، اور کم قدر روزگاری تعلقات کا زیادہ پھیلاؤ ظاہر کرتی ہے۔ دونوں میں سے کوئی بحران کا امکان براہ راست ظاہر نہیں کرتی۔"
   },
   "A RAIS mede vínculos formais, não toda a ocupação ou o PIB. Especialização pode coexistir com alta produtividade e economias de aglomeração. A mudança RAIS/eSocial exige cautela nas comparações de 2022–2023.": {
     "es": "La RAIS mide relaciones laborales formales, no todo el empleo ni el PIB. La especialización puede coexistir con alta productividad y economías de aglomeración. El cambio RAIS/eSocial exige cautela en las comparaciones de 2022–2023.",
@@ -8795,7 +8809,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "RAIS衡量正规就业关系，而非全部就业或GDP（PIB）。专业化可以与高生产率及集聚经济并存。RAIS/eSocial转换要求谨慎比较2022–2023年的结果。",
     "hi": "RAIS औपचारिक रोजगार संबंध मापता है, पूरा रोजगार या GDP (PIB) नहीं। विशेषज्ञता उच्च उत्पादकता और समूहन की अर्थव्यवस्थाओं के साथ हो सकती है। RAIS/eSocial परिवर्तन के कारण 2022–2023 की तुलनाओं में सावधानी चाहिए।",
     "ar": "تقيس RAIS علاقات العمل الرسمية، لا مجموع العمالة أو الناتج المحلي الإجمالي (PIB). وقد يتعايش التخصص مع ارتفاع الإنتاجية واقتصادات التكتل. ويقتضي تغير RAIS/eSocial الحذر في مقارنات 2022–2023.",
-    "id": "RAIS mengukur hubungan kerja formal, bukan seluruh pekerjaan atau PDB (PIB). Spesialisasi dapat berjalan bersama produktivitas tinggi dan ekonomi aglomerasi. Perubahan RAIS/eSocial menuntut kehati-hatian dalam perbandingan 2022–2023."
+    "id": "RAIS mengukur hubungan kerja formal, bukan seluruh pekerjaan atau PDB (PIB). Spesialisasi dapat berjalan bersama produktivitas tinggi dan ekonomi aglomerasi. Perubahan RAIS/eSocial menuntut kehati-hatian dalam perbandingan 2022–2023.",
+    "bn": "RAIS আনুষ্ঠানিক কর্মসংস্থান সম্পর্ক মাপে, সব কর্মসংস্থান বা GDP (PIB) নয়। বিশেষায়ন উচ্চ উৎপাদনশীলতা ও সমাবেশজনিত অর্থনৈতিক সুবিধার সঙ্গে সহাবস্থান করতে পারে। RAIS/eSocial পরিবর্তনের কারণে 2022–2023 সালের তুলনায় সতর্কতা দরকার।",
+    "ur": "RAIS رسمی روزگاری تعلقات ناپتا ہے، تمام روزگار یا GDP (PIB) نہیں۔ تخصص زیادہ پیداواریت اور معاشی اجتماع کے فوائد کے ساتھ موجود ہو سکتا ہے۔ RAIS/eSocial کی تبدیلی 2022–2023 کے موازنوں میں احتیاط کا تقاضا کرتی ہے۔"
   },
   "Municípios financiam serviços públicos com receitas tributárias próprias e outras receitas correntes, incluindo transferências. A FF procura representar a autonomia tributária relativa: quanto menor a parcela tributária própria, maior o escore de fragilidade na especificação adotada.": {
     "es": "Los municipios financian servicios públicos con ingresos tributarios propios y otros ingresos corrientes, incluidas transferencias. La FF busca representar la autonomía tributaria relativa: cuanto menor es la parte tributaria propia, mayor es la puntuación de fragilidad en la especificación adoptada.",
@@ -8803,7 +8819,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "市镇利用自有税收和包括转移支付在内的其他经常性收入资助公共服务。FF旨在反映相对税收自主性：在所采用的设定下，自有税收占比越低，财政脆弱性得分越高。",
     "hi": "नगरपालिकाएँ स्वयं के कर राजस्व तथा हस्तांतरण सहित अन्य चालू राजस्व से सार्वजनिक सेवाओं का वित्तपोषण करती हैं। FF सापेक्ष कर स्वायत्तता को दर्शाने का प्रयास करता है: अपनाए गए विनिर्देश में स्वयं के करों का हिस्सा जितना कम, कमजोरी का स्कोर उतना अधिक।",
     "ar": "تمول البلديات الخدمات العامة من الإيرادات الضريبية الذاتية والإيرادات الجارية الأخرى، ومنها التحويلات. ويسعى FF إلى تمثيل الاستقلالية الضريبية النسبية: كلما انخفضت حصة الضرائب الذاتية ارتفعت درجة الهشاشة وفق المواصفات المعتمدة.",
-    "id": "Munisipalitas membiayai layanan publik dengan pendapatan pajak sendiri dan pendapatan berjalan lain, termasuk transfer. FF bertujuan menggambarkan otonomi pajak relatif: semakin rendah bagian pajak sendiri, semakin tinggi skor kerapuhan dalam spesifikasi yang digunakan."
+    "id": "Munisipalitas membiayai layanan publik dengan pendapatan pajak sendiri dan pendapatan berjalan lain, termasuk transfer. FF bertujuan menggambarkan otonomi pajak relatif: semakin rendah bagian pajak sendiri, semakin tinggi skor kerapuhan dalam spesifikasi yang digunakan.",
+    "bn": "পৌরসভাগুলি নিজস্ব কর রাজস্ব এবং হস্তান্তরসহ অন্যান্য চলতি রাজস্ব দিয়ে জনসেবার অর্থায়ন করে। FF আপেক্ষিক কর স্বায়ত্তশাসন বোঝাতে চায়: গৃহীত নির্দিষ্টকরণে নিজস্ব করের অংশ যত কম, ভঙ্গুরতার স্কোর তত বেশি।",
+    "ur": "بلدیات اپنی ٹیکس آمدنی اور منتقلیوں سمیت دیگر جاری آمدنی سے عوامی خدمات کی مالی فراہمی کرتی ہیں۔ FF نسبتی ٹیکس خودمختاری ظاہر کرنا چاہتا ہے: اختیار کردہ تخصیص میں اپنے ٹیکسوں کا حصہ جتنا کم، کمزوری کا اسکور اتنا زیادہ۔"
   },
   "RT é a receita tributária realizada e RC a receita corrente realizada, em reais, conforme a classificação e os tratamentos da pesquisa. O indicador representa uma proxy inversa de autonomia tributária. Transferências podem estabilizar as finanças locais; FF não implica insolvência nem demonstra efeito causal sobre perdas. Fontes: FINBRA/SICONFI. A mudança contábil em 2018, divergências documentais e tratamentos de valores exigem notas específicas.": {
     "es": "RT son los ingresos tributarios realizados y RC los ingresos corrientes realizados, en reales brasileños, conforme a la clasificación y los tratamientos de la investigación. El indicador es una medida aproximada inversa de la autonomía tributaria. Las transferencias pueden estabilizar las finanzas locales; FF no implica insolvencia ni demuestra un efecto causal sobre las pérdidas. Fuentes: FINBRA/SICONFI. El cambio contable de 2018, las discrepancias documentales y los tratamientos de valores requieren notas específicas.",
@@ -8811,7 +8829,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "RT为实际税收收入，RC为实际经常性收入，以巴西雷亚尔计，遵循研究分类和处理规则。该指标是税收自主性的反向代理测度。转移支付可以稳定地方财政；FF不意味着资不抵债，也不能证明对损失的因果效应。来源：FINBRA/SICONFI。2018年会计变化、文件差异和数值处理需要专门说明。",
     "hi": "RT वास्तविक प्राप्त कर राजस्व और RC वास्तविक प्राप्त चालू राजस्व है, ब्राजीली रियाल में, अध्ययन की वर्गीकरण और प्रसंस्करण पद्धति के अनुसार। संकेतक कर स्वायत्तता का विपरीत प्रॉक्सी है। हस्तांतरण स्थानीय वित्त को स्थिर कर सकते हैं; FF दिवालियापन नहीं बताता और नुकसान पर कारणात्मक प्रभाव सिद्ध नहीं करता। स्रोत: FINBRA/SICONFI। 2018 के लेखांकन बदलाव, दस्तावेजी असंगतियों और मानों के प्रसंस्करण पर विशेष टिप्पणियाँ आवश्यक हैं।",
     "ar": "RT هي الإيرادات الضريبية المحصلة، وRC هي الإيرادات الجارية المحصلة، بالريال البرازيلي، وفق تصنيف الدراسة ومعالجاتها. والمؤشر مقياس تقريبي عكسي للاستقلالية الضريبية. وقد تثبت التحويلات المالية المحلية؛ ولا يعني FF الإعسار ولا يثبت أثراً سببياً على الخسائر. المصادر: FINBRA/SICONFI. ويستلزم التغير المحاسبي في 2018 والتباينات الوثائقية ومعالجة القيم ملاحظات خاصة.",
-    "id": "RT adalah realisasi pendapatan pajak dan RC adalah realisasi pendapatan berjalan, dalam real Brasil, sesuai klasifikasi dan pengolahan penelitian. Indikator merupakan proksi terbalik otonomi pajak. Transfer dapat menstabilkan keuangan daerah; FF tidak berarti insolvensi dan tidak membuktikan efek kausal terhadap kerugian. Sumber: FINBRA/SICONFI. Perubahan akuntansi pada 2018, perbedaan dokumen, dan pengolahan nilai memerlukan catatan khusus."
+    "id": "RT adalah realisasi pendapatan pajak dan RC adalah realisasi pendapatan berjalan, dalam real Brasil, sesuai klasifikasi dan pengolahan penelitian. Indikator merupakan proksi terbalik otonomi pajak. Transfer dapat menstabilkan keuangan daerah; FF tidak berarti insolvensi dan tidak membuktikan efek kausal terhadap kerugian. Sumber: FINBRA/SICONFI. Perubahan akuntansi pada 2018, perbedaan dokumen, dan pengolahan nilai memerlukan catatan khusus.",
+    "bn": "RT বাস্তবে প্রাপ্ত কর রাজস্ব এবং RC বাস্তবে প্রাপ্ত চলতি রাজস্ব, ব্রাজিলীয় রিয়ালে, গবেষণার শ্রেণিবিন্যাস ও প্রক্রিয়াকরণ অনুযায়ী। সূচক কর স্বায়ত্তশাসনের বিপরীত প্রক্সি। হস্তান্তর স্থানীয় অর্থব্যবস্থা স্থিতিশীল করতে পারে; FF দেউলিয়াত্ব বোঝায় না বা ক্ষতির ওপর কার্যকারণ প্রভাব প্রমাণ করে না। উৎস: FINBRA/SICONFI। 2018 সালের হিসাবরক্ষণ পরিবর্তন, নথির অমিল ও মান প্রক্রিয়াকরণের জন্য নির্দিষ্ট টীকা দরকার।",
+    "ur": "RT وصول شدہ ٹیکس آمدنی اور RC وصول شدہ جاری آمدنی ہے، برازیلی ریال میں، تحقیق کی درجہ بندی اور پراسیسنگ کے مطابق۔ اشاریہ ٹیکس خودمختاری کا معکوس تقریبی پیمانہ ہے۔ منتقلیاں مقامی مالیات کو مستحکم کر سکتی ہیں؛ FF عدم ادائیگی کی صلاحیت کا ثبوت نہیں اور نقصانات پر سببی اثر ثابت نہیں کرتا۔ ذرائع: FINBRA/SICONFI۔ 2018 کی حسابداری تبدیلی، دستاویزی اختلافات اور اقدار کی پراسیسنگ کے لیے مخصوص نوٹس درکار ہیں۔"
   },
   "Um município tem R$ 20 milhões de receita tributária e R$ 100 milhões de receita corrente.": {
     "es": "Un municipio tiene R$ 20 millones de ingresos tributarios y R$ 100 millones de ingresos corrientes.",
@@ -8819,7 +8839,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "某市镇拥有R$ 20百万税收收入和R$ 100百万经常性收入。",
     "hi": "एक नगरपालिका का कर राजस्व R$ 20 मिलियन और चालू राजस्व R$ 100 मिलियन है।",
     "ar": "لدى بلدية إيرادات ضريبية قدرها R$ 20 مليوناً وإيرادات جارية قدرها R$ 100 مليون.",
-    "id": "Sebuah munisipalitas memiliki pendapatan pajak R$ 20 juta dan pendapatan berjalan R$ 100 juta."
+    "id": "Sebuah munisipalitas memiliki pendapatan pajak R$ 20 juta dan pendapatan berjalan R$ 100 juta.",
+    "bn": "একটি পৌরসভার কর রাজস্ব R$ 20 মিলিয়ন এবং চলতি রাজস্ব R$ 100 মিলিয়ন।",
+    "ur": "ایک بلدیہ کی ٹیکس آمدنی R$ 20 ملین اور جاری آمدنی R$ 100 ملین ہے۔"
   },
   "O escore indica que 80% das receitas correntes não são receita tributária própria segundo essa definição. Não significa que 80% sejam necessariamente transferências.": {
     "es": "La puntuación indica que el 80% de los ingresos corrientes no corresponde a ingresos tributarios propios según esa definición. No significa que el 80% sean necesariamente transferencias.",
@@ -8827,7 +8849,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "根据该定义，得分表明80%的经常性收入不属于自有税收收入。这并不意味着80%必然是转移支付。",
     "hi": "स्कोर बताता है कि इस परिभाषा के अनुसार 80% चालू राजस्व स्वयं का कर राजस्व नहीं है। इसका अर्थ नहीं कि 80% आवश्यक रूप से हस्तांतरण हैं।",
     "ar": "تشير الدرجة إلى أن 80% من الإيرادات الجارية ليست إيرادات ضريبية ذاتية وفق هذا التعريف. ولا يعني ذلك أن 80% منها تحويلات بالضرورة.",
-    "id": "Skor menunjukkan bahwa 80% pendapatan berjalan bukan pendapatan pajak sendiri menurut definisi tersebut. Ini tidak berarti 80% pasti merupakan transfer."
+    "id": "Skor menunjukkan bahwa 80% pendapatan berjalan bukan pendapatan pajak sendiri menurut definisi tersebut. Ini tidak berarti 80% pasti merupakan transfer.",
+    "bn": "এই সংজ্ঞা অনুযায়ী স্কোর নির্দেশ করে চলতি রাজস্বের 80% নিজস্ব কর রাজস্ব নয়। এর অর্থ এই নয় যে 80% অবশ্যই হস্তান্তর।",
+    "ur": "اسکور ظاہر کرتا ہے کہ اس تعریف کے مطابق جاری آمدنی کا 80% اپنی ٹیکس آمدنی نہیں۔ اس کا مطلب نہیں کہ 80% لازماً منتقلیاں ہیں۔"
   },
   "FF maior indica menor autonomia tributária relativa; FF menor indica maior autonomia. Não é medida direta de dívida, equilíbrio orçamentário ou eficiência administrativa.": {
     "es": "Una FF mayor indica menor autonomía tributaria relativa; una FF menor indica mayor autonomía. No mide directamente la deuda, el equilibrio presupuestario ni la eficiencia administrativa.",
@@ -8835,7 +8859,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "FF越高，相对税收自主性越低；FF越低，自主性越高。它不直接衡量债务、预算平衡或行政效率。",
     "hi": "अधिक FF कम सापेक्ष कर स्वायत्तता और कम FF अधिक स्वायत्तता दर्शाता है। यह ऋण, बजट संतुलन या प्रशासनिक दक्षता का प्रत्यक्ष माप नहीं है।",
     "ar": "يشير FF الأعلى إلى استقلالية ضريبية نسبية أقل، والأدنى إلى استقلالية أكبر. وهو ليس مقياساً مباشراً للدين أو التوازن الموازني أو الكفاءة الإدارية.",
-    "id": "FF lebih tinggi menunjukkan otonomi pajak relatif lebih rendah; FF lebih rendah menunjukkan otonomi lebih tinggi. Ini bukan ukuran langsung utang, keseimbangan anggaran, atau efisiensi administrasi."
+    "id": "FF lebih tinggi menunjukkan otonomi pajak relatif lebih rendah; FF lebih rendah menunjukkan otonomi lebih tinggi. Ini bukan ukuran langsung utang, keseimbangan anggaran, atau efisiensi administrasi.",
+    "bn": "উচ্চ FF কম আপেক্ষিক কর স্বায়ত্তশাসন এবং কম FF বেশি স্বায়ত্তশাসন নির্দেশ করে। এটি ঋণ, বাজেট ভারসাম্য বা প্রশাসনিক দক্ষতার সরাসরি পরিমাপ নয়।",
+    "ur": "زیادہ FF کم نسبتی ٹیکس خودمختاری اور کم FF زیادہ خودمختاری ظاہر کرتا ہے۔ یہ قرض، بجٹ توازن یا انتظامی کارکردگی کی براہ راست پیمائش نہیں۔"
   },
   "Transferências podem reduzir a volatilidade das receitas. Mudanças contábeis e interpolações podem afetar comparações; consulte os sinalizadores municipais e as limitações fiscais.": {
     "es": "Las transferencias pueden reducir la volatilidad de los ingresos. Los cambios contables y las interpolaciones pueden afectar a las comparaciones; consulte las alertas municipales y las limitaciones fiscales.",
@@ -8843,7 +8869,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "转移支付可能降低收入波动。会计变化和插值可能影响比较；请查看市镇数据标记及财政局限性。",
     "hi": "हस्तांतरण राजस्व की अस्थिरता कम कर सकते हैं। लेखांकन बदलाव और इंटरपोलेशन तुलना को प्रभावित कर सकते हैं; नगरपालिका डेटा संकेत और राजकोषीय सीमाएँ देखें।",
     "ar": "قد تقلل التحويلات تقلب الإيرادات. وقد تؤثر التغيرات المحاسبية والاستيفاءات في المقارنات؛ راجع علامات تنبيه البلديات والقيود المالية.",
-    "id": "Transfer dapat mengurangi volatilitas pendapatan. Perubahan akuntansi dan interpolasi dapat memengaruhi perbandingan; lihat penanda munisipalitas dan keterbatasan fiskal."
+    "id": "Transfer dapat mengurangi volatilitas pendapatan. Perubahan akuntansi dan interpolasi dapat memengaruhi perbandingan; lihat penanda munisipalitas dan keterbatasan fiskal.",
+    "bn": "হস্তান্তর রাজস্বের অস্থিরতা কমাতে পারে। হিসাবরক্ষণ পরিবর্তন ও ইন্টারপোলেশন তুলনা প্রভাবিত করতে পারে; পৌরসভার সতর্কতা চিহ্ন ও রাজস্বগত সীমাবদ্ধতা দেখুন।",
+    "ur": "منتقلیاں آمدنی میں اتار چڑھاؤ کم کر سکتی ہیں۔ حسابداری تبدیلیاں اور انٹرپولیشن موازنے کو متاثر کر سکتے ہیں؛ بلدیاتی انتباہی نشانات اور مالیاتی حدود دیکھیں۔"
   },
   "Atividades intensivas em conhecimento e tecnologia podem ampliar as possibilidades de aprendizado, inovação e adaptação produtiva. O indicador utiliza a composição dos vínculos formais como aproximação da sofisticação setorial, segundo a lista fixa de divisões da pesquisa. Não mede diretamente essas capacidades.": {
     "es": "Las actividades intensivas en conocimiento y tecnología pueden ampliar las posibilidades de aprendizaje, innovación y adaptación productiva. El indicador utiliza la composición de las relaciones laborales formales como aproximación a la sofisticación sectorial, según la lista fija de divisiones de la investigación. No mide directamente esas capacidades.",
@@ -8851,7 +8879,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "知识和技术密集型活动可能拓展学习、创新和生产适应的机会。根据研究固定的行业大类清单，该指标以正规就业关系的构成作为产业复杂程度的代理测度。它不直接衡量这些能力。",
     "hi": "ज्ञान और प्रौद्योगिकी-सघन गतिविधियाँ सीखने, नवाचार और उत्पादक अनुकूलन की संभावनाएँ बढ़ा सकती हैं। संकेतक अध्ययन की निश्चित प्रभाग सूची के अनुसार औपचारिक रोजगार संबंधों की संरचना को क्षेत्रगत परिष्कार के प्रॉक्सी के रूप में उपयोग करता है। यह इन क्षमताओं को सीधे नहीं मापता।",
     "ar": "قد توسع الأنشطة الكثيفة المعرفة والتكنولوجيا فرص التعلم والابتكار والتكيف الإنتاجي. ويستخدم المؤشر تركيب علاقات العمل الرسمية مقياساً تقريبياً للتطور القطاعي وفق قائمة الأقسام الثابتة في الدراسة. ولا يقيس هذه القدرات مباشرة.",
-    "id": "Kegiatan intensif pengetahuan dan teknologi dapat memperluas peluang pembelajaran, inovasi, dan adaptasi produksi. Indikator menggunakan komposisi hubungan kerja formal sebagai pendekatan kecanggihan sektoral, sesuai daftar divisi tetap penelitian. Indikator tidak langsung mengukur kemampuan itu."
+    "id": "Kegiatan intensif pengetahuan dan teknologi dapat memperluas peluang pembelajaran, inovasi, dan adaptasi produksi. Indikator menggunakan komposisi hubungan kerja formal sebagai pendekatan kecanggihan sektoral, sesuai daftar divisi tetap penelitian. Indikator tidak langsung mengukur kemampuan itu.",
+    "bn": "জ্ঞান ও প্রযুক্তিনির্ভর কার্যক্রম শিক্ষা, উদ্ভাবন ও উৎপাদনগত অভিযোজনের সম্ভাবনা বাড়াতে পারে। গবেষণার নির্দিষ্ট বিভাগ তালিকা অনুযায়ী সূচক আনুষ্ঠানিক কর্মসংস্থান সম্পর্কের গঠনকে খাতগত পরিশীলনের প্রক্সি হিসেবে ব্যবহার করে। এটি এসব ক্ষমতা সরাসরি মাপে না।",
+    "ur": "علم اور ٹیکنالوجی سے بھرپور سرگرمیاں سیکھنے، جدت اور پیداواری موافقت کے امکانات بڑھا سکتی ہیں۔ اشاریہ تحقیق کی مقررہ شعبہ جاتی فہرست کے مطابق رسمی روزگاری تعلقات کی ساخت کو شعبہ جاتی ترقی یافتگی کے تقریبی پیمانے کے طور پر استعمال کرتا ہے۔ یہ ان صلاحیتوں کو براہ راست نہیں ناپتا۔"
   },
   "corresponde aos vínculos nas 22 divisões classificadas como sofisticadas na pesquisa, e E ao emprego formal elegível (sem a divisão 84). A classificação mantém-se fixa no painel, inspirada na Eurostat e adaptada à CNAE 2.0.": {
     "es": "corresponde a las relaciones laborales en las 22 divisiones clasificadas como sofisticadas en la investigación, y E al empleo formal elegible (sin la división 84). La clasificación permanece fija en el panel, inspirada en Eurostat y adaptada a la CNAE 2.0.",
@@ -8859,7 +8889,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "对应研究中归类为高复杂程度的22个行业大类中的就业关系，E为符合条件的正规就业（排除大类84）。面板内采用固定分类，参考Eurostat并针对CNAE 2.0调整。",
     "hi": "अध्ययन में परिष्कृत के रूप में वर्गीकृत 22 प्रभागों के रोजगार संबंधों को दर्शाता है, और E पात्र औपचारिक रोजगार को (प्रभाग 84 को छोड़कर)। पैनल में वर्गीकरण निश्चित है, Eurostat से प्रेरित और CNAE 2.0 के अनुसार अनुकूलित।",
     "ar": "يقابل علاقات العمل في الأقسام البالغ عددها 22 والمصنفة بأنها متطورة في الدراسة، وE هو العمل الرسمي المؤهل (باستثناء القسم 84). ويظل التصنيف ثابتاً في اللوحة، مستلهماً من Eurostat ومكيفاً مع CNAE 2.0.",
-    "id": "mewakili hubungan kerja dalam 22 divisi yang diklasifikasikan canggih dalam penelitian, dan E adalah pekerjaan formal yang memenuhi syarat (tanpa divisi 84). Klasifikasi tetap sepanjang panel, terinspirasi oleh Eurostat dan disesuaikan dengan CNAE 2.0."
+    "id": "mewakili hubungan kerja dalam 22 divisi yang diklasifikasikan canggih dalam penelitian, dan E adalah pekerjaan formal yang memenuhi syarat (tanpa divisi 84). Klasifikasi tetap sepanjang panel, terinspirasi oleh Eurostat dan disesuaikan dengan CNAE 2.0.",
+    "bn": "গবেষণায় পরিশীলিত হিসেবে শ্রেণিবদ্ধ 22টি বিভাগের কর্মসংস্থান সম্পর্ককে বোঝায়, এবং E যোগ্য আনুষ্ঠানিক কর্মসংস্থান (বিভাগ 84 বাদে)। প্যানেলে শ্রেণিবিন্যাস স্থির থাকে, Eurostat দ্বারা অনুপ্রাণিত ও CNAE 2.0 অনুযায়ী অভিযোজিত।",
+    "ur": "تحقیق میں ترقی یافتہ قرار دیے گئے 22 شعبوں کے روزگاری تعلقات کی نمائندگی کرتا ہے، اور E اہل رسمی روزگار ہے (شعبہ 84 کے بغیر)۔ پینل میں درجہ بندی مقرر ہے، Eurostat سے متاثر اور CNAE 2.0 کے مطابق ڈھالی گئی۔"
   },
   "20, 21, 26, 27, 28, 29, 30, 58 a 66 e 69 a 74. A escolha é uma proxy operacional, não reprodução integral da Eurostat nem cálculo do ECI. Não implica que atividades excluídas não utilizem conhecimento. Fonte: RAIS/MTE e Quadro 2 da monografia.": {
     "es": "20, 21, 26, 27, 28, 29, 30, 58 a 66 y 69 a 74. La selección es una aproximación operativa, no una reproducción íntegra de Eurostat ni un cálculo del ECI. No implica que las actividades excluidas no utilicen conocimiento. Fuente: RAIS/MTE y cuadro 2 del trabajo de fin de grado.",
@@ -8867,7 +8899,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "20、21、26、27、28、29、30、58至66及69至74。该选择是操作性代理测度，并非完整复现Eurostat分类，也不是计算ECI。这不意味着被排除活动不使用知识。来源：RAIS/MTE及论文表2。",
     "hi": "20, 21, 26, 27, 28, 29, 30, 58 से 66 और 69 से 74। चयन एक परिचालन प्रॉक्सी है, Eurostat का पूर्ण पुनरुत्पादन या ECI की गणना नहीं। इससे यह निष्कर्ष नहीं निकलता कि बाहर रखी गतिविधियाँ ज्ञान का उपयोग नहीं करतीं। स्रोत: RAIS/MTE और शोध-प्रबंध की तालिका 2।",
     "ar": "20، 21، 26، 27، 28، 29، 30، ومن 58 إلى 66 ومن 69 إلى 74. الاختيار مقياس تقريبي تشغيلي، لا إعادة إنتاج كاملة لتصنيف Eurostat ولا حساباً لـ ECI. ولا يعني أن الأنشطة المستبعدة لا تستخدم المعرفة. المصدر: RAIS/MTE والجدول 2 من بحث التخرج.",
-    "id": "20, 21, 26, 27, 28, 29, 30, 58 hingga 66 dan 69 hingga 74. Pemilihan ini merupakan proksi operasional, bukan reproduksi penuh Eurostat atau penghitungan ECI. Ini tidak berarti kegiatan yang dikecualikan tidak menggunakan pengetahuan. Sumber: RAIS/MTE dan tabel 2 skripsi."
+    "id": "20, 21, 26, 27, 28, 29, 30, 58 hingga 66 dan 69 hingga 74. Pemilihan ini merupakan proksi operasional, bukan reproduksi penuh Eurostat atau penghitungan ECI. Ini tidak berarti kegiatan yang dikecualikan tidak menggunakan pengetahuan. Sumber: RAIS/MTE dan tabel 2 skripsi.",
+    "bn": "20, 21, 26, 27, 28, 29, 30, 58 থেকে 66 এবং 69 থেকে 74। নির্বাচনটি কার্যকরী প্রক্সি, Eurostat-এর সম্পূর্ণ পুনরুৎপাদন বা ECI গণনা নয়। এর অর্থ বাদ দেওয়া কার্যক্রম জ্ঞান ব্যবহার করে না, এমন নয়। উৎস: RAIS/MTE ও গবেষণাপত্রের সারণি 2।",
+    "ur": "20، 21، 26، 27، 28، 29، 30، 58 سے 66 اور 69 سے 74۔ یہ انتخاب ایک عملی تقریبی پیمانہ ہے، Eurostat کی مکمل نقل یا ECI کا حساب نہیں۔ اس کا مطلب نہیں کہ خارج کردہ سرگرمیاں علم استعمال نہیں کرتیں۔ ماخذ: RAIS/MTE اور تحقیقی مقالے کا جدول 2۔"
   },
   "Dos 1.000 vínculos formais elegíveis, 300 pertencem às divisões classificadas como sofisticadas.": {
     "es": "De las 1.000 relaciones laborales formales elegibles, 300 pertenecen a las divisiones clasificadas como sofisticadas.",
@@ -8875,7 +8909,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "在1.000个符合条件的正规就业关系中，300个属于被归类为高复杂程度的行业大类。",
     "hi": "1.000 पात्र औपचारिक रोजगार संबंधों में से 300 परिष्कृत वर्गीकृत प्रभागों में हैं।",
     "ar": "من بين 1.000 علاقة عمل رسمية مؤهلة، تنتمي 300 إلى الأقسام المصنفة بأنها متطورة.",
-    "id": "Dari 1.000 hubungan kerja formal yang memenuhi syarat, 300 termasuk dalam divisi yang diklasifikasikan canggih."
+    "id": "Dari 1.000 hubungan kerja formal yang memenuhi syarat, 300 termasuk dalam divisi yang diklasifikasikan canggih.",
+    "bn": "1.000টি যোগ্য আনুষ্ঠানিক কর্মসংস্থান সম্পর্কের মধ্যে 300টি পরিশীলিত হিসেবে শ্রেণিবদ্ধ বিভাগে রয়েছে।",
+    "ur": "1.000 اہل رسمی روزگاری تعلقات میں سے 300 ترقی یافتہ قرار دیے گئے شعبوں میں ہیں۔"
   },
   "Assim, 70% dos vínculos estão fora da classificação adotada. Um BSOF menor corresponde a uma participação maior nas divisões selecionadas.": {
     "es": "Así, el 70% de las relaciones laborales está fuera de la clasificación adoptada. Una BSOF menor corresponde a una mayor participación en las divisiones seleccionadas.",
@@ -8883,7 +8919,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "因此，70%的就业关系不属于所采用的分类。BSOF越低，所选行业大类中的占比越高。",
     "hi": "इस प्रकार 70% रोजगार संबंध अपनाए गए वर्गीकरण से बाहर हैं। कम BSOF का अर्थ चयनित प्रभागों में अधिक हिस्सा है।",
     "ar": "وبذلك تقع 70% من علاقات العمل خارج التصنيف المعتمد. ويقابل BSOF الأقل حصة أكبر في الأقسام المختارة.",
-    "id": "Dengan demikian, 70% hubungan kerja berada di luar klasifikasi yang digunakan. BSOF lebih rendah berarti bagian lebih tinggi pada divisi terpilih."
+    "id": "Dengan demikian, 70% hubungan kerja berada di luar klasifikasi yang digunakan. BSOF lebih rendah berarti bagian lebih tinggi pada divisi terpilih.",
+    "bn": "অতএব 70% কর্মসংস্থান সম্পর্ক গৃহীত শ্রেণিবিন্যাসের বাইরে। কম BSOF নির্বাচিত বিভাগগুলিতে বেশি অংশ নির্দেশ করে।",
+    "ur": "یوں 70% روزگاری تعلقات اختیار کردہ درجہ بندی سے باہر ہیں۔ کم BSOF منتخب شعبوں میں زیادہ حصہ ظاہر کرتا ہے۔"
   },
   "Um BSOF elevado descreve a composição setorial sob essa taxonomia. Não significa que os trabalhadores sejam menos qualificados ou que empresas de outros setores não inovem.": {
     "es": "Una BSOF elevada describe la composición sectorial según esa taxonomía. No significa que los trabajadores estén menos cualificados ni que las empresas de otros sectores no innoven.",
@@ -8891,7 +8929,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "高BSOF描述该分类下的行业构成。它不意味着劳动者资质较低，也不意味着其他行业的企业不创新。",
     "hi": "उच्च BSOF इस वर्गीकरण के अंतर्गत क्षेत्रगत संरचना को बताता है। इसका अर्थ यह नहीं कि श्रमिक कम योग्य हैं या अन्य क्षेत्रों की कंपनियाँ नवाचार नहीं करतीं।",
     "ar": "يصف BSOF المرتفع التركيب القطاعي وفق هذا التصنيف. ولا يعني أن العمال أقل تأهيلاً أو أن شركات القطاعات الأخرى لا تبتكر.",
-    "id": "BSOF tinggi menggambarkan komposisi sektoral menurut taksonomi tersebut. Ini tidak berarti pekerja kurang berkualifikasi atau perusahaan sektor lain tidak berinovasi."
+    "id": "BSOF tinggi menggambarkan komposisi sektoral menurut taksonomi tersebut. Ini tidak berarti pekerja kurang berkualifikasi atau perusahaan sektor lain tidak berinovasi.",
+    "bn": "উচ্চ BSOF এই শ্রেণিবিন্যাসের অধীনে খাতগত গঠন বর্ণনা করে। এর অর্থ শ্রমিকেরা কম যোগ্য বা অন্য খাতের প্রতিষ্ঠানগুলি উদ্ভাবন করে না, এমন নয়।",
+    "ur": "زیادہ BSOF اس درجہ بندی کے تحت شعبہ جاتی ساخت بیان کرتا ہے۔ اس کا مطلب یہ نہیں کہ کارکن کم اہل ہیں یا دیگر شعبوں کی کمپنیاں جدت نہیں کرتیں۔"
   },
   "A classificação é uma proxy fixa, e não uma avaliação individual das empresas. Não é o ECI, não mede produtividade diretamente e depende da cobertura da RAIS.": {
     "es": "La clasificación es una aproximación fija, no una evaluación individual de las empresas. No es el ECI, no mide directamente la productividad y depende de la cobertura de la RAIS.",
@@ -8899,7 +8939,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "该分类是固定的代理测度，而非对企业的个别评估。它不是ECI，不直接衡量生产率，并取决于RAIS覆盖范围。",
     "hi": "वर्गीकरण निश्चित प्रॉक्सी है, कंपनियों का व्यक्तिगत मूल्यांकन नहीं। यह ECI नहीं है, उत्पादकता सीधे नहीं मापता और RAIS के कवरेज पर निर्भर है।",
     "ar": "التصنيف مقياس تقريبي ثابت، لا تقييم فردي للشركات. وليس ECI، ولا يقيس الإنتاجية مباشرة، ويعتمد على تغطية RAIS.",
-    "id": "Klasifikasi adalah proksi tetap, bukan penilaian masing-masing perusahaan. Ini bukan ECI, tidak langsung mengukur produktivitas, dan bergantung pada cakupan RAIS."
+    "id": "Klasifikasi adalah proksi tetap, bukan penilaian masing-masing perusahaan. Ini bukan ECI, tidak langsung mengukur produktivitas, dan bergantung pada cakupan RAIS.",
+    "bn": "শ্রেণিবিন্যাস একটি স্থির প্রক্সি, প্রতিষ্ঠানগুলির পৃথক মূল্যায়ন নয়। এটি ECI নয়, উৎপাদনশীলতা সরাসরি মাপে না এবং RAIS-এর আওতার ওপর নির্ভর করে।",
+    "ur": "درجہ بندی مقررہ تقریبی پیمانہ ہے، کمپنیوں کی انفرادی تشخیص نہیں۔ یہ ECI نہیں، پیداواریت براہ راست نہیں ناپتا اور RAIS کی کوریج پر منحصر ہے۔"
   },
   "Mudanças na demanda internacional, no câmbio ou nos preços externos podem afetar economias locais. A DEXT combina duas aproximações: a intensidade das exportações em relação ao VAF e a participação do emprego formal em divisões classificadas como externamente expostas. Ela descreve exposição, não o prejuízo efetivamente provocado por um choque.": {
     "es": "Los cambios en la demanda internacional, el tipo de cambio o los precios externos pueden afectar a las economías locales. La DEXT combina dos aproximaciones: la intensidad exportadora respecto al VAF y la participación del empleo formal en divisiones clasificadas como expuestas al exterior. Describe la exposición, no la pérdida efectivamente provocada por un choque.",
@@ -8907,7 +8949,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "国际需求、汇率或外部价格的变化可能影响地方经济。DEXT结合两种代理测度：相对于VAF的出口强度，以及被归类为外部暴露行业大类中的正规就业占比。它描述暴露程度，而非冲击实际造成的损失。",
     "hi": "अंतरराष्ट्रीय मांग, विनिमय दर या बाहरी कीमतों में बदलाव स्थानीय अर्थव्यवस्थाओं को प्रभावित कर सकते हैं। DEXT दो प्रॉक्सी जोड़ता है: VAF के सापेक्ष निर्यात तीव्रता और बाहरी जोखिमों के संपर्क वाले वर्गीकृत प्रभागों में औपचारिक रोजगार का हिस्सा। यह अनावरण बताता है, झटके से हुई वास्तविक हानि नहीं।",
     "ar": "قد تؤثر تغيرات الطلب الدولي أو سعر الصرف أو الأسعار الخارجية في الاقتصادات المحلية. ويجمع DEXT مقياسين تقريبيين: كثافة الصادرات بالنسبة إلى VAF وحصة العمل الرسمي في الأقسام المصنفة بأنها معرضة للعوامل الخارجية. ويصف التعرض، لا الخسارة الفعلية الناتجة عن صدمة.",
-    "id": "Perubahan permintaan internasional, nilai tukar, atau harga eksternal dapat memengaruhi ekonomi daerah. DEXT menggabungkan dua proksi: intensitas ekspor relatif terhadap VAF dan porsi pekerjaan formal dalam divisi yang diklasifikasikan terpapar eksternal. Ini menggambarkan paparan, bukan kerugian aktual akibat guncangan."
+    "id": "Perubahan permintaan internasional, nilai tukar, atau harga eksternal dapat memengaruhi ekonomi daerah. DEXT menggabungkan dua proksi: intensitas ekspor relatif terhadap VAF dan porsi pekerjaan formal dalam divisi yang diklasifikasikan terpapar eksternal. Ini menggambarkan paparan, bukan kerugian aktual akibat guncangan.",
+    "bn": "আন্তর্জাতিক চাহিদা, বিনিময় হার বা বাহ্যিক মূল্যের পরিবর্তন স্থানীয় অর্থনীতিকে প্রভাবিত করতে পারে। DEXT দুটি প্রক্সি একত্র করে: VAF-এর তুলনায় রপ্তানির তীব্রতা এবং বাহ্যিক প্রভাবের সংস্পর্শে থাকা হিসেবে শ্রেণিবদ্ধ বিভাগে আনুষ্ঠানিক কর্মসংস্থানের অংশ। এটি সংস্পর্শ বর্ণনা করে, অভিঘাতে বাস্তবে সৃষ্ট ক্ষতি নয়।",
+    "ur": "بین الاقوامی طلب، شرح مبادلہ یا بیرونی قیمتوں میں تبدیلی مقامی معیشتوں کو متاثر کر سکتی ہے۔ DEXT دو تقریبی پیمائشیں ملاتا ہے: VAF کے مقابلے میں برآمدات کی شدت، اور بیرونی عوامل سے متاثر ہونے والے قرار دیے گئے شعبوں میں رسمی روزگار کا حصہ۔ یہ متاثر ہونے کی سطح بیان کرتا ہے، جھٹکے سے حقیقی نقصان نہیں۔"
   },
   "representa vínculos nas 19 divisões classificadas como externamente expostas: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 e 52. VAF é o valor adicionado fiscal do ano-base correspondente, não o PIB. IEXP pode ultrapassar um: não é uma participação contábil no VAF. Exportações FOB são registros comerciais, não prova de localização física da produção.": {
     "es": "representa las relaciones laborales en las 19 divisiones clasificadas como expuestas al exterior: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 y 52. VAF es el valor añadido fiscal del año base correspondiente, no el PIB. IEXP puede superar uno: no es una participación contable en el VAF. Las exportaciones FOB son registros comerciales, no prueba del lugar físico de producción.",
@@ -8915,7 +8959,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "代表被归类为外部暴露的19个行业大类中的就业关系：01、02、03、05、06、07、08、09、10、11、12、16、17、19、20、24、29、30和52。VAF为对应基准年度的财政增加值，而非GDP（PIB）。IEXP可能超过一，因为它不是VAF的会计占比。FOB出口为贸易记录，并不能证明实际生产地点。",
     "hi": "बाहरी जोखिमों के संपर्क वाले वर्गीकृत 19 प्रभागों के रोजगार संबंध दर्शाता है: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 और 52। VAF संबंधित आधार वर्ष का राजकोषीय वर्धित मूल्य है, GDP (PIB) नहीं। IEXP एक से अधिक हो सकता है; यह VAF का लेखांकन हिस्सा नहीं है। FOB निर्यात व्यापारिक रिकॉर्ड हैं, उत्पादन के भौतिक स्थान का प्रमाण नहीं।",
     "ar": "يمثل علاقات العمل في الأقسام البالغ عددها 19 والمصنفة بأنها معرضة للعوامل الخارجية: 01، 02، 03، 05، 06، 07، 08، 09، 10، 11، 12، 16، 17، 19، 20، 24، 29، 30 و52. وVAF هو القيمة المضافة الضريبية لسنة الأساس المقابلة، لا الناتج المحلي الإجمالي (PIB). وقد يتجاوز IEXP الواحد، فهو ليس حصة محاسبية من VAF. والصادرات FOB سجلات تجارية لا تثبت الموقع الفعلي للإنتاج.",
-    "id": "mewakili hubungan kerja pada 19 divisi yang diklasifikasikan terpapar eksternal: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 dan 52. VAF adalah nilai tambah fiskal tahun dasar terkait, bukan PDB (PIB). IEXP dapat melebihi satu: ini bukan bagian akuntansi dari VAF. Ekspor FOB adalah catatan perdagangan, bukan bukti lokasi fisik produksi."
+    "id": "mewakili hubungan kerja pada 19 divisi yang diklasifikasikan terpapar eksternal: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 dan 52. VAF adalah nilai tambah fiskal tahun dasar terkait, bukan PDB (PIB). IEXP dapat melebihi satu: ini bukan bagian akuntansi dari VAF. Ekspor FOB adalah catatan perdagangan, bukan bukti lokasi fisik produksi.",
+    "bn": "বাহ্যিক প্রভাবের সংস্পর্শে থাকা হিসেবে শ্রেণিবদ্ধ 19টি বিভাগের কর্মসংস্থান সম্পর্ককে বোঝায়: 01, 02, 03, 05, 06, 07, 08, 09, 10, 11, 12, 16, 17, 19, 20, 24, 29, 30 ও 52। VAF সংশ্লিষ্ট ভিত্তিবর্ষের কর-সংক্রান্ত মূল্য সংযোজন, GDP (PIB) নয়। IEXP একের বেশি হতে পারে; এটি VAF-এর হিসাবগত অংশ নয়। FOB রপ্তানি বাণিজ্যিক রেকর্ড, উৎপাদনের ভৌত স্থানের প্রমাণ নয়।",
+    "ur": "بیرونی عوامل سے متاثر ہونے والے قرار دیے گئے 19 شعبوں کے روزگاری تعلقات ظاہر کرتا ہے: 01، 02، 03، 05، 06، 07، 08، 09، 10، 11، 12، 16، 17، 19، 20، 24، 29، 30 اور 52۔ VAF متعلقہ بنیادی سال کی مالیاتی اضافی قدر ہے، GDP (PIB) نہیں۔ IEXP ایک سے زیادہ ہو سکتا ہے؛ یہ VAF کا حسابداری حصہ نہیں۔ FOB برآمدات تجارتی ریکارڈ ہیں، پیداوار کے حقیقی مقام کا ثبوت نہیں۔"
   },
   "A normalização min-max de IEXP e ESE utiliza o painel completo, não os anos ou municípios selecionados no navegador. A monografia examina uma especificação alternativa sem a divisão 52. Fontes: RAIS/MTE, Comex Stat/MDIC, Banco Central e SEFA-PR.": {
     "es": "La normalización min-max de IEXP y ESE utiliza el panel completo, no los años o municipios seleccionados en el navegador. El trabajo examina una especificación alternativa sin la división 52. Fuentes: RAIS/MTE, Comex Stat/MDIC, Banco Central y SEFA-PR.",
@@ -8923,7 +8969,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "IEXP和ESE的min-max标准化使用完整面板，而非浏览器中所选年份或市镇。论文考察不含大类52的替代设定。来源：RAIS/MTE、Comex Stat/MDIC、巴西中央银行及SEFA-PR。",
     "hi": "IEXP और ESE का min-max सामान्यीकरण पूरा पैनल उपयोग करता है, ब्राउज़र में चयनित वर्ष या नगरपालिकाएँ नहीं। शोध-प्रबंध प्रभाग 52 के बिना वैकल्पिक विनिर्देश की जाँच करता है। स्रोत: RAIS/MTE, Comex Stat/MDIC, केंद्रीय बैंक और SEFA-PR।",
     "ar": "يستخدم تطبيع min-max لكل من IEXP وESE اللوحة الكاملة، لا السنوات أو البلديات المختارة في المتصفح. ويدرس بحث التخرج مواصفة بديلة دون القسم 52. المصادر: RAIS/MTE وComex Stat/MDIC والبنك المركزي وSEFA-PR.",
-    "id": "Normalisasi min-max IEXP dan ESE menggunakan panel penuh, bukan tahun atau munisipalitas yang dipilih di peramban. Skripsi menguji spesifikasi alternatif tanpa divisi 52. Sumber: RAIS/MTE, Comex Stat/MDIC, Bank Sentral dan SEFA-PR."
+    "id": "Normalisasi min-max IEXP dan ESE menggunakan panel penuh, bukan tahun atau munisipalitas yang dipilih di peramban. Skripsi menguji spesifikasi alternatif tanpa divisi 52. Sumber: RAIS/MTE, Comex Stat/MDIC, Bank Sentral dan SEFA-PR.",
+    "bn": "IEXP ও ESE-এর min-max স্বাভাবিকীকরণ সম্পূর্ণ প্যানেল ব্যবহার করে, ব্রাউজারে নির্বাচিত বছর বা পৌরসভা নয়। গবেষণাপত্র বিভাগ 52 বাদ দিয়ে বিকল্প নির্দিষ্টকরণ পরীক্ষা করে। উৎস: RAIS/MTE, Comex Stat/MDIC, কেন্দ্রীয় ব্যাংক ও SEFA-PR।",
+    "ur": "IEXP اور ESE کی min-max نارملائزیشن مکمل پینل استعمال کرتی ہے، براؤزر میں منتخب سال یا بلدیات نہیں۔ مقالہ شعبہ 52 کے بغیر متبادل تخصیص جانچتا ہے۔ ذرائع: RAIS/MTE، Comex Stat/MDIC، مرکزی بینک اور SEFA-PR۔"
   },
   "Um município exporta US$ 2 milhões, com câmbio médio anual de R$ 5/US$, e tem VAF de R$ 50 milhões. Dos 1.000 vínculos elegíveis, 400 estão nas divisões externamente expostas.": {
     "es": "Un municipio exporta US$ 2 millones, con un tipo de cambio medio anual de R$ 5/US$, y tiene un VAF de R$ 50 millones. De las 1.000 relaciones laborales elegibles, 400 están en las divisiones expuestas al exterior.",
@@ -8931,7 +8979,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "某市镇出口US$ 2百万，年度平均汇率为R$ 5/US$，VAF为R$ 50百万。在1.000个符合条件的就业关系中，400个属于外部暴露行业大类。",
     "hi": "एक नगरपालिका US$ 2 मिलियन निर्यात करती है, वार्षिक औसत विनिमय दर R$ 5/US$ है और VAF R$ 50 मिलियन है। 1.000 पात्र रोजगार संबंधों में से 400 बाहरी जोखिमों के संपर्क वाले प्रभागों में हैं।",
     "ar": "تصدر بلدية ما قيمته US$ 2 مليون، بسعر صرف سنوي متوسط R$ 5/US$، ولديها VAF قدره R$ 50 مليوناً. ومن بين 1.000 علاقة عمل مؤهلة، توجد 400 في الأقسام المعرضة للعوامل الخارجية.",
-    "id": "Sebuah munisipalitas mengekspor US$ 2 juta, dengan nilai tukar rata-rata tahunan R$ 5/US$, dan memiliki VAF R$ 50 juta. Dari 1.000 hubungan kerja yang memenuhi syarat, 400 berada dalam divisi terpapar eksternal."
+    "id": "Sebuah munisipalitas mengekspor US$ 2 juta, dengan nilai tukar rata-rata tahunan R$ 5/US$, dan memiliki VAF R$ 50 juta. Dari 1.000 hubungan kerja yang memenuhi syarat, 400 berada dalam divisi terpapar eksternal.",
+    "bn": "একটি পৌরসভা US$ 2 মিলিয়ন রপ্তানি করে, বার্ষিক গড় বিনিময় হার R$ 5/US$, এবং VAF R$ 50 মিলিয়ন। 1.000টি যোগ্য কর্মসংস্থান সম্পর্কের মধ্যে 400টি বাহ্যিক প্রভাবের সংস্পর্শে থাকা বিভাগে।",
+    "ur": "ایک بلدیہ US$ 2 ملین برآمد کرتی ہے، سالانہ اوسط شرح مبادلہ R$ 5/US$ ہے، اور VAF R$ 50 ملین ہے۔ 1.000 اہل روزگاری تعلقات میں سے 400 بیرونی عوامل سے متاثر ہونے والے شعبوں میں ہیں۔"
   },
   "Para ilustrar a normalização, suponha limites hipotéticos de 0 e 2 para IEXP, e de 0 e 1 para ESE (não são os parâmetros reais da pesquisa).": {
     "es": "Para ilustrar la normalización, suponga límites hipotéticos de 0 y 2 para IEXP, y de 0 y 1 para ESE (no son los parámetros reales de la investigación).",
@@ -8939,7 +8989,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "为说明标准化过程，假设IEXP的边界为0和2，ESE的边界为0和1（并非研究实际参数）。",
     "hi": "सामान्यीकरण समझाने के लिए IEXP की काल्पनिक सीमाएँ 0 और 2, और ESE की 0 और 1 मानें (ये अध्ययन के वास्तविक पैरामीटर नहीं हैं)।",
     "ar": "لتوضيح التطبيع، افترض حدوداً افتراضية قدرها 0 و2 لـ IEXP، و0 و1 لـ ESE (وهي ليست المعلمات الفعلية للدراسة).",
-    "id": "Untuk menggambarkan normalisasi, asumsikan batas hipotetis 0 dan 2 untuk IEXP serta 0 dan 1 untuk ESE (bukan parameter aktual penelitian)."
+    "id": "Untuk menggambarkan normalisasi, asumsikan batas hipotetis 0 dan 2 untuk IEXP serta 0 dan 1 untuk ESE (bukan parameter aktual penelitian).",
+    "bn": "স্বাভাবিকীকরণ বোঝাতে IEXP-এর কাল্পনিক সীমা 0 ও 2, এবং ESE-এর সীমা 0 ও 1 ধরুন (এগুলি গবেষণার প্রকৃত প্যারামিটার নয়)।",
+    "ur": "نارملائزیشن سمجھانے کے لیے IEXP کی فرضی حدود 0 اور 2 اور ESE کی 0 اور 1 فرض کریں (یہ تحقیق کے حقیقی پیرامیٹرز نہیں)۔"
   },
   "DEXT maior indica maior exposição relativa segundo os dois componentes normalizados. DEXT = 0,2500 não significa 25% do PIB exportado nem 25% de chance de crise. Exportações podem gerar renda, produtividade e diversificação.": {
     "es": "Una DEXT mayor indica mayor exposición relativa según los dos componentes normalizados. DEXT = 0,2500 no significa que se exporte el 25% del PIB ni una probabilidad de crisis del 25%. Las exportaciones pueden generar ingresos, productividad y diversificación.",
@@ -8947,7 +8999,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "DEXT越高，依据两个标准化组成部分衡量的相对暴露程度越高。DEXT = 0,2500并不意味着GDP（PIB）的25%用于出口，也不意味着危机概率为25%。出口可以创造收入、提高生产率并促进多样化。",
     "hi": "उच्च DEXT दो सामान्यीकृत घटकों के अनुसार अधिक सापेक्ष अनावरण दिखाता है। DEXT = 0,2500 का मतलब GDP (PIB) का 25% निर्यात होना या संकट की 25% संभावना नहीं है। निर्यात आय, उत्पादकता और विविधीकरण बढ़ा सकता है।",
     "ar": "يشير DEXT الأعلى إلى تعرض نسبي أكبر وفق المكونين المطبّعين. ولا يعني DEXT = 0,2500 تصدير 25% من الناتج المحلي الإجمالي (PIB) أو احتمال أزمة قدره 25%. وقد تولد الصادرات الدخل والإنتاجية والتنويع.",
-    "id": "DEXT lebih tinggi menunjukkan paparan relatif lebih tinggi menurut dua komponen yang dinormalisasi. DEXT = 0,2500 tidak berarti 25% PDB (PIB) diekspor atau probabilitas krisis 25%. Ekspor dapat menghasilkan pendapatan, produktivitas, dan diversifikasi."
+    "id": "DEXT lebih tinggi menunjukkan paparan relatif lebih tinggi menurut dua komponen yang dinormalisasi. DEXT = 0,2500 tidak berarti 25% PDB (PIB) diekspor atau probabilitas krisis 25%. Ekspor dapat menghasilkan pendapatan, produktivitas, dan diversifikasi.",
+    "bn": "উচ্চ DEXT দুটি স্বাভাবিকীকৃত উপাদান অনুযায়ী বেশি আপেক্ষিক বাহ্যিক সংস্পর্শ নির্দেশ করে। DEXT = 0,2500 মানে GDP (PIB)-এর 25% রপ্তানি বা সংকটের 25% সম্ভাবনা নয়। রপ্তানি আয়, উৎপাদনশীলতা ও বৈচিত্র্যায়ন সৃষ্টি করতে পারে।",
+    "ur": "زیادہ DEXT دو نارملائز شدہ اجزا کے مطابق زیادہ نسبتی بیرونی اثرات کی زد ظاہر کرتا ہے۔ DEXT = 0,2500 کا مطلب GDP (PIB) کا 25% برآمد ہونا یا بحران کا 25% امکان نہیں۔ برآمدات آمدنی، پیداواریت اور تنوع پیدا کر سکتی ہیں۔"
   },
   "O domicílio fiscal do exportador pode diferir do local de produção; VAF não é PIB. A seleção de divisões é uma proxy, e a autenticação histórica integral de Comex e VAF permanece pendente. Os parâmetros reais não são recalculados ao filtrar o painel.": {
     "es": "El domicilio fiscal del exportador puede diferir del lugar de producción; VAF no es PIB. La selección de divisiones es una aproximación, y la autenticación histórica integral de Comex y VAF sigue pendiente. Los parámetros reales no se recalculan al filtrar el panel.",
@@ -8955,7 +9009,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "出口商的税务住所可能不同于生产地点；VAF不是GDP（PIB）。行业大类选择属于代理测度，Comex和VAF的完整历史验证仍未完成。筛选面板时不会重新计算实际参数。",
     "hi": "निर्यातक का कर निवास उत्पादन स्थान से अलग हो सकता है; VAF GDP (PIB) नहीं है। प्रभागों का चयन प्रॉक्सी है और Comex तथा VAF का पूर्ण ऐतिहासिक प्रमाणीकरण बाकी है। पैनल फ़िल्टर करते समय वास्तविक पैरामीटर पुनर्गणित नहीं होते।",
     "ar": "قد يختلف الموطن الضريبي للمصدر عن موقع الإنتاج؛ وVAF ليس الناتج المحلي الإجمالي (PIB). واختيار الأقسام مقياس تقريبي، ولا يزال التحقق التاريخي الكامل من Comex وVAF معلقاً. ولا تُعاد حساب المعلمات الفعلية عند ترشيح اللوحة.",
-    "id": "Domisili pajak eksportir dapat berbeda dari lokasi produksi; VAF bukan PDB (PIB). Pemilihan divisi merupakan proksi, dan autentikasi historis lengkap Comex dan VAF masih tertunda. Parameter aktual tidak dihitung ulang saat panel difilter."
+    "id": "Domisili pajak eksportir dapat berbeda dari lokasi produksi; VAF bukan PDB (PIB). Pemilihan divisi merupakan proksi, dan autentikasi historis lengkap Comex dan VAF masih tertunda. Parameter aktual tidak dihitung ulang saat panel difilter.",
+    "bn": "রপ্তানিকারকের কর-নিবাস উৎপাদনস্থল থেকে ভিন্ন হতে পারে; VAF GDP (PIB) নয়। বিভাগ নির্বাচন প্রক্সি, এবং Comex ও VAF-এর পূর্ণ ঐতিহাসিক প্রমাণীকরণ এখনও বাকি। প্যানেল ফিল্টার করলে প্রকৃত প্যারামিটার পুনর্গণনা করা হয় না।",
+    "ur": "برآمد کنندہ کا ٹیکس ڈومیسائل پیداوار کے مقام سے مختلف ہو سکتا ہے؛ VAF GDP (PIB) نہیں۔ شعبوں کا انتخاب تقریبی پیمانہ ہے، اور Comex اور VAF کی مکمل تاریخی توثیق باقی ہے۔ پینل فلٹر کرنے پر حقیقی پیرامیٹرز دوبارہ نہیں نکالے جاتے۔"
   },
   "Os quatro indicadores foram orientados para a mesma direção: valores maiores representam maior vulnerabilidade medida. A média permite compensação entre dimensões, de modo que municípios com escores agregados iguais podem ter perfis econômicos diferentes.": {
     "es": "Los cuatro indicadores se orientaron en la misma dirección: los valores mayores representan mayor vulnerabilidad medida. La media permite compensación entre dimensiones, de modo que municipios con puntuaciones agregadas iguales pueden tener perfiles económicos distintos.",
@@ -8963,7 +9019,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "四个指标方向一致：数值越高，测得的脆弱性越高。平均值允许维度间相互补偿，因此综合得分相同的市镇可能具有不同经济特征。",
     "hi": "चारों संकेतकों की दिशा एक समान है: अधिक मान अधिक मापी गई संवेदनशीलता दर्शाते हैं। औसत आयामों के बीच प्रतिपूर्ति की अनुमति देता है, इसलिए समान समग्र स्कोर वाली नगरपालिकाओं के आर्थिक प्रोफाइल अलग हो सकते हैं।",
     "ar": "وُجهت المؤشرات الأربعة في الاتجاه نفسه: القيم الأعلى تمثل هشاشة مقاسة أكبر. ويسمح المتوسط بالتعويض بين الأبعاد، ولذلك قد تختلف الهياكل الاقتصادية لبلديات ذات درجات مجمعة متساوية.",
-    "id": "Keempat indikator diarahkan sama: nilai lebih tinggi mencerminkan kerentanan terukur lebih tinggi. Rata-rata memungkinkan kompensasi antar dimensi sehingga munisipalitas dengan skor agregat sama dapat memiliki profil ekonomi berbeda."
+    "id": "Keempat indikator diarahkan sama: nilai lebih tinggi mencerminkan kerentanan terukur lebih tinggi. Rata-rata memungkinkan kompensasi antar dimensi sehingga munisipalitas dengan skor agregat sama dapat memiliki profil ekonomi berbeda.",
+    "bn": "চারটি সূচকের দিক এক: বেশি মান অধিক পরিমাপিত ভঙ্গুরতা নির্দেশ করে। গড় মাত্রাগুলির মধ্যে ক্ষতিপূরণ সম্ভব করে, তাই একই সমষ্টিগত স্কোরের পৌরসভার অর্থনৈতিক প্রোফাইল ভিন্ন হতে পারে।",
+    "ur": "چاروں اشاریوں کی سمت ایک ہے: زیادہ اقدار زیادہ پیمائش شدہ کمزوری ظاہر کرتی ہیں۔ اوسط ابعاد کے درمیان تلافی کی اجازت دیتا ہے، اس لیے برابر مجموعی اسکور والی بلدیات کے معاشی خاکے مختلف ہو سکتے ہیں۔"
   },
   "Cada componente recebe peso nominal de 25%. Valores maiores expressam maior vulnerabilidade sob essa especificação, sem representar uma probabilidade ou porcentagem. A média não é calculada quando falta alguma dimensão; ausência não é zero. O painel tem 7.182 chaves município-ano e a monografia registra 7.179 índices calculáveis. As três observações incompletas de 2008 são Farol, Nova Prata do Iguaçu e Pato Branco. A apresentação em quatro casas decimais não altera os valores usados no cálculo.": {
     "es": "Cada componente recibe un peso nominal del 25%. Los valores mayores expresan mayor vulnerabilidad según esa especificación, no una probabilidad ni un porcentaje. La media no se calcula si falta alguna dimensión; un dato ausente no es cero. El panel contiene 7.182 claves municipio-año y el trabajo registra 7.179 índices calculables. Las tres observaciones incompletas de 2008 corresponden a Farol, Nova Prata do Iguaçu y Pato Branco. La presentación con cuatro decimales no altera los valores utilizados en el cálculo.",
@@ -8971,7 +9029,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "每个组成部分的名义权重为25%。较高数值表示该设定下较高的脆弱性，并不代表概率或百分比。任一维度缺失时不计算平均值；缺失不等于零。面板包含7.182条市镇—年份记录，论文记载7.179个可计算指数。2008年的三个不完整观测为Farol、Nova Prata do Iguaçu和Pato Branco。显示四位小数不改变计算所用数值。",
     "hi": "प्रत्येक घटक का नाममात्र भार 25% है। अधिक मान इस विनिर्देश के अनुसार अधिक संवेदनशीलता दर्शाते हैं, संभावना या प्रतिशत नहीं। कोई आयाम गायब हो तो औसत नहीं निकाला जाता; अनुपलब्ध डेटा शून्य नहीं है। पैनल में 7.182 नगरपालिका-वर्ष कुंजियाँ हैं और शोध-प्रबंध में 7.179 गणना योग्य सूचकांक दर्ज हैं। 2008 के तीन अपूर्ण अवलोकन Farol, Nova Prata do Iguaçu और Pato Branco हैं। चार दशमलव स्थानों पर प्रस्तुति गणना में प्रयुक्त मानों को नहीं बदलती।",
     "ar": "يتلقى كل مكون وزناً اسمياً قدره 25%. وتعبر القيم الأعلى عن هشاشة أكبر وفق هذه المواصفات، دون أن تمثل احتمالاً أو نسبة مئوية. ولا يحسب المتوسط إذا غاب أحد الأبعاد؛ والبيانات المفقودة ليست صفراً. وتحتوي اللوحة على 7.182 مفتاحاً للبلدية والسنة، ويسجل بحث التخرج 7.179 مؤشراً قابلاً للحساب. والمشاهدات الثلاث غير المكتملة في 2008 هي Farol وNova Prata do Iguaçu وPato Branco. ولا يغير العرض بأربع منازل عشرية القيم المستخدمة في الحساب.",
-    "id": "Tiap komponen mendapat bobot nominal 25%. Nilai lebih tinggi menunjukkan kerentanan lebih besar menurut spesifikasi ini, bukan probabilitas atau persentase. Rata-rata tidak dihitung bila satu dimensi tidak tersedia; data hilang bukan nol. Panel berisi 7.182 kunci munisipalitas-tahun dan skripsi mencatat 7.179 indeks yang dapat dihitung. Tiga observasi tidak lengkap pada 2008 adalah Farol, Nova Prata do Iguaçu, dan Pato Branco. Tampilan empat angka desimal tidak mengubah nilai yang digunakan dalam penghitungan."
+    "id": "Tiap komponen mendapat bobot nominal 25%. Nilai lebih tinggi menunjukkan kerentanan lebih besar menurut spesifikasi ini, bukan probabilitas atau persentase. Rata-rata tidak dihitung bila satu dimensi tidak tersedia; data hilang bukan nol. Panel berisi 7.182 kunci munisipalitas-tahun dan skripsi mencatat 7.179 indeks yang dapat dihitung. Tiga observasi tidak lengkap pada 2008 adalah Farol, Nova Prata do Iguaçu, dan Pato Branco. Tampilan empat angka desimal tidak mengubah nilai yang digunakan dalam penghitungan.",
+    "bn": "প্রতিটি উপাদানের নামমাত্র ওজন 25%। উচ্চ মান এই নির্দিষ্টকরণে বেশি ভঙ্গুরতা প্রকাশ করে, সম্ভাবনা বা শতাংশ নয়। কোনো মাত্রা অনুপস্থিত হলে গড় গণনা করা হয় না; অনুপস্থিতি শূন্য নয়। প্যানেলে 7.182টি পৌরসভা-বছর চাবি আছে এবং গবেষণাপত্রে 7.179টি গণনাযোগ্য সূচক নথিভুক্ত। 2008 সালের তিনটি অসম্পূর্ণ পর্যবেক্ষণ Farol, Nova Prata do Iguaçu ও Pato Branco। চার দশমিক স্থান প্রদর্শন গণনায় ব্যবহৃত মান বদলায় না।",
+    "ur": "ہر جز کا اسمی وزن 25% ہے۔ زیادہ اقدار اس تخصیص کے تحت زیادہ کمزوری ظاہر کرتی ہیں، امکان یا فیصد نہیں۔ کوئی بُعد مفقود ہو تو اوسط نہیں نکالا جاتا؛ مفقود ڈیٹا صفر نہیں۔ پینل میں 7.182 بلدیہ-سال کلیدیں ہیں اور مقالے میں 7.179 قابل حساب اشاریے درج ہیں۔ 2008 کے تین نامکمل مشاہدے Farol، Nova Prata do Iguaçu اور Pato Branco ہیں۔ چار اعشاری مقامات میں دکھانے سے حساب کی اقدار نہیں بدلتیں۔"
   },
   "A monografia avalia sensibilidade a esquemas de pesos (incluindo entropia e componentes principais), normalização alternativa, exclusão de dimensões e combinações de pesos. Analisa redundância entre componentes, autocorrelação espacial global e local e associações com contrações do emprego formal em 2008–2009, 2014–2016 e 2020, além da janela de comparação 2017–2019.": {
     "es": "El trabajo evalúa la sensibilidad a distintos esquemas de ponderación (incluidos entropía y componentes principales), normalización alternativa, exclusión de dimensiones y combinaciones de pesos. Analiza redundancia entre componentes, autocorrelación espacial global y local y asociaciones con contracciones del empleo formal en 2008–2009, 2014–2016 y 2020, además del período de comparación 2017–2019.",
@@ -8979,7 +9039,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "论文评估对权重方案（包括熵权法和主成分）、替代标准化、删除维度及权重组合的敏感性。分析组成部分的冗余、全局及局部空间自相关，以及与2008–2009年、2014–2016年及2020年正规就业收缩的关联，另设2017–2019年比较窗口。",
     "hi": "शोध-प्रबंध भार योजनाओं (एंट्रॉपी और प्रमुख घटकों सहित), वैकल्पिक सामान्यीकरण, आयाम हटाने और भार संयोजनों के प्रति संवेदनशीलता का आकलन करता है। घटकों की अनावश्यक पुनरावृत्ति, वैश्विक और स्थानीय स्थानिक स्वसहसंबंध और 2008–2009, 2014–2016 तथा 2020 में औपचारिक रोजगार संकुचन के साथ संबंधों का विश्लेषण करता है, साथ ही 2017–2019 की तुलना अवधि का।",
     "ar": "يقيّم بحث التخرج الحساسية لخطط الترجيح (بما فيها الإنتروبيا والمكونات الرئيسية)، والتطبيع البديل، واستبعاد الأبعاد وتركيبات الأوزان. ويحلل التكرار بين المكونات والارتباط الذاتي المكاني العام والمحلي والارتباطات بانكماش العمل الرسمي في 2008–2009 و2014–2016 و2020، إضافة إلى فترة المقارنة 2017–2019.",
-    "id": "Skripsi mengevaluasi sensitivitas terhadap skema bobot (termasuk entropi dan komponen utama), normalisasi alternatif, penghapusan dimensi, dan kombinasi bobot. Skripsi menganalisis redundansi komponen, autokorelasi spasial global dan lokal, serta asosiasi dengan kontraksi pekerjaan formal pada 2008–2009, 2014–2016 dan 2020, selain periode pembanding 2017–2019."
+    "id": "Skripsi mengevaluasi sensitivitas terhadap skema bobot (termasuk entropi dan komponen utama), normalisasi alternatif, penghapusan dimensi, dan kombinasi bobot. Skripsi menganalisis redundansi komponen, autokorelasi spasial global dan lokal, serta asosiasi dengan kontraksi pekerjaan formal pada 2008–2009, 2014–2016 dan 2020, selain periode pembanding 2017–2019.",
+    "bn": "গবেষণাপত্র ওজনের পরিকল্পনা (এনট্রপি ও প্রধান উপাদানসহ), বিকল্প স্বাভাবিকীকরণ, মাত্রা বাদ দেওয়া এবং ওজনের সমন্বয়ের প্রতি সংবেদনশীলতা মূল্যায়ন করে। উপাদানের পুনরাবৃত্তি, বৈশ্বিক ও স্থানীয় স্থানিক স্বসহসম্পর্ক, এবং 2008–2009, 2014–2016 ও 2020 সালে আনুষ্ঠানিক কর্মসংস্থান সংকোচনের সঙ্গে সম্পর্ক বিশ্লেষণ করে; পাশাপাশি 2017–2019 তুলনা সময়কাল।",
+    "ur": "مقالہ وزن کی اسکیموں (اینٹروپی اور بنیادی اجزا سمیت)، متبادل نارملائزیشن، ابعاد کے اخراج اور وزن کے مجموعوں کے لیے حساسیت جانچتا ہے۔ اجزا کی تکرار، عالمی و مقامی مکانی خود ارتباط، اور 2008–2009، 2014–2016 اور 2020 میں رسمی روزگار کے سکڑاؤ کے ساتھ تعلقات کا تجزیہ کرتا ہے، نیز 2017–2019 کے موازنے کے دور کا۔"
   },
   "Estabilidade de rankings não equivale a validade do construto. A análise encontrou evidência parcial de validade externa, com associações mais consistentes em desfechos binários de contração, mas discriminação modesta e sem associação monotônica significativa com a magnitude contínua das perdas. Esses resultados não estabelecem causalidade nem capacidade preditiva elevada.": {
     "es": "La estabilidad de las clasificaciones no equivale a la validez del constructo. El análisis halló evidencia parcial de validez externa, con asociaciones más consistentes en resultados binarios de contracción, pero discriminación modesta y sin asociación monotónica significativa con la magnitud continua de las pérdidas. Estos resultados no establecen causalidad ni elevada capacidad predictiva.",
@@ -8987,7 +9049,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "排名稳定不等同于构念效度。分析发现外部效度的部分证据：对于是否出现就业收缩的二元结果，关联较为一致，但区分能力有限，且与连续损失幅度没有显著单调关联。这些结果不能建立因果关系或证明较高预测能力。",
     "hi": "रैंकिंग की स्थिरता निर्मित अवधारणा की वैधता के समान नहीं है। विश्लेषण में बाहरी वैधता का आंशिक प्रमाण मिला, संकुचन के द्विआधारी परिणामों में अधिक सुसंगत संबंध, लेकिन भेद करने की सीमित क्षमता और निरंतर हानि के परिमाण से कोई महत्वपूर्ण एकदिश संबंध नहीं। ये परिणाम कारणात्मकता या उच्च पूर्वानुमान क्षमता स्थापित नहीं करते।",
     "ar": "لا يعادل استقرار الترتيب صلاحية المفهوم المقاس. وجد التحليل أدلة جزئية على الصلاحية الخارجية، مع ارتباطات أكثر اتساقاً في النتائج الثنائية للانكماش، لكن بقدرة تمييز متواضعة ومن دون ارتباط رتيب ذي دلالة مع مقدار الخسائر المستمر. ولا تثبت هذه النتائج السببية أو قدرة تنبؤية مرتفعة.",
-    "id": "Stabilitas peringkat tidak sama dengan validitas konstruk. Analisis menemukan bukti parsial validitas eksternal, dengan asosiasi lebih konsisten pada hasil kontraksi biner, tetapi kemampuan diskriminasi terbatas dan tanpa asosiasi monoton signifikan dengan besarnya kerugian kontinu. Hasil ini tidak menetapkan kausalitas atau kemampuan prediktif tinggi."
+    "id": "Stabilitas peringkat tidak sama dengan validitas konstruk. Analisis menemukan bukti parsial validitas eksternal, dengan asosiasi lebih konsisten pada hasil kontraksi biner, tetapi kemampuan diskriminasi terbatas dan tanpa asosiasi monoton signifikan dengan besarnya kerugian kontinu. Hasil ini tidak menetapkan kausalitas atau kemampuan prediktif tinggi.",
+    "bn": "র‌্যাঙ্কিংয়ের স্থিতিশীলতা নির্মিত ধারণার বৈধতার সমান নয়। বিশ্লেষণে বাহ্যিক বৈধতার আংশিক প্রমাণ পাওয়া গেছে, সংকোচনের দ্বিমূল্য ফলাফলে বেশি সঙ্গতিপূর্ণ সম্পর্ক, কিন্তু পার্থক্য নির্ণয়ের ক্ষমতা সীমিত এবং ক্ষতির ধারাবাহিক মাত্রার সঙ্গে উল্লেখযোগ্য একমুখী সম্পর্ক নেই। এসব ফল কার্যকারণ বা উচ্চ পূর্বাভাস ক্ষমতা প্রতিষ্ঠা করে না।",
+    "ur": "درجہ بندی کی پائیداری پیمائش کے تصور کی صحت کے برابر نہیں۔ تجزیے میں بیرونی صحت کے جزوی شواہد ملے، سکڑاؤ کے دوئی نتائج میں زیادہ مسلسل تعلقات، مگر امتیازی صلاحیت محدود اور نقصانات کی مسلسل مقدار سے کوئی اہم یک سمتی تعلق نہیں۔ یہ نتائج سببیت یا اعلیٰ پیش گوئی کی صلاحیت ثابت نہیں کرتے۔"
   },
   "Comparações que atravessam 2021–2022 e 2022–2023 exigem atenção à mudança de captação da RAIS pelo eSocial e à correção da CNAE de 2022. A descontinuidade contábil de 2018 e as diferenças entre perímetros e versões fiscais precisam ser identificadas. Tratamentos ou interpolações não equivalem a observação direta. A divulgação de vínculos por setor exige avaliação de pequenas células e das condições de redistribuição.": {
     "es": "Las comparaciones que abarcan 2021–2022 y 2022–2023 requieren atención al cambio de captación de RAIS mediante eSocial y a la corrección CNAE de 2022. Deben identificarse la discontinuidad contable de 2018 y las diferencias de perímetros y versiones fiscales. Los tratamientos o interpolaciones no equivalen a observaciones directas. La divulgación de relaciones laborales por sector exige evaluar las celdas pequeñas y las condiciones de redistribución.",
@@ -8995,7 +9059,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "跨越2021–2022年及2022–2023年的比较须注意RAIS通过eSocial采集数据的变化及2022年CNAE修正。必须识别2018年会计中断以及财政数据范围和版本差异。数据处理或插值不等同于直接观测。公布分行业就业关系需评估小样本单元及再分发条件。",
     "hi": "2021–2022 और 2022–2023 की सीमाएँ पार करने वाली तुलनाओं में RAIS के eSocial द्वारा डेटा संग्रह में परिवर्तन और 2022 के CNAE सुधार पर ध्यान देना चाहिए। 2018 की लेखांकन असंतति और राजकोषीय डेटा के दायरों तथा संस्करणों के अंतर पहचानने चाहिए। प्रसंस्करण या इंटरपोलेशन सीधे अवलोकन के समान नहीं हैं। क्षेत्र अनुसार रोजगार संबंध प्रकाशित करने में कम संख्या वाले सेल और पुनर्वितरण शर्तों का आकलन आवश्यक है।",
     "ar": "تتطلب المقارنات العابرة لـ2021–2022 و2022–2023 مراعاة التغير في جمع بيانات RAIS بواسطة eSocial وتصحيح CNAE لعام 2022. ويجب تحديد الانقطاع المحاسبي في 2018 واختلاف نطاقات وإصدارات البيانات المالية. والمعالجات أو الاستيفاءات لا تعادل الرصد المباشر. ويتطلب نشر علاقات العمل حسب القطاع تقييم الخلايا قليلة العدد وشروط إعادة التوزيع.",
-    "id": "Perbandingan yang melintasi 2021–2022 dan 2022–2023 memerlukan perhatian pada perubahan pengumpulan RAIS melalui eSocial dan koreksi CNAE 2022. Diskontinuitas akuntansi 2018 serta perbedaan lingkup dan versi fiskal harus diidentifikasi. Pengolahan atau interpolasi tidak sama dengan observasi langsung. Publikasi hubungan kerja per sektor memerlukan penilaian sel berjumlah kecil dan ketentuan redistribusi."
+    "id": "Perbandingan yang melintasi 2021–2022 dan 2022–2023 memerlukan perhatian pada perubahan pengumpulan RAIS melalui eSocial dan koreksi CNAE 2022. Diskontinuitas akuntansi 2018 serta perbedaan lingkup dan versi fiskal harus diidentifikasi. Pengolahan atau interpolasi tidak sama dengan observasi langsung. Publikasi hubungan kerja per sektor memerlukan penilaian sel berjumlah kecil dan ketentuan redistribusi.",
+    "bn": "2021–2022 ও 2022–2023 অতিক্রমকারী তুলনায় eSocial-এর মাধ্যমে RAIS উপাত্ত সংগ্রহের পরিবর্তন ও 2022 সালের CNAE সংশোধন বিবেচনা করা দরকার। 2018 সালের হিসাবরক্ষণ বিচ্ছিন্নতা এবং রাজস্ব উপাত্তের পরিধি ও সংস্করণের পার্থক্য শনাক্ত করতে হবে। প্রক্রিয়াকরণ বা ইন্টারপোলেশন প্রত্যক্ষ পর্যবেক্ষণের সমান নয়। খাতভিত্তিক কর্মসংস্থান সম্পর্ক প্রকাশে কম সংখ্যাযুক্ত সেল ও পুনর্বণ্টনের শর্ত মূল্যায়ন দরকার।",
+    "ur": "2021–2022 اور 2022–2023 سے گزرنے والے موازنوں میں eSocial کے ذریعے RAIS ڈیٹا جمع کرنے کی تبدیلی اور 2022 کی CNAE اصلاح پر توجہ چاہیے۔ 2018 کی حسابداری عدم تسلسل اور مالیاتی ڈیٹا کے دائرہ کار و نسخوں کے فرق کی شناخت ضروری ہے۔ پراسیسنگ یا انٹرپولیشن براہ راست مشاہدہ نہیں۔ شعبے کے مطابق روزگاری تعلقات کی اشاعت میں کم تعداد والے خلیوں اور دوبارہ تقسیم کی شرائط کا جائزہ درکار ہے۔"
   },
   "O IVEEM não mensura diretamente pobreza, qualidade de vida, informalidade, risco climático ou qualidade da gestão. Especialização pode coexistir com produtividade e sofisticação; associações observacionais não constituem prescrição de políticas.": {
     "es": "El IVEEM no mide directamente la pobreza, la calidad de vida, la informalidad, el riesgo climático ni la calidad de la gestión. La especialización puede coexistir con productividad y sofisticación; las asociaciones observacionales no constituyen prescripciones de políticas.",
@@ -9003,7 +9069,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "IVEEM不直接衡量贫困、生活质量、非正规就业、气候风险或管理质量。专业化可与生产率和产业复杂程度并存；观察性关联不构成政策处方。",
     "hi": "IVEEM सीधे गरीबी, जीवन की गुणवत्ता, अनौपचारिकता, जलवायु जोखिम या प्रबंधन की गुणवत्ता नहीं मापता। विशेषज्ञता उत्पादकता और परिष्कार के साथ हो सकती है; अवलोकनात्मक संबंध नीतिगत निर्देश नहीं हैं।",
     "ar": "لا يقيس IVEEM مباشرة الفقر أو جودة الحياة أو العمل غير الرسمي أو المخاطر المناخية أو جودة الإدارة. وقد يتعايش التخصص مع الإنتاجية والتطور القطاعي؛ ولا تشكل الارتباطات الرصدية وصفات ملزمة للسياسات.",
-    "id": "IVEEM tidak langsung mengukur kemiskinan, kualitas hidup, pekerjaan informal, risiko iklim, atau kualitas pengelolaan. Spesialisasi dapat berjalan bersama produktivitas dan kecanggihan; asosiasi observasional bukan resep kebijakan."
+    "id": "IVEEM tidak langsung mengukur kemiskinan, kualitas hidup, pekerjaan informal, risiko iklim, atau kualitas pengelolaan. Spesialisasi dapat berjalan bersama produktivitas dan kecanggihan; asosiasi observasional bukan resep kebijakan.",
+    "bn": "IVEEM দারিদ্র্য, জীবনযাত্রার মান, অনানুষ্ঠানিকতা, জলবায়ু ঝুঁকি বা ব্যবস্থাপনার মান সরাসরি মাপে না। বিশেষায়ন উৎপাদনশীলতা ও পরিশীলনের সঙ্গে সহাবস্থান করতে পারে; পর্যবেক্ষণমূলক সম্পর্ক নীতির বাধ্যতামূলক নির্দেশ নয়।",
+    "ur": "IVEEM غربت، معیار زندگی، غیر رسمی روزگار، موسمیاتی خطرے یا انتظام کے معیار کو براہ راست نہیں ناپتا۔ تخصص پیداواریت اور ترقی یافتگی کے ساتھ موجود ہو سکتا ہے؛ مشاہداتی تعلقات پالیسی کے لازمی نسخے نہیں۔"
   },
   ". Monografia (Bacharelado em Ciências Econômicas) — Universidade Estadual de Ponta Grossa, Ponta Grossa, 2026. Seções 3.2–3.3 e capítulos de robustez e validação. Dicionário e manifesto da versão inicial estão disponíveis; a reprodução integral a partir dos insumos primários permanece em revisão.": {
     "es": ". Trabajo de fin de grado en Economía — Universidade Estadual de Ponta Grossa, Ponta Grossa, 2026. Secciones 3.2–3.3 y capítulos de robustez y validación. El diccionario y el manifiesto de la versión inicial están disponibles; la reproducción íntegra a partir de los insumos primarios sigue en revisión.",
@@ -9011,7 +9079,9 @@ window.IVEEM_NATIVE_EXTRA={
     "zh": "。经济学本科毕业论文——Universidade Estadual de Ponta Grossa，Ponta Grossa，2026。第3.2–3.3节及稳健性和验证章节。初始版本的字典和清单已公布；基于原始资料的完整复现仍在审核中。",
     "hi": "। अर्थशास्त्र में स्नातक शोध-प्रबंध — Universidade Estadual de Ponta Grossa, Ponta Grossa, 2026। खंड 3.2–3.3 और सुदृढ़ता तथा सत्यापन अध्याय। प्रारंभिक संस्करण का शब्दकोश और मैनिफेस्ट उपलब्ध है; प्राथमिक इनपुट से पूर्ण पुनरुत्पादन अभी समीक्षा में है।",
     "ar": ". بحث تخرج في الاقتصاد — Universidade Estadual de Ponta Grossa، Ponta Grossa، 2026. الأقسام 3.2–3.3 وفصول المتانة والتحقق. يتوفر قاموس الإصدار الأول وبيان الإصدار؛ ولا تزال إعادة الإنتاج الكاملة من المدخلات الأولية قيد المراجعة.",
-    "id": ". Skripsi sarjana Ekonomi — Universidade Estadual de Ponta Grossa, Ponta Grossa, 2026. Bagian 3.2–3.3 dan bab ketahanan serta validasi. Kamus dan manifes versi awal tersedia; replikasi penuh dari input primer masih dalam peninjauan."
+    "id": ". Skripsi sarjana Ekonomi — Universidade Estadual de Ponta Grossa, Ponta Grossa, 2026. Bagian 3.2–3.3 dan bab ketahanan serta validasi. Kamus dan manifes versi awal tersedia; replikasi penuh dari input primer masih dalam peninjauan.",
+    "bn": "। অর্থনীতির স্নাতক গবেষণাপত্র — Universidade Estadual de Ponta Grossa, Ponta Grossa, 2026। ধারা 3.2–3.3 ও দৃঢ়তা এবং যাচাই অধ্যায়। প্রাথমিক সংস্করণের অভিধান ও ম্যানিফেস্ট উপলব্ধ; মূল উপাত্ত থেকে পূর্ণ পুনরুৎপাদন এখনও পর্যালোচনাধীন।",
+    "ur": "۔ معاشیات کا انڈرگریجویٹ تحقیقی مقالہ — Universidade Estadual de Ponta Grossa، Ponta Grossa، 2026۔ حصے 3.2–3.3 اور مضبوطی و توثیق کے ابواب۔ ابتدائی نسخے کی لغت اور مینی فیسٹ دستیاب ہیں؛ بنیادی ماخذ سے مکمل تکرار ابھی زیر جائزہ ہے۔"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
