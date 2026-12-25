@@ -3649,3 +3649,890 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M032": {
+    "pt-PT": {
+      "q": "Porque usa o HHI quadrados?",
+      "a": "O quadrado dá maior influência às grandes proporções. Deslocar emprego de uma divisão pequena para uma dominante tende a aumentar a concentração.",
+      "objection": "Não incorpora a correlação dos choques."
+    },
+    "en-US": {
+      "q": "Why does HHI use squares?",
+      "a": "Squaring gives larger shares more influence. Moving jobs from a small division to a dominant one tends to increase concentration.",
+      "objection": "It does not incorporate correlation between shocks."
+    },
+    "es": {
+      "q": "¿Por qué HHI utiliza cuadrados?",
+      "a": "Elevar al cuadrado da más influencia a las grandes participaciones. Trasladar empleo de una división pequeña a una dominante tiende a aumentar la concentración.",
+      "objection": "No incorpora la correlación de los choques."
+    },
+    "fr": {
+      "q": "Pourquoi le HHI utilise-t-il des carrés ?",
+      "a": "Le carré donne plus d’influence aux parts élevées. Déplacer l’emploi d’une petite division vers une dominante tend à accroître la concentration.",
+      "objection": "Il n’intègre pas la corrélation des chocs."
+    },
+    "zh": {
+      "q": "为什么HHI使用平方？",
+      "a": "平方使较大的占比获得更大影响。将就业从较小行业大类转移到主导大类往往增加集中度。",
+      "objection": "它不考虑冲击之间的相关性。"
+    },
+    "hi": {
+      "q": "HHI वर्गों का उपयोग क्यों करता है?",
+      "a": "वर्ग करने से बड़े हिस्सों का प्रभाव अधिक होता है। छोटे प्रभाग से प्रमुख प्रभाग में रोजगार जाने से संकेंद्रण बढ़ने की प्रवृत्ति होती है।",
+      "objection": "यह झटकों के बीच सहसंबंध शामिल नहीं करता।"
+    },
+    "ar": {
+      "q": "لماذا يستخدم HHI المربعات؟",
+      "a": "يعطي التربيع تأثيراً أكبر للحصص الكبيرة. ويميل نقل الوظائف من قسم صغير إلى قسم مهيمن إلى زيادة التركز.",
+      "objection": "لا يدمج الارتباط بين الصدمات."
+    },
+    "bn": {
+      "q": "HHI বর্গ ব্যবহার করে কেন?",
+      "a": "বর্গ বড় অংশকে বেশি প্রভাব দেয়। ছোট বিভাগ থেকে প্রধান বিভাগে কর্মসংস্থান সরালে কেন্দ্রীভবন বাড়তে পারে।",
+      "objection": "এটি অভিঘাতের পারস্পরিক সহসম্পর্ক অন্তর্ভুক্ত করে না।"
+    },
+    "id": {
+      "q": "Mengapa HHI memakai kuadrat?",
+      "a": "Kuadrat memberi pengaruh lebih besar pada porsi besar. Memindahkan pekerjaan dari divisi kecil ke dominan cenderung meningkatkan konsentrasi.",
+      "objection": "Tidak memasukkan korelasi antarguncangan."
+    },
+    "ur": {
+      "q": "HHI مربع کیوں استعمال کرتا ہے؟",
+      "a": "مربع بڑے حصوں کو زیادہ اثر دیتا ہے۔ چھوٹے شعبے سے غالب شعبے میں روزگار کی منتقلی ارتکاز بڑھاتی ہے۔",
+      "objection": "اس میں جھٹکوں کا باہمی ارتباط شامل نہیں۔"
+    }
+  },
+  "M034": {
+    "pt-PT": {
+      "q": "Uma cidade agrícola tem CP elevada?",
+      "a": "Não necessariamente. Depende da distribuição dos vínculos elegíveis; o trabalho agrícola informal pode não estar representado.",
+      "objection": "Investigue a composição real com fontes complementares."
+    },
+    "en-US": {
+      "q": "Does an agricultural city have high CP?",
+      "a": "Not necessarily. It depends on the distribution of eligible employment relationships; informal agricultural work may not be captured.",
+      "objection": "Investigate the actual composition using complementary sources."
+    },
+    "es": {
+      "q": "¿Una ciudad agrícola tiene CP alta?",
+      "a": "No necesariamente. Depende de la distribución de las relaciones laborales elegibles; el empleo agrícola informal puede no estar registrado.",
+      "objection": "Investigue la composición real con fuentes complementarias."
+    },
+    "fr": {
+      "q": "Une ville agricole a-t-elle une CP élevée ?",
+      "a": "Pas nécessairement. Cela dépend de la distribution des relations d’emploi admissibles ; le travail agricole informel peut ne pas être couvert.",
+      "objection": "Étudiez la composition réelle avec des sources complémentaires."
+    },
+    "zh": {
+      "q": "农业市镇的CP一定高吗？",
+      "a": "不一定。取决于符合条件的就业关系分布；非正规农业就业可能未被覆盖。",
+      "objection": "应利用补充来源研究实际构成。"
+    },
+    "hi": {
+      "q": "क्या कृषि प्रधान शहर में CP उच्च होता है?",
+      "a": "जरूरी नहीं। यह पात्र रोजगार संबंधों के वितरण पर निर्भर है; अनौपचारिक कृषि कार्य दर्ज न हुआ हो सकता है।",
+      "objection": "पूरक स्रोतों से वास्तविक संरचना जाँचें।"
+    },
+    "ar": {
+      "q": "هل يكون CP مرتفعاً في مدينة زراعية؟",
+      "a": "ليس بالضرورة. يعتمد على توزيع علاقات العمل المؤهلة؛ وقد لا يُرصد العمل الزراعي غير الرسمي.",
+      "objection": "ادرس التركيب الفعلي بمصادر تكميلية."
+    },
+    "bn": {
+      "q": "কৃষিনির্ভর শহরে কি CP বেশি?",
+      "a": "অবশ্যই নয়। যোগ্য কর্মসংস্থান সম্পর্কের বণ্টনের ওপর নির্ভর করে; অনানুষ্ঠানিক কৃষিকাজ ধরা নাও পড়তে পারে।",
+      "objection": "পরিপূরক উৎস দিয়ে প্রকৃত গঠন পরীক্ষা করুন।"
+    },
+    "id": {
+      "q": "Apakah kota pertanian memiliki CP tinggi?",
+      "a": "Belum tentu. Bergantung pada distribusi hubungan kerja yang memenuhi syarat; pekerjaan pertanian informal mungkin tidak tercakup.",
+      "objection": "Teliti komposisi sebenarnya dengan sumber pelengkap."
+    },
+    "ur": {
+      "q": "کیا زرعی شہر میں CP زیادہ ہوتا ہے؟",
+      "a": "ضروری نہیں۔ اہل روزگاری تعلقات کی تقسیم پر منحصر ہے؛ غیر رسمی زرعی کام شاید شامل نہ ہو۔",
+      "objection": "تکمیلی ذرائع سے اصل ساخت جانچیں۔"
+    }
+  },
+  "M037": {
+    "pt-PT": {
+      "q": "A especialização pode aumentar a produtividade?",
+      "a": "Pode: escala, aglomeração e aprendizagem aumentam a produtividade em certos contextos, mas a concentração pode amplificar choques.",
+      "objection": "Considere conjuntamente benefícios e riscos."
+    },
+    "en-US": {
+      "q": "Can specialization increase productivity?",
+      "a": "Yes: scale, agglomeration and learning can raise productivity in certain contexts, but concentration may amplify shocks.",
+      "objection": "Consider benefits and risks together."
+    },
+    "es": {
+      "q": "¿La especialización puede aumentar la productividad?",
+      "a": "Sí: escala, aglomeración y aprendizaje elevan la productividad en ciertos contextos, pero la concentración puede amplificar choques.",
+      "objection": "Considere conjuntamente beneficios y riesgos."
+    },
+    "fr": {
+      "q": "La spécialisation peut-elle accroître la productivité ?",
+      "a": "Oui : échelle, agglomération et apprentissage peuvent accroître la productivité dans certains contextes, mais la concentration peut amplifier les chocs.",
+      "objection": "Considérez ensemble bénéfices et risques."
+    },
+    "zh": {
+      "q": "专业化可以提高生产率吗？",
+      "a": "可以：规模、集聚和学习在某些情境下能提高生产率，但集中可能放大冲击。",
+      "objection": "应同时考虑收益与风险。"
+    },
+    "hi": {
+      "q": "क्या विशेषज्ञता उत्पादकता बढ़ा सकती है?",
+      "a": "हाँ: कुछ परिस्थितियों में पैमाना, समूहन और सीखना उत्पादकता बढ़ाते हैं, लेकिन संकेंद्रण झटके बढ़ा सकता है।",
+      "objection": "लाभ और जोखिम साथ देखें।"
+    },
+    "ar": {
+      "q": "هل يمكن أن يزيد التخصص الإنتاجية؟",
+      "a": "نعم: قد يزيد الحجم والتكتل والتعلم الإنتاجية في سياقات معينة، لكن التركز قد يضخم الصدمات.",
+      "objection": "راع المنافع والمخاطر معاً."
+    },
+    "bn": {
+      "q": "বিশেষায়ন কি উৎপাদনশীলতা বাড়াতে পারে?",
+      "a": "পারে: কিছু প্রেক্ষাপটে আকার, সমাবেশ ও শেখা উৎপাদনশীলতা বাড়ায়, কিন্তু কেন্দ্রীভবন অভিঘাত বাড়াতে পারে।",
+      "objection": "সুবিধা ও ঝুঁকি একসঙ্গে বিবেচনা করুন।"
+    },
+    "id": {
+      "q": "Bisakah spesialisasi meningkatkan produktivitas?",
+      "a": "Bisa: skala, aglomerasi dan pembelajaran meningkatkan produktivitas dalam konteks tertentu, tetapi konsentrasi dapat memperbesar guncangan.",
+      "objection": "Pertimbangkan manfaat dan risiko bersama."
+    },
+    "ur": {
+      "q": "کیا تخصص پیداواریت بڑھا سکتا ہے؟",
+      "a": "ہاں: بعض حالات میں پیمانہ، اجتماع اور سیکھنا پیداواریت بڑھاتے ہیں، لیکن ارتکاز جھٹکے بڑھا سکتا ہے۔",
+      "objection": "فوائد اور خطرات ساتھ دیکھیں۔"
+    }
+  },
+  "M038": {
+    "pt-PT": {
+      "q": "Porquê excluir a administração pública da CP?",
+      "a": "A divisão 84 foi excluída das medidas de emprego para focar o universo produtivo definido pela investigação.",
+      "objection": "Incluí-la alteraria a especificação."
+    },
+    "en-US": {
+      "q": "Why exclude public administration from CP?",
+      "a": "Division 84 was excluded from employment measures to focus on the productive universe defined by the research.",
+      "objection": "Including it would change the specification."
+    },
+    "es": {
+      "q": "¿Por qué excluir la administración pública de CP?",
+      "a": "La división 84 se excluyó de las medidas de empleo para centrarse en el universo productivo definido por la investigación.",
+      "objection": "Incluirla cambiaría la especificación."
+    },
+    "fr": {
+      "q": "Pourquoi exclure l’administration publique de CP ?",
+      "a": "La division 84 a été exclue des mesures d’emploi pour cibler le champ productif défini par l’étude.",
+      "objection": "L’inclure modifierait la spécification."
+    },
+    "zh": {
+      "q": "为什么CP排除公共行政？",
+      "a": "就业测度排除了大类84，以聚焦研究定义的生产活动范围。",
+      "objection": "纳入它会改变设定。"
+    },
+    "hi": {
+      "q": "CP से सार्वजनिक प्रशासन क्यों हटाया गया?",
+      "a": "अध्ययन द्वारा परिभाषित उत्पादक गतिविधियों के दायरे पर ध्यान देने के लिए रोजगार माप से प्रभाग 84 हटाया गया।",
+      "objection": "उसे शामिल करने से विनिर्देश बदलेगा।"
+    },
+    "ar": {
+      "q": "لماذا استبعاد الإدارة العامة من CP؟",
+      "a": "استُبعد القسم 84 من مقاييس العمل للتركيز على نطاق الأنشطة الإنتاجية المحدد في الدراسة.",
+      "objection": "إدراجه يغير المواصفات."
+    },
+    "bn": {
+      "q": "CP থেকে সরকারি প্রশাসন বাদ কেন?",
+      "a": "গবেষণায় সংজ্ঞায়িত উৎপাদনশীল কার্যক্রমের পরিধিতে মনোযোগ দিতে কর্মসংস্থানের পরিমাপ থেকে বিভাগ 84 বাদ দেওয়া হয়েছে।",
+      "objection": "অন্তর্ভুক্ত করলে নির্দিষ্টকরণ বদলাবে।"
+    },
+    "id": {
+      "q": "Mengapa administrasi publik dikecualikan dari CP?",
+      "a": "Divisi 84 dikecualikan dari ukuran pekerjaan untuk fokus pada lingkup produktif yang ditetapkan penelitian.",
+      "objection": "Memasukkannya akan mengubah spesifikasi."
+    },
+    "ur": {
+      "q": "CP سے سرکاری انتظامیہ کیوں خارج ہے؟",
+      "a": "تحقیق کے مقررہ پیداواری دائرے پر توجہ دینے کے لیے روزگار کی پیمائش سے شعبہ 84 خارج کیا گیا۔",
+      "objection": "شامل کرنے سے تخصیص بدلے گی۔"
+    }
+  },
+  "M039": {
+    "pt-PT": {
+      "q": "O que é a CNAE de dois dígitos?",
+      "a": "São grupos de atividades ao nível de divisão da CNAE 2.0. Fornecem uma classificação comum para as proporções.",
+      "objection": "Outro nível de agregação pode alterar o HHI."
+    },
+    "en-US": {
+      "q": "What is two-digit CNAE?",
+      "a": "These are activity groups at the division level of CNAE 2.0. They provide a common classification for shares.",
+      "objection": "A different aggregation level can change HHI."
+    },
+    "es": {
+      "q": "¿Qué es la CNAE de dos dígitos?",
+      "a": "Son grupos de actividades al nivel de división de la CNAE 2.0. Proporcionan una clasificación común para las participaciones.",
+      "objection": "Otro nivel de agregación puede cambiar HHI."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la CNAE à deux chiffres ?",
+      "a": "Ce sont des groupes d’activités au niveau des divisions de la CNAE 2.0. Ils fournissent une classification commune des parts.",
+      "objection": "Un autre niveau d’agrégation peut modifier HHI."
+    },
+    "zh": {
+      "q": "什么是两位数CNAE？",
+      "a": "指CNAE 2.0行业大类层级的活动组，为各占比提供统一分类。",
+      "objection": "不同聚合层级可能改变HHI。"
+    },
+    "hi": {
+      "q": "दो अंकों की CNAE क्या है?",
+      "a": "ये CNAE 2.0 के प्रभाग स्तर पर गतिविधियों के समूह हैं। हिस्सों के लिए समान वर्गीकरण देते हैं।",
+      "objection": "समूहन का अन्य स्तर HHI बदल सकता है।"
+    },
+    "ar": {
+      "q": "ما CNAE ذات الرقمين؟",
+      "a": "هي مجموعات أنشطة على مستوى الأقسام في CNAE 2.0. وتوفر تصنيفاً موحداً للحصص.",
+      "objection": "قد يغير مستوى تجميع آخر HHI."
+    },
+    "bn": {
+      "q": "দুই অঙ্কের CNAE কী?",
+      "a": "এগুলি CNAE 2.0-এর বিভাগ স্তরের কার্যক্রমের গোষ্ঠী। অংশগুলির জন্য সাধারণ শ্রেণিবিন্যাস দেয়।",
+      "objection": "ভিন্ন সমষ্টিকরণ স্তর HHI বদলাতে পারে।"
+    },
+    "id": {
+      "q": "Apa itu CNAE dua digit?",
+      "a": "Kelompok kegiatan pada tingkat divisi CNAE 2.0. Memberi klasifikasi bersama bagi porsi.",
+      "objection": "Tingkat agregasi lain dapat mengubah HHI."
+    },
+    "ur": {
+      "q": "دو ہندسوں والی CNAE کیا ہے؟",
+      "a": "یہ CNAE 2.0 کے شعبہ جاتی درجے پر سرگرمیوں کے گروہ ہیں۔ حصوں کے لیے مشترک درجہ بندی فراہم کرتے ہیں۔",
+      "objection": "تجمیع کا دوسرا درجہ HHI بدل سکتا ہے۔"
+    }
+  },
+  "M043": {
+    "pt-PT": {
+      "q": "Aumentar os impostos reduz a FF?",
+      "a": "Aumentar a proporção tributária pode reduzir aritmeticamente a FF. Isso não demonstra que aumentar as taxas de imposto seja desejável.",
+      "objection": "Avalie os efeitos na atividade, equidade e receita."
+    },
+    "en-US": {
+      "q": "Does raising taxes reduce FF?",
+      "a": "Increasing the tax revenue share can arithmetically reduce FF. This does not demonstrate that raising tax rates is desirable.",
+      "objection": "Assess effects on activity, equity and revenue."
+    },
+    "es": {
+      "q": "¿Aumentar los impuestos reduce FF?",
+      "a": "Aumentar la proporción tributaria puede reducir FF aritméticamente. Esto no demuestra que subir tipos impositivos sea deseable.",
+      "objection": "Evalúe efectos sobre actividad, equidad y recaudación."
+    },
+    "fr": {
+      "q": "Augmenter les impôts réduit-il FF ?",
+      "a": "Augmenter la part fiscale peut réduire FF arithmétiquement. Cela ne démontre pas qu’augmenter les taux d’imposition soit souhaitable.",
+      "objection": "Évaluez les effets sur activité, équité et recettes."
+    },
+    "zh": {
+      "q": "提高税收会降低FF吗？",
+      "a": "提高税收收入占比可能在算术上降低FF，但不能证明提高税率是可取的。",
+      "objection": "应评估对经济活动、公平和税收收入的影响。"
+    },
+    "hi": {
+      "q": "क्या कर बढ़ाने से FF घटता है?",
+      "a": "कर राजस्व का हिस्सा बढ़ने से FF अंकगणितीय रूप से घट सकता है। इससे कर दर बढ़ाना वांछनीय सिद्ध नहीं होता।",
+      "objection": "गतिविधि, समानता और राजस्व पर प्रभाव जाँचें।"
+    },
+    "ar": {
+      "q": "هل تؤدي زيادة الضرائب إلى خفض FF؟",
+      "a": "قد تؤدي زيادة الحصة الضريبية إلى خفض FF حسابياً. ولا يثبت ذلك أن رفع المعدلات الضريبية أمر مرغوب.",
+      "objection": "قيّم الآثار على النشاط والإنصاف والإيرادات."
+    },
+    "bn": {
+      "q": "কর বাড়ালে কি FF কমে?",
+      "a": "কর রাজস্বের অংশ বাড়লে গাণিতিকভাবে FF কমতে পারে। এতে করের হার বাড়ানো কাম্য প্রমাণিত হয় না।",
+      "objection": "কার্যক্রম, ন্যায্যতা ও রাজস্বের প্রভাব মূল্যায়ন করুন।"
+    },
+    "id": {
+      "q": "Apakah menaikkan pajak mengurangi FF?",
+      "a": "Peningkatan porsi pajak dapat menurunkan FF secara aritmetis. Ini tidak membuktikan kenaikan tarif pajak diinginkan.",
+      "objection": "Nilai dampak pada kegiatan, keadilan dan pendapatan."
+    },
+    "ur": {
+      "q": "کیا ٹیکس بڑھانے سے FF کم ہوتا ہے؟",
+      "a": "ٹیکس آمدنی کا حصہ بڑھنے سے حسابی طور پر FF کم ہو سکتا ہے۔ اس سے ٹیکس کی شرح بڑھانا مطلوب ہونا ثابت نہیں۔",
+      "objection": "سرگرمی، انصاف اور آمدنی پر اثرات جانچیں۔"
+    }
+  },
+  "M044": {
+    "pt-PT": {
+      "q": "O que acontece se o FPM aumentar?",
+      "a": "Mantendo RT, o aumento de RC por transferências aumenta a FF. Pode ocorrer mesmo com melhoria da capacidade de financiar serviços.",
+      "objection": "A autonomia relativa não mede diretamente a segurança financeira."
+    },
+    "en-US": {
+      "q": "What happens if FPM increases?",
+      "a": "Holding RT constant, higher RC from transfers raises FF. This can occur even as the ability to finance services improves.",
+      "objection": "Relative autonomy does not directly measure financial security."
+    },
+    "es": {
+      "q": "¿Qué ocurre si aumenta FPM?",
+      "a": "Manteniendo RT, un aumento de RC por transferencias eleva FF. Puede ocurrir incluso si mejora la capacidad de financiar servicios.",
+      "objection": "La autonomía relativa no mide directamente la seguridad financiera."
+    },
+    "fr": {
+      "q": "Que se passe-t-il si le FPM augmente ?",
+      "a": "À RT constant, une hausse de RC due aux transferts augmente FF. Cela peut se produire même si la capacité de financer les services s’améliore.",
+      "objection": "L’autonomie relative ne mesure pas directement la sécurité financière."
+    },
+    "zh": {
+      "q": "FPM增加会发生什么？",
+      "a": "RT不变时，转移支付使RC增加，FF随之上升。即使公共服务融资能力改善，也可能如此。",
+      "objection": "相对自主性不直接衡量财务安全。"
+    },
+    "hi": {
+      "q": "FPM बढ़ने पर क्या होगा?",
+      "a": "RT स्थिर रहने पर हस्तांतरण से RC की वृद्धि FF बढ़ाती है। सेवाओं के वित्तपोषण की क्षमता बेहतर होने पर भी ऐसा हो सकता है।",
+      "objection": "सापेक्ष स्वायत्तता सीधे वित्तीय सुरक्षा नहीं मापती।"
+    },
+    "ar": {
+      "q": "ماذا يحدث إذا زاد FPM؟",
+      "a": "مع ثبات RT تؤدي زيادة RC بفعل التحويلات إلى ارتفاع FF. وقد يحدث ذلك حتى مع تحسن القدرة على تمويل الخدمات.",
+      "objection": "لا تقيس الاستقلالية النسبية الأمان المالي مباشرة."
+    },
+    "bn": {
+      "q": "FPM বাড়লে কী হয়?",
+      "a": "RT অপরিবর্তিত থাকলে হস্তান্তরের কারণে RC বাড়া FF বাড়ায়। সেবা অর্থায়ন ক্ষমতা উন্নত হলেও এটি ঘটতে পারে।",
+      "objection": "আপেক্ষিক স্বায়ত্তশাসন আর্থিক নিরাপত্তা সরাসরি মাপে না।"
+    },
+    "id": {
+      "q": "Apa yang terjadi jika FPM meningkat?",
+      "a": "Dengan RT tetap, kenaikan RC akibat transfer meningkatkan FF. Hal ini bisa terjadi meskipun kemampuan membiayai layanan membaik.",
+      "objection": "Otonomi relatif tidak mengukur keamanan finansial secara langsung."
+    },
+    "ur": {
+      "q": "FPM بڑھنے پر کیا ہوگا؟",
+      "a": "RT برقرار ہو تو منتقلیوں سے RC بڑھنا FF بڑھاتا ہے۔ خدمات کی مالی فراہمی کی صلاحیت بہتر ہونے پر بھی ایسا ہو سکتا ہے۔",
+      "objection": "نسبتی خودمختاری مالی تحفظ براہ راست نہیں ناپتی۔"
+    }
+  },
+  "M045": {
+    "pt-PT": {
+      "q": "A FF mede a qualidade do presidente da câmara?",
+      "a": "Não. A base tributária, estrutura económica, transferências e classificação afetam a FF.",
+      "objection": "Avaliar a gestão exige indicadores e um desenho próprios."
+    },
+    "en-US": {
+      "q": "Does FF measure mayoral quality?",
+      "a": "No. The tax base, economic structure, transfers and classification affect FF.",
+      "objection": "Assessing administration requires its own indicators and design."
+    },
+    "es": {
+      "q": "¿FF mide la calidad del alcalde?",
+      "a": "No. La base tributaria, estructura económica, transferencias y clasificación afectan FF.",
+      "objection": "Evaluar la gestión requiere indicadores y un diseño propios."
+    },
+    "fr": {
+      "q": "FF mesure-t-elle la qualité du maire ?",
+      "a": "Non. La base fiscale, la structure économique, les transferts et la classification influencent FF.",
+      "objection": "Évaluer la gestion exige des indicateurs et un dispositif propres."
+    },
+    "zh": {
+      "q": "FF衡量市长的管理水平吗？",
+      "a": "不是。税基、经济结构、转移支付和分类均影响FF。",
+      "objection": "评价管理需要专门的指标和研究设计。"
+    },
+    "hi": {
+      "q": "क्या FF महापौर की गुणवत्ता मापता है?",
+      "a": "नहीं। कर आधार, आर्थिक संरचना, हस्तांतरण और वर्गीकरण FF को प्रभावित करते हैं।",
+      "objection": "प्रशासन के मूल्यांकन के लिए अलग संकेतक और शोध डिज़ाइन चाहिए।"
+    },
+    "ar": {
+      "q": "هل يقيس FF جودة رئيس البلدية؟",
+      "a": "لا. تؤثر القاعدة الضريبية والهيكل الاقتصادي والتحويلات والتصنيف في FF.",
+      "objection": "يتطلب تقييم الإدارة مؤشرات وتصميماً خاصين."
+    },
+    "bn": {
+      "q": "FF কি মেয়রের গুণমান মাপে?",
+      "a": "না। করভিত্তি, অর্থনৈতিক কাঠামো, হস্তান্তর ও শ্রেণিবিন্যাস FF-কে প্রভাবিত করে।",
+      "objection": "প্রশাসন মূল্যায়নে আলাদা সূচক ও গবেষণা নকশা দরকার।"
+    },
+    "id": {
+      "q": "Apakah FF mengukur kualitas wali kota?",
+      "a": "Tidak. Basis pajak, struktur ekonomi, transfer dan klasifikasi memengaruhi FF.",
+      "objection": "Menilai pengelolaan memerlukan indikator dan desain tersendiri."
+    },
+    "ur": {
+      "q": "کیا FF میئر کے معیار کو ناپتا ہے؟",
+      "a": "نہیں۔ ٹیکس بنیاد، معاشی ساخت، منتقلیاں اور درجہ بندی FF پر اثر انداز ہوتے ہیں۔",
+      "objection": "انتظام کی جانچ کے لیے الگ اشاریے اور ڈیزائن ضروری ہیں۔"
+    }
+  },
+  "M046": {
+    "pt-PT": {
+      "q": "A FF considera despesas municipais?",
+      "a": "A fórmula utiliza receitas tributárias e correntes realizadas. As despesas não entram diretamente.",
+      "objection": "Para avaliar despesas, utilize dados de execução e serviços."
+    },
+    "en-US": {
+      "q": "Does FF consider municipal expenditure?",
+      "a": "The formula uses actual tax and current revenues. Expenditure is not directly included.",
+      "objection": "To assess spending, use budget execution and service data."
+    },
+    "es": {
+      "q": "¿FF considera gastos municipales?",
+      "a": "La fórmula usa ingresos tributarios y corrientes realizados. Los gastos no entran directamente.",
+      "objection": "Para evaluar gastos, utilice datos de ejecución y servicios."
+    },
+    "fr": {
+      "q": "FF tient-elle compte des dépenses communales ?",
+      "a": "La formule utilise les recettes fiscales et courantes réalisées. Les dépenses n’entrent pas directement.",
+      "objection": "Pour évaluer les dépenses, utilisez les données d’exécution et de services."
+    },
+    "zh": {
+      "q": "FF考虑市镇支出吗？",
+      "a": "公式使用实际税收和经常性收入。支出不直接纳入。",
+      "objection": "评价支出应使用预算执行及公共服务数据。"
+    },
+    "hi": {
+      "q": "क्या FF नगरपालिका व्यय पर विचार करता है?",
+      "a": "सूत्र वास्तविक कर और चालू राजस्व का उपयोग करता है। व्यय सीधे शामिल नहीं है।",
+      "objection": "व्यय के मूल्यांकन के लिए बजट निष्पादन और सेवा डेटा उपयोग करें।"
+    },
+    "ar": {
+      "q": "هل يأخذ FF نفقات البلدية في الحسبان؟",
+      "a": "تستخدم الصيغة الإيرادات الضريبية والجارية المحصلة. ولا تدخل النفقات مباشرة.",
+      "objection": "لتقييم الإنفاق استخدم بيانات التنفيذ والخدمات."
+    },
+    "bn": {
+      "q": "FF কি পৌর ব্যয় বিবেচনা করে?",
+      "a": "সূত্র বাস্তবে প্রাপ্ত কর ও চলতি রাজস্ব ব্যবহার করে। ব্যয় সরাসরি অন্তর্ভুক্ত নয়।",
+      "objection": "ব্যয় মূল্যায়নে বাজেট বাস্তবায়ন ও সেবা উপাত্ত ব্যবহার করুন।"
+    },
+    "id": {
+      "q": "Apakah FF mempertimbangkan belanja munisipalitas?",
+      "a": "Rumus memakai realisasi pendapatan pajak dan pendapatan berjalan. Belanja tidak masuk langsung.",
+      "objection": "Untuk menilai belanja, gunakan data pelaksanaan anggaran dan layanan."
+    },
+    "ur": {
+      "q": "کیا FF بلدیاتی اخراجات پر غور کرتا ہے؟",
+      "a": "فارمولا وصول شدہ ٹیکس اور جاری آمدنی استعمال کرتا ہے۔ اخراجات براہ راست شامل نہیں۔",
+      "objection": "خرچ جانچنے کے لیے بجٹ کے نفاذ اور خدمات کا ڈیٹا استعمال کریں۔"
+    }
+  },
+  "M047": {
+    "pt-PT": {
+      "q": "Porque mudam os dados fiscais em 2018?",
+      "a": "Mudanças contabilísticas e diferenças de classificação e perímetro exigem cautela nessa comparação.",
+      "objection": "Uma mudança de registo pode parecer uma mudança económica."
+    },
+    "en-US": {
+      "q": "Why do fiscal data change in 2018?",
+      "a": "Accounting changes and differences in classification and scope require caution in that comparison.",
+      "objection": "A change in recording can look like an economic change."
+    },
+    "es": {
+      "q": "¿Por qué cambian los datos fiscales en 2018?",
+      "a": "Los cambios contables y las diferencias de clasificación y perímetro exigen cautela en esa comparación.",
+      "objection": "Un cambio de registro puede parecer un cambio económico."
+    },
+    "fr": {
+      "q": "Pourquoi les données fiscales changent-elles en 2018 ?",
+      "a": "Les changements comptables et les différences de classification et de périmètre exigent de la prudence dans cette comparaison.",
+      "objection": "Un changement d’enregistrement peut sembler être un changement économique."
+    },
+    "zh": {
+      "q": "为什么2018年财政数据发生变化？",
+      "a": "会计变化以及分类和数据范围差异要求谨慎比较。",
+      "objection": "记录方式的改变可能看似经济变化。"
+    },
+    "hi": {
+      "q": "2018 में राजकोषीय डेटा क्यों बदलता है?",
+      "a": "लेखांकन बदलाव और वर्गीकरण तथा दायरे के अंतर के कारण तुलना में सावधानी चाहिए।",
+      "objection": "दर्ज करने का बदलाव आर्थिक बदलाव जैसा दिख सकता है।"
+    },
+    "ar": {
+      "q": "لماذا تتغير البيانات المالية في 2018؟",
+      "a": "تستلزم التغيرات المحاسبية واختلافات التصنيف والنطاق الحذر في المقارنة.",
+      "objection": "قد يبدو تغير التسجيل كأنه تغير اقتصادي."
+    },
+    "bn": {
+      "q": "2018 সালে রাজস্ব উপাত্ত বদলায় কেন?",
+      "a": "হিসাবরক্ষণ পরিবর্তন, শ্রেণিবিন্যাস ও পরিধির পার্থক্যের কারণে তুলনায় সতর্কতা দরকার।",
+      "objection": "নিবন্ধন পরিবর্তন অর্থনৈতিক পরিবর্তন মনে হতে পারে।"
+    },
+    "id": {
+      "q": "Mengapa data fiskal berubah pada 2018?",
+      "a": "Perubahan akuntansi dan perbedaan klasifikasi serta cakupan menuntut kehati-hatian dalam perbandingan.",
+      "objection": "Perubahan pencatatan dapat terlihat seperti perubahan ekonomi."
+    },
+    "ur": {
+      "q": "2018 میں مالیاتی ڈیٹا کیوں بدلتا ہے؟",
+      "a": "حسابداری تبدیلیوں اور درجہ بندی و دائرے کے اختلافات کے باعث موازنے میں احتیاط چاہیے۔",
+      "objection": "اندراج کی تبدیلی معاشی تبدیلی دکھائی دے سکتی ہے۔"
+    }
+  },
+  "M048": {
+    "pt-PT": {
+      "q": "O que é a receita tributária própria?",
+      "a": "RT é a receita tributária realizada conforme a classificação e os tratamentos documentados. A autonomia compara RT com RC.",
+      "objection": "Não confunda RT com toda a receita própria."
+    },
+    "en-US": {
+      "q": "What is own tax revenue?",
+      "a": "RT is actual tax revenue under the documented classification and treatments. Autonomy compares RT with RC.",
+      "objection": "Do not confuse RT with all own-source revenue."
+    },
+    "es": {
+      "q": "¿Qué es el ingreso tributario propio?",
+      "a": "RT es el ingreso tributario realizado según clasificación y tratamientos documentados. La autonomía compara RT con RC.",
+      "objection": "No confunda RT con todos los ingresos propios."
+    },
+    "fr": {
+      "q": "Qu’est-ce que les recettes fiscales propres ?",
+      "a": "RT désigne les recettes fiscales réalisées selon la classification et les traitements documentés. L’autonomie compare RT à RC.",
+      "objection": "Ne confondez pas RT avec toutes les recettes propres."
+    },
+    "zh": {
+      "q": "什么是自有税收收入？",
+      "a": "RT是依据所记录分类和处理规则的实际税收收入。自主性比较RT与RC。",
+      "objection": "不要将RT与全部自有收入混淆。"
+    },
+    "hi": {
+      "q": "स्वयं का कर राजस्व क्या है?",
+      "a": "RT प्रलेखित वर्गीकरण और प्रसंस्करण के अनुसार वास्तविक कर राजस्व है। स्वायत्तता RT की RC से तुलना करती है।",
+      "objection": "RT को सभी स्वयं के राजस्व के समान न मानें।"
+    },
+    "ar": {
+      "q": "ما الإيرادات الضريبية الذاتية؟",
+      "a": "RT هي الإيرادات الضريبية المحصلة وفق التصنيف والمعالجات الموثقة. وتقارن الاستقلالية RT مع RC.",
+      "objection": "لا تخلط بين RT وجميع الإيرادات الذاتية."
+    },
+    "bn": {
+      "q": "নিজস্ব কর রাজস্ব কী?",
+      "a": "RT নথিভুক্ত শ্রেণিবিন্যাস ও প্রক্রিয়াকরণ অনুযায়ী বাস্তবে প্রাপ্ত কর রাজস্ব। স্বায়ত্তশাসন RT ও RC তুলনা করে।",
+      "objection": "RT-কে সমস্ত নিজস্ব রাজস্বের সঙ্গে গুলিয়ে ফেলবেন না।"
+    },
+    "id": {
+      "q": "Apa itu pendapatan pajak sendiri?",
+      "a": "RT adalah realisasi pendapatan pajak sesuai klasifikasi dan pengolahan terdokumentasi. Otonomi membandingkan RT dengan RC.",
+      "objection": "Jangan samakan RT dengan semua pendapatan sendiri."
+    },
+    "ur": {
+      "q": "اپنی ٹیکس آمدنی کیا ہے؟",
+      "a": "RT دستاویزی درجہ بندی اور پراسیسنگ کے تحت وصول شدہ ٹیکس آمدنی ہے۔ خودمختاری RT کا RC سے موازنہ کرتی ہے۔",
+      "objection": "RT کو تمام اپنی آمدنی کے برابر نہ سمجھیں۔"
+    }
+  },
+  "M049": {
+    "pt-PT": {
+      "q": "Porquê utilizar valores realizados?",
+      "a": "A fórmula utiliza receitas realizadas, não apenas previstas.",
+      "objection": "As previsões podem divergir da cobrança efetiva."
+    },
+    "en-US": {
+      "q": "Why use actual values?",
+      "a": "The formula uses actual revenues, not merely projected ones.",
+      "objection": "Forecasts can differ from actual collections."
+    },
+    "es": {
+      "q": "¿Por qué utilizar valores realizados?",
+      "a": "La fórmula utiliza ingresos realizados, no solo previstos.",
+      "objection": "Las previsiones pueden diferir de la recaudación efectiva."
+    },
+    "fr": {
+      "q": "Pourquoi utiliser les valeurs réalisées ?",
+      "a": "La formule utilise les recettes réalisées, pas seulement prévues.",
+      "objection": "Les prévisions peuvent différer des recettes effectivement perçues."
+    },
+    "zh": {
+      "q": "为什么使用实际值？",
+      "a": "公式使用实际收入，而不只是预计收入。",
+      "objection": "预测可能与实际征收不同。"
+    },
+    "hi": {
+      "q": "वास्तविक मान क्यों उपयोग करें?",
+      "a": "सूत्र वास्तविक प्राप्त राजस्व का उपयोग करता है, केवल अनुमानित का नहीं।",
+      "objection": "पूर्वानुमान वास्तविक संग्रह से भिन्न हो सकते हैं।"
+    },
+    "ar": {
+      "q": "لماذا نستخدم القيم المحصلة؟",
+      "a": "تستخدم الصيغة الإيرادات المحصلة لا المتوقعة فقط.",
+      "objection": "قد تختلف التوقعات عن التحصيل الفعلي."
+    },
+    "bn": {
+      "q": "বাস্তবে প্রাপ্ত মান কেন ব্যবহার করা হয়?",
+      "a": "সূত্র বাস্তবে প্রাপ্ত রাজস্ব ব্যবহার করে, শুধু পূর্বাভাস নয়।",
+      "objection": "পূর্বাভাস প্রকৃত সংগ্রহ থেকে ভিন্ন হতে পারে।"
+    },
+    "id": {
+      "q": "Mengapa memakai nilai realisasi?",
+      "a": "Rumus memakai pendapatan yang direalisasikan, bukan sekadar proyeksi.",
+      "objection": "Proyeksi dapat berbeda dari penerimaan aktual."
+    },
+    "ur": {
+      "q": "وصول شدہ اقدار کیوں استعمال کرتے ہیں؟",
+      "a": "فارمولا وصول شدہ آمدنی استعمال کرتا ہے، محض متوقع نہیں۔",
+      "objection": "تخمینے حقیقی وصولی سے مختلف ہو سکتے ہیں۔"
+    }
+  },
+  "M052": {
+    "pt-PT": {
+      "q": "A BSOF mede a escolaridade?",
+      "a": "Não diretamente. A BSOF utiliza proporções de vínculos em divisões selecionadas.",
+      "objection": "Escolaridade e composição setorial são distintas."
+    },
+    "en-US": {
+      "q": "Does BSOF measure education attainment?",
+      "a": "Not directly. BSOF uses shares of employment relationships in selected divisions.",
+      "objection": "Educational attainment and sectoral composition differ."
+    },
+    "es": {
+      "q": "¿BSOF mide la escolaridad?",
+      "a": "No directamente. BSOF usa participaciones de relaciones laborales en divisiones seleccionadas.",
+      "objection": "Escolaridad y composición sectorial son distintas."
+    },
+    "fr": {
+      "q": "BSOF mesure-t-elle le niveau d’études ?",
+      "a": "Pas directement. BSOF utilise les parts des relations d’emploi dans les divisions sélectionnées.",
+      "objection": "Niveau d’études et composition sectorielle diffèrent."
+    },
+    "zh": {
+      "q": "BSOF衡量受教育程度吗？",
+      "a": "不直接衡量。BSOF使用所选行业大类的就业关系占比。",
+      "objection": "受教育程度与行业构成不同。"
+    },
+    "hi": {
+      "q": "क्या BSOF शैक्षिक उपलब्धि मापता है?",
+      "a": "सीधे नहीं। BSOF चयनित प्रभागों के रोजगार संबंधों का हिस्सा उपयोग करता है।",
+      "objection": "शिक्षा स्तर और क्षेत्रगत संरचना अलग हैं।"
+    },
+    "ar": {
+      "q": "هل يقيس BSOF المستوى التعليمي؟",
+      "a": "ليس مباشرة. يستخدم BSOF حصص علاقات العمل في الأقسام المختارة.",
+      "objection": "المستوى التعليمي والتركيب القطاعي مختلفان."
+    },
+    "bn": {
+      "q": "BSOF কি শিক্ষাগত যোগ্যতা মাপে?",
+      "a": "সরাসরি নয়। BSOF নির্বাচিত বিভাগের কর্মসংস্থান সম্পর্কের অংশ ব্যবহার করে।",
+      "objection": "শিক্ষার স্তর ও খাতগত গঠন আলাদা।"
+    },
+    "id": {
+      "q": "Apakah BSOF mengukur tingkat pendidikan?",
+      "a": "Tidak langsung. BSOF memakai porsi hubungan kerja pada divisi terpilih.",
+      "objection": "Tingkat pendidikan dan komposisi sektoral berbeda."
+    },
+    "ur": {
+      "q": "کیا BSOF تعلیمی سطح ناپتا ہے؟",
+      "a": "براہ راست نہیں۔ BSOF منتخب شعبوں میں روزگاری تعلقات کے حصے استعمال کرتا ہے۔",
+      "objection": "تعلیمی سطح اور شعبہ جاتی ساخت الگ ہیں۔"
+    }
+  },
+  "M053": {
+    "pt-PT": {
+      "q": "Uma exploração agrícola tecnológica entra na BSOF?",
+      "a": "A classificação opera por divisão CNAE, não pela tecnologia de uma empresa específica.",
+      "objection": "Uma atividade fora da lista pode utilizar tecnologia avançada."
+    },
+    "en-US": {
+      "q": "Does a high-tech farm count in BSOF?",
+      "a": "Classification operates by CNAE division, not by the technology of an individual firm.",
+      "objection": "An activity outside the list can use advanced technology."
+    },
+    "es": {
+      "q": "¿Una explotación agrícola tecnológica entra en BSOF?",
+      "a": "La clasificación opera por división CNAE, no por la tecnología de una empresa específica.",
+      "objection": "Una actividad fuera de la lista puede utilizar tecnología avanzada."
+    },
+    "fr": {
+      "q": "Une exploitation agricole technologique entre-t-elle dans BSOF ?",
+      "a": "La classification opère par division CNAE, non selon la technologie d’une entreprise particulière.",
+      "objection": "Une activité hors liste peut utiliser des technologies avancées."
+    },
+    "zh": {
+      "q": "高科技农场是否纳入BSOF？",
+      "a": "分类依据CNAE行业大类，而不是单个企业的技术水平。",
+      "objection": "清单之外的活动也可能使用先进技术。"
+    },
+    "hi": {
+      "q": "क्या उच्च तकनीक वाला खेत BSOF में आता है?",
+      "a": "वर्गीकरण CNAE प्रभाग के अनुसार है, किसी विशिष्ट कंपनी की तकनीक के अनुसार नहीं।",
+      "objection": "सूची के बाहर की गतिविधि उन्नत तकनीक उपयोग कर सकती है।"
+    },
+    "ar": {
+      "q": "هل تدخل مزرعة عالية التقنية في BSOF؟",
+      "a": "يعمل التصنيف حسب قسم CNAE لا حسب تقنية شركة بعينها.",
+      "objection": "قد يستخدم نشاط خارج القائمة تقنية متقدمة."
+    },
+    "bn": {
+      "q": "উচ্চ প্রযুক্তির খামার কি BSOF-এ পড়ে?",
+      "a": "শ্রেণিবিন্যাস CNAE বিভাগ অনুযায়ী, নির্দিষ্ট প্রতিষ্ঠানের প্রযুক্তি অনুযায়ী নয়।",
+      "objection": "তালিকার বাইরের কার্যক্রম উন্নত প্রযুক্তি ব্যবহার করতে পারে।"
+    },
+    "id": {
+      "q": "Apakah pertanian berteknologi tinggi masuk BSOF?",
+      "a": "Klasifikasi berdasarkan divisi CNAE, bukan teknologi perusahaan tertentu.",
+      "objection": "Kegiatan di luar daftar dapat menggunakan teknologi maju."
+    },
+    "ur": {
+      "q": "کیا جدید ٹیکنالوجی والا فارم BSOF میں آتا ہے؟",
+      "a": "درجہ بندی CNAE شعبے کے مطابق ہے، کسی خاص کمپنی کی ٹیکنالوجی کے مطابق نہیں۔",
+      "objection": "فہرست سے باہر کی سرگرمی جدید ٹیکنالوجی استعمال کر سکتی ہے۔"
+    }
+  },
+  "M055": {
+    "pt-PT": {
+      "q": "A classificação de sofisticação muda todos os anos?",
+      "a": "A lista é fixa ao longo do painel. Isso favorece a consistência operacional, mas não acompanha todas as mudanças tecnológicas.",
+      "objection": "Rever a taxonomia exige uma nova especificação."
+    },
+    "en-US": {
+      "q": "Does the sophistication classification change every year?",
+      "a": "The list is fixed throughout the panel. This promotes operational consistency but does not track every technological change.",
+      "objection": "Revising the taxonomy requires a new specification."
+    },
+    "es": {
+      "q": "¿La clasificación de sofisticación cambia cada año?",
+      "a": "La lista es fija a lo largo del panel. Favorece la coherencia operativa, pero no sigue todos los cambios tecnológicos.",
+      "objection": "Revisar la taxonomía requiere una nueva especificación."
+    },
+    "fr": {
+      "q": "La classification de sophistication change-t-elle chaque année ?",
+      "a": "La liste est fixe sur l’ensemble du panel. Cela favorise la cohérence opérationnelle sans suivre toutes les évolutions technologiques.",
+      "objection": "Réviser la taxonomie exige une nouvelle spécification."
+    },
+    "zh": {
+      "q": "产业复杂程度分类每年变化吗？",
+      "a": "整个面板采用固定清单。这有助于操作一致性，但无法跟踪所有技术变化。",
+      "objection": "修订分类体系需要新的设定。"
+    },
+    "hi": {
+      "q": "क्या परिष्कार वर्गीकरण हर वर्ष बदलता है?",
+      "a": "पूरे पैनल में सूची निश्चित है। इससे परिचालन संगति बढ़ती है, लेकिन हर तकनीकी बदलाव दर्ज नहीं होता।",
+      "objection": "वर्गीकरण संशोधन के लिए नया विनिर्देश चाहिए।"
+    },
+    "ar": {
+      "q": "هل يتغير تصنيف التطور القطاعي كل سنة؟",
+      "a": "تظل القائمة ثابتة طوال اللوحة. ويعزز ذلك الاتساق التشغيلي لكنه لا يتابع كل تغير تقني.",
+      "objection": "تتطلب مراجعة التصنيف مواصفات جديدة."
+    },
+    "bn": {
+      "q": "পরিশীলনের শ্রেণিবিন্যাস কি প্রতি বছর বদলায়?",
+      "a": "সম্পূর্ণ প্যানেলে তালিকা স্থির। এতে কার্যকরী সঙ্গতি বাড়ে, কিন্তু সব প্রযুক্তিগত পরিবর্তন অনুসরণ করে না।",
+      "objection": "শ্রেণিবিন্যাস সংশোধনে নতুন নির্দিষ্টকরণ দরকার।"
+    },
+    "id": {
+      "q": "Apakah klasifikasi kecanggihan berubah tiap tahun?",
+      "a": "Daftar tetap sepanjang panel. Ini mendukung konsistensi operasional tetapi tidak mengikuti semua perubahan teknologi.",
+      "objection": "Revisi taksonomi memerlukan spesifikasi baru."
+    },
+    "ur": {
+      "q": "کیا شعبہ جاتی ترقی یافتگی کی درجہ بندی ہر سال بدلتی ہے؟",
+      "a": "پورے پینل میں فہرست مقرر ہے۔ اس سے عملی مطابقت بڑھتی ہے مگر ہر تکنیکی تبدیلی شامل نہیں ہوتی۔",
+      "objection": "درجہ بندی بدلنے کے لیے نئی تخصیص چاہیے۔"
+    }
+  },
+  "M056": {
+    "pt-PT": {
+      "q": "Os serviços podem ser sofisticados?",
+      "a": "Sim. A lista inclui divisões selecionadas de informação, finanças e serviços profissionais, além da indústria.",
+      "objection": "O conteúdo de conhecimento varia dentro da divisão."
+    },
+    "en-US": {
+      "q": "Can services be sophisticated?",
+      "a": "Yes. The list includes selected divisions of information, finance and professional services as well as industry.",
+      "objection": "Knowledge intensity varies within a division."
+    },
+    "es": {
+      "q": "¿Los servicios pueden ser sofisticados?",
+      "a": "Sí. La lista incluye divisiones seleccionadas de información, finanzas y servicios profesionales, además de industria.",
+      "objection": "El contenido de conocimiento varía dentro de la división."
+    },
+    "fr": {
+      "q": "Les services peuvent-ils être sophistiqués ?",
+      "a": "Oui. La liste comprend des divisions sélectionnées de l’information, des finances et des services professionnels, outre l’industrie.",
+      "objection": "Le contenu en connaissances varie au sein d’une division."
+    },
+    "zh": {
+      "q": "服务业可以具有较高复杂程度吗？",
+      "a": "可以。除工业之外，清单还包括信息、金融和专业服务的选定行业大类。",
+      "objection": "同一大类内部的知识密集程度也存在差异。"
+    },
+    "hi": {
+      "q": "क्या सेवाएँ परिष्कृत हो सकती हैं?",
+      "a": "हाँ। सूची में उद्योग के अलावा सूचना, वित्त और पेशेवर सेवाओं के चयनित प्रभाग हैं।",
+      "objection": "एक प्रभाग के भीतर ज्ञान की तीव्रता अलग हो सकती है।"
+    },
+    "ar": {
+      "q": "هل يمكن أن تكون الخدمات متطورة؟",
+      "a": "نعم. تشمل القائمة أقساماً مختارة من المعلومات والمالية والخدمات المهنية إضافة إلى الصناعة.",
+      "objection": "تختلف كثافة المعرفة داخل القسم."
+    },
+    "bn": {
+      "q": "সেবা কি পরিশীলিত হতে পারে?",
+      "a": "হ্যাঁ। শিল্পের পাশাপাশি তথ্য, অর্থ ও পেশাদার সেবার নির্বাচিত বিভাগ তালিকায় আছে।",
+      "objection": "বিভাগের ভেতরে জ্ঞানের ঘনত্ব ভিন্ন হতে পারে।"
+    },
+    "id": {
+      "q": "Bisakah layanan tergolong canggih?",
+      "a": "Ya. Daftar mencakup divisi terpilih informasi, keuangan dan layanan profesional selain industri.",
+      "objection": "Intensitas pengetahuan berbeda dalam satu divisi."
+    },
+    "ur": {
+      "q": "کیا خدمات ترقی یافتہ ہو سکتی ہیں؟",
+      "a": "ہاں۔ صنعت کے علاوہ معلومات، مالیات اور پیشہ ورانہ خدمات کے منتخب شعبے فہرست میں ہیں۔",
+      "objection": "شعبے کے اندر علم کی کثافت مختلف ہوتی ہے۔"
+    }
+  },
+  "M057": {
+    "pt-PT": {
+      "q": "A BSOF mede diretamente a inovação?",
+      "a": "Não. É uma aproximação pela composição setorial, não por patentes, I&D ou produtividade.",
+      "objection": "Avalie a inovação com indicadores específicos."
+    },
+    "en-US": {
+      "q": "Does BSOF measure innovation directly?",
+      "a": "No. It is a proxy based on sectoral composition, not patents, R&D or productivity.",
+      "objection": "Assess innovation using specific indicators."
+    },
+    "es": {
+      "q": "¿BSOF mide directamente la innovación?",
+      "a": "No. Es una aproximación por composición sectorial, no por patentes, I+D o productividad.",
+      "objection": "Evalúe la innovación con indicadores específicos."
+    },
+    "fr": {
+      "q": "BSOF mesure-t-elle directement l’innovation ?",
+      "a": "Non. C’est une approximation par composition sectorielle, non par brevets, R&D ou productivité.",
+      "objection": "Évaluez l’innovation à l’aide d’indicateurs spécifiques."
+    },
+    "zh": {
+      "q": "BSOF直接衡量创新吗？",
+      "a": "不是。它是行业构成的代理测度，而非专利、研发或生产率指标。",
+      "objection": "应利用专门指标评价创新。"
+    },
+    "hi": {
+      "q": "क्या BSOF नवाचार सीधे मापता है?",
+      "a": "नहीं। यह क्षेत्रगत संरचना का प्रॉक्सी है, पेटेंट, शोध एवं विकास या उत्पादकता का नहीं।",
+      "objection": "नवाचार को विशिष्ट संकेतकों से जाँचें।"
+    },
+    "ar": {
+      "q": "هل يقيس BSOF الابتكار مباشرة؟",
+      "a": "لا. هو مقياس تقريبي يعتمد على التركيب القطاعي لا البراءات أو البحث والتطوير أو الإنتاجية.",
+      "objection": "قيّم الابتكار بمؤشرات محددة."
+    },
+    "bn": {
+      "q": "BSOF কি সরাসরি উদ্ভাবন মাপে?",
+      "a": "না। এটি খাতগত গঠনের প্রক্সি, পেটেন্ট, গবেষণা ও উন্নয়ন বা উৎপাদনশীলতা নয়।",
+      "objection": "নির্দিষ্ট সূচক দিয়ে উদ্ভাবন মূল্যায়ন করুন।"
+    },
+    "id": {
+      "q": "Apakah BSOF mengukur inovasi secara langsung?",
+      "a": "Tidak. Ini proksi komposisi sektoral, bukan paten, penelitian dan pengembangan atau produktivitas.",
+      "objection": "Nilai inovasi menggunakan indikator khusus."
+    },
+    "ur": {
+      "q": "کیا BSOF جدت براہ راست ناپتا ہے؟",
+      "a": "نہیں۔ یہ شعبہ جاتی ساخت کا تقریبی پیمانہ ہے، پیٹنٹ، تحقیق و ترقی یا پیداواریت کا نہیں۔",
+      "objection": "جدت کا مخصوص اشاریوں سے جائزہ لیں۔"
+    }
+  }
+});
