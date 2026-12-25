@@ -1193,3 +1193,734 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M021": {
+    "pt-PT": {
+      "q": "O que é a compensabilidade?",
+      "a": "A média permite que um componente baixo compense outro elevado. Simplifica a síntese, mas pode ocultar fragilidades.",
+      "objection": "Uma agregação não compensatória seria outra especificação."
+    },
+    "en-US": {
+      "q": "What is compensability?",
+      "a": "A mean lets a low component offset a high one. This simplifies the summary but may conceal weaknesses.",
+      "objection": "Non-compensatory aggregation would be a different specification."
+    },
+    "es": {
+      "q": "¿Qué es la compensabilidad?",
+      "a": "La media permite que un componente bajo compense otro alto. Simplifica la síntesis, pero puede ocultar fragilidades.",
+      "objection": "Una agregación no compensatoria sería otra especificación."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la compensabilité ?",
+      "a": "La moyenne permet à une composante faible de compenser une composante élevée. Elle simplifie la synthèse mais peut masquer des fragilités.",
+      "objection": "Une agrégation non compensatoire serait une autre spécification."
+    },
+    "zh": {
+      "q": "什么是可补偿性？",
+      "a": "平均值允许较低的分项抵消较高的分项。这简化了综合评价，但可能掩盖脆弱性。",
+      "objection": "非补偿性聚合属于另一种设定。"
+    },
+    "hi": {
+      "q": "प्रतिपूरकता क्या है?",
+      "a": "औसत एक कम घटक से दूसरे उच्च घटक की भरपाई की अनुमति देता है। इससे सारांश सरल होता है, लेकिन कमजोरियाँ छिप सकती हैं।",
+      "objection": "गैर-प्रतिपूरक समूहन एक अलग विनिर्देश होगा।"
+    },
+    "ar": {
+      "q": "ما قابلية التعويض؟",
+      "a": "يسمح المتوسط لمكون منخفض بتعويض مكون مرتفع. وهذا يبسط التلخيص لكنه قد يخفي مواطن الضعف.",
+      "objection": "التجميع غير التعويضي مواصفة أخرى."
+    },
+    "bn": {
+      "q": "ক্ষতিপূরণযোগ্যতা কী?",
+      "a": "গড় একটি কম উপাদান দিয়ে অন্য উচ্চ উপাদানের ক্ষতিপূরণ সম্ভব করে। এতে সারাংশ সরল হয়, কিন্তু দুর্বলতা আড়াল হতে পারে।",
+      "objection": "অক্ষতিপূরণমূলক সমষ্টিকরণ ভিন্ন নির্দিষ্টকরণ হবে।"
+    },
+    "id": {
+      "q": "Apa itu kompensabilitas?",
+      "a": "Rata-rata memungkinkan komponen rendah mengimbangi komponen tinggi. Ini menyederhanakan ringkasan tetapi dapat menyembunyikan kelemahan.",
+      "objection": "Agregasi nonkompensatoris merupakan spesifikasi berbeda."
+    },
+    "ur": {
+      "q": "تلافی پذیری کیا ہے؟",
+      "a": "اوسط کم جز کو زیادہ جز کی تلافی کرنے دیتا ہے۔ اس سے خلاصہ آسان ہوتا ہے مگر کمزوریاں چھپ سکتی ہیں۔",
+      "objection": "غیر تلافیاتی اجتماع الگ تخصیص ہوگی۔"
+    }
+  },
+  "M023": {
+    "pt-PT": {
+      "q": "Porquê utilizar a média aritmética?",
+      "a": "A média aritmética é interpretável e admite zeros. A geométrica penaliza desequilíbrios de outra forma e exige tratamento dos zeros.",
+      "objection": "A escolha deve ser avaliada quanto à compensabilidade e à validade."
+    },
+    "en-US": {
+      "q": "Why use the arithmetic mean?",
+      "a": "The arithmetic mean is interpretable and allows zeros. The geometric mean penalizes imbalances differently and requires treatment of zeros.",
+      "objection": "The choice needs assessment for compensability and validity."
+    },
+    "es": {
+      "q": "¿Por qué usar la media aritmética?",
+      "a": "La media aritmética es interpretable y admite ceros. La geométrica penaliza los desequilibrios de otro modo y exige tratar los ceros.",
+      "objection": "Hay que evaluar la elección en cuanto a compensabilidad y validez."
+    },
+    "fr": {
+      "q": "Pourquoi utiliser la moyenne arithmétique ?",
+      "a": "La moyenne arithmétique est interprétable et accepte les zéros. La moyenne géométrique pénalise les déséquilibres autrement et exige un traitement des zéros.",
+      "objection": "Le choix doit être évalué quant à la compensabilité et à la validité."
+    },
+    "zh": {
+      "q": "为什么使用算术平均值？",
+      "a": "算术平均值易于解释且允许零值。几何平均值对不平衡的惩罚方式不同，并需要处理零值。",
+      "objection": "应从可补偿性和效度方面评估这一选择。"
+    },
+    "hi": {
+      "q": "अंकगणितीय माध्य क्यों उपयोग करें?",
+      "a": "अंकगणितीय माध्य व्याख्या योग्य है और शून्य स्वीकार करता है। ज्यामितीय माध्य असंतुलन को अलग ढंग से दंडित करता है और शून्य का उपचार आवश्यक है।",
+      "objection": "चयन का प्रतिपूरकता और वैधता के आधार पर मूल्यांकन चाहिए।"
+    },
+    "ar": {
+      "q": "لماذا نستخدم المتوسط الحسابي؟",
+      "a": "يسهل تفسير المتوسط الحسابي ويقبل الأصفار. أما الهندسي فيعاقب الاختلالات بطريقة مختلفة ويتطلب معالجة الأصفار.",
+      "objection": "ينبغي تقييم الاختيار من حيث قابلية التعويض والصلاحية."
+    },
+    "bn": {
+      "q": "গাণিতিক গড় কেন ব্যবহার করা হয়?",
+      "a": "গাণিতিক গড় ব্যাখ্যাযোগ্য এবং শূন্য গ্রহণ করে। জ্যামিতিক গড় ভারসাম্যহীনতাকে ভিন্নভাবে দণ্ডিত করে ও শূন্যের বিশেষ ব্যবস্থাপনা দরকার।",
+      "objection": "ক্ষতিপূরণযোগ্যতা ও বৈধতার ভিত্তিতে নির্বাচন মূল্যায়ন করতে হবে।"
+    },
+    "id": {
+      "q": "Mengapa menggunakan rata-rata aritmetika?",
+      "a": "Rata-rata aritmetika mudah ditafsirkan dan menerima nol. Rata-rata geometris menghukum ketimpangan dengan cara berbeda dan memerlukan penanganan nol.",
+      "objection": "Pilihan perlu dinilai dari segi kompensabilitas dan validitas."
+    },
+    "ur": {
+      "q": "حسابی اوسط کیوں استعمال ہوتا ہے؟",
+      "a": "حسابی اوسط قابل تشریح ہے اور صفر قبول کرتا ہے۔ ہندسی اوسط عدم توازن کو مختلف انداز میں سزا دیتا ہے اور صفر کی تدبیر ضروری ہے۔",
+      "objection": "انتخاب کو تلافی پذیری اور صحت کے لحاظ سے جانچنا چاہیے۔"
+    }
+  },
+  "M026": {
+    "pt-PT": {
+      "q": "O que é min-max?",
+      "a": "Min-max transforma X em (X−mínimo)/(máximo−mínimo). No DEXT, os parâmetros pertencem ao painel completo.",
+      "objection": "A escala é sensível a extremos; denominador zero requer tratamento."
+    },
+    "en-US": {
+      "q": "What is min-max normalization?",
+      "a": "Min-max transforms X into (X−minimum)/(maximum−minimum). In DEXT, the parameters are from the full panel.",
+      "objection": "The scale is sensitive to extremes; a zero denominator requires treatment."
+    },
+    "es": {
+      "q": "¿Qué es min-max?",
+      "a": "Min-max transforma X en (X−mínimo)/(máximo−mínimo). En DEXT, los parámetros corresponden al panel completo.",
+      "objection": "La escala es sensible a extremos; un denominador cero requiere tratamiento."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la normalisation min-max ?",
+      "a": "Min-max transforme X en (X−minimum)/(maximum−minimum). Dans DEXT, les paramètres proviennent du panel complet.",
+      "objection": "L’échelle est sensible aux extrêmes ; un dénominateur nul exige un traitement."
+    },
+    "zh": {
+      "q": "什么是min-max标准化？",
+      "a": "Min-max将X转换为（X−最小值）/（最大值−最小值）。DEXT的参数来自完整面板。",
+      "objection": "尺度对极端值敏感；分母为零时需要处理。"
+    },
+    "hi": {
+      "q": "min-max सामान्यीकरण क्या है?",
+      "a": "Min-max X को (X−न्यूनतम)/(अधिकतम−न्यूनतम) में बदलता है। DEXT में पैरामीटर पूरे पैनल से आते हैं।",
+      "objection": "पैमाना चरम मानों के प्रति संवेदनशील है; शून्य हर का उपचार जरूरी है।"
+    },
+    "ar": {
+      "q": "ما تطبيع min-max؟",
+      "a": "يحول min-max قيمة X إلى (X−الحد الأدنى)/(الحد الأعلى−الحد الأدنى). وفي DEXT تأتي المعلمات من اللوحة الكاملة.",
+      "objection": "المقياس حساس للقيم المتطرفة؛ ويجب معالجة المقام الصفري."
+    },
+    "bn": {
+      "q": "min-max স্বাভাবিকীকরণ কী?",
+      "a": "Min-max X-কে (X−সর্বনিম্ন)/(সর্বোচ্চ−সর্বনিম্ন)-এ রূপান্তর করে। DEXT-এ প্যারামিটার সম্পূর্ণ প্যানেলের।",
+      "objection": "স্কেল চরম মানের প্রতি সংবেদনশীল; হর শূন্য হলে ব্যবস্থা দরকার।"
+    },
+    "id": {
+      "q": "Apa itu normalisasi min-max?",
+      "a": "Min-max mengubah X menjadi (X−minimum)/(maksimum−minimum). Pada DEXT, parameter berasal dari panel penuh.",
+      "objection": "Skala peka terhadap nilai ekstrem; penyebut nol memerlukan penanganan."
+    },
+    "ur": {
+      "q": "min-max نارملائزیشن کیا ہے؟",
+      "a": "Min-max، X کو (X−کم ترین)/(زیادہ ترین−کم ترین) میں بدلتا ہے۔ DEXT میں پیرامیٹرز مکمل پینل کے ہیں۔",
+      "objection": "پیمانہ انتہائی اقدار کے لیے حساس ہے؛ صفر مخرج کی تدبیر ضروری ہے۔"
+    }
+  },
+  "M028": {
+    "pt-PT": {
+      "q": "Porque não existem categorias baixa, média e alta?",
+      "a": "A escala é contínua. Os limites exigem justificação substantiva ou estatística; não são automaticamente probabilidades.",
+      "objection": "Um quantil indica posição relativa, não um limiar de crise."
+    },
+    "en-US": {
+      "q": "Why are there no low, medium and high categories?",
+      "a": "The scale is continuous. Cutoffs require substantive or statistical justification; they are not automatically probabilities.",
+      "objection": "A quantile indicates relative position, not a crisis threshold."
+    },
+    "es": {
+      "q": "¿Por qué no hay categorías baja, media y alta?",
+      "a": "La escala es continua. Los cortes requieren justificación sustantiva o estadística; no son automáticamente probabilidades.",
+      "objection": "Un cuantil indica posición relativa, no un umbral de crisis."
+    },
+    "fr": {
+      "q": "Pourquoi n’y a-t-il pas de catégories faible, moyenne et élevée ?",
+      "a": "L’échelle est continue. Les seuils exigent une justification substantielle ou statistique ; ils ne sont pas automatiquement des probabilités.",
+      "objection": "Un quantile indique une position relative, non un seuil de crise."
+    },
+    "zh": {
+      "q": "为什么没有低、中、高分类？",
+      "a": "尺度是连续的。划分界限需要实质性或统计学依据，并不自动代表概率。",
+      "objection": "分位数表示相对位置，而非危机阈值。"
+    },
+    "hi": {
+      "q": "निम्न, मध्यम और उच्च श्रेणियाँ क्यों नहीं हैं?",
+      "a": "पैमाना निरंतर है। सीमाओं के लिए विषयगत या सांख्यिकीय औचित्य चाहिए; वे स्वतः संभावनाएँ नहीं हैं।",
+      "objection": "क्वांटाइल सापेक्ष स्थिति दर्शाता है, संकट की सीमा नहीं।"
+    },
+    "ar": {
+      "q": "لماذا لا توجد فئات منخفضة ومتوسطة ومرتفعة؟",
+      "a": "المقياس مستمر. وتحتاج حدود الفئات إلى مبرر موضوعي أو إحصائي؛ وليست احتمالات تلقائياً.",
+      "objection": "يشير الكمي إلى الموقع النسبي لا إلى عتبة أزمة."
+    },
+    "bn": {
+      "q": "নিম্ন, মাঝারি ও উচ্চ শ্রেণি নেই কেন?",
+      "a": "স্কেল ধারাবাহিক। বিভাজনের জন্য বিষয়গত বা পরিসংখ্যানগত যুক্তি দরকার; এগুলি স্বয়ংক্রিয়ভাবে সম্ভাবনা নয়।",
+      "objection": "কোয়ান্টাইল আপেক্ষিক অবস্থান নির্দেশ করে, সংকটের সীমা নয়।"
+    },
+    "id": {
+      "q": "Mengapa tidak ada kategori rendah, sedang dan tinggi?",
+      "a": "Skala bersifat kontinu. Batas kategori memerlukan alasan substantif atau statistik; bukan otomatis probabilitas.",
+      "objection": "Kuantil menunjukkan posisi relatif, bukan ambang krisis."
+    },
+    "ur": {
+      "q": "کم، درمیانی اور زیادہ درجے کیوں نہیں ہیں؟",
+      "a": "پیمانہ مسلسل ہے۔ حدود کے لیے موضوعاتی یا شماریاتی جواز ضروری ہے؛ یہ خود بخود امکانات نہیں۔",
+      "objection": "کوانٹائل نسبتی مقام ظاہر کرتا ہے، بحران کی حد نہیں۔"
+    }
+  },
+  "M033": {
+    "pt-PT": {
+      "q": "Ter muitas empresas reduz a CP?",
+      "a": "Não necessariamente. A CP utiliza vínculos por divisão. Muitas empresas da mesma atividade podem formar uma economia concentrada.",
+      "objection": "A diversificação empresarial e a setorial são distintas."
+    },
+    "en-US": {
+      "q": "Does having many firms reduce CP?",
+      "a": "Not necessarily. CP uses employment relationships by division. Many firms in the same activity can form a concentrated economy.",
+      "objection": "Firm-level and sectoral diversification are distinct."
+    },
+    "es": {
+      "q": "¿Tener muchas empresas reduce la CP?",
+      "a": "No necesariamente. CP utiliza relaciones laborales por división. Muchas empresas de la misma actividad pueden formar una economía concentrada.",
+      "objection": "La diversificación empresarial y sectorial son distintas."
+    },
+    "fr": {
+      "q": "De nombreuses entreprises réduisent-elles la CP ?",
+      "a": "Pas nécessairement. CP utilise les relations d’emploi par division. De nombreuses entreprises d’une même activité peuvent former une économie concentrée.",
+      "objection": "Les diversifications des entreprises et des secteurs sont distinctes."
+    },
+    "zh": {
+      "q": "企业数量多会降低CP吗？",
+      "a": "不一定。CP使用按行业大类划分的就业关系。大量从事同一活动的企业仍可构成高度集中的经济。",
+      "objection": "企业多样化与行业多样化不同。"
+    },
+    "hi": {
+      "q": "क्या अधिक कंपनियाँ होने से CP घटता है?",
+      "a": "जरूरी नहीं। CP प्रभागवार रोजगार संबंध उपयोग करता है। एक ही गतिविधि की कई कंपनियाँ संकेंद्रित अर्थव्यवस्था बना सकती हैं।",
+      "objection": "कंपनी और क्षेत्रगत विविधीकरण अलग हैं।"
+    },
+    "ar": {
+      "q": "هل كثرة الشركات تخفض CP؟",
+      "a": "ليس بالضرورة. يستخدم CP علاقات العمل حسب القسم. وقد تشكل شركات كثيرة في النشاط نفسه اقتصاداً متركزاً.",
+      "objection": "تنويع الشركات يختلف عن التنويع القطاعي."
+    },
+    "bn": {
+      "q": "অনেক প্রতিষ্ঠান থাকলে কি CP কমে?",
+      "a": "অবশ্যই নয়। CP বিভাগভিত্তিক কর্মসংস্থান সম্পর্ক ব্যবহার করে। একই কার্যক্রমের অনেক প্রতিষ্ঠান কেন্দ্রীভূত অর্থনীতি তৈরি করতে পারে।",
+      "objection": "প্রতিষ্ঠান ও খাতগত বৈচিত্র্য আলাদা।"
+    },
+    "id": {
+      "q": "Apakah banyak perusahaan menurunkan CP?",
+      "a": "Belum tentu. CP memakai hubungan kerja per divisi. Banyak perusahaan dalam kegiatan sama dapat membentuk ekonomi terkonsentrasi.",
+      "objection": "Diversifikasi perusahaan dan sektoral berbeda."
+    },
+    "ur": {
+      "q": "کیا زیادہ کمپنیاں CP گھٹاتی ہیں؟",
+      "a": "ضروری نہیں۔ CP شعبہ وار روزگاری تعلقات استعمال کرتا ہے۔ ایک سرگرمی کی بہت سی کمپنیاں مرتکز معیشت بنا سکتی ہیں۔",
+      "objection": "کمپنیوں اور شعبوں کا تنوع الگ ہے۔"
+    }
+  },
+  "M042": {
+    "pt-PT": {
+      "q": "Uma autarquia com FF elevada está falida?",
+      "a": "Não. A FF é uma aproximação inversa da autonomia tributária. A solvência exige avaliar dívida, obrigações, liquidez e capacidade de pagamento.",
+      "objection": "Transferências estáveis podem financiar serviços."
+    },
+    "en-US": {
+      "q": "Is a municipality with high FF bankrupt?",
+      "a": "No. FF is an inverse proxy for tax autonomy. Solvency requires examining debt, obligations, liquidity, and ability to pay.",
+      "objection": "Stable transfers can finance services."
+    },
+    "es": {
+      "q": "¿Un municipio con FF alta está en quiebra?",
+      "a": "No. FF es una aproximación inversa de la autonomía tributaria. La solvencia requiere examinar deuda, obligaciones, liquidez y capacidad de pago.",
+      "objection": "Las transferencias estables pueden financiar servicios."
+    },
+    "fr": {
+      "q": "Une commune avec une FF élevée est-elle en faillite ?",
+      "a": "Non. FF est une approximation inverse de l’autonomie fiscale. La solvabilité exige d’examiner dette, obligations, liquidité et capacité de paiement.",
+      "objection": "Des transferts stables peuvent financer les services."
+    },
+    "zh": {
+      "q": "FF较高的市镇是否破产？",
+      "a": "不是。FF是税收自主性的反向代理测度。偿付能力需要考察债务、义务、流动性和支付能力。",
+      "objection": "稳定的转移支付可以资助公共服务。"
+    },
+    "hi": {
+      "q": "क्या उच्च FF वाली नगरपालिका दिवालिया है?",
+      "a": "नहीं। FF कर स्वायत्तता का विपरीत प्रॉक्सी है। भुगतान क्षमता के आकलन में ऋण, दायित्व, तरलता और भुगतान की क्षमता देखनी होगी।",
+      "objection": "स्थिर हस्तांतरण सेवाओं का वित्तपोषण कर सकते हैं।"
+    },
+    "ar": {
+      "q": "هل البلدية ذات FF مرتفع مفلسة؟",
+      "a": "لا. FF مقياس تقريبي عكسي للاستقلالية الضريبية. ويتطلب تقييم الملاءة دراسة الدين والالتزامات والسيولة والقدرة على الدفع.",
+      "objection": "قد تمول التحويلات المستقرة الخدمات."
+    },
+    "bn": {
+      "q": "উচ্চ FF-যুক্ত পৌরসভা কি দেউলিয়া?",
+      "a": "না। FF কর স্বায়ত্তশাসনের বিপরীত প্রক্সি। ঋণ, দায়, তারল্য ও পরিশোধ ক্ষমতা পরীক্ষা করে সচ্ছলতা মূল্যায়ন করতে হয়।",
+      "objection": "স্থিতিশীল হস্তান্তর সেবার অর্থায়ন করতে পারে।"
+    },
+    "id": {
+      "q": "Apakah munisipalitas dengan FF tinggi bangkrut?",
+      "a": "Tidak. FF merupakan proksi terbalik otonomi pajak. Solvabilitas memerlukan pemeriksaan utang, kewajiban, likuiditas dan kemampuan membayar.",
+      "objection": "Transfer stabil dapat membiayai layanan."
+    },
+    "ur": {
+      "q": "کیا زیادہ FF والی بلدیہ دیوالیہ ہے؟",
+      "a": "نہیں۔ FF ٹیکس خودمختاری کا معکوس تقریبی پیمانہ ہے۔ ادائیگی کی اہلیت کے لیے قرض، ذمہ داریوں، نقدی اور ادائیگی کی صلاحیت کا جائزہ ضروری ہے۔",
+      "objection": "مستحکم منتقلیاں خدمات کی مالی فراہمی کر سکتی ہیں۔"
+    }
+  },
+  "M065": {
+    "pt-PT": {
+      "q": "As importações entram no DEXT?",
+      "a": "Não diretamente. O DEXT utiliza exportações e emprego em divisões expostas, não importações ou saldo comercial.",
+      "objection": "A dependência de fatores de produção importados exige análise complementar."
+    },
+    "en-US": {
+      "q": "Do imports enter DEXT?",
+      "a": "Not directly. DEXT uses exports and employment in exposed divisions, not imports or the trade balance.",
+      "objection": "Dependence on imported inputs requires complementary analysis."
+    },
+    "es": {
+      "q": "¿Las importaciones entran en DEXT?",
+      "a": "No directamente. DEXT utiliza exportaciones y empleo en divisiones expuestas, no importaciones ni saldo comercial.",
+      "objection": "La dependencia de insumos importados requiere análisis complementario."
+    },
+    "fr": {
+      "q": "Les importations entrent-elles dans DEXT ?",
+      "a": "Pas directement. DEXT utilise les exportations et l’emploi dans les divisions exposées, non les importations ou la balance commerciale.",
+      "objection": "La dépendance aux intrants importés exige une analyse complémentaire."
+    },
+    "zh": {
+      "q": "DEXT包含进口吗？",
+      "a": "不直接包含。DEXT使用出口和外部暴露行业大类的就业数据，而非进口或贸易差额。",
+      "objection": "对进口投入品的依赖需要补充分析。"
+    },
+    "hi": {
+      "q": "क्या आयात DEXT में शामिल है?",
+      "a": "सीधे नहीं। DEXT निर्यात और बाहरी जोखिमों के संपर्क वाले प्रभागों में रोजगार उपयोग करता है, आयात या व्यापार संतुलन नहीं।",
+      "objection": "आयातित निवेश सामग्री पर निर्भरता के लिए पूरक विश्लेषण चाहिए।"
+    },
+    "ar": {
+      "q": "هل تدخل الواردات في DEXT؟",
+      "a": "ليس مباشرة. يستخدم DEXT الصادرات والعمل في الأقسام المعرضة للعوامل الخارجية، لا الواردات أو الميزان التجاري.",
+      "objection": "يتطلب الاعتماد على المدخلات المستوردة تحليلاً تكميلياً."
+    },
+    "bn": {
+      "q": "আমদানি কি DEXT-এ অন্তর্ভুক্ত?",
+      "a": "সরাসরি নয়। DEXT রপ্তানি ও বাহ্যিক সংস্পর্শে থাকা বিভাগে কর্মসংস্থান ব্যবহার করে, আমদানি বা বাণিজ্য ভারসাম্য নয়।",
+      "objection": "আমদানিকৃত উপকরণের ওপর নির্ভরতার জন্য পরিপূরক বিশ্লেষণ দরকার।"
+    },
+    "id": {
+      "q": "Apakah impor masuk dalam DEXT?",
+      "a": "Tidak langsung. DEXT menggunakan ekspor dan pekerjaan pada divisi terpapar, bukan impor atau neraca perdagangan.",
+      "objection": "Ketergantungan pada input impor memerlukan analisis pelengkap."
+    },
+    "ur": {
+      "q": "کیا درآمدات DEXT میں شامل ہیں؟",
+      "a": "براہ راست نہیں۔ DEXT برآمدات اور بیرونی اثرات والے شعبوں میں روزگار استعمال کرتا ہے، درآمدات یا تجارتی توازن نہیں۔",
+      "objection": "درآمدی خام مال پر انحصار کے لیے تکمیلی تجزیہ ضروری ہے۔"
+    }
+  },
+  "M067": {
+    "pt-PT": {
+      "q": "O DEXT mede o efeito de uma guerra?",
+      "a": "Não mede perdas efetivas de um choque específico. A exposição e o impacto são diferentes.",
+      "objection": "A avaliação do impacto exige dados e uma estratégia de identificação."
+    },
+    "en-US": {
+      "q": "Does DEXT measure the effect of a war?",
+      "a": "It does not measure realized losses from a specific shock. Exposure and impact are different.",
+      "objection": "Impact assessment requires data and an identification strategy."
+    },
+    "es": {
+      "q": "¿DEXT mide el efecto de una guerra?",
+      "a": "No mide las pérdidas efectivas de un choque específico. Exposición e impacto son distintos.",
+      "objection": "Evaluar el impacto requiere datos y una estrategia de identificación."
+    },
+    "fr": {
+      "q": "DEXT mesure-t-il l’effet d’une guerre ?",
+      "a": "Il ne mesure pas les pertes effectives d’un choc précis. Exposition et impact sont distincts.",
+      "objection": "Évaluer l’impact exige des données et une stratégie d’identification."
+    },
+    "zh": {
+      "q": "DEXT衡量战争的影响吗？",
+      "a": "它不衡量特定冲击造成的实际损失。暴露程度与影响不同。",
+      "objection": "评估影响需要数据及识别策略。"
+    },
+    "hi": {
+      "q": "क्या DEXT युद्ध का प्रभाव मापता है?",
+      "a": "यह किसी विशिष्ट झटके से हुई वास्तविक हानि नहीं मापता। अनावरण और प्रभाव अलग हैं।",
+      "objection": "प्रभाव आकलन के लिए डेटा और पहचान रणनीति चाहिए।"
+    },
+    "ar": {
+      "q": "هل يقيس DEXT أثر الحرب؟",
+      "a": "لا يقيس الخسائر الفعلية الناتجة عن صدمة محددة. فالتعرض والأثر مختلفان.",
+      "objection": "يتطلب تقييم الأثر بيانات واستراتيجية تحديد."
+    },
+    "bn": {
+      "q": "DEXT কি যুদ্ধের প্রভাব মাপে?",
+      "a": "এটি নির্দিষ্ট অভিঘাতে বাস্তব ক্ষতি মাপে না। সংস্পর্শ ও প্রভাব আলাদা।",
+      "objection": "প্রভাব মূল্যায়নে উপাত্ত ও শনাক্তকরণ কৌশল দরকার।"
+    },
+    "id": {
+      "q": "Apakah DEXT mengukur dampak perang?",
+      "a": "DEXT tidak mengukur kerugian aktual dari guncangan tertentu. Paparan dan dampak berbeda.",
+      "objection": "Penilaian dampak membutuhkan data dan strategi identifikasi."
+    },
+    "ur": {
+      "q": "کیا DEXT جنگ کا اثر ناپتا ہے؟",
+      "a": "یہ کسی مخصوص جھٹکے کے حقیقی نقصانات نہیں ناپتا۔ بیرونی اثرات کی زد اور حقیقی اثر الگ ہیں۔",
+      "objection": "اثرات کی جانچ کے لیے ڈیٹا اور شناختی حکمت عملی چاہیے۔"
+    }
+  },
+  "M074": {
+    "pt-PT": {
+      "q": "Qual é a unidade de análise?",
+      "a": "Município-ano. Cada observação representa indicadores agregados de uma economia municipal num determinado ano.",
+      "objection": "Não deduza características individuais de médias municipais."
+    },
+    "en-US": {
+      "q": "What is the unit of analysis?",
+      "a": "Municipality-year. Each observation represents aggregate indicators for a municipal economy in a given year.",
+      "objection": "Do not infer individual characteristics from municipal averages."
+    },
+    "es": {
+      "q": "¿Cuál es la unidad de análisis?",
+      "a": "Municipio-año. Cada observación representa indicadores agregados de una economía municipal en un año determinado.",
+      "objection": "No infiera características individuales de promedios municipales."
+    },
+    "fr": {
+      "q": "Quelle est l’unité d’analyse ?",
+      "a": "Commune-année. Chaque observation représente des indicateurs agrégés d’une économie municipale pour une année donnée.",
+      "objection": "Ne déduisez pas de caractéristiques individuelles des moyennes municipales."
+    },
+    "zh": {
+      "q": "分析单位是什么？",
+      "a": "市镇—年份。每个观测值代表特定年份市镇经济的汇总指标。",
+      "objection": "不要根据市镇平均值推断个人特征。"
+    },
+    "hi": {
+      "q": "विश्लेषण की इकाई क्या है?",
+      "a": "नगरपालिका-वर्ष। प्रत्येक अवलोकन किसी दिए गए वर्ष में नगरपालिका अर्थव्यवस्था के समग्र संकेतक दर्शाता है।",
+      "objection": "नगरपालिका औसत से व्यक्तिगत विशेषताओं का अनुमान न लगाएँ।"
+    },
+    "ar": {
+      "q": "ما وحدة التحليل؟",
+      "a": "البلدية والسنة. يمثل كل رصد مؤشرات مجمعة لاقتصاد بلدية في سنة معينة.",
+      "objection": "لا تستنتج خصائص فردية من المتوسطات البلدية."
+    },
+    "bn": {
+      "q": "বিশ্লেষণের একক কী?",
+      "a": "পৌরসভা-বছর। প্রতিটি পর্যবেক্ষণ নির্দিষ্ট বছরে পৌর অর্থনীতির সমষ্টিগত সূচক প্রতিনিধিত্ব করে।",
+      "objection": "পৌর গড় থেকে ব্যক্তিগত বৈশিষ্ট্য অনুমান করবেন না।"
+    },
+    "id": {
+      "q": "Apa unit analisisnya?",
+      "a": "Munisipalitas-tahun. Setiap observasi mewakili indikator agregat ekonomi munisipalitas pada tahun tertentu.",
+      "objection": "Jangan menyimpulkan karakteristik individu dari rata-rata munisipalitas."
+    },
+    "ur": {
+      "q": "تجزیے کی اکائی کیا ہے؟",
+      "a": "بلدیہ-سال۔ ہر مشاہدہ کسی مخصوص سال میں بلدیاتی معیشت کے مجموعی اشاریے ظاہر کرتا ہے۔",
+      "objection": "بلدیاتی اوسط سے انفرادی خصوصیات اخذ نہ کریں۔"
+    }
+  },
+  "M085": {
+    "pt-PT": {
+      "q": "O que é a robustez?",
+      "a": "Examina a sensibilidade a escolhas plausíveis de pesos, normalização e indicadores.",
+      "objection": "A estabilidade não comprova a validade ou a causalidade."
+    },
+    "en-US": {
+      "q": "What is robustness?",
+      "a": "It examines sensitivity to plausible choices of weights, normalization, and indicators.",
+      "objection": "Stability does not establish validity or causality."
+    },
+    "es": {
+      "q": "¿Qué es la robustez?",
+      "a": "Examina la sensibilidad a elecciones plausibles de pesos, normalización e indicadores.",
+      "objection": "La estabilidad no demuestra validez ni causalidad."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la robustesse ?",
+      "a": "Elle examine la sensibilité à des choix plausibles de pondérations, de normalisation et d’indicateurs.",
+      "objection": "La stabilité ne prouve ni validité ni causalité."
+    },
+    "zh": {
+      "q": "什么是稳健性？",
+      "a": "检验结果对合理的权重、标准化和指标选择的敏感性。",
+      "objection": "稳定性并不能证明效度或因果关系。"
+    },
+    "hi": {
+      "q": "सुदृढ़ता क्या है?",
+      "a": "यह भार, सामान्यीकरण और संकेतकों के संभाव्य विकल्पों के प्रति संवेदनशीलता जाँचती है।",
+      "objection": "स्थिरता वैधता या कारणात्मकता सिद्ध नहीं करती।"
+    },
+    "ar": {
+      "q": "ما المتانة؟",
+      "a": "تفحص الحساسية للخيارات المعقولة للأوزان والتطبيع والمؤشرات.",
+      "objection": "لا يثبت الاستقرار الصلاحية أو السببية."
+    },
+    "bn": {
+      "q": "দৃঢ়তা কী?",
+      "a": "এটি ওজন, স্বাভাবিকীকরণ ও সূচকের যুক্তিসঙ্গত বিকল্পের প্রতি সংবেদনশীলতা পরীক্ষা করে।",
+      "objection": "স্থিতিশীলতা বৈধতা বা কার্যকারণ প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Apa itu ketahanan hasil?",
+      "a": "Ketahanan menguji sensitivitas terhadap pilihan bobot, normalisasi dan indikator yang masuk akal.",
+      "objection": "Stabilitas tidak membuktikan validitas atau kausalitas."
+    },
+    "ur": {
+      "q": "مضبوطی کیا ہے؟",
+      "a": "یہ اوزان، نارملائزیشن اور اشاریوں کے معقول متبادل انتخاب کے لیے حساسیت جانچتی ہے۔",
+      "objection": "استحکام صحت یا سببیت ثابت نہیں کرتا۔"
+    }
+  },
+  "M086": {
+    "pt-PT": {
+      "q": "O que é a endogeneidade?",
+      "a": "Em econometria, ocorre quando uma variável explicativa está associada ao erro, por exemplo devido a variáveis omitidas, simultaneidade ou erro de medição.",
+      "objection": "A associação entre IVEEM e emprego não identifica um efeito causal."
+    },
+    "en-US": {
+      "q": "What is endogeneity?",
+      "a": "In econometrics, it occurs when an explanatory variable is associated with the error term, for instance because of omitted variables, simultaneity or measurement error.",
+      "objection": "An association between IVEEM and employment does not identify a causal effect."
+    },
+    "es": {
+      "q": "¿Qué es la endogeneidad?",
+      "a": "En econometría, ocurre cuando una variable explicativa se asocia con el término de error, por ejemplo por variables omitidas, simultaneidad o error de medición.",
+      "objection": "La asociación entre IVEEM y empleo no identifica un efecto causal."
+    },
+    "fr": {
+      "q": "Qu’est-ce que l’endogénéité ?",
+      "a": "En économétrie, elle survient lorsqu’une variable explicative est associée au terme d’erreur, par exemple à cause de variables omises, de simultanéité ou d’erreurs de mesure.",
+      "objection": "Une association entre IVEEM et l’emploi n’identifie pas un effet causal."
+    },
+    "zh": {
+      "q": "什么是内生性？",
+      "a": "在计量经济学中，内生性是解释变量与误差项相关，例如由于遗漏变量、同时性或测量误差。",
+      "objection": "IVEEM与就业之间的关联不能识别因果效应。"
+    },
+    "hi": {
+      "q": "अंतर्जातता क्या है?",
+      "a": "अर्थमिति में यह तब होती है जब व्याख्यात्मक चर त्रुटि पद से संबंधित हो, जैसे छूटे हुए चर, समकालिकता या मापन त्रुटि के कारण।",
+      "objection": "IVEEM और रोजगार का संबंध कारणात्मक प्रभाव की पहचान नहीं करता।"
+    },
+    "ar": {
+      "q": "ما داخلية المنشأ؟",
+      "a": "في الاقتصاد القياسي تحدث عندما يرتبط المتغير التفسيري بحد الخطأ، مثلاً بسبب متغيرات محذوفة أو التزامن أو خطأ القياس.",
+      "objection": "لا يحدد الارتباط بين IVEEM والعمل أثراً سببياً."
+    },
+    "bn": {
+      "q": "অন্তর্জাততা কী?",
+      "a": "অর্থমিতিতে ব্যাখ্যাকারী চলক ত্রুটি পদের সঙ্গে সম্পর্কিত হলে এটি ঘটে, যেমন বাদ পড়া চলক, সমকালীনতা বা পরিমাপ ত্রুটির কারণে।",
+      "objection": "IVEEM ও কর্মসংস্থানের সম্পর্ক কার্যকারণ প্রভাব শনাক্ত করে না।"
+    },
+    "id": {
+      "q": "Apa itu endogenitas?",
+      "a": "Dalam ekonometrika, ini terjadi ketika variabel penjelas berkaitan dengan galat, misalnya karena variabel terabaikan, simultanitas atau kesalahan pengukuran.",
+      "objection": "Asosiasi IVEEM dan pekerjaan tidak mengidentifikasi efek kausal."
+    },
+    "ur": {
+      "q": "درون زائیت کیا ہے؟",
+      "a": "اقتصادی شماریات میں جب توضیحی متغیر خطا کے جز سے وابستہ ہو، مثلاً حذف شدہ متغیرات، بیک وقت تعین یا پیمائش کی خطا کی وجہ سے۔",
+      "objection": "IVEEM اور روزگار کا تعلق سببی اثر کی شناخت نہیں کرتا۔"
+    }
+  },
+  "M087": {
+    "pt-PT": {
+      "q": "O que é a causalidade inversa?",
+      "a": "O resultado também influencia a variável explicativa; as perdas podem alterar a composição setorial e a pontuação.",
+      "objection": "A identificação exige temporalidade e tratamento da simultaneidade."
+    },
+    "en-US": {
+      "q": "What is reverse causality?",
+      "a": "The outcome also influences the explanatory variable; losses can change sectoral composition and the score.",
+      "objection": "Identification requires attention to timing and simultaneity."
+    },
+    "es": {
+      "q": "¿Qué es la causalidad inversa?",
+      "a": "El resultado también influye en la variable explicativa; las pérdidas pueden cambiar la composición sectorial y la puntuación.",
+      "objection": "La identificación requiere considerar la temporalidad y tratar la simultaneidad."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la causalité inverse ?",
+      "a": "Le résultat influence aussi la variable explicative ; les pertes peuvent modifier la composition sectorielle et le score.",
+      "objection": "L’identification exige de tenir compte de la temporalité et de la simultanéité."
+    },
+    "zh": {
+      "q": "什么是反向因果关系？",
+      "a": "结果也会影响解释变量；损失可能改变行业构成和得分。",
+      "objection": "识别需要关注时间顺序并处理同时性。"
+    },
+    "hi": {
+      "q": "विपरीत कारणात्मकता क्या है?",
+      "a": "परिणाम भी व्याख्यात्मक चर को प्रभावित करता है; नुकसान क्षेत्रगत संरचना और स्कोर बदल सकता है।",
+      "objection": "पहचान में समय क्रम और समकालिकता का उपचार आवश्यक है।"
+    },
+    "ar": {
+      "q": "ما السببية العكسية؟",
+      "a": "تؤثر النتيجة أيضاً في المتغير التفسيري؛ وقد تغير الخسائر التركيب القطاعي والدرجة.",
+      "objection": "يتطلب التحديد مراعاة الترتيب الزمني ومعالجة التزامن."
+    },
+    "bn": {
+      "q": "বিপরীত কার্যকারণ কী?",
+      "a": "ফলাফলও ব্যাখ্যাকারী চলককে প্রভাবিত করে; ক্ষতি খাতগত গঠন ও স্কোর বদলাতে পারে।",
+      "objection": "শনাক্তকরণে সময়ক্রম ও সমকালীনতার ব্যবস্থাপনা দরকার।"
+    },
+    "id": {
+      "q": "Apa itu kausalitas terbalik?",
+      "a": "Hasil juga memengaruhi variabel penjelas; kerugian dapat mengubah komposisi sektoral dan skor.",
+      "objection": "Identifikasi membutuhkan perhatian pada urutan waktu dan simultanitas."
+    },
+    "ur": {
+      "q": "الٹی سببیت کیا ہے؟",
+      "a": "نتیجہ بھی توضیحی متغیر پر اثر انداز ہوتا ہے؛ نقصانات شعبہ جاتی ساخت اور اسکور بدل سکتے ہیں۔",
+      "objection": "شناخت کے لیے زمانی ترتیب اور بیک وقت تعین کی تدبیر چاہیے۔"
+    }
+  },
+  "M113": {
+    "pt-PT": {
+      "q": "A Marie inventa respostas?",
+      "a": "Respondo com regras, conteúdo preparado e dados do portal. Quando não identifico uma resposta segura, peço esclarecimento ou indico fontes.",
+      "objection": "Uma interpretação automatizada pode falhar; confirme na fonte."
+    },
+    "en-US": {
+      "q": "Does Marie make up answers?",
+      "a": "I respond using rules, prepared content and portal data. When I cannot identify a reliable answer, I ask for clarification or point to sources.",
+      "objection": "Automated interpretation can fail; check the source."
+    },
+    "es": {
+      "q": "¿Marie inventa respuestas?",
+      "a": "Respondo con reglas, contenido preparado y datos del portal. Si no identifico una respuesta segura, pido aclaraciones o indico fuentes.",
+      "objection": "Una interpretación automatizada puede fallar; consulte la fuente."
+    },
+    "fr": {
+      "q": "Marie invente-t-elle des réponses ?",
+      "a": "Je réponds avec des règles, du contenu préparé et les données du portail. Si je ne trouve pas de réponse fiable, je demande des précisions ou indique des sources.",
+      "objection": "Une interprétation automatisée peut échouer ; vérifiez la source."
+    },
+    "zh": {
+      "q": "Marie会编造答案吗？",
+      "a": "我依据规则、预编写内容和门户数据回答。如果无法识别可靠答案，我会请求澄清或提供来源。",
+      "objection": "自动化解读可能出错；请核对来源。"
+    },
+    "hi": {
+      "q": "क्या Marie उत्तर गढ़ती है?",
+      "a": "मैं नियमों, तैयार सामग्री और पोर्टल डेटा से उत्तर देती हूँ। विश्वसनीय उत्तर न मिलने पर स्पष्टीकरण माँगती हूँ या स्रोत बताती हूँ।",
+      "objection": "स्वचालित व्याख्या विफल हो सकती है; स्रोत जाँचें।"
+    },
+    "ar": {
+      "q": "هل تختلق Marie الإجابات؟",
+      "a": "أجيب بالقواعد والمحتوى المعد وبيانات الموقع. وإذا لم أجد إجابة موثوقة أطلب توضيحاً أو أشير إلى المصادر.",
+      "objection": "قد يفشل التفسير الآلي؛ تحقق من المصدر."
+    },
+    "bn": {
+      "q": "Marie কি উত্তর বানিয়ে বলে?",
+      "a": "আমি নিয়ম, প্রস্তুত বিষয়বস্তু ও পোর্টালের উপাত্ত দিয়ে উত্তর দিই। নির্ভরযোগ্য উত্তর না পেলে স্পষ্টীকরণ চাই বা উৎস নির্দেশ করি।",
+      "objection": "স্বয়ংক্রিয় ব্যাখ্যা ভুল হতে পারে; উৎস যাচাই করুন।"
+    },
+    "id": {
+      "q": "Apakah Marie mengarang jawaban?",
+      "a": "Saya menjawab dengan aturan, konten yang disiapkan, dan data portal. Jika tidak menemukan jawaban yang andal, saya meminta klarifikasi atau menunjukkan sumber.",
+      "objection": "Interpretasi otomatis dapat gagal; periksa sumbernya."
+    },
+    "ur": {
+      "q": "کیا Marie جواب گھڑتی ہے؟",
+      "a": "میں قواعد، تیار مواد اور پورٹل کے ڈیٹا سے جواب دیتی ہوں۔ قابل اعتماد جواب نہ ملے تو وضاحت مانگتی ہوں یا ذرائع بتاتی ہوں۔",
+      "objection": "خودکار تشریح غلط ہو سکتی ہے؛ اصل ماخذ دیکھیں۔"
+    }
+  },
+  "M114": {
+    "pt-PT": {
+      "q": "Posso discordar da Marie?",
+      "a": "Claro! 😊 Indique o ponto que questiona e a evidência que sustenta a sua crítica. Posso apresentar argumentos e formas de verificação.",
+      "objection": "Não realizo uma nova revisão científica em tempo real."
+    },
+    "en-US": {
+      "q": "Can I disagree with Marie?",
+      "a": "Of course! 😊 Identify the point you question and the evidence supporting your criticism. I can present arguments and ways to verify them.",
+      "objection": "I do not conduct a new scientific review in real time."
+    },
+    "es": {
+      "q": "¿Puedo discrepar de Marie?",
+      "a": "¡Claro! 😊 Indique qué punto cuestiona y qué evidencia respalda su crítica. Puedo presentar argumentos y vías de verificación.",
+      "objection": "No realizo una nueva revisión científica en tiempo real."
+    },
+    "fr": {
+      "q": "Puis-je être en désaccord avec Marie ?",
+      "a": "Bien sûr ! 😊 Indiquez le point contesté et les éléments qui étayent votre critique. Je peux présenter des arguments et des pistes de vérification.",
+      "objection": "Je ne réalise pas une nouvelle revue scientifique en temps réel."
+    },
+    "zh": {
+      "q": "我可以不同意Marie吗？",
+      "a": "当然！😊 请指出您质疑的观点及支持批评的证据。我可以提供论点和核实途径。",
+      "objection": "我不会实时进行新的科学评审。"
+    },
+    "hi": {
+      "q": "क्या मैं Marie से असहमत हो सकता हूँ?",
+      "a": "ज़रूर! 😊 बताएं किस बिंदु पर प्रश्न है और आलोचना का क्या प्रमाण है। मैं तर्क और सत्यापन के तरीके बता सकती हूँ।",
+      "objection": "मैं वास्तविक समय में नई वैज्ञानिक समीक्षा नहीं करती।"
+    },
+    "ar": {
+      "q": "هل يمكنني الاختلاف مع Marie؟",
+      "a": "بالتأكيد! 😊 حدد النقطة التي تعترض عليها والأدلة المؤيدة لنقدك. ويمكنني تقديم الحجج وطرق التحقق.",
+      "objection": "لا أجري مراجعة علمية جديدة في الوقت الفعلي."
+    },
+    "bn": {
+      "q": "আমি কি Marie-এর সঙ্গে দ্বিমত পোষণ করতে পারি?",
+      "a": "অবশ্যই! 😊 কোন বিষয় নিয়ে প্রশ্ন ও সমালোচনার পক্ষে কী প্রমাণ আছে তা বলুন। আমি যুক্তি ও যাচাইয়ের পথ দেখাতে পারি।",
+      "objection": "আমি তাৎক্ষণিকভাবে নতুন বৈজ্ঞানিক পর্যালোচনা করি না।"
+    },
+    "id": {
+      "q": "Bolehkah saya tidak setuju dengan Marie?",
+      "a": "Tentu! 😊 Sebutkan poin yang dipersoalkan dan bukti yang mendukung kritik. Saya dapat menyajikan argumen dan cara verifikasi.",
+      "objection": "Saya tidak melakukan tinjauan ilmiah baru secara langsung."
+    },
+    "ur": {
+      "q": "کیا میں Marie سے اختلاف کر سکتا ہوں؟",
+      "a": "ضرور! 😊 بتائیں کس نکتے پر اعتراض ہے اور تنقید کے حق میں کیا شواہد ہیں۔ میں دلائل اور تصدیق کے طریقے پیش کر سکتی ہوں۔",
+      "objection": "میں حقیقی وقت میں نیا علمی جائزہ نہیں لیتی۔"
+    }
+  }
+});
