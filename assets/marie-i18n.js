@@ -9812,3 +9812,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "B21": {
+    "pt-PT": {
+      "q": "Como poderia um choque climático afetar uma economia agrícola como Luiziana?",
+      "a": "Chuvas excessivas ou secas podem reduzir produção e rendimento, afetar financiamentos e propagar-se ao comércio e serviços. O resultado depende da intensidade do choque, seguros, reservas, cadeias produtivas e atividades alternativas. É um mecanismo ilustrativo, não uma previsão de incumprimento nem estimativa causal do IVEEM.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 21"
+    },
+    "en-US": {
+      "q": "How might a climate shock affect an agricultural economy like Luiziana?",
+      "a": "Excessive rain or drought may reduce output and income, affect financing and spread to trade and services. Outcomes depend on shock intensity, insurance, reserves, production chains and alternative activities. This is an illustrative mechanism, not a default forecast or a causal estimate by IVEEM.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 21"
+    },
+    "es": {
+      "q": "¿Cómo podría un choque climático afectar una economía agrícola como Luiziana?",
+      "a": "Lluvias excesivas o sequías pueden reducir producción e ingresos, afectar financiación y propagarse al comercio y servicios. Depende de la intensidad del choque, seguros, reservas, cadenas productivas y actividades alternativas. Es un mecanismo ilustrativo, no una predicción de impago ni estimación causal de IVEEM.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 21"
+    },
+    "fr": {
+      "q": "Comment un choc climatique pourrait-il affecter une économie agricole comme Luiziana ?",
+      "a": "Des pluies excessives ou des sécheresses peuvent réduire production et revenus, affecter les financements et se propager au commerce et aux services. Cela dépend de l’intensité du choc, des assurances, réserves, chaînes productives et activités alternatives. C’est un mécanisme illustratif, non une prévision de défaut de paiement ni une estimation causale de l’IVEEM.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 21"
+    },
+    "zh": {
+      "q": "气候冲击如何影响Luiziana这样的农业经济？",
+      "a": "过量降雨或干旱可能减少产出和收入，影响融资，并传导至商业及服务业。结果取决于冲击强度、保险、储备、生产链及替代活动。这是示例机制，而非违约预测或IVEEM因果估计。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题21"
+    },
+    "hi": {
+      "q": "जलवायु झटका Luiziana जैसी कृषि अर्थव्यवस्था को कैसे प्रभावित कर सकता है?",
+      "a": "अत्यधिक वर्षा या सूखा उत्पादन व आय घटा सकता है, वित्तपोषण प्रभावित कर सकता है और व्यापार व सेवाओं तक फैल सकता है। परिणाम झटके की तीव्रता, बीमा, भंडार, उत्पादन शृंखला और वैकल्पिक गतिविधियों पर निर्भर है। यह उदाहरणात्मक तंत्र है, चूक की भविष्यवाणी या IVEEM का कारणात्मक अनुमान नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 21"
+    },
+    "ar": {
+      "q": "كيف قد تؤثر صدمة مناخية في اقتصاد زراعي مثل Luiziana؟",
+      "a": "قد تخفض الأمطار المفرطة أو الجفاف الإنتاج والدخل وتؤثر في التمويل وتمتد إلى التجارة والخدمات. تعتمد النتيجة على شدة الصدمة والتأمين والاحتياطيات وسلاسل الإنتاج والأنشطة البديلة. هذه آلية توضيحية وليست توقعاً للتعثر أو تقديراً سببياً من IVEEM.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 21"
+    },
+    "bn": {
+      "q": "জলবায়ু অভিঘাত Luiziana-এর মতো কৃষি অর্থনীতিকে কীভাবে প্রভাবিত করতে পারে?",
+      "a": "অতিরিক্ত বৃষ্টি বা খরা উৎপাদন ও আয় কমাতে, অর্থায়ন প্রভাবিত করতে ও বাণিজ্য এবং সেবায় ছড়াতে পারে। ফল অভিঘাতের তীব্রতা, বীমা, সঞ্চয়, উৎপাদন শৃঙ্খল ও বিকল্প কার্যক্রমের ওপর নির্ভর করে। এটি উদাহরণমূলক প্রক্রিয়া, খেলাপির পূর্বাভাস বা IVEEM-এর কার্যকারণ অনুমান নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 21"
+    },
+    "id": {
+      "q": "Bagaimana guncangan iklim dapat memengaruhi ekonomi pertanian seperti Luiziana?",
+      "a": "Hujan berlebihan atau kekeringan dapat mengurangi produksi dan pendapatan, memengaruhi pembiayaan dan merambat ke perdagangan serta layanan. Hasil bergantung pada intensitas guncangan, asuransi, cadangan, rantai produksi dan kegiatan alternatif. Ini mekanisme ilustratif, bukan prediksi gagal bayar atau estimasi kausal IVEEM.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 21"
+    },
+    "ur": {
+      "q": "موسمی جھٹکا Luiziana جیسی زرعی معیشت پر کیسے اثر ڈال سکتا ہے؟",
+      "a": "زیادہ بارش یا خشک سالی پیداوار و آمدنی گھٹا، مالی اعانت متاثر اور تجارت و خدمات تک پھیل سکتی ہے۔ نتیجہ جھٹکے کی شدت، بیمہ، ذخائر، پیداواری زنجیروں اور متبادل سرگرمیوں پر منحصر ہے۔ یہ توضیحی عمل ہے، نادہندگی کی پیش گوئی یا IVEEM کا سببی تخمینہ نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 21"
+    }
+  },
+  "B22": {
+    "pt-PT": {
+      "q": "O que mede realmente o IVEEM? Mede diretamente a vulnerabilidade económica?",
+      "a": "O índice calcula a média de quatro componentes, CP, FF, BSOF e DEXT, com pesos iguais. Mede diretamente esses componentes. Interpretar o resultado como vulnerabilidade económica baseia-se na teoria e foi examinado por testes. 0,7 não significa 70% de probabilidade de crise.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 22"
+    },
+    "en-US": {
+      "q": "What does IVEEM actually measure? Does it directly measure economic vulnerability?",
+      "a": "It averages four components, CP, FF, BSOF and DEXT, with equal weights. Those components are what it measures directly. Interpreting the result as economic vulnerability draws on theory and tests. 0.7 does not mean a 70% probability of crisis.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 22"
+    },
+    "es": {
+      "q": "¿Qué mide realmente IVEEM? ¿Mide directamente vulnerabilidad económica?",
+      "a": "Promedia cuatro componentes, CP, FF, BSOF y DEXT, con pesos iguales. Mide directamente esos componentes. Interpretar el resultado como vulnerabilidad económica se basa en teoría y fue examinado mediante pruebas. 0,7 no significa 70% de probabilidad de crisis.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 22"
+    },
+    "fr": {
+      "q": "Que mesure réellement l’IVEEM ? Mesure-t-il directement la vulnérabilité économique ?",
+      "a": "Il calcule la moyenne de quatre composantes, CP, FF, BSOF et DEXT, à poids égaux. Il mesure directement ces composantes. Interpréter le résultat comme vulnérabilité économique repose sur la théorie et a fait l’objet de tests. 0,7 ne signifie pas 70% de probabilité de crise.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 22"
+    },
+    "zh": {
+      "q": "IVEEM真正衡量什么？是否直接衡量经济脆弱性？",
+      "a": "它对CP、FF、BSOF和DEXT四个组成部分赋予相同权重并计算平均值。直接测量的是这些组成部分。将结果解释为经济脆弱性是基于理论并经检验的解释。0.7不代表70%的危机概率。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题22"
+    },
+    "hi": {
+      "q": "IVEEM वास्तव में क्या मापता है? क्या आर्थिक संवेदनशीलता सीधे मापता है?",
+      "a": "यह CP, FF, BSOF और DEXT चार घटकों का समान भार वाला औसत निकालता है। सीधे इन्हीं घटकों को मापता है। परिणाम को आर्थिक संवेदनशीलता मानना सिद्धांत और परीक्षणों पर आधारित है। 0.7 संकट की 70% संभावना नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 22"
+    },
+    "ar": {
+      "q": "ما الذي يقيسه IVEEM فعلاً؟ هل يقيس الهشاشة الاقتصادية مباشرة؟",
+      "a": "يحسب متوسط أربعة مكونات، CP وFF وBSOF وDEXT، بأوزان متساوية. ويقيس هذه المكونات مباشرة. وتفسير النتيجة باعتبارها هشاشة اقتصادية يستند إلى النظرية وخضع للاختبار. لا تعني 0.7 احتمال أزمة قدره 70%.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 22"
+    },
+    "bn": {
+      "q": "IVEEM আসলে কী মাপে? সরাসরি অর্থনৈতিক ভঙ্গুরতা মাপে কি?",
+      "a": "এটি CP, FF, BSOF ও DEXT চার উপাদানের সমান ওজনের গড়। সরাসরি এই উপাদানগুলি মাপে। ফলকে অর্থনৈতিক ভঙ্গুরতা হিসেবে ব্যাখ্যা তত্ত্ব ও পরীক্ষাভিত্তিক। 0.7 মানে সংকটের 70% সম্ভাবনা নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 22"
+    },
+    "id": {
+      "q": "Apa yang sebenarnya diukur IVEEM? Apakah langsung mengukur kerentanan ekonomi?",
+      "a": "Menghitung rata-rata empat komponen, CP, FF, BSOF dan DEXT, dengan bobot sama. Komponen inilah yang diukur langsung. Interpretasi sebagai kerentanan ekonomi berlandaskan teori dan telah diuji. 0,7 bukan probabilitas krisis 70%.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 22"
+    },
+    "ur": {
+      "q": "IVEEM اصل میں کیا ناپتا ہے؟ کیا معاشی کمزوری براہ راست ناپتا ہے؟",
+      "a": "یہ CP، FF، BSOF اور DEXT چار اجزا کا برابر وزنی اوسط نکالتا ہے۔ براہ راست انہی کو ناپتا ہے۔ نتیجے کو معاشی کمزوری کہنا نظریے اور جانچ پر مبنی تشریح ہے۔ 0.7 بحران کا 70% امکان نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 22"
+    }
+  },
+  "B23": {
+    "pt-PT": {
+      "q": "A transição RAIS/eSocial explica a descida do IVEEM?",
+      "a": "A alteração no registo do emprego exige cautela na comparação dos anos finais. A descida também aparece quando a análise termina antes de 2022. A transição não explica, por si só, a tendência observada.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 23"
+    },
+    "en-US": {
+      "q": "Does the RAIS/eSocial transition explain the decline in IVEEM?",
+      "a": "Changes in employment recording require caution when comparing the final years. The decline also appears when analysis ends before 2022. The transition alone does not explain the observed trend.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 23"
+    },
+    "es": {
+      "q": "¿La transición RAIS/eSocial explica la caída de IVEEM?",
+      "a": "El cambio de registro laboral exige cautela al comparar los últimos años. La caída también aparece al terminar el análisis antes de 2022. La transición por sí sola no explica la tendencia observada.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 23"
+    },
+    "fr": {
+      "q": "La transition RAIS/eSocial explique-t-elle la baisse de l’IVEEM ?",
+      "a": "Le changement d’enregistrement de l’emploi exige de la prudence dans les comparaisons des dernières années. La baisse apparaît aussi si l’analyse s’arrête avant 2022. La transition n’explique pas à elle seule la tendance observée.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 23"
+    },
+    "zh": {
+      "q": "RAIS/eSocial转换解释了IVEEM的下降吗？",
+      "a": "就业登记方式变化要求谨慎比较最后几年。在2022年之前结束分析，下降趋势仍然存在。因此转换本身不能解释所观察到的趋势。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题23"
+    },
+    "hi": {
+      "q": "क्या RAIS/eSocial बदलाव IVEEM की गिरावट समझाता है?",
+      "a": "रोजगार दर्ज करने में बदलाव के कारण अंतिम वर्षों की तुलना में सावधानी चाहिए। 2022 से पहले विश्लेषण समाप्त करने पर भी गिरावट दिखती है। अकेला बदलाव देखी गई प्रवृत्ति नहीं समझाता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 23"
+    },
+    "ar": {
+      "q": "هل يفسر انتقال RAIS/eSocial انخفاض IVEEM؟",
+      "a": "يتطلب تغير تسجيل العمل الحذر عند مقارنة السنوات الأخيرة. ويظهر الانخفاض أيضاً عند إنهاء التحليل قبل 2022. فلا يفسر الانتقال وحده الاتجاه المرصود.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 23"
+    },
+    "bn": {
+      "q": "RAIS/eSocial পরিবর্তন কি IVEEM-এর হ্রাস ব্যাখ্যা করে?",
+      "a": "কর্মসংস্থান নথিভুক্তির পরিবর্তনে শেষ বছরগুলির তুলনায় সতর্কতা দরকার। 2022-এর আগে বিশ্লেষণ শেষ করলেও হ্রাস দেখা যায়। পরিবর্তন একাই পর্যবেক্ষিত প্রবণতা ব্যাখ্যা করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 23"
+    },
+    "id": {
+      "q": "Apakah transisi RAIS/eSocial menjelaskan penurunan IVEEM?",
+      "a": "Perubahan pencatatan pekerjaan memerlukan kehati-hatian membandingkan tahun terakhir. Penurunan juga terlihat bila analisis berhenti sebelum 2022. Transisi saja tidak menjelaskan tren teramati.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 23"
+    },
+    "ur": {
+      "q": "کیا RAIS/eSocial تبدیلی IVEEM میں کمی کی وضاحت کرتی ہے؟",
+      "a": "روزگار کے اندراج میں تبدیلی آخری برسوں کے موازنے میں احتیاط مانگتی ہے۔ 2022 سے پہلے تجزیہ ختم کرنے پر بھی کمی دکھتی ہے۔ تبدیلی تنہا مشاہدہ شدہ رجحان نہیں سمجھاتی۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 23"
+    }
+  },
+  "B24": {
+    "pt-PT": {
+      "q": "A redução histórica média do IVEEM é melhoria económica real apesar da rutura contabilística de 2018?",
+      "a": "Não automaticamente. O guia da defesa relata descida num cenário fiscal alternativo, mas a alteração contabilística de 2018 exige cautela. A redução não prova melhoria do bem-estar ou economia real. Consulte as ressalvas da base pública.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 24"
+    },
+    "en-US": {
+      "q": "Does the historical average decline in IVEEM represent real economic improvement despite the 2018 accounting break?",
+      "a": "Not automatically. The defense guide reports a decline under an alternative fiscal scenario, but the 2018 accounting change requires caution. A decline does not itself prove improved welfare or real economic conditions. Check the public dataset caveats.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 24"
+    },
+    "es": {
+      "q": "¿La reducción histórica media de IVEEM representa mejora económica real pese a la ruptura contable de 2018?",
+      "a": "No automáticamente. La guía de defensa señala caída en un escenario fiscal alternativo, pero el cambio contable de 2018 exige cautela. La reducción no demuestra mejora del bienestar o economía real. Consulte las salvedades de la base pública.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 24"
+    },
+    "fr": {
+      "q": "La baisse historique moyenne de l’IVEEM représente-t-elle une amélioration économique réelle malgré la rupture comptable de 2018 ?",
+      "a": "Pas automatiquement. Le guide de soutenance signale une baisse dans un scénario fiscal alternatif, mais le changement comptable de 2018 exige de la prudence. La baisse ne prouve pas l’amélioration du bien-être ou de l’économie réelle. Consultez les réserves sur la base publique.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 24"
+    },
+    "zh": {
+      "q": "尽管2018年存在会计断点，IVEEM历史平均值下降是否代表实际经济改善？",
+      "a": "不能自动得出该结论。答辩指南报告替代财政情景下也出现下降，但2018年的会计变化要求谨慎。下降本身不能证明福祉或实体经济改善。请查阅公开数据的限制说明。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题24"
+    },
+    "hi": {
+      "q": "क्या 2018 के लेखांकन विच्छेद के बावजूद IVEEM की ऐतिहासिक औसत गिरावट वास्तविक आर्थिक सुधार है?",
+      "a": "स्वतः नहीं। प्रतिरक्षा मार्गदर्शिका वैकल्पिक राजकोषीय परिदृश्य में भी गिरावट बताती है, लेकिन 2018 के लेखांकन बदलाव में सावधानी चाहिए। गिरावट कल्याण या वास्तविक अर्थव्यवस्था के सुधार का प्रमाण नहीं। सार्वजनिक डेटा की सीमाएँ देखें।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 24"
+    },
+    "ar": {
+      "q": "هل يمثل الانخفاض التاريخي المتوسط في IVEEM تحسناً اقتصادياً حقيقياً رغم الانقطاع المحاسبي في 2018؟",
+      "a": "ليس تلقائياً. يذكر دليل المناقشة انخفاضاً في سيناريو مالي بديل، لكن تغير المحاسبة في 2018 يستوجب الحذر. ولا يثبت الانخفاض تحسن الرفاه أو الاقتصاد الحقيقي. راجع تحفظات قاعدة البيانات العامة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 24"
+    },
+    "bn": {
+      "q": "2018-এর হিসাবরক্ষণ বিচ্ছিন্নতা সত্ত্বেও IVEEM-এর ঐতিহাসিক গড় হ্রাস কি প্রকৃত অর্থনৈতিক উন্নতি?",
+      "a": "স্বয়ংক্রিয়ভাবে নয়। প্রতিরক্ষা নির্দেশিকায় বিকল্প রাজস্ব পরিস্থিতিতেও হ্রাসের উল্লেখ আছে, কিন্তু 2018-এর হিসাবরক্ষণ পরিবর্তনে সতর্কতা দরকার। হ্রাস নিজে কল্যাণ বা বাস্তব অর্থনীতির উন্নতি প্রমাণ করে না। প্রকাশ্য উপাত্তের সতর্কতা দেখুন।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 24"
+    },
+    "id": {
+      "q": "Apakah penurunan rata-rata historis IVEEM merupakan perbaikan ekonomi nyata meski ada putus seri akuntansi 2018?",
+      "a": "Tidak otomatis. Panduan ujian melaporkan penurunan pada skenario fiskal alternatif, tetapi perubahan akuntansi 2018 menuntut kehati-hatian. Penurunan tidak membuktikan perbaikan kesejahteraan atau ekonomi riil. Periksa catatan keterbatasan dataset publik.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 24"
+    },
+    "ur": {
+      "q": "کیا 2018 کے حسابداری انقطاع کے باوجود IVEEM کی تاریخی اوسط کمی حقیقی معاشی بہتری ہے؟",
+      "a": "خود بخود نہیں۔ دفاعی رہنما متبادل مالیاتی منظرنامے میں بھی کمی بتاتا ہے مگر 2018 کی حسابداری تبدیلی احتیاط مانگتی ہے۔ کمی خود فلاح یا حقیقی معیشت کی بہتری ثابت نہیں کرتی۔ عوامی ڈیٹا کی احتیاطیں دیکھیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 24"
+    }
+  },
+  "B25": {
+    "pt-PT": {
+      "q": "Porquê utilizar a RAIS se existe informalidade?",
+      "a": "A RAIS permite acompanhar o emprego formal por município e atividade económica durante muitos anos, o que ajuda a construir uma série comparável. Os trabalhadores informais ficam fora da medida.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 25"
+    },
+    "en-US": {
+      "q": "Why use RAIS when informal employment exists?",
+      "a": "RAIS allows formal employment to be tracked by municipality and economic activity over many years, helping build a comparable series. Informal workers are outside the measure.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 25"
+    },
+    "es": {
+      "q": "¿Por qué utilizar RAIS si existe informalidad?",
+      "a": "RAIS permite seguir empleo formal por municipio y actividad económica durante muchos años, facilitando una serie comparable. Los trabajadores informales quedan fuera de la medida.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 25"
+    },
+    "fr": {
+      "q": "Pourquoi utiliser RAIS malgré l’informalité ?",
+      "a": "RAIS permet de suivre l’emploi formel par commune et activité économique sur de nombreuses années, facilitant une série comparable. Les travailleurs informels restent hors de la mesure.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 25"
+    },
+    "zh": {
+      "q": "存在非正规就业时为何使用RAIS？",
+      "a": "RAIS可以长期按市镇和经济活动追踪正规就业，有助于构建可比序列。非正规劳动者不在测量范围内。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题25"
+    },
+    "hi": {
+      "q": "अनौपचारिकता होते हुए RAIS क्यों उपयोग करें?",
+      "a": "RAIS कई वर्षों में नगरपालिका और आर्थिक गतिविधि के अनुसार औपचारिक रोजगार का अनुसरण करने देता है, जिससे तुलनीय शृंखला बनती है। अनौपचारिक श्रमिक माप से बाहर हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 25"
+    },
+    "ar": {
+      "q": "لماذا استخدام RAIS مع وجود العمل غير الرسمي؟",
+      "a": "يتيح RAIS متابعة العمل الرسمي حسب البلدية والنشاط الاقتصادي عبر سنوات عديدة، مما يسهل بناء سلسلة قابلة للمقارنة. ويبقى العمال غير الرسميين خارج المقياس.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 25"
+    },
+    "bn": {
+      "q": "অনানুষ্ঠানিকতা থাকলেও RAIS কেন ব্যবহার করা হয়?",
+      "a": "RAIS বহু বছর ধরে পৌরসভা ও অর্থনৈতিক কার্যক্রম অনুযায়ী আনুষ্ঠানিক কর্মসংস্থান অনুসরণ করতে দেয়, যা তুলনীয় ধারা তৈরিতে সহায়তা করে। অনানুষ্ঠানিক শ্রমিক পরিমাপের বাইরে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 25"
+    },
+    "id": {
+      "q": "Mengapa menggunakan RAIS jika ada pekerjaan informal?",
+      "a": "RAIS memungkinkan pemantauan pekerjaan formal per munisipalitas dan aktivitas ekonomi selama bertahun-tahun sehingga membantu membentuk seri sebanding. Pekerja informal berada di luar ukuran.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 25"
+    },
+    "ur": {
+      "q": "غیر رسمی روزگار کے باوجود RAIS کیوں استعمال کریں؟",
+      "a": "RAIS کئی برسوں تک بلدیہ اور معاشی سرگرمی کے لحاظ سے رسمی روزگار دیکھنے دیتا ہے، جس سے قابل موازنہ سلسلہ بن سکتا ہے۔ غیر رسمی کارکن پیمائش سے باہر ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 25"
+    }
+  },
+  "B26": {
+    "pt-PT": {
+      "q": "A BSOF é realmente complexidade económica?",
+      "a": "Não. A BSOF aproxima a sofisticação económica pela presença de emprego em setores de maior tecnologia e conhecimento. Não calcula o Índice de Complexidade Económica (ECI), que usa outra metodologia e outros dados.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 26"
+    },
+    "en-US": {
+      "q": "Is BSOF really economic complexity?",
+      "a": "No. BSOF approximates economic sophistication through employment in technology- and knowledge-intensive sectors. It does not calculate the Economic Complexity Index (ECI), which uses different methods and data.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 26"
+    },
+    "es": {
+      "q": "¿BSOF es realmente complejidad económica?",
+      "a": "No. BSOF aproxima sofisticación económica por empleo en sectores intensivos en tecnología y conocimiento. No calcula el Índice de Complejidad Económica (ECI), que usa otra metodología y otros datos.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 26"
+    },
+    "fr": {
+      "q": "La BSOF représente-t-elle vraiment la complexité économique ?",
+      "a": "Non. La BSOF approxime la sophistication économique par l’emploi dans des secteurs intensifs en technologie et connaissances. Elle ne calcule pas l’indice de complexité économique (ECI), qui utilise d’autres méthodes et données.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 26"
+    },
+    "zh": {
+      "q": "BSOF真的是经济复杂度吗？",
+      "a": "不是。BSOF通过技术与知识密集行业就业近似衡量经济复杂程度。它并不计算采用其他方法和数据的经济复杂度指数（ECI）。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题26"
+    },
+    "hi": {
+      "q": "क्या BSOF वास्तव में आर्थिक जटिलता है?",
+      "a": "नहीं। BSOF अधिक तकनीक और ज्ञान वाले क्षेत्रों के रोजगार से आर्थिक परिष्कार का अनुमान लगाता है। यह आर्थिक जटिलता सूचकांक (ECI) नहीं गणना करता, जिसकी विधि और डेटा अलग हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 26"
+    },
+    "ar": {
+      "q": "هل BSOF هو التعقيد الاقتصادي فعلاً؟",
+      "a": "لا. يقارب BSOF التطور الاقتصادي عبر العمل في القطاعات الكثيفة التكنولوجيا والمعرفة. ولا يحسب مؤشر التعقيد الاقتصادي (ECI) الذي يستخدم منهجية وبيانات مختلفة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 26"
+    },
+    "bn": {
+      "q": "BSOF কি সত্যিই অর্থনৈতিক জটিলতা?",
+      "a": "না। BSOF বেশি প্রযুক্তি ও জ্ঞাননির্ভর খাতের কর্মসংস্থান দিয়ে অর্থনৈতিক পরিশীলনের আনুমানিক পরিমাপ করে। ভিন্ন পদ্ধতি ও উপাত্ত ব্যবহারকারী অর্থনৈতিক জটিলতা সূচক (ECI) গণনা করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 26"
+    },
+    "id": {
+      "q": "Apakah BSOF benar-benar kompleksitas ekonomi?",
+      "a": "Tidak. BSOF mendekati kecanggihan ekonomi melalui pekerjaan pada sektor intensif teknologi dan pengetahuan. Tidak menghitung Indeks Kompleksitas Ekonomi (ECI), yang menggunakan metode dan data lain.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 26"
+    },
+    "ur": {
+      "q": "کیا BSOF واقعی معاشی پیچیدگی ہے؟",
+      "a": "نہیں۔ BSOF زیادہ ٹیکنالوجی و علم والے شعبوں کے روزگار سے معاشی ترقی یافتگی کا اندازہ لگاتا ہے۔ یہ معاشی پیچیدگی اشاریہ (ECI) نہیں نکالتا، جس کا طریقہ اور ڈیٹا الگ ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 26"
+    }
+  },
+  "B27": {
+    "pt-PT": {
+      "q": "Porque não utilizámos o ECI como aproximação da sofisticação setorial do IVEEM?",
+      "a": "O ECI procura avaliar a complexidade produtiva a partir dos produtos exportados, enquanto a BSOF utiliza a composição do emprego formal por setor. O ECI poderia ser alternativa, mas não mede exatamente o mesmo e exigiria outros dados e cálculos.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 27"
+    },
+    "en-US": {
+      "q": "Why did we not use ECI as a proxy for sectoral sophistication in IVEEM?",
+      "a": "ECI seeks to assess productive complexity from exported products, whereas BSOF uses formal employment composition by sector. ECI could be an alternative, but measures something different and would require different data and calculations.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 27"
+    },
+    "es": {
+      "q": "¿Por qué no utilizamos ECI como proxy de sofisticación sectorial de IVEEM?",
+      "a": "ECI busca evaluar complejidad productiva a partir de productos exportados, mientras BSOF usa la composición del empleo formal por sector. ECI podría ser alternativa, pero mide algo diferente y exigiría otros datos y cálculos.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 27"
+    },
+    "fr": {
+      "q": "Pourquoi ne pas avoir utilisé l’ECI comme approximation de sophistication sectorielle de l’IVEEM ?",
+      "a": "L’ECI vise la complexité productive à partir des produits exportés, tandis que BSOF utilise la composition sectorielle de l’emploi formel. L’ECI pourrait être une alternative, mais mesure autre chose et nécessiterait d’autres données et calculs.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 27"
+    },
+    "zh": {
+      "q": "为何未将ECI用作IVEEM的产业复杂程度代理测度？",
+      "a": "ECI试图根据出口产品评价生产复杂度，而BSOF使用正规就业的行业构成。ECI可以作为替代，但衡量的并非完全相同，需要不同数据和计算。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题27"
+    },
+    "hi": {
+      "q": "IVEEM में क्षेत्रगत परिष्कार के प्रॉक्सी के लिए ECI क्यों नहीं उपयोग किया?",
+      "a": "ECI निर्यातित उत्पादों से उत्पादक जटिलता जाँचता है, जबकि BSOF औपचारिक रोजगार की क्षेत्रगत संरचना उपयोग करता है। ECI विकल्प हो सकता है, लेकिन माप भिन्न है और अलग डेटा व गणना चाहिए।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 27"
+    },
+    "ar": {
+      "q": "لماذا لم نستخدم ECI مقياساً تقريبياً للتطور القطاعي في IVEEM؟",
+      "a": "يسعى ECI لتقييم التعقيد الإنتاجي من المنتجات المصدرة، بينما يستخدم BSOF التركيب القطاعي للعمل الرسمي. وقد يكون ECI بديلاً لكنه يقيس شيئاً مختلفاً ويتطلب بيانات وحسابات أخرى.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 27"
+    },
+    "bn": {
+      "q": "IVEEM-এর খাতগত পরিশীলনের প্রক্সি হিসেবে ECI কেন ব্যবহার করা হয়নি?",
+      "a": "ECI রপ্তানি পণ্য থেকে উৎপাদন জটিলতা মূল্যায়ন করে, আর BSOF আনুষ্ঠানিক কর্মসংস্থানের খাতগত গঠন ব্যবহার করে। ECI বিকল্প হতে পারে, কিন্তু ভিন্ন বিষয় মাপে ও অন্য উপাত্ত-গণনা দরকার।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 27"
+    },
+    "id": {
+      "q": "Mengapa ECI tidak digunakan sebagai proksi kecanggihan sektoral IVEEM?",
+      "a": "ECI menilai kompleksitas produktif dari produk ekspor, sementara BSOF menggunakan komposisi pekerjaan formal per sektor. ECI bisa menjadi alternatif, tetapi mengukur hal berbeda dan memerlukan data serta penghitungan lain.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 27"
+    },
+    "ur": {
+      "q": "IVEEM کی شعبہ جاتی ترقی یافتگی کے لیے ECI تقریبی پیمائش کیوں نہیں بنایا؟",
+      "a": "ECI برآمدی مصنوعات سے پیداواری پیچیدگی جانچتا ہے، جبکہ BSOF رسمی روزگار کی شعبہ جاتی ساخت استعمال کرتا ہے۔ ECI متبادل ہو سکتا ہے مگر الگ چیز ناپتا اور مختلف ڈیٹا و حساب چاہتا ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 27"
+    }
+  },
+  "B28": {
+    "pt-PT": {
+      "q": "A fragilidade fiscal confunde dependência de transferências com má gestão?",
+      "a": "Não. A dimensão fiscal aproxima a baixa autonomia tributária própria. Não significa necessariamente má administração: transferências podem ser estáveis e ajudar durante crises. A distinção importa para interpretar o índice.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 28"
+    },
+    "en-US": {
+      "q": "Does fiscal fragility confuse transfer dependence with poor management?",
+      "a": "No. The fiscal dimension approximates low own-tax autonomy. This does not necessarily mean poor administration: transfers may be stable and help during crises. The distinction matters when interpreting the index.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 28"
+    },
+    "es": {
+      "q": "¿La fragilidad fiscal confunde dependencia de transferencias con mala gestión?",
+      "a": "No. La dimensión fiscal aproxima baja autonomía tributaria propia. No significa necesariamente mala administración: las transferencias pueden ser estables y ayudar durante crisis. La distinción importa al interpretar el índice.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 28"
+    },
+    "fr": {
+      "q": "La fragilité budgétaire confond-elle dépendance aux transferts et mauvaise gestion ?",
+      "a": "Non. La dimension budgétaire approxime la faible autonomie fiscale propre. Elle ne signifie pas nécessairement mauvaise gestion : les transferts peuvent être stables et aider en période de crise. Cette distinction est importante pour interpréter l’indice.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 28"
+    },
+    "zh": {
+      "q": "财政脆弱性是否混淆了转移支付依赖与管理不善？",
+      "a": "没有。财政维度近似衡量低自有税收自主性，不一定意味着管理不善。转移支付可能稳定并在危机时提供帮助。解读指数时这一差别很重要。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题28"
+    },
+    "hi": {
+      "q": "क्या राजकोषीय कमजोरी हस्तांतरण निर्भरता को खराब प्रबंधन से मिला देती है?",
+      "a": "नहीं। राजकोषीय आयाम कम स्वयं की कर स्वायत्तता का अनुमान है। यह जरूरी नहीं कि खराब प्रशासन हो: हस्तांतरण स्थिर हो सकते हैं और संकट में मदद कर सकते हैं। व्याख्या में यह अंतर महत्वपूर्ण है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 28"
+    },
+    "ar": {
+      "q": "هل تخلط الهشاشة المالية بين الاعتماد على التحويلات وسوء الإدارة؟",
+      "a": "لا. يقارب البُعد المالي انخفاض الاستقلالية الضريبية الذاتية. ولا يعني بالضرورة سوء الإدارة؛ فقد تكون التحويلات مستقرة وتساعد أثناء الأزمات. والتمييز مهم لتفسير المؤشر.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 28"
+    },
+    "bn": {
+      "q": "রাজস্ব ভঙ্গুরতা কি হস্তান্তরনির্ভরতা ও খারাপ ব্যবস্থাপনা গুলিয়ে ফেলে?",
+      "a": "না। রাজস্ব মাত্রা কম নিজস্ব কর স্বায়ত্তশাসনের আনুমানিক পরিমাপ। এটি অপরিহার্যভাবে খারাপ প্রশাসন নয়: হস্তান্তর স্থিতিশীল হতে ও সংকটে সহায়তা করতে পারে। ব্যাখ্যায় পার্থক্যটি গুরুত্বপূর্ণ।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 28"
+    },
+    "id": {
+      "q": "Apakah kerapuhan fiskal mencampuradukkan ketergantungan transfer dengan pengelolaan buruk?",
+      "a": "Tidak. Dimensi fiskal mendekati rendahnya otonomi pajak sendiri. Ini belum tentu administrasi buruk: transfer bisa stabil dan membantu saat krisis. Perbedaan ini penting dalam interpretasi indeks.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 28"
+    },
+    "ur": {
+      "q": "کیا مالیاتی کمزوری منتقلیوں پر انحصار کو خراب انتظام سے ملا دیتی ہے؟",
+      "a": "نہیں۔ مالیاتی بُعد کم اپنی ٹیکس خودمختاری کا اندازہ ہے۔ لازماً برا انتظام نہیں: منتقلیاں مستحکم ہو سکتی ہیں اور بحران میں مدد دے سکتی ہیں۔ تشریح میں یہ فرق اہم ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 28"
+    }
+  },
+  "B29": {
+    "pt-PT": {
+      "q": "Porquê não incluir diretamente uma dimensão institucional?",
+      "a": "Não encontrámos uma medida institucional anual suficientemente comparável para todos os municípios e anos. Preferimos reconhecer a ausência a usar dados pouco fiáveis. As instituições continuam importantes para compreender a vulnerabilidade.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 29"
+    },
+    "en-US": {
+      "q": "Why not include an institutional dimension directly?",
+      "a": "We did not find an annual institutional measure sufficiently comparable across all municipalities and years. We preferred acknowledging the omission to using unreliable data. Institutions remain important for understanding vulnerability.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 29"
+    },
+    "es": {
+      "q": "¿Por qué no incluir directamente una dimensión institucional?",
+      "a": "No encontramos una medida institucional anual suficientemente comparable para todos los municipios y años. Preferimos reconocer la ausencia a utilizar datos poco fiables. Las instituciones siguen siendo importantes para entender vulnerabilidad.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 29"
+    },
+    "fr": {
+      "q": "Pourquoi ne pas inclure directement une dimension institutionnelle ?",
+      "a": "Nous n’avons pas trouvé de mesure institutionnelle annuelle suffisamment comparable entre toutes les communes et années. Nous avons préféré reconnaître cette absence plutôt qu’utiliser des données peu fiables. Les institutions restent importantes pour comprendre la vulnérabilité.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 29"
+    },
+    "zh": {
+      "q": "为何不直接纳入制度维度？",
+      "a": "我们未找到在所有市镇和年份间充分可比的年度制度测度。与其使用不可靠数据，更愿承认这一缺失。制度对理解脆弱性仍然重要。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题29"
+    },
+    "hi": {
+      "q": "संस्थागत आयाम सीधे क्यों नहीं शामिल किया?",
+      "a": "सभी नगरपालिकाओं और वर्षों में पर्याप्त तुलनीय वार्षिक संस्थागत माप नहीं मिला। अविश्वसनीय डेटा उपयोग करने के बजाय अनुपस्थिति स्वीकार की। संस्थाएँ संवेदनशीलता समझने में महत्वपूर्ण हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 29"
+    },
+    "ar": {
+      "q": "لماذا لم ندرج بُعداً مؤسسياً مباشرة؟",
+      "a": "لم نجد مقياساً مؤسسياً سنوياً قابلاً للمقارنة بما يكفي بين جميع البلديات والسنوات. فضلنا الاعتراف بالغياب على استخدام بيانات غير موثوقة. وتظل المؤسسات مهمة لفهم الهشاشة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 29"
+    },
+    "bn": {
+      "q": "প্রাতিষ্ঠানিক মাত্রা সরাসরি অন্তর্ভুক্ত করা হয়নি কেন?",
+      "a": "সব পৌরসভা ও বছরে যথেষ্ট তুলনীয় বার্ষিক প্রাতিষ্ঠানিক পরিমাপ পাওয়া যায়নি। অবিশ্বস্ত উপাত্তের পরিবর্তে অনুপস্থিতি স্বীকার করেছি। ভঙ্গুরতা বুঝতে প্রতিষ্ঠান গুরুত্বপূর্ণ।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 29"
+    },
+    "id": {
+      "q": "Mengapa tidak memasukkan dimensi institusional secara langsung?",
+      "a": "Kami tidak menemukan ukuran institusional tahunan yang cukup sebanding untuk seluruh munisipalitas dan tahun. Kami memilih mengakui ketiadaannya daripada memakai data tidak andal. Institusi tetap penting dalam memahami kerentanan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 29"
+    },
+    "ur": {
+      "q": "ادارہ جاتی بُعد براہ راست کیوں شامل نہیں کیا؟",
+      "a": "تمام بلدیات اور برسوں کے لیے کافی قابل موازنہ سالانہ ادارہ جاتی پیمائش نہیں ملی۔ ناقابل اعتماد ڈیٹا کے بجائے عدم موجودگی تسلیم کی۔ کمزوری سمجھنے میں ادارے اہم ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 29"
+    }
+  },
+  "B30": {
+    "pt-PT": {
+      "q": "A correlação contínua falhou. Passar depois para modelos logit por limiar não é p-hacking?",
+      "a": "É uma preocupação válida, pois os modelos por faixas de perda foram acrescentados depois do teste contínuo. Apresentamo-los como análises complementares, não como confirmação prevista desde o início. Mantivemos e discutimos o resultado não significativo do teste original.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 30"
+    },
+    "en-US": {
+      "q": "The continuous correlation failed. Is switching to threshold logit models afterward p-hacking?",
+      "a": "It is a valid concern because loss-threshold models were added after the continuous test. We present them as complementary analyses, not confirmation planned from the outset. We retained and discussed the original nonsignificant result.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 30"
+    },
+    "es": {
+      "q": "La correlación continua falló. ¿Pasar después a modelos logit por umbral es p-hacking?",
+      "a": "Es una preocupación válida porque se añadieron modelos por rangos de pérdida después de la prueba continua. Se presentan como análisis complementarios, no confirmación prevista desde el inicio. Conservamos y discutimos el resultado no significativo original.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 30"
+    },
+    "fr": {
+      "q": "La corrélation continue a échoué. Passer ensuite à des logits par seuil relève-t-il du p-hacking ?",
+      "a": "C’est une inquiétude légitime, car les modèles par seuil de pertes ont été ajoutés après le test continu. Nous les présentons comme analyses complémentaires, non comme confirmation prévue initialement. Le résultat non significatif initial a été conservé et discuté.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 30"
+    },
+    "zh": {
+      "q": "连续相关性检验未奏效，随后采用阈值logit模型是否属于p值操纵？",
+      "a": "这是合理的担忧，因为损失阈值模型是在连续检验之后加入的。我们将其作为补充分析，而非预先计划的验证。原检验的不显著结果也被保留并讨论。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题30"
+    },
+    "hi": {
+      "q": "निरंतर सहसंबंध असफल रहा। बाद में सीमा-आधारित logit मॉडल अपनाना p-hacking नहीं है?",
+      "a": "यह उचित चिंता है, क्योंकि हानि सीमा मॉडल निरंतर परीक्षण के बाद जोड़े गए। इन्हें पूरक विश्लेषण मानते हैं, आरंभ से नियोजित पुष्टि नहीं। मूल गैर-महत्वपूर्ण परिणाम भी रखा और चर्चा की।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 30"
+    },
+    "ar": {
+      "q": "لم ينجح الارتباط المستمر. أليس الانتقال لاحقاً إلى نماذج logit بالعتبات تلاعباً بالقيمة p؟",
+      "a": "هذا قلق مشروع لأن نماذج عتبات الخسارة أضيفت بعد الاختبار المستمر. نعرضها كتحليلات تكميلية لا كتأكيد مخطط منذ البداية. واحتفظنا بالنتيجة الأصلية غير الدالة وناقشناها.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 30"
+    },
+    "bn": {
+      "q": "ধারাবাহিক সহসম্পর্ক ব্যর্থ হয়েছে। পরে সীমাভিত্তিক logit মডেলে যাওয়া কি p-hacking নয়?",
+      "a": "এটি বৈধ উদ্বেগ, কারণ ক্ষতির সীমাভিত্তিক মডেল ধারাবাহিক পরীক্ষার পরে যোগ হয়েছে। এগুলি পরিপূরক বিশ্লেষণ, শুরু থেকে পরিকল্পিত নিশ্চিতকরণ নয়। মূল অতাৎপর্যপূর্ণ ফলও রাখা ও আলোচনা হয়েছে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 30"
+    },
+    "id": {
+      "q": "Korelasi kontinu tidak berhasil. Apakah beralih ke model logit ambang kemudian merupakan p-hacking?",
+      "a": "Kekhawatiran itu valid karena model ambang kerugian ditambahkan setelah uji kontinu. Kami menyajikannya sebagai analisis pelengkap, bukan konfirmasi yang direncanakan sejak awal. Hasil awal yang tidak signifikan tetap dipertahankan dan dibahas.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 30"
+    },
+    "ur": {
+      "q": "مسلسل ارتباط ناکام رہا۔ بعد میں حد والے logit ماڈل اختیار کرنا p-hacking نہیں؟",
+      "a": "یہ جائز تشویش ہے کیونکہ نقصان کی حد والے ماڈل مسلسل جانچ کے بعد شامل ہوئے۔ انہیں تکمیلی تجزیہ کہتے ہیں، شروع سے منصوبہ بند تصدیق نہیں۔ اصل غیر معنی خیز نتیجہ بھی برقرار رکھا اور زیر بحث لایا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 30"
+    }
+  }
+});
