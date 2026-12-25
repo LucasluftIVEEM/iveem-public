@@ -2499,3 +2499,630 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M058": {
+    "pt-PT": {
+      "q": "Qual é a fórmula do DEXT?",
+      "a": "DEXT é a média de IEXP e ESE normalizados. IEXP=exportações FOB convertidas em reais/VAF; ESE=proporção de vínculos nas 19 divisões expostas.",
+      "objection": "Os limites min-max pertencem ao painel."
+    },
+    "en-US": {
+      "q": "What is the DEXT formula?",
+      "a": "DEXT is the mean of normalized IEXP and ESE. IEXP=FOB exports converted into Brazilian reais/VAF; ESE=share of employment relationships in the 19 exposed divisions.",
+      "objection": "Min-max bounds belong to the panel."
+    },
+    "es": {
+      "q": "¿Cuál es la fórmula de DEXT?",
+      "a": "DEXT es la media de IEXP y ESE normalizados. IEXP=exportaciones FOB convertidas a reales/VAF; ESE=participación de relaciones laborales en las 19 divisiones expuestas.",
+      "objection": "Los límites min-max corresponden al panel."
+    },
+    "fr": {
+      "q": "Quelle est la formule de DEXT ?",
+      "a": "DEXT est la moyenne d’IEXP et d’ESE normalisés. IEXP=exportations FOB converties en réaux/VAF ; ESE=part des relations d’emploi dans les 19 divisions exposées.",
+      "objection": "Les bornes min-max proviennent du panel."
+    },
+    "zh": {
+      "q": "DEXT的公式是什么？",
+      "a": "DEXT为标准化IEXP与ESE的平均值。IEXP=换算为巴西雷亚尔的FOB出口额/VAF；ESE=19个外部暴露行业大类的就业关系占比。",
+      "objection": "min-max边界来自面板。"
+    },
+    "hi": {
+      "q": "DEXT का सूत्र क्या है?",
+      "a": "DEXT सामान्यीकृत IEXP और ESE का औसत है। IEXP=ब्राजीली रियाल में परिवर्तित FOB निर्यात/VAF; ESE=बाहरी जोखिमों के संपर्क वाले 19 प्रभागों में रोजगार संबंधों का हिस्सा।",
+      "objection": "min-max सीमाएँ पैनल की हैं।"
+    },
+    "ar": {
+      "q": "ما صيغة DEXT؟",
+      "a": "DEXT متوسط IEXP وESE بعد التطبيع. IEXP=صادرات FOB محولة إلى الريال البرازيلي/VAF؛ ESE=حصة علاقات العمل في الأقسام المعرضة البالغ عددها 19.",
+      "objection": "حدود min-max تخص اللوحة."
+    },
+    "bn": {
+      "q": "DEXT-এর সূত্র কী?",
+      "a": "DEXT স্বাভাবিকীকৃত IEXP ও ESE-এর গড়। IEXP=ব্রাজিলীয় রিয়ালে রূপান্তরিত FOB রপ্তানি/VAF; ESE=বাহ্যিক সংস্পর্শে থাকা 19টি বিভাগে কর্মসংস্থান সম্পর্কের অংশ।",
+      "objection": "min-max সীমা প্যানেলের।"
+    },
+    "id": {
+      "q": "Apa rumus DEXT?",
+      "a": "DEXT adalah rata-rata IEXP dan ESE yang dinormalisasi. IEXP=ekspor FOB dikonversi ke real Brasil/VAF; ESE=porsi hubungan kerja pada 19 divisi terpapar.",
+      "objection": "Batas min-max berasal dari panel."
+    },
+    "ur": {
+      "q": "DEXT کا فارمولا کیا ہے؟",
+      "a": "DEXT نارملائز شدہ IEXP اور ESE کا اوسط ہے۔ IEXP=برازیلی ریال میں تبدیل شدہ FOB برآمدات/VAF؛ ESE=بیرونی اثرات والے 19 شعبوں میں روزگاری تعلقات کا حصہ۔",
+      "objection": "min-max حدود پینل کی ہیں۔"
+    }
+  },
+  "M059": {
+    "pt-PT": {
+      "q": "Porquê utilizar o VAF em vez do PIB?",
+      "a": "A especificação utiliza o Valor Acrescentado Fiscal do ano-base, não o PIB. Os conceitos e as coberturas diferem.",
+      "objection": "Outro denominador constitui outra especificação."
+    },
+    "en-US": {
+      "q": "Why use VAF instead of GDP?",
+      "a": "The specification uses fiscal value added (VAF) for the reference year, not GDP (PIB). The concepts and coverage differ.",
+      "objection": "Another denominator constitutes a different specification."
+    },
+    "es": {
+      "q": "¿Por qué utilizar VAF en lugar del PIB?",
+      "a": "La especificación utiliza el valor añadido fiscal del año base, no el PIB. Los conceptos y las coberturas difieren.",
+      "objection": "Otro denominador constituye otra especificación."
+    },
+    "fr": {
+      "q": "Pourquoi utiliser le VAF plutôt que le PIB ?",
+      "a": "La spécification utilise la valeur ajoutée fiscale de l’année de référence, non le PIB. Les concepts et couvertures diffèrent.",
+      "objection": "Un autre dénominateur constitue une autre spécification."
+    },
+    "zh": {
+      "q": "为什么使用VAF而不是GDP？",
+      "a": "该设定使用基准年度财政增加值（VAF），而非GDP（PIB）。两者概念和覆盖范围不同。",
+      "objection": "另一个分母构成不同设定。"
+    },
+    "hi": {
+      "q": "GDP की जगह VAF क्यों उपयोग करें?",
+      "a": "विनिर्देश आधार वर्ष के राजकोषीय वर्धित मूल्य (VAF) का उपयोग करता है, GDP (PIB) का नहीं। अवधारणाएँ और कवरेज अलग हैं।",
+      "objection": "दूसरा हर अलग विनिर्देश होगा।"
+    },
+    "ar": {
+      "q": "لماذا استخدام VAF بدلاً من الناتج المحلي الإجمالي؟",
+      "a": "تستخدم المواصفات القيمة المضافة الضريبية لسنة الأساس (VAF)، لا الناتج المحلي الإجمالي (PIB). وتختلف المفاهيم ونطاقات التغطية.",
+      "objection": "المقام الآخر يشكل مواصفة مختلفة."
+    },
+    "bn": {
+      "q": "GDP-এর পরিবর্তে VAF কেন?",
+      "a": "নির্দিষ্টকরণ ভিত্তিবর্ষের কর-সংক্রান্ত মূল্য সংযোজন (VAF) ব্যবহার করে, GDP (PIB) নয়। ধারণা ও আওতা ভিন্ন।",
+      "objection": "অন্য হর ভিন্ন নির্দিষ্টকরণ হবে।"
+    },
+    "id": {
+      "q": "Mengapa memakai VAF alih-alih PDB?",
+      "a": "Spesifikasi menggunakan nilai tambah fiskal (VAF) tahun dasar, bukan PDB (PIB). Konsep dan cakupannya berbeda.",
+      "objection": "Penyebut lain merupakan spesifikasi berbeda."
+    },
+    "ur": {
+      "q": "GDP کے بجائے VAF کیوں استعمال کیا جاتا ہے؟",
+      "a": "تخصیص بنیادی سال کی مالیاتی اضافی قدر (VAF) استعمال کرتی ہے، GDP (PIB) نہیں۔ تصورات اور کوریج مختلف ہیں۔",
+      "objection": "دوسرا مخرج الگ تخصیص ہوگا۔"
+    }
+  },
+  "M060": {
+    "pt-PT": {
+      "q": "O IEXP pode exceder um?",
+      "a": "Pode, pois as exportações FOB e o VAF são medidas distintas. Não é uma proporção contabilística.",
+      "objection": "Verifique a fonte, o domicílio fiscal e a unidade antes de classificar um extremo como erro."
+    },
+    "en-US": {
+      "q": "Can IEXP exceed one?",
+      "a": "Yes, because FOB exports and VAF are distinct measures. It is not an accounting share.",
+      "objection": "Check the source, tax domicile and unit before classifying an extreme value as an error."
+    },
+    "es": {
+      "q": "¿IEXP puede superar uno?",
+      "a": "Sí, porque las exportaciones FOB y el VAF son medidas distintas. No es una participación contable.",
+      "objection": "Compruebe la fuente, el domicilio fiscal y la unidad antes de clasificar un extremo como error."
+    },
+    "fr": {
+      "q": "IEXP peut-il dépasser un ?",
+      "a": "Oui, car les exportations FOB et le VAF sont des mesures distinctes. Ce n’est pas une part comptable.",
+      "objection": "Vérifiez la source, le domicile fiscal et l’unité avant de qualifier une valeur extrême d’erreur."
+    },
+    "zh": {
+      "q": "IEXP可以超过一吗？",
+      "a": "可以，因为FOB出口额和VAF是不同测度。它不是会计意义上的占比。",
+      "objection": "将极端值判为错误之前，应核对来源、税务住所和计量单位。"
+    },
+    "hi": {
+      "q": "क्या IEXP एक से अधिक हो सकता है?",
+      "a": "हाँ, क्योंकि FOB निर्यात और VAF अलग माप हैं। यह लेखांकन हिस्सा नहीं है।",
+      "objection": "किसी चरम मान को त्रुटि कहने से पहले स्रोत, कर निवास और इकाई जाँचें।"
+    },
+    "ar": {
+      "q": "هل يمكن أن يتجاوز IEXP الواحد؟",
+      "a": "نعم، لأن صادرات FOB وVAF مقياسان مختلفان. فهو ليس حصة محاسبية.",
+      "objection": "تحقق من المصدر والموطن الضريبي والوحدة قبل تصنيف قيمة متطرفة كخطأ."
+    },
+    "bn": {
+      "q": "IEXP কি একের বেশি হতে পারে?",
+      "a": "পারে, কারণ FOB রপ্তানি ও VAF ভিন্ন পরিমাপ। এটি হিসাবগত অংশ নয়।",
+      "objection": "চরম মানকে ভুল বলার আগে উৎস, কর-নিবাস ও একক যাচাই করুন।"
+    },
+    "id": {
+      "q": "Bisakah IEXP melebihi satu?",
+      "a": "Bisa, karena ekspor FOB dan VAF merupakan ukuran berbeda. Ini bukan porsi akuntansi.",
+      "objection": "Periksa sumber, domisili pajak dan satuan sebelum mengklasifikasikan nilai ekstrem sebagai kesalahan."
+    },
+    "ur": {
+      "q": "کیا IEXP ایک سے زیادہ ہو سکتا ہے؟",
+      "a": "ہاں، کیونکہ FOB برآمدات اور VAF الگ پیمائشیں ہیں۔ یہ حسابداری حصہ نہیں۔",
+      "objection": "انتہائی قدر کو غلطی قرار دینے سے پہلے ماخذ، ٹیکس ڈومیسائل اور اکائی دیکھیں۔"
+    }
+  },
+  "M062": {
+    "pt-PT": {
+      "q": "Uma cidade que não exporta pode ter um DEXT elevado?",
+      "a": "Pode apresentar exposição através do componente ESE. Também podem existir relações indiretas nas cadeias produtivas.",
+      "objection": "As exportações diretas e a dependência das cadeias são distintas."
+    },
+    "en-US": {
+      "q": "Can a non-exporting city have high DEXT?",
+      "a": "It can show exposure through the ESE component. Indirect relationships in production chains may also exist.",
+      "objection": "Direct exports and supply-chain dependence differ."
+    },
+    "es": {
+      "q": "¿Una ciudad que no exporta puede tener un DEXT alto?",
+      "a": "Puede presentar exposición mediante el componente ESE. También pueden existir relaciones indirectas en las cadenas productivas.",
+      "objection": "Las exportaciones directas y la dependencia de cadenas son distintas."
+    },
+    "fr": {
+      "q": "Une ville qui n’exporte pas peut-elle avoir un DEXT élevé ?",
+      "a": "Elle peut présenter une exposition par la composante ESE. Des relations indirectes au sein des chaînes de production peuvent aussi exister.",
+      "objection": "Les exportations directes et la dépendance aux chaînes sont distinctes."
+    },
+    "zh": {
+      "q": "不出口的市镇DEXT也可能较高吗？",
+      "a": "可能通过ESE组成部分表现出暴露程度，也可能存在生产链中的间接关系。",
+      "objection": "直接出口与生产链依赖不同。"
+    },
+    "hi": {
+      "q": "क्या निर्यात न करने वाले शहर का DEXT उच्च हो सकता है?",
+      "a": "ESE घटक के माध्यम से बाहरी अनावरण दिखाई दे सकता है। उत्पादन शृंखलाओं में अप्रत्यक्ष संबंध भी हो सकते हैं।",
+      "objection": "प्रत्यक्ष निर्यात और शृंखला निर्भरता अलग हैं।"
+    },
+    "ar": {
+      "q": "هل يمكن لمدينة لا تصدر أن يكون DEXT فيها مرتفعاً؟",
+      "a": "قد تظهر تعرضاً عبر مكون ESE. وقد توجد أيضاً علاقات غير مباشرة في سلاسل الإنتاج.",
+      "objection": "الصادرات المباشرة والاعتماد على السلاسل مختلفان."
+    },
+    "bn": {
+      "q": "রপ্তানি না করা শহরের DEXT কি বেশি হতে পারে?",
+      "a": "ESE উপাদানের মাধ্যমে বাহ্যিক সংস্পর্শ দেখা যেতে পারে। উৎপাদন শৃঙ্খলে পরোক্ষ সম্পর্কও থাকতে পারে।",
+      "objection": "সরাসরি রপ্তানি ও শৃঙ্খল নির্ভরতা আলাদা।"
+    },
+    "id": {
+      "q": "Bisakah kota yang tidak mengekspor memiliki DEXT tinggi?",
+      "a": "Paparan dapat terlihat melalui komponen ESE. Hubungan tidak langsung dalam rantai produksi juga dapat terjadi.",
+      "objection": "Ekspor langsung dan ketergantungan rantai berbeda."
+    },
+    "ur": {
+      "q": "کیا برآمد نہ کرنے والے شہر کا DEXT زیادہ ہو سکتا ہے؟",
+      "a": "ESE جز کے ذریعے بیرونی اثرات کی زد ظاہر ہو سکتی ہے۔ پیداواری زنجیروں میں بالواسطہ تعلقات بھی ہو سکتے ہیں۔",
+      "objection": "براہ راست برآمدات اور زنجیروں پر انحصار الگ ہیں۔"
+    }
+  },
+  "M063": {
+    "pt-PT": {
+      "q": "A taxa de câmbio utilizada é a do último dia do ano?",
+      "a": "Conversão pela média anual da cotação de venda, Banco Central, série SGS 1.",
+      "objection": "Não é a taxa de cada operação comercial."
+    },
+    "en-US": {
+      "q": "Is the exchange rate used the rate on the last day of the year?",
+      "a": "Conversion uses the annual average selling rate, Central Bank, SGS series 1.",
+      "objection": "It is not the rate of each commercial transaction."
+    },
+    "es": {
+      "q": "¿El tipo de cambio utilizado es el del último día del año?",
+      "a": "Conversión por el promedio anual del tipo de venta, Banco Central, serie SGS 1.",
+      "objection": "No es el tipo de cada operación comercial."
+    },
+    "fr": {
+      "q": "Le taux de change utilisé est-il celui du dernier jour de l’année ?",
+      "a": "Conversion au taux vendeur moyen annuel, Banque centrale, série SGS 1.",
+      "objection": "Ce n’est pas le taux de chaque transaction commerciale."
+    },
+    "zh": {
+      "q": "使用的是年末最后一天的汇率吗？",
+      "a": "按年度平均卖出汇率换算，来源为巴西中央银行SGS序列1。",
+      "objection": "它不是每笔贸易交易的实际汇率。"
+    },
+    "hi": {
+      "q": "क्या उपयोग की गई विनिमय दर वर्ष के अंतिम दिन की है?",
+      "a": "वार्षिक औसत बिक्री दर पर रूपांतरण, केंद्रीय बैंक, SGS शृंखला 1।",
+      "objection": "यह हर व्यापारिक लेनदेन की दर नहीं है।"
+    },
+    "ar": {
+      "q": "هل سعر الصرف المستخدم هو سعر آخر يوم من السنة؟",
+      "a": "التحويل وفق المتوسط السنوي لسعر البيع، البنك المركزي، سلسلة SGS 1.",
+      "objection": "ليس سعر كل عملية تجارية."
+    },
+    "bn": {
+      "q": "ব্যবহৃত বিনিময় হার কি বছরের শেষ দিনের?",
+      "a": "বার্ষিক গড় বিক্রয় হারে রূপান্তর, কেন্দ্রীয় ব্যাংক, SGS সিরিজ 1।",
+      "objection": "এটি প্রতিটি বাণিজ্যিক লেনদেনের হার নয়।"
+    },
+    "id": {
+      "q": "Apakah nilai tukar yang digunakan adalah pada hari terakhir tahun?",
+      "a": "Konversi memakai rata-rata tahunan kurs jual, Bank Sentral, seri SGS 1.",
+      "objection": "Bukan kurs setiap transaksi perdagangan."
+    },
+    "ur": {
+      "q": "کیا استعمال شدہ شرح مبادلہ سال کے آخری دن کی ہے؟",
+      "a": "سالانہ اوسط فروخت شرح پر تبدیلی، مرکزی بینک، SGS سلسلہ 1۔",
+      "objection": "یہ ہر تجارتی لین دین کی شرح نہیں۔"
+    }
+  },
+  "M064": {
+    "pt-PT": {
+      "q": "O domicílio fiscal é o local de produção?",
+      "a": "Não necessariamente. O recorte municipal está associado ao domicílio fiscal do declarante.",
+      "objection": "A produção pode ocorrer noutro município."
+    },
+    "en-US": {
+      "q": "Is tax domicile the place of production?",
+      "a": "Not necessarily. The municipal breakdown is associated with the declarant's tax domicile.",
+      "objection": "Production may take place in another municipality."
+    },
+    "es": {
+      "q": "¿El domicilio fiscal es el lugar de producción?",
+      "a": "No necesariamente. El recorte municipal está asociado al domicilio fiscal del declarante.",
+      "objection": "La producción puede ocurrir en otro municipio."
+    },
+    "fr": {
+      "q": "Le domicile fiscal est-il le lieu de production ?",
+      "a": "Pas nécessairement. La ventilation municipale est associée au domicile fiscal du déclarant.",
+      "objection": "La production peut avoir lieu dans une autre commune."
+    },
+    "zh": {
+      "q": "税务住所就是生产地点吗？",
+      "a": "不一定。市镇划分与申报人的税务住所相关。",
+      "objection": "生产可能发生在另一市镇。"
+    },
+    "hi": {
+      "q": "क्या कर निवास उत्पादन स्थल है?",
+      "a": "जरूरी नहीं। नगरपालिका वर्गीकरण घोषणाकर्ता के कर निवास से जुड़ा है।",
+      "objection": "उत्पादन किसी अन्य नगरपालिका में हो सकता है।"
+    },
+    "ar": {
+      "q": "هل الموطن الضريبي هو موقع الإنتاج؟",
+      "a": "ليس بالضرورة. يرتبط التقسيم البلدي بالموطن الضريبي للمصرح.",
+      "objection": "قد يجري الإنتاج في بلدية أخرى."
+    },
+    "bn": {
+      "q": "কর-নিবাস কি উৎপাদনস্থল?",
+      "a": "অবশ্যই নয়। পৌরভিত্তিক বিভাজন ঘোষণাকারীর কর-নিবাসের সঙ্গে সম্পর্কিত।",
+      "objection": "অন্য পৌরসভায় উৎপাদন হতে পারে।"
+    },
+    "id": {
+      "q": "Apakah domisili pajak merupakan lokasi produksi?",
+      "a": "Belum tentu. Pembagian menurut munisipalitas terkait dengan domisili pajak pelapor.",
+      "objection": "Produksi dapat terjadi di munisipalitas lain."
+    },
+    "ur": {
+      "q": "کیا ٹیکس ڈومیسائل پیداوار کا مقام ہے؟",
+      "a": "ضروری نہیں۔ بلدیاتی تقسیم اعلان کنندہ کے ٹیکس ڈومیسائل سے وابستہ ہے۔",
+      "objection": "پیداوار دوسری بلدیہ میں ہو سکتی ہے۔"
+    }
+  },
+  "M075": {
+    "pt-PT": {
+      "q": "Porque não tem o IVEEM dados atuais?",
+      "a": "A publicação atual abrange 2006–2023. Não há data de atualização futura confirmada nesta base.",
+      "objection": "Novos anos exigem recolha, tratamento e conferência."
+    },
+    "en-US": {
+      "q": "Why does IVEEM not have current data?",
+      "a": "The current publication covers 2006–2023. No future update date is confirmed in this knowledge base.",
+      "objection": "New years require collection, processing and verification."
+    },
+    "es": {
+      "q": "¿Por qué no tiene IVEEM datos actuales?",
+      "a": "La publicación actual abarca 2006–2023. No hay fecha de actualización futura confirmada en esta base.",
+      "objection": "Nuevos años requieren recopilación, tratamiento y comprobación."
+    },
+    "fr": {
+      "q": "Pourquoi l’IVEEM n’a-t-il pas de données actuelles ?",
+      "a": "La publication actuelle couvre 2006–2023. Aucune date de mise à jour future n’est confirmée dans cette base.",
+      "objection": "De nouvelles années nécessitent collecte, traitement et vérification."
+    },
+    "zh": {
+      "q": "为什么IVEEM没有最新数据？",
+      "a": "当前发布版本覆盖2006–2023年。本知识库未确认未来更新日期。",
+      "objection": "新增年份需要采集、处理和核查。"
+    },
+    "hi": {
+      "q": "IVEEM में वर्तमान डेटा क्यों नहीं है?",
+      "a": "वर्तमान प्रकाशन 2006–2023 को कवर करता है। इस ज्ञान आधार में भविष्य की अपडेट तिथि की पुष्टि नहीं है।",
+      "objection": "नए वर्षों के लिए संग्रह, प्रसंस्करण और सत्यापन चाहिए।"
+    },
+    "ar": {
+      "q": "لماذا لا تتوفر بيانات حديثة في IVEEM؟",
+      "a": "يغطي الإصدار الحالي 2006–2023. ولا يوجد تاريخ مؤكد للتحديث المستقبلي في قاعدة المعرفة هذه.",
+      "objection": "تتطلب السنوات الجديدة الجمع والمعالجة والتحقق."
+    },
+    "bn": {
+      "q": "IVEEM-এ বর্তমান উপাত্ত নেই কেন?",
+      "a": "বর্তমান প্রকাশনা 2006–2023 অন্তর্ভুক্ত করে। এই জ্ঞানভান্ডারে ভবিষ্যৎ হালনাগাদের তারিখ নিশ্চিত নয়।",
+      "objection": "নতুন বছরের জন্য সংগ্রহ, প্রক্রিয়াকরণ ও যাচাই দরকার।"
+    },
+    "id": {
+      "q": "Mengapa IVEEM tidak memiliki data terkini?",
+      "a": "Publikasi saat ini mencakup 2006–2023. Belum ada tanggal pembaruan mendatang yang dikonfirmasi dalam basis ini.",
+      "objection": "Tahun baru membutuhkan pengumpulan, pengolahan dan pemeriksaan."
+    },
+    "ur": {
+      "q": "IVEEM میں حالیہ ڈیٹا کیوں نہیں ہے؟",
+      "a": "موجودہ اشاعت 2006–2023 پر مشتمل ہے۔ اس علمی ذخیرے میں مستقبل کی اپ ڈیٹ کی تاریخ کی تصدیق نہیں۔",
+      "objection": "نئے سالوں کے لیے جمع آوری، پراسیسنگ اور تصدیق درکار ہے۔"
+    }
+  },
+  "M083": {
+    "pt-PT": {
+      "q": "O que é a validade de construto?",
+      "a": "É o grau em que a medida representa o conceito teórico pretendido, avaliado pela teoria, operacionalização e evidências.",
+      "objection": "Um índice calculado corretamente pode representar mal o construto."
+    },
+    "en-US": {
+      "q": "What is construct validity?",
+      "a": "It is the extent to which a measure represents the intended theoretical concept, assessed through theory, operationalization and evidence.",
+      "objection": "A correctly calculated index may poorly represent the construct."
+    },
+    "es": {
+      "q": "¿Qué es la validez de constructo?",
+      "a": "Es el grado en que la medida representa el concepto teórico pretendido, evaluado mediante teoría, operacionalización y evidencia.",
+      "objection": "Un índice calculado correctamente puede medir mal el constructo."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la validité du construit ?",
+      "a": "C’est le degré auquel la mesure représente le concept théorique visé, évalué par la théorie, l’opérationnalisation et les éléments probants.",
+      "objection": "Un indice correctement calculé peut mal mesurer le construit."
+    },
+    "zh": {
+      "q": "什么是构念效度？",
+      "a": "指测度代表预期理论概念的程度，通过理论、操作化和证据加以评估。",
+      "objection": "计算正确的指数也可能无法有效测量构念。"
+    },
+    "hi": {
+      "q": "निर्मित अवधारणा की वैधता क्या है?",
+      "a": "यह माप द्वारा इच्छित सैद्धांतिक अवधारणा के प्रतिनिधित्व की सीमा है, जिसका आकलन सिद्धांत, परिचालन और साक्ष्य से होता है।",
+      "objection": "सही गणना वाला सूचकांक भी अवधारणा को खराब ढंग से माप सकता है।"
+    },
+    "ar": {
+      "q": "ما صلاحية البناء النظري؟",
+      "a": "هي مدى تمثيل المقياس للمفهوم النظري المقصود، ويقيّم ذلك بالنظرية والتعريف الإجرائي والأدلة.",
+      "objection": "قد يكون المؤشر محسوباً بصورة صحيحة لكنه يقيس المفهوم بصورة ضعيفة."
+    },
+    "bn": {
+      "q": "নির্মিত ধারণার বৈধতা কী?",
+      "a": "পরিমাপটি উদ্দেশ্যকৃত তাত্ত্বিক ধারণাকে কতটা প্রতিনিধিত্ব করে, তা তত্ত্ব, কার্যকরী সংজ্ঞা ও প্রমাণ দিয়ে মূল্যায়ন করা হয়।",
+      "objection": "সঠিকভাবে গণনা করা সূচকও ধারণাকে দুর্বলভাবে মাপতে পারে।"
+    },
+    "id": {
+      "q": "Apa itu validitas konstruk?",
+      "a": "Derajat sejauh mana ukuran mewakili konsep teoretis yang dimaksud, dinilai melalui teori, operasionalisasi dan bukti.",
+      "objection": "Indeks yang dihitung benar dapat mengukur konstruk dengan buruk."
+    },
+    "ur": {
+      "q": "تصور کی پیمائشی صحت کیا ہے؟",
+      "a": "یہ پیمائش کے مطلوبہ نظریاتی تصور کی نمائندگی کی حد ہے، جسے نظریے، عملی تعریف اور شواہد سے جانچا جاتا ہے۔",
+      "objection": "درست حساب شدہ اشاریہ بھی تصور کو ناقص طور پر ناپ سکتا ہے۔"
+    }
+  },
+  "M084": {
+    "pt-PT": {
+      "q": "O que é a validade externa?",
+      "a": "Diz respeito à extensão das conclusões a outras populações, períodos ou contextos.",
+      "objection": "A evidência no Paraná não garante validade nacional."
+    },
+    "en-US": {
+      "q": "What is external validity?",
+      "a": "It concerns the extent to which conclusions extend to other populations, periods or contexts.",
+      "objection": "Evidence from Paraná does not guarantee nationwide validity."
+    },
+    "es": {
+      "q": "¿Qué es la validez externa?",
+      "a": "Se refiere a la extensión de las conclusiones a otras poblaciones, períodos o contextos.",
+      "objection": "La evidencia en Paraná no garantiza validez nacional."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la validité externe ?",
+      "a": "Elle concerne l’extension des conclusions à d’autres populations, périodes ou contextes.",
+      "objection": "Les preuves au Paraná ne garantissent pas une validité nationale."
+    },
+    "zh": {
+      "q": "什么是外部效度？",
+      "a": "指结论能够推广到其他总体、时期或情境的程度。",
+      "objection": "巴拉那州的证据并不保证全国适用性。"
+    },
+    "hi": {
+      "q": "बाहरी वैधता क्या है?",
+      "a": "यह अन्य आबादियों, अवधियों या संदर्भों तक निष्कर्षों के विस्तार से संबंधित है।",
+      "objection": "पराना के साक्ष्य राष्ट्रीय वैधता की गारंटी नहीं देते।"
+    },
+    "ar": {
+      "q": "ما الصلاحية الخارجية؟",
+      "a": "تتعلق بمدى تعميم الاستنتاجات على مجموعات سكانية أو فترات أو سياقات أخرى.",
+      "objection": "لا تضمن الأدلة في بارانا الصلاحية على المستوى الوطني."
+    },
+    "bn": {
+      "q": "বাহ্যিক বৈধতা কী?",
+      "a": "অন্য জনসমষ্টি, সময়কাল বা প্রেক্ষাপটে সিদ্ধান্তের সম্প্রসারণের সঙ্গে সম্পর্কিত।",
+      "objection": "পারানার প্রমাণ জাতীয় বৈধতার নিশ্চয়তা নয়।"
+    },
+    "id": {
+      "q": "Apa itu validitas eksternal?",
+      "a": "Ini menyangkut perluasan kesimpulan ke populasi, periode atau konteks lain.",
+      "objection": "Bukti dari Paraná tidak menjamin validitas nasional."
+    },
+    "ur": {
+      "q": "بیرونی صحت کیا ہے؟",
+      "a": "یہ نتائج کو دوسری آبادیوں، ادوار یا حالات تک وسیع کرنے سے متعلق ہے۔",
+      "objection": "پارانا کے شواہد قومی سطح پر صحت کی ضمانت نہیں۔"
+    }
+  },
+  "M094": {
+    "pt-PT": {
+      "q": "O que é a autocorrelação espacial?",
+      "a": "É a relação entre valores de unidades vizinhas segundo uma matriz espacial; Moran é uma medida.",
+      "objection": "Não demonstra transmissão causal."
+    },
+    "en-US": {
+      "q": "What is spatial autocorrelation?",
+      "a": "It is the relationship between values in neighbouring units according to a spatial matrix; Moran is a measure.",
+      "objection": "It does not demonstrate causal transmission."
+    },
+    "es": {
+      "q": "¿Qué es la autocorrelación espacial?",
+      "a": "Es la relación entre valores de unidades vecinas según una matriz espacial; Moran es una medida.",
+      "objection": "No demuestra transmisión causal."
+    },
+    "fr": {
+      "q": "Qu’est-ce que l’autocorrélation spatiale ?",
+      "a": "C’est la relation entre valeurs d’unités voisines selon une matrice spatiale ; Moran en est une mesure.",
+      "objection": "Elle ne démontre pas une transmission causale."
+    },
+    "zh": {
+      "q": "什么是空间自相关？",
+      "a": "指依据空间权重矩阵定义的相邻单元之间的数值关联；Moran指数是其中一种测度。",
+      "objection": "它不能证明因果传导。"
+    },
+    "hi": {
+      "q": "स्थानिक स्वसहसंबंध क्या है?",
+      "a": "स्थानिक मैट्रिक्स के अनुसार पड़ोसी इकाइयों के मानों के बीच संबंध; Moran इसका एक माप है।",
+      "objection": "यह कारणात्मक संचरण सिद्ध नहीं करता।"
+    },
+    "ar": {
+      "q": "ما الارتباط الذاتي المكاني؟",
+      "a": "هو العلاقة بين القيم في الوحدات المتجاورة وفق مصفوفة مكانية؛ ومقياس Moran أحد مقاييسه.",
+      "objection": "لا يثبت انتقالاً سببياً."
+    },
+    "bn": {
+      "q": "স্থানিক স্বসহসম্পর্ক কী?",
+      "a": "স্থানিক ম্যাট্রিক্স অনুযায়ী প্রতিবেশী এককগুলির মানের সম্পর্ক; Moran একটি পরিমাপ।",
+      "objection": "এটি কার্যকারণ সঞ্চালন প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Apa itu autokorelasi spasial?",
+      "a": "Hubungan antara nilai unit bertetangga menurut matriks spasial; Moran adalah salah satu ukuran.",
+      "objection": "Tidak membuktikan transmisi kausal."
+    },
+    "ur": {
+      "q": "مکانی خود ارتباط کیا ہے؟",
+      "a": "مکانی میٹرکس کے مطابق ہمسایہ اکائیوں کی اقدار کے درمیان تعلق؛ Moran اس کی ایک پیمائش ہے۔",
+      "objection": "یہ سببی منتقلی ثابت نہیں کرتا۔"
+    }
+  },
+  "M095": {
+    "pt-PT": {
+      "q": "O que é o viés de seleção?",
+      "a": "A seleção pode depender de fatores relacionados com as relações investigadas. Escolher apenas confirmações distorce conclusões.",
+      "objection": "Defina critérios e considere evidência contrária."
+    },
+    "en-US": {
+      "q": "What is selection bias?",
+      "a": "Selection may depend on factors related to the relationships being studied. Choosing only confirming evidence distorts conclusions.",
+      "objection": "Define criteria and consider contrary evidence."
+    },
+    "es": {
+      "q": "¿Qué es el sesgo de selección?",
+      "a": "La selección puede depender de factores ligados a las relaciones investigadas. Elegir solo confirmaciones distorsiona las conclusiones.",
+      "objection": "Defina criterios y considere evidencia contraria."
+    },
+    "fr": {
+      "q": "Qu’est-ce que le biais de sélection ?",
+      "a": "La sélection peut dépendre de facteurs liés aux relations étudiées. Choisir uniquement des confirmations fausse les conclusions.",
+      "objection": "Définissez des critères et considérez les preuves contraires."
+    },
+    "zh": {
+      "q": "什么是选择偏差？",
+      "a": "选择可能取决于与所研究关系有关的因素。只选择支持假设的证据会扭曲结论。",
+      "objection": "应明确标准并考虑相反证据。"
+    },
+    "hi": {
+      "q": "चयन पूर्वाग्रह क्या है?",
+      "a": "चयन अध्ययन किए जा रहे संबंधों से जुड़े कारकों पर निर्भर हो सकता है। केवल पुष्टि करने वाले साक्ष्य चुनने से निष्कर्ष विकृत होते हैं।",
+      "objection": "मानदंड निर्धारित करें और विरोधी साक्ष्य पर विचार करें।"
+    },
+    "ar": {
+      "q": "ما تحيز الاختيار؟",
+      "a": "قد يعتمد الاختيار على عوامل مرتبطة بالعلاقات المدروسة. وانتقاء الأدلة المؤيدة فقط يشوه الاستنتاجات.",
+      "objection": "حدد المعايير وراع الأدلة المخالفة."
+    },
+    "bn": {
+      "q": "নির্বাচন পক্ষপাত কী?",
+      "a": "নির্বাচন গবেষণাধীন সম্পর্কের সঙ্গে যুক্ত কারণের ওপর নির্ভর করতে পারে। শুধু সমর্থনকারী প্রমাণ বাছলে সিদ্ধান্ত বিকৃত হয়।",
+      "objection": "মানদণ্ড নির্ধারণ করুন ও বিপরীত প্রমাণ বিবেচনা করুন।"
+    },
+    "id": {
+      "q": "Apa itu bias seleksi?",
+      "a": "Seleksi dapat bergantung pada faktor terkait hubungan yang diteliti. Memilih hanya bukti pendukung mendistorsi kesimpulan.",
+      "objection": "Tentukan kriteria dan pertimbangkan bukti yang bertentangan."
+    },
+    "ur": {
+      "q": "انتخابی تعصب کیا ہے؟",
+      "a": "انتخاب زیر تحقیق تعلقات سے وابستہ عوامل پر منحصر ہو سکتا ہے۔ صرف تائیدی شواہد چننے سے نتائج بگڑتے ہیں۔",
+      "objection": "معیار مقرر کریں اور مخالف شواہد پر غور کریں۔"
+    }
+  },
+  "M096": {
+    "pt-PT": {
+      "q": "O que é a validação fora da amostra?",
+      "a": "Avaliar em observações que não orientaram a especificação. Na previsão, evite informação futura.",
+      "objection": "Um teste retrospetivo não substitui a validação prospetiva."
+    },
+    "en-US": {
+      "q": "What is out-of-sample validation?",
+      "a": "Evaluation on observations that did not guide the specification. In prediction, avoid future information.",
+      "objection": "Retrospective testing does not replace prospective validation."
+    },
+    "es": {
+      "q": "¿Qué es la validación fuera de muestra?",
+      "a": "Evaluar en observaciones que no orientaron la especificación. En predicción, evite información futura.",
+      "objection": "Una prueba retrospectiva no sustituye la validación prospectiva."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la validation hors échantillon ?",
+      "a": "Évaluer sur des observations qui n’ont pas guidé la spécification. En prévision, évitez les informations futures.",
+      "objection": "Un test rétrospectif ne remplace pas la validation prospective."
+    },
+    "zh": {
+      "q": "什么是样本外验证？",
+      "a": "在未用于指导模型设定的观测数据上评估结果。预测时应避免使用未来信息。",
+      "objection": "回顾性检验不能替代前瞻性验证。"
+    },
+    "hi": {
+      "q": "नमूने से बाहर सत्यापन क्या है?",
+      "a": "ऐसे अवलोकनों पर मूल्यांकन जो विनिर्देश तय करने में इस्तेमाल नहीं हुए। पूर्वानुमान में भविष्य की जानकारी से बचें।",
+      "objection": "पश्चदृष्टि परीक्षण भावी सत्यापन का विकल्प नहीं है।"
+    },
+    "ar": {
+      "q": "ما التحقق خارج العينة؟",
+      "a": "التقييم على مشاهدات لم توجه اختيار المواصفات. وفي التنبؤ تجنب المعلومات المستقبلية.",
+      "objection": "لا يحل الاختبار الاستعادي محل التحقق الاستشرافي."
+    },
+    "bn": {
+      "q": "নমুনার বাইরের যাচাই কী?",
+      "a": "যেসব পর্যবেক্ষণ নির্দিষ্টকরণ নির্ধারণ করেনি, সেগুলিতে মূল্যায়ন। পূর্বাভাসে ভবিষ্যৎ তথ্য এড়ান।",
+      "objection": "অতীতভিত্তিক পরীক্ষা আগাম যাচাইয়ের বিকল্প নয়।"
+    },
+    "id": {
+      "q": "Apa itu validasi di luar sampel?",
+      "a": "Evaluasi pada observasi yang tidak mengarahkan spesifikasi. Dalam prediksi, hindari informasi masa depan.",
+      "objection": "Uji retrospektif tidak menggantikan validasi prospektif."
+    },
+    "ur": {
+      "q": "نمونے سے باہر توثیق کیا ہے؟",
+      "a": "ایسے مشاہدات پر جانچ جو تخصیص کے انتخاب میں استعمال نہیں ہوئے۔ پیش گوئی میں مستقبل کی معلومات سے بچیں۔",
+      "objection": "ماضی کی جانچ پیشگی توثیق کا متبادل نہیں۔"
+    }
+  }
+});
