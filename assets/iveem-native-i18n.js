@@ -9082,6 +9082,186 @@ window.IVEEM_NATIVE_EXTRA={
     "id": ". Skripsi sarjana Ekonomi — Universidade Estadual de Ponta Grossa, Ponta Grossa, 2026. Bagian 3.2–3.3 dan bab ketahanan serta validasi. Kamus dan manifes versi awal tersedia; replikasi penuh dari input primer masih dalam peninjauan.",
     "bn": "। অর্থনীতির স্নাতক গবেষণাপত্র — Universidade Estadual de Ponta Grossa, Ponta Grossa, 2026। ধারা 3.2–3.3 ও দৃঢ়তা এবং যাচাই অধ্যায়। প্রাথমিক সংস্করণের অভিধান ও ম্যানিফেস্ট উপলব্ধ; মূল উপাত্ত থেকে পূর্ণ পুনরুৎপাদন এখনও পর্যালোচনাধীন।",
     "ur": "۔ معاشیات کا انڈرگریجویٹ تحقیقی مقالہ — Universidade Estadual de Ponta Grossa، Ponta Grossa، 2026۔ حصے 3.2–3.3 اور مضبوطی و توثیق کے ابواب۔ ابتدائی نسخے کی لغت اور مینی فیسٹ دستیاب ہیں؛ بنیادی ماخذ سے مکمل تکرار ابھی زیر جائزہ ہے۔"
+  },
+  "Análise comparativa · resultados de pesquisa": {
+    "es": "Análisis comparativo · resultados de investigación",
+    "fr": "Analyse comparative · résultats de recherche",
+    "zh": "比较分析·研究结果",
+    "hi": "तुलनात्मक विश्लेषण · शोध परिणाम",
+    "ar": "تحليل مقارن · نتائج البحث",
+    "bn": "তুলনামূলক বিশ্লেষণ · গবেষণার ফল",
+    "id": "Analisis perbandingan · hasil riset",
+    "ur": "تقابلی تجزیہ · تحقیقی نتائج"
+  },
+  "Selecione dois municípios e o mesmo ano de referência. Além de comparar os números, descubra o que cada dimensão mede, em qual município a vulnerabilidade medida é maior e quais dimensões contribuem para a diferença do IVEEM.": {
+    "es": "Seleccione dos municipios y el mismo año de referencia. Además de comparar los números, descubra qué mide cada dimensión, en qué municipio la vulnerabilidad medida es mayor y qué dimensiones contribuyen a la diferencia del IVEEM.",
+    "fr": "Sélectionnez deux communes et la même année de référence. Outre la comparaison des chiffres, découvrez ce que mesure chaque dimension, dans quelle commune la vulnérabilité mesurée est plus élevée et quelles dimensions contribuent à l’écart d’IVEEM.",
+    "zh": "选择两个市镇和同一参考年份。除比较数值外，还可了解各维度衡量什么、哪个市镇测得的脆弱性更高，以及哪些维度对IVEEM差值有贡献。",
+    "hi": "दो नगरपालिकाएँ और समान संदर्भ वर्ष चुनें। संख्याओं की तुलना के साथ जानें कि प्रत्येक आयाम क्या मापता है, किस नगरपालिका में मापी गई संवेदनशीलता अधिक है और कौन-से आयाम IVEEM के अंतर में योगदान देते हैं।",
+    "ar": "اختر بلديتين وسنة مرجعية واحدة. وإضافة إلى مقارنة الأرقام، تعرف على ما يقيسه كل بُعد، وأي البلديتين أكثر هشاشة وفق القياس، والأبعاد التي تسهم في فرق IVEEM.",
+    "bn": "দুটি পৌরসভা ও একই রেফারেন্স বছর নির্বাচন করুন। সংখ্যা তুলনার পাশাপাশি জানুন প্রতিটি মাত্রা কী মাপে, কোন পৌরসভায় পরিমাপিত ভঙ্গুরতা বেশি এবং কোন মাত্রাগুলি IVEEM-এর পার্থক্যে অবদান রাখে।",
+    "id": "Pilih dua munisipalitas dan tahun acuan yang sama. Selain membandingkan angka, ketahui apa yang diukur tiap dimensi, munisipalitas mana yang memiliki kerentanan terukur lebih tinggi, dan dimensi mana yang berkontribusi terhadap selisih IVEEM.",
+    "ur": "دو بلدیات اور ایک ہی حوالہ جاتی سال منتخب کریں۔ اعداد کے موازنے کے علاوہ جانیں ہر بُعد کیا ناپتا ہے، کس بلدیہ میں پیمائش شدہ کمزوری زیادہ ہے اور کون سے ابعاد IVEEM کے فرق میں حصہ ڈالتے ہیں۔"
+  },
+  "Todos os escores variam de 0 a 1. Quanto maior o escore, maior a vulnerabilidade medida naquela dimensão, segundo a metodologia do IVEEM. Um escore menor indica menor vulnerabilidade medida, não necessariamente uma economia melhor em todos os aspectos.": {
+    "es": "Todas las puntuaciones van de 0 a 1. Cuanto mayor es la puntuación, mayor es la vulnerabilidad medida en esa dimensión según la metodología del IVEEM. Una puntuación menor indica menor vulnerabilidad medida, no necesariamente una economía mejor en todos los aspectos.",
+    "fr": "Tous les scores varient de 0 à 1. Plus le score est élevé, plus la vulnérabilité mesurée dans cette dimension est forte selon la méthodologie de l’IVEEM. Un score plus faible indique une vulnérabilité mesurée plus faible, pas nécessairement une meilleure économie à tous égards.",
+    "zh": "所有得分介于0和1之间。根据IVEEM方法，得分越高，该维度测得的脆弱性越高。较低得分意味着较低的测得脆弱性，而不一定意味着经济在所有方面更好。",
+    "hi": "सभी स्कोर 0 से 1 तक हैं। IVEEM की कार्यप्रणाली के अनुसार अधिक स्कोर उस आयाम में अधिक मापी गई संवेदनशीलता दर्शाता है। कम स्कोर कम मापी गई संवेदनशीलता बताता है, जरूरी नहीं कि अर्थव्यवस्था हर पहलू में बेहतर हो।",
+    "ar": "تتراوح جميع الدرجات من 0 إلى 1. وكلما ارتفعت الدرجة زادت الهشاشة المقاسة في ذلك البُعد وفق منهجية IVEEM. وتشير الدرجة الأقل إلى هشاشة مقاسة أقل، وليس بالضرورة إلى اقتصاد أفضل من جميع النواحي.",
+    "bn": "সব স্কোর 0 থেকে 1 পর্যন্ত। IVEEM পদ্ধতি অনুযায়ী বেশি স্কোর ওই মাত্রায় বেশি পরিমাপিত ভঙ্গুরতা নির্দেশ করে। কম স্কোর কম পরিমাপিত ভঙ্গুরতা বোঝায়, সব দিক থেকে উন্নত অর্থনীতি নয়।",
+    "id": "Semua skor berkisar dari 0 hingga 1. Skor lebih tinggi menunjukkan kerentanan terukur lebih tinggi pada dimensi itu menurut metodologi IVEEM. Skor lebih rendah menunjukkan kerentanan terukur lebih rendah, bukan otomatis ekonomi lebih baik dalam semua aspek.",
+    "ur": "تمام اسکور 0 سے 1 تک ہیں۔ IVEEM کے طریقۂ کار کے مطابق زیادہ اسکور اس بُعد میں زیادہ پیمائش شدہ کمزوری ظاہر کرتا ہے۔ کم اسکور کم پیمائش شدہ کمزوری بتاتا ہے، ضروری نہیں کہ معیشت ہر لحاظ سے بہتر ہو۔"
+  },
+  "Diferença B − A:": {
+    "es": "Diferencia B − A:",
+    "fr": "Différence B − A :",
+    "zh": "差值B − A：",
+    "hi": "अंतर B − A:",
+    "ar": "الفرق B − A:",
+    "bn": "পার্থক্য B − A:",
+    "id": "Selisih B − A:",
+    "ur": "فرق B − A:"
+  },
+  "positiva significa escore maior em B; negativa, escore maior em A. Zero indica igualdade na precisão exibida. As diferenças são pontos na escala do índice, não taxas de crescimento, probabilidades ou efeitos causais.": {
+    "es": "positiva indica mayor puntuación en B; negativa, mayor puntuación en A. Cero indica igualdad a la precisión mostrada. Las diferencias son puntos de la escala del índice, no tasas de crecimiento, probabilidades ni efectos causales.",
+    "fr": "une valeur positive indique un score plus élevé en B ; une valeur négative, un score plus élevé en A. Zéro indique une égalité à la précision affichée. Les écarts sont des points d’indice, non des taux de croissance, probabilités ou effets causaux.",
+    "zh": "正值表示B得分较高；负值表示A得分较高。零表示在显示精度下相等。差值为指数尺度上的点数，而非增长率、概率或因果效应。",
+    "hi": "धनात्मक मान B में अधिक स्कोर और ऋणात्मक मान A में अधिक स्कोर बताता है। शून्य प्रदर्शित परिशुद्धता पर समानता दर्शाता है। अंतर सूचकांक के अंक हैं, वृद्धि दर, संभावनाएँ या कारणात्मक प्रभाव नहीं।",
+    "ar": "تشير القيمة الموجبة إلى درجة أعلى في B، والسالبة إلى درجة أعلى في A. ويعني الصفر التساوي عند دقة العرض. والفروق نقاط على مقياس المؤشر وليست معدلات نمو أو احتمالات أو آثاراً سببية.",
+    "bn": "ধনাত্মক মান B-তে বেশি স্কোর, ঋণাত্মক মান A-তে বেশি স্কোর বোঝায়। শূন্য প্রদর্শিত নির্ভুলতায় সমতা নির্দেশ করে। পার্থক্য সূচকের স্কেলের পয়েন্ট, প্রবৃদ্ধির হার, সম্ভাবনা বা কার্যকারণ প্রভাব নয়।",
+    "id": "Nilai positif menunjukkan skor B lebih tinggi; negatif menunjukkan skor A lebih tinggi. Nol menunjukkan kesamaan pada presisi tampilan. Selisih adalah poin skala indeks, bukan tingkat pertumbuhan, probabilitas, atau efek kausal.",
+    "ur": "مثبت قدر B کا زیادہ اسکور اور منفی قدر A کا زیادہ اسکور ظاہر کرتی ہے۔ صفر دکھائی گئی دقت پر برابری ہے۔ فرق اشاریے کے پیمانے کے پوائنٹس ہیں، شرح نمو، امکانات یا سببی اثرات نہیں۔"
+  },
+  "Por exemplo, 0,6000 contra 0,4000 representa uma diferença de 0,2000 ponto do índice. Não significa 20% de probabilidade de crise.": {
+    "es": "Por ejemplo, 0,6000 frente a 0,4000 representa una diferencia de 0,2000 puntos del índice. No significa una probabilidad de crisis del 20%.",
+    "fr": "Par exemple, 0,6000 contre 0,4000 représente un écart de 0,2000 point d’indice. Cela ne signifie pas une probabilité de crise de 20%.",
+    "zh": "例如，0,6000与0,4000之差为0,2000个指数点，并不意味着危机概率为20%。",
+    "hi": "उदाहरण के लिए, 0,6000 और 0,4000 का अंतर 0,2000 सूचकांक अंक है। यह संकट की 20% संभावना नहीं है।",
+    "ar": "مثلاً، الفرق بين 0,6000 و0,4000 هو 0,2000 نقطة من المؤشر. ولا يعني احتمال أزمة قدره 20%.",
+    "bn": "যেমন 0,6000 ও 0,4000-এর পার্থক্য 0,2000 সূচক পয়েন্ট। এর অর্থ সংকটের 20% সম্ভাবনা নয়।",
+    "id": "Misalnya, 0,6000 dibandingkan 0,4000 menghasilkan selisih 0,2000 poin indeks. Ini bukan probabilitas krisis 20%.",
+    "ur": "مثلاً 0,6000 اور 0,4000 کا فرق 0,2000 اشاریہ پوائنٹس ہے۔ یہ بحران کا 20% امکان نہیں۔"
+  },
+  "As explicações são descritivas, baseadas nos escores da versão publicada. A contribuição de cada dimensão é calculada como (B − A)/4, pois todas têm peso de 25%. Não são estimativas de impacto causal. Consulte a": {
+    "es": "Las explicaciones son descriptivas y se basan en las puntuaciones de la versión publicada. La contribución de cada dimensión se calcula como (B − A)/4, pues todas tienen un peso del 25%. No son estimaciones de impacto causal. Consulte la",
+    "fr": "Les explications sont descriptives, fondées sur les scores de la version publiée. La contribution de chaque dimension est calculée comme (B − A)/4, chacune ayant un poids de 25%. Ce ne sont pas des estimations d’impact causal. Consultez la",
+    "zh": "解释属于描述性分析，依据已发布版本的得分。各维度贡献为(B − A)/4，因为权重均为25%。它们不是因果影响估计。请参阅",
+    "hi": "व्याख्याएँ वर्णनात्मक हैं और प्रकाशित संस्करण के स्कोर पर आधारित हैं। प्रत्येक आयाम का योगदान (B − A)/4 है, क्योंकि सभी का भार 25% है। ये कारणात्मक प्रभाव के अनुमान नहीं हैं। देखें",
+    "ar": "الشروح وصفية وتستند إلى درجات النسخة المنشورة. وتحسب مساهمة كل بُعد وفق (B − A)/4 لأن وزن كل منها 25%. وليست تقديرات للأثر السببي. راجع",
+    "bn": "ব্যাখ্যাগুলি বর্ণনামূলক এবং প্রকাশিত সংস্করণের স্কোরভিত্তিক। প্রতিটি মাত্রার অবদান (B − A)/4, কারণ সবার ওজন 25%। এগুলি কার্যকারণ প্রভাবের অনুমান নয়। দেখুন",
+    "id": "Penjelasan bersifat deskriptif, berdasarkan skor versi terbit. Kontribusi tiap dimensi dihitung sebagai (B − A)/4 karena semuanya berbobot 25%. Ini bukan estimasi dampak kausal. Lihat",
+    "ur": "وضاحتیں وضاحتی نوعیت کی ہیں اور شائع شدہ نسخے کے اسکور پر مبنی ہیں۔ ہر بُعد کا حصہ (B − A)/4 ہے کیونکہ ہر ایک کا وزن 25% ہے۔ یہ سببی اثر کے تخمینے نہیں۔ دیکھیں"
+  },
+  "metodologia": {
+    "es": "metodología",
+    "fr": "méthodologie",
+    "zh": "研究方法",
+    "hi": "कार्यप्रणाली",
+    "ar": "المنهجية",
+    "bn": "পদ্ধতি",
+    "id": "metodologi",
+    "ur": "طریقۂ کار"
+  },
+  "e as": {
+    "es": "y las",
+    "fr": "et les",
+    "zh": "以及",
+    "hi": "और",
+    "ar": "و",
+    "bn": "এবং",
+    "id": "dan",
+    "ur": "اور"
+  },
+  "limitações científicas": {
+    "es": "limitaciones científicas",
+    "fr": "limites scientifiques",
+    "zh": "科研局限性",
+    "hi": "वैज्ञानिक सीमाएँ",
+    "ar": "القيود العلمية",
+    "bn": "বৈজ্ঞানিক সীমাবদ্ধতা",
+    "id": "keterbatasan ilmiah",
+    "ur": "سائنسی حدود"
+  },
+  "Por que os municípios são diferentes?": {
+    "es": "¿Por qué los municipios son diferentes?",
+    "fr": "Pourquoi les communes diffèrent-elles ?",
+    "zh": "为什么市镇之间存在差异？",
+    "hi": "नगरपालिकाएँ भिन्न क्यों हैं?",
+    "ar": "لماذا تختلف البلديات؟",
+    "bn": "পৌরসভাগুলি ভিন্ন কেন?",
+    "id": "Mengapa munisipalitas berbeda?",
+    "ur": "بلدیات مختلف کیوں ہیں؟"
+  },
+  "Os escores refletem diferenças nas variáveis utilizadas pelo índice. O painel agregado permite identificar quais dimensões explicam aritmeticamente a diferença, mas não permite atribuir essas diferenças a empresas, setores específicos, decisões de governo ou outras causas sem investigar os dados de origem. Não há limites validados de “bom” ou “ruim”, nem teste de significância para a diferença exibida.": {
+    "es": "Las puntuaciones reflejan diferencias en las variables del índice. El panel agregado identifica qué dimensiones explican aritméticamente la diferencia, pero no permite atribuirla a empresas, sectores específicos, decisiones gubernamentales u otras causas sin investigar los datos de origen. No hay límites validados de «bueno» o «malo» ni prueba de significación para la diferencia mostrada.",
+    "fr": "Les scores reflètent des différences entre les variables de l’indice. Le panel agrégé identifie les dimensions qui expliquent arithmétiquement l’écart, sans permettre de l’attribuer à des entreprises, secteurs spécifiques, décisions publiques ou autres causes sans étudier les données sources. Il n’existe ni seuil validé de « bon » ou « mauvais », ni test de significativité pour l’écart affiché.",
+    "zh": "得分反映指数所用变量的差异。汇总面板可识别哪些维度在算术上解释差值，但若不研究源数据，不能将差异归因于企业、特定行业、政府决策或其他原因。不存在经验证的“好”或“坏”阈值，也没有针对所显示差异的显著性检验。",
+    "hi": "स्कोर सूचकांक में प्रयुक्त चरों के अंतर दर्शाते हैं। समग्र पैनल बताता है कि कौन-से आयाम अंतर को अंकगणितीय रूप से समझाते हैं, लेकिन मूल डेटा की जाँच बिना इसे कंपनियों, विशिष्ट क्षेत्रों, सरकारी निर्णयों या अन्य कारणों से नहीं जोड़ सकता। प्रदर्शित अंतर के लिए सत्यापित “अच्छी” या “खराब” सीमाएँ अथवा सार्थकता परीक्षण नहीं है।",
+    "ar": "تعكس الدرجات اختلافات متغيرات المؤشر. وتحدد اللوحة المجمعة الأبعاد التي تفسر الفرق حسابياً، لكنها لا تسمح بعزوه إلى شركات أو قطاعات بعينها أو قرارات حكومية أو أسباب أخرى دون بحث البيانات المصدرية. ولا توجد حدود متحقق منها لـ«جيد» أو «سيئ»، ولا اختبار دلالة للفرق المعروض.",
+    "bn": "স্কোর সূচকে ব্যবহৃত চলকের পার্থক্য প্রতিফলিত করে। সমষ্টিগত প্যানেল কোন মাত্রা গাণিতিকভাবে পার্থক্য ব্যাখ্যা করে তা শনাক্ত করে, কিন্তু উৎস উপাত্ত অনুসন্ধান ছাড়া প্রতিষ্ঠান, নির্দিষ্ট খাত, সরকারি সিদ্ধান্ত বা অন্য কারণকে দায়ী করা যায় না। প্রদর্শিত পার্থক্যের জন্য যাচাইকৃত “ভালো” বা “খারাপ” সীমা বা তাৎপর্য পরীক্ষা নেই।",
+    "id": "Skor mencerminkan perbedaan variabel indeks. Panel agregat menunjukkan dimensi mana yang menjelaskan selisih secara aritmetis, tetapi tidak dapat mengatribusikannya kepada perusahaan, sektor tertentu, keputusan pemerintah, atau penyebab lain tanpa menyelidiki data sumber. Tidak ada batas “baik” atau “buruk” yang tervalidasi maupun uji signifikansi untuk selisih yang ditampilkan.",
+    "ur": "اسکور اشاریے کے متغیرات کے فرق دکھاتے ہیں۔ مجموعی پینل بتاتا ہے کون سے ابعاد حسابی طور پر فرق واضح کرتے ہیں، لیکن اصل ڈیٹا کی تحقیق کے بغیر اسے کمپنیوں، مخصوص شعبوں، حکومتی فیصلوں یا دیگر اسباب سے منسوب نہیں کر سکتا۔ دکھائے گئے فرق کے لیے “اچھے” یا “برے” کی توثیق شدہ حدود یا معنویت کی جانچ نہیں۔"
+  },
+  "IBGE — conceitos e indicadores": {
+    "es": "IBGE — conceptos e indicadores",
+    "fr": "IBGE — concepts et indicateurs",
+    "zh": "IBGE——概念与指标",
+    "hi": "IBGE — अवधारणाएँ और संकेतक",
+    "ar": "IBGE — المفاهيم والمؤشرات",
+    "bn": "IBGE — ধারণা ও সূচক",
+    "id": "IBGE — konsep dan indikator",
+    "ur": "IBGE — تصورات اور اشاریے"
+  },
+  "Banco Central do Brasil": {
+    "es": "Banco Central de Brasil",
+    "fr": "Banque centrale du Brésil",
+    "zh": "巴西中央银行",
+    "hi": "ब्राजील का केंद्रीय बैंक",
+    "ar": "البنك المركزي البرازيلي",
+    "bn": "ব্রাজিলের কেন্দ্রীয় ব্যাংক",
+    "id": "Bank Sentral Brasil",
+    "ur": "برازیل کا مرکزی بینک"
+  },
+  "Banco Central — Relatório Focus": {
+    "es": "Banco Central — Informe Focus",
+    "fr": "Banque centrale — rapport Focus",
+    "zh": "中央银行——Focus报告",
+    "hi": "केंद्रीय बैंक — Focus रिपोर्ट",
+    "ar": "البنك المركزي — تقرير Focus",
+    "bn": "কেন্দ্রীয় ব্যাংক — Focus প্রতিবেদন",
+    "id": "Bank Sentral — Laporan Focus",
+    "ur": "مرکزی بینک — Focus رپورٹ"
+  },
+  "Tesouro Nacional": {
+    "es": "Tesoro Nacional",
+    "fr": "Trésor national",
+    "zh": "巴西国库",
+    "hi": "राष्ट्रीय कोषागार",
+    "ar": "الخزانة الوطنية",
+    "bn": "জাতীয় কোষাগার",
+    "id": "Perbendaharaan Nasional",
+    "ur": "قومی خزانہ"
+  },
+  "Ministério do Planejamento e Orçamento": {
+    "es": "Ministerio de Planificación y Presupuesto",
+    "fr": "Ministère de la Planification et du Budget",
+    "zh": "规划与预算部",
+    "hi": "योजना और बजट मंत्रालय",
+    "ar": "وزارة التخطيط والموازنة",
+    "bn": "পরিকল্পনা ও বাজেট মন্ত্রণালয়",
+    "id": "Kementerian Perencanaan dan Anggaran",
+    "ur": "وزارت منصوبہ بندی و بجٹ"
+  },
+  "× câmbio médio anual de venda": {
+    "es": "× tipo de cambio medio anual de venta",
+    "fr": "× taux de change vendeur moyen annuel",
+    "zh": "× 年度平均卖出汇率",
+    "hi": "× वार्षिक औसत बिक्री विनिमय दर",
+    "ar": "× متوسط سعر الصرف السنوي للبيع",
+    "bn": "× বার্ষিক গড় বিক্রয় বিনিময় হার",
+    "id": "× nilai tukar jual rata-rata tahunan",
+    "ur": "× سالانہ اوسط فروخت شرح مبادلہ"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
