@@ -1924,3 +1924,578 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M024": {
+    "pt-PT": {
+      "q": "Como calcular um exemplo de IVEEM?",
+      "a": "Exemplo hipotético: CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000.",
+      "objection": "São valores didáticos, não dados de um município real."
+    },
+    "en-US": {
+      "q": "How can I calculate an example IVEEM?",
+      "a": "Hypothetical example: CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000.",
+      "objection": "These are illustrative values, not data from a real municipality."
+    },
+    "es": {
+      "q": "¿Cómo calcular un ejemplo de IVEEM?",
+      "a": "Ejemplo hipotético: CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000.",
+      "objection": "Son valores didácticos, no datos de un municipio real."
+    },
+    "fr": {
+      "q": "Comment calculer un exemple d’IVEEM ?",
+      "a": "Exemple hypothétique : CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000.",
+      "objection": "Ce sont des valeurs illustratives, non des données d’une commune réelle."
+    },
+    "zh": {
+      "q": "如何举例计算IVEEM？",
+      "a": "假设示例：CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000。",
+      "objection": "这些是教学示例数值，不是真实市镇数据。"
+    },
+    "hi": {
+      "q": "IVEEM की गणना का उदाहरण कैसे दें?",
+      "a": "काल्पनिक उदाहरण: CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000।",
+      "objection": "ये उदाहरणार्थ मान हैं, वास्तविक नगरपालिका के डेटा नहीं।"
+    },
+    "ar": {
+      "q": "كيف نحسب مثالاً لمؤشر IVEEM؟",
+      "a": "مثال افتراضي: CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000.",
+      "objection": "هذه قيم توضيحية وليست بيانات بلدية حقيقية."
+    },
+    "bn": {
+      "q": "IVEEM গণনার উদাহরণ কীভাবে করা যায়?",
+      "a": "কাল্পনিক উদাহরণ: CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000।",
+      "objection": "এগুলি শিক্ষামূলক মান, বাস্তব পৌরসভার উপাত্ত নয়।"
+    },
+    "id": {
+      "q": "Bagaimana menghitung contoh IVEEM?",
+      "a": "Contoh hipotetis: CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000.",
+      "objection": "Ini nilai ilustratif, bukan data munisipalitas nyata."
+    },
+    "ur": {
+      "q": "IVEEM کے حساب کی مثال کیسے دیں؟",
+      "a": "فرضی مثال: CP=0,2; FF=0,8; BSOF=0,6; DEXT=0,4. IVEEM=(0,2+0,8+0,6+0,4)/4=0,5000۔",
+      "objection": "یہ توضیحی اقدار ہیں، حقیقی بلدیہ کا ڈیٹا نہیں۔"
+    }
+  },
+  "M030": {
+    "pt-PT": {
+      "q": "O que entra no HHI do IVEEM?",
+      "a": "Proporções dos vínculos formais nas 86 divisões elegíveis da CNAE 2.0, excluindo a divisão 84. O HHI soma os quadrados das proporções.",
+      "objection": "Não mede a concentração de empresas ou da faturação."
+    },
+    "en-US": {
+      "q": "What enters IVEEM's HHI?",
+      "a": "Shares of formal employment relationships across the 86 eligible CNAE 2.0 divisions, excluding division 84. HHI sums the squared shares.",
+      "objection": "It does not measure concentration of firms or revenue."
+    },
+    "es": {
+      "q": "¿Qué entra en el HHI del IVEEM?",
+      "a": "Participaciones de las relaciones laborales formales en las 86 divisiones elegibles de la CNAE 2.0, excluida la división 84. El HHI suma los cuadrados de las participaciones.",
+      "objection": "No mide la concentración de empresas o de facturación."
+    },
+    "fr": {
+      "q": "Qu’entre-t-il dans le HHI de l’IVEEM ?",
+      "a": "Les parts des relations d’emploi formelles dans les 86 divisions admissibles de la CNAE 2.0, hors division 84. Le HHI additionne les carrés de ces parts.",
+      "objection": "Il ne mesure pas la concentration des entreprises ou du chiffre d’affaires."
+    },
+    "zh": {
+      "q": "IVEEM的HHI包含什么？",
+      "a": "CNAE 2.0中86个符合条件的行业大类内正规就业关系的占比，不包括大类84。HHI是各占比平方之和。",
+      "objection": "它不衡量企业或营业收入集中度。"
+    },
+    "hi": {
+      "q": "IVEEM के HHI में क्या शामिल है?",
+      "a": "CNAE 2.0 के 86 पात्र प्रभागों में औपचारिक रोजगार संबंधों के हिस्से, प्रभाग 84 को छोड़कर। HHI हिस्सों के वर्गों का योग करता है।",
+      "objection": "यह कंपनियों या कारोबार की एकाग्रता नहीं मापता।"
+    },
+    "ar": {
+      "q": "ما الذي يدخل في HHI لمؤشر IVEEM؟",
+      "a": "حصص علاقات العمل الرسمية في الأقسام المؤهلة البالغ عددها 86 ضمن CNAE 2.0، باستثناء القسم 84. ويجمع HHI مربعات الحصص.",
+      "objection": "لا يقيس تركز الشركات أو إيراداتها."
+    },
+    "bn": {
+      "q": "IVEEM-এর HHI-তে কী থাকে?",
+      "a": "CNAE 2.0-এর 86টি যোগ্য বিভাগে আনুষ্ঠানিক কর্মসংস্থান সম্পর্কের অংশ, বিভাগ 84 বাদ দিয়ে। HHI অংশগুলির বর্গের যোগফল।",
+      "objection": "এটি প্রতিষ্ঠান বা বিক্রয় আয়ের কেন্দ্রীভবন মাপে না।"
+    },
+    "id": {
+      "q": "Apa yang masuk dalam HHI IVEEM?",
+      "a": "Porsi hubungan kerja formal pada 86 divisi CNAE 2.0 yang memenuhi syarat, kecuali divisi 84. HHI menjumlahkan kuadrat porsi tersebut.",
+      "objection": "Tidak mengukur konsentrasi perusahaan atau omzet."
+    },
+    "ur": {
+      "q": "IVEEM کے HHI میں کیا شامل ہے؟",
+      "a": "CNAE 2.0 کے 86 اہل شعبوں میں رسمی روزگاری تعلقات کے حصے، شعبہ 84 کے بغیر۔ HHI حصوں کے مربع جمع کرتا ہے۔",
+      "objection": "یہ کمپنیوں یا فروخت کی آمدنی کا ارتکاز نہیں ناپتا۔"
+    }
+  },
+  "M031": {
+    "pt-PT": {
+      "q": "Como calcular o HHI?",
+      "a": "Exemplo hipotético: duas divisões com 50% cada dão HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941.",
+      "objection": "O HHI cresce com a desigualdade das proporções, mantendo a classificação."
+    },
+    "en-US": {
+      "q": "How is HHI calculated?",
+      "a": "Hypothetical example: two divisions with 50% each give HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941.",
+      "objection": "HHI increases with inequality of shares, holding classification fixed."
+    },
+    "es": {
+      "q": "¿Cómo calcular el HHI?",
+      "a": "Ejemplo hipotético: dos divisiones con 50% cada una dan HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941.",
+      "objection": "El HHI aumenta con la desigualdad de las participaciones, manteniendo la clasificación."
+    },
+    "fr": {
+      "q": "Comment calculer le HHI ?",
+      "a": "Exemple hypothétique : deux divisions de 50% chacune donnent HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941.",
+      "objection": "Le HHI augmente avec l’inégalité des parts, à classification constante."
+    },
+    "zh": {
+      "q": "如何计算HHI？",
+      "a": "假设示例：两个行业大类各占50%，则HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941。",
+      "objection": "分类不变时，占比越不均衡，HHI越高。"
+    },
+    "hi": {
+      "q": "HHI की गणना कैसे करें?",
+      "a": "काल्पनिक उदाहरण: दो प्रभागों में प्रत्येक 50% होने पर HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941।",
+      "objection": "वर्गीकरण स्थिर होने पर हिस्सों की असमानता के साथ HHI बढ़ता है।"
+    },
+    "ar": {
+      "q": "كيف نحسب HHI؟",
+      "a": "مثال افتراضي: قسمان حصة كل منهما 50% يعطيان HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941.",
+      "objection": "يزداد HHI مع تفاوت الحصص عند ثبات التصنيف."
+    },
+    "bn": {
+      "q": "HHI কীভাবে গণনা করা হয়?",
+      "a": "কাল্পনিক উদাহরণ: দুটি বিভাগে প্রতিটিতে 50% হলে HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941।",
+      "objection": "শ্রেণিবিন্যাস অপরিবর্তিত থাকলে অংশের অসমতার সঙ্গে HHI বাড়ে।"
+    },
+    "id": {
+      "q": "Bagaimana menghitung HHI?",
+      "a": "Contoh hipotetis: dua divisi masing-masing 50% menghasilkan HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941.",
+      "objection": "HHI meningkat seiring ketimpangan porsi, dengan klasifikasi tetap."
+    },
+    "ur": {
+      "q": "HHI کا حساب کیسے لگائیں؟",
+      "a": "فرضی مثال: دو شعبوں میں ہر ایک کا حصہ 50% ہو تو HHI=0,5²+0,5²=0,5. CP=(0,5−1/86)/(1−1/86)=42/85≈0,4941۔",
+      "objection": "درجہ بندی برقرار ہو تو حصوں کی عدم مساوات کے ساتھ HHI بڑھتا ہے۔"
+    }
+  },
+  "M040": {
+    "pt-PT": {
+      "q": "Como calcular a FF?",
+      "a": "FF=1−RT/RC. Exemplo hipotético: RT=20 milhões, RC=100 milhões; FF=0,8000. RT é receita tributária realizada e RC receita corrente realizada.",
+      "objection": "Não mede dívida nem insolvência."
+    },
+    "en-US": {
+      "q": "How is FF calculated?",
+      "a": "FF=1−RT/RC. Hypothetical example: RT=20 million, RC=100 million; FF=0,8000. RT is actual tax revenue and RC actual current revenue.",
+      "objection": "It measures neither debt nor insolvency."
+    },
+    "es": {
+      "q": "¿Cómo calcular la FF?",
+      "a": "FF=1−RT/RC. Ejemplo hipotético: RT=20 millones, RC=100 millones; FF=0,8000. RT es ingreso tributario realizado y RC ingreso corriente realizado.",
+      "objection": "No mide deuda ni insolvencia."
+    },
+    "fr": {
+      "q": "Comment calculer la FF ?",
+      "a": "FF=1−RT/RC. Exemple hypothétique : RT=20 millions, RC=100 millions; FF=0,8000. RT désigne les recettes fiscales réalisées et RC les recettes courantes réalisées.",
+      "objection": "Elle ne mesure ni la dette ni l’insolvabilité."
+    },
+    "zh": {
+      "q": "如何计算FF？",
+      "a": "FF=1−RT/RC。假设示例：RT=20百万，RC=100百万；FF=0,8000。RT是实际税收收入，RC是实际经常性收入。",
+      "objection": "它不衡量债务或资不抵债。"
+    },
+    "hi": {
+      "q": "FF की गणना कैसे करें?",
+      "a": "FF=1−RT/RC। काल्पनिक उदाहरण: RT=20 मिलियन, RC=100 मिलियन; FF=0,8000। RT वास्तविक कर राजस्व और RC वास्तविक चालू राजस्व है।",
+      "objection": "यह ऋण या दिवालियापन नहीं मापता।"
+    },
+    "ar": {
+      "q": "كيف نحسب FF؟",
+      "a": "FF=1−RT/RC. مثال افتراضي: RT=20 مليوناً، RC=100 مليون؛ FF=0,8000. RT الإيرادات الضريبية المحصلة وRC الإيرادات الجارية المحصلة.",
+      "objection": "لا يقيس الدين ولا الإعسار."
+    },
+    "bn": {
+      "q": "FF কীভাবে গণনা করা হয়?",
+      "a": "FF=1−RT/RC। কাল্পনিক উদাহরণ: RT=20 মিলিয়ন, RC=100 মিলিয়ন; FF=0,8000। RT বাস্তবে প্রাপ্ত কর রাজস্ব ও RC বাস্তবে প্রাপ্ত চলতি রাজস্ব।",
+      "objection": "এটি ঋণ বা দেউলিয়াত্ব মাপে না।"
+    },
+    "id": {
+      "q": "Bagaimana menghitung FF?",
+      "a": "FF=1−RT/RC. Contoh hipotetis: RT=20 juta, RC=100 juta; FF=0,8000. RT adalah realisasi pendapatan pajak dan RC realisasi pendapatan berjalan.",
+      "objection": "Tidak mengukur utang ataupun insolvensi."
+    },
+    "ur": {
+      "q": "FF کا حساب کیسے لگائیں؟",
+      "a": "FF=1−RT/RC۔ فرضی مثال: RT=20 ملین، RC=100 ملین؛ FF=0,8000۔ RT وصول شدہ ٹیکس آمدنی اور RC وصول شدہ جاری آمدنی ہے۔",
+      "objection": "یہ قرض یا ادائیگی سے معذوری نہیں ناپتا۔"
+    }
+  },
+  "M041": {
+    "pt-PT": {
+      "q": "Uma FF de 0,8 significa 80% de transferências?",
+      "a": "Não exatamente. 80% da receita corrente não é tributária própria na definição adotada; pode incluir transferências e outras receitas.",
+      "objection": "A classificação contabilística é importante."
+    },
+    "en-US": {
+      "q": "Does an FF of 0,8 mean 80% transfers?",
+      "a": "Not exactly. 80% of current revenue is not own tax revenue under the adopted definition; it may include transfers and other revenues.",
+      "objection": "Accounting classification matters."
+    },
+    "es": {
+      "q": "¿Una FF de 0,8 significa 80% de transferencias?",
+      "a": "No exactamente. El 80% del ingreso corriente no es ingreso tributario propio según la definición adoptada; puede incluir transferencias y otros ingresos.",
+      "objection": "La clasificación contable importa."
+    },
+    "fr": {
+      "q": "Une FF de 0,8 signifie-t-elle 80% de transferts ?",
+      "a": "Pas exactement. 80% des recettes courantes ne sont pas des recettes fiscales propres selon la définition retenue ; elles peuvent comprendre des transferts et d’autres recettes.",
+      "objection": "La classification comptable compte."
+    },
+    "zh": {
+      "q": "FF为0,8意味着80%是转移支付吗？",
+      "a": "不完全是。按所采用的定义，80%的经常性收入不是自有税收收入；其中可能包含转移支付和其他收入。",
+      "objection": "会计分类很重要。"
+    },
+    "hi": {
+      "q": "क्या FF का 0,8 होना 80% हस्तांतरण दर्शाता है?",
+      "a": "ठीक ऐसा नहीं। अपनाई गई परिभाषा में चालू राजस्व का 80% स्वयं का कर राजस्व नहीं है; इसमें हस्तांतरण और अन्य राजस्व शामिल हो सकते हैं।",
+      "objection": "लेखांकन वर्गीकरण महत्वपूर्ण है।"
+    },
+    "ar": {
+      "q": "هل تعني FF البالغة 0,8 أن 80% تحويلات؟",
+      "a": "ليس تماماً. وفق التعريف المعتمد، 80% من الإيرادات الجارية ليست إيرادات ضريبية ذاتية؛ وقد تشمل تحويلات وإيرادات أخرى.",
+      "objection": "التصنيف المحاسبي مهم."
+    },
+    "bn": {
+      "q": "FF-এর মান 0,8 মানে কি 80% হস্তান্তর?",
+      "a": "ঠিক তা নয়। গৃহীত সংজ্ঞায় চলতি রাজস্বের 80% নিজস্ব কর রাজস্ব নয়; এতে হস্তান্তর ও অন্যান্য রাজস্ব থাকতে পারে।",
+      "objection": "হিসাবরক্ষণ শ্রেণিবিন্যাস গুরুত্বপূর্ণ।"
+    },
+    "id": {
+      "q": "Apakah FF sebesar 0,8 berarti 80% transfer?",
+      "a": "Tidak tepat demikian. 80% pendapatan berjalan bukan pendapatan pajak sendiri menurut definisi yang digunakan; dapat mencakup transfer dan pendapatan lain.",
+      "objection": "Klasifikasi akuntansi penting."
+    },
+    "ur": {
+      "q": "کیا FF کی قدر 0,8 کا مطلب 80% منتقلیاں ہیں؟",
+      "a": "بالکل نہیں۔ اختیار کردہ تعریف میں جاری آمدنی کا 80% اپنی ٹیکس آمدنی نہیں؛ اس میں منتقلیاں اور دیگر آمدنی شامل ہو سکتی ہیں۔",
+      "objection": "حسابداری کی درجہ بندی اہم ہے۔"
+    }
+  },
+  "M050": {
+    "pt-PT": {
+      "q": "Como calcular a BSOF?",
+      "a": "BSOF=1−E_SOF/E. Exemplo hipotético: 300 de 1.000 vínculos elegíveis em divisões selecionadas dão BSOF=0,7000.",
+      "objection": "Depende da taxonomia adotada."
+    },
+    "en-US": {
+      "q": "How is BSOF calculated?",
+      "a": "BSOF=1−E_SOF/E. Hypothetical example: 300 out of 1.000 eligible employment relationships in selected divisions give BSOF=0,7000.",
+      "objection": "It depends on the adopted taxonomy."
+    },
+    "es": {
+      "q": "¿Cómo calcular BSOF?",
+      "a": "BSOF=1−E_SOF/E. Ejemplo hipotético: 300 de 1.000 relaciones laborales elegibles en divisiones seleccionadas dan BSOF=0,7000.",
+      "objection": "Depende de la taxonomía adoptada."
+    },
+    "fr": {
+      "q": "Comment calculer la BSOF ?",
+      "a": "BSOF=1−E_SOF/E. Exemple hypothétique : 300 relations d’emploi admissibles sur 1.000 dans les divisions sélectionnées donnent BSOF=0,7000.",
+      "objection": "Cela dépend de la taxonomie retenue."
+    },
+    "zh": {
+      "q": "如何计算BSOF？",
+      "a": "BSOF=1−E_SOF/E。假设示例：1.000个符合条件的就业关系中300个在所选行业大类，得到BSOF=0,7000。",
+      "objection": "它取决于所采用的分类体系。"
+    },
+    "hi": {
+      "q": "BSOF की गणना कैसे करें?",
+      "a": "BSOF=1−E_SOF/E। काल्पनिक उदाहरण: 1.000 पात्र रोजगार संबंधों में से 300 चयनित प्रभागों में होने पर BSOF=0,7000।",
+      "objection": "यह अपनाए गए वर्गीकरण पर निर्भर है।"
+    },
+    "ar": {
+      "q": "كيف نحسب BSOF؟",
+      "a": "BSOF=1−E_SOF/E. مثال افتراضي: 300 من أصل 1.000 علاقة عمل مؤهلة في الأقسام المختارة تعطي BSOF=0,7000.",
+      "objection": "يعتمد على التصنيف المعتمد."
+    },
+    "bn": {
+      "q": "BSOF কীভাবে গণনা করা হয়?",
+      "a": "BSOF=1−E_SOF/E। কাল্পনিক উদাহরণ: 1.000টি যোগ্য কর্মসংস্থান সম্পর্কের মধ্যে 300টি নির্বাচিত বিভাগে হলে BSOF=0,7000।",
+      "objection": "এটি গৃহীত শ্রেণিবিন্যাসের ওপর নির্ভর করে।"
+    },
+    "id": {
+      "q": "Bagaimana menghitung BSOF?",
+      "a": "BSOF=1−E_SOF/E. Contoh hipotetis: 300 dari 1.000 hubungan kerja yang memenuhi syarat di divisi terpilih menghasilkan BSOF=0,7000.",
+      "objection": "Bergantung pada taksonomi yang digunakan."
+    },
+    "ur": {
+      "q": "BSOF کا حساب کیسے لگائیں؟",
+      "a": "BSOF=1−E_SOF/E۔ فرضی مثال: 1.000 اہل روزگاری تعلقات میں سے 300 منتخب شعبوں میں ہوں تو BSOF=0,7000۔",
+      "objection": "یہ اختیار کردہ درجہ بندی پر منحصر ہے۔"
+    }
+  },
+  "M054": {
+    "pt-PT": {
+      "q": "A BSOF é o índice de complexidade económica?",
+      "a": "Não. A BSOF é a proporção inversa nas 22 divisões selecionadas. O ECI utiliza outra metodologia de diversidade e ubiquidade.",
+      "objection": "São construtos relacionados, mas não intercambiáveis."
+    },
+    "en-US": {
+      "q": "Is BSOF the Economic Complexity Index?",
+      "a": "No. BSOF is the inverse share in the 22 selected divisions. ECI uses a different methodology of diversity and ubiquity.",
+      "objection": "These are related but not interchangeable constructs."
+    },
+    "es": {
+      "q": "¿BSOF es el índice de complejidad económica?",
+      "a": "No. BSOF es la participación inversa en las 22 divisiones seleccionadas. ECI utiliza otra metodología de diversidad y ubicuidad.",
+      "objection": "Son constructos relacionados, pero no intercambiables."
+    },
+    "fr": {
+      "q": "La BSOF est-elle l’indice de complexité économique ?",
+      "a": "Non. BSOF est la part inverse dans les 22 divisions sélectionnées. ECI utilise une autre méthode de diversité et d’ubiquité.",
+      "objection": "Ce sont des construits liés mais non interchangeables."
+    },
+    "zh": {
+      "q": "BSOF是经济复杂度指数吗？",
+      "a": "不是。BSOF是所选22个行业大类就业占比的补数。ECI采用另一种基于多样性与普遍性的方法。",
+      "objection": "两者构念相关，但不可互换。"
+    },
+    "hi": {
+      "q": "क्या BSOF आर्थिक जटिलता सूचकांक है?",
+      "a": "नहीं। BSOF चयनित 22 प्रभागों के हिस्से का पूरक है। ECI विविधता और सर्वव्यापकता की दूसरी विधि उपयोग करता है।",
+      "objection": "दोनों संबंधित अवधारणाएँ हैं, पर परस्पर विनिमेय नहीं।"
+    },
+    "ar": {
+      "q": "هل BSOF هو مؤشر التعقيد الاقتصادي؟",
+      "a": "لا. BSOF هو متمم الحصة في الأقسام المختارة البالغ عددها 22. ويستخدم ECI منهجية أخرى للتنوع والانتشار.",
+      "objection": "المفهومان مترابطان ولكن لا يحل أحدهما محل الآخر."
+    },
+    "bn": {
+      "q": "BSOF কি অর্থনৈতিক জটিলতার সূচক?",
+      "a": "না। BSOF নির্বাচিত 22টি বিভাগের অংশের পরিপূরক। ECI বৈচিত্র্য ও সর্বব্যাপিতার ভিন্ন পদ্ধতি ব্যবহার করে।",
+      "objection": "ধারণাগুলি সম্পর্কিত, কিন্তু বিনিময়যোগ্য নয়।"
+    },
+    "id": {
+      "q": "Apakah BSOF merupakan indeks kompleksitas ekonomi?",
+      "a": "Tidak. BSOF adalah komplemen porsi pada 22 divisi terpilih. ECI memakai metodologi keragaman dan ubiquitas yang berbeda.",
+      "objection": "Keduanya konstruk terkait, tetapi tidak dapat dipertukarkan."
+    },
+    "ur": {
+      "q": "کیا BSOF معاشی پیچیدگی کا اشاریہ ہے؟",
+      "a": "نہیں۔ BSOF منتخب 22 شعبوں کے حصے کا تکملہ ہے۔ ECI تنوع اور عام موجودگی کا الگ طریقہ استعمال کرتا ہے۔",
+      "objection": "دونوں متعلقہ تصورات ہیں، مگر ایک دوسرے کا متبادل نہیں۔"
+    }
+  },
+  "M061": {
+    "pt-PT": {
+      "q": "Um DEXT de 0,3 significa 30% de exportações?",
+      "a": "Não. É uma pontuação que combina intensidade comercial e exposição setorial normalizadas.",
+      "objection": "Não é uma percentagem de exportações nem uma probabilidade."
+    },
+    "en-US": {
+      "q": "Does a DEXT of 0,3 mean 30% exports?",
+      "a": "No. It is a score combining normalized trade intensity and sectoral exposure.",
+      "objection": "It is neither an export percentage nor a probability."
+    },
+    "es": {
+      "q": "¿Un DEXT de 0,3 significa 30% de exportaciones?",
+      "a": "No. Es una puntuación que combina intensidad comercial y exposición sectorial normalizadas.",
+      "objection": "No es un porcentaje de exportaciones ni una probabilidad."
+    },
+    "fr": {
+      "q": "Un DEXT de 0,3 signifie-t-il 30% d’exportations ?",
+      "a": "Non. C’est un score combinant intensité commerciale et exposition sectorielle normalisées.",
+      "objection": "Ce n’est ni un pourcentage d’exportations ni une probabilité."
+    },
+    "zh": {
+      "q": "DEXT为0,3意味着30%的出口吗？",
+      "a": "不是。它是结合标准化贸易强度和行业暴露程度的得分。",
+      "objection": "它不是出口百分比，也不是概率。"
+    },
+    "hi": {
+      "q": "क्या DEXT का 0,3 होना 30% निर्यात बताता है?",
+      "a": "नहीं। यह सामान्यीकृत व्यापार तीव्रता और क्षेत्रगत अनावरण को मिलाने वाला स्कोर है।",
+      "objection": "यह निर्यात का प्रतिशत या संभावना नहीं है।"
+    },
+    "ar": {
+      "q": "هل تعني DEXT البالغة 0,3 صادرات بنسبة 30%؟",
+      "a": "لا. إنها درجة تجمع كثافة التجارة والتعرض القطاعي بعد التطبيع.",
+      "objection": "ليست نسبة الصادرات ولا احتمالاً."
+    },
+    "bn": {
+      "q": "DEXT-এর মান 0,3 মানে কি 30% রপ্তানি?",
+      "a": "না। এটি স্বাভাবিকীকৃত বাণিজ্য তীব্রতা ও খাতগত বাহ্যিক সংস্পর্শের সমন্বিত স্কোর।",
+      "objection": "এটি রপ্তানির শতাংশ বা সম্ভাবনা নয়।"
+    },
+    "id": {
+      "q": "Apakah DEXT sebesar 0,3 berarti 30% ekspor?",
+      "a": "Tidak. Ini skor yang menggabungkan intensitas perdagangan dan paparan sektoral yang dinormalisasi.",
+      "objection": "Bukan persentase ekspor maupun probabilitas."
+    },
+    "ur": {
+      "q": "کیا DEXT کی قدر 0,3 کا مطلب 30% برآمدات ہیں؟",
+      "a": "نہیں۔ یہ نارملائز شدہ تجارتی شدت اور شعبہ جاتی بیرونی اثرات کی زد کو ملانے والا اسکور ہے۔",
+      "objection": "یہ برآمدات کا فیصد یا امکان نہیں۔"
+    }
+  },
+  "M073": {
+    "pt-PT": {
+      "q": "Quantos registos tem a base?",
+      "a": "399 municípios × 18 anos = 7.182 registos; 7.179 têm IVEEM calculável.",
+      "objection": "A cobertura das chaves não garante a completude de todas as variáveis."
+    },
+    "en-US": {
+      "q": "How many records are in the dataset?",
+      "a": "399 municipalities × 18 years = 7.182 records; 7.179 have calculable IVEEM.",
+      "objection": "Coverage of keys does not guarantee completeness of all variables."
+    },
+    "es": {
+      "q": "¿Cuántos registros tiene la base?",
+      "a": "399 municipios × 18 años = 7.182 registros; 7.179 tienen IVEEM calculable.",
+      "objection": "La cobertura de claves no garantiza la completitud de todas las variables."
+    },
+    "fr": {
+      "q": "Combien d’enregistrements contient la base ?",
+      "a": "399 communes × 18 années = 7.182 enregistrements ; 7.179 ont un IVEEM calculable.",
+      "objection": "La couverture des clés ne garantit pas que toutes les variables soient complètes."
+    },
+    "zh": {
+      "q": "数据集有多少条记录？",
+      "a": "399个市镇×18年=7.182条记录；7.179条可计算IVEEM。",
+      "objection": "键值覆盖并不保证所有变量完整。"
+    },
+    "hi": {
+      "q": "डेटासेट में कितने रिकॉर्ड हैं?",
+      "a": "399 नगरपालिकाएँ × 18 वर्ष = 7.182 रिकॉर्ड; 7.179 में IVEEM की गणना संभव है।",
+      "objection": "कुंजियों का कवरेज सभी चरों की पूर्णता की गारंटी नहीं देता।"
+    },
+    "ar": {
+      "q": "كم سجلاً تحتوي قاعدة البيانات؟",
+      "a": "399 بلدية × 18 سنة = 7.182 سجلاً؛ و7.179 منها لها مؤشر IVEEM قابل للحساب.",
+      "objection": "لا تضمن تغطية المفاتيح اكتمال جميع المتغيرات."
+    },
+    "bn": {
+      "q": "উপাত্তভান্ডারে কতটি রেকর্ড রয়েছে?",
+      "a": "399টি পৌরসভা × 18 বছর = 7.182টি রেকর্ড; 7.179টিতে IVEEM গণনাযোগ্য।",
+      "objection": "চাবির আওতা সব চলকের পূর্ণতা নিশ্চিত করে না।"
+    },
+    "id": {
+      "q": "Berapa catatan dalam dataset?",
+      "a": "399 munisipalitas × 18 tahun = 7.182 catatan; 7.179 memiliki IVEEM yang dapat dihitung.",
+      "objection": "Cakupan kunci tidak menjamin kelengkapan semua variabel."
+    },
+    "ur": {
+      "q": "ڈیٹاسیٹ میں کتنے ریکارڈ ہیں؟",
+      "a": "399 بلدیات × 18 سال = 7.182 ریکارڈ؛ 7.179 میں IVEEM قابل حساب ہے۔",
+      "objection": "کلیدوں کی کوریج تمام متغیرات کی تکمیل کی ضمانت نہیں۔"
+    }
+  },
+  "M089": {
+    "pt-PT": {
+      "q": "O que significa o valor-p?",
+      "a": "Sob a hipótese nula e os pressupostos, o valor-p é a probabilidade de uma estatística tão extrema como a observada ou mais extrema.",
+      "objection": "Não é a probabilidade de a hipótese ser verdadeira."
+    },
+    "en-US": {
+      "q": "What does a p-value mean?",
+      "a": "Under the null hypothesis and assumptions, a p-value is the probability of a statistic at least as extreme as the observed one.",
+      "objection": "It is not the probability that the hypothesis is true."
+    },
+    "es": {
+      "q": "¿Qué significa el valor p?",
+      "a": "Bajo la hipótesis nula y los supuestos, el valor p es la probabilidad de una estadística tan extrema como la observada o más extrema.",
+      "objection": "No es la probabilidad de que la hipótesis sea verdadera."
+    },
+    "fr": {
+      "q": "Que signifie la valeur p ?",
+      "a": "Sous l’hypothèse nulle et les hypothèses du test, la valeur p est la probabilité d’une statistique au moins aussi extrême que celle observée.",
+      "objection": "Ce n’est pas la probabilité que l’hypothèse soit vraie."
+    },
+    "zh": {
+      "q": "p值是什么意思？",
+      "a": "在原假设及检验假设下，p值是获得至少与观测统计量一样极端的统计量的概率。",
+      "objection": "它不是假设为真的概率。"
+    },
+    "hi": {
+      "q": "p-मूल्य का क्या अर्थ है?",
+      "a": "शून्य परिकल्पना और मान्यताओं के अधीन, p-मूल्य देखे गए सांख्यक जितना या उससे अधिक चरम सांख्यक मिलने की संभावना है।",
+      "objection": "यह परिकल्पना के सत्य होने की संभावना नहीं है।"
+    },
+    "ar": {
+      "q": "ما معنى القيمة p؟",
+      "a": "في ظل الفرضية الصفرية وافتراضات الاختبار، القيمة p هي احتمال الحصول على إحصاء لا يقل تطرفاً عن الإحصاء المرصود.",
+      "objection": "ليست احتمال صحة الفرضية."
+    },
+    "bn": {
+      "q": "p-মানের অর্থ কী?",
+      "a": "শূন্য অনুমান ও পূর্বধারণার অধীনে p-মান হলো পর্যবেক্ষিত পরিসংখ্যানের মতো বা তার চেয়ে বেশি চরম পরিসংখ্যান পাওয়ার সম্ভাবনা।",
+      "objection": "এটি অনুমান সত্য হওয়ার সম্ভাবনা নয়।"
+    },
+    "id": {
+      "q": "Apa arti nilai p?",
+      "a": "Dengan hipotesis nol dan asumsi yang berlaku, nilai p adalah probabilitas statistik setidaknya seekstrem yang diamati.",
+      "objection": "Bukan probabilitas bahwa hipotesis itu benar."
+    },
+    "ur": {
+      "q": "p قدر کا کیا مطلب ہے؟",
+      "a": "صفر مفروضے اور مفروضات کے تحت p قدر مشاہدہ شدہ شماریے جتنا یا اس سے زیادہ انتہائی شماریہ حاصل ہونے کا امکان ہے۔",
+      "objection": "یہ مفروضے کے سچ ہونے کا امکان نہیں۔"
+    }
+  },
+  "M090": {
+    "pt-PT": {
+      "q": "O que é um intervalo de confiança?",
+      "a": "Um procedimento frequentista de IC de 95% cobre o parâmetro em 95% das repetições sob as hipóteses.",
+      "objection": "A precisão não elimina o erro sistemático."
+    },
+    "en-US": {
+      "q": "What is a confidence interval?",
+      "a": "A frequentist 95% confidence interval procedure covers the parameter in 95% of repetitions under its assumptions.",
+      "objection": "Precision does not eliminate systematic error."
+    },
+    "es": {
+      "q": "¿Qué es un intervalo de confianza?",
+      "a": "Un procedimiento frecuentista de intervalo de confianza del 95% cubre el parámetro en el 95% de las repeticiones bajo los supuestos.",
+      "objection": "La precisión no elimina el error sistemático."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’un intervalle de confiance ?",
+      "a": "Une procédure fréquentiste d’intervalle de confiance à 95% couvre le paramètre dans 95% des répétitions sous ses hypothèses.",
+      "objection": "La précision n’élimine pas l’erreur systématique."
+    },
+    "zh": {
+      "q": "什么是置信区间？",
+      "a": "在假设成立时，95%频率学派置信区间构造程序在95%的重复试验中覆盖真实参数。",
+      "objection": "精度并不能消除系统误差。"
+    },
+    "hi": {
+      "q": "विश्वास अंतराल क्या है?",
+      "a": "अपनी मान्यताओं के अंतर्गत 95% आवृत्तिवादी विश्वास अंतराल प्रक्रिया 95% पुनरावृत्तियों में पैरामीटर को समाहित करती है।",
+      "objection": "परिशुद्धता व्यवस्थित त्रुटि समाप्त नहीं करती।"
+    },
+    "ar": {
+      "q": "ما فترة الثقة؟",
+      "a": "إجراء تكراري لبناء فترة ثقة 95% يغطي المعلمة في 95% من التكرارات عند تحقق الافتراضات.",
+      "objection": "لا تزيل الدقة الخطأ المنهجي."
+    },
+    "bn": {
+      "q": "আস্থা ব্যবধান কী?",
+      "a": "পূর্বধারণা পূরণ হলে 95% ফ্রিকোয়েন্টিস্ট আস্থা ব্যবধান তৈরির পদ্ধতি 95% পুনরাবৃত্তিতে প্যারামিটার ধারণ করে।",
+      "objection": "নির্ভুলতা পদ্ধতিগত ত্রুটি দূর করে না।"
+    },
+    "id": {
+      "q": "Apa itu interval kepercayaan?",
+      "a": "Prosedur interval kepercayaan frekuentis 95% mencakup parameter pada 95% pengulangan jika asumsi terpenuhi.",
+      "objection": "Presisi tidak menghilangkan galat sistematis."
+    },
+    "ur": {
+      "q": "اعتماد کا وقفہ کیا ہے؟",
+      "a": "اپنے مفروضات کے تحت 95% تکراریاتی اعتماد کا وقفہ بنانے کا طریقہ 95% تکرار میں پیرامیٹر کو شامل کرتا ہے۔",
+      "objection": "دقت منظم خطا ختم نہیں کرتی۔"
+    }
+  }
+});
