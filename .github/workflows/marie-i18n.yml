@@ -1,0 +1,30 @@
+name: Marie — testes de internacionalização local
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/marie-i18n.js'
+      - 'assets/marie-repertorio.js'
+      - 'assets/marie-banca.js'
+      - 'assets/iveem-native-i18n.js'
+      - 'assets/iveem-language.js'
+      - 'portal.js'
+      - 'qa/marie_i18n.cjs'
+      - '.github/workflows/marie-i18n.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/marie-i18n.js
+      - run: node --check assets/iveem-language.js
+      - run: node --check portal.js
+      - run: node qa/marie_i18n.cjs
