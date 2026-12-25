@@ -3126,3 +3126,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M001": {
+    "pt-PT": {
+      "q": "Porque devo confiar no IVEEM?",
+      "a": "Não precisa de confiar cegamente no IVEEM! 🦉 O projeto divulga as quatro dimensões, fórmulas, fontes, resultados agregados, sinalizadores e limitações. A monografia foi orientada e avaliada na UEPG, o que não equivale a revisão por pares ou certificação independente. A validação histórica foi parcial e subsistem questões de proveniência. Convido-o a verificar os dados, reproduzir os cálculos disponíveis e questionar as escolhas.",
+      "objection": "A transparência permite a crítica, mas não garante a validade de um índice."
+    },
+    "en-US": {
+      "q": "Why should I trust IVEEM?",
+      "a": "You do not need to trust IVEEM blindly! 🦉 The project publishes the four dimensions, formulas, sources, aggregate results, flags, and limitations. The thesis was supervised and assessed at UEPG, but this is not peer review or independent certification. Historical validation was partial and provenance issues remain. I invite you to check the data, reproduce available calculations and question the choices.",
+      "objection": "Transparency makes criticism possible but does not guarantee an index is valid."
+    },
+    "es": {
+      "q": "¿Por qué debería confiar en IVEEM?",
+      "a": "¡No necesita confiar ciegamente en IVEEM! 🦉 El proyecto divulga las cuatro dimensiones, fórmulas, fuentes, resultados agregados, alertas y limitaciones. El trabajo fue dirigido y evaluado en la UEPG, pero esto no equivale a revisión por pares ni certificación independiente. La validación histórica fue parcial y quedan cuestiones de procedencia. Le invito a comprobar los datos, reproducir los cálculos disponibles y cuestionar las decisiones.",
+      "objection": "La transparencia permite la crítica, pero no garantiza la validez del índice."
+    },
+    "fr": {
+      "q": "Pourquoi devrais-je faire confiance à l’IVEEM ?",
+      "a": "Vous n’avez pas à faire aveuglément confiance à l’IVEEM ! 🦉 Le projet publie les quatre dimensions, formules, sources, résultats agrégés, signalements et limites. Le mémoire a été dirigé et évalué à l’UEPG, mais cela ne vaut ni évaluation par les pairs ni certification indépendante. La validation historique était partielle et des questions de provenance subsistent. Je vous invite à vérifier les données, reproduire les calculs disponibles et interroger les choix.",
+      "objection": "La transparence permet la critique mais ne garantit pas la validité d’un indice."
+    },
+    "zh": {
+      "q": "为什么应该信任IVEEM？",
+      "a": "您不必盲目信任IVEEM！🦉 项目公开四个维度、公式、来源、汇总结果、数据标记与局限性。论文在UEPG接受指导和评价，但这不等于同行评审或独立认证。历史验证仅为部分验证，数据来源追溯仍有待解决的问题。欢迎核对数据、复现现有计算并质疑研究选择。",
+      "objection": "透明度使批评成为可能，但不能保证指数有效。"
+    },
+    "hi": {
+      "q": "मुझे IVEEM पर क्यों भरोसा करना चाहिए?",
+      "a": "IVEEM पर अंधा भरोसा जरूरी नहीं! 🦉 परियोजना चारों आयाम, सूत्र, स्रोत, समग्र परिणाम, चेतावनी चिह्न और सीमाएँ प्रकाशित करती है। UEPG में शोध-प्रबंध का मार्गदर्शन और मूल्यांकन हुआ, लेकिन यह सहकर्मी समीक्षा या स्वतंत्र प्रमाणन नहीं है। ऐतिहासिक सत्यापन आंशिक था और स्रोत-प्रामाणिकता के प्रश्न बाकी हैं। डेटा जाँचें, उपलब्ध गणनाएँ दोहराएँ और विकल्पों पर सवाल करें।",
+      "objection": "पारदर्शिता आलोचना संभव बनाती है, लेकिन सूचकांक की वैधता की गारंटी नहीं।"
+    },
+    "ar": {
+      "q": "لماذا ينبغي أن أثق في IVEEM؟",
+      "a": "لا يلزم أن تثق في IVEEM ثقة عمياء! 🦉 ينشر المشروع الأبعاد الأربعة والصيغ والمصادر والنتائج المجمعة وعلامات التنبيه والقيود. وقد أُشرف على البحث وقُيّم في UEPG، لكن ذلك لا يعادل مراجعة الأقران أو الشهادة المستقلة. كان التحقق التاريخي جزئياً ولا تزال مسائل تتبع المصدر قائمة. أدعوك للتحقق من البيانات وإعادة الحسابات المتاحة ومناقشة الاختيارات.",
+      "objection": "تتيح الشفافية النقد لكنها لا تضمن صلاحية المؤشر."
+    },
+    "bn": {
+      "q": "IVEEM-কে কেন বিশ্বাস করা উচিত?",
+      "a": "IVEEM-কে অন্ধভাবে বিশ্বাস করতে হবে না! 🦉 প্রকল্প চারটি মাত্রা, সূত্র, উৎস, সমষ্টিগত ফল, সতর্কতা চিহ্ন ও সীমাবদ্ধতা প্রকাশ করে। UEPG-তে গবেষণাপত্রের তত্ত্বাবধান ও মূল্যায়ন হয়েছে, কিন্তু তা সমকক্ষ পর্যালোচনা বা স্বাধীন প্রত্যয়ন নয়। ঐতিহাসিক যাচাই আংশিক ছিল ও উৎস যাচাইয়ের কিছু বিষয় বাকি। উপাত্ত পরীক্ষা, উপলব্ধ গণনা পুনরুৎপাদন ও সিদ্ধান্ত নিয়ে প্রশ্ন করার আমন্ত্রণ জানাই।",
+      "objection": "স্বচ্ছতা সমালোচনা সম্ভব করে, কিন্তু সূচকের বৈধতার নিশ্চয়তা দেয় না।"
+    },
+    "id": {
+      "q": "Mengapa saya harus memercayai IVEEM?",
+      "a": "Anda tidak perlu memercayai IVEEM secara membabi buta! 🦉 Proyek memublikasikan empat dimensi, rumus, sumber, hasil agregat, penanda dan keterbatasan. Skripsi dibimbing dan dinilai di UEPG, tetapi itu bukan telaah sejawat atau sertifikasi independen. Validasi historis bersifat parsial dan persoalan asal-usul data masih ada. Silakan periksa data, ulangi penghitungan yang tersedia, dan pertanyakan pilihan metodologis.",
+      "objection": "Transparansi memungkinkan kritik, tetapi tidak menjamin validitas indeks."
+    },
+    "ur": {
+      "q": "مجھے IVEEM پر کیوں اعتماد کرنا چاہیے؟",
+      "a": "IVEEM پر اندھا اعتماد ضروری نہیں! 🦉 منصوبہ چار ابعاد، فارمولے، ذرائع، مجموعی نتائج، انتباہی نشانات اور حدود شائع کرتا ہے۔ مقالے کی UEPG میں نگرانی اور جانچ ہوئی، مگر یہ ہم مرتبہ جائزہ یا آزاد تصدیق نہیں۔ تاریخی توثیق جزوی تھی اور ماخذ کے مسائل باقی ہیں۔ ڈیٹا دیکھیں، دستیاب حساب دہرائیں اور انتخاب پر سوال اٹھائیں۔",
+      "objection": "شفافیت تنقید ممکن بناتی ہے لیکن اشاریے کی صحت کی ضمانت نہیں۔"
+    }
+  },
+  "M002": {
+    "pt-PT": {
+      "q": "O IVEEM é verdadeiramente ciência?",
+      "a": "É um trabalho académico em Ciências Económicas, com definição operacional, dados, método explícito e testes de robustez e validação. A ciência é investigação revisível, não um selo de infalibilidade.",
+      "objection": "A avaliação académica não substitui a validação independente."
+    },
+    "en-US": {
+      "q": "Is IVEEM real science?",
+      "a": "It is academic work in economics with an operational definition, data, an explicit method, and robustness and validation tests. Science is a revisable process of inquiry, not a guarantee of infallibility.",
+      "objection": "Academic assessment does not replace independent validation."
+    },
+    "es": {
+      "q": "¿IVEEM es ciencia de verdad?",
+      "a": "Es un trabajo académico en Economía, con definición operativa, datos, método explícito y pruebas de robustez y validación. La ciencia es investigación revisable, no una garantía de infalibilidad.",
+      "objection": "La evaluación académica no sustituye la validación independiente."
+    },
+    "fr": {
+      "q": "L’IVEEM relève-t-il véritablement de la science ?",
+      "a": "C’est un travail universitaire en économie, doté d’une définition opérationnelle, de données, d’une méthode explicite et de tests de robustesse et de validation. La science est un processus d’enquête révisable, non un gage d’infaillibilité.",
+      "objection": "L’évaluation universitaire ne remplace pas une validation indépendante."
+    },
+    "zh": {
+      "q": "IVEEM是真正的科学研究吗？",
+      "a": "它是一项经济学学术研究，具有操作性定义、数据、明确方法以及稳健性和验证检验。科学是可修正的研究过程，并非绝不会出错的保证。",
+      "objection": "学术评价不能替代独立验证。"
+    },
+    "hi": {
+      "q": "क्या IVEEM वास्तविक विज्ञान है?",
+      "a": "यह अर्थशास्त्र का अकादमिक कार्य है जिसमें परिचालनात्मक परिभाषा, डेटा, स्पष्ट विधि और सुदृढ़ता व सत्यापन परीक्षण हैं। विज्ञान संशोधन योग्य अनुसंधान प्रक्रिया है, अचूकता की गारंटी नहीं।",
+      "objection": "अकादमिक मूल्यांकन स्वतंत्र सत्यापन का विकल्प नहीं।"
+    },
+    "ar": {
+      "q": "هل IVEEM علم حقيقي؟",
+      "a": "هو عمل أكاديمي في الاقتصاد يتضمن تعريفاً إجرائياً وبيانات ومنهجاً واضحاً واختبارات المتانة والتحقق. والعلم عملية بحث قابلة للمراجعة وليس ضماناً للعصمة من الخطأ.",
+      "objection": "لا يغني التقييم الأكاديمي عن التحقق المستقل."
+    },
+    "bn": {
+      "q": "IVEEM কি সত্যিই বিজ্ঞান?",
+      "a": "এটি অর্থনীতির একাডেমিক গবেষণা, যার কার্যকরী সংজ্ঞা, উপাত্ত, স্পষ্ট পদ্ধতি ও দৃঢ়তা এবং যাচাই পরীক্ষা আছে। বিজ্ঞান সংশোধনযোগ্য অনুসন্ধান, নির্ভুলতার নিশ্চয়তা নয়।",
+      "objection": "একাডেমিক মূল্যায়ন স্বাধীন যাচাইয়ের বিকল্প নয়।"
+    },
+    "id": {
+      "q": "Apakah IVEEM benar-benar ilmiah?",
+      "a": "Ini karya akademik ekonomi dengan definisi operasional, data, metode eksplisit, serta uji ketahanan dan validasi. Ilmu adalah proses penyelidikan yang dapat direvisi, bukan jaminan bebas kesalahan.",
+      "objection": "Penilaian akademik tidak menggantikan validasi independen."
+    },
+    "ur": {
+      "q": "کیا IVEEM حقیقی سائنس ہے؟",
+      "a": "یہ معاشیات میں علمی کام ہے جس میں عملی تعریف، ڈیٹا، واضح طریقہ اور مضبوطی و توثیق کی جانچ ہے۔ سائنس قابل نظرثانی تحقیق ہے، بے خطا ہونے کی ضمانت نہیں۔",
+      "objection": "علمی جانچ آزاد توثیق کا متبادل نہیں۔"
+    }
+  },
+  "M004": {
+    "pt-PT": {
+      "q": "A UEPG aprova oficialmente o sítio?",
+      "a": "A monografia foi realizada na UEPG sob orientação da professora Augusta Pelinski Raiher. O portal é uma iniciativa posterior do autor, não um sítio oficial nem uma aprovação institucional das atualizações.",
+      "objection": "Os créditos académicos não transferem a responsabilidade pela publicação na Internet."
+    },
+    "en-US": {
+      "q": "Does UEPG officially endorse the website?",
+      "a": "The thesis was completed at UEPG under Professor Augusta Pelinski Raiher's supervision. The portal is a later initiative by the author, not an official website or institutional endorsement of updates.",
+      "objection": "Academic credits do not transfer responsibility for web publication."
+    },
+    "es": {
+      "q": "¿La UEPG avala oficialmente el sitio web?",
+      "a": "El trabajo se realizó en la UEPG bajo la dirección de la profesora Augusta Pelinski Raiher. El portal es una iniciativa posterior del autor, no un sitio oficial ni un aval institucional de las actualizaciones.",
+      "objection": "Los créditos académicos no transfieren la responsabilidad de la publicación web."
+    },
+    "fr": {
+      "q": "L’UEPG approuve-t-elle officiellement le site ?",
+      "a": "Le mémoire a été réalisé à l’UEPG sous la direction de la professeure Augusta Pelinski Raiher. Le portail est une initiative ultérieure de l’auteur, non un site officiel ni une approbation institutionnelle des mises à jour.",
+      "objection": "Les crédits universitaires ne transfèrent pas la responsabilité de la publication Web."
+    },
+    "zh": {
+      "q": "UEPG正式认可这个网站吗？",
+      "a": "论文在UEPG完成，由Augusta Pelinski Raiher教授指导。门户是作者后续发起的项目，并非官方网站，也不代表学校认可其更新。",
+      "objection": "学术署名不会转移网站发布责任。"
+    },
+    "hi": {
+      "q": "क्या UEPG वेबसाइट का आधिकारिक समर्थन करता है?",
+      "a": "शोध-प्रबंध UEPG में प्रोफेसर Augusta Pelinski Raiher के मार्गदर्शन में पूरा हुआ। पोर्टल लेखक की बाद की पहल है, आधिकारिक वेबसाइट या अपडेट का संस्थागत अनुमोदन नहीं।",
+      "objection": "अकादमिक श्रेय वेब प्रकाशन की जिम्मेदारी हस्तांतरित नहीं करता।"
+    },
+    "ar": {
+      "q": "هل تعتمد UEPG الموقع رسمياً؟",
+      "a": "أُنجز البحث في UEPG بإشراف الأستاذة Augusta Pelinski Raiher. والموقع مبادرة لاحقة للمؤلف وليس موقعاً رسمياً أو اعتماداً مؤسسياً للتحديثات.",
+      "objection": "الإسناد الأكاديمي لا ينقل مسؤولية النشر على الإنترنت."
+    },
+    "bn": {
+      "q": "UEPG কি আনুষ্ঠানিকভাবে ওয়েবসাইট অনুমোদন করে?",
+      "a": "গবেষণাপত্র UEPG-তে অধ্যাপক Augusta Pelinski Raiher-এর তত্ত্বাবধানে সম্পন্ন হয়। পোর্টাল লেখকের পরবর্তী উদ্যোগ, প্রাতিষ্ঠানিক সাইট বা হালনাগাদের প্রাতিষ্ঠানিক অনুমোদন নয়।",
+      "objection": "একাডেমিক স্বীকৃতি ওয়েব প্রকাশনার দায় স্থানান্তর করে না।"
+    },
+    "id": {
+      "q": "Apakah UEPG secara resmi mendukung situs ini?",
+      "a": "Skripsi diselesaikan di UEPG di bawah bimbingan Profesor Augusta Pelinski Raiher. Portal adalah inisiatif lanjutan penulis, bukan situs resmi atau pengesahan institusi atas pembaruan.",
+      "objection": "Kredit akademik tidak memindahkan tanggung jawab publikasi web."
+    },
+    "ur": {
+      "q": "کیا UEPG ویب سائٹ کی سرکاری توثیق کرتی ہے؟",
+      "a": "مقالہ UEPG میں پروفیسر Augusta Pelinski Raiher کی نگرانی میں مکمل ہوا۔ پورٹل مصنف کی بعد کی پہل ہے، سرکاری ویب سائٹ یا اپ ڈیٹس کی ادارہ جاتی توثیق نہیں۔",
+      "objection": "علمی اعتراف ویب اشاعت کی ذمہ داری منتقل نہیں کرتا۔"
+    }
+  },
+  "M005": {
+    "pt-PT": {
+      "q": "O IVEEM é certificado?",
+      "a": "Não há certificação independente declarada. Existem verificações de integridade e auditorias internas documentadas; identificam falhas, mas não certificam o construto ou toda a proveniência.",
+      "objection": "Verificar ficheiros não prova a teoria."
+    },
+    "en-US": {
+      "q": "Is IVEEM certified?",
+      "a": "No independent certification is declared. Documented integrity checks and internal audits identify faults but do not certify the construct or the full provenance.",
+      "objection": "Checking files does not prove the theory."
+    },
+    "es": {
+      "q": "¿IVEEM está certificado?",
+      "a": "No hay certificación independiente declarada. Existen comprobaciones de integridad y auditorías internas documentadas; identifican fallos, pero no certifican el constructo ni toda la procedencia.",
+      "objection": "Verificar archivos no demuestra la teoría."
+    },
+    "fr": {
+      "q": "L’IVEEM est-il certifié ?",
+      "a": "Aucune certification indépendante n’est déclarée. Des contrôles d’intégrité et audits internes documentés détectent des défauts mais ne certifient ni le construit ni toute la provenance.",
+      "objection": "Vérifier les fichiers ne prouve pas la théorie."
+    },
+    "zh": {
+      "q": "IVEEM经过认证了吗？",
+      "a": "未声明获得独立认证。已有记录在案的完整性检查和内部审计；它们可发现缺陷，但不能认证构念或全部数据来源。",
+      "objection": "检查文件不能证明理论。"
+    },
+    "hi": {
+      "q": "क्या IVEEM प्रमाणित है?",
+      "a": "स्वतंत्र प्रमाणन घोषित नहीं है। प्रलेखित अखंडता जाँच और आंतरिक ऑडिट दोष पहचानते हैं, लेकिन अवधारणा या पूरे स्रोत की प्रामाणिकता प्रमाणित नहीं करते।",
+      "objection": "फ़ाइल जाँच सिद्धांत सिद्ध नहीं करती।"
+    },
+    "ar": {
+      "q": "هل IVEEM معتمد؟",
+      "a": "لا توجد شهادة مستقلة معلنة. تكشف فحوص السلامة والتدقيق الداخلي الموثقة أوجه الخلل، لكنها لا تصادق على المفهوم المقاس أو كامل منشأ البيانات.",
+      "objection": "التحقق من الملفات لا يثبت النظرية."
+    },
+    "bn": {
+      "q": "IVEEM কি প্রত্যয়িত?",
+      "a": "স্বাধীন প্রত্যয়নের ঘোষণা নেই। নথিভুক্ত অখণ্ডতা পরীক্ষা ও অভ্যন্তরীণ নিরীক্ষা ত্রুটি শনাক্ত করে, কিন্তু ধারণা বা পুরো উৎস প্রত্যয়িত করে না।",
+      "objection": "ফাইল পরীক্ষা তত্ত্ব প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Apakah IVEEM tersertifikasi?",
+      "a": "Tidak ada sertifikasi independen yang dinyatakan. Pemeriksaan integritas dan audit internal terdokumentasi menemukan kesalahan, tetapi tidak mengesahkan konstruk atau seluruh asal-usul data.",
+      "objection": "Memeriksa berkas tidak membuktikan teori."
+    },
+    "ur": {
+      "q": "کیا IVEEM تصدیق شدہ ہے؟",
+      "a": "آزاد تصدیق کا اعلان نہیں۔ دستاویزی سالمیت جانچ اور داخلی آڈٹ خامیاں شناخت کرتے ہیں مگر تصور یا مکمل ماخذ کی تصدیق نہیں کرتے۔",
+      "objection": "فائلوں کی جانچ نظریہ ثابت نہیں کرتی۔"
+    }
+  },
+  "M007": {
+    "pt-PT": {
+      "q": "Como comunicar um erro no IVEEM?",
+      "a": "Envie para o endereço eletrónico oficial o município, ano, indicador, descrição e fonte de comparação, se disponível. Não envie documentos pessoais.",
+      "objection": "As divergências podem resultar de versões, unidades, períodos ou conceitos diferentes."
+    },
+    "en-US": {
+      "q": "How can I report an error in IVEEM?",
+      "a": "Email the official address with the municipality, year, indicator, description and comparison source, if available. Do not send personal documents.",
+      "objection": "Discrepancies may arise from different versions, units, periods or concepts."
+    },
+    "es": {
+      "q": "¿Cómo comunicar un error en IVEEM?",
+      "a": "Envíe al correo oficial el municipio, año, indicador, descripción y fuente de comparación, si está disponible. No envíe documentos personales.",
+      "objection": "Las discrepancias pueden deberse a versiones, unidades, períodos o conceptos distintos."
+    },
+    "fr": {
+      "q": "Comment signaler une erreur dans l’IVEEM ?",
+      "a": "Envoyez à l’adresse électronique officielle la commune, l’année, l’indicateur, la description et la source de comparaison si disponible. N’envoyez pas de documents personnels.",
+      "objection": "Les écarts peuvent provenir de versions, unités, périodes ou concepts différents."
+    },
+    "zh": {
+      "q": "如何报告IVEEM的错误？",
+      "a": "请向官方电子邮箱发送市镇、年份、指标、问题描述以及可用的对比来源。不要发送个人文件。",
+      "objection": "差异可能源自不同版本、单位、时期或概念。"
+    },
+    "hi": {
+      "q": "IVEEM में त्रुटि की सूचना कैसे दें?",
+      "a": "आधिकारिक ईमेल पर नगरपालिका, वर्ष, संकेतक, विवरण और उपलब्ध होने पर तुलना स्रोत भेजें। व्यक्तिगत दस्तावेज न भेजें।",
+      "objection": "अंतर अलग संस्करणों, इकाइयों, अवधियों या अवधारणाओं से हो सकते हैं।"
+    },
+    "ar": {
+      "q": "كيف أبلغ عن خطأ في IVEEM؟",
+      "a": "أرسل إلى البريد الإلكتروني الرسمي البلدية والسنة والمؤشر ووصف الخطأ ومصدر المقارنة إن توفر. ولا ترسل وثائق شخصية.",
+      "objection": "قد تنشأ الاختلافات من إصدارات أو وحدات أو فترات أو مفاهيم مختلفة."
+    },
+    "bn": {
+      "q": "IVEEM-এ ভুল কীভাবে জানাব?",
+      "a": "সরকারি যোগাযোগের ইমেইলে পৌরসভা, বছর, সূচক, বিবরণ এবং উপলব্ধ থাকলে তুলনার উৎস পাঠান। ব্যক্তিগত নথি পাঠাবেন না।",
+      "objection": "সংস্করণ, একক, সময়কাল বা ধারণার ভিন্নতা থেকে অমিল হতে পারে।"
+    },
+    "id": {
+      "q": "Bagaimana melaporkan kesalahan dalam IVEEM?",
+      "a": "Kirim ke alamat surel resmi nama munisipalitas, tahun, indikator, deskripsi dan sumber pembanding jika tersedia. Jangan kirim dokumen pribadi.",
+      "objection": "Perbedaan dapat berasal dari versi, satuan, periode atau konsep berbeda."
+    },
+    "ur": {
+      "q": "IVEEM میں غلطی کی اطلاع کیسے دیں؟",
+      "a": "سرکاری رابطہ ای میل پر بلدیہ، سال، اشاریہ، تفصیل اور دستیاب تقابلی ماخذ بھیجیں۔ ذاتی دستاویزات نہ بھیجیں۔",
+      "objection": "اختلاف مختلف نسخوں، اکائیوں، ادوار یا تصورات سے ہو سکتا ہے۔"
+    }
+  },
+  "M008": {
+    "pt-PT": {
+      "q": "Porquê divulgar limitações?",
+      "a": "Para evitar inferências que os dados não sustentam e permitir testes por outras pessoas. Ocultar problemas criaria uma aparência enganadora de precisão.",
+      "objection": "Declarar limites não elimina os problemas; permite avaliá-los."
+    },
+    "en-US": {
+      "q": "Why disclose limitations?",
+      "a": "To avoid inferences unsupported by the data and allow others to test them. Concealing problems would create a misleading appearance of precision.",
+      "objection": "Disclosing limits does not eliminate problems; it allows assessment."
+    },
+    "es": {
+      "q": "¿Por qué divulgar las limitaciones?",
+      "a": "Para evitar inferencias que los datos no respaldan y permitir pruebas por otras personas. Ocultar problemas crearía una apariencia engañosa de precisión.",
+      "objection": "Declarar límites no elimina problemas; permite evaluarlos."
+    },
+    "fr": {
+      "q": "Pourquoi divulguer les limites ?",
+      "a": "Pour éviter les inférences non étayées par les données et permettre à d’autres de les tester. Masquer les problèmes donnerait une apparence trompeuse de précision.",
+      "objection": "Déclarer les limites ne supprime pas les problèmes ; cela permet de les évaluer."
+    },
+    "zh": {
+      "q": "为什么公开局限性？",
+      "a": "为了避免数据无法支持的推断，并允许他人进行检验。隐瞒问题会造成虚假的精确印象。",
+      "objection": "声明局限性不能消除问题，但使问题可以得到评价。"
+    },
+    "hi": {
+      "q": "सीमाएँ क्यों प्रकाशित करें?",
+      "a": "डेटा से असमर्थित निष्कर्षों से बचने और दूसरों को जाँच की अनुमति देने के लिए। समस्याएँ छिपाने से परिशुद्धता का भ्रामक आभास होगा।",
+      "objection": "सीमाएँ बताने से समस्याएँ मिटती नहीं, उनका मूल्यांकन संभव होता है।"
+    },
+    "ar": {
+      "q": "لماذا نعلن القيود؟",
+      "a": "لتجنب الاستنتاجات التي لا تدعمها البيانات وإتاحة الاختبار للآخرين. وإخفاء المشكلات يخلق مظهراً مضللاً للدقة.",
+      "objection": "إعلان القيود لا يزيل المشكلات بل يسمح بتقييمها."
+    },
+    "bn": {
+      "q": "সীমাবদ্ধতা কেন প্রকাশ করা হয়?",
+      "a": "উপাত্ত সমর্থন করে না এমন অনুমান এড়াতে এবং অন্যদের পরীক্ষা করার সুযোগ দিতে। সমস্যা লুকালে নির্ভুলতার বিভ্রান্তিকর ধারণা তৈরি হবে।",
+      "objection": "সীমা ঘোষণা সমস্যা দূর করে না; মূল্যায়ন সম্ভব করে।"
+    },
+    "id": {
+      "q": "Mengapa mengungkapkan keterbatasan?",
+      "a": "Untuk menghindari inferensi tanpa dukungan data dan memungkinkan pengujian oleh orang lain. Menyembunyikan masalah menciptakan kesan presisi yang menyesatkan.",
+      "objection": "Menyatakan keterbatasan tidak menghilangkan masalah, tetapi memungkinkan penilaian."
+    },
+    "ur": {
+      "q": "حدود کیوں ظاہر کی جاتی ہیں؟",
+      "a": "تاکہ ڈیٹا سے غیر ثابت شدہ استنباط سے بچا جائے اور دوسرے جانچ سکیں۔ مسائل چھپانے سے دقت کا گمراہ کن تاثر پیدا ہوگا۔",
+      "objection": "حدود بتانے سے مسائل ختم نہیں ہوتے؛ ان کی جانچ ممکن ہوتی ہے۔"
+    }
+  },
+  "M010": {
+    "pt-PT": {
+      "q": "O índice apresenta viés?",
+      "a": "Pode haver viés de medição, seleção ou especificação. As dimensões, pesos e aproximações incorporam hipóteses que devem ser explicitadas e testadas.",
+      "objection": "A robustez a um conjunto de escolhas não garante robustez a todas as alternativas."
+    },
+    "en-US": {
+      "q": "Is the index biased?",
+      "a": "Measurement, selection or specification bias may exist. Dimensions, weights and proxies embody assumptions that should be stated and tested.",
+      "objection": "Robustness to one set of choices does not guarantee robustness to all alternatives."
+    },
+    "es": {
+      "q": "¿El índice tiene sesgo?",
+      "a": "Puede haber sesgo de medición, selección o especificación. Las dimensiones, pesos y proxies incorporan supuestos que deben explicitarse y probarse.",
+      "objection": "La robustez ante unas elecciones no garantiza robustez ante todas las alternativas."
+    },
+    "fr": {
+      "q": "L’indice présente-t-il des biais ?",
+      "a": "Des biais de mesure, de sélection ou de spécification peuvent exister. Dimensions, pondérations et approximations intègrent des hypothèses à expliciter et tester.",
+      "objection": "La robustesse à certains choix ne garantit pas la robustesse à toutes les alternatives."
+    },
+    "zh": {
+      "q": "指数存在偏差吗？",
+      "a": "可能存在测量、选择或模型设定偏差。维度、权重和代理测度包含应当明确说明并检验的假设。",
+      "objection": "对一组选择稳健并不保证对所有替代方案稳健。"
+    },
+    "hi": {
+      "q": "क्या सूचकांक पक्षपाती है?",
+      "a": "मापन, चयन या विनिर्देश का पूर्वाग्रह हो सकता है। आयाम, भार और प्रॉक्सी में ऐसी मान्यताएँ हैं जिन्हें स्पष्ट और परीक्षित करना चाहिए।",
+      "objection": "एक विकल्प समूह के प्रति सुदृढ़ता सभी विकल्पों के प्रति सुदृढ़ता की गारंटी नहीं।"
+    },
+    "ar": {
+      "q": "هل ينطوي المؤشر على تحيز؟",
+      "a": "قد يوجد تحيز في القياس أو الاختيار أو المواصفات. وتتضمن الأبعاد والأوزان والمقاييس التقريبية افتراضات ينبغي توضيحها واختبارها.",
+      "objection": "المتانة تجاه مجموعة من الخيارات لا تضمن المتانة تجاه جميع البدائل."
+    },
+    "bn": {
+      "q": "সূচকে কি পক্ষপাত আছে?",
+      "a": "পরিমাপ, নির্বাচন বা নির্দিষ্টকরণের পক্ষপাত থাকতে পারে। মাত্রা, ওজন ও প্রক্সির অনুমান স্পষ্ট করে পরীক্ষা করা উচিত।",
+      "objection": "একগুচ্ছ নির্বাচনে দৃঢ়তা সব বিকল্পে দৃঢ়তার নিশ্চয়তা নয়।"
+    },
+    "id": {
+      "q": "Apakah indeks memiliki bias?",
+      "a": "Bias pengukuran, seleksi atau spesifikasi mungkin ada. Dimensi, bobot dan proksi memuat asumsi yang harus dinyatakan dan diuji.",
+      "objection": "Ketahanan terhadap satu rangkaian pilihan tidak menjamin ketahanan terhadap semua alternatif."
+    },
+    "ur": {
+      "q": "کیا اشاریے میں تعصب ہے؟",
+      "a": "پیمائش، انتخاب یا تخصیص کا تعصب ہو سکتا ہے۔ ابعاد، اوزان اور تقریبی پیمائشوں میں مفروضے ہیں جنہیں واضح کرکے جانچنا چاہیے۔",
+      "objection": "ایک انتخابی مجموعے کے لیے مضبوطی تمام متبادل کے لیے مضبوطی کی ضمانت نہیں۔"
+    }
+  },
+  "M012": {
+    "pt-PT": {
+      "q": "O IVEEM é melhor do que todos os índices?",
+      "a": "Não existe superioridade universal demonstrada. O IVEEM foi concebido para medir características estruturais da economia municipal; outras medidas podem servir melhor outras perguntas.",
+      "objection": "A escolha depende do objetivo, da cobertura e da validade."
+    },
+    "en-US": {
+      "q": "Is IVEEM better than all other indices?",
+      "a": "No universal superiority has been demonstrated. IVEEM was designed to measure structural features of municipal economies; other measures may better serve other questions.",
+      "objection": "The choice depends on purpose, coverage and validity."
+    },
+    "es": {
+      "q": "¿IVEEM es mejor que todos los índices?",
+      "a": "No se ha demostrado superioridad universal. IVEEM fue diseñado para medir características estructurales de la economía municipal; otras medidas pueden servir mejor a otras preguntas.",
+      "objection": "La elección depende del objetivo, cobertura y validez."
+    },
+    "fr": {
+      "q": "L’IVEEM est-il meilleur que tous les autres indices ?",
+      "a": "Aucune supériorité universelle n’est démontrée. L’IVEEM vise à mesurer les caractéristiques structurelles de l’économie municipale ; d’autres mesures peuvent mieux répondre à d’autres questions.",
+      "objection": "Le choix dépend de l’objectif, de la couverture et de la validité."
+    },
+    "zh": {
+      "q": "IVEEM比其他所有指数都好吗？",
+      "a": "尚未证明其普遍优越性。IVEEM旨在衡量市镇经济的结构性特征，其他测度可能更适合其他问题。",
+      "objection": "选择取决于目的、覆盖范围及效度。"
+    },
+    "hi": {
+      "q": "क्या IVEEM सभी अन्य सूचकांकों से बेहतर है?",
+      "a": "सार्वभौमिक श्रेष्ठता सिद्ध नहीं है। IVEEM नगरपालिका अर्थव्यवस्था की संरचनात्मक विशेषताएँ मापने के लिए बनाया गया; अन्य माप अन्य प्रश्नों के लिए बेहतर हो सकते हैं।",
+      "objection": "चयन उद्देश्य, कवरेज और वैधता पर निर्भर है।"
+    },
+    "ar": {
+      "q": "هل IVEEM أفضل من جميع المؤشرات الأخرى؟",
+      "a": "لم تثبت أفضلية عامة. صُمم IVEEM لقياس الخصائص الهيكلية للاقتصاد البلدي؛ وقد تكون مقاييس أخرى أنسب لأسئلة أخرى.",
+      "objection": "يعتمد الاختيار على الهدف والتغطية والصلاحية."
+    },
+    "bn": {
+      "q": "IVEEM কি সব সূচকের চেয়ে ভালো?",
+      "a": "সার্বজনীন শ্রেষ্ঠত্ব প্রমাণিত নয়। IVEEM পৌর অর্থনীতির কাঠামোগত বৈশিষ্ট্য মাপার জন্য তৈরি; অন্য প্রশ্নে অন্য পরিমাপ ভালো হতে পারে।",
+      "objection": "নির্বাচন উদ্দেশ্য, আওতা ও বৈধতার ওপর নির্ভর করে।"
+    },
+    "id": {
+      "q": "Apakah IVEEM lebih baik dari semua indeks lain?",
+      "a": "Tidak ada keunggulan universal yang terbukti. IVEEM dirancang mengukur ciri struktural ekonomi munisipalitas; ukuran lain mungkin lebih sesuai untuk pertanyaan lain.",
+      "objection": "Pilihan bergantung pada tujuan, cakupan dan validitas."
+    },
+    "ur": {
+      "q": "کیا IVEEM تمام دوسرے اشاریوں سے بہتر ہے؟",
+      "a": "عالمگیر برتری ثابت نہیں۔ IVEEM بلدیاتی معیشت کی ساختی خصوصیات ناپنے کے لیے بنایا گیا؛ دوسرے سوالات کے لیے دوسری پیمائشیں بہتر ہو سکتی ہیں۔",
+      "objection": "انتخاب مقصد، کوریج اور صحت پر منحصر ہے۔"
+    }
+  },
+  "M013": {
+    "pt-PT": {
+      "q": "O portal esconde resultados negativos?",
+      "a": "A validação histórica foi parcial, com associações mais consistentes em resultados binários, discriminação modesta e sem associação monotónica significativa com a magnitude contínua das perdas.",
+      "objection": "Um resultado nulo não prova a ausência absoluta de relação."
+    },
+    "en-US": {
+      "q": "Does the portal hide negative results?",
+      "a": "Historical validation was partial, with more consistent associations for binary outcomes, modest discrimination, and no significant monotonic association with the continuous magnitude of losses.",
+      "objection": "A null result does not prove the absolute absence of a relationship."
+    },
+    "es": {
+      "q": "¿El portal oculta resultados negativos?",
+      "a": "La validación histórica fue parcial, con asociaciones más consistentes en resultados binarios, discriminación modesta y sin asociación monótona significativa con la magnitud continua de las pérdidas.",
+      "objection": "Un resultado nulo no demuestra la ausencia absoluta de relación."
+    },
+    "fr": {
+      "q": "Le portail cache-t-il les résultats négatifs ?",
+      "a": "La validation historique était partielle, avec des associations plus cohérentes pour les résultats binaires, une discrimination modeste et aucune association monotone significative avec l’ampleur continue des pertes.",
+      "objection": "Un résultat nul ne prouve pas l’absence absolue de relation."
+    },
+    "zh": {
+      "q": "门户隐藏负面结果吗？",
+      "a": "历史验证是部分验证，二元结果的关联较一致，但区分能力有限，与连续损失幅度没有显著单调关联。",
+      "objection": "未发现显著结果并不能证明关系完全不存在。"
+    },
+    "hi": {
+      "q": "क्या पोर्टल नकारात्मक परिणाम छिपाता है?",
+      "a": "ऐतिहासिक सत्यापन आंशिक था: द्विआधारी परिणामों में अधिक सुसंगत संबंध, सीमित विभेदन और निरंतर हानि परिमाण से कोई महत्वपूर्ण एकदिश संबंध नहीं।",
+      "objection": "शून्य परिणाम संबंध की पूर्ण अनुपस्थिति सिद्ध नहीं करता।"
+    },
+    "ar": {
+      "q": "هل يخفي الموقع النتائج السلبية؟",
+      "a": "كان التحقق التاريخي جزئياً، مع ارتباطات أكثر اتساقاً للنتائج الثنائية وقدرة تمييز متواضعة وغياب ارتباط رتيب ذي دلالة مع المقدار المستمر للخسائر.",
+      "objection": "النتيجة العدمية لا تثبت غياب العلاقة تماماً."
+    },
+    "bn": {
+      "q": "পোর্টাল কি নেতিবাচক ফল লুকায়?",
+      "a": "ঐতিহাসিক যাচাই আংশিক ছিল, দ্বিমূল্য ফলে বেশি সঙ্গতিপূর্ণ সম্পর্ক, সীমিত পার্থক্য নির্ণয় ক্ষমতা এবং ক্ষতির ধারাবাহিক মাত্রার সঙ্গে উল্লেখযোগ্য একমুখী সম্পর্ক ছিল না।",
+      "objection": "শূন্য ফল সম্পর্কের সম্পূর্ণ অনুপস্থিতি প্রমাণ করে না।"
+    },
+    "id": {
+      "q": "Apakah portal menyembunyikan hasil negatif?",
+      "a": "Validasi historis bersifat parsial, dengan asosiasi lebih konsisten pada hasil biner, diskriminasi terbatas dan tanpa asosiasi monoton signifikan dengan besaran kerugian kontinu.",
+      "objection": "Hasil nol tidak membuktikan ketiadaan hubungan secara mutlak."
+    },
+    "ur": {
+      "q": "کیا پورٹل منفی نتائج چھپاتا ہے؟",
+      "a": "تاریخی توثیق جزوی تھی، دوئی نتائج میں تعلق زیادہ مسلسل، امتیازی صلاحیت محدود، اور نقصانات کی مسلسل مقدار سے کوئی اہم یک سمتی تعلق نہیں تھا۔",
+      "objection": "صفر نتیجہ تعلق کی مکمل غیر موجودگی ثابت نہیں کرتا۔"
+    }
+  },
+  "M014": {
+    "pt-PT": {
+      "q": "A validação do sítio pelo Google prova que o índice está correto?",
+      "a": "Não. A indexação e os metadados permitem descobrir e interpretar a página. Não avaliam a qualidade científica ou a origem dos dados de entrada.",
+      "objection": "Um sítio indexável pode conter erros científicos."
+    },
+    "en-US": {
+      "q": "Does Google validating the website prove the index is correct?",
+      "a": "No. Indexing and metadata allow discovery and interpretation of the page. They do not assess scientific quality or the provenance of inputs.",
+      "objection": "An indexable website may contain scientific errors."
+    },
+    "es": {
+      "q": "¿Que Google valide el sitio demuestra que el índice es correcto?",
+      "a": "No. La indexación y los metadatos permiten descubrir e interpretar la página. No evalúan la calidad científica ni el origen de los insumos.",
+      "objection": "Un sitio indexable puede contener errores científicos."
+    },
+    "fr": {
+      "q": "La validation du site par Google prouve-t-elle que l’indice est correct ?",
+      "a": "Non. L’indexation et les métadonnées facilitent la découverte et l’interprétation de la page. Elles n’évaluent pas la qualité scientifique ni la provenance des données d’entrée.",
+      "objection": "Un site indexable peut contenir des erreurs scientifiques."
+    },
+    "zh": {
+      "q": "Google验证网站就证明指数正确吗？",
+      "a": "不是。索引和元数据有助于发现和理解网页，并不评价科学质量或输入数据的来源。",
+      "objection": "可被索引的网站仍可能有科学错误。"
+    },
+    "hi": {
+      "q": "क्या Google द्वारा वेबसाइट का सत्यापन सूचकांक की शुद्धता सिद्ध करता है?",
+      "a": "नहीं। अनुक्रमण और मेटाडेटा पृष्ठ को खोजने और समझने में मदद करते हैं। वे वैज्ञानिक गुणवत्ता या इनपुट स्रोत नहीं जाँचते।",
+      "objection": "अनुक्रमित वेबसाइट में वैज्ञानिक त्रुटियाँ हो सकती हैं।"
+    },
+    "ar": {
+      "q": "هل يثبت تحقق Google من الموقع صحة المؤشر؟",
+      "a": "لا. تتيح الفهرسة والبيانات الوصفية اكتشاف الصفحة وتفسيرها، ولا تقيم الجودة العلمية أو منشأ المدخلات.",
+      "objection": "قد يحتوي موقع قابل للفهرسة على أخطاء علمية."
+    },
+    "bn": {
+      "q": "Google ওয়েবসাইট যাচাই করলে কি সূচকের শুদ্ধতা প্রমাণিত হয়?",
+      "a": "না। ইনডেক্সিং ও মেটাডেটা পৃষ্ঠা খুঁজে পেতে ও বুঝতে সাহায্য করে। বৈজ্ঞানিক মান বা ইনপুটের উৎস মূল্যায়ন করে না।",
+      "objection": "ইনডেক্সযোগ্য সাইটেও বৈজ্ঞানিক ভুল থাকতে পারে।"
+    },
+    "id": {
+      "q": "Apakah validasi situs oleh Google membuktikan indeks benar?",
+      "a": "Tidak. Pengindeksan dan metadata membantu penemuan dan interpretasi halaman. Keduanya tidak menilai mutu ilmiah atau asal-usul input.",
+      "objection": "Situs yang dapat diindeks bisa mengandung kesalahan ilmiah."
+    },
+    "ur": {
+      "q": "کیا Google کی ویب سائٹ توثیق اشاریے کی درستی ثابت کرتی ہے؟",
+      "a": "نہیں۔ انڈیکسنگ اور میٹا ڈیٹا صفحہ تلاش اور سمجھنے میں مدد دیتے ہیں۔ وہ علمی معیار یا ان پٹ کے ماخذ کا جائزہ نہیں لیتے۔",
+      "objection": "انڈیکس ہونے والی ویب سائٹ میں بھی علمی غلطیاں ہو سکتی ہیں۔"
+    }
+  }
+});
