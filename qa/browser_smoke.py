@@ -880,6 +880,8 @@ try:
         confirmation.get_by_role("button", name="Sim", exact=True).click()
         comparison = page.locator("#assistant-messages .bot").last
         expect(confirmation.get_by_role("button", name="Sim", exact=True)).to_be_disabled()
+        # Links are appended when the progressively typed reply is completed.
+        expect(comparison).not_to_have_attribute("aria-busy", "true", timeout=12000)
         expect(comparison).to_contain_text("Os índices são complementares")
         expect(comparison).to_contain_text("IFDM")
         expect(comparison).to_contain_text("IDHM")

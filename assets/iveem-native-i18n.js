@@ -4500,7 +4500,7 @@ window.IVEEM_NATIVE_EXTRA={
     "ur": "IVEEM کا کیا مطلب ہے؟"
   },
   "IVEEM significa Índice de Vulnerabilidade Econômica Estrutural Municipal. É uma medida criada na pesquisa para estudar características que podem deixar a economia de uma cidade mais exposta a dificuldades.": {
-    "es": "IVEEM significa Índice de Vulnerabilidad Económica Estructural Municipal. Es una medida creada en la investigación para estudiar características que pueden hacer que una economía local esté más expuesta a dificultades.",
+    "es": "IVEEM significa Índice de Vulnerabilidad Económica Estructural Municipal (sigla del nombre original en portugués). Es una medida creada en la investigación para estudiar características que pueden hacer que una economía local esté más expuesta a dificultades.",
     "fr": "IVEEM signifie Indice de vulnérabilité économique structurelle municipale. Cette mesure a été élaborée pour étudier les caractéristiques susceptibles de rendre une économie locale plus exposée aux difficultés.",
     "zh": "IVEEM是市镇结构性经济脆弱性指数的葡萄牙语缩写。该指标旨在研究可能使地方经济更容易受到经济困难影响的特征。",
     "hi": "IVEEM नगरपालिका संरचनात्मक आर्थिक संवेदनशीलता सूचकांक का पुर्तगाली संक्षिप्त नाम है। इसे उन विशेषताओं का अध्ययन करने के लिए बनाया गया है जो स्थानीय अर्थव्यवस्था को कठिनाइयों के प्रति अधिक संवेदनशील बना सकती हैं।",
@@ -4540,7 +4540,7 @@ window.IVEEM_NATIVE_EXTRA={
     "ur": "IVEEM کا حساب کیسے لگایا جاتا ہے؟"
   },
   "Na versão principal, os quatro componentes recebem o mesmo peso: 25% cada. Para chegar ao resultado, somamos os quatro valores, que vão de 0 a 1, e dividimos por quatro, seguindo antes as regras de cálculo de cada componente.": {
-    "es": "En la versión principal, los cuatro componentes tienen el mismo peso: 25% cada uno. Tras aplicar las reglas de cálculo de cada componente, sumamos los cuatro valores, que van de 0 a 1, y dividimos por cuatro.",
+    "es": "En la versión principal, los cuatro componentes tienen el mismo peso: 25% cada uno. Tras aplicar las reglas de cálculo de cada componente, se suman los cuatro valores, que van de 0 a 1, y se divide entre cuatro.",
     "fr": "Dans la version principale, les quatre composantes ont le même poids : 25% chacune. Après avoir appliqué les règles de calcul de chaque composante, on additionne les quatre valeurs, comprises entre 0 et 1, puis on divise par quatre.",
     "zh": "在主要版本中，四个组成部分权重相同，各为25%。先按各组成部分的规则计算，再将四个介于0和1之间的数值相加并除以4。",
     "hi": "मुख्य संस्करण में चारों घटकों का भार समान है: प्रत्येक 25%। प्रत्येक घटक की गणना के नियम लागू करने के बाद 0 से 1 तक के चार मान जोड़कर चार से भाग देते हैं।",
@@ -6528,6 +6528,615 @@ window.IVEEM_NATIVE_EXTRA={
     "bn": "গবেষণার দিকনির্দেশনা, স্বয়ংক্রিয় নির্দেশ নয়",
     "id": "Panduan penyelidikan, bukan resep otomatis",
     "ur": "تحقیق کی رہنمائی، خودکار نسخہ نہیں"
+  },
+  "O que é economia?": {
+    "es": "¿Qué es la economía?"
+  },
+  "É o estudo de como pessoas, empresas e governos fazem escolhas diante de recursos limitados. Também ajuda a entender produção, emprego, preços e renda.": {
+    "es": "Es el estudio de cómo las personas, las empresas y los gobiernos toman decisiones ante recursos limitados. También ayuda a comprender la producción, el empleo, los precios y los ingresos."
+  },
+  "O que é uma atividade econômica?": {
+    "es": "¿Qué es una actividad económica?"
+  },
+  "É a produção de bens ou a prestação de serviços, incluindo atividades de comércio e transporte. Plantar soja, fabricar móveis, vender produtos e dar aulas são exemplos.": {
+    "es": "Es la producción de bienes o la prestación de servicios, incluidas las actividades comerciales y de transporte. Cultivar soja, fabricar muebles, vender productos y dar clases son ejemplos."
+  },
+  "O que são bens e serviços?": {
+    "es": "¿Qué son los bienes y servicios?"
+  },
+  "Bens são produtos, como alimentos e roupas. Serviços são atividades realizadas para outras pessoas, como transporte, atendimento médico ou manutenção.": {
+    "es": "Los bienes son productos, como alimentos y ropa. Los servicios son actividades realizadas para otras personas, como el transporte, la atención médica o el mantenimiento."
+  },
+  "O que é a estrutura econômica de um município?": {
+    "es": "¿Qué es la estructura económica de un municipio?"
+  },
+  "É a maneira como a economia de uma cidade se organiza: quais atividades existem, onde estão os empregos, de que vivem as empresas e como elas se relacionam.": {
+    "es": "Es la forma en que se organiza la economía de una ciudad: qué actividades existen, dónde están los empleos, de qué viven las empresas y cómo se relacionan."
+  },
+  "O que significa um município ter dificuldades econômicas?": {
+    "es": "¿Qué significa que un municipio tenga dificultades económicas?"
+  },
+  "São problemas como perda de empregos, fechamento de empresas, queda nas vendas ou dificuldade de arrecadação da prefeitura. Eles podem ocorrer mesmo quando outros setores continuam funcionando.": {
+    "es": "Son problemas como la pérdida de empleos, el cierre de empresas, la caída de las ventas o las dificultades de recaudación del gobierno municipal. Pueden ocurrir aunque otros sectores sigan funcionando."
+  },
+  "O que é um indicador?": {
+    "es": "¿Qué es un indicador?"
+  },
+  "É uma medida que ajuda a entender um aspecto da realidade. A temperatura indica o calor ou frio de um lugar; o IVEEM usa medidas econômicas para estudar a vulnerabilidade dos municípios.": {
+    "es": "Es una medida que ayuda a comprender un aspecto de la realidad. La temperatura indica el calor o el frío de un lugar; el IVEEM utiliza medidas económicas para estudiar la vulnerabilidad municipal."
+  },
+  "O que é um índice composto?": {
+    "es": "¿Qué es un índice compuesto?"
+  },
+  "É um resultado produzido pela combinação de várias medidas. Para entendê-lo bem, precisamos saber quais medidas entram, como são calculadas e que peso recebem.": {
+    "es": "Es un resultado obtenido al combinar varias medidas. Para comprenderlo debemos saber qué medidas incluye, cómo se calculan y qué peso reciben."
+  },
+  "O que é um setor econômico?": {
+    "es": "¿Qué es un sector económico?"
+  },
+  "É um conjunto de atividades semelhantes, como agricultura, indústria, comércio ou serviços. Setores podem ser divididos em categorias mais específicas.": {
+    "es": "Es un conjunto de actividades semejantes, como la agricultura, la industria, el comercio o los servicios. Los sectores pueden dividirse en categorías más específicas."
+  },
+  "O que é diversificação econômica?": {
+    "es": "¿Qué es la diversificación económica?"
+  },
+  "É quando a economia de uma cidade tem diferentes atividades relevantes, em vez de depender quase inteiramente de uma só. Isso pode reduzir alguns riscos, embora não proteja de todas as crises.": {
+    "es": "Ocurre cuando una economía local tiene varias actividades relevantes en vez de depender casi por completo de una sola. Puede reducir algunos riesgos, aunque no protege de todas las crisis."
+  },
+  "O que é concentração produtiva?": {
+    "es": "¿Qué es la concentración productiva?"
+  },
+  "É quando grande parte dos empregos ou da produção está concentrada em poucas atividades. No IVEEM, essa concentração é medida pela distribuição dos empregos formais entre setores.": {
+    "es": "Ocurre cuando gran parte del empleo o de la producción se concentra en pocas actividades. En el IVEEM, se mide mediante la distribución del empleo formal entre sectores."
+  },
+  "Uma cidade com muitas empresas está necessariamente diversificada?": {
+    "es": "¿Una ciudad con muchas empresas está necesariamente diversificada?"
+  },
+  "Não. Muitas empresas podem atuar no mesmo ramo, como uma cidade com numerosas confecções. O que importa é também a distribuição entre diferentes atividades.": {
+    "es": "No. Muchas empresas pueden pertenecer a la misma rama, por ejemplo, numerosas empresas de confección. También importa la distribución entre distintas actividades."
+  },
+  "Por que o fechamento de uma empresa pode afetar outras?": {
+    "es": "¿Por qué el cierre de una empresa puede afectar a otras?"
+  },
+  "O fechamento de uma empresa pode tirar renda dos trabalhadores, reduzir compras no comércio e prejudicar fornecedores. O tamanho desse efeito depende da importância da empresa na economia local.": {
+    "es": "El cierre de una empresa puede reducir los ingresos de los trabajadores y las compras en el comercio, y perjudicar a los proveedores. La magnitud del efecto depende de la importancia de la empresa en la economía local."
+  },
+  "O que é produtividade?": {
+    "es": "¿Qué es la productividad?"
+  },
+  "É quanto se produz em relação aos recursos utilizados, como horas de trabalho. Se a mesma equipe consegue produzir mais no mesmo tempo, sua produtividade aumentou.": {
+    "es": "Es la cantidad producida en relación con los recursos utilizados, como las horas de trabajo. Si el mismo equipo produce más en el mismo tiempo, su productividad ha aumentado."
+  },
+  "O que é valor adicionado?": {
+    "es": "¿Qué es el valor añadido?"
+  },
+  "É o valor que uma atividade acrescenta durante a produção, descontando os bens e serviços comprados de outras empresas e utilizados nessa etapa. Ajuda a evitar contar a mesma produção várias vezes.": {
+    "es": "Es el valor que una actividad añade durante la producción, descontando los bienes y servicios adquiridos a otras empresas y utilizados en esa etapa. Ayuda a evitar contabilizar la misma producción varias veces."
+  },
+  "O que é renda e como ela difere de produção?": {
+    "es": "¿Qué es el ingreso y cómo se diferencia de la producción?"
+  },
+  "Produção corresponde aos bens e serviços gerados. Renda é o fluxo de remunerações e outros rendimentos recebidos pelos agentes econômicos. Em contas nacionais, produção, renda e despesa são formas relacionadas de medir a atividade, com conceitos e ajustes próprios.": {
+    "es": "La producción corresponde a los bienes y servicios generados. El ingreso es el flujo de remuneraciones y otras rentas recibidas por los agentes económicos. En las cuentas nacionales, producción, ingreso y gasto son formas relacionadas de medir la actividad, con conceptos y ajustes propios."
+  },
+  "O que o IVEEM pretende medir?": {
+    "es": "¿Qué pretende medir el IVEEM?"
+  },
+  "O IVEEM reúne quatro características da economia: concentração de empregos, baixa participação de tributos próprios nas receitas municipais, baixa presença de setores mais sofisticados e exposição a mercados externos. Ele não mede todos os problemas locais.": {
+    "es": "El IVEEM reúne cuatro características económicas: concentración del empleo, baja participación de tributos propios en los ingresos municipales, escasa presencia de sectores más sofisticados y exposición a mercados externos. No mide todos los problemas locales."
+  },
+  "Por que cada dimensão pesa 25%?": {
+    "es": "¿Por qué cada dimensión tiene un peso del 25%?"
+  },
+  "Porque não há justificativa suficientemente forte, na metodologia principal, para tratar uma das quatro dimensões como mais importante. Por isso, cada uma entra com 25%, e o estudo também examina outros pesos em testes de robustez.": {
+    "es": "Porque en la metodología principal no existe una justificación suficientemente sólida para considerar una dimensión más importante que las demás. Por ello cada una recibe un 25%, y el estudio también examina otros pesos en pruebas de robustez."
+  },
+  "O IVEEM mede qualidade de vida?": {
+    "es": "¿El IVEEM mide la calidad de vida?"
+  },
+  "Não. Saúde, educação, segurança e qualidade de vida precisam de indicadores próprios. O IVEEM oferece uma perspectiva complementar sobre a estrutura econômica.": {
+    "es": "No. La salud, la educación, la seguridad y la calidad de vida necesitan indicadores propios. El IVEEM ofrece una perspectiva complementaria de la estructura económica."
+  },
+  "O IVEEM consegue prever bolhas financeiras ou imobiliárias?": {
+    "es": "¿Puede el IVEEM predecir burbujas financieras o inmobiliarias?"
+  },
+  "Não. O IVEEM não usa diretamente preços de imóveis ou ações nem medidas de crédito especulativo, e não foi validado para prever bolhas. Pode ajudar a estudar vulnerabilidades locais, mas não identifica bolhas.": {
+    "es": "No. El IVEEM no utiliza directamente precios de inmuebles o acciones ni medidas de crédito especulativo, y no se ha validado para predecir burbujas. Puede ayudar a estudiar vulnerabilidades locales, pero no identifica burbujas."
+  },
+  "Um acontecimento precisa mudar o IVEEM para ser importante?": {
+    "es": "¿Un acontecimiento debe modificar el IVEEM para ser importante?"
+  },
+  "Não. Uma enchente, uma guerra ou uma demissão em massa pode ter grande impacto social sem alterar muito a composição das variáveis usadas pelo índice.": {
+    "es": "No. Una inundación, una guerra o un despido masivo puede tener un gran impacto social sin alterar mucho la composición de las variables utilizadas por el índice."
+  },
+  "Por que usamos dados de emprego formal?": {
+    "es": "¿Por qué utilizamos datos de empleo formal?"
+  },
+  "A RAIS registra vínculos formais de trabalho; uma pessoa pode ter mais de um vínculo. A distribuição por atividade permite caracterizar a composição do emprego formal, mas não mede diretamente todo o emprego. Mudanças de cobertura e classificação exigem cautela.": {
+    "es": "La RAIS registra relaciones laborales formales; una persona puede tener más de una. Su distribución por actividad caracteriza la composición del empleo formal, pero no mide directamente todo el empleo. Los cambios de cobertura y clasificación requieren cautela."
+  },
+  "O que é baixa sofisticação setorial no IVEEM?": {
+    "es": "¿Qué significa la baja sofisticación sectorial en el IVEEM?"
+  },
+  "No IVEEM, significa que uma parcela pequena dos empregos formais está em atividades classificadas como mais intensivas em tecnologia e conhecimento. Isso não mede a inteligência dos trabalhadores nem o valor social das profissões.": {
+    "es": "En el IVEEM, significa que una pequeña proporción de los empleos formales corresponde a actividades clasificadas como más intensivas en tecnología y conocimiento. No mide la inteligencia de los trabajadores ni el valor social de las profesiones."
+  },
+  "O que significa exposição externa no IVEEM?": {
+    "es": "¿Qué significa la exposición externa en el IVEEM?"
+  },
+  "No IVEEM, essa dimensão combina a intensidade das exportações com a participação do emprego em atividades expostas aos mercados internacionais. Ela não mede todas as relações econômicas de uma cidade com outros países.": {
+    "es": "Esta dimensión combina la intensidad de las exportaciones con la proporción del empleo en actividades expuestas a los mercados internacionales. No mide todas las relaciones económicas de una ciudad con otros países."
+  },
+  "O que é fragilidade fiscal no IVEEM?": {
+    "es": "¿Qué es la fragilidad fiscal en el IVEEM?"
+  },
+  "É a medida usada pelo IVEEM para identificar municípios com menor participação de impostos, taxas e contribuições de melhoria nas receitas correntes. Não significa, por si só, falência, dívida elevada ou má gestão da prefeitura.": {
+    "es": "Es la medida utilizada por el IVEEM para identificar municipios con menor proporción de impuestos, tasas y contribuciones de mejoras en los ingresos corrientes. Por sí sola, no significa quiebra, deuda elevada ni mala gestión municipal."
+  },
+  "Por que o IVEEM varia entre anos?": {
+    "es": "¿Por qué varía el IVEEM entre años?"
+  },
+  "O IVEEM pode mudar porque variam os empregos por atividade, a receita tributária em relação às receitas correntes e as medidas de exposição internacional. Mudanças na forma de registrar dados também podem prejudicar comparações.": {
+    "es": "El IVEEM puede cambiar al variar el empleo por actividad, los ingresos tributarios respecto a los ingresos corrientes y las medidas de exposición internacional. Los cambios en el registro de datos también pueden dificultar las comparaciones."
+  },
+  "Posso comparar qualquer município e ano?": {
+    "es": "¿Puedo comparar cualquier municipio y año?"
+  },
+  "A comparação deve respeitar a cobertura, a versão e as regras de cálculo, bem como as ausências. A transição RAIS/eSocial em 2022–2023 e mudanças contábeis, inclusive em 2018, limitam algumas comparações.": {
+    "es": "La comparación debe respetar la cobertura, la versión, las reglas de cálculo y los datos ausentes. La transición RAIS/eSocial en 2022–2023 y los cambios contables, incluso en 2018, limitan algunas comparaciones."
+  },
+  "Posso aplicar o IVEEM a outros estados?": {
+    "es": "¿Puedo aplicar el IVEEM a otros estados?"
+  },
+  "A metodologia pode servir de ponto de partida para outros estados, mas exige conferir se existem dados equivalentes e como manter comparações corretas. Aplicá-la a novos períodos também requer regras explícitas para os limites de normalização.": {
+    "es": "La metodología puede servir de punto de partida, pero es necesario comprobar que existan datos equivalentes y cómo mantener comparaciones válidas. Aplicarla a nuevos períodos también exige reglas explícitas sobre los límites de normalización."
+  },
+  "Posso refazer os cálculos do IVEEM?": {
+    "es": "¿Puedo reproducir los cálculos del IVEEM?"
+  },
+  "A metodologia busca permitir replicação. Ela exige dados e versões de origem, parâmetros, código e regras de tratamento. Os produtos para reprodução pública ainda dependem de revisão e liberação; o portal não afirma que já estejam disponíveis.": {
+    "es": "La metodología busca permitir la replicación. Requiere datos y versiones de origen, parámetros, código y reglas de tratamiento. Los materiales de reproducción pública aún dependen de revisión y publicación; el portal no afirma que ya estén disponibles."
+  },
+  "O que é a taxa Selic?": {
+    "es": "¿Qué es la tasa Selic?"
+  },
+  "A Selic é a taxa básica de juros do Brasil. O Copom define sua meta; a taxa efetiva decorre de operações no mercado de reservas bancárias. A política monetária influencia outras taxas, crédito, demanda e inflação por diferentes canais.": {
+    "es": "La Selic es la tasa de interés básica de Brasil. El Copom fija su objetivo; la tasa efectiva resulta de operaciones en el mercado de reservas bancarias. La política monetaria influye en otras tasas, el crédito, la demanda y la inflación por diversos canales."
+  },
+  "Como a Selic pode afetar o IVEEM?": {
+    "es": "¿Cómo puede la Selic afectar al IVEEM?"
+  },
+  "A Selic pode mudar os juros, o crédito, o investimento e o emprego de uma cidade. O IVEEM só será afetado se essas mudanças chegarem aos dados usados no seu cálculo; ele não inclui a Selic diretamente.": {
+    "es": "La Selic puede modificar las tasas de interés, el crédito, la inversión y el empleo de una ciudad. El IVEEM solo cambiará si esas modificaciones llegan a los datos utilizados en su cálculo; no incluye directamente la Selic."
+  },
+  "O que é inflação?": {
+    "es": "¿Qué es la inflación?"
+  },
+  "Inflação é o aumento persistente e disseminado dos preços de bens e serviços. Quando os preços sobem mais rapidamente que a renda, as famílias perdem poder de compra.": {
+    "es": "Es el aumento persistente y generalizado de los precios de bienes y servicios. Cuando los precios suben más rápidamente que los ingresos, las familias pierden poder adquisitivo."
+  },
+  "Como a inflação pode afetar o IVEEM?": {
+    "es": "¿Cómo puede la inflación afectar al IVEEM?"
+  },
+  "A inflação pode alterar custos, empregos e receitas da prefeitura, afetando indiretamente alguns componentes do IVEEM. Mas a taxa de inflação não entra diretamente na fórmula, e seu efeito sobre o resultado não é automático.": {
+    "es": "La inflación puede alterar los costos, el empleo y los ingresos municipales, afectando indirectamente a algunos componentes del IVEEM. La tasa de inflación no entra directamente en la fórmula y su efecto no es automático."
+  },
+  "O que é o IPCA?": {
+    "es": "¿Qué es el IPCA?"
+  },
+  "O IPCA é um índice do IBGE que acompanha a variação dos preços de uma cesta de bens e serviços consumidos pelas famílias abrangidas pela pesquisa. É a referência do sistema brasileiro de metas de inflação.": {
+    "es": "Es un índice del IBGE que mide la variación de los precios de una cesta de bienes y servicios consumidos por los hogares cubiertos por la encuesta. Es la referencia del sistema brasileño de metas de inflación."
+  },
+  "O que é PIB?": {
+    "es": "¿Qué es el PIB?"
+  },
+  "O PIB é o valor dos bens e serviços finais produzidos em um país, estado ou município durante certo período. Mostra o tamanho da produção, mas não revela sozinho a distribuição de renda ou a qualidade de vida.": {
+    "es": "El producto interno bruto (PIB) es el valor de los bienes y servicios finales producidos en un país, estado o municipio durante un período. Mide la producción, pero no revela por sí solo la distribución de los ingresos ni la calidad de vida."
+  },
+  "Como o PIB pode se relacionar com o IVEEM?": {
+    "es": "¿Cómo puede relacionarse el PIB con el IVEEM?"
+  },
+  "Crescimento ou queda do PIB pode acompanhar mudanças de emprego, arrecadação e exportações. No entanto, o PIB não determina sozinho o IVEEM, que depende das proporções e medidas específicas de seus componentes.": {
+    "es": "El crecimiento o la caída del PIB puede acompañar cambios en el empleo, la recaudación y las exportaciones. Sin embargo, el PIB no determina por sí solo el IVEEM, que depende de las proporciones y medidas específicas de sus componentes."
+  },
+  "O que é PIB per capita?": {
+    "es": "¿Qué es el PIB per cápita?"
+  },
+  "É o PIB dividido pela população. Ajuda a comparar a produção média por habitante, mas não revela como a renda está distribuída.": {
+    "es": "Es el PIB dividido por la población. Ayuda a comparar la producción media por habitante, pero no revela cómo se distribuyen los ingresos."
+  },
+  "O que é uma recessão?": {
+    "es": "¿Qué es una recesión?"
+  },
+  "Recessão é um período de queda significativa e relativamente disseminada da atividade econômica. Não se identifica necessariamente por dois trimestres negativos do PIB: é preciso examinar o conjunto de dados.": {
+    "es": "Es un período de caída significativa y relativamente generalizada de la actividad económica. No se identifica necesariamente por dos trimestres negativos del PIB; es preciso examinar el conjunto de los datos."
+  },
+  "O que é desemprego?": {
+    "es": "¿Qué es el desempleo?"
+  },
+  "Na definição estatística usual, a pessoa desocupada não estava ocupada no período de referência, procurou trabalho e estava disponível para trabalhar, respeitados os critérios e exceções da pesquisa. Não ter carteira assinada não é sinônimo de desemprego.": {
+    "es": "Según la definición estadística habitual, una persona desempleada no estaba ocupada durante el período de referencia, buscó trabajo y estaba disponible para trabajar, conforme a los criterios y excepciones de la encuesta. No tener un contrato laboral registrado no es sinónimo de desempleo."
+  },
+  "O que é emprego formal?": {
+    "es": "¿Qué es el empleo formal?"
+  },
+  "É o trabalho com vínculo registrado conforme as regras legais aplicáveis. A RAIS acompanha diferentes vínculos formais, mas não todos os trabalhos realizados na economia, especialmente os informais.": {
+    "es": "Es el trabajo con una relación laboral registrada conforme a las normas legales aplicables. La RAIS registra diversas relaciones laborales formales, pero no todo el trabajo de la economía, especialmente el informal."
+  },
+  "O que é taxa de câmbio?": {
+    "es": "¿Qué es el tipo de cambio?"
+  },
+  "É o preço de uma moeda em termos de outra. Por exemplo, quantos reais são necessários para comprar um dólar.": {
+    "es": "Es el precio de una moneda expresado en otra. Por ejemplo, cuántos reales brasileños se necesitan para comprar un dólar."
+  },
+  "Por que o dólar importa se usamos reais?": {
+    "es": "¿Por qué importa el dólar si utilizamos reales brasileños?"
+  },
+  "Porque muitos produtos, como petróleo e peças industriais, são negociados internacionalmente em dólar. Mesmo que você pague em reais, mudanças no câmbio podem afetar preços, custos de empresas e exportações.": {
+    "es": "Porque muchos productos, como el petróleo y las piezas industriales, se negocian internacionalmente en dólares. Aunque paguemos en reales, las variaciones del tipo de cambio pueden afectar a los precios, los costos empresariales y las exportaciones."
+  },
+  "Por que o governo gastar mais pode afetar o dólar?": {
+    "es": "¿Por qué un mayor gasto público puede afectar al dólar?"
+  },
+  "A política fiscal pode influenciar expectativas de inflação, juros, dívida e fluxos de capitais. O efeito sobre o câmbio depende da forma de financiamento, do ciclo econômico, da reação monetária e das condições externas; maior gasto não implica automaticamente depreciação.": {
+    "es": "La política fiscal puede influir en las expectativas de inflación, las tasas de interés, la deuda y los flujos de capital. El efecto sobre el tipo de cambio depende de la financiación, el ciclo económico, la reacción monetaria y las condiciones externas; un mayor gasto no implica automáticamente depreciación."
+  },
+  "O que são expectativas econômicas?": {
+    "es": "¿Qué son las expectativas económicas?"
+  },
+  "São ideias e previsões que pessoas e empresas formam sobre o futuro, como inflação, vendas e emprego. Essas expectativas podem estar certas ou erradas, mas já influenciam decisões tomadas hoje.": {
+    "es": "Son ideas y previsiones que las personas y las empresas forman sobre el futuro, como la inflación, las ventas y el empleo. Pueden ser correctas o erróneas, pero ya influyen en las decisiones de hoy."
+  },
+  "Por que as pessoas formam expectativas?": {
+    "es": "¿Por qué las personas forman expectativas?"
+  },
+  "Porque ninguém conhece com certeza o futuro, mas precisa decidir hoje. Ao contratar, poupar ou investir, as pessoas fazem suposições sobre preços, renda e demanda nos próximos meses ou anos.": {
+    "es": "Porque nadie conoce el futuro con certeza, pero debe decidir hoy. Al contratar, ahorrar o invertir, las personas hacen supuestos sobre precios, ingresos y demanda en los próximos meses o años."
+  },
+  "Como expectativas podem afetar a economia hoje?": {
+    "es": "¿Cómo pueden las expectativas afectar a la economía actual?"
+  },
+  "Se muitas empresas esperarem vendas menores, podem adiar contratações e investimentos, reduzindo a atividade hoje. O contrário também pode acontecer, mas expectativas não são garantia de resultados.": {
+    "es": "Si muchas empresas esperan menores ventas, pueden aplazar las contrataciones y las inversiones, reduciendo la actividad actual. También puede ocurrir lo contrario, pero las expectativas no garantizan resultados."
+  },
+  "O que é confiança do consumidor?": {
+    "es": "¿Qué es la confianza del consumidor?"
+  },
+  "É uma medida de como as famílias avaliam sua situação e o futuro da economia. Mudanças de confiança podem afetar decisões de compra, mas não determinam o consumo sozinhas.": {
+    "es": "Es una medida de cómo los hogares evalúan su situación y el futuro de la economía. Los cambios en la confianza pueden afectar a las compras, pero no determinan por sí solos el consumo."
+  },
+  "O que é confiança empresarial?": {
+    "es": "¿Qué es la confianza empresarial?"
+  },
+  "É a percepção das empresas sobre condições atuais e futuras. Pode influenciar contratações e investimentos, junto com custos, crédito e demanda.": {
+    "es": "Es la percepción de las empresas sobre las condiciones actuales y futuras. Puede influir en las contrataciones y las inversiones, junto con los costos, el crédito y la demanda."
+  },
+  "O que é uma bolha econômica?": {
+    "es": "¿Qué es una burbuja económica?"
+  },
+  "Uma bolha pode ocorrer quando o preço de um ativo, como um imóvel ou ação, sobe muito além do que seus fundamentos parecem justificar, frequentemente impulsionado pela expectativa de novas altas. Identificar uma bolha antecipadamente é difícil.": {
+    "es": "Puede ocurrir cuando el precio de un activo, como un inmueble o una acción, aumenta muy por encima de lo que parecen justificar sus fundamentos, a menudo impulsado por expectativas de nuevas subidas. Identificar una burbuja de antemano es difícil."
+  },
+  "Por que uma bolha pode crescer?": {
+    "es": "¿Por qué puede crecer una burbuja?"
+  },
+  "Porque compradores podem acreditar que conseguirão vender depois por preços ainda maiores. Crédito fácil e comportamento de imitação também podem alimentar o processo.": {
+    "es": "Los compradores pueden creer que podrán vender más adelante a precios todavía mayores. El crédito fácil y el comportamiento de imitación también pueden alimentar el proceso."
+  },
+  "O que acontece quando uma bolha estoura?": {
+    "es": "¿Qué ocurre cuando estalla una burbuja?"
+  },
+  "Preços de ativos podem cair rapidamente, provocando perdas e dificultando o pagamento de dívidas. Se o problema for grande, empresas, bancos e empregos podem ser afetados.": {
+    "es": "Los precios de los activos pueden caer rápidamente, provocando pérdidas y dificultando el pago de deudas. Si el problema es importante, pueden verse afectados empresas, bancos y empleos."
+  },
+  "O que é risco econômico?": {
+    "es": "¿Qué es el riesgo económico?"
+  },
+  "Risco é a possibilidade de um resultado diferente do esperado, inclusive de perdas. Ter risco não significa que o prejuízo certamente acontecerá.": {
+    "es": "Es la posibilidad de un resultado distinto del esperado, incluidas pérdidas. La existencia de riesgo no implica que se produzca necesariamente una pérdida."
+  },
+  "Qual é a diferença entre risco e incerteza?": {
+    "es": "¿Cuál es la diferencia entre riesgo e incertidumbre?"
+  },
+  "Em geral, falamos em risco quando conseguimos estimar probabilidades para resultados. Em situações de incerteza profunda, é difícil saber quais resultados são possíveis ou quanto cada um é provável.": {
+    "es": "En general, hablamos de riesgo cuando podemos estimar probabilidades para los resultados. En situaciones de incertidumbre profunda, es difícil conocer qué resultados son posibles o qué probabilidad tiene cada uno."
+  },
+  "O que é o Relatório Focus?": {
+    "es": "¿Qué es el Informe Focus?"
+  },
+  "O Focus é um relatório do Banco Central que apresenta previsões reunidas de participantes do mercado para inflação, juros, câmbio e PIB. Essas estimativas não são previsões oficiais do próprio Banco Central.": {
+    "es": "Es un informe del Banco Central de Brasil que presenta previsiones recogidas de participantes del mercado sobre inflación, tasas de interés, tipo de cambio y PIB. Estas estimaciones no son previsiones oficiales del propio Banco Central."
+  },
+  "O que é exportar?": {
+    "es": "¿Qué significa exportar?"
+  },
+  "Exportar é vender bens ou serviços a compradores de outros países. Essas vendas podem gerar receitas e sustentar empregos, mas também deixar algumas atividades expostas à demanda externa.": {
+    "es": "Es vender bienes o servicios a compradores de otros países. Estas ventas pueden generar ingresos y sostener empleos, pero también exponer algunas actividades a la demanda externa."
+  },
+  "O que é importar?": {
+    "es": "¿Qué significa importar?"
+  },
+  "Importar é comprar bens ou serviços de outros países. Pode incluir alimentos, máquinas e componentes usados pelas empresas brasileiras; isso cria opções de consumo e produção, mas também dependências externas.": {
+    "es": "Es comprar bienes o servicios de otros países. Puede incluir alimentos, maquinaria y componentes utilizados por empresas brasileñas; esto crea opciones de consumo y producción, pero también dependencias externas."
+  },
+  "Uma cidade que não exporta depende do exterior?": {
+    "es": "¿Una ciudad que no exporta depende del exterior?"
+  },
+  "Pode depender. Mesmo sem exportações registradas no município, atividades locais podem utilizar insumos importados ou integrar cadeias que exportam por outra localidade. Ausência de registro não demonstra ausência de exposição externa.": {
+    "es": "Puede depender. Incluso sin exportaciones registradas en el municipio, las actividades locales pueden utilizar insumos importados o integrar cadenas que exportan desde otra localidad. La ausencia de registros no demuestra ausencia de exposición externa."
+  },
+  "Por que uma guerra distante pode afetar meu município?": {
+    "es": "¿Por qué una guerra lejana puede afectar a mi municipio?"
+  },
+  "Uma guerra pode alterar a oferta ou o preço de combustíveis, alimentos e fertilizantes. Esses efeitos podem chegar a empresas e famílias brasileiras por compras internacionais, transporte e cadeias de produção.": {
+    "es": "Una guerra puede alterar la oferta o el precio de combustibles, alimentos y fertilizantes. Estos efectos pueden llegar a empresas y hogares brasileños a través de las compras internacionales, el transporte y las cadenas productivas."
+  },
+  "O que são commodities?": {
+    "es": "¿Qué son las materias primas comercializadas como commodities?"
+  },
+  "Commodities são mercadorias relativamente padronizadas, vendidas em grande escala, como soja, milho, petróleo e minério de ferro. Seus preços são muito influenciados pela oferta e demanda mundial.": {
+    "es": "Son mercancías relativamente estandarizadas, comercializadas a gran escala, como la soja, el maíz, el petróleo y el mineral de hierro. Sus precios están muy influidos por la oferta y la demanda mundial."
+  },
+  "Como o preço da soja pode afetar uma cidade?": {
+    "es": "¿Cómo puede el precio de la soja afectar a una ciudad?"
+  },
+  "Em cidades ligadas à soja, mudanças no preço podem afetar renda dos produtores, compras de máquinas e insumos e vendas do comércio. O efeito final depende também da safra e dos custos de produção.": {
+    "es": "En ciudades vinculadas a la soja, los cambios de precios pueden afectar a los ingresos de los productores, las compras de maquinaria e insumos y las ventas comerciales. El efecto final depende también de la cosecha y los costos de producción."
+  },
+  "Por que decisões dos Estados Unidos podem afetar o Brasil?": {
+    "es": "¿Por qué las decisiones de Estados Unidos pueden afectar a Brasil?"
+  },
+  "Os Estados Unidos influenciam os mercados financeiros internacionais. Mudanças nos juros de lá podem alterar a entrada de investimentos no Brasil, o valor do real e o custo do crédito.": {
+    "es": "Estados Unidos influye en los mercados financieros internacionales. Los cambios de sus tasas de interés pueden alterar la entrada de inversiones en Brasil, el valor del real y el costo del crédito."
+  },
+  "Como a China pode influenciar municípios paranaenses?": {
+    "es": "¿Cómo puede China influir en los municipios de Paraná?"
+  },
+  "A China compra produtos brasileiros e participa de cadeias de produção mundiais. Quando sua demanda muda, os preços e as vendas de algumas empresas brasileiras também podem mudar.": {
+    "es": "China compra productos brasileños y participa en cadenas de producción mundiales. Cuando cambia su demanda, también pueden cambiar los precios y las ventas de algunas empresas brasileñas."
+  },
+  "O que é uma cadeia produtiva?": {
+    "es": "¿Qué es una cadena productiva?"
+  },
+  "É o conjunto de etapas necessárias para produzir e entregar um produto, desde insumos e fábricas até transporte e venda. Um problema em uma etapa pode afetar várias empresas.": {
+    "es": "Es el conjunto de etapas necesarias para producir y entregar un producto, desde los insumos y las fábricas hasta el transporte y la venta. Un problema en una etapa puede afectar a varias empresas."
+  },
+  "O que é um choque externo?": {
+    "es": "¿Qué es un choque externo?"
+  },
+  "É uma mudança econômica importante que vem de fora do lugar analisado, como uma guerra, uma crise internacional ou uma alta do petróleo. Seu efeito depende das ligações da cidade com outros mercados.": {
+    "es": "Es un cambio económico importante originado fuera del lugar analizado, como una guerra, una crisis internacional o una subida del precio del petróleo. Su efecto depende de los vínculos de la ciudad con otros mercados."
+  },
+  "Como outra cidade pode afetar a economia da minha?": {
+    "es": "¿Cómo puede otra ciudad afectar a la economía de la mía?"
+  },
+  "Cidades compram e vendem produtos entre si e compartilham trabalhadores, fornecedores e consumidores. O fechamento de uma fábrica vizinha, por exemplo, pode prejudicar famílias e empresas do seu município.": {
+    "es": "Las ciudades compran y venden productos entre sí y comparten trabajadores, proveedores y consumidores. El cierre de una fábrica cercana, por ejemplo, puede perjudicar a familias y empresas de su municipio."
+  },
+  "O que é dependência externa?": {
+    "es": "¿Qué es la dependencia externa?"
+  },
+  "É quando a economia depende, em alguma medida, de compradores, fornecedores ou preços de outros países. Essas relações podem trazer oportunidades, mas também aumentar a exposição a problemas externos.": {
+    "es": "Ocurre cuando una economía depende en cierta medida de compradores, proveedores o precios de otros países. Estas relaciones pueden crear oportunidades, pero también aumentar la exposición a problemas externos."
+  },
+  "O que é El Niño?": {
+    "es": "¿Qué es El Niño?"
+  },
+  "El Niño é um fenômeno natural associado ao aquecimento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Ele pode alterar chuvas e temperaturas em diferentes regiões.": {
+    "es": "Es un fenómeno natural asociado al calentamiento superior a lo normal de las aguas del Pacífico ecuatorial y a cambios atmosféricos. Puede alterar las precipitaciones y temperaturas en distintas regiones."
+  },
+  "O que é La Niña?": {
+    "es": "¿Qué es La Niña?"
+  },
+  "La Niña é um fenômeno natural associado ao resfriamento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Seus efeitos sobre chuvas e temperaturas variam por região.": {
+    "es": "Es un fenómeno natural asociado al enfriamiento de las aguas del Pacífico ecuatorial por debajo de lo normal y a cambios atmosféricos. Sus efectos sobre las precipitaciones y temperaturas varían según la región."
+  },
+  "Como El Niño e La Niña podem afetar o IVEEM?": {
+    "es": "¿Cómo pueden El Niño y La Niña afectar al IVEEM?"
+  },
+  "El Niño e La Niña podem afetar safras, transportes e empregos. O IVEEM só muda se essas consequências aparecerem nos dados que o compõem, como a distribuição dos empregos formais ou a participação de tributos próprios nas receitas.": {
+    "es": "Pueden afectar a las cosechas, el transporte y el empleo. El IVEEM solo cambia si estas consecuencias aparecen en los datos que lo componen, como la distribución del empleo formal o la proporción de tributos propios en los ingresos."
+  },
+  "O El Niño sempre causa enchentes no Paraná?": {
+    "es": "¿El Niño siempre causa inundaciones en Paraná?"
+  },
+  "Não. O El Niño costuma favorecer chuvas mais intensas em partes do Sul, mas isso não significa enchente garantida em todo município do Paraná. Também importam a intensidade das chuvas e as condições locais.": {
+    "es": "No. El Niño suele favorecer lluvias más intensas en partes del sur de Brasil, pero no garantiza inundaciones en todos los municipios de Paraná. También importan la intensidad de las lluvias y las condiciones locales."
+  },
+  "O que é uma seca e por que ela afeta a economia?": {
+    "es": "¿Qué es una sequía y por qué afecta a la economía?"
+  },
+  "Seca é uma falta prolongada de água ou chuva em relação às condições normais de uma região. Ela pode reduzir safras, elevar custos e afetar abastecimento e produção de energia.": {
+    "es": "Es una falta prolongada de agua o lluvia respecto a las condiciones normales de una región. Puede reducir las cosechas, elevar los costos y afectar al abastecimiento y la producción de energía."
+  },
+  "Por que uma enchente pode afetar empregos?": {
+    "es": "¿Por qué una inundación puede afectar al empleo?"
+  },
+  "A água pode danificar lojas, propriedades rurais, estradas e fábricas, interrompendo produção e vendas. Alguns empregos podem ser afetados temporariamente ou perdidos, dependendo da recuperação das atividades.": {
+    "es": "El agua puede dañar comercios, propiedades rurales, carreteras y fábricas, interrumpiendo la producción y las ventas. Algunos empleos pueden verse afectados temporalmente o perderse, según la recuperación de las actividades."
+  },
+  "O IVEEM é um índice de risco climático?": {
+    "es": "¿Es el IVEEM un índice de riesgo climático?"
+  },
+  "Não. O IVEEM não mede diretamente secas, enchentes, temperatura ou áreas expostas a desastres. Ele pode ser estudado junto com indicadores climáticos, mas não os substitui.": {
+    "es": "No. El IVEEM no mide directamente sequías, inundaciones, temperaturas ni áreas expuestas a desastres. Puede estudiarse junto con indicadores climáticos, pero no los sustituye."
+  },
+  "Como o clima pode mudar o preço dos alimentos?": {
+    "es": "¿Cómo puede el clima modificar el precio de los alimentos?"
+  },
+  "Secas ou chuvas excessivas podem reduzir a oferta de determinados produtos e elevar preços. Isso depende também dos estoques, importações, transporte e demanda.": {
+    "es": "Las sequías o las lluvias excesivas pueden reducir la oferta de ciertos productos y elevar los precios. También depende de las existencias, las importaciones, el transporte y la demanda."
+  },
+  "O que é vulnerabilidade climática e como ela difere da econômica?": {
+    "es": "¿Qué es la vulnerabilidad climática y en qué se diferencia de la económica?"
+  },
+  "Vulnerabilidade climática é a propensão a sofrer danos, considerando sensibilidade e capacidade de adaptação; exposição a eventos climáticos é um conceito relacionado, mas distinto em estruturas usuais de avaliação de risco. A vulnerabilidade econômica do IVEEM diz respeito a características estruturais medidas pelo índice.": {
+    "es": "La vulnerabilidad climática es la propensión a sufrir daños, considerando la sensibilidad y la capacidad de adaptación. La exposición a fenómenos climáticos es un concepto relacionado, pero distinto en los marcos habituales de evaluación del riesgo. La vulnerabilidad económica del IVEEM se refiere a características estructurales medidas por el índice."
+  },
+  "O que é receita pública?": {
+    "es": "¿Qué son los ingresos públicos?"
+  },
+  "Receita pública é o recurso que o governo arrecada ou recebe, como tributos e transferências. Existem tipos diferentes de receita, e nem todo dinheiro que entra em caixa representa receita orçamentária.": {
+    "es": "Son los recursos que el gobierno recauda o recibe, como tributos y transferencias. Existen distintos tipos de ingresos y no toda entrada de dinero en caja constituye un ingreso presupuestario."
+  },
+  "O que é despesa pública?": {
+    "es": "¿Qué es el gasto público?"
+  },
+  "Despesa pública é o gasto feito pelo governo para prestar serviços, pagar pessoal, comprar materiais ou investir. Sua realização segue etapas e regras do orçamento e da contabilidade pública.": {
+    "es": "Es el gasto realizado por el gobierno para prestar servicios, pagar al personal, adquirir materiales o invertir. Su ejecución sigue las etapas y reglas presupuestarias y de contabilidad pública."
+  },
+  "O que é imposto?": {
+    "es": "¿Qué es un impuesto?"
+  },
+  "Imposto é um tipo de tributo cobrado por lei, sem depender de uma prestação específica do governo a quem paga. É diferente, por exemplo, de certas taxas cobradas por serviços públicos específicos.": {
+    "es": "Es un tipo de tributo exigido por ley sin depender de una prestación específica del gobierno a quien lo paga. Se diferencia, por ejemplo, de ciertas tasas por servicios públicos específicos."
+  },
+  "O que são transferências aos municípios?": {
+    "es": "¿Qué son las transferencias a los municipios?"
+  },
+  "São recursos que a prefeitura recebe da União ou do estado, conforme regras legais ou acordos. Podem ajudar a financiar serviços e reduzir desigualdades entre municípios.": {
+    "es": "Son recursos que el gobierno municipal recibe del gobierno federal o estatal según normas legales o acuerdos. Pueden ayudar a financiar servicios y reducir desigualdades entre municipios."
+  },
+  "O que significa autonomia tributária?": {
+    "es": "¿Qué significa autonomía tributaria?"
+  },
+  "No IVEEM, a proxy de autonomia tributária é a razão entre receita tributária realizada e receita corrente realizada, conforme o recorte contábil da pesquisa. A fragilidade fiscal é seu complemento, sem equivaler automaticamente a insolvência.": {
+    "es": "En el IVEEM, la aproximación a la autonomía tributaria es el cociente entre los ingresos tributarios realizados y los ingresos corrientes realizados, según el ámbito contable de la investigación. La fragilidad fiscal es su complemento y no equivale automáticamente a insolvencia."
+  },
+  "Uma prefeitura com pouca receita própria está falida?": {
+    "es": "¿Un gobierno municipal con pocos ingresos propios está en quiebra?"
+  },
+  "Não. Muitos municípios recebem parte importante de suas receitas da União e do estado. Ter pequena arrecadação própria não prova falência nem má gestão; é preciso analisar outras informações financeiras.": {
+    "es": "No. Muchos municipios reciben una parte importante de sus ingresos de los gobiernos federal y estatal. Una baja recaudación propia no demuestra quiebra ni mala gestión; es necesario analizar otra información financiera."
+  },
+  "O que é déficit público?": {
+    "es": "¿Qué es el déficit público?"
+  },
+  "Déficit ocorre quando uma medida de gastos supera a medida de receitas correspondente em certo período. Existem vários tipos de resultado fiscal, por isso precisamos saber qual deles está sendo comparado.": {
+    "es": "El déficit ocurre cuando una medida de gasto supera la medida correspondiente de ingresos durante un período. Existen distintos tipos de saldo fiscal, por lo que debemos identificar cuál se compara."
+  },
+  "O que é dívida pública?": {
+    "es": "¿Qué es la deuda pública?"
+  },
+  "Dívida pública é o conjunto de obrigações financeiras do governo, como empréstimos e títulos. Para avaliá-la, importam seu valor, os prazos, os juros e a capacidade de pagamento.": {
+    "es": "Es el conjunto de obligaciones financieras del gobierno, como préstamos y títulos. Para evaluarla importan su importe, los vencimientos, las tasas de interés y la capacidad de pago."
+  },
+  "O que é orçamento municipal?": {
+    "es": "¿Qué es el presupuesto municipal?"
+  },
+  "A Lei Orçamentária Anual (LOA) estima receitas e fixa despesas do município para o exercício, conforme as regras aplicáveis e os instrumentos de planejamento.": {
+    "es": "En Brasil, la Ley Presupuestaria Anual (LOA) estima los ingresos y fija los gastos del municipio para el ejercicio, conforme a las normas aplicables y a los instrumentos de planificación."
+  },
+  "O que significa empenho, liquidação e pagamento?": {
+    "es": "¿Qué significan compromiso de gasto, liquidación y pago?"
+  },
+  "Empenho é o ato que cria obrigação de pagamento para o Estado, pendente ou não de implemento de condição; liquidação verifica o direito adquirido pelo credor; pagamento quita a obrigação após a liquidação regular.": {
+    "es": "En la contabilidad pública brasileña, el compromiso de gasto (empenho) crea una obligación de pago para el Estado, sujeta o no al cumplimiento de una condición; la liquidación verifica el derecho adquirido por el acreedor; el pago extingue la obligación tras la liquidación regular."
+  },
+  "O que é política pública?": {
+    "es": "¿Qué es una política pública?"
+  },
+  "Política pública é um conjunto de decisões, instrumentos e ações voltados a problemas públicos. Pode envolver governos e outros atores; sua efetividade exige avaliação.": {
+    "es": "Es un conjunto de decisiones, instrumentos y acciones orientados a problemas públicos. Puede involucrar a gobiernos y otros actores; su efectividad exige evaluación."
+  },
+  "Como a prefeitura pode usar o IVEEM?": {
+    "es": "¿Cómo puede el gobierno municipal utilizar el IVEEM?"
+  },
+  "A prefeitura pode usar o IVEEM para identificar características econômicas que merecem análise e acompanhar mudanças. O índice não substitui estudo local, participação da população nem avaliação dos resultados das políticas.": {
+    "es": "Puede utilizarlo para identificar características económicas que merecen análisis y seguir los cambios. El índice no sustituye el estudio local, la participación de la población ni la evaluación de los resultados de las políticas."
+  },
+  "O que é resiliência econômica?": {
+    "es": "¿Qué es la resiliencia económica?"
+  },
+  "Resiliência econômica é a capacidade de uma economia resistir a choques, recuperar-se ou se adaptar depois deles. Não é o mesmo que vulnerabilidade, embora as duas ideias estejam relacionadas.": {
+    "es": "Es la capacidad de una economía para resistir choques, recuperarse o adaptarse después de ellos. No es lo mismo que vulnerabilidad, aunque ambos conceptos están relacionados."
+  },
+  "Como uma cidade pode diversificar sua economia?": {
+    "es": "¿Cómo puede una ciudad diversificar su economía?"
+  },
+  "Uma cidade pode facilitar novas atividades por meio de infraestrutura, educação profissional, melhores serviços e conexões entre empresas. Mas não existe uma receita única, e cada proposta precisa ser avaliada.": {
+    "es": "Puede facilitar nuevas actividades mediante infraestructura, formación profesional, mejores servicios y vínculos entre empresas. No existe una receta universal y cada propuesta debe evaluarse."
+  },
+  "Uma fábrica nova sempre reduz o IVEEM?": {
+    "es": "¿Una fábrica nueva siempre reduce el IVEEM?"
+  },
+  "Não. Uma nova fábrica pode criar empregos, mas também aumentar a concentração deles em um setor. O IVEEM depende dessa distribuição e das outras três dimensões.": {
+    "es": "No. Puede crear empleos, pero también aumentar su concentración en un sector. El IVEEM depende de esa distribución y de las otras tres dimensiones."
+  },
+  "Criar empregos sempre reduz a vulnerabilidade?": {
+    "es": "¿Crear empleos siempre reduce la vulnerabilidad?"
+  },
+  "Não necessariamente. Se os empregos novos ficarem concentrados em uma única atividade, a dependência local pode aumentar. Importa observar onde as vagas surgem e o que acontece com as demais dimensões.": {
+    "es": "No necesariamente. Si los nuevos empleos se concentran en una sola actividad, la dependencia local puede aumentar. Importa observar dónde surgen los empleos y qué ocurre con las demás dimensiones."
+  },
+  "O que é planejamento de longo prazo?": {
+    "es": "¿Qué es la planificación a largo plazo?"
+  },
+  "É planejar ações considerando necessidades e resultados de vários anos, e não apenas os problemas imediatos. Envolve objetivos, metas, recursos e acompanhamento.": {
+    "es": "Es planificar acciones considerando necesidades y resultados de varios años, no solo problemas inmediatos. Incluye objetivos, metas, recursos y seguimiento."
+  },
+  "O que é avaliação de política pública?": {
+    "es": "¿Qué es la evaluación de políticas públicas?"
+  },
+  "É investigar o que uma ação do governo conseguiu produzir e a que custo. Para concluir que ela causou determinado resultado, é preciso examinar outras explicações possíveis.": {
+    "es": "Es investigar qué ha conseguido una acción gubernamental y a qué costo. Para concluir que causó un determinado resultado es necesario examinar otras explicaciones posibles."
+  },
+  "Correlação significa que uma coisa causou outra?": {
+    "es": "¿La correlación significa que una cosa causó otra?"
+  },
+  "Não. Duas coisas podem acontecer juntas sem que uma cause a outra. Pode existir um terceiro fator ou uma relação inversa; para demonstrar causa, são necessários métodos adequados.": {
+    "es": "No. Dos hechos pueden ocurrir juntos sin que uno cause el otro. Puede existir un tercer factor o una relación inversa; para demostrar causalidad se requieren métodos adecuados."
+  },
+  "O que um cidadão deve fazer ao interpretar o IVEEM?": {
+    "es": "¿Qué debe hacer un ciudadano al interpretar el IVEEM?"
+  },
+  "Confira o município e o ano, observe as quatro dimensões e leia as limitações. O IVEEM resume apenas parte da estrutura econômica, por isso deve ser interpretado junto com outros dados.": {
+    "es": "Verifique el municipio y el año, examine las cuatro dimensiones y lea las limitaciones. El IVEEM resume solo una parte de la estructura económica, por lo que debe interpretarse junto con otros datos."
+  },
+  "Conceitos básicos": {
+    "es": "Conceptos básicos"
+  },
+  "IVEEM e metodologia": {
+    "es": "IVEEM y metodología"
+  },
+  "Macroeconomia": {
+    "es": "Macroeconomía"
+  },
+  "Expectativas e bolhas": {
+    "es": "Expectativas y burbujas"
+  },
+  "Economia internacional": {
+    "es": "Economía internacional"
+  },
+  "Clima e agropecuária": {
+    "es": "Clima y agricultura y ganadería"
+  },
+  "Finanças públicas e contabilidade": {
+    "es": "Finanzas públicas y contabilidad"
+  },
+  "Gestão e políticas públicas": {
+    "es": "Gestión y políticas públicas"
+  },
+  "100 perguntas disponíveis": {
+    "es": "100 preguntas disponibles"
+  },
+  "Nenhuma pergunta encontrada. Tente outra palavra ou escolha todos os assuntos.": {
+    "es": "No se encontraron preguntas. Pruebe otra palabra o seleccione todos los temas."
+  },
+  "100 perguntas de economia e do IVEEM, organizadas em oito temas. As explicações gerais são introdutórias; exemplos de mecanismos econômicos não representam resultados causais do índice.": {
+    "es": "100 preguntas de economía y del IVEEM, organizadas en ocho temas. Las explicaciones generales son introductorias; los ejemplos de mecanismos económicos no representan resultados causales del índice."
+  },
+  "Pesquise uma dúvida ou escolha um assunto para abrir os resultados automaticamente. Se preferir, explore todas as perguntas abaixo.": {
+    "es": "Busque una pregunta o seleccione un tema para abrir los resultados automáticamente. Si lo prefiere, explore todas las preguntas de abajo."
+  },
+  "Leitura complementar:": {
+    "es": "Lectura complementaria:"
+  },
+  "Referência: Luft (2026), monografia em Ciências Econômicas, UEPG;": {
+    "es": "Referencia: Luft (2026), trabajo de fin de grado en Economía, UEPG;"
+  },
+  "metodologia e limitações": {
+    "es": "metodología y limitaciones"
   }
 };
 window.IVEEM_NATIVE_NOTICES={
