@@ -10335,3 +10335,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "B31": {
+    "pt-PT": {
+      "q": "Se um setor dominante perde empregos, uma descida do HHI é necessariamente diversificação saudável?",
+      "a": "Não. A concentração pode descer apenas porque o setor principal perdeu empregos, sem crescimento dos restantes. A descida do HHI, por si só, não significa uma economia mais forte ou novas oportunidades.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 31"
+    },
+    "en-US": {
+      "q": "If a dominant sector loses jobs, does a decline in HHI necessarily mean healthy diversification?",
+      "a": "No. Concentration may decline simply because the main sector lost jobs without growth elsewhere. A lower HHI alone does not mean a stronger economy or new opportunities.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 31"
+    },
+    "es": {
+      "q": "Si un sector dominante pierde empleo, ¿una caída del HHI implica diversificación saludable?",
+      "a": "No. La concentración puede bajar solo porque el sector principal perdió empleo, sin crecimiento de los demás. Un HHI menor no significa por sí solo una economía más fuerte ni nuevas oportunidades.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 31"
+    },
+    "fr": {
+      "q": "Si un secteur dominant perd des emplois, une baisse du HHI implique-t-elle une diversification saine ?",
+      "a": "Non. La concentration peut baisser uniquement parce que le secteur principal a perdu des emplois sans croissance ailleurs. Une baisse du HHI ne signifie pas à elle seule une économie plus forte ou de nouvelles opportunités.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 31"
+    },
+    "zh": {
+      "q": "主导行业就业减少时，HHI下降必然意味着健康的多样化吗？",
+      "a": "不是。集中度下降可能仅仅因为主导行业就业减少，而其他行业并未增长。HHI下降本身不意味着经济更强或出现新机会。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题31"
+    },
+    "hi": {
+      "q": "प्रमुख क्षेत्र में रोजगार घटे तो क्या HHI का गिरना स्वस्थ विविधीकरण है?",
+      "a": "नहीं। संकेंद्रण केवल प्रमुख क्षेत्र में रोजगार घटने से कम हो सकता है, बिना अन्य क्षेत्रों की वृद्धि के। कम HHI अपने आप मजबूत अर्थव्यवस्था या नए अवसर नहीं बताता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 31"
+    },
+    "ar": {
+      "q": "إذا فقد قطاع مهيمن وظائف، فهل انخفاض HHI تنويع صحي بالضرورة؟",
+      "a": "لا. قد ينخفض التركز فقط لأن القطاع الرئيسي فقد وظائف دون نمو القطاعات الأخرى. ولا يعني انخفاض HHI وحده اقتصاداً أقوى أو فرصاً جديدة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 31"
+    },
+    "bn": {
+      "q": "প্রধান খাতে কাজ কমলে HHI হ্রাস কি অবশ্যই স্বাস্থ্যকর বৈচিত্র্যায়ন?",
+      "a": "না। অন্য খাত না বাড়লেও প্রধান খাতে কাজ হারিয়ে কেন্দ্রীভবন কমতে পারে। শুধু HHI কমা শক্তিশালী অর্থনীতি বা নতুন সুযোগ বোঝায় না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 31"
+    },
+    "id": {
+      "q": "Jika sektor dominan kehilangan pekerjaan, apakah turunnya HHI pasti diversifikasi sehat?",
+      "a": "Tidak. Konsentrasi dapat turun hanya karena sektor utama kehilangan pekerjaan tanpa pertumbuhan sektor lain. HHI lebih rendah saja bukan berarti ekonomi lebih kuat atau peluang baru.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 31"
+    },
+    "ur": {
+      "q": "غالب شعبے میں روزگار کم ہو تو HHI میں کمی لازماً صحت مند تنوع ہے؟",
+      "a": "نہیں۔ دوسرے شعبوں کی ترقی کے بغیر بھی اہم شعبے میں روزگار کم ہونے سے ارتکاز گھٹ سکتا ہے۔ صرف HHI میں کمی مضبوط معیشت یا نئے مواقع نہیں بتاتی۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 31"
+    }
+  },
+  "B32": {
+    "pt-PT": {
+      "q": "Se as posições municipais dependem dos pesos, até que ponto é fiável a classificação do IVEEM?",
+      "a": "Os testes mostram estabilidade geral quando alteramos os pesos, mas pequenas diferenças de posição não são certezas. É mais prudente observar grupos de maior e menor vulnerabilidade e compreender as dimensões que explicam cada resultado.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 32"
+    },
+    "en-US": {
+      "q": "If municipal ranks depend on weights, how reliable is the IVEEM ranking?",
+      "a": "Tests show broad stability under alternative weights, but small rank differences should not be treated as certain. It is more prudent to examine groups with higher and lower vulnerability and understand the dimensions behind each result.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 32"
+    },
+    "es": {
+      "q": "Si las posiciones dependen de los pesos, ¿hasta qué punto es fiable la clasificación de IVEEM?",
+      "a": "Las pruebas muestran estabilidad general con pesos alternativos, pero las pequeñas diferencias no son certezas. Es más prudente observar grupos de mayor y menor vulnerabilidad y comprender las dimensiones de cada resultado.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 32"
+    },
+    "fr": {
+      "q": "Si les rangs communaux dépendent des poids, quelle est la fiabilité du classement IVEEM ?",
+      "a": "Les tests montrent une stabilité générale sous d’autres poids, mais de faibles écarts de rang ne sont pas des certitudes. Mieux vaut examiner les groupes de vulnérabilité plus ou moins élevée et les dimensions de chaque résultat.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 32"
+    },
+    "zh": {
+      "q": "市镇排名依赖权重时，IVEEM排名有多可靠？",
+      "a": "检验显示改变权重时总体稳定，但微小排名差异不应被视为确定事实。更稳妥的是观察脆弱性较高和较低的群组并理解各结果背后的维度。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题32"
+    },
+    "hi": {
+      "q": "नगरपालिका रैंक भार पर निर्भर हो तो IVEEM रैंकिंग कितनी विश्वसनीय है?",
+      "a": "वैकल्पिक भारों में सामान्य स्थिरता दिखती है, लेकिन छोटे रैंक अंतर निश्चित नहीं हैं। अधिक और कम संवेदनशील समूह तथा प्रत्येक परिणाम के पीछे आयाम देखें।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 32"
+    },
+    "ar": {
+      "q": "إذا اعتمد ترتيب البلديات على الأوزان، فما موثوقية ترتيب IVEEM؟",
+      "a": "تظهر الاختبارات استقراراً عاماً عند تغيير الأوزان، لكن فروق الرتب الصغيرة ليست يقينية. والأحوط دراسة مجموعات الهشاشة الأعلى والأدنى وفهم الأبعاد وراء كل نتيجة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 32"
+    },
+    "bn": {
+      "q": "পৌর অবস্থান ওজননির্ভর হলে IVEEM র‌্যাঙ্কিং কতটা নির্ভরযোগ্য?",
+      "a": "বিকল্প ওজনে সাধারণ স্থিতিশীলতা দেখা যায়, তবে ছোট অবস্থান পার্থক্য নিশ্চিত নয়। বেশি ও কম ভঙ্গুরতার গোষ্ঠী এবং প্রতিটি ফলের পেছনের মাত্রাগুলি দেখা অধিক সতর্ক পন্থা।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 32"
+    },
+    "id": {
+      "q": "Jika peringkat bergantung pada bobot, seberapa andal peringkat IVEEM?",
+      "a": "Uji menunjukkan stabilitas umum dengan bobot alternatif, tetapi selisih peringkat kecil bukan kepastian. Lebih baik memeriksa kelompok kerentanan tinggi dan rendah serta dimensi di balik tiap hasil.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 32"
+    },
+    "ur": {
+      "q": "بلدیاتی درجے اوزان پر منحصر ہوں تو IVEEM درجہ بندی کتنی قابل اعتماد ہے؟",
+      "a": "متبادل اوزان پر عمومی استحکام دکھتا ہے مگر چھوٹے درجے کے فرق یقینی نہیں۔ زیادہ و کم کمزوری کے گروہ اور ہر نتیجے کے پیچھے ابعاد دیکھنا زیادہ محتاط ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 32"
+    }
+  },
+  "B33": {
+    "pt-PT": {
+      "q": "A concentração do emprego formal equivale à concentração do valor acrescentado e do rendimento?",
+      "a": "Não. Uma indústria pode produzir muito com poucos trabalhadores, outra empregar muitos e produzir menos valor. O HHI mede concentração do emprego formal, não do PIB, rendimento ou bem-estar.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 33"
+    },
+    "en-US": {
+      "q": "Is formal employment concentration equivalent to concentration of value added and income?",
+      "a": "No. One industry may produce much with few workers, another employ many and produce less value. Our HHI measures formal employment concentration, not GDP, income or welfare concentration.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 33"
+    },
+    "es": {
+      "q": "¿La concentración del empleo formal equivale a la del valor añadido y los ingresos?",
+      "a": "No. Una industria puede producir mucho con pocos trabajadores y otra emplear muchos y producir menos valor. HHI mide concentración del empleo formal, no del PIB, ingreso o bienestar.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 33"
+    },
+    "fr": {
+      "q": "La concentration de l’emploi formel équivaut-elle à celle de la valeur ajoutée et du revenu ?",
+      "a": "Non. Une industrie peut produire beaucoup avec peu de travailleurs, une autre employer beaucoup et produire moins de valeur. HHI mesure la concentration de l’emploi formel, non du PIB, du revenu ou du bien-être.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 33"
+    },
+    "zh": {
+      "q": "正规就业集中度等同于增加值和收入集中度吗？",
+      "a": "不等同。某行业可能用少量劳动者创造大量产值，另一行业雇用很多人却创造较少价值。HHI衡量正规就业集中度，而非GDP、收入或福祉集中度。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题33"
+    },
+    "hi": {
+      "q": "क्या औपचारिक रोजगार संकेंद्रण मूल्य वर्धन और आय संकेंद्रण के बराबर है?",
+      "a": "नहीं। एक उद्योग कम श्रमिकों से अधिक उत्पादन कर सकता है, दूसरा अधिक श्रमिकों से कम मूल्य। HHI औपचारिक रोजगार संकेंद्रण मापता है, GDP, आय या कल्याण का नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 33"
+    },
+    "ar": {
+      "q": "هل يساوي تركز العمل الرسمي تركز القيمة المضافة والدخل؟",
+      "a": "لا. قد تنتج صناعة كثيراً بعدد قليل من العمال وأخرى توظف كثيرين وتنتج قيمة أقل. يقيس HHI تركز العمل الرسمي لا الناتج المحلي الإجمالي أو الدخل أو الرفاه.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 33"
+    },
+    "bn": {
+      "q": "আনুষ্ঠানিক কর্মসংস্থান কেন্দ্রীভবন কি মূল্য সংযোজন ও আয়ের কেন্দ্রীভবনের সমান?",
+      "a": "না। একটি শিল্প অল্প শ্রমিকে বেশি উৎপাদন করতে পারে, অন্যটি বেশি শ্রমিকে কম মূল্য। HHI আনুষ্ঠানিক কর্মসংস্থান কেন্দ্রীভবন মাপে, GDP, আয় বা কল্যাণ নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 33"
+    },
+    "id": {
+      "q": "Apakah konsentrasi pekerjaan formal setara dengan konsentrasi nilai tambah dan pendapatan?",
+      "a": "Tidak. Satu industri dapat menghasilkan banyak dengan sedikit pekerja, lainnya mempekerjakan banyak dan menghasilkan nilai lebih rendah. HHI mengukur konsentrasi pekerjaan formal, bukan PDB, pendapatan atau kesejahteraan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 33"
+    },
+    "ur": {
+      "q": "کیا رسمی روزگار کا ارتکاز اضافی قدر اور آمدنی کے ارتکاز کے برابر ہے؟",
+      "a": "نہیں۔ ایک صنعت کم کارکنوں سے زیادہ پیدا کر سکتی ہے، دوسری زیادہ کارکنوں سے کم قدر۔ HHI رسمی روزگار کا ارتکاز ناپتا ہے، GDP، آمدنی یا فلاح کا نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 33"
+    }
+  },
+  "B34": {
+    "pt-PT": {
+      "q": "Estará o IVEEM sobretudo a classificar municípios pela sua dimensão?",
+      "a": "A dimensão pode influenciar componentes, sobretudo concentração e fragilidade fiscal. Incluímos controlos pela dimensão do emprego em parte dos testes, mas isso não elimina todas as diferenças. O efeito continua a ser uma limitação a investigar.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 34"
+    },
+    "en-US": {
+      "q": "Is IVEEM primarily ranking municipalities by size?",
+      "a": "Municipal size can influence components, especially concentration and fiscal fragility. We controlled for employment size in some tests, but this does not eliminate all differences. This effect remains a limitation to investigate.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 34"
+    },
+    "es": {
+      "q": "¿IVEEM clasifica principalmente municipios por tamaño?",
+      "a": "El tamaño puede influir en componentes, especialmente concentración y fragilidad fiscal. Controlamos el tamaño del empleo en parte de las pruebas, pero esto no elimina todas las diferencias. Sigue siendo una limitación que investigar.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 34"
+    },
+    "fr": {
+      "q": "L’IVEEM classe-t-il surtout les communes selon leur taille ?",
+      "a": "La taille peut influencer les composantes, surtout concentration et fragilité budgétaire. Nous avons contrôlé la taille de l’emploi dans certains tests, sans éliminer toutes les différences. Cet effet reste une limite à étudier.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 34"
+    },
+    "zh": {
+      "q": "IVEEM主要是在按市镇规模排名吗？",
+      "a": "规模可能影响部分组成部分，尤其是集中度和财政脆弱性。部分检验控制了就业规模，但未消除所有差异。此效应仍是待研究的局限。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题34"
+    },
+    "hi": {
+      "q": "क्या IVEEM मुख्यतः नगरपालिका आकार से रैंक देता है?",
+      "a": "आकार घटकों, विशेषतः संकेंद्रण और राजकोषीय कमजोरी, को प्रभावित कर सकता है। कुछ परीक्षणों में रोजगार आकार नियंत्रित किया, पर सभी अंतर समाप्त नहीं हुए। यह जाँचने योग्य सीमा है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 34"
+    },
+    "ar": {
+      "q": "هل يصنف IVEEM البلديات أساساً حسب الحجم؟",
+      "a": "قد يؤثر الحجم في المكونات، خصوصاً التركز والهشاشة المالية. وضبطنا حجم العمالة في بعض الاختبارات دون إزالة جميع الفروق. ويظل هذا الأثر قيداً يستحق الدراسة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 34"
+    },
+    "bn": {
+      "q": "IVEEM কি মূলত আকার দিয়ে পৌরসভা শ্রেণিবদ্ধ করে?",
+      "a": "আকার উপাদান, বিশেষত কেন্দ্রীভবন ও রাজস্ব ভঙ্গুরতাকে প্রভাবিত করতে পারে। কিছু পরীক্ষায় কর্মসংস্থানের আকার নিয়ন্ত্রণ করা হয়েছে, তবে সব পার্থক্য দূর হয়নি। এটি তদন্তযোগ্য সীমা।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 34"
+    },
+    "id": {
+      "q": "Apakah IVEEM terutama mengurutkan munisipalitas berdasarkan ukuran?",
+      "a": "Ukuran dapat memengaruhi komponen, terutama konsentrasi dan kerapuhan fiskal. Kami mengontrol ukuran pekerjaan pada sebagian uji, tetapi tidak menghilangkan semua perbedaan. Ini masih keterbatasan yang perlu diteliti.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 34"
+    },
+    "ur": {
+      "q": "کیا IVEEM بنیادی طور پر بلدیات کو حجم کے لحاظ سے درجہ دیتا ہے؟",
+      "a": "حجم اجزا، خصوصاً ارتکاز اور مالیاتی کمزوری، پر اثر ڈال سکتا ہے۔ کچھ جانچ میں روزگار کا حجم کنٹرول کیا مگر تمام فرق ختم نہیں ہوئے۔ یہ اثر مزید تحقیق طلب حد ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 34"
+    }
+  },
+  "B35": {
+    "pt-PT": {
+      "q": "O desempenho em três crises no Paraná garante validade fora da amostra, noutro estado ou período?",
+      "a": "Não. Três crises e um único estado não garantem desempenho semelhante noutras regiões e períodos. Seria necessário repetir os testes com dados independentes, outros estados e novos choques.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 35"
+    },
+    "en-US": {
+      "q": "Does performance in three crises in Paraná guarantee out-of-sample validity elsewhere or later?",
+      "a": "No. Three crises and one state are insufficient to guarantee similar performance in other regions and periods. Tests must be repeated with independent data, other states and new shocks.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 35"
+    },
+    "es": {
+      "q": "¿El desempeño en tres crisis en Paraná garantiza validez fuera de muestra en otro estado o período?",
+      "a": "No. Tres crisis y un único estado no garantizan desempeño semejante en otras regiones y períodos. Deben repetirse pruebas con datos independientes, otros estados y nuevos choques.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 35"
+    },
+    "fr": {
+      "q": "Les performances lors de trois crises au Paraná garantissent-elles la validité hors échantillon ailleurs ou plus tard ?",
+      "a": "Non. Trois crises et un seul État ne garantissent pas des performances similaires ailleurs ou à d’autres périodes. Il faut répéter les tests avec données indépendantes, autres États et nouveaux chocs.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 35"
+    },
+    "zh": {
+      "q": "巴拉那州三次危机的表现能保证样本外效度吗？",
+      "a": "不能。三次危机和一个州不足以保证在其他地区和时期表现相同。需使用独立数据、其他州和新冲击重复检验。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题35"
+    },
+    "hi": {
+      "q": "क्या पराना के तीन संकटों का प्रदर्शन अन्य राज्य या समय में नमूने से बाहर वैधता सुनिश्चित करता है?",
+      "a": "नहीं। तीन संकट और एक राज्य अन्य क्षेत्रों व समय में समान प्रदर्शन की गारंटी नहीं देते। स्वतंत्र डेटा, अन्य राज्यों और नए झटकों पर परीक्षण दोहराने होंगे।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 35"
+    },
+    "ar": {
+      "q": "هل يضمن الأداء في ثلاث أزمات في بارانا الصلاحية خارج العينة في ولاية أو فترة أخرى؟",
+      "a": "لا. ثلاث أزمات وولاية واحدة لا تكفي لضمان أداء مماثل في مناطق وفترات أخرى. يلزم تكرار الاختبارات ببيانات مستقلة وولايات أخرى وصدمات جديدة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 35"
+    },
+    "bn": {
+      "q": "পারানার তিন সংকটের কার্যকারিতা কি অন্য রাজ্য বা সময়ে নমুনার বাইরে বৈধতা নিশ্চিত করে?",
+      "a": "না। তিনটি সংকট ও একটি রাজ্য অন্য অঞ্চল ও সময়ে একই কার্যকারিতা নিশ্চিত করে না। স্বাধীন উপাত্ত, অন্য রাজ্য ও নতুন অভিঘাতে পরীক্ষা পুনরাবৃত্তি দরকার।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 35"
+    },
+    "id": {
+      "q": "Apakah kinerja dalam tiga krisis di Paraná menjamin validitas di luar sampel di negara bagian atau masa lain?",
+      "a": "Tidak. Tiga krisis dan satu negara bagian tidak menjamin kinerja serupa di wilayah dan periode lain. Uji perlu diulang dengan data independen, negara bagian lain dan guncangan baru.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 35"
+    },
+    "ur": {
+      "q": "کیا پارانا کے تین بحرانوں میں کارکردگی دوسرے صوبے یا دور میں نمونے سے باہر صحت کی ضمانت ہے؟",
+      "a": "نہیں۔ تین بحران اور ایک ریاست دوسرے علاقوں اور ادوار میں یکساں کارکردگی کی ضمانت نہیں۔ آزاد ڈیٹا، دوسری ریاستوں اور نئے جھٹکوں پر جانچ دہرانا ضروری ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 35"
+    }
+  },
+  "B36": {
+    "pt-PT": {
+      "q": "Porquê escolher CP: hipótese económica ou preferência pela diversificação?",
+      "a": "A hipótese é que a dependência de poucos setores pode amplificar os efeitos de um choque específico. A literatura de diversificação e o mecanismo de carteira justificam a ideia. A concentração não implica automaticamente ineficiência ou perda futura.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 36"
+    },
+    "en-US": {
+      "q": "Why choose CP: an economic hypothesis or preference for diversification?",
+      "a": "The hypothesis is that reliance on few sectors can amplify a specific shock. Diversification literature and the portfolio mechanism support this idea. Concentration does not automatically imply inefficiency or future loss.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 36"
+    },
+    "es": {
+      "q": "¿Por qué elegir CP: hipótesis económica o preferencia por diversificar?",
+      "a": "La hipótesis es que depender de pocos sectores puede amplificar un choque específico. La literatura sobre diversificación y el mecanismo de cartera apoyan la idea. Concentración no implica automáticamente ineficiencia ni pérdida futura.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 36"
+    },
+    "fr": {
+      "q": "Pourquoi choisir CP : hypothèse économique ou préférence pour la diversification ?",
+      "a": "L’hypothèse est que dépendre de peu de secteurs peut amplifier un choc spécifique. La littérature sur la diversification et le mécanisme de portefeuille soutiennent cette idée. La concentration n’implique pas automatiquement inefficacité ou perte future.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 36"
+    },
+    "zh": {
+      "q": "为何选择CP：经济假设还是偏好多样化？",
+      "a": "假设是依赖少数行业可能放大特定冲击。多样化文献与投资组合机制支持这一想法。集中并不自动意味着低效率或未来损失。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题36"
+    },
+    "hi": {
+      "q": "CP क्यों चुना: आर्थिक परिकल्पना या विविधीकरण की पसंद?",
+      "a": "परिकल्पना यह है कि कुछ क्षेत्रों पर निर्भरता विशिष्ट झटके के प्रभाव बढ़ा सकती है। विविधीकरण साहित्य और पोर्टफोलियो तंत्र इसका समर्थन करते हैं। संकेंद्रण स्वतः अक्षमता या भावी हानि नहीं है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 36"
+    },
+    "ar": {
+      "q": "لماذا اختيار CP: فرضية اقتصادية أم تفضيل التنويع؟",
+      "a": "الفرضية أن الاعتماد على قطاعات قليلة قد يضخم آثار صدمة محددة. وتدعم أدبيات التنويع وآلية المحفظة الفكرة. ولا يعني التركز تلقائياً عدم الكفاءة أو خسارة مستقبلية.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 36"
+    },
+    "bn": {
+      "q": "CP কেন বেছে নেওয়া হলো: অর্থনৈতিক অনুমান নাকি বৈচিত্র্যের পছন্দ?",
+      "a": "অনুমান হলো অল্প খাতের নির্ভরতা নির্দিষ্ট অভিঘাত বাড়াতে পারে। বৈচিত্র্য সাহিত্য ও পোর্টফোলিও প্রক্রিয়া ধারণাকে সমর্থন করে। কেন্দ্রীভবন স্বয়ংক্রিয়ভাবে অদক্ষতা বা ভবিষ্যৎ ক্ষতি নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 36"
+    },
+    "id": {
+      "q": "Mengapa memilih CP: hipotesis ekonomi atau preferensi diversifikasi?",
+      "a": "Hipotesisnya adalah ketergantungan pada sedikit sektor dapat memperbesar guncangan tertentu. Literatur diversifikasi dan mekanisme portofolio mendukungnya. Konsentrasi tidak otomatis berarti inefisiensi atau kerugian mendatang.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 36"
+    },
+    "ur": {
+      "q": "CP کیوں چنا: معاشی مفروضہ یا تنوع کی ترجیح؟",
+      "a": "مفروضہ ہے چند شعبوں پر انحصار مخصوص جھٹکے کا اثر بڑھا سکتا ہے۔ تنوع کا علمی ادب اور پورٹ فولیو کا عمل اس خیال کی تائید کرتے ہیں۔ ارتکاز خود بخود نااہلی یا مستقبل کا نقصان نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 36"
+    }
+  },
+  "B37": {
+    "pt-PT": {
+      "q": "Receitas tributárias próprias baixas são necessariamente fragilidade, mesmo com transferências estáveis?",
+      "a": "Não. Um município pode arrecadar pouco por conta própria e receber transferências estáveis que sustentem serviços. A FF aproxima baixa autonomia tributária relativa, não mede diretamente insolvência ou capacidade total de enfrentar crises.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 37"
+    },
+    "en-US": {
+      "q": "Is low own-tax revenue necessarily fragility, even with stable transfers?",
+      "a": "Not necessarily. A municipality may collect little itself and receive stable transfers sustaining services. FF approximates low relative tax autonomy, not directly insolvency or total capacity to withstand crises.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 37"
+    },
+    "es": {
+      "q": "¿Bajos ingresos tributarios propios son necesariamente fragilidad aun con transferencias estables?",
+      "a": "No necesariamente. Un municipio puede recaudar poco y recibir transferencias estables que sostengan servicios. FF aproxima baja autonomía tributaria relativa, no mide directamente insolvencia ni capacidad total de afrontar crisis.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 37"
+    },
+    "fr": {
+      "q": "De faibles recettes fiscales propres constituent-elles nécessairement une fragilité malgré des transferts stables ?",
+      "a": "Pas nécessairement. Une commune peut percevoir peu elle-même et recevoir des transferts stables soutenant ses services. FF approxime une faible autonomie fiscale relative, non l’insolvabilité ou toute la capacité à faire face aux crises.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 37"
+    },
+    "zh": {
+      "q": "即使转移支付稳定，低自有税收收入也必然意味着脆弱性吗？",
+      "a": "不一定。市镇可能自有税收较少但获得稳定转移支付以维持服务。FF近似衡量低相对税收自主性，不直接衡量资不抵债或应对危机的全部能力。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题37"
+    },
+    "hi": {
+      "q": "स्थिर हस्तांतरण के बावजूद कम स्वयं का कर राजस्व जरूरी कमजोरी है?",
+      "a": "जरूरी नहीं। नगरपालिका स्वयं कम राजस्व जुटाकर स्थिर हस्तांतरण से सेवाएँ चला सकती है। FF कम सापेक्ष कर स्वायत्तता का अनुमान है, सीधे दिवालियापन या संकट क्षमता का नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 37"
+    },
+    "ar": {
+      "q": "هل انخفاض الإيرادات الضريبية الذاتية هشاشة بالضرورة رغم التحويلات المستقرة؟",
+      "a": "ليس بالضرورة. قد تجمع بلدية القليل ذاتياً وتتلقى تحويلات مستقرة تدعم الخدمات. ويقارب FF انخفاض الاستقلالية الضريبية النسبية، لا الإعسار أو القدرة الكاملة على مواجهة الأزمات مباشرة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 37"
+    },
+    "bn": {
+      "q": "স্থিতিশীল হস্তান্তর থাকলেও কম নিজস্ব কর রাজস্ব কি অপরিহার্যভাবে ভঙ্গুরতা?",
+      "a": "অপরিহার্য নয়। পৌরসভা নিজে কম সংগ্রহ করে স্থিতিশীল হস্তান্তরে সেবা চালাতে পারে। FF কম আপেক্ষিক কর স্বায়ত্তশাসনের আনুমানিক পরিমাপ, সরাসরি দেউলিয়াত্ব বা পূর্ণ সংকট মোকাবিলা ক্ষমতা নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 37"
+    },
+    "id": {
+      "q": "Apakah pendapatan pajak sendiri rendah pasti kerapuhan meski transfer stabil?",
+      "a": "Belum tentu. Munisipalitas dapat memungut sedikit sendiri dan menerima transfer stabil yang menopang layanan. FF mendekati otonomi pajak relatif rendah, bukan langsung insolvensi atau seluruh kapasitas menghadapi krisis.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 37"
+    },
+    "ur": {
+      "q": "مستحکم منتقلیوں کے باوجود کم اپنی ٹیکس آمدنی لازماً کمزوری ہے؟",
+      "a": "ضروری نہیں۔ بلدیہ خود کم وصول کرکے مستحکم منتقلیوں سے خدمات چلا سکتی ہے۔ FF کم نسبتی ٹیکس خودمختاری کا اندازہ ہے، براہ راست دیوالیہ پن یا بحران سے نمٹنے کی مکمل صلاحیت نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 37"
+    }
+  },
+  "B38": {
+    "pt-PT": {
+      "q": "Porquê considerar FF um pilar se as transferências fiscais podem proteger o município?",
+      "a": "A dependência de recursos de outras esferas pode ser relevante nas finanças municipais, mas as transferências também podem proteger o município. A FF é uma aproximação limitada: não demonstra que receber transferências seja negativo.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 38"
+    },
+    "en-US": {
+      "q": "Why is FF a pillar if fiscal transfers can protect municipalities?",
+      "a": "Dependence on resources from other levels of government may matter for municipal finances, but transfers can also protect municipalities. FF is a limited proxy: it does not demonstrate that receiving transfers is bad.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 38"
+    },
+    "es": {
+      "q": "¿Por qué FF es un pilar si las transferencias fiscales pueden proteger al municipio?",
+      "a": "Depender de recursos de otros niveles de gobierno puede ser relevante, pero las transferencias también protegen. FF es una aproximación limitada: no demuestra que recibir transferencias sea negativo.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 38"
+    },
+    "fr": {
+      "q": "Pourquoi FF est-elle un pilier si les transferts peuvent protéger les communes ?",
+      "a": "La dépendance à d’autres niveaux de gouvernement peut compter pour les finances communales, mais les transferts peuvent aussi protéger. FF est une approximation limitée : elle ne démontre pas que recevoir des transferts soit négatif.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 38"
+    },
+    "zh": {
+      "q": "既然财政转移支付可能保护市镇，为什么FF是一个支柱？",
+      "a": "对其他政府层级资源的依赖可能与市镇财政有关，但转移支付也可能提供保护。FF是有限的代理测度，并未证明接受转移支付是坏事。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题38"
+    },
+    "hi": {
+      "q": "यदि वित्तीय हस्तांतरण नगरपालिका की रक्षा कर सकते हैं तो FF स्तंभ क्यों है?",
+      "a": "अन्य सरकारी स्तरों के संसाधनों पर निर्भरता नगरपालिका वित्त में महत्वपूर्ण हो सकती है, पर हस्तांतरण रक्षा भी कर सकते हैं। FF सीमित प्रॉक्सी है; हस्तांतरण प्राप्त करना बुरा है, यह सिद्ध नहीं करता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 38"
+    },
+    "ar": {
+      "q": "لماذا FF ركيزة إذا كانت التحويلات المالية قد تحمي البلدية؟",
+      "a": "قد يكون الاعتماد على موارد مستويات حكومية أخرى مهماً للمالية البلدية، لكن التحويلات قد توفر الحماية أيضاً. وFF مقياس تقريبي محدود لا يثبت أن تلقي التحويلات سيئ.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 38"
+    },
+    "bn": {
+      "q": "রাজস্ব হস্তান্তর পৌরসভাকে সুরক্ষা দিলে FF স্তম্ভ কেন?",
+      "a": "অন্য সরকার স্তরের সম্পদের ওপর নির্ভরতা পৌর অর্থে গুরুত্বপূর্ণ হতে পারে, তবে হস্তান্তর সুরক্ষাও দিতে পারে। FF সীমিত প্রক্সি; হস্তান্তর পাওয়া খারাপ প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 38"
+    },
+    "id": {
+      "q": "Mengapa FF menjadi pilar jika transfer fiskal dapat melindungi munisipalitas?",
+      "a": "Ketergantungan pada sumber daya tingkat pemerintahan lain dapat relevan bagi keuangan munisipalitas, tetapi transfer juga dapat melindungi. FF proksi terbatas: tidak membuktikan menerima transfer itu buruk.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 38"
+    },
+    "ur": {
+      "q": "مالیاتی منتقلیاں بلدیہ کی حفاظت کر سکتی ہیں تو FF ستون کیوں ہے؟",
+      "a": "حکومت کی دوسری سطحوں کے وسائل پر انحصار بلدیاتی مالیات میں اہم ہو سکتا ہے مگر منتقلیاں حفاظت بھی کر سکتی ہیں۔ FF محدود تقریبی پیمائش ہے؛ منتقلی وصول کرنا برا ثابت نہیں کرتی۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 38"
+    }
+  },
+  "B39": {
+    "pt-PT": {
+      "q": "O HHI mede risco se ignora a covariância dos choques entre setores?",
+      "a": "Não mede o risco completo. Dois municípios com o mesmo HHI podem reagir diferentemente se os setores forem afetados em conjunto ou separadamente. O HHI mede concentração das proporções de emprego; avaliar risco exige analisar também a covariação setorial.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 39"
+    },
+    "en-US": {
+      "q": "Does HHI measure risk if it ignores covariance of shocks across sectors?",
+      "a": "It does not measure full risk. Municipalities with the same HHI may react differently if sectors are affected jointly or separately. HHI measures concentration of employment shares; risk analysis must also examine sectoral covariation.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 39"
+    },
+    "es": {
+      "q": "¿HHI mide riesgo si ignora la covarianza de choques entre sectores?",
+      "a": "No mide el riesgo completo. Dos municipios con igual HHI pueden reaccionar de forma distinta si sus sectores son afectados juntos o por separado. HHI mide concentración de participaciones de empleo; analizar riesgo exige considerar covariación sectorial.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 39"
+    },
+    "fr": {
+      "q": "HHI mesure-t-il le risque s’il ignore la covariance des chocs entre secteurs ?",
+      "a": "Il ne mesure pas le risque complet. Deux communes avec le même HHI peuvent réagir différemment si les secteurs sont touchés ensemble ou séparément. HHI mesure la concentration des parts d’emploi ; étudier le risque exige d’examiner la covariation sectorielle.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 39"
+    },
+    "zh": {
+      "q": "HHI忽略行业冲击协方差，还能衡量风险吗？",
+      "a": "它不能衡量完整风险。HHI相同的市镇可能因行业同时或分别受冲击而反应不同。HHI衡量就业占比集中度；风险研究还需要考察行业协变。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题39"
+    },
+    "hi": {
+      "q": "यदि HHI क्षेत्रों के झटकों की सहविचरणता नहीं देखता तो क्या जोखिम मापता है?",
+      "a": "पूरा जोखिम नहीं। समान HHI वाली दो नगरपालिकाएँ अलग प्रतिक्रिया दे सकती हैं यदि क्षेत्र साथ या अलग प्रभावित हों। HHI रोजगार हिस्सों का संकेंद्रण मापता है; जोखिम जाँच में क्षेत्रगत सहविचरण भी चाहिए।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 39"
+    },
+    "ar": {
+      "q": "هل يقيس HHI المخاطر إذا تجاهل تغاير الصدمات بين القطاعات؟",
+      "a": "لا يقيس المخاطر كاملة. قد تستجيب بلديتان لهما HHI نفسه بشكل مختلف إذا تأثرت القطاعات معاً أو منفصلة. يقيس HHI تركز حصص العمل؛ ويتطلب تحليل المخاطر دراسة التغاير القطاعي أيضاً.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 39"
+    },
+    "bn": {
+      "q": "খাতের অভিঘাতের সহভেদ উপেক্ষা করলে HHI কি ঝুঁকি মাপে?",
+      "a": "পূর্ণ ঝুঁকি নয়। একই HHI-যুক্ত দুই পৌরসভা ভিন্ন প্রতিক্রিয়া দিতে পারে যদি খাতগুলি একসঙ্গে বা আলাদা প্রভাবিত হয়। HHI কর্মসংস্থান অংশের কেন্দ্রীভবন মাপে; ঝুঁকি বিশ্লেষণে খাতগত সহভেদও দরকার।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 39"
+    },
+    "id": {
+      "q": "Apakah HHI mengukur risiko jika mengabaikan kovarians guncangan antarsektor?",
+      "a": "Tidak mengukur risiko penuh. Dua munisipalitas dengan HHI sama dapat bereaksi berbeda jika sektor terdampak bersama atau terpisah. HHI mengukur konsentrasi porsi pekerjaan; analisis risiko juga memerlukan kovariasi sektoral.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 39"
+    },
+    "ur": {
+      "q": "کیا HHI خطرہ ناپتا ہے اگر شعبوں کے جھٹکوں کا مشترک تغیر نظرانداز کرے؟",
+      "a": "مکمل خطرہ نہیں۔ برابر HHI والی دو بلدیات کا ردعمل مختلف ہو سکتا ہے اگر شعبے ساتھ یا الگ متاثر ہوں۔ HHI روزگار کے حصوں کا ارتکاز ناپتا ہے؛ خطرے کے تجزیے میں شعبہ جاتی مشترک تغیر بھی چاہیے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 39"
+    }
+  },
+  "B40": {
+    "pt-PT": {
+      "q": "O município administrativo é a unidade económica adequada quando há deslocações diárias e integração regional?",
+      "a": "Nem sempre. Pessoas podem residir num município e trabalhar noutro; empresas podem depender de fornecedores de outras cidades. Usámos municípios pela disponibilidade de dados, mas futuras investigações podem considerar regiões económicas integradas.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 40"
+    },
+    "en-US": {
+      "q": "Is the administrative municipality the right economic unit given commuting and regional integration?",
+      "a": "Not always. People may live in one municipality and work in another; firms may depend on suppliers elsewhere. We used municipalities because data are available at that scale, but future research could consider integrated economic regions.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 40"
+    },
+    "es": {
+      "q": "¿El municipio administrativo es la unidad económica adecuada con desplazamientos diarios e integración regional?",
+      "a": "No siempre. Personas pueden residir en un municipio y trabajar en otro; empresas pueden depender de proveedores de otras ciudades. Usamos municipios por disponibilidad de datos, pero futuras investigaciones podrían considerar regiones económicas integradas.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 40"
+    },
+    "fr": {
+      "q": "La commune administrative est-elle la bonne unité économique avec les déplacements domicile-travail et l’intégration régionale ?",
+      "a": "Pas toujours. Les personnes peuvent vivre dans une commune et travailler ailleurs ; les entreprises dépendre de fournisseurs d’autres villes. Nous avons retenu les communes pour la disponibilité des données, mais de futures recherches pourraient étudier des régions économiques intégrées.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 40"
+    },
+    "zh": {
+      "q": "存在通勤和区域融合时，行政市镇是否是适当经济单位？",
+      "a": "不一定。人们可能居住在一个市镇而在另一个工作，企业也可能依赖其他城市供应商。因数据可得性使用市镇，但未来研究可考虑一体化经济区域。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题40"
+    },
+    "hi": {
+      "q": "दैनिक आवागमन और क्षेत्रीय एकीकरण में प्रशासनिक नगरपालिका सही आर्थिक इकाई है?",
+      "a": "हमेशा नहीं। लोग एक नगरपालिका में रहकर दूसरी में काम कर सकते हैं; कंपनियाँ अन्य शहरों के आपूर्तिकर्ताओं पर निर्भर हो सकती हैं। डेटा उपलब्धता के कारण नगरपालिकाएँ लीं; भविष्य में एकीकृत आर्थिक क्षेत्र देख सकते हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 40"
+    },
+    "ar": {
+      "q": "هل البلدية الإدارية هي الوحدة الاقتصادية المناسبة مع التنقل اليومي والتكامل الإقليمي؟",
+      "a": "ليس دائماً. قد يسكن الناس بلدية ويعملون في أخرى، وتعتمد الشركات على موردين في مدن أخرى. استخدمنا البلديات لتوفر البيانات لكن يمكن مستقبلاً دراسة مناطق اقتصادية متكاملة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 40"
+    },
+    "bn": {
+      "q": "দৈনিক যাতায়াত ও আঞ্চলিক সংযোগে প্রশাসনিক পৌরসভা কি সঠিক অর্থনৈতিক একক?",
+      "a": "সব সময় নয়। মানুষ এক পৌরসভায় বাস করে অন্যটিতে কাজ করতে পারে; প্রতিষ্ঠান অন্য শহরের সরবরাহকারীর ওপর নির্ভর করতে পারে। উপাত্তের প্রাপ্যতায় পৌরসভা ব্যবহার করেছি, ভবিষ্যৎ গবেষণায় সমন্বিত অর্থনৈতিক অঞ্চল দেখা যায়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 40"
+    },
+    "id": {
+      "q": "Apakah munisipalitas administratif merupakan unit ekonomi tepat dengan komuter dan integrasi regional?",
+      "a": "Tidak selalu. Orang dapat tinggal di satu munisipalitas dan bekerja di lainnya; perusahaan bisa bergantung pada pemasok di kota lain. Kami memakai munisipalitas karena ketersediaan data, tetapi riset mendatang dapat mempertimbangkan wilayah ekonomi terintegrasi.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 40"
+    },
+    "ur": {
+      "q": "روزانہ آمدورفت اور علاقائی انضمام میں انتظامی بلدیہ صحیح معاشی اکائی ہے؟",
+      "a": "ہمیشہ نہیں۔ لوگ ایک بلدیہ میں رہ اور دوسری میں کام کر سکتے ہیں؛ کمپنیاں دوسرے شہروں کے سپلائرز پر منحصر ہو سکتی ہیں۔ ڈیٹا کی دستیابی کی وجہ سے بلدیات استعمال کیں؛ آئندہ تحقیق مربوط معاشی علاقوں کو دیکھ سکتی ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 40"
+    }
+  }
+});
