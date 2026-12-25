@@ -4536,3 +4536,994 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M068": {
+    "pt-PT": {
+      "q": "Que dados posso descarregar?",
+      "a": "Pontuações agregadas, sinalizadores, dicionário e manifesto; CSV completo, JSON e exportações de consultas. Os dados brutos setoriais e fiscais não são distribuídos.",
+      "objection": "Consulte a licença."
+    },
+    "en-US": {
+      "q": "What data can I download?",
+      "a": "Aggregate scores, flags, dictionary and manifest; full CSV, JSON and query exports. Raw sectoral and fiscal data are not distributed.",
+      "objection": "Check the license."
+    },
+    "es": {
+      "q": "¿Qué datos puedo descargar?",
+      "a": "Puntuaciones agregadas, alertas, diccionario y manifiesto; CSV completo, JSON y exportaciones de consultas. No se distribuyen datos sectoriales y fiscales brutos.",
+      "objection": "Consulte la licencia."
+    },
+    "fr": {
+      "q": "Quelles données puis-je télécharger ?",
+      "a": "Scores agrégés, signalements, dictionnaire et manifeste ; CSV complet, JSON et exports des consultations. Les données sectorielles et fiscales brutes ne sont pas distribuées.",
+      "objection": "Consultez la licence."
+    },
+    "zh": {
+      "q": "我可以下载哪些数据？",
+      "a": "汇总得分、数据标记、字典和清单；完整CSV、JSON及查询导出。不分发原始行业和财政数据。",
+      "objection": "请查阅许可证。"
+    },
+    "hi": {
+      "q": "मैं कौन-सा डेटा डाउनलोड कर सकता हूँ?",
+      "a": "समग्र स्कोर, चेतावनी चिह्न, शब्दकोश और मैनिफेस्ट; पूर्ण CSV, JSON और खोज निर्यात। कच्चा क्षेत्रगत और राजकोषीय डेटा वितरित नहीं है।",
+      "objection": "लाइसेंस देखें।"
+    },
+    "ar": {
+      "q": "ما البيانات التي يمكنني تنزيلها؟",
+      "a": "الدرجات المجمعة وعلامات التنبيه والقاموس والبيان؛ وملفات CSV الكاملة وJSON وتصدير الاستعلامات. ولا توزع البيانات القطاعية والمالية الخام.",
+      "objection": "راجع الترخيص."
+    },
+    "bn": {
+      "q": "কোন উপাত্ত ডাউনলোড করতে পারি?",
+      "a": "সমষ্টিগত স্কোর, সতর্কতা চিহ্ন, অভিধান ও ম্যানিফেস্ট; সম্পূর্ণ CSV, JSON ও অনুসন্ধান রপ্তানি। মূল খাতগত ও রাজস্ব উপাত্ত বিতরণ করা হয় না।",
+      "objection": "লাইসেন্স দেখুন।"
+    },
+    "id": {
+      "q": "Data apa yang dapat saya unduh?",
+      "a": "Skor agregat, penanda, kamus dan manifes; CSV lengkap, JSON dan ekspor pencarian. Data mentah sektoral dan fiskal tidak didistribusikan.",
+      "objection": "Periksa lisensi."
+    },
+    "ur": {
+      "q": "میں کون سا ڈیٹا ڈاؤن لوڈ کر سکتا ہوں؟",
+      "a": "مجموعی اسکور، انتباہی نشانات، لغت اور مینی فیسٹ؛ مکمل CSV، JSON اور تلاش کی برآمدات۔ خام شعبہ جاتی اور مالیاتی ڈیٹا تقسیم نہیں کیا جاتا۔",
+      "objection": "لائسنس دیکھیں۔"
+    }
+  },
+  "M069": {
+    "pt-PT": {
+      "q": "Os dados estão abertos a qualquer utilização?",
+      "a": "Acesso e análise gratuitos segundo a licença v1.0. Não é uma licença aberta geral de redistribuição; as condições das fontes continuam aplicáveis.",
+      "objection": "O acesso público não significa redistribuição irrestrita."
+    },
+    "en-US": {
+      "q": "Are the data open for any use?",
+      "a": "Free access and analysis under license v1.0. It is not a general open redistribution license; source conditions still apply.",
+      "objection": "Public access does not mean unrestricted redistribution."
+    },
+    "es": {
+      "q": "¿Los datos están abiertos para cualquier uso?",
+      "a": "Acceso y análisis gratuitos según licencia v1.0. No es una licencia abierta general de redistribución; siguen aplicándose las condiciones de las fuentes.",
+      "objection": "Acceso público no significa redistribución irrestricta."
+    },
+    "fr": {
+      "q": "Les données sont-elles ouvertes à tout usage ?",
+      "a": "Accès et analyse gratuits selon la licence v1.0. Ce n’est pas une licence générale de redistribution ouverte ; les conditions des sources continuent de s’appliquer.",
+      "objection": "L’accès public ne signifie pas redistribution sans restriction."
+    },
+    "zh": {
+      "q": "数据可以用于任何用途吗？",
+      "a": "依据许可证v1.0可免费访问和分析。这不是通用的开放再分发许可；数据来源条件仍然适用。",
+      "objection": "公开访问不等于不受限制的再分发。"
+    },
+    "hi": {
+      "q": "क्या डेटा किसी भी उपयोग के लिए खुला है?",
+      "a": "लाइसेंस v1.0 के अनुसार पहुँच और विश्लेषण निःशुल्क हैं। यह सामान्य खुला पुनर्वितरण लाइसेंस नहीं है; स्रोतों की शर्तें लागू हैं।",
+      "objection": "सार्वजनिक पहुँच का मतलब अप्रतिबंधित पुनर्वितरण नहीं।"
+    },
+    "ar": {
+      "q": "هل البيانات مفتوحة لأي استخدام؟",
+      "a": "الوصول والتحليل مجانيان وفق الترخيص v1.0. وليس ترخيصاً عاماً مفتوحاً لإعادة التوزيع؛ وتظل شروط المصادر سارية.",
+      "objection": "الوصول العام لا يعني إعادة توزيع بلا قيود."
+    },
+    "bn": {
+      "q": "উপাত্ত কি যেকোনো ব্যবহারের জন্য উন্মুক্ত?",
+      "a": "লাইসেন্স v1.0 অনুযায়ী বিনামূল্যে প্রবেশ ও বিশ্লেষণ করা যায়। এটি সাধারণ উন্মুক্ত পুনর্বণ্টন লাইসেন্স নয়; উৎসের শর্ত প্রযোজ্য।",
+      "objection": "সর্বজনীন প্রবেশ মানে সীমাহীন পুনর্বণ্টন নয়।"
+    },
+    "id": {
+      "q": "Apakah data terbuka untuk penggunaan apa pun?",
+      "a": "Akses dan analisis gratis sesuai lisensi v1.0. Ini bukan lisensi terbuka umum untuk redistribusi; ketentuan sumber tetap berlaku.",
+      "objection": "Akses publik tidak berarti redistribusi tanpa batas."
+    },
+    "ur": {
+      "q": "کیا ڈیٹا کسی بھی استعمال کے لیے کھلا ہے؟",
+      "a": "لائسنس v1.0 کے مطابق رسائی اور تجزیہ مفت ہیں۔ یہ عمومی کھلا دوبارہ تقسیم کا لائسنس نہیں؛ ماخذ کی شرائط برقرار ہیں۔",
+      "objection": "عوامی رسائی کا مطلب غیر محدود دوبارہ تقسیم نہیں۔"
+    }
+  },
+  "M070": {
+    "pt-PT": {
+      "q": "Como citar o IVEEM num artigo?",
+      "a": "A secção Dados fornece uma referência com Lucas Luft, título, ano 2026, URL e data de acesso. O botão Copiar referência inclui a versão técnica.",
+      "objection": "Registe o recorte utilizado."
+    },
+    "en-US": {
+      "q": "How do I cite IVEEM in a paper?",
+      "a": "The Data section provides a reference with Lucas Luft, title, year 2026, URL and access date. The Copy reference button includes the technical version.",
+      "objection": "Record the scope used."
+    },
+    "es": {
+      "q": "¿Cómo citar IVEEM en un artículo?",
+      "a": "La sección Datos ofrece una referencia con Lucas Luft, título, año 2026, URL y fecha de acceso. El botón Copiar referencia incluye la versión técnica.",
+      "objection": "Registre el recorte utilizado."
+    },
+    "fr": {
+      "q": "Comment citer l’IVEEM dans un article ?",
+      "a": "La section Données fournit une référence avec Lucas Luft, titre, année 2026, URL et date d’accès. Le bouton Copier la référence inclut la version technique.",
+      "objection": "Indiquez le périmètre utilisé."
+    },
+    "zh": {
+      "q": "如何在论文中引用IVEEM？",
+      "a": "数据页面提供包含Lucas Luft、标题、年份2026、URL和访问日期的参考文献。复制参考文献按钮包含技术版本。",
+      "objection": "应记录所用数据范围。"
+    },
+    "hi": {
+      "q": "शोध लेख में IVEEM कैसे उद्धृत करें?",
+      "a": "डेटा अनुभाग Lucas Luft, शीर्षक, वर्ष 2026, URL और पहुँच तिथि वाला संदर्भ देता है। संदर्भ कॉपी बटन में तकनीकी संस्करण शामिल है।",
+      "objection": "उपयोग किया गया दायरा दर्ज करें।"
+    },
+    "ar": {
+      "q": "كيف أستشهد بـIVEEM في مقال؟",
+      "a": "يوفر قسم البيانات مرجعاً يتضمن Lucas Luft والعنوان وسنة 2026 وURL وتاريخ الوصول. ويتضمن زر نسخ المرجع الإصدار التقني.",
+      "objection": "سجل النطاق المستخدم."
+    },
+    "bn": {
+      "q": "প্রবন্ধে IVEEM কীভাবে উদ্ধৃত করব?",
+      "a": "উপাত্ত বিভাগ Lucas Luft, শিরোনাম, 2026 সাল, URL ও প্রবেশের তারিখসহ সূত্র দেয়। সূত্র কপি বোতামে প্রযুক্তিগত সংস্করণ রয়েছে।",
+      "objection": "ব্যবহৃত পরিধি নথিভুক্ত করুন।"
+    },
+    "id": {
+      "q": "Bagaimana mengutip IVEEM dalam artikel?",
+      "a": "Bagian Data menyediakan referensi dengan Lucas Luft, judul, tahun 2026, URL dan tanggal akses. Tombol Salin referensi mencakup versi teknis.",
+      "objection": "Catat cakupan yang digunakan."
+    },
+    "ur": {
+      "q": "مضمون میں IVEEM کا حوالہ کیسے دیں؟",
+      "a": "ڈیٹا سیکشن Lucas Luft، عنوان، سال 2026، URL اور رسائی کی تاریخ سمیت حوالہ دیتا ہے۔ حوالہ نقل کرنے کا بٹن تکنیکی نسخہ شامل کرتا ہے۔",
+      "objection": "استعمال شدہ دائرہ درج کریں۔"
+    }
+  },
+  "M071": {
+    "pt-PT": {
+      "q": "O código e os dados são totalmente reproduzíveis?",
+      "a": "As pontuações e a documentação permitem verificar a agregação e a consistência parcial. A reprodução integral a partir dos dados primários continua em revisão.",
+      "objection": "Reproduzir o agregado não é reproduzir todo o processo."
+    },
+    "en-US": {
+      "q": "Are the code and data fully reproducible?",
+      "a": "Scores and documentation enable verification of aggregation and partial consistency. Full reproduction from primary inputs remains under review.",
+      "objection": "Reproducing the aggregate is not reproducing the whole process."
+    },
+    "es": {
+      "q": "¿El código y los datos son totalmente reproducibles?",
+      "a": "Las puntuaciones y documentación permiten comprobar la agregación y la consistencia parcial. La reproducción integral desde insumos primarios sigue en revisión.",
+      "objection": "Reproducir el agregado no es reproducir todo el proceso."
+    },
+    "fr": {
+      "q": "Le code et les données sont-ils entièrement reproductibles ?",
+      "a": "Les scores et la documentation permettent de vérifier l’agrégation et une cohérence partielle. La reproduction intégrale à partir des données primaires reste en révision.",
+      "objection": "Reproduire l’agrégat ne revient pas à reproduire tout le processus."
+    },
+    "zh": {
+      "q": "代码和数据完全可复现吗？",
+      "a": "得分和文档可用于核查聚合及部分一致性。基于原始资料的完整复现仍在审核中。",
+      "objection": "复现综合得分不等于复现整个过程。"
+    },
+    "hi": {
+      "q": "क्या कोड और डेटा पूरी तरह पुनरुत्पाद्य हैं?",
+      "a": "स्कोर और दस्तावेज़ समूहन और आंशिक संगति की जाँच की अनुमति देते हैं। प्राथमिक इनपुट से पूर्ण पुनरुत्पादन अभी समीक्षा में है।",
+      "objection": "समग्र मान दोहराना पूरी प्रक्रिया दोहराना नहीं है।"
+    },
+    "ar": {
+      "q": "هل الشيفرة والبيانات قابلة لإعادة الإنتاج بالكامل؟",
+      "a": "تسمح الدرجات والوثائق بالتحقق من التجميع والاتساق الجزئي. ولا تزال إعادة الإنتاج الكاملة من المدخلات الأولية قيد المراجعة.",
+      "objection": "إعادة إنتاج القيمة المجمعة لا تعني إعادة إنتاج العملية بأكملها."
+    },
+    "bn": {
+      "q": "কোড ও উপাত্ত কি সম্পূর্ণ পুনরুৎপাদনযোগ্য?",
+      "a": "স্কোর ও নথি দিয়ে সমষ্টিকরণ ও আংশিক সঙ্গতি যাচাই করা যায়। মূল উপাত্ত থেকে সম্পূর্ণ পুনরুৎপাদন এখনও পর্যালোচনাধীন।",
+      "objection": "সমষ্টিগত মান পুনরুৎপাদন পুরো প্রক্রিয়া পুনরুৎপাদন নয়।"
+    },
+    "id": {
+      "q": "Apakah kode dan data sepenuhnya dapat direproduksi?",
+      "a": "Skor dan dokumentasi memungkinkan verifikasi agregasi dan konsistensi parsial. Reproduksi penuh dari input primer masih ditinjau.",
+      "objection": "Mereproduksi agregat tidak berarti mereproduksi seluruh proses."
+    },
+    "ur": {
+      "q": "کیا کوڈ اور ڈیٹا مکمل طور پر قابل تکرار ہیں؟",
+      "a": "اسکور اور دستاویزات تجمیع اور جزوی مطابقت کی تصدیق ممکن بناتے ہیں۔ بنیادی مواد سے مکمل تکرار ابھی زیر جائزہ ہے۔",
+      "objection": "مجموعی قدر دہرانا پورا عمل دہرانا نہیں۔"
+    }
+  },
+  "M072": {
+    "pt-PT": {
+      "q": "Porque existem dados em falta?",
+      "a": "Em 2008, Farol, Nova Prata do Iguaçu e Pato Branco têm classificação CNAE incompleta. CP, BSOF, DEXT e IVEEM indisponíveis; FF calculável.",
+      "objection": "A ausência não equivale a zero."
+    },
+    "en-US": {
+      "q": "Why are there missing data?",
+      "a": "In 2008, Farol, Nova Prata do Iguaçu and Pato Branco have incomplete CNAE classification. CP, BSOF, DEXT and IVEEM are unavailable; FF can be calculated.",
+      "objection": "Missing does not mean zero."
+    },
+    "es": {
+      "q": "¿Por qué faltan datos?",
+      "a": "En 2008, Farol, Nova Prata do Iguaçu y Pato Branco tienen clasificación CNAE incompleta. CP, BSOF, DEXT e IVEEM no disponibles; FF calculable.",
+      "objection": "La ausencia no equivale a cero."
+    },
+    "fr": {
+      "q": "Pourquoi des données manquent-elles ?",
+      "a": "En 2008, Farol, Nova Prata do Iguaçu et Pato Branco ont une classification CNAE incomplète. CP, BSOF, DEXT et IVEEM sont indisponibles ; FF est calculable.",
+      "objection": "Une absence ne vaut pas zéro."
+    },
+    "zh": {
+      "q": "为什么存在缺失数据？",
+      "a": "2008年Farol、Nova Prata do Iguaçu和Pato Branco的CNAE分类不完整。CP、BSOF、DEXT和IVEEM不可用；FF可计算。",
+      "objection": "缺失不等于零。"
+    },
+    "hi": {
+      "q": "डेटा अनुपलब्ध क्यों है?",
+      "a": "2008 में Farol, Nova Prata do Iguaçu और Pato Branco का CNAE वर्गीकरण अपूर्ण है। CP, BSOF, DEXT और IVEEM अनुपलब्ध हैं; FF गणना योग्य है।",
+      "objection": "अनुपलब्धता शून्य नहीं है।"
+    },
+    "ar": {
+      "q": "لماذا توجد بيانات مفقودة؟",
+      "a": "في 2008 كان تصنيف CNAE غير مكتمل في Farol وNova Prata do Iguaçu وPato Branco. لا تتوفر CP وBSOF وDEXT وIVEEM؛ ويمكن حساب FF.",
+      "objection": "الغياب لا يعادل الصفر."
+    },
+    "bn": {
+      "q": "উপাত্ত অনুপস্থিত কেন?",
+      "a": "2008 সালে Farol, Nova Prata do Iguaçu ও Pato Branco-এর CNAE শ্রেণিবিন্যাস অসম্পূর্ণ। CP, BSOF, DEXT ও IVEEM অনুপস্থিত; FF গণনাযোগ্য।",
+      "objection": "অনুপস্থিতি শূন্য নয়।"
+    },
+    "id": {
+      "q": "Mengapa ada data hilang?",
+      "a": "Pada 2008, Farol, Nova Prata do Iguaçu dan Pato Branco memiliki klasifikasi CNAE tidak lengkap. CP, BSOF, DEXT dan IVEEM tidak tersedia; FF dapat dihitung.",
+      "objection": "Ketidaktersediaan tidak sama dengan nol."
+    },
+    "ur": {
+      "q": "ڈیٹا کیوں مفقود ہے؟",
+      "a": "2008 میں Farol، Nova Prata do Iguaçu اور Pato Branco کی CNAE درجہ بندی نامکمل ہے۔ CP، BSOF، DEXT اور IVEEM دستیاب نہیں؛ FF قابل حساب ہے۔",
+      "objection": "مفقود ہونا صفر نہیں۔"
+    }
+  },
+  "M077": {
+    "pt-PT": {
+      "q": "A malha cartográfica muda anualmente?",
+      "a": "O mapa utiliza a malha de referência de 2022, fixa no painel.",
+      "objection": "Alterações territoriais exigem tratamento separado."
+    },
+    "en-US": {
+      "q": "Does the map boundary mesh change each year?",
+      "a": "The map uses 2022 reference boundaries, fixed throughout the panel.",
+      "objection": "Territorial changes require separate treatment."
+    },
+    "es": {
+      "q": "¿La malla cartográfica cambia cada año?",
+      "a": "El mapa utiliza la malla de referencia de 2022, fija en el panel.",
+      "objection": "Los cambios territoriales requieren tratamiento separado."
+    },
+    "fr": {
+      "q": "Les limites cartographiques changent-elles chaque année ?",
+      "a": "La carte utilise les limites de référence de 2022, fixes dans le panel.",
+      "objection": "Les changements territoriaux nécessitent un traitement distinct."
+    },
+    "zh": {
+      "q": "地图边界每年变化吗？",
+      "a": "地图使用2022年参考边界，在面板中保持固定。",
+      "objection": "行政区划变化需要单独处理。"
+    },
+    "hi": {
+      "q": "क्या मानचित्र की सीमाएँ हर वर्ष बदलती हैं?",
+      "a": "मानचित्र 2022 की संदर्भ सीमाओं का उपयोग करता है, जो पूरे पैनल में स्थिर हैं।",
+      "objection": "क्षेत्रीय सीमा बदलाव का अलग उपचार चाहिए।"
+    },
+    "ar": {
+      "q": "هل تتغير حدود الخريطة سنوياً؟",
+      "a": "تستخدم الخريطة الحدود المرجعية لعام 2022، وهي ثابتة في اللوحة.",
+      "objection": "تتطلب التغيرات الإقليمية معالجة منفصلة."
+    },
+    "bn": {
+      "q": "মানচিত্রের সীমানা কি প্রতিবছর বদলায়?",
+      "a": "মানচিত্র 2022 সালের রেফারেন্স সীমানা ব্যবহার করে, যা প্যানেলে স্থির।",
+      "objection": "অঞ্চলের পরিবর্তনের পৃথক ব্যবস্থা দরকার।"
+    },
+    "id": {
+      "q": "Apakah batas peta berubah setiap tahun?",
+      "a": "Peta menggunakan batas referensi 2022, tetap sepanjang panel.",
+      "objection": "Perubahan wilayah memerlukan penanganan terpisah."
+    },
+    "ur": {
+      "q": "کیا نقشے کی حدود ہر سال بدلتی ہیں؟",
+      "a": "نقشہ 2022 کی حوالہ جاتی حدود استعمال کرتا ہے، جو پینل میں مقرر ہیں۔",
+      "objection": "علاقائی تبدیلیوں کی الگ تدبیر چاہیے۔"
+    }
+  },
+  "M078": {
+    "pt-PT": {
+      "q": "O que são sinalizadores?",
+      "a": "Identificam ausências, tratamentos ou limitações relevantes. Orientam uma utilização responsável.",
+      "objection": "Um sinalizador não é automaticamente prova de erro."
+    },
+    "en-US": {
+      "q": "What are data flags?",
+      "a": "They identify missing data, treatments or relevant limitations. They guide responsible use.",
+      "objection": "A flag is not automatically evidence of an error."
+    },
+    "es": {
+      "q": "¿Qué son los indicadores de alerta?",
+      "a": "Identifican ausencias, tratamientos o limitaciones pertinentes. Orientan el uso responsable.",
+      "objection": "Una alerta no demuestra automáticamente un error."
+    },
+    "fr": {
+      "q": "Que sont les signalements ?",
+      "a": "Ils identifient les absences, traitements ou limites pertinents. Ils guident une utilisation responsable.",
+      "objection": "Un signalement n’est pas automatiquement une preuve d’erreur."
+    },
+    "zh": {
+      "q": "什么是数据标记？",
+      "a": "标记指出缺失、数据处理或相关局限，指导负责任地使用数据。",
+      "objection": "标记并不自动证明存在错误。"
+    },
+    "hi": {
+      "q": "डेटा चेतावनी चिह्न क्या हैं?",
+      "a": "वे अनुपलब्धता, प्रसंस्करण या महत्वपूर्ण सीमाओं को पहचानते हैं। जिम्मेदार उपयोग में मार्गदर्शन करते हैं।",
+      "objection": "चिह्न स्वतः त्रुटि का प्रमाण नहीं है।"
+    },
+    "ar": {
+      "q": "ما علامات تنبيه البيانات؟",
+      "a": "تحدد البيانات المفقودة أو المعالجات أو القيود ذات الصلة. وترشد إلى الاستخدام المسؤول.",
+      "objection": "ليست علامة التنبيه دليلاً تلقائياً على خطأ."
+    },
+    "bn": {
+      "q": "উপাত্ত সতর্কতা চিহ্ন কী?",
+      "a": "এগুলি অনুপস্থিতি, প্রক্রিয়াকরণ বা প্রাসঙ্গিক সীমা শনাক্ত করে। দায়িত্বশীল ব্যবহার নির্দেশ করে।",
+      "objection": "সতর্কতা চিহ্ন স্বয়ংক্রিয়ভাবে ভুলের প্রমাণ নয়।"
+    },
+    "id": {
+      "q": "Apa itu penanda data?",
+      "a": "Penanda mengidentifikasi data hilang, pengolahan atau keterbatasan relevan. Membantu penggunaan bertanggung jawab.",
+      "objection": "Penanda bukan otomatis bukti kesalahan."
+    },
+    "ur": {
+      "q": "ڈیٹا کے انتباہی نشانات کیا ہیں؟",
+      "a": "یہ مفقود ڈیٹا، پراسیسنگ یا متعلقہ حدود کی شناخت کرتے ہیں۔ ذمہ دار استعمال کی رہنمائی کرتے ہیں۔",
+      "objection": "نشانی خود بخود غلطی کا ثبوت نہیں۔"
+    }
+  },
+  "M079": {
+    "pt-PT": {
+      "q": "O que é um hash de integridade?",
+      "a": "Um hash verifica a correspondência dos bytes com a referência, não a veracidade económica ou a proveniência.",
+      "objection": "A integridade e a validade científica são distintas."
+    },
+    "en-US": {
+      "q": "What is an integrity hash?",
+      "a": "A hash verifies that bytes match a reference, not economic truth or provenance.",
+      "objection": "Integrity and scientific validity are distinct."
+    },
+    "es": {
+      "q": "¿Qué es un hash de integridad?",
+      "a": "Un hash comprueba que los bytes coinciden con la referencia, no la veracidad económica o procedencia.",
+      "objection": "Integridad y validez científica son distintas."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’une empreinte d’intégrité ?",
+      "a": "Une empreinte vérifie la correspondance des octets avec la référence, non la véracité économique ou la provenance.",
+      "objection": "Intégrité et validité scientifique sont distinctes."
+    },
+    "zh": {
+      "q": "什么是完整性哈希？",
+      "a": "哈希核查字节是否与参考值匹配，而非经济真实性或来源。",
+      "objection": "完整性和科学效度不同。"
+    },
+    "hi": {
+      "q": "अखंडता हैश क्या है?",
+      "a": "हैश बाइटों का संदर्भ से मेल सत्यापित करता है, आर्थिक सत्य या स्रोत की प्रामाणिकता नहीं।",
+      "objection": "अखंडता और वैज्ञानिक वैधता अलग हैं।"
+    },
+    "ar": {
+      "q": "ما تجزئة السلامة؟",
+      "a": "تتحقق التجزئة من مطابقة البايتات للمرجع، لا من الصحة الاقتصادية أو منشأ البيانات.",
+      "objection": "السلامة والصلاحية العلمية مختلفتان."
+    },
+    "bn": {
+      "q": "অখণ্ডতা হ্যাশ কী?",
+      "a": "হ্যাশ রেফারেন্সের সঙ্গে বাইটের মিল যাচাই করে, অর্থনৈতিক সত্যতা বা উৎস নয়।",
+      "objection": "অখণ্ডতা ও বৈজ্ঞানিক বৈধতা আলাদা।"
+    },
+    "id": {
+      "q": "Apa itu hash integritas?",
+      "a": "Hash memverifikasi kecocokan byte dengan referensi, bukan kebenaran ekonomi atau asal-usul data.",
+      "objection": "Integritas dan validitas ilmiah berbeda."
+    },
+    "ur": {
+      "q": "سالمیت ہیش کیا ہے؟",
+      "a": "ہیش بائٹس کا حوالہ جاتی قدر سے میل جانچتا ہے، معاشی سچائی یا ماخذ نہیں۔",
+      "objection": "سالمیت اور علمی صحت الگ ہیں۔"
+    }
+  },
+  "M081": {
+    "pt-PT": {
+      "q": "Porquê apenas quatro casas decimais?",
+      "a": "As quatro casas destinam-se à apresentação, sem alterar os valores usados no cálculo. O CSV inclui a precisão disponível.",
+      "objection": "Não reconstrua cálculos exatos a partir dos valores apresentados."
+    },
+    "en-US": {
+      "q": "Why only four decimal places?",
+      "a": "Four places are for display, without changing the values used in calculation. The CSV includes available precision.",
+      "objection": "Do not reconstruct exact calculations from displayed values."
+    },
+    "es": {
+      "q": "¿Por qué solo cuatro decimales?",
+      "a": "Cuatro decimales son para presentación, sin alterar los valores usados en el cálculo. El CSV incluye la precisión disponible.",
+      "objection": "No reconstruya cálculos exactos a partir de valores mostrados."
+    },
+    "fr": {
+      "q": "Pourquoi seulement quatre décimales ?",
+      "a": "Les quatre décimales sont destinées à l’affichage, sans modifier les valeurs de calcul. Le CSV inclut la précision disponible.",
+      "objection": "Ne reconstruisez pas des calculs exacts à partir des valeurs affichées."
+    },
+    "zh": {
+      "q": "为什么只显示四位小数？",
+      "a": "四位小数仅用于展示，不改变计算所用数值。CSV包含可用精度。",
+      "objection": "不要根据显示值重建精确计算。"
+    },
+    "hi": {
+      "q": "केवल चार दशमलव स्थान क्यों?",
+      "a": "चार स्थान प्रदर्शन के लिए हैं, गणना में इस्तेमाल मान नहीं बदलते। CSV उपलब्ध परिशुद्धता देता है।",
+      "objection": "दिखाए गए मानों से सटीक गणना पुनर्निर्मित न करें।"
+    },
+    "ar": {
+      "q": "لماذا أربع منازل عشرية فقط؟",
+      "a": "المنازل الأربع للعرض دون تغيير قيم الحساب. ويتضمن CSV الدقة المتاحة.",
+      "objection": "لا تعد بناء الحسابات الدقيقة من القيم المعروضة."
+    },
+    "bn": {
+      "q": "মাত্র চার দশমিক স্থান কেন?",
+      "a": "চার স্থান প্রদর্শনের জন্য, গণনায় ব্যবহৃত মান বদলায় না। CSV উপলব্ধ নির্ভুলতা অন্তর্ভুক্ত করে।",
+      "objection": "প্রদর্শিত মান থেকে নির্ভুল গণনা পুনর্গঠন করবেন না।"
+    },
+    "id": {
+      "q": "Mengapa hanya empat angka desimal?",
+      "a": "Empat angka untuk tampilan, tanpa mengubah nilai penghitungan. CSV mencakup presisi yang tersedia.",
+      "objection": "Jangan merekonstruksi hitungan tepat dari nilai tampilan."
+    },
+    "ur": {
+      "q": "صرف چار اعشاری مقامات کیوں؟",
+      "a": "چار مقامات دکھانے کے لیے ہیں، حساب میں استعمال اقدار نہیں بدلتیں۔ CSV دستیاب دقت رکھتا ہے۔",
+      "objection": "دکھائی گئی اقدار سے عین حساب دوبارہ نہ بنائیں۔"
+    }
+  },
+  "M088": {
+    "pt-PT": {
+      "q": "O que é uma variável omitida?",
+      "a": "Um fator relevante não incluído pode afetar tanto o indicador como o resultado, distorcendo as estimativas.",
+      "objection": "A dimensão do município e a estrutura regional merecem investigação."
+    },
+    "en-US": {
+      "q": "What is an omitted variable?",
+      "a": "A relevant excluded factor may affect both the indicator and outcome, distorting estimates.",
+      "objection": "Municipal size and regional structure warrant investigation."
+    },
+    "es": {
+      "q": "¿Qué es una variable omitida?",
+      "a": "Un factor relevante no incluido puede afectar tanto al indicador como al resultado, distorsionando las estimaciones.",
+      "objection": "El tamaño municipal y la estructura regional merecen investigación."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’une variable omise ?",
+      "a": "Un facteur pertinent non inclus peut affecter à la fois l’indicateur et le résultat, faussant les estimations.",
+      "objection": "La taille des communes et la structure régionale méritent d’être étudiées."
+    },
+    "zh": {
+      "q": "什么是遗漏变量？",
+      "a": "未纳入的相关因素可能同时影响指标和结果，导致估计偏差。",
+      "objection": "市镇规模与区域结构值得研究。"
+    },
+    "hi": {
+      "q": "छूटा हुआ चर क्या है?",
+      "a": "शामिल न किया गया प्रासंगिक कारक संकेतक और परिणाम दोनों प्रभावित कर अनुमानों को विकृत कर सकता है।",
+      "objection": "नगरपालिका का आकार और क्षेत्रीय संरचना जाँचने योग्य हैं।"
+    },
+    "ar": {
+      "q": "ما المتغير المحذوف؟",
+      "a": "قد يؤثر عامل ذو صلة غير مدرج في المؤشر والنتيجة معاً، مما يشوه التقديرات.",
+      "objection": "يستحق حجم البلدية والهيكل الإقليمي البحث."
+    },
+    "bn": {
+      "q": "বাদ পড়া চলক কী?",
+      "a": "অন্তর্ভুক্ত না হওয়া প্রাসঙ্গিক কারণ সূচক ও ফল উভয়কে প্রভাবিত করে অনুমান বিকৃত করতে পারে।",
+      "objection": "পৌরসভার আকার ও আঞ্চলিক গঠন তদন্তযোগ্য।"
+    },
+    "id": {
+      "q": "Apa itu variabel terabaikan?",
+      "a": "Faktor relevan yang tidak disertakan dapat memengaruhi indikator dan hasil sekaligus, mendistorsi estimasi.",
+      "objection": "Ukuran munisipalitas dan struktur regional perlu diteliti."
+    },
+    "ur": {
+      "q": "حذف شدہ متغیر کیا ہے؟",
+      "a": "شامل نہ کیا گیا متعلقہ عامل اشاریہ اور نتیجہ دونوں متاثر کرکے تخمینے بگاڑ سکتا ہے۔",
+      "objection": "بلدیہ کا حجم اور علاقائی ساخت تحقیق کے مستحق ہیں۔"
+    }
+  },
+  "M091": {
+    "pt-PT": {
+      "q": "O que é uma análise de sensibilidade?",
+      "a": "Compara conclusões sob alterações justificadas de hipóteses, parâmetros ou dados.",
+      "objection": "A sensibilidade indica dependência da escolha."
+    },
+    "en-US": {
+      "q": "What is sensitivity analysis?",
+      "a": "It compares conclusions under justified changes in assumptions, parameters or data.",
+      "objection": "Sensitivity indicates dependence on the choice."
+    },
+    "es": {
+      "q": "¿Qué es el análisis de sensibilidad?",
+      "a": "Compara conclusiones bajo cambios justificados de supuestos, parámetros o datos.",
+      "objection": "La sensibilidad indica dependencia de la elección."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’une analyse de sensibilité ?",
+      "a": "Elle compare les conclusions sous des modifications justifiées d’hypothèses, de paramètres ou de données.",
+      "objection": "La sensibilité indique une dépendance au choix."
+    },
+    "zh": {
+      "q": "什么是敏感性分析？",
+      "a": "比较在合理改变假设、参数或数据时的结论。",
+      "objection": "敏感性表明结果依赖相关选择。"
+    },
+    "hi": {
+      "q": "संवेदनशीलता विश्लेषण क्या है?",
+      "a": "यह मान्यताओं, पैरामीटर या डेटा में उचित बदलावों के तहत निष्कर्षों की तुलना करता है।",
+      "objection": "संवेदनशीलता चयन पर निर्भरता दर्शाती है।"
+    },
+    "ar": {
+      "q": "ما تحليل الحساسية؟",
+      "a": "يقارن الاستنتاجات عند تغييرات مبررة في الافتراضات أو المعلمات أو البيانات.",
+      "objection": "تشير الحساسية إلى الاعتماد على الاختيار."
+    },
+    "bn": {
+      "q": "সংবেদনশীলতা বিশ্লেষণ কী?",
+      "a": "অনুমান, প্যারামিটার বা উপাত্তে যৌক্তিক পরিবর্তনে সিদ্ধান্ত তুলনা করে।",
+      "objection": "সংবেদনশীলতা নির্বাচনের ওপর নির্ভরতা বোঝায়।"
+    },
+    "id": {
+      "q": "Apa itu analisis sensitivitas?",
+      "a": "Membandingkan kesimpulan dengan perubahan asumsi, parameter atau data yang beralasan.",
+      "objection": "Sensitivitas menunjukkan ketergantungan pada pilihan."
+    },
+    "ur": {
+      "q": "حساسیت کا تجزیہ کیا ہے؟",
+      "a": "مفروضات، پیرامیٹرز یا ڈیٹا میں جائز تبدیلیوں کے تحت نتائج کا موازنہ کرتا ہے۔",
+      "objection": "حساسیت انتخاب پر انحصار ظاہر کرتی ہے۔"
+    }
+  },
+  "M092": {
+    "pt-PT": {
+      "q": "O que é normalização por posições?",
+      "a": "Utiliza a posição relativa, perdendo informação sobre distâncias mas reduzindo a influência dos extremos.",
+      "objection": "É uma alternativa, não um substituto automático."
+    },
+    "en-US": {
+      "q": "What is rank normalization?",
+      "a": "It uses relative rank, losing distance information but reducing the influence of extremes.",
+      "objection": "It is an alternative, not an automatic replacement."
+    },
+    "es": {
+      "q": "¿Qué es la normalización por rangos?",
+      "a": "Utiliza la posición relativa, perdiendo información de distancia pero reduciendo la influencia de extremos.",
+      "objection": "Es una alternativa, no un sustituto automático."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la normalisation par rangs ?",
+      "a": "Elle utilise le rang relatif, perdant l’information de distance mais réduisant l’influence des extrêmes.",
+      "objection": "C’est une alternative, non un substitut automatique."
+    },
+    "zh": {
+      "q": "什么是秩标准化？",
+      "a": "使用相对排名，牺牲距离信息但降低极端值影响。",
+      "objection": "这是一种替代方法，并非自动替代。"
+    },
+    "hi": {
+      "q": "रैंक सामान्यीकरण क्या है?",
+      "a": "यह सापेक्ष रैंक का उपयोग करता है, दूरी की जानकारी खोता है लेकिन चरम मानों का प्रभाव घटाता है।",
+      "objection": "यह एक विकल्प है, स्वतः प्रतिस्थापन नहीं।"
+    },
+    "ar": {
+      "q": "ما التطبيع حسب الرتب؟",
+      "a": "يستخدم الرتبة النسبية، فيفقد معلومات المسافة لكنه يقلل تأثير القيم المتطرفة.",
+      "objection": "هو بديل وليس إحلالاً تلقائياً."
+    },
+    "bn": {
+      "q": "র‌্যাঙ্ক স্বাভাবিকীকরণ কী?",
+      "a": "আপেক্ষিক অবস্থান ব্যবহার করে, দূরত্বের তথ্য হারায় কিন্তু চরম মানের প্রভাব কমায়।",
+      "objection": "এটি বিকল্প, স্বয়ংক্রিয় প্রতিস্থাপন নয়।"
+    },
+    "id": {
+      "q": "Apa itu normalisasi peringkat?",
+      "a": "Memakai peringkat relatif, kehilangan informasi jarak tetapi mengurangi pengaruh ekstrem.",
+      "objection": "Ini alternatif, bukan pengganti otomatis."
+    },
+    "ur": {
+      "q": "درجہ بندی کے ذریعے نارملائزیشن کیا ہے؟",
+      "a": "نسبتی درجہ استعمال کرتا ہے، فاصلے کی معلومات کھوتا ہے مگر انتہائی اقدار کا اثر گھٹاتا ہے۔",
+      "objection": "یہ متبادل ہے، خودکار بدل نہیں۔"
+    }
+  },
+  "M093": {
+    "pt-PT": {
+      "q": "O que é a entropia de Shannon nos pesos?",
+      "a": "Utiliza propriedades da distribuição dos indicadores para ponderar a diferenciação entre observações.",
+      "objection": "Não mede necessariamente relevância causal ou social."
+    },
+    "en-US": {
+      "q": "What is Shannon entropy weighting?",
+      "a": "It uses properties of indicator distributions to weight differentiation between observations.",
+      "objection": "It does not necessarily measure causal or social relevance."
+    },
+    "es": {
+      "q": "¿Qué es la entropía de Shannon en la ponderación?",
+      "a": "Utiliza propiedades de la distribución de indicadores para ponderar la diferenciación entre observaciones.",
+      "objection": "No mide necesariamente relevancia causal o social."
+    },
+    "fr": {
+      "q": "Qu’est-ce que la pondération par entropie de Shannon ?",
+      "a": "Elle utilise les propriétés de distribution des indicateurs pour pondérer la différenciation entre observations.",
+      "objection": "Elle ne mesure pas nécessairement la pertinence causale ou sociale."
+    },
+    "zh": {
+      "q": "什么是香农熵权法？",
+      "a": "利用指标分布的性质为观测值之间的区分程度赋权。",
+      "objection": "它不一定衡量因果或社会重要性。"
+    },
+    "hi": {
+      "q": "भार में Shannon एंट्रॉपी क्या है?",
+      "a": "यह अवलोकनों के बीच भिन्नता को भार देने के लिए संकेतकों के वितरण के गुण उपयोग करता है।",
+      "objection": "यह जरूरी नहीं कि कारणात्मक या सामाजिक प्रासंगिकता मापे।"
+    },
+    "ar": {
+      "q": "ما ترجيح إنتروبيا Shannon؟",
+      "a": "يستخدم خصائص توزيع المؤشرات لترجيح التمايز بين المشاهدات.",
+      "objection": "لا يقيس بالضرورة الأهمية السببية أو الاجتماعية."
+    },
+    "bn": {
+      "q": "ওজনে Shannon এনট্রপি কী?",
+      "a": "পর্যবেক্ষণের মধ্যে পার্থক্যকে ওজন দিতে সূচকের বণ্টনের বৈশিষ্ট্য ব্যবহার করে।",
+      "objection": "এটি অপরিহার্যভাবে কার্যকারণ বা সামাজিক প্রাসঙ্গিকতা মাপে না।"
+    },
+    "id": {
+      "q": "Apa itu pembobotan entropi Shannon?",
+      "a": "Memakai sifat distribusi indikator untuk membobot diferensiasi antarobservasi.",
+      "objection": "Tidak selalu mengukur relevansi kausal atau sosial."
+    },
+    "ur": {
+      "q": "Shannon اینٹروپی وزن بندی کیا ہے؟",
+      "a": "مشاہدات کے درمیان فرق کو وزن دینے کے لیے اشاریوں کی تقسیم کی خصوصیات استعمال کرتی ہے۔",
+      "objection": "یہ لازماً سببی یا سماجی اہمیت نہیں ناپتی۔"
+    }
+  },
+  "M097": {
+    "pt-PT": {
+      "q": "O que é uma fuga de informação?",
+      "a": "Na previsão, informação indisponível na data prevista pode inflacionar o desempenho. A normalização do painel completo é retrospetiva.",
+      "objection": "A descrição histórica e a previsão exigem protocolos diferentes."
+    },
+    "en-US": {
+      "q": "What is information leakage?",
+      "a": "In prediction, information unavailable at the forecast date may inflate performance. Full-panel normalization is retrospective.",
+      "objection": "Historical description and prediction require different protocols."
+    },
+    "es": {
+      "q": "¿Qué es la fuga de información?",
+      "a": "En predicción, información no disponible en la fecha prevista puede inflar el desempeño. La normalización del panel completo es retrospectiva.",
+      "objection": "Descripción histórica y predicción requieren protocolos distintos."
+    },
+    "fr": {
+      "q": "Qu’est-ce qu’une fuite d’information ?",
+      "a": "En prévision, des informations indisponibles à la date prévue peuvent gonfler la performance. La normalisation du panel complet est rétrospective.",
+      "objection": "Description historique et prévision exigent des protocoles différents."
+    },
+    "zh": {
+      "q": "什么是信息泄漏？",
+      "a": "在预测中，使用预测日期尚不可得的信息可能虚增预测表现。完整面板标准化是回顾性的。",
+      "objection": "历史描述和预测需要不同方案。"
+    },
+    "hi": {
+      "q": "सूचना रिसाव क्या है?",
+      "a": "पूर्वानुमान में पूर्वानुमान तिथि पर अनुपलब्ध जानकारी प्रदर्शन को बढ़ा-चढ़ा सकती है। पूर्ण पैनल सामान्यीकरण पश्चदृष्टिपरक है।",
+      "objection": "ऐतिहासिक विवरण और पूर्वानुमान के अलग प्रोटोकॉल चाहिए।"
+    },
+    "ar": {
+      "q": "ما تسرب المعلومات؟",
+      "a": "في التنبؤ قد تضخم المعلومات غير المتاحة في تاريخ التنبؤ الأداء. وتطبيع اللوحة الكاملة استعادي.",
+      "objection": "يتطلب الوصف التاريخي والتنبؤ بروتوكولات مختلفة."
+    },
+    "bn": {
+      "q": "তথ্য ফাঁস কী?",
+      "a": "পূর্বাভাসের সময় অনুপলব্ধ তথ্য ব্যবহার করলে কার্যকারিতা অতিরঞ্জিত হতে পারে। সম্পূর্ণ প্যানেলের স্বাভাবিকীকরণ অতীতভিত্তিক।",
+      "objection": "ঐতিহাসিক বর্ণনা ও পূর্বাভাসে ভিন্ন প্রোটোকল দরকার।"
+    },
+    "id": {
+      "q": "Apa itu kebocoran informasi?",
+      "a": "Dalam prediksi, informasi yang belum tersedia pada tanggal prakiraan dapat menggelembungkan kinerja. Normalisasi panel penuh bersifat retrospektif.",
+      "objection": "Deskripsi historis dan prediksi memerlukan protokol berbeda."
+    },
+    "ur": {
+      "q": "معلومات کا رساؤ کیا ہے؟",
+      "a": "پیش گوئی میں متعلقہ تاریخ پر غیر دستیاب معلومات کارکردگی بڑھا چڑھا سکتی ہیں۔ مکمل پینل نارملائزیشن ماضی پر مبنی ہے۔",
+      "objection": "تاریخی بیان اور پیش گوئی کے الگ ضابطے ضروری ہیں۔"
+    }
+  },
+  "M098": {
+    "pt-PT": {
+      "q": "Como utilizar o IVEEM sem errar?",
+      "a": "Comece pelas quatro dimensões e sinalizadores, compare municípios pertinentes e complemente com evidência local.",
+      "objection": "A classificação não substitui o diagnóstico territorial."
+    },
+    "en-US": {
+      "q": "How can I use IVEEM responsibly?",
+      "a": "Start with the four dimensions and flags, compare relevant municipalities and supplement with local evidence.",
+      "objection": "A ranking is not a substitute for territorial diagnosis."
+    },
+    "es": {
+      "q": "¿Cómo utilizar IVEEM sin equivocarse?",
+      "a": "Comience por las cuatro dimensiones y alertas, compare municipios pertinentes y complemente con evidencia local.",
+      "objection": "Una clasificación no sustituye el diagnóstico territorial."
+    },
+    "fr": {
+      "q": "Comment utiliser l’IVEEM sans erreur ?",
+      "a": "Commencez par les quatre dimensions et signalements, comparez les communes pertinentes et complétez avec des preuves locales.",
+      "objection": "Un classement ne remplace pas un diagnostic territorial."
+    },
+    "zh": {
+      "q": "如何负责任地使用IVEEM？",
+      "a": "先查看四个维度和数据标记，比较相关市镇，并补充地方证据。",
+      "objection": "排名不能代替地方诊断。"
+    },
+    "hi": {
+      "q": "IVEEM का सही उपयोग कैसे करें?",
+      "a": "चारों आयामों और चेतावनी चिह्नों से शुरू करें, प्रासंगिक नगरपालिकाओं की तुलना करें और स्थानीय साक्ष्य जोड़ें।",
+      "objection": "रैंकिंग क्षेत्रीय निदान का विकल्प नहीं।"
+    },
+    "ar": {
+      "q": "كيف أستخدم IVEEM بمسؤولية؟",
+      "a": "ابدأ بالأبعاد الأربعة وعلامات التنبيه، وقارن البلديات ذات الصلة واستكمل بالأدلة المحلية.",
+      "objection": "الترتيب لا يحل محل التشخيص الإقليمي."
+    },
+    "bn": {
+      "q": "IVEEM কীভাবে দায়িত্বশীলভাবে ব্যবহার করব?",
+      "a": "চার মাত্রা ও সতর্কতা চিহ্ন দিয়ে শুরু করুন, প্রাসঙ্গিক পৌরসভা তুলনা করুন ও স্থানীয় প্রমাণ যোগ করুন।",
+      "objection": "র‌্যাঙ্কিং আঞ্চলিক নির্ণয়ের বিকল্প নয়।"
+    },
+    "id": {
+      "q": "Bagaimana menggunakan IVEEM secara bertanggung jawab?",
+      "a": "Mulai dari empat dimensi dan penanda, bandingkan munisipalitas relevan, dan lengkapi dengan bukti lokal.",
+      "objection": "Peringkat bukan pengganti diagnosis wilayah."
+    },
+    "ur": {
+      "q": "IVEEM کو ذمہ داری سے کیسے استعمال کریں؟",
+      "a": "چار ابعاد اور انتباہی نشانات سے شروع کریں، متعلقہ بلدیات کا موازنہ کریں اور مقامی شواہد شامل کریں۔",
+      "objection": "درجہ بندی علاقائی تشخیص کا متبادل نہیں۔"
+    }
+  },
+  "M099": {
+    "pt-PT": {
+      "q": "O IVEEM pode orientar investimentos públicos?",
+      "a": "Pode ajudar a identificar questões para investigação. Os investimentos exigem análise de necessidades sociais, custos, alternativas e eficácia.",
+      "objection": "O índice não calcula o retorno social dos projetos."
+    },
+    "en-US": {
+      "q": "Can IVEEM guide public investment?",
+      "a": "It can help identify questions for investigation. Investment requires assessing social needs, costs, alternatives and effectiveness.",
+      "objection": "The index does not calculate the social return of projects."
+    },
+    "es": {
+      "q": "¿IVEEM puede orientar inversiones públicas?",
+      "a": "Puede ayudar a identificar cuestiones para investigar. Las inversiones requieren necesidades sociales, costes, alternativas y eficacia.",
+      "objection": "El índice no calcula el retorno social de proyectos."
+    },
+    "fr": {
+      "q": "L’IVEEM peut-il orienter les investissements publics ?",
+      "a": "Il peut aider à identifier des questions à étudier. Les investissements nécessitent d’évaluer besoins sociaux, coûts, alternatives et efficacité.",
+      "objection": "L’indice ne calcule pas le rendement social des projets."
+    },
+    "zh": {
+      "q": "IVEEM能指导公共投资吗？",
+      "a": "可帮助确定值得研究的问题。投资需要评估社会需求、成本、替代方案和有效性。",
+      "objection": "该指数不计算项目社会回报。"
+    },
+    "hi": {
+      "q": "क्या IVEEM सार्वजनिक निवेश का मार्गदर्शन कर सकता है?",
+      "a": "यह जाँच के लिए प्रश्न पहचानने में मदद कर सकता है। निवेश के लिए सामाजिक जरूरत, लागत, विकल्प और प्रभावशीलता का आकलन चाहिए।",
+      "objection": "सूचकांक परियोजनाओं का सामाजिक प्रतिफल नहीं गणना करता।"
+    },
+    "ar": {
+      "q": "هل يمكن لـIVEEM توجيه الاستثمار العام؟",
+      "a": "قد يساعد في تحديد مسائل للبحث. ويتطلب الاستثمار تقييم الاحتياجات الاجتماعية والتكاليف والبدائل والفعالية.",
+      "objection": "لا يحسب المؤشر العائد الاجتماعي للمشروعات."
+    },
+    "bn": {
+      "q": "IVEEM কি সরকারি বিনিয়োগে দিকনির্দেশ দিতে পারে?",
+      "a": "গবেষণাযোগ্য প্রশ্ন শনাক্ত করতে সাহায্য করতে পারে। বিনিয়োগে সামাজিক প্রয়োজন, ব্যয়, বিকল্প ও কার্যকারিতা মূল্যায়ন দরকার।",
+      "objection": "সূচক প্রকল্পের সামাজিক প্রতিফল গণনা করে না।"
+    },
+    "id": {
+      "q": "Bisakah IVEEM mengarahkan investasi publik?",
+      "a": "Dapat membantu mengidentifikasi pertanyaan untuk penelitian. Investasi memerlukan penilaian kebutuhan sosial, biaya, alternatif dan efektivitas.",
+      "objection": "Indeks tidak menghitung imbal hasil sosial proyek."
+    },
+    "ur": {
+      "q": "کیا IVEEM سرکاری سرمایہ کاری کی رہنمائی کر سکتا ہے؟",
+      "a": "تحقیق کے سوالات شناخت کرنے میں مدد دے سکتا ہے۔ سرمایہ کاری کے لیے سماجی ضروریات، اخراجات، متبادل اور مؤثریت جانچنا ضروری ہے۔",
+      "objection": "اشاریہ منصوبوں کا سماجی منافع نہیں نکالتا۔"
+    }
+  },
+  "M100": {
+    "pt-PT": {
+      "q": "O IVEEM serve para escolher onde viver?",
+      "a": "Não mede diretamente qualidade de vida, segurança, saúde, educação ou custo de vida.",
+      "objection": "Utilize indicadores adequados a esses objetivos."
+    },
+    "en-US": {
+      "q": "Can IVEEM help choose where to live?",
+      "a": "It does not directly measure quality of life, safety, health, education or cost of living.",
+      "objection": "Use indicators suited to those objectives."
+    },
+    "es": {
+      "q": "¿IVEEM sirve para elegir dónde vivir?",
+      "a": "No mide directamente calidad de vida, seguridad, salud, educación ni coste de vida.",
+      "objection": "Utilice indicadores adecuados a esos objetivos."
+    },
+    "fr": {
+      "q": "L’IVEEM sert-il à choisir où vivre ?",
+      "a": "Il ne mesure pas directement qualité de vie, sécurité, santé, éducation ou coût de la vie.",
+      "objection": "Utilisez des indicateurs adaptés à ces objectifs."
+    },
+    "zh": {
+      "q": "IVEEM可以用来选择居住地吗？",
+      "a": "它不直接衡量生活质量、安全、健康、教育或生活成本。",
+      "objection": "应使用适合这些目的的指标。"
+    },
+    "hi": {
+      "q": "क्या IVEEM रहने की जगह चुनने में उपयोगी है?",
+      "a": "यह जीवन गुणवत्ता, सुरक्षा, स्वास्थ्य, शिक्षा या जीवनयापन लागत सीधे नहीं मापता।",
+      "objection": "उन उद्देश्यों के लिए उपयुक्त संकेतक उपयोग करें।"
+    },
+    "ar": {
+      "q": "هل يصلح IVEEM لاختيار مكان السكن؟",
+      "a": "لا يقيس مباشرة جودة الحياة أو الأمن أو الصحة أو التعليم أو تكلفة المعيشة.",
+      "objection": "استخدم مؤشرات ملائمة لتلك الأهداف."
+    },
+    "bn": {
+      "q": "IVEEM কি বাসস্থান নির্বাচনে কাজে লাগে?",
+      "a": "এটি জীবনযাত্রার মান, নিরাপত্তা, স্বাস্থ্য, শিক্ষা বা জীবনযাত্রার ব্যয় সরাসরি মাপে না।",
+      "objection": "ওই উদ্দেশ্যের উপযুক্ত সূচক ব্যবহার করুন।"
+    },
+    "id": {
+      "q": "Apakah IVEEM berguna untuk memilih tempat tinggal?",
+      "a": "Tidak mengukur langsung kualitas hidup, keamanan, kesehatan, pendidikan atau biaya hidup.",
+      "objection": "Gunakan indikator sesuai tujuan tersebut."
+    },
+    "ur": {
+      "q": "کیا IVEEM رہنے کی جگہ منتخب کرنے کے لیے مفید ہے؟",
+      "a": "یہ معیار زندگی، تحفظ، صحت، تعلیم یا رہنے کی لاگت براہ راست نہیں ناپتا۔",
+      "objection": "ان مقاصد کے مناسب اشاریے استعمال کریں۔"
+    }
+  },
+  "M101": {
+    "pt-PT": {
+      "q": "O IVEEM serve para escolher onde abrir uma empresa?",
+      "a": "Contextualiza a estrutura local, mas não substitui um estudo de procura, logística, custos e viabilidade.",
+      "objection": "Não prevê a rentabilidade."
+    },
+    "en-US": {
+      "q": "Can IVEEM help choose where to open a business?",
+      "a": "It contextualizes the local structure but does not replace a study of demand, logistics, costs and feasibility.",
+      "objection": "It does not predict profitability."
+    },
+    "es": {
+      "q": "¿IVEEM sirve para elegir dónde abrir una empresa?",
+      "a": "Contextualiza la estructura local, pero no sustituye un estudio de demanda, logística, costes y viabilidad.",
+      "objection": "No predice rentabilidad."
+    },
+    "fr": {
+      "q": "L’IVEEM sert-il à choisir où ouvrir une entreprise ?",
+      "a": "Il contextualise la structure locale mais ne remplace pas une étude de la demande, logistique, coûts et faisabilité.",
+      "objection": "Il ne prédit pas la rentabilité."
+    },
+    "zh": {
+      "q": "IVEEM可以用于选择创业地点吗？",
+      "a": "它提供地方经济结构背景，但不能代替需求、物流、成本和可行性研究。",
+      "objection": "它不预测盈利能力。"
+    },
+    "hi": {
+      "q": "क्या IVEEM व्यवसाय खोलने की जगह चुनने में उपयोगी है?",
+      "a": "यह स्थानीय संरचना का संदर्भ देता है, लेकिन मांग, लॉजिस्टिक्स, लागत और व्यवहार्यता अध्ययन का विकल्प नहीं।",
+      "objection": "यह लाभप्रदता का पूर्वानुमान नहीं देता।"
+    },
+    "ar": {
+      "q": "هل يصلح IVEEM لاختيار مكان تأسيس شركة؟",
+      "a": "يوضح سياق الهيكل المحلي لكنه لا يغني عن دراسة الطلب والخدمات اللوجستية والتكاليف والجدوى.",
+      "objection": "لا يتنبأ بالربحية."
+    },
+    "bn": {
+      "q": "IVEEM কি ব্যবসা খোলার স্থান বাছতে কাজে লাগে?",
+      "a": "স্থানীয় গঠনের প্রেক্ষাপট দেয়, তবে চাহিদা, সরবরাহ, ব্যয় ও সম্ভাব্যতা সমীক্ষার বিকল্প নয়।",
+      "objection": "এটি লাভজনকতা পূর্বাভাস দেয় না।"
+    },
+    "id": {
+      "q": "Apakah IVEEM berguna untuk memilih lokasi usaha?",
+      "a": "Memberi konteks struktur lokal, tetapi tidak menggantikan studi permintaan, logistik, biaya dan kelayakan.",
+      "objection": "Tidak memprediksi profitabilitas."
+    },
+    "ur": {
+      "q": "کیا IVEEM کاروبار کھولنے کی جگہ منتخب کرنے میں مفید ہے؟",
+      "a": "یہ مقامی ساخت کا سیاق دیتا ہے مگر طلب، رسد و نقل، لاگت اور امکان پذیری کے مطالعے کا متبادل نہیں۔",
+      "objection": "یہ منافع بخشی کی پیش گوئی نہیں کرتا۔"
+    }
+  },
+  "M102": {
+    "pt-PT": {
+      "q": "Devem as autarquias reduzir o IVEEM a qualquer custo?",
+      "a": "Não. O bem-estar e o desenvolvimento são objetivos, não a otimização de um indicador isolado.",
+      "objection": "Uma política pode baixar a pontuação e prejudicar rendimentos ou serviços."
+    },
+    "en-US": {
+      "q": "Should municipalities reduce IVEEM at any cost?",
+      "a": "No. Well-being and development are the goals, not optimizing a single indicator.",
+      "objection": "A policy may lower the score while harming income or services."
+    },
+    "es": {
+      "q": "¿Los municipios deben reducir IVEEM a cualquier coste?",
+      "a": "No. Bienestar y desarrollo son los objetivos, no optimizar un indicador aislado.",
+      "objection": "Una política puede reducir la puntuación y perjudicar ingresos o servicios."
+    },
+    "fr": {
+      "q": "Les communes doivent-elles réduire l’IVEEM à tout prix ?",
+      "a": "Non. Bien-être et développement sont les objectifs, pas l’optimisation d’un indicateur isolé.",
+      "objection": "Une politique peut abaisser le score tout en nuisant aux revenus ou services."
+    },
+    "zh": {
+      "q": "市镇应不惜一切代价降低IVEEM吗？",
+      "a": "不应。目标是福祉和发展，而非优化单一指标。",
+      "objection": "某项政策可能降低得分，却损害收入或公共服务。"
+    },
+    "hi": {
+      "q": "क्या नगरपालिकाओं को हर कीमत पर IVEEM घटाना चाहिए?",
+      "a": "नहीं। लक्ष्य कल्याण और विकास हैं, किसी एक संकेतक का अनुकूलन नहीं।",
+      "objection": "नीति स्कोर घटाकर आय या सेवाओं को नुकसान पहुँचा सकती है।"
+    },
+    "ar": {
+      "q": "هل ينبغي للبلديات خفض IVEEM بأي ثمن؟",
+      "a": "لا. الرفاه والتنمية هما الهدفان، لا تحسين مؤشر منفرد.",
+      "objection": "قد تخفض سياسة الدرجة وتضر بالدخل أو الخدمات."
+    },
+    "bn": {
+      "q": "পৌরসভাগুলির কি যেকোনো মূল্যে IVEEM কমানো উচিত?",
+      "a": "না। লক্ষ্য কল্যাণ ও উন্নয়ন, একক সূচক অপ্টিমাইজ করা নয়।",
+      "objection": "নীতি স্কোর কমিয়ে আয় বা সেবার ক্ষতি করতে পারে।"
+    },
+    "id": {
+      "q": "Haruskah munisipalitas menurunkan IVEEM dengan segala cara?",
+      "a": "Tidak. Tujuannya kesejahteraan dan pembangunan, bukan mengoptimalkan satu indikator.",
+      "objection": "Kebijakan dapat menurunkan skor sambil merugikan pendapatan atau layanan."
+    },
+    "ur": {
+      "q": "کیا بلدیات کو ہر قیمت پر IVEEM کم کرنا چاہیے؟",
+      "a": "نہیں۔ فلاح اور ترقی مقاصد ہیں، واحد اشاریے کو بہتر بنانا نہیں۔",
+      "objection": "پالیسی اسکور کم کرکے آمدنی یا خدمات کو نقصان پہنچا سکتی ہے।"
+    }
+  }
+});
