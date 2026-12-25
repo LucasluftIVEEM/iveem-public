@@ -6937,3 +6937,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "B01": {
+    "pt-PT": {
+      "q": "Qual é o principal resultado da monografia numa frase?",
+      "a": "Na base pública recuperada R13, a média municipal não ponderada do IVEEM passou de 0,5758 em 2006 para 0,5393 em 2023. A validação histórica encontrou suporte parcial para associação com contrações mais severas do emprego formal, mas não para a magnitude contínua das perdas. A descida da pontuação não prova melhoria geral da economia.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 1"
+    },
+    "en-US": {
+      "q": "What is the main thesis result in one sentence?",
+      "a": "In the recovered public dataset R13, the unweighted municipal mean of IVEEM fell from 0.5758 in 2006 to 0.5393 in 2023. The thesis's historical validation found partial support for an association with more severe contractions in formal employment, but not with the continuous magnitude of losses. The decline in the score does not prove general economic improvement.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 1"
+    },
+    "es": {
+      "q": "¿Cuál es el principal resultado del trabajo de grado en una frase?",
+      "a": "En la base pública recuperada R13, la media municipal no ponderada del IVEEM pasó de 0,5758 en 2006 a 0,5393 en 2023. La validación histórica encontró apoyo parcial para la asociación con contracciones más severas del empleo formal, pero no con la magnitud continua de las pérdidas. La reducción de la puntuación no demuestra una mejora general de la economía.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 1"
+    },
+    "fr": {
+      "q": "Quel est le principal résultat du mémoire en une phrase ?",
+      "a": "Dans la base publique récupérée R13, la moyenne communale non pondérée de l’IVEEM est passée de 0,5758 en 2006 à 0,5393 en 2023. La validation historique a trouvé un soutien partiel à l’association avec des contractions plus sévères de l’emploi formel, mais pas avec l’ampleur continue des pertes. La baisse du score ne prouve pas une amélioration générale de l’économie.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 1"
+    },
+    "zh": {
+      "q": "论文的主要结果用一句话如何概括？",
+      "a": "在恢复的公开数据集R13中，IVEEM的市镇非加权平均值从2006年的0.5758降至2023年的0.5393。论文的历史验证部分支持指数与较严重的正规就业收缩之间的关联，但不支持与连续损失幅度的关联。得分下降不能证明经济总体改善。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题1"
+    },
+    "hi": {
+      "q": "शोध-प्रबंध का मुख्य परिणाम एक वाक्य में क्या है?",
+      "a": "पुनर्प्राप्त सार्वजनिक डेटासेट R13 में IVEEM का अभारित नगरपालिका माध्य 2006 में 0.5758 से 2023 में 0.5393 हो गया। ऐतिहासिक सत्यापन में अधिक गंभीर औपचारिक रोजगार संकुचन से संबंध का आंशिक समर्थन मिला, लेकिन हानि की निरंतर मात्रा से नहीं। स्कोर की गिरावट सामान्य आर्थिक सुधार सिद्ध नहीं करती।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 1"
+    },
+    "ar": {
+      "q": "ما النتيجة الرئيسية لبحث التخرج في جملة واحدة؟",
+      "a": "في قاعدة البيانات العامة المستعادة R13 انخفض المتوسط البلدي غير المرجح لـIVEEM من 0.5758 في 2006 إلى 0.5393 في 2023. ووجد التحقق التاريخي دعماً جزئياً للارتباط بانكماشات أشد في العمل الرسمي، لا بالمقدار المستمر للخسائر. ولا يثبت انخفاض الدرجة تحسناً عاماً للاقتصاد.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 1"
+    },
+    "bn": {
+      "q": "গবেষণাপত্রের প্রধান ফল এক বাক্যে কী?",
+      "a": "পুনরুদ্ধারকৃত প্রকাশ্য উপাত্তভান্ডার R13-তে IVEEM-এর অভারিত পৌর গড় 2006 সালে 0.5758 থেকে 2023 সালে 0.5393-এ নেমেছে। ঐতিহাসিক যাচাইয়ে গুরুতর আনুষ্ঠানিক কর্মসংস্থান সংকোচনের সঙ্গে সম্পর্কের আংশিক সমর্থন মিলেছে, কিন্তু ক্ষতির ধারাবাহিক মাত্রার সঙ্গে নয়। স্কোর হ্রাস সামগ্রিক অর্থনৈতিক উন্নতি প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 1"
+    },
+    "id": {
+      "q": "Apa hasil utama skripsi dalam satu kalimat?",
+      "a": "Dalam dataset publik yang dipulihkan R13, rata-rata munisipalitas tanpa bobot IVEEM turun dari 0,5758 pada 2006 menjadi 0,5393 pada 2023. Validasi historis menemukan dukungan parsial untuk hubungan dengan kontraksi pekerjaan formal yang lebih berat, tetapi tidak dengan besaran kerugian kontinu. Penurunan skor tidak membuktikan perbaikan ekonomi secara umum.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 1"
+    },
+    "ur": {
+      "q": "مقالے کا مرکزی نتیجہ ایک جملے میں کیا ہے؟",
+      "a": "بحال شدہ عوامی ڈیٹاسیٹ R13 میں IVEEM کا غیر وزنی بلدیاتی اوسط 2006 میں 0.5758 سے 2023 میں 0.5393 تک گھٹا۔ تاریخی توثیق میں رسمی روزگار کے زیادہ شدید سکڑاؤ سے تعلق کی جزوی تائید ملی، مگر نقصانات کی مسلسل مقدار سے نہیں۔ اسکور میں کمی عمومی معاشی بہتری ثابت نہیں کرتی۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 1"
+    }
+  },
+  "B02": {
+    "pt-PT": {
+      "q": "O que mede exatamente o IVEEM?",
+      "a": "O IVEEM reúne quatro características que podem tornar a economia municipal mais vulnerável: concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. Não mede a probabilidade exata de crise nem a capacidade de recuperação do município.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 2"
+    },
+    "en-US": {
+      "q": "What exactly does IVEEM measure?",
+      "a": "IVEEM combines four characteristics that may make a municipal economy more vulnerable: productive concentration, fiscal fragility, low sectoral sophistication and external exposure. It does not measure the exact probability of a crisis or the municipality's recovery capacity.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 2"
+    },
+    "es": {
+      "q": "¿Qué mide exactamente IVEEM?",
+      "a": "IVEEM reúne cuatro características que pueden aumentar la vulnerabilidad económica municipal: concentración productiva, fragilidad fiscal, baja sofisticación sectorial y exposición externa. No mide la probabilidad exacta de una crisis ni la capacidad de recuperación del municipio.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 2"
+    },
+    "fr": {
+      "q": "Que mesure exactement l’IVEEM ?",
+      "a": "L’IVEEM réunit quatre caractéristiques susceptibles d’accroître la vulnérabilité économique communale : concentration productive, fragilité budgétaire, faible sophistication sectorielle et exposition extérieure. Il ne mesure ni la probabilité exacte d’une crise ni la capacité de rétablissement de la commune.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 2"
+    },
+    "zh": {
+      "q": "IVEEM究竟衡量什么？",
+      "a": "IVEEM结合四种可能增加市镇经济脆弱性的特征：生产集中度、财政脆弱性、低产业复杂程度和外部暴露。它不衡量危机发生的确切概率或市镇恢复能力。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题2"
+    },
+    "hi": {
+      "q": "IVEEM वास्तव में क्या मापता है?",
+      "a": "IVEEM चार विशेषताओं को जोड़ता है जो नगरपालिका अर्थव्यवस्था को अधिक संवेदनशील बना सकती हैं: उत्पादक संकेंद्रण, राजकोषीय कमजोरी, कम क्षेत्रगत परिष्कार और बाहरी अनावरण। यह संकट की सटीक संभावना या नगरपालिका की पुनर्प्राप्ति क्षमता नहीं मापता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 2"
+    },
+    "ar": {
+      "q": "ما الذي يقيسه IVEEM تحديداً؟",
+      "a": "يجمع IVEEM أربع خصائص قد تزيد هشاشة اقتصاد البلدية: التركز الإنتاجي والهشاشة المالية وانخفاض التطور القطاعي والتعرض الخارجي. ولا يقيس الاحتمال الدقيق لأزمة أو قدرة البلدية على التعافي.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 2"
+    },
+    "bn": {
+      "q": "IVEEM ঠিক কী মাপে?",
+      "a": "IVEEM চারটি বৈশিষ্ট্য একত্র করে যা পৌর অর্থনীতির ভঙ্গুরতা বাড়াতে পারে: উৎপাদন কেন্দ্রীভবন, রাজস্বগত ভঙ্গুরতা, কম খাতগত পরিশীলন ও বাহ্যিক সংস্পর্শ। এটি সংকটের সঠিক সম্ভাবনা বা পৌরসভার পুনরুদ্ধার ক্ষমতা মাপে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 2"
+    },
+    "id": {
+      "q": "Apa yang sebenarnya diukur IVEEM?",
+      "a": "IVEEM menggabungkan empat karakteristik yang dapat membuat ekonomi munisipalitas lebih rentan: konsentrasi produktif, kerapuhan fiskal, kecanggihan sektoral rendah dan paparan eksternal. Ini tidak mengukur probabilitas krisis yang tepat atau kapasitas pemulihan munisipalitas.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 2"
+    },
+    "ur": {
+      "q": "IVEEM اصل میں کیا ناپتا ہے؟",
+      "a": "IVEEM چار خصوصیات یکجا کرتا ہے جو بلدیاتی معیشت زیادہ کمزور بنا سکتی ہیں: پیداواری ارتکاز، مالیاتی کمزوری، کم شعبہ جاتی ترقی یافتگی اور بیرونی اثرات کی زد۔ یہ بحران کا عین امکان یا بلدیہ کی بحالی کی صلاحیت نہیں ناپتا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 2"
+    }
+  },
+  "B03": {
+    "pt-PT": {
+      "q": "Para que serve o IVEEM e o que não permite concluir?",
+      "a": "Permite comparar municípios, identificar as fragilidades que mais pesam em cada um e orientar novas investigações. Não permite afirmar que um município entrará em crise, que uma política específica resolverá o problema ou que uma característica causa perdas de emprego.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 3"
+    },
+    "en-US": {
+      "q": "What is IVEEM for and what conclusions does it not support?",
+      "a": "It allows municipal comparisons, identifies the weaknesses that weigh most in each municipality and guides further research. It does not establish that a municipality will enter a crisis, that a specific policy will solve the problem, or that a particular characteristic causes job losses.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 3"
+    },
+    "es": {
+      "q": "¿Para qué sirve IVEEM y qué no permite concluir?",
+      "a": "Permite comparar municipios, identificar las fragilidades que más pesan en cada uno y orientar nuevas investigaciones. No permite afirmar que un municipio entrará en crisis, que una política concreta resolverá el problema o que una característica causa pérdidas de empleo.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 3"
+    },
+    "fr": {
+      "q": "À quoi sert l’IVEEM et que ne permet-il pas de conclure ?",
+      "a": "Il permet de comparer les communes, d’identifier les fragilités qui pèsent le plus dans chacune et d’orienter de nouvelles recherches. Il ne permet pas d’affirmer qu’une commune connaîtra une crise, qu’une politique précise résoudra le problème ou qu’une caractéristique cause des pertes d’emploi.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 3"
+    },
+    "zh": {
+      "q": "IVEEM有什么用途，又不能得出哪些结论？",
+      "a": "它可以比较市镇、识别各市镇贡献最大的脆弱性维度，并指导后续研究。它不能证明市镇必将发生危机、某项政策会解决问题或某一特征导致就业损失。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题3"
+    },
+    "hi": {
+      "q": "IVEEM किसलिए है और इससे क्या निष्कर्ष नहीं निकाल सकते?",
+      "a": "यह नगरपालिकाओं की तुलना, प्रत्येक में सबसे अधिक योगदान करने वाली कमजोरियों की पहचान और आगे के शोध में सहायता करता है। इससे यह सिद्ध नहीं होता कि नगरपालिका संकट में जाएगी, कोई खास नीति समस्या हल करेगी या कोई विशेषता रोजगार हानि का कारण है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 3"
+    },
+    "ar": {
+      "q": "ما فائدة IVEEM وما الاستنتاجات التي لا يتيحها؟",
+      "a": "يتيح مقارنة البلديات وتحديد مواطن الهشاشة الأثقل وزناً في كل منها وتوجيه أبحاث جديدة. ولا يثبت أن بلدية ستدخل أزمة أو أن سياسة محددة ستحل المشكلة أو أن خاصية معينة تسبب فقدان الوظائف.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 3"
+    },
+    "bn": {
+      "q": "IVEEM কী কাজে লাগে এবং কী সিদ্ধান্ত সমর্থন করে না?",
+      "a": "এটি পৌরসভা তুলনা, প্রতিটির সবচেয়ে বেশি অবদান রাখা দুর্বলতা চিহ্নিতকরণ এবং নতুন গবেষণায় সহায়তা করে। এটি প্রমাণ করে না যে পৌরসভা সংকটে পড়বে, নির্দিষ্ট নীতি সমস্যা সমাধান করবে বা কোনো বৈশিষ্ট্য কর্মসংস্থান ক্ষতির কারণ।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 3"
+    },
+    "id": {
+      "q": "Untuk apa IVEEM dan kesimpulan apa yang tidak didukungnya?",
+      "a": "IVEEM memungkinkan perbandingan munisipalitas, mengenali kelemahan yang paling berkontribusi dan mengarahkan riset lanjutan. Ini tidak membuktikan munisipalitas akan mengalami krisis, kebijakan tertentu akan menyelesaikan masalah, atau suatu karakteristik menyebabkan kehilangan pekerjaan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 3"
+    },
+    "ur": {
+      "q": "IVEEM کس کام آتا ہے اور کون سے نتائج اخذ نہیں کیے جا سکتے؟",
+      "a": "یہ بلدیات کا موازنہ، ہر ایک میں زیادہ حصہ ڈالنے والی کمزوریوں کی شناخت اور نئی تحقیق کی رہنمائی کرتا ہے۔ یہ ثابت نہیں کرتا کہ بلدیہ بحران میں جائے گی، کوئی مخصوص پالیسی مسئلہ حل کرے گی یا کوئی خصوصیت روزگار کے نقصان کا سبب ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 3"
+    }
+  },
+  "B04": {
+    "pt-PT": {
+      "q": "O que acrescenta o trabalho à literatura brasileira?",
+      "a": "A contribuição consiste em reunir quatro dimensões económicas num índice anual, calculado para os 399 municípios do Paraná entre 2006 e 2023. Além dos resultados, o trabalho apresenta a construção do índice e testa as suas limitações. Não afirmamos ter inventado o conceito de vulnerabilidade.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 4"
+    },
+    "en-US": {
+      "q": "What does the study add to Brazilian literature?",
+      "a": "Its contribution is to combine four economic dimensions into an annual index calculated for the 399 municipalities of Paraná from 2006 to 2023. Besides presenting results, the study explains index construction and tests its limitations. We do not claim to have invented the concept of vulnerability.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 4"
+    },
+    "es": {
+      "q": "¿Qué aporta el estudio a la literatura brasileña?",
+      "a": "La contribución es reunir cuatro dimensiones económicas en un índice anual, calculado para los 399 municipios de Paraná entre 2006 y 2023. Además de presentar resultados, el trabajo muestra la construcción del índice y prueba sus limitaciones. No afirmamos haber inventado el concepto de vulnerabilidad.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 4"
+    },
+    "fr": {
+      "q": "Qu’apporte le travail à la littérature brésilienne ?",
+      "a": "Il réunit quatre dimensions économiques dans un indice annuel calculé pour les 399 communes du Paraná entre 2006 et 2023. Outre les résultats, il présente la construction de l’indice et teste ses limites. Nous ne prétendons pas avoir inventé le concept de vulnérabilité.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 4"
+    },
+    "zh": {
+      "q": "该研究对巴西文献有何贡献？",
+      "a": "贡献在于将四个经济维度整合为年度指数，覆盖巴拉那州399个市镇，时期为2006至2023年。研究除展示结果外，还解释指数构建并检验其局限性。我们不声称发明了脆弱性概念。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题4"
+    },
+    "hi": {
+      "q": "अध्ययन ब्राजीली साहित्य में क्या जोड़ता है?",
+      "a": "योगदान चार आर्थिक आयामों को वार्षिक सूचकांक में जोड़ना है, जिसकी गणना 2006 से 2023 तक पराना की 399 नगरपालिकाओं के लिए की गई। परिणामों के साथ निर्माण विधि और सीमाओं की जाँच प्रस्तुत है। हम संवेदनशीलता की अवधारणा के आविष्कार का दावा नहीं करते।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 4"
+    },
+    "ar": {
+      "q": "ما إضافة الدراسة إلى الأدبيات البرازيلية؟",
+      "a": "تتمثل الإضافة في جمع أربعة أبعاد اقتصادية في مؤشر سنوي محسوب لـ399 بلدية في بارانا بين 2006 و2023. وإلى جانب النتائج تعرض الدراسة بناء المؤشر وتختبر حدوده. ولا ندعي اختراع مفهوم الهشاشة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 4"
+    },
+    "bn": {
+      "q": "গবেষণাটি ব্রাজিলীয় সাহিত্যে কী যোগ করে?",
+      "a": "অবদান হলো চারটি অর্থনৈতিক মাত্রা একটি বার্ষিক সূচকে একত্র করা, যা 2006 থেকে 2023 পর্যন্ত পারানার 399টি পৌরসভার জন্য গণিত। ফলের পাশাপাশি সূচক নির্মাণ ও সীমাবদ্ধতার পরীক্ষা উপস্থাপিত হয়। ভঙ্গুরতার ধারণা উদ্ভাবনের দাবি করি না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 4"
+    },
+    "id": {
+      "q": "Apa kontribusi studi terhadap literatur Brasil?",
+      "a": "Kontribusinya menggabungkan empat dimensi ekonomi dalam indeks tahunan bagi 399 munisipalitas Paraná dari 2006 hingga 2023. Selain menyajikan hasil, studi menjelaskan konstruksi indeks dan menguji keterbatasannya. Kami tidak mengklaim menemukan konsep kerentanan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 4"
+    },
+    "ur": {
+      "q": "مطالعہ برازیلی علمی ادب میں کیا اضافہ کرتا ہے؟",
+      "a": "حصہ چار معاشی ابعاد کو سالانہ اشاریے میں یکجا کرنا ہے جو 2006 سے 2023 تک پارانا کی 399 بلدیات کے لیے نکالا گیا۔ نتائج کے ساتھ اشاریے کی تعمیر اور حدود کی جانچ پیش ہے۔ ہم کمزوری کا تصور ایجاد کرنے کا دعویٰ نہیں کرتے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 4"
+    }
+  },
+  "B05": {
+    "pt-PT": {
+      "q": "Porquê exatamente quatro pilares? Há razões para excluir outras dimensões?",
+      "a": "Escolhemos quatro dimensões com fundamento na literatura e dados municipais comparáveis no tempo. Não esgotam a vulnerabilidade económica. A qualidade institucional, a informalidade e a capacidade de adaptação também importam, mas não foram medidas diretamente nesta versão.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 5"
+    },
+    "en-US": {
+      "q": "Why exactly four pillars? Why exclude other dimensions?",
+      "a": "We chose four dimensions based on the literature and municipal data comparable over time. They do not exhaust economic vulnerability. Institutional quality, informality and adaptive capacity also matter, but were not measured directly in this version.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 5"
+    },
+    "es": {
+      "q": "¿Por qué exactamente cuatro pilares? ¿Por qué excluir otras dimensiones?",
+      "a": "Elegimos cuatro dimensiones con fundamento en la literatura y datos municipales comparables en el tiempo. No agotan la vulnerabilidad económica. La calidad institucional, la informalidad y la capacidad de adaptación también importan, pero no se midieron directamente en esta versión.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 5"
+    },
+    "fr": {
+      "q": "Pourquoi exactement quatre piliers ? Pourquoi exclure d’autres dimensions ?",
+      "a": "Nous avons choisi quatre dimensions fondées sur la littérature et des données communales comparables dans le temps. Elles n’épuisent pas la vulnérabilité économique. Qualité institutionnelle, informalité et capacité d’adaptation comptent aussi, mais ne sont pas mesurées directement dans cette version.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 5"
+    },
+    "zh": {
+      "q": "为什么恰好选择四个支柱？为何排除其他维度？",
+      "a": "我们基于文献和具有时间可比性的市镇数据选择四个维度。它们并未穷尽经济脆弱性。制度质量、非正规经济和适应能力也很重要，但本版本未直接测量。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题5"
+    },
+    "hi": {
+      "q": "ठीक चार स्तंभ क्यों? अन्य आयाम क्यों छोड़े?",
+      "a": "हमने साहित्य और समय के साथ तुलनीय नगरपालिका डेटा के आधार पर चार आयाम चुने। वे आर्थिक संवेदनशीलता को पूरी तरह नहीं समेटते। संस्थागत गुणवत्ता, अनौपचारिकता और अनुकूलन क्षमता भी महत्वपूर्ण हैं, लेकिन इस संस्करण में सीधे नहीं मापी गईं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 5"
+    },
+    "ar": {
+      "q": "لماذا أربعة ركائز تحديداً؟ ولماذا استبعاد أبعاد أخرى؟",
+      "a": "اخترنا أربعة أبعاد استناداً إلى الأدبيات وبيانات بلدية قابلة للمقارنة زمنياً. ولا تستنفد الهشاشة الاقتصادية. كما تهم الجودة المؤسسية والعمل غير الرسمي والقدرة على التكيف، لكنها لم تقس مباشرة في هذا الإصدار.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 5"
+    },
+    "bn": {
+      "q": "ঠিক চারটি স্তম্ভ কেন? অন্য মাত্রা বাদ কেন?",
+      "a": "সাহিত্য ও সময়ের সঙ্গে তুলনাযোগ্য পৌর উপাত্তের ভিত্তিতে চারটি মাত্রা বেছে নিয়েছি। এগুলি অর্থনৈতিক ভঙ্গুরতার সব দিক নয়। প্রাতিষ্ঠানিক মান, অনানুষ্ঠানিকতা ও অভিযোজন ক্ষমতাও গুরুত্বপূর্ণ, তবে এই সংস্করণে সরাসরি মাপা হয়নি।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 5"
+    },
+    "id": {
+      "q": "Mengapa tepat empat pilar? Mengapa mengecualikan dimensi lain?",
+      "a": "Kami memilih empat dimensi berdasarkan literatur dan data munisipalitas yang dapat dibandingkan sepanjang waktu. Dimensi itu tidak mencakup seluruh kerentanan ekonomi. Mutu institusi, informalitas dan kapasitas adaptasi juga penting, tetapi tidak diukur langsung dalam versi ini.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 5"
+    },
+    "ur": {
+      "q": "ٹھیک چار ستون کیوں؟ دوسرے ابعاد کیوں خارج ہیں؟",
+      "a": "ہم نے علمی ادب اور وقت کے ساتھ قابل موازنہ بلدیاتی ڈیٹا کی بنیاد پر چار ابعاد چنے۔ یہ معاشی کمزوری کے تمام پہلو نہیں۔ ادارہ جاتی معیار، غیر رسمیت اور موافقت کی صلاحیت بھی اہم ہیں مگر اس نسخے میں براہ راست نہیں ناپی گئیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 5"
+    }
+  },
+  "B06": {
+    "pt-PT": {
+      "q": "Porquê utilizar pesos iguais?",
+      "a": "Não encontrámos uma justificação teórica suficientemente forte para dar maior importância a uma dimensão. Adotámos 25% para cada uma, uma escolha simples e transparente. Depois verificámos a sensibilidade dos resultados a outros pesos.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 6"
+    },
+    "en-US": {
+      "q": "Why use equal weights?",
+      "a": "We did not find a sufficiently strong theoretical justification to give one dimension greater importance. We adopted 25% for each, a simple and transparent choice. We then examined how results changed with alternative weights.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 6"
+    },
+    "es": {
+      "q": "¿Por qué utilizar pesos iguales?",
+      "a": "No encontramos una justificación teórica suficientemente fuerte para dar más importancia a una dimensión. Adoptamos 25% para cada una, una elección sencilla y transparente. Luego comprobamos cómo cambiaban los resultados con otros pesos.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 6"
+    },
+    "fr": {
+      "q": "Pourquoi utiliser des pondérations égales ?",
+      "a": "Nous n’avons pas trouvé de justification théorique suffisamment solide pour privilégier une dimension. Nous avons adopté 25% pour chacune, un choix simple et transparent. Ensuite, nous avons étudié les variations des résultats avec d’autres poids.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 6"
+    },
+    "zh": {
+      "q": "为什么使用等权重？",
+      "a": "我们未找到足够有力的理论依据来赋予某个维度更大重要性。于是每个维度采用25%的权重，简单且透明。随后检验了其他权重下结果的变化。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题6"
+    },
+    "hi": {
+      "q": "समान भार क्यों उपयोग करें?",
+      "a": "किसी एक आयाम को अधिक महत्व देने का पर्याप्त मजबूत सैद्धांतिक आधार नहीं मिला। इसलिए प्रत्येक के लिए 25% चुना, जो सरल और पारदर्शी है। फिर वैकल्पिक भारों से परिणाम बदलने की जाँच की।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 6"
+    },
+    "ar": {
+      "q": "لماذا استخدام أوزان متساوية؟",
+      "a": "لم نجد مبرراً نظرياً قوياً بما يكفي لمنح أحد الأبعاد أهمية أكبر. واعتمدنا 25% لكل بُعد، وهو اختيار بسيط وشفاف. ثم فحصنا تغير النتائج بأوزان بديلة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 6"
+    },
+    "bn": {
+      "q": "সমান ওজন কেন ব্যবহার করা হয়?",
+      "a": "কোনো একটি মাত্রাকে বেশি গুরুত্ব দেওয়ার যথেষ্ট শক্তিশালী তাত্ত্বিক ভিত্তি পাইনি। প্রতিটির জন্য 25% গ্রহণ করেছি, যা সরল ও স্বচ্ছ। এরপর বিকল্প ওজনে ফলের পরিবর্তন পরীক্ষা করেছি।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 6"
+    },
+    "id": {
+      "q": "Mengapa menggunakan bobot sama?",
+      "a": "Kami tidak menemukan dasar teoretis yang cukup kuat untuk memberi satu dimensi kepentingan lebih besar. Kami memakai 25% untuk masing-masing, pilihan sederhana dan transparan. Kemudian kami menguji perubahan hasil dengan bobot alternatif.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 6"
+    },
+    "ur": {
+      "q": "برابر اوزان کیوں استعمال کیے؟",
+      "a": "کسی ایک بُعد کو زیادہ اہمیت دینے کا کافی مضبوط نظریاتی جواز نہیں ملا۔ ہر ایک کو 25% دیا، جو سادہ اور شفاف انتخاب ہے۔ پھر متبادل اوزان سے نتائج کی تبدیلی جانچی۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 6"
+    }
+  },
+  "B07": {
+    "pt-PT": {
+      "q": "Porque não ordenou o índice significativamente a magnitude das perdas nas três crises?",
+      "a": "As perdas de emprego dependem de muitos fatores que o IVEEM não mede, como a natureza do choque e a capacidade de resposta. Nos três episódios analisados, a relação com a magnitude contínua das perdas não foi estatisticamente significativa. Devemos reconhecer esse resultado.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 7"
+    },
+    "en-US": {
+      "q": "Why did the index not significantly rank the magnitude of losses in the three crises?",
+      "a": "Job losses depend on many factors that IVEEM does not measure, such as the nature of the shock and each economy's response capacity. In the three episodes studied, the relationship with continuous loss magnitude was not statistically significant. We must acknowledge that result.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 7"
+    },
+    "es": {
+      "q": "¿Por qué el índice no ordenó significativamente la magnitud de las pérdidas en las tres crisis?",
+      "a": "Las pérdidas de empleo dependen de muchos factores que IVEEM no mide, como la naturaleza del choque y la capacidad de respuesta. En los tres episodios analizados, la relación con la magnitud continua de las pérdidas no fue estadísticamente significativa. Debemos reconocer ese resultado.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 7"
+    },
+    "fr": {
+      "q": "Pourquoi l’indice n’a-t-il pas classé significativement l’ampleur des pertes lors des trois crises ?",
+      "a": "Les pertes d’emploi dépendent de nombreux facteurs non mesurés par l’IVEEM, comme la nature du choc et la capacité de réponse. Dans les trois épisodes étudiés, la relation avec l’ampleur continue des pertes n’était pas statistiquement significative. Il faut reconnaître ce résultat.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 7"
+    },
+    "zh": {
+      "q": "为什么该指数未能显著排序三次危机的损失幅度？",
+      "a": "就业损失取决于许多IVEEM未测量的因素，如冲击性质和各经济体应对能力。所分析的三次危机中，与连续损失幅度的关系未达到统计显著性。必须承认这一结果。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题7"
+    },
+    "hi": {
+      "q": "तीन संकटों में सूचकांक हानि की मात्रा को महत्वपूर्ण रूप से क्यों नहीं क्रमबद्ध कर पाया?",
+      "a": "रोजगार हानि कई ऐसे कारकों पर निर्भर है जिन्हें IVEEM नहीं मापता, जैसे झटके की प्रकृति और प्रतिक्रिया क्षमता। तीन विश्लेषित घटनाओं में हानि की निरंतर मात्रा से संबंध सांख्यिकीय रूप से महत्वपूर्ण नहीं था। हमें यह परिणाम स्वीकारना चाहिए।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 7"
+    },
+    "ar": {
+      "q": "لماذا لم يرتب المؤشر مقدار الخسائر بدلالة إحصائية في الأزمات الثلاث؟",
+      "a": "يعتمد فقدان الوظائف على عوامل كثيرة لا يقيسها IVEEM، مثل طبيعة الصدمة والقدرة على الاستجابة. وفي الحالات الثلاث المدروسة لم يكن الارتباط بالمقدار المستمر للخسائر ذا دلالة إحصائية. ويجب الاعتراف بهذه النتيجة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 7"
+    },
+    "bn": {
+      "q": "তিন সংকটে ক্ষতির মাত্রা সূচক কেন তাৎপর্যপূর্ণভাবে ক্রমবিন্যাস করতে পারেনি?",
+      "a": "কর্মসংস্থান ক্ষতি এমন অনেক কারণের ওপর নির্ভর করে যা IVEEM মাপে না, যেমন অভিঘাতের প্রকৃতি ও প্রতিক্রিয়া ক্ষমতা। বিশ্লেষিত তিনটি ঘটনায় ক্ষতির ধারাবাহিক মাত্রার সঙ্গে সম্পর্ক পরিসংখ্যানগতভাবে তাৎপর্যপূর্ণ ছিল না। এ ফল স্বীকার করতে হবে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 7"
+    },
+    "id": {
+      "q": "Mengapa indeks tidak mengurutkan besaran kerugian secara signifikan dalam tiga krisis?",
+      "a": "Kehilangan pekerjaan bergantung pada banyak faktor yang tidak diukur IVEEM, seperti sifat guncangan dan kapasitas respons. Dalam tiga episode yang dianalisis, hubungan dengan besaran kerugian kontinu tidak signifikan secara statistik. Hasil itu harus diakui.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 7"
+    },
+    "ur": {
+      "q": "تین بحرانوں میں اشاریہ نقصانات کی مقدار کی معنی خیز درجہ بندی کیوں نہ کر سکا؟",
+      "a": "روزگار کے نقصانات کئی ایسے عوامل پر منحصر ہیں جو IVEEM نہیں ناپتا، جیسے جھٹکے کی نوعیت اور ردعمل کی صلاحیت۔ تین زیر مطالعہ واقعات میں نقصان کی مسلسل مقدار سے تعلق شماریاتی طور پر اہم نہیں تھا۔ اس نتیجے کو تسلیم کرنا چاہیے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 7"
+    }
+  },
+  "B08": {
+    "pt-PT": {
+      "q": "Municípios com IVEEM mais elevado sofrem maiores perdas ou recuperam mais lentamente após choques comparáveis?",
+      "a": "Encontrámos evidência parcial de maior ocorrência de contrações de emprego formal de pelo menos 5% ou 10%. Não encontrámos relação significativa com a magnitude contínua das perdas e não medimos diretamente o tempo de recuperação. Não podemos dizer que municípios mais vulneráveis perdem sempre mais ou recuperam mais lentamente.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 8"
+    },
+    "en-US": {
+      "q": "Do municipalities with higher IVEEM experience greater losses or slower recoveries after comparable shocks?",
+      "a": "We found partial evidence of a higher incidence of formal employment contractions of at least 5% or 10%. We did not find a significant relationship with continuous loss magnitude or directly measure recovery time. We cannot say that more vulnerable municipalities always lose more or recover more slowly.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 8"
+    },
+    "es": {
+      "q": "¿Los municipios con mayor IVEEM sufren mayores pérdidas o recuperaciones más lentas tras choques comparables?",
+      "a": "Encontramos evidencia parcial de mayor incidencia de contracciones del empleo formal de al menos 5% o 10%. No hallamos una relación significativa con la magnitud continua de las pérdidas ni medimos directamente el tiempo de recuperación. No podemos afirmar que los municipios más vulnerables siempre pierdan más o se recuperen más lentamente.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 8"
+    },
+    "fr": {
+      "q": "Les communes à IVEEM plus élevé subissent-elles davantage de pertes ou se rétablissent-elles plus lentement après des chocs comparables ?",
+      "a": "Nous avons trouvé des éléments partiels d’une incidence accrue de contractions de l’emploi formel d’au moins 5% ou 10%. Nous n’avons pas trouvé de relation significative avec l’ampleur continue des pertes ni mesuré directement le temps de rétablissement. On ne peut affirmer que les communes plus vulnérables perdent toujours davantage ou se rétablissent plus lentement.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 8"
+    },
+    "zh": {
+      "q": "在可比冲击后，IVEEM较高的市镇损失更大或恢复更慢吗？",
+      "a": "我们发现正规就业至少收缩5%或10%的发生率较高的部分证据。但未发现与连续损失幅度的显著关系，也未直接测量恢复时间。因此不能断言更脆弱的市镇总是损失更大或恢复更慢。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题8"
+    },
+    "hi": {
+      "q": "क्या अधिक IVEEM वाली नगरपालिकाओं में तुलनीय झटकों के बाद हानि अधिक या सुधार धीमा होता है?",
+      "a": "कम से कम 5% या 10% औपचारिक रोजगार संकुचन की अधिक घटना का आंशिक प्रमाण मिला। हानि की निरंतर मात्रा से महत्वपूर्ण संबंध नहीं मिला और सुधार समय सीधे नहीं मापा। हम नहीं कह सकते कि अधिक संवेदनशील नगरपालिकाएँ हमेशा अधिक खोती हैं या धीमे सुधरती हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 8"
+    },
+    "ar": {
+      "q": "هل تتعرض البلديات ذات IVEEM أعلى لخسائر أكبر أو تعاف أبطأ بعد صدمات قابلة للمقارنة؟",
+      "a": "وجدنا أدلة جزئية على زيادة حدوث انكماش في العمل الرسمي بنسبة لا تقل عن 5% أو 10%. ولم نجد علاقة ذات دلالة مع المقدار المستمر للخسائر، ولم نقس مدة التعافي مباشرة. فلا يمكن القول إن البلديات الأشد هشاشة تخسر دائماً أكثر أو تتعافى أبطأ.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 8"
+    },
+    "bn": {
+      "q": "তুলনীয় অভিঘাতের পরে বেশি IVEEM-যুক্ত পৌরসভার ক্ষতি বেশি বা পুনরুদ্ধার ধীর হয় কি?",
+      "a": "অন্তত 5% বা 10% আনুষ্ঠানিক কর্মসংস্থান সংকোচনের বেশি ঘটনার আংশিক প্রমাণ মিলেছে। ক্ষতির ধারাবাহিক মাত্রার সঙ্গে তাৎপর্যপূর্ণ সম্পর্ক পাওয়া যায়নি এবং পুনরুদ্ধারের সময় সরাসরি মাপা হয়নি। বেশি ভঙ্গুর পৌরসভা সবসময় বেশি হারায় বা ধীরে পুনরুদ্ধার করে বলা যায় না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 8"
+    },
+    "id": {
+      "q": "Apakah munisipalitas dengan IVEEM tinggi mengalami kerugian lebih besar atau pemulihan lebih lambat setelah guncangan sebanding?",
+      "a": "Kami menemukan bukti parsial atas kejadian kontraksi pekerjaan formal sedikitnya 5% atau 10% yang lebih tinggi. Tidak ditemukan hubungan signifikan dengan besaran kerugian kontinu dan waktu pemulihan tidak diukur langsung. Tidak dapat dikatakan munisipalitas lebih rentan selalu kehilangan lebih banyak atau pulih lebih lambat.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 8"
+    },
+    "ur": {
+      "q": "کیا زیادہ IVEEM والی بلدیات کو مماثل جھٹکوں کے بعد زیادہ نقصان یا سست بحالی ہوتی ہے؟",
+      "a": "کم از کم 5% یا 10% رسمی روزگار سکڑاؤ کے زیادہ وقوع کے جزوی شواہد ملے۔ نقصان کی مسلسل مقدار سے اہم تعلق نہیں ملا اور بحالی کا وقت براہ راست نہیں ناپا۔ نہیں کہہ سکتے کہ زیادہ کمزور بلدیات ہمیشہ زیادہ نقصان اٹھاتی یا سست بحال ہوتی ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 8"
+    }
+  },
+  "B09": {
+    "pt-PT": {
+      "q": "Se a concentração produtiva (CP/HHI) discrimina quase tão bem como o IVEEM, porquê um índice composto?",
+      "a": "A vulnerabilidade não se resume à concentração de empregos. Envolve também situação fiscal, composição setorial e exposição externa. A concentração produtiva teve desempenho semelhante ao índice completo na previsão testada. A vantagem do IVEEM é um diagnóstico mais amplo, não uma previsão comprovadamente melhor.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 9"
+    },
+    "en-US": {
+      "q": "If productive concentration (CP/HHI) discriminates adverse outcomes almost as well as IVEEM, why build a composite index?",
+      "a": "Vulnerability is not limited to job concentration. It also involves fiscal conditions, sectoral composition and external exposure. Productive concentration performed similarly to the full index in the tested prediction. IVEEM offers a broader diagnosis, not demonstrably better prediction.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 9"
+    },
+    "es": {
+      "q": "Si la concentración productiva (CP/HHI) discrimina casi tan bien como IVEEM, ¿por qué construir un índice compuesto?",
+      "a": "La vulnerabilidad no se limita a la concentración de empleo. Incluye situación fiscal, composición sectorial y exposición externa. La concentración productiva rindió de forma similar al índice completo en la predicción probada. IVEEM ofrece un diagnóstico más amplio, no una predicción demostrablemente mejor.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 9"
+    },
+    "fr": {
+      "q": "Si la concentration productive (CP/HHI) discrimine presque aussi bien que l’IVEEM, pourquoi construire un indice composite ?",
+      "a": "La vulnérabilité ne se limite pas à la concentration de l’emploi. Elle englobe situation budgétaire, composition sectorielle et exposition extérieure. La concentration productive a obtenu une performance comparable à l’indice complet dans la prévision testée. L’IVEEM offre un diagnostic plus large, non une meilleure prévision démontrée.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 9"
+    },
+    "zh": {
+      "q": "如果生产集中度（CP/HHI）区分不利结果的能力几乎与IVEEM相同，为何构建综合指数？",
+      "a": "脆弱性不限于就业集中度，还涉及财政状况、产业构成和外部暴露。在所检验的预测中，生产集中度表现与完整指数相近。IVEEM的优势是诊断范围更广，而不是已经证明预测更好。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题9"
+    },
+    "hi": {
+      "q": "यदि उत्पादक संकेंद्रण (CP/HHI) प्रतिकूल परिणामों को IVEEM के लगभग समान ढंग से अलग करता है तो समग्र सूचकांक क्यों?",
+      "a": "संवेदनशीलता रोजगार संकेंद्रण तक सीमित नहीं है। इसमें राजकोषीय स्थिति, क्षेत्रगत संरचना और बाहरी अनावरण भी हैं। परीक्षित पूर्वानुमान में उत्पादक संकेंद्रण का प्रदर्शन पूर्ण सूचकांक जैसा था। IVEEM व्यापक निदान देता है, बेहतर पूर्वानुमान सिद्ध नहीं करता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 9"
+    },
+    "ar": {
+      "q": "إذا كان التركز الإنتاجي (CP/HHI) يميز النتائج السلبية مثل IVEEM تقريباً فلماذا مؤشر مركب؟",
+      "a": "لا تقتصر الهشاشة على تركز الوظائف بل تشمل الوضع المالي والتركيب القطاعي والتعرض الخارجي. وكان أداء التركز الإنتاجي مماثلاً للمؤشر الكامل في التنبؤ المختبر. ويقدم IVEEM تشخيصاً أوسع لا تنبؤاً أفضل مثبتاً.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 9"
+    },
+    "bn": {
+      "q": "উৎপাদন কেন্দ্রীভবন (CP/HHI) যদি IVEEM-এর প্রায় সমানভাবে প্রতিকূল ফল পৃথক করে, তবে যৌগিক সূচক কেন?",
+      "a": "ভঙ্গুরতা কেবল কর্মসংস্থান কেন্দ্রীভবন নয়; রাজস্ব পরিস্থিতি, খাতগত গঠন ও বাহ্যিক সংস্পর্শও জড়িত। পরীক্ষিত পূর্বাভাসে উৎপাদন কেন্দ্রীভবনের কার্যকারিতা পূর্ণ সূচকের অনুরূপ ছিল। IVEEM বিস্তৃত নির্ণয় দেয়, প্রমাণিত উন্নত পূর্বাভাস নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 9"
+    },
+    "id": {
+      "q": "Jika konsentrasi produktif (CP/HHI) membedakan hasil buruk hampir sebaik IVEEM, mengapa membuat indeks komposit?",
+      "a": "Kerentanan tidak terbatas pada konsentrasi pekerjaan, tetapi juga kondisi fiskal, komposisi sektor dan paparan eksternal. Kinerja konsentrasi produktif serupa dengan indeks penuh pada prediksi yang diuji. IVEEM menawarkan diagnosis lebih luas, bukan prediksi yang terbukti lebih baik.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 9"
+    },
+    "ur": {
+      "q": "اگر پیداواری ارتکاز (CP/HHI) منفی نتائج میں تقریباً IVEEM جتنا امتیاز کرتا ہے تو مرکب اشاریہ کیوں؟",
+      "a": "کمزوری صرف روزگار کے ارتکاز تک محدود نہیں بلکہ مالیاتی حالت، شعبہ جاتی ساخت اور بیرونی اثرات کی زد بھی شامل ہیں۔ آزمودہ پیش گوئی میں پیداواری ارتکاز کی کارکردگی مکمل اشاریے جیسی تھی۔ IVEEM وسیع تشخیص دیتا ہے، ثابت شدہ بہتر پیش گوئی نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 9"
+    }
+  },
+  "B10": {
+    "pt-PT": {
+      "q": "Qual é a principal limitação do IVEEM?",
+      "a": "A validação foi feita com emprego formal, em três crises e apenas no Paraná. Os resultados não provam causalidade nem garantem validade noutros estados e não abrangem todos os aspetos da vulnerabilidade económica. A informalidade fica fora da principal base de emprego.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 10"
+    },
+    "en-US": {
+      "q": "What is IVEEM's main limitation?",
+      "a": "Validation used formal employment, three crises and only Paraná. The results do not prove causation or guarantee validity in other states, and do not cover every aspect of economic vulnerability. Informal work is outside the main employment dataset.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 10"
+    },
+    "es": {
+      "q": "¿Cuál es la principal limitación de IVEEM?",
+      "a": "La validación se hizo con empleo formal, en tres crisis y solo en Paraná. Los resultados no prueban causalidad ni garantizan validez en otros estados, y no abarcan todos los aspectos de la vulnerabilidad económica. La informalidad queda fuera de la principal base de empleo.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 10"
+    },
+    "fr": {
+      "q": "Quelle est la principale limite de l’IVEEM ?",
+      "a": "La validation a utilisé l’emploi formel, trois crises et uniquement le Paraná. Les résultats ne prouvent pas la causalité ni ne garantissent la validité dans d’autres États, et ne couvrent pas tous les aspects de la vulnérabilité économique. L’informalité reste hors de la principale base d’emploi.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 10"
+    },
+    "zh": {
+      "q": "IVEEM的主要局限是什么？",
+      "a": "验证仅使用巴拉那州三次危机的正规就业数据。结果不能证明因果关系，不能保证在其他州有效，也未涵盖经济脆弱性的所有方面。非正规就业不在主要就业数据范围内。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题10"
+    },
+    "hi": {
+      "q": "IVEEM की मुख्य सीमा क्या है?",
+      "a": "सत्यापन औपचारिक रोजगार, तीन संकटों और केवल पराना तक सीमित था। परिणाम कारणात्मकता सिद्ध नहीं करते या अन्य राज्यों में वैधता की गारंटी नहीं देते और आर्थिक संवेदनशीलता के सभी पहलू नहीं समेटते। अनौपचारिक रोजगार मुख्य रोजगार डेटासेट से बाहर है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 10"
+    },
+    "ar": {
+      "q": "ما القيد الرئيسي لـIVEEM؟",
+      "a": "اقتصر التحقق على العمل الرسمي وثلاث أزمات وبارانا وحدها. ولا تثبت النتائج السببية أو تضمن الصلاحية في ولايات أخرى، ولا تشمل جميع جوانب الهشاشة الاقتصادية. والعمل غير الرسمي خارج قاعدة بيانات العمل الرئيسية.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 10"
+    },
+    "bn": {
+      "q": "IVEEM-এর প্রধান সীমাবদ্ধতা কী?",
+      "a": "যাচাই শুধু পারানায় তিনটি সংকট ও আনুষ্ঠানিক কর্মসংস্থান দিয়ে হয়েছে। ফল কার্যকারণ প্রমাণ বা অন্য রাজ্যে বৈধতার নিশ্চয়তা দেয় না এবং অর্থনৈতিক ভঙ্গুরতার সব দিক অন্তর্ভুক্ত করে না। অনানুষ্ঠানিক কর্মসংস্থান প্রধান উপাত্তভান্ডারের বাইরে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 10"
+    },
+    "id": {
+      "q": "Apa keterbatasan utama IVEEM?",
+      "a": "Validasi memakai pekerjaan formal, tiga krisis dan hanya Paraná. Hasil tidak membuktikan kausalitas atau menjamin validitas di negara bagian lain, dan tidak mencakup seluruh aspek kerentanan ekonomi. Pekerjaan informal berada di luar dataset pekerjaan utama.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 10"
+    },
+    "ur": {
+      "q": "IVEEM کی بنیادی حد کیا ہے؟",
+      "a": "توثیق رسمی روزگار، تین بحرانوں اور صرف پارانا تک محدود تھی۔ نتائج سببیت ثابت نہیں کرتے یا دوسری ریاستوں میں صحت کی ضمانت نہیں دیتے اور معاشی کمزوری کے تمام پہلو شامل نہیں۔ غیر رسمی کام بنیادی روزگاری ڈیٹاسیٹ سے باہر ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 10"
+    }
+  }
+});

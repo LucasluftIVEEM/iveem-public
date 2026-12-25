@@ -799,14 +799,14 @@ function initAssistant(){
  function localEntries(locale){
   const lang=window.IVEEM_LANGUAGE,m=window.IVEEM_MARIE_MATCHER,tr=s=>lang.translateText(s,locale),rows=[];
   for(const r of faq){const first=r.answer.split("\n")[0],q=tr(r.question),a=tr(first);if(a===first&&locale!=="pt-PT")continue;rows.push({id:r.id,q,a,phrases:[q,r.question],href:"/perguntas/"});}
-  for(const r of [...repertoire,...defense]){const rec=m.record(r.id,locale);if(rec)rows.push({id:r.id,...rec,phrases:[rec.q,r.q,...r.aliases],href:r.href||"#metodologia"});else{const q=tr(r.q),a=tr(r.a);if(q===r.q||a===r.a)continue;const ob=r.objection?tr(r.objection):"";rows.push({id:r.id,q,a,objection:ob===r.objection?"":ob,phrases:[q,r.q,...r.aliases,...r.aliases.map(tr)],href:r.href||"#metodologia"});}}
+  for(const r of [...repertoire,...defense]){const rec=m.record(r.id,locale);if(rec)rows.push({id:r.id,...rec,phrases:[rec.q,r.q,...r.aliases,...r.aliases.map(tr)],href:r.href||"#metodologia"});else{const q=tr(r.q),a=tr(r.a);if(q===r.q||a===r.a)continue;const ob=r.objection?tr(r.objection):"";rows.push({id:r.id,q,a,objection:ob===r.objection?"":ob,phrases:[q,r.q,...r.aliases,...r.aliases.map(tr)],href:r.href||"#metodologia"});}}
   return rows;
  }
  function tryLocal(raw,display=raw){
   const locale=window.IVEEM_LANGUAGE?.locale,m=window.IVEEM_MARIE_MATCHER;if(!locale||locale==="pt-BR"||!m)return false;const c=m.copy(locale);if(!c)return false;
   const q=m.norm(raw,locale),eq=terms=>terms.some(t=>m.norm(t,locale)===q);
   const begin=()=>{languageTicket++;finishTyping();pendingClarification=null;debateTopic=null;for(const b of log.querySelectorAll(".assistant-choices button"))b.disabled=true;message("user",display);input.value="";};
-  const reply=e=>{localDebate=e;localChoices.clear();message("bot",e.a,[[c.docs,e.href],[c.faq,"/perguntas/"]]);};
+  const reply=e=>{localDebate=e;localChoices.clear();message("bot",e.a+(e.source?"\n\n"+e.source:""),[[c.docs,e.href],[c.faq,"/perguntas/"]]);};
   if(localChoices.has(raw)){const e=localChoices.get(raw);begin();reply(e);return true;}
   if(eq(c.greet)||eq(c.thanks)){begin();localChoices.clear();message("bot",eq(c.greet)?c.hello:c.welcome);return true;}
   if(eq(c.debate)&&localDebate){const e=localDebate;begin();localChoices.clear();message("bot",e.objection||c.caution,[[c.docs,e.href]]);return true;}
