@@ -10858,3 +10858,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "B41": {
+    "pt-PT": {
+      "q": "Porquê utilizar pesos iguais se existem médias ponderadas e análise multivariada?",
+      "a": "Quatro pesos de 25% já constituem uma média ponderada. Testámos alternativas, incluindo entropia de Shannon e análise de componentes principais (PCA). Ajudam a verificar estabilidade, mas não provam superioridade universal de um método.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 41"
+    },
+    "en-US": {
+      "q": "Why use equal weights when weighted means and multivariate analysis are available?",
+      "a": "Four weights of 25% already form a weighted mean. We tested alternatives including Shannon entropy and principal component analysis (PCA). They help check stability but do not establish universal superiority of a method.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 41"
+    },
+    "es": {
+      "q": "¿Por qué usar pesos iguales si existen medias ponderadas y análisis multivariante?",
+      "a": "Cuatro pesos del 25% ya forman una media ponderada. Probamos alternativas como entropía de Shannon y análisis de componentes principales (PCA). Ayudan a comprobar estabilidad, no prueban superioridad universal.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 41"
+    },
+    "fr": {
+      "q": "Pourquoi utiliser des poids égaux plutôt qu’une moyenne pondérée ou une analyse multivariée ?",
+      "a": "Quatre poids de 25% constituent déjà une moyenne pondérée. Nous avons testé notamment l’entropie de Shannon et l’analyse en composantes principales (PCA). Elles permettent de vérifier la stabilité, non de prouver une supériorité universelle.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 41"
+    },
+    "zh": {
+      "q": "为什么采用等权重，而非加权平均或多变量分析？",
+      "a": "四个25%的权重本身就是加权平均。我们也检验了香农熵和主成分分析（PCA）等替代方案。它们有助于验证稳定性，但不能证明某方法普遍更优。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题41"
+    },
+    "hi": {
+      "q": "भारित औसत और बहुचर विश्लेषण होने पर समान भार क्यों?",
+      "a": "चार 25% भार स्वयं भारित माध्य हैं। Shannon एंट्रॉपी और प्रमुख घटक विश्लेषण (PCA) जैसे विकल्प जाँचे गए। वे स्थिरता जाँचते हैं, किसी विधि की सार्वभौमिक श्रेष्ठता सिद्ध नहीं करते।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 41"
+    },
+    "ar": {
+      "q": "لماذا الأوزان المتساوية مع وجود المتوسط المرجح والتحليل متعدد المتغيرات؟",
+      "a": "أربعة أوزان قدرها 25% تشكل بالفعل متوسطاً مرجحاً. اختبرنا بدائل مثل إنتروبيا Shannon وتحليل المكونات الرئيسية (PCA). تساعد على فحص الاستقرار ولا تثبت تفوق طريقة في كل الأحوال.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 41"
+    },
+    "bn": {
+      "q": "ভারিত গড় ও বহুচলক বিশ্লেষণ থাকলে সমান ওজন কেন?",
+      "a": "চারটি 25% ওজন নিজেই ভারিত গড়। Shannon এনট্রপি ও প্রধান উপাদান বিশ্লেষণ (PCA) বিকল্প পরীক্ষা করেছি। এগুলি স্থিতিশীলতা যাচাই করে, সর্বজনীন শ্রেষ্ঠত্ব প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 41"
+    },
+    "id": {
+      "q": "Mengapa bobot sama jika tersedia rata-rata berbobot dan analisis multivariat?",
+      "a": "Empat bobot 25% sudah membentuk rata-rata berbobot. Kami menguji entropi Shannon dan analisis komponen utama (PCA). Keduanya menguji stabilitas, bukan membuktikan keunggulan universal.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 41"
+    },
+    "ur": {
+      "q": "وزنی اوسط اور کثیر متغیری تجزیے کے ہوتے ہوئے برابر اوزان کیوں؟",
+      "a": "چار 25% اوزان پہلے ہی وزنی اوسط ہیں۔ Shannon اینٹروپی اور بنیادی اجزا کے تجزیے (PCA) جیسے متبادل جانچے۔ یہ استحکام دیکھتے ہیں، کسی طریقے کی عالمگیر برتری ثابت نہیں کرتے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 41"
+    }
+  },
+  "B42": {
+    "pt-PT": {
+      "q": "Qual é a diferença entre Pearson e Spearman e quais foram os resultados no IVEEM?",
+      "a": "Pearson mede associação linear; Spearman mede associação monotónica através das posições. Ambas variam de −1 a +1 e não demonstram causalidade. As especificações mostraram elevada estabilidade, mas a associação entre IVEEM inicial e perdas contínuas nas três crises não foi significativa a 5%. Não é validação prospetiva da versão pública recuperada.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 42"
+    },
+    "en-US": {
+      "q": "What is the difference between Pearson and Spearman correlations, and what were IVEEM's results?",
+      "a": "Pearson measures linear association; Spearman measures monotonic association using ranks. Both range from −1 to +1 and do not establish causation. Comparisons across specifications showed high stability, but initial IVEEM and continuous losses in the three crises were not significantly associated at 5%. This is not prospective validation of the recovered public version.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 42"
+    },
+    "es": {
+      "q": "¿Qué diferencia hay entre Pearson y Spearman y cuáles fueron los resultados de IVEEM?",
+      "a": "Pearson mide asociación lineal; Spearman, asociación monótona por rangos. Ambas van de −1 a +1 y no demuestran causalidad. Las especificaciones mostraron alta estabilidad, pero IVEEM inicial y pérdidas continuas en las tres crisis no tuvieron asociación significativa al 5%. No es validación prospectiva de la versión pública recuperada.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 42"
+    },
+    "fr": {
+      "q": "Quelle différence entre Pearson et Spearman et quels résultats pour l’IVEEM ?",
+      "a": "Pearson mesure l’association linéaire ; Spearman l’association monotone par rangs. Les deux vont de −1 à +1 et ne prouvent pas la causalité. Les spécifications étaient très stables, mais le lien entre IVEEM initial et pertes continues dans les trois crises n’était pas significatif à 5%. Ce n’est pas une validation prospective de la version publique récupérée.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 42"
+    },
+    "zh": {
+      "q": "Pearson和Spearman相关系数有何区别，IVEEM结果如何？",
+      "a": "Pearson衡量线性关联，Spearman通过排名衡量单调关联。两者均介于−1至+1之间，不能证明因果关系。不同设定间稳定性较高，但三次危机中初始IVEEM与连续损失幅度的关联在5%水平上不显著。这不是对恢复的公开版本的前瞻性验证。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题42"
+    },
+    "hi": {
+      "q": "Pearson और Spearman सहसंबंध में अंतर और IVEEM के परिणाम क्या थे?",
+      "a": "Pearson रैखिक संबंध और Spearman रैंक से एकदिश संबंध मापता है। दोनों −1 से +1 तक हैं और कारणात्मकता सिद्ध नहीं करते। विनिर्देशों में उच्च स्थिरता थी, पर तीन संकटों में प्रारंभिक IVEEM व निरंतर हानि का संबंध 5% पर महत्वपूर्ण नहीं था। यह पुनर्प्राप्त सार्वजनिक संस्करण का भावी सत्यापन नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 42"
+    },
+    "ar": {
+      "q": "ما الفرق بين ارتباطي Pearson وSpearman وما نتائج IVEEM؟",
+      "a": "يقيس Pearson الارتباط الخطي وSpearman الارتباط الرتيب باستخدام الرتب. ويتراوح كلاهما من −1 إلى +1 ولا يثبت السببية. أظهرت المواصفات استقراراً عالياً لكن علاقة IVEEM الأولي بالخسائر المستمرة في الأزمات الثلاث لم تكن دالة عند 5%. وهذا ليس تحققاً استشرافياً للإصدار العام المستعاد.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 42"
+    },
+    "bn": {
+      "q": "Pearson ও Spearman সহসম্পর্কের পার্থক্য এবং IVEEM-এর ফল কী?",
+      "a": "Pearson রৈখিক সম্পর্ক এবং Spearman অবস্থান দিয়ে একমুখী সম্পর্ক মাপে। উভয় −1 থেকে +1 পর্যন্ত এবং কার্যকারণ প্রমাণ করে না। নির্দিষ্টকরণে উচ্চ স্থিতিশীলতা ছিল, তবে তিন সংকটে প্রাথমিক IVEEM ও ধারাবাহিক ক্ষতির সম্পর্ক 5% স্তরে তাৎপর্যপূর্ণ নয়। এটি পুনরুদ্ধারকৃত প্রকাশ্য সংস্করণের আগাম যাচাই নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 42"
+    },
+    "id": {
+      "q": "Apa perbedaan korelasi Pearson dan Spearman serta hasil IVEEM?",
+      "a": "Pearson mengukur asosiasi linear, Spearman asosiasi monoton berdasarkan peringkat. Keduanya dari −1 hingga +1 dan tidak membuktikan kausalitas. Spesifikasi sangat stabil, tetapi hubungan IVEEM awal dengan kerugian kontinu dalam tiga krisis tidak signifikan pada 5%. Ini bukan validasi prospektif versi publik yang dipulihkan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 42"
+    },
+    "ur": {
+      "q": "Pearson اور Spearman ارتباط میں فرق اور IVEEM کے نتائج کیا تھے؟",
+      "a": "Pearson خطی اور Spearman درجوں سے یک سمتی تعلق ناپتا ہے۔ دونوں −1 سے +1 تک ہیں اور سببیت ثابت نہیں کرتے۔ تخصیصوں میں بلند استحکام تھا مگر تین بحرانوں میں ابتدائی IVEEM اور مسلسل نقصانات کا تعلق 5% پر معنی خیز نہ تھا۔ یہ بحال شدہ عوامی نسخے کی پیشگی توثیق نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 42"
+    }
+  },
+  "B43": {
+    "pt-PT": {
+      "q": "Se cada dimensão recebe 25%, porque influenciam CP e DEXT mais a variação?",
+      "a": "Pesos iguais não significam dispersão igual entre municípios. Uma dimensão mais variável pode explicar mais da variação do índice, apesar de receber os mesmos 25%.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 43"
+    },
+    "en-US": {
+      "q": "If each dimension receives 25%, why do CP and DEXT seem to influence variation more?",
+      "a": "Equal weights do not mean equal dispersion across municipalities. A more variable dimension can explain more index variation despite receiving the same 25%.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 43"
+    },
+    "es": {
+      "q": "Si cada dimensión recibe 25%, ¿por qué CP y DEXT parecen influir más en la variación?",
+      "a": "Pesos iguales no significan igual dispersión entre municipios. Una dimensión más variable puede explicar más variación del índice pese a recibir el mismo 25%.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 43"
+    },
+    "fr": {
+      "q": "Si chaque dimension reçoit 25%, pourquoi CP et DEXT semblent-elles davantage influencer la variation ?",
+      "a": "Des poids égaux n’impliquent pas la même dispersion entre communes. Une dimension plus variable peut expliquer davantage la variation de l’indice malgré les mêmes 25%.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 43"
+    },
+    "zh": {
+      "q": "若每个维度权重为25%，为何CP和DEXT似乎影响更大？",
+      "a": "相同权重不意味着各市镇间离散程度相同。变异更大的维度即使权重同为25%，也可能解释更多指数变异。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题43"
+    },
+    "hi": {
+      "q": "हर आयाम को 25% मिले तो CP और DEXT का प्रभाव अधिक क्यों लगता है?",
+      "a": "समान भार नगरपालिका के बीच समान प्रसार नहीं है। अधिक परिवर्तनशील आयाम समान 25% के बावजूद सूचकांक के अधिक विचरण को समझा सकता है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 43"
+    },
+    "ar": {
+      "q": "إذا تلقى كل بُعد 25% فلماذا يبدو تأثير CP وDEXT أكبر؟",
+      "a": "لا تعني الأوزان المتساوية تشتتاً متساوياً بين البلديات. وقد يفسر البُعد الأكثر تبايناً تغيراً أكبر رغم تلقيه 25% نفسها.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 43"
+    },
+    "bn": {
+      "q": "প্রতি মাত্রায় 25% হলে CP ও DEXT বেশি প্রভাব ফেলে কেন?",
+      "a": "সমান ওজন মানে পৌরসভাগুলির মধ্যে সমান বিচ্ছুরণ নয়। বেশি পরিবর্তনশীল মাত্রা একই 25% ওজনেও সূচকের বেশি পরিবর্তন ব্যাখ্যা করতে পারে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 43"
+    },
+    "id": {
+      "q": "Jika tiap dimensi berbobot 25%, mengapa CP dan DEXT tampak lebih berpengaruh?",
+      "a": "Bobot sama tidak berarti dispersi sama antarmunisipalitas. Dimensi lebih bervariasi dapat menjelaskan lebih banyak variasi indeks meski mendapat 25% yang sama.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 43"
+    },
+    "ur": {
+      "q": "ہر بُعد کو 25% ملے تو CP اور DEXT زیادہ اثر انداز کیوں لگتے ہیں؟",
+      "a": "برابر وزن بلدیات میں برابر پھیلاؤ نہیں۔ زیادہ متغیر بُعد وہی 25% پانے کے باوجود اشاریے کی زیادہ تبدیلی واضح کر سکتا ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 43"
+    }
+  },
+  "B44": {
+    "pt-PT": {
+      "q": "É independente a validação com emprego posterior se o índice usa a mesma RAIS?",
+      "a": "Não completamente. O IVEEM e o resultado utilizam emprego formal da RAIS, ainda que de anos diferentes. Podem partilhar problemas de medição. Seria útil validar com rendimento, produção ou arrecadação de outras fontes.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 44"
+    },
+    "en-US": {
+      "q": "Is validation with later employment independent if the index uses the same RAIS?",
+      "a": "Not completely. IVEEM and the outcome use formal employment from RAIS, albeit in different years. They may share measurement problems. Validation with income, output or revenues from other sources would be useful.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 44"
+    },
+    "es": {
+      "q": "¿Es independiente la validación con empleo posterior si el índice usa la misma RAIS?",
+      "a": "No completamente. IVEEM y el resultado usan empleo formal de RAIS, aunque de años distintos. Pueden compartir problemas de medición. Sería útil validar con ingresos, producción o recaudación de otras fuentes.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 44"
+    },
+    "fr": {
+      "q": "La validation par l’emploi ultérieur est-elle indépendante si l’indice utilise la même RAIS ?",
+      "a": "Pas entièrement. L’IVEEM et le résultat utilisent l’emploi formel de RAIS, bien que d’années différentes. Ils peuvent partager des erreurs de mesure. Valider avec revenus, production ou recettes d’autres sources serait utile.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 44"
+    },
+    "zh": {
+      "q": "若指数使用同一RAIS，后续就业验证是否独立？",
+      "a": "不完全独立。IVEEM与结果均使用RAIS正规就业数据，虽然年份不同。可能存在共同测量问题。使用其他来源的收入、产出或税收数据验证会有帮助。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题44"
+    },
+    "hi": {
+      "q": "समान RAIS के उपयोग पर बाद के रोजगार से सत्यापन स्वतंत्र है?",
+      "a": "पूरी तरह नहीं। IVEEM और परिणाम RAIS के औपचारिक रोजगार डेटा लेते हैं, हालांकि वर्ष भिन्न हैं। मापन समस्याएँ साझा हो सकती हैं। अन्य स्रोतों की आय, उत्पादन या राजस्व से सत्यापन उपयोगी होगा।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 44"
+    },
+    "ar": {
+      "q": "هل التحقق بالعمل اللاحق مستقل إذا استخدم المؤشر RAIS نفسها؟",
+      "a": "ليس تماماً. يستخدم IVEEM والنتيجة العمل الرسمي من RAIS وإن اختلفت السنوات. وقد يشتركان في مشكلات قياس. ومن المفيد التحقق بالدخل أو الإنتاج أو الإيرادات من مصادر أخرى.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 44"
+    },
+    "bn": {
+      "q": "একই RAIS ব্যবহার করলে পরবর্তী কর্মসংস্থান দিয়ে যাচাই স্বাধীন কি?",
+      "a": "পুরোপুরি নয়। IVEEM ও ফল RAIS-এর আনুষ্ঠানিক কর্মসংস্থান ব্যবহার করে, যদিও বছর আলাদা। পরিমাপ সমস্যা যৌথ হতে পারে। অন্য উৎসের আয়, উৎপাদন বা রাজস্ব দিয়ে যাচাই সহায়ক।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 44"
+    },
+    "id": {
+      "q": "Apakah validasi dengan pekerjaan selanjutnya independen jika indeks memakai RAIS yang sama?",
+      "a": "Tidak sepenuhnya. IVEEM dan hasil memakai pekerjaan formal RAIS, meski pada tahun berbeda. Masalah pengukuran bisa sama. Validasi dengan pendapatan, produksi atau penerimaan dari sumber lain bermanfaat.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 44"
+    },
+    "ur": {
+      "q": "ایک ہی RAIS استعمال ہو تو بعد کے روزگار سے توثیق آزاد ہے؟",
+      "a": "مکمل طور پر نہیں۔ IVEEM اور نتیجہ RAIS کا رسمی روزگار لیتے ہیں اگرچہ برس مختلف ہیں۔ پیمائشی مسائل مشترک ہو سکتے ہیں۔ دوسرے ذرائع کی آمدنی، پیداوار یا وصولی سے جانچ مفید ہوگی۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 44"
+    }
+  },
+  "B45": {
+    "pt-PT": {
+      "q": "Porque usa o IVEEM de 2007 parâmetros min-max de anos futuros?",
+      "a": "A versão principal utiliza limites comuns a toda a série para comparar anos. Isso usa informação do período completo. Testámos também uma versão que utiliza apenas informação disponível até cada ano.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 45"
+    },
+    "en-US": {
+      "q": "Why does 2007 IVEEM use min-max parameters from future years?",
+      "a": "The main version uses common bounds for the whole series to compare years. This uses full-period information. We also tested a version using only information available up to each year.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 45"
+    },
+    "es": {
+      "q": "¿Por qué IVEEM de 2007 usa parámetros min-max de años futuros?",
+      "a": "La versión principal usa límites comunes a toda la serie para comparar años. Esto usa información del período completo. Probamos también una versión con información disponible solo hasta cada año.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 45"
+    },
+    "fr": {
+      "q": "Pourquoi l’IVEEM de 2007 utilise-t-il des paramètres min-max d’années futures ?",
+      "a": "La version principale utilise des bornes communes à toute la série pour comparer les années. Cela utilise l’information de toute la période. Nous avons également testé une version limitée aux informations disponibles jusqu’à chaque année.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 45"
+    },
+    "zh": {
+      "q": "为什么2007年的IVEEM使用未来年份的min-max参数？",
+      "a": "主版本对整个序列采用统一边界以比较不同年份，因此使用全时期信息。我们也检验了只使用截至各年份可得信息的版本。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题45"
+    },
+    "hi": {
+      "q": "2007 का IVEEM भविष्य के वर्षों के min-max पैरामीटर क्यों लेता है?",
+      "a": "मुख्य संस्करण वर्ष तुलना के लिए पूरी शृंखला की समान सीमाएँ लेता है। इससे पूरी अवधि की जानकारी आती है। केवल प्रत्येक वर्ष तक उपलब्ध जानकारी वाला संस्करण भी जाँचा गया।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 45"
+    },
+    "ar": {
+      "q": "لماذا يستخدم IVEEM لعام 2007 معلمات min-max من سنوات لاحقة؟",
+      "a": "يستخدم الإصدار الرئيسي حدوداً مشتركة للسلسلة كلها لمقارنة السنوات، أي معلومات الفترة الكاملة. واختبرنا أيضاً إصداراً يستخدم المعلومات المتاحة حتى كل سنة فقط.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 45"
+    },
+    "bn": {
+      "q": "2007-এর IVEEM ভবিষ্যৎ বছরের min-max প্যারামিটার কেন ব্যবহার করে?",
+      "a": "প্রধান সংস্করণ বছর তুলনার জন্য পুরো ধারার অভিন্ন সীমা ব্যবহার করে। এতে পূর্ণ সময়ের তথ্য আসে। শুধু প্রতিটি বছর পর্যন্ত উপলব্ধ তথ্যের সংস্করণও পরীক্ষা করেছি।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 45"
+    },
+    "id": {
+      "q": "Mengapa IVEEM 2007 memakai parameter min-max dari tahun mendatang?",
+      "a": "Versi utama memakai batas sama untuk seluruh seri agar tahun dapat dibandingkan. Ini memakai informasi periode penuh. Kami juga menguji versi yang hanya memakai informasi hingga tiap tahun.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 45"
+    },
+    "ur": {
+      "q": "2007 کا IVEEM آئندہ برسوں کے min-max پیرامیٹرز کیوں لیتا ہے؟",
+      "a": "مرکزی نسخہ برسوں کے موازنے کے لیے پورے سلسلے کی مشترک حدود لیتا ہے۔ اس میں پوری مدت کی معلومات آتی ہیں۔ ہر سال تک دستیاب معلومات والا نسخہ بھی جانچا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 45"
+    }
+  },
+  "B46": {
+    "pt-PT": {
+      "q": "Porquê os limiares de 5% e 10%?",
+      "a": "Escolhemos estes valores para distinguir quedas relevantes de quedas mais severas do emprego formal. Não são limites universais da teoria. Apresentámos também o resultado para qualquer contração.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 46"
+    },
+    "en-US": {
+      "q": "Why the 5% and 10% thresholds?",
+      "a": "We chose them to distinguish relevant from more severe formal employment declines. They are not universal theoretical limits. We also reported results for any contraction.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 46"
+    },
+    "es": {
+      "q": "¿Por qué los umbrales de 5% y 10%?",
+      "a": "Los elegimos para distinguir caídas relevantes de caídas más severas del empleo formal. No son límites teóricos universales. También mostramos resultados para cualquier contracción.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 46"
+    },
+    "fr": {
+      "q": "Pourquoi les seuils de 5% et 10% ?",
+      "a": "Nous les avons choisis pour distinguer baisses importantes et plus sévères de l’emploi formel. Ce ne sont pas des seuils théoriques universels. Nous avons aussi présenté toute contraction.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 46"
+    },
+    "zh": {
+      "q": "为什么采用5%和10%的阈值？",
+      "a": "选择它们以区分正规就业的重要下降与更严重下降。它们不是普遍理论界限。也报告了任意收缩的结果。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题46"
+    },
+    "hi": {
+      "q": "5% और 10% सीमाएँ क्यों?",
+      "a": "औपचारिक रोजगार की महत्वपूर्ण व अधिक गंभीर गिरावट अलग करने के लिए चुना। ये सार्वभौमिक सैद्धांतिक सीमाएँ नहीं। किसी भी संकुचन का परिणाम भी बताया।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 46"
+    },
+    "ar": {
+      "q": "لماذا عتبتا 5% و10%؟",
+      "a": "اخترناهما لتمييز الانخفاضات المهمة والأشد في العمل الرسمي. وليستا حدوداً نظرية عالمية. وعرضنا أيضاً نتائج أي انكماش.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 46"
+    },
+    "bn": {
+      "q": "5% ও 10% সীমা কেন?",
+      "a": "আনুষ্ঠানিক কর্মসংস্থানের উল্লেখযোগ্য ও গুরুতর পতন আলাদা করতে বেছে নিয়েছি। এগুলি সর্বজনীন তাত্ত্বিক সীমা নয়। যেকোনো সংকোচনের ফলও দেখানো হয়েছে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 46"
+    },
+    "id": {
+      "q": "Mengapa ambang 5% dan 10%?",
+      "a": "Dipilih untuk membedakan penurunan pekerjaan formal yang berarti dan lebih berat. Bukan batas teori universal. Kami juga melaporkan hasil untuk kontraksi apa pun.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 46"
+    },
+    "ur": {
+      "q": "5% اور 10% حدود کیوں؟",
+      "a": "رسمی روزگار کی اہم اور زیادہ شدید کمی میں فرق کے لیے چنی گئیں۔ یہ عالمگیر نظریاتی حدود نہیں۔ کسی بھی سکڑاؤ کا نتیجہ بھی دکھایا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 46"
+    }
+  },
+  "B47": {
+    "pt-PT": {
+      "q": "É robusto o limiar de qualquer contração?",
+      "a": "Menos do que os cortes de 5% e 10%. Alterando o cálculo da incerteza, qualquer queda perde significância a 5% em algumas especificações. Contrações maiores mantiveram resultados mais consistentes.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 47"
+    },
+    "en-US": {
+      "q": "Is the threshold of any contraction robust?",
+      "a": "Less than the 5% and 10% cutoffs. Changing uncertainty estimation makes any decline nonsignificant at 5% in some specifications. Larger contractions remained more consistent.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 47"
+    },
+    "es": {
+      "q": "¿Es robusto el umbral de cualquier contracción?",
+      "a": "Menos que los cortes de 5% y 10%. Cambiar la estimación de incertidumbre hace que cualquier caída pierda significación al 5% en algunas especificaciones. Las contracciones mayores fueron más consistentes.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 47"
+    },
+    "fr": {
+      "q": "Le seuil de toute contraction est-il robuste ?",
+      "a": "Moins que les seuils de 5% et 10%. Modifier l’estimation de l’incertitude rend toute baisse non significative à 5% dans certaines spécifications. Les contractions plus fortes restent plus cohérentes.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 47"
+    },
+    "zh": {
+      "q": "任意收缩阈值是否稳健？",
+      "a": "不如5%和10%阈值稳健。改变不确定性估计方法后，某些设定中任意下降在5%水平不再显著。较大收缩的结果更一致。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题47"
+    },
+    "hi": {
+      "q": "क्या किसी भी संकुचन की सीमा मजबूत है?",
+      "a": "5% और 10% से कम। अनिश्चितता गणना बदलने पर कुछ विनिर्देशों में किसी भी गिरावट का परिणाम 5% पर महत्वपूर्ण नहीं रहता। बड़े संकुचन अधिक सुसंगत थे।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 47"
+    },
+    "ar": {
+      "q": "هل عتبة أي انكماش متينة؟",
+      "a": "أقل من عتبتي 5% و10%. فتغيير حساب عدم اليقين يجعل أي انخفاض غير دال عند 5% في بعض المواصفات. وبقيت نتائج الانكماش الأكبر أكثر اتساقاً.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 47"
+    },
+    "bn": {
+      "q": "যেকোনো সংকোচনের সীমা কি দৃঢ়?",
+      "a": "5% ও 10% সীমার চেয়ে কম। অনিশ্চয়তা গণনা বদলালে কিছু নির্দিষ্টকরণে যেকোনো পতন 5% স্তরে অতাৎপর্যপূর্ণ হয়। বড় সংকোচনের ফল বেশি সঙ্গতিপূর্ণ।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 47"
+    },
+    "id": {
+      "q": "Apakah ambang kontraksi apa pun kokoh?",
+      "a": "Kurang dari ambang 5% dan 10%. Mengubah estimasi ketidakpastian membuat penurunan apa pun tidak signifikan pada 5% dalam sebagian spesifikasi. Kontraksi lebih besar lebih konsisten.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 47"
+    },
+    "ur": {
+      "q": "کیا کسی بھی سکڑاؤ کی حد مضبوط ہے؟",
+      "a": "5% اور 10% کی حدود سے کم۔ غیر یقینی کا حساب بدلنے سے کچھ تخصیصوں میں کسی بھی کمی کا نتیجہ 5% پر معنی خیز نہیں رہتا۔ بڑے سکڑاؤ زیادہ مسلسل رہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 47"
+    }
+  },
+  "B48": {
+    "pt-PT": {
+      "q": "A validação LOSO valida realmente fora da amostra?",
+      "a": "Em parte. Exclui um episódio do ajuste e estima com os outros. Testa um episódio não usado no ajuste, mas com três crises é limitada e parte da classificação prevista continua a ser a do IVEEM.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 48"
+    },
+    "en-US": {
+      "q": "Does LOSO truly validate out of sample?",
+      "a": "Partly. It leaves one crisis episode out of fitting and estimates on the others. It tests an episode not used for fitting, but three crises make this limited, and part of the predicted ranking remains IVEEM's ranking.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 48"
+    },
+    "es": {
+      "q": "¿LOSO realmente valida fuera de muestra?",
+      "a": "En parte. Excluye un episodio del ajuste y estima con los demás. Prueba un episodio no usado en el ajuste, pero con tres crisis es limitado y parte de la clasificación prevista sigue siendo la de IVEEM.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 48"
+    },
+    "fr": {
+      "q": "La validation LOSO est-elle réellement hors échantillon ?",
+      "a": "En partie. Elle laisse un épisode hors ajustement et estime avec les autres. Elle teste un épisode non utilisé, mais trois crises limitent la vérification et une partie du classement prédit reste celle de l’IVEEM.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 48"
+    },
+    "zh": {
+      "q": "LOSO确实是样本外验证吗？",
+      "a": "部分是。每次排除一次危机，用其余危机估计模型，再检验未用于拟合的危机。但只有三次危机，验证有限，而且部分预测排名仍是IVEEM排名。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题48"
+    },
+    "hi": {
+      "q": "क्या LOSO वास्तव में नमूने से बाहर सत्यापन है?",
+      "a": "आंशिक रूप से। एक संकट फिटिंग से हटाकर अन्य से अनुमान लगाता है। अनुपयोगी प्रकरण पर परीक्षण होता है, लेकिन तीन संकटों के कारण सीमित है और अनुमानित रैंक का हिस्सा IVEEM रैंक ही है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 48"
+    },
+    "ar": {
+      "q": "هل تحقق LOSO خارج العينة فعلاً؟",
+      "a": "جزئياً. يستبعد أزمة من الملاءمة ويقدر النموذج بالأزمات الأخرى. ويختبر أزمة لم تستخدم في الملاءمة، لكن ثلاث أزمات تجعل الاختبار محدوداً ويظل جزء من الترتيب المتوقع ترتيب IVEEM نفسه.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 48"
+    },
+    "bn": {
+      "q": "LOSO কি সত্যিই নমুনার বাইরে যাচাই করে?",
+      "a": "আংশিক। একটি সংকট ফিটিং থেকে বাদ দিয়ে অন্যগুলি দিয়ে অনুমান করে। বাদ দেওয়া সংকট পরীক্ষা হয়, কিন্তু তিন সংকটে যাচাই সীমিত এবং পূর্বাভাসিত র‌্যাঙ্কের অংশ IVEEM র‌্যাঙ্কই থাকে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 48"
+    },
+    "id": {
+      "q": "Apakah LOSO benar-benar memvalidasi di luar sampel?",
+      "a": "Sebagian. Satu episode krisis dikeluarkan dari pencocokan dan model diestimasi dengan sisanya. Menguji episode yang tidak dipakai, tetapi tiga krisis membatasi uji dan sebagian peringkat prediksi tetap peringkat IVEEM.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 48"
+    },
+    "ur": {
+      "q": "کیا LOSO واقعی نمونے سے باہر توثیق ہے؟",
+      "a": "جزوی طور پر۔ ایک بحران فٹنگ سے نکال کر باقی سے تخمینہ لگاتا ہے۔ غیر استعمال شدہ واقعہ جانچتا ہے مگر تین بحرانوں سے جانچ محدود ہے اور پیش گوئی کے درجوں کا حصہ IVEEM ہی کے درجے ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 48"
+    }
+  },
+  "B49": {
+    "pt-PT": {
+      "q": "O placebo também dá sinal. Invalida a interpretação como vulnerabilidade a crises?",
+      "a": "Enfraquece a interpretação de vulnerabilidade exclusiva a crises. Encontrámos associações também no período de comparação de 2017 a 2019. É compatível com fragilidades persistentes, mas exige cautela.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 49"
+    },
+    "en-US": {
+      "q": "The placebo also shows a signal. Does that invalidate IVEEM as crisis vulnerability?",
+      "a": "It weakens the interpretation of vulnerability specific to crises. We found associations also in the 2017–2019 comparison period. This is compatible with persistent weaknesses but calls for caution.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 49"
+    },
+    "es": {
+      "q": "El placebo también muestra señal. ¿Invalida la interpretación como vulnerabilidad a crisis?",
+      "a": "Debilita la interpretación de vulnerabilidad exclusiva a crisis. Encontramos asociaciones también en el período comparativo de 2017 a 2019. Es compatible con fragilidades persistentes, pero exige cautela.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 49"
+    },
+    "fr": {
+      "q": "Le placebo montre aussi un signal. Cela invalide-t-il l’interprétation comme vulnérabilité aux crises ?",
+      "a": "Cela affaiblit l’interprétation d’une vulnérabilité propre aux crises. Nous avons aussi trouvé des associations durant la période comparative de 2017 à 2019. C’est compatible avec des fragilités persistantes, mais appelle à la prudence.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 49"
+    },
+    "zh": {
+      "q": "安慰剂检验也有信号，是否否定危机脆弱性的解释？",
+      "a": "这削弱了指数专门识别危机脆弱性的解释。2017至2019年的比较期也发现关联。这与持续性结构脆弱性相容，但需谨慎。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题49"
+    },
+    "hi": {
+      "q": "प्लेसिबो भी संकेत देता है। क्या संकट संवेदनशीलता की व्याख्या अमान्य होती है?",
+      "a": "यह संकट-विशिष्ट संवेदनशीलता की व्याख्या कमजोर करता है। 2017 से 2019 की तुलना अवधि में भी संबंध मिले। यह स्थायी कमजोरियों के अनुरूप है, पर सावधानी चाहिए।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 49"
+    },
+    "ar": {
+      "q": "يظهر الاختبار الوهمي إشارة أيضاً. هل يبطل تفسير الهشاشة تجاه الأزمات؟",
+      "a": "يضعف تفسير الهشاشة الخاصة بالأزمات. ووجدنا ارتباطات أيضاً في فترة المقارنة من 2017 إلى 2019. ويتوافق ذلك مع مواطن ضعف مستمرة لكنه يستدعي الحذر.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 49"
+    },
+    "bn": {
+      "q": "প্লাসিবোতেও সংকেত আছে। সংকট ভঙ্গুরতার ব্যাখ্যা কি বাতিল হয়?",
+      "a": "সংকট-নির্দিষ্ট ভঙ্গুরতার ব্যাখ্যা দুর্বল হয়। 2017 থেকে 2019 তুলনা সময়েও সম্পর্ক পাওয়া গেছে। এটি স্থায়ী দুর্বলতার সঙ্গে সামঞ্জস্যপূর্ণ, তবে সতর্কতা দরকার।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 49"
+    },
+    "id": {
+      "q": "Plasebo juga memberi sinyal. Apakah interpretasi kerentanan krisis gugur?",
+      "a": "Ini melemahkan interpretasi kerentanan khusus krisis. Kami menemukan asosiasi juga pada periode pembanding 2017–2019. Sesuai dengan kelemahan persisten tetapi perlu kehati-hatian.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 49"
+    },
+    "ur": {
+      "q": "پلیسیبو بھی اشارہ دیتا ہے۔ کیا بحران کی کمزوری کی تشریح باطل ہے؟",
+      "a": "بحران سے مخصوص کمزوری کی تشریح کمزور ہوتی ہے۔ 2017 سے 2019 کے تقابلی عرصے میں بھی تعلقات ملے۔ یہ مستقل کمزوری سے مطابقت رکھتا ہے مگر احتیاط چاہیے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 49"
+    }
+  },
+  "B50": {
+    "pt-PT": {
+      "q": "Se o índice se associa a resultados negativos fora de crises, mede apenas a tendência de queda do emprego?",
+      "a": "É uma explicação possível, não demonstrada. Os testes não excluem completamente que municípios com emprego já em queda tenham IVEEM superior. Investigue com dados e estratégias adicionais.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 50"
+    },
+    "en-US": {
+      "q": "If the index is associated with adverse outcomes outside crises, does it only measure declining employment trends?",
+      "a": "That is a possible, unproven explanation. Tests cannot completely rule out that municipalities with already declining employment have higher IVEEM. Investigate with additional data and strategies.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 50"
+    },
+    "es": {
+      "q": "Si el índice se asocia con resultados negativos fuera de crisis, ¿solo mide una tendencia de caída de empleo?",
+      "a": "Es una explicación posible, no demostrada. Las pruebas no descartan totalmente que municipios con empleo ya en descenso tengan mayor IVEEM. Investigue con datos y estrategias adicionales.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 50"
+    },
+    "fr": {
+      "q": "Si l’indice est associé à des résultats négatifs hors crise, mesure-t-il uniquement une tendance à la baisse de l’emploi ?",
+      "a": "C’est une explication possible, non démontrée. Les tests n’excluent pas totalement un IVEEM plus élevé dans les communes où l’emploi baisse déjà. Étudiez-la avec d’autres données et stratégies.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 50"
+    },
+    "zh": {
+      "q": "若指数在危机之外也与负面结果相关，是否仅衡量就业下降趋势？",
+      "a": "这是一种可能但未证实的解释。检验无法完全排除就业已在下降的市镇具有更高IVEEM。需用额外数据与研究策略调查。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题50"
+    },
+    "hi": {
+      "q": "संकट के बाहर नकारात्मक परिणामों से संबंध हो तो क्या सूचकांक सिर्फ रोजगार गिरावट मापता है?",
+      "a": "यह संभावित, अप्रमाणित व्याख्या है। परीक्षण पूरी तरह नहीं नकारते कि पहले से घटते रोजगार वाली नगरपालिकाओं का IVEEM अधिक हो। अतिरिक्त डेटा और रणनीतियों से जाँचें।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 50"
+    },
+    "ar": {
+      "q": "إذا ارتبط المؤشر بنتائج سلبية خارج الأزمات فهل يقيس فقط اتجاه انخفاض العمل؟",
+      "a": "هذا تفسير ممكن غير مثبت. لا تستبعد الاختبارات تماماً ارتفاع IVEEM في بلديات كان عملها ينخفض بالفعل. ادرس ذلك ببيانات واستراتيجيات إضافية.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 50"
+    },
+    "bn": {
+      "q": "সংকটের বাইরে নেতিবাচক ফলের সঙ্গে সম্পর্ক হলে কি সূচক শুধু কর্মসংস্থান পতনের প্রবণতা মাপে?",
+      "a": "এটি সম্ভাব্য কিন্তু অপ্রমাণিত ব্যাখ্যা। আগেই কর্মসংস্থান কমতে থাকা পৌরসভার IVEEM বেশি হওয়া পরীক্ষা পুরোপুরি বাতিল করে না। অতিরিক্ত উপাত্ত ও কৌশল দিয়ে তদন্ত করুন।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 50"
+    },
+    "id": {
+      "q": "Jika indeks terkait hasil buruk di luar krisis, apakah hanya mengukur tren penurunan pekerjaan?",
+      "a": "Ini penjelasan mungkin tetapi belum terbukti. Uji tidak sepenuhnya menyingkirkan bahwa munisipalitas dengan pekerjaan sudah menurun memiliki IVEEM lebih tinggi. Teliti dengan data dan strategi tambahan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 50"
+    },
+    "ur": {
+      "q": "بحرانوں سے باہر منفی نتائج سے تعلق ہو تو کیا اشاریہ صرف روزگار کی کمی کا رجحان ناپتا ہے؟",
+      "a": "یہ ممکن مگر غیر ثابت تشریح ہے۔ جانچ مکمل طور پر رد نہیں کرتی کہ پہلے سے گھٹتے روزگار والی بلدیات کا IVEEM زیادہ ہو۔ اضافی ڈیٹا اور حکمت عملی سے تحقیق کریں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 50"
+    }
+  }
+});
