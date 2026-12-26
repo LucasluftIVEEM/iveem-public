@@ -22802,3 +22802,57 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "399 بلدیات × 18 سال = 7,182 بلدیہ-سال؛ 7,179 اشاریے قابل حساب اور تین غائب ہیں۔ اخذ شدہ نتائج کی حسابی مساوات سابقہ آڈٹس میں جانچی گئی۔ اس اشاعت میں 7,182 کلیدیں، اسکور کی حدود، تین گم شدہ اقدار اور 7,179 مکمل قطاروں کی حسابی یکسانیت دوبارہ جانچی گئی۔"
   }
 });
+
+// Remaining data provenance caveats and consultation reference labels.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "Cinco rejeições de valores originais FINBRA permanecem sem confirmação contábil independente: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 e Pato Branco/2012. Três preenchimentos RREO ajustados por mediana (Curiúva/2015, Congonhinhas/2016 e Jataizinho/2016) não demonstram equivalência contábil de fontes. A divergência de Bela Vista do Paraíso/2014 não foi incorporada como correção à série de referência. Há também rastreabilidade pendente em outros confrontos fiscais.": {
+    "es": "Cinco rechazos de valores originales FINBRA siguen sin confirmación contable independiente: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 y Pato Branco/2012. Tres imputaciones RREO ajustadas por la mediana (Curiúva/2015, Congonhinhas/2016 y Jataizinho/2016) no demuestran equivalencia contable de las fuentes. La discrepancia de Bela Vista do Paraíso/2014 no se incorporó como corrección de la serie de referencia. Sigue pendiente la trazabilidad de otros cotejos fiscales.",
+    "fr": "Cinq rejets de valeurs originales FINBRA restent sans confirmation comptable indépendante : Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 et Pato Branco/2012. Trois imputations RREO ajustées par la médiane (Curiúva/2015, Congonhinhas/2016 et Jataizinho/2016) ne démontrent pas l’équivalence comptable des sources. L’écart de Bela Vista do Paraíso/2014 n’a pas été intégré comme correction à la série de référence. La traçabilité d’autres rapprochements budgétaires reste également à établir.",
+    "zh": "五项FINBRA原始数值的舍弃尚未获得独立会计确认：Paranaguá/2007、Pinhais/2007、Inajá/2008、Colombo/2009和Pato Branco/2012。三项经中位数调整的RREO填补（Curiúva/2015、Congonhinhas/2016和Jataizinho/2016）不能证明来源之间的会计等价性。Bela Vista do Paraíso/2014的差异未作为参考序列的更正纳入。其他财政核对事项仍有待追溯。",
+    "hi": "FINBRA के मूल मूल्यों की पाँच अस्वीकृतियों की स्वतंत्र लेखा पुष्टि अभी नहीं हुई है: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 और Pato Branco/2012। माध्यिका से समायोजित तीन RREO आरोपण (Curiúva/2015, Congonhinhas/2016 और Jataizinho/2016) स्रोतों की लेखा समतुल्यता सिद्ध नहीं करते। Bela Vista do Paraíso/2014 की विसंगति को संदर्भ श्रृंखला में सुधार के रूप में शामिल नहीं किया गया। अन्य राजकोषीय मिलानों की पता लगाने योग्य जानकारी भी लंबित है।",
+    "ar": "لا تزال خمس حالات استبعاد لقيم FINBRA الأصلية دون تأكيد محاسبي مستقل: Paranaguá/2007 وPinhais/2007 وInajá/2008 وColombo/2009 وPato Branco/2012. لا تثبت ثلاث عمليات استكمال RREO المعدلة بالوسيط (Curiúva/2015 وCongonhinhas/2016 وJataizinho/2016) التكافؤ المحاسبي للمصادر. لم يُدرج اختلاف Bela Vista do Paraíso/2014 كتصحيح للسلسلة المرجعية. ولا يزال تتبع مقارنات مالية أخرى معلقاً.",
+    "bn": "FINBRA-এর মূল মান প্রত্যাখ্যানের পাঁচটি ঘটনা এখনও স্বাধীন হিসাবরক্ষণ যাচাই পায়নি: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 ও Pato Branco/2012। মধ্যক দ্বারা সমন্বিত তিনটি RREO পূরণ (Curiúva/2015, Congonhinhas/2016 ও Jataizinho/2016) সূত্রের হিসাবগত সমতা প্রমাণ করে না। Bela Vista do Paraíso/2014-এর অসঙ্গতি রেফারেন্স ধারায় সংশোধন হিসেবে অন্তর্ভুক্ত হয়নি। অন্যান্য রাজস্ব মিলের অনুসরণযোগ্যতাও বাকি।",
+    "id": "Lima penolakan nilai asli FINBRA belum memperoleh konfirmasi akuntansi independen: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 dan Pato Branco/2012. Tiga imputasi RREO yang disesuaikan dengan median (Curiúva/2015, Congonhinhas/2016 dan Jataizinho/2016) tidak membuktikan kesetaraan akuntansi sumber. Perbedaan Bela Vista do Paraíso/2014 tidak dimasukkan sebagai koreksi seri referensi. Keterlacakan pencocokan fiskal lain juga masih tertunda.",
+    "ur": "FINBRA کی اصل اقدار کے پانچ مسترد ہونے کی آزاد حسابی تصدیق ابھی باقی ہے: Paranaguá/2007، Pinhais/2007، Inajá/2008، Colombo/2009 اور Pato Branco/2012۔ میڈین سے ایڈجسٹ شدہ تین RREO تکمیلات (Curiúva/2015، Congonhinhas/2016 اور Jataizinho/2016) ذرائع کی حسابی مساوات ثابت نہیں کرتیں۔ Bela Vista do Paraíso/2014 کے اختلاف کو حوالہ جاتی سلسلے کی اصلاح کے طور پر شامل نہیں کیا گیا۔ دیگر مالیاتی موازنوں کی سراغ پذیری بھی باقی ہے۔"
+  },
+  "Reprodução numérica não substitui autenticação de todas as versões primárias. A reconsulta do BCB confirmou as 18 médias anuais e contagens. A origem histórica de Comex e VAF e a identidade binária dos arquivos cambiais ainda requerem conferência. O detalhamento setorial permanece restrito até avaliação de direitos e pequenas células. O acesso público às fontes não equivale a autorização de redistribuição integral.": {
+    "es": "La reproducción numérica no sustituye la autenticación de todas las versiones primarias. La nueva consulta al BCB confirmó las 18 medias anuales y sus recuentos. El origen histórico de Comex y VAF y la identidad binaria de los archivos de tipos de cambio aún requieren comprobación. El detalle sectorial sigue restringido hasta evaluar derechos y celdas pequeñas. El acceso público a las fuentes no equivale a autorización de redistribución íntegra.",
+    "fr": "La reproduction numérique ne remplace pas l’authentification de toutes les versions primaires. La nouvelle consultation du BCB a confirmé les 18 moyennes annuelles et décomptes. L’origine historique de Comex et du VAF ainsi que l’identité binaire des fichiers de change restent à vérifier. Le détail sectoriel demeure restreint dans l’attente d’une évaluation des droits et des cellules à faibles effectifs. L’accès public aux sources n’équivaut pas à une autorisation de redistribution intégrale.",
+    "zh": "数值复现不能替代对所有原始版本的真实性核实。BCB重新查询确认了18个年度平均值及计数。Comex与VAF的历史来源以及汇率文件的二进制一致性仍需核对。行业明细仍受限制，直至完成权利及小单元格评估。公开访问来源并不等同于获准完整再分发。",
+    "hi": "संख्यात्मक पुनरुत्पादन सभी प्राथमिक संस्करणों के प्रमाणीकरण का विकल्प नहीं है। BCB की पुनः जाँच ने 18 वार्षिक औसत और गणनाओं की पुष्टि की। Comex और VAF का ऐतिहासिक स्रोत और विनिमय दर फाइलों की बाइनरी समानता अभी जाँचनी है। अधिकारों और छोटे सेल के मूल्यांकन तक क्षेत्रीय विवरण प्रतिबंधित हैं। स्रोतों तक सार्वजनिक पहुँच पूर्ण पुनर्वितरण की अनुमति के बराबर नहीं है।",
+    "ar": "لا تحل إعادة الإنتاج العددية محل توثيق جميع النسخ الأولية. أكد الاستعلام مجدداً من BCB المتوسطات السنوية الـ18 وأعدادها. لا يزال منشأ Comex وVAF التاريخي والتطابق الثنائي لملفات الصرف بحاجة إلى تحقق. تبقى التفاصيل القطاعية مقيدة حتى تقييم الحقوق والخلايا الصغيرة. لا تعادل إتاحة المصادر للعامة إذناً بإعادة توزيعها كاملة.",
+    "bn": "সংখ্যাগত পুনরুৎপাদন সব প্রাথমিক সংস্করণের প্রামাণিকতা যাচাইয়ের বিকল্প নয়। BCB-এর পুনঃঅনুসন্ধান 18টি বার্ষিক গড় ও গণনা নিশ্চিত করেছে। Comex ও VAF-এর ঐতিহাসিক উৎস ও বিনিময় হার ফাইলের বাইনারি অভিন্নতা এখনও যাচাই করতে হবে। অধিকার ও ছোট সেল মূল্যায়ন পর্যন্ত খাতভিত্তিক বিবরণ সীমিত। প্রকাশ্য সূত্রে প্রবেশাধিকার পুরোপুরি পুনর্বণ্টনের অনুমতির সমান নয়।",
+    "id": "Reproduksi numerik tidak menggantikan autentikasi seluruh versi primer. Pemeriksaan ulang BCB mengonfirmasi 18 rata-rata tahunan dan jumlahnya. Asal historis Comex dan VAF serta identitas biner berkas kurs masih perlu diperiksa. Rincian sektoral tetap dibatasi hingga hak dan sel kecil dievaluasi. Akses publik ke sumber tidak setara izin redistribusi penuh.",
+    "ur": "عددی بازتولید تمام بنیادی ورژنز کی تصدیق کا متبادل نہیں۔ BCB کی دوبارہ جانچ نے 18 سالانہ اوسطوں اور گنتیوں کی تصدیق کی۔ Comex اور VAF کے تاریخی ماخذ اور شرح مبادلہ کی فائلوں کی بائنری یکسانیت کی جانچ باقی ہے۔ حقوق اور چھوٹے خانوں کے جائزے تک شعبہ وار تفصیلات محدود ہیں۔ ذرائع تک عوامی رسائی مکمل دوبارہ تقسیم کی اجازت کے برابر نہیں۔"
+  },
+  "IBGE, Malha Municipal Digital do Paraná, edição 2022": {
+    "es": "IBGE, cartografía digital de límites municipales de Paraná, edición 2022",
+    "fr": "IBGE, maillage numérique des communes du Paraná, édition 2022",
+    "zh": "IBGE，Paraná市镇数字边界数据，2022年版",
+    "hi": "IBGE, Paraná की डिजिटल नगरपालिका सीमाएँ, 2022 संस्करण",
+    "ar": "IBGE، خريطة الحدود البلدية الرقمية في Paraná، إصدار 2022",
+    "bn": "IBGE, Paraná-র ডিজিটাল পৌর সীমানা, 2022 সংস্করণ",
+    "id": "IBGE, peta batas munisipal digital Paraná, edisi 2022",
+    "ur": "IBGE، Paraná کی ڈیجیٹل بلدیاتی حدود، 2022 ایڈیشن"
+  },
+  "Latin American Economic Outlook 2025, estratégias de transformação produtiva": {
+    "es": "Latin American Economic Outlook 2025, estrategias de transformación productiva",
+    "fr": "Latin American Economic Outlook 2025, stratégies de transformation productive",
+    "zh": "Latin American Economic Outlook 2025，生产转型战略",
+    "hi": "Latin American Economic Outlook 2025, उत्पादन परिवर्तन रणनीतियाँ",
+    "ar": "Latin American Economic Outlook 2025، استراتيجيات التحول الإنتاجي",
+    "bn": "Latin American Economic Outlook 2025, উৎপাদন রূপান্তরের কৌশল",
+    "id": "Latin American Economic Outlook 2025, strategi transformasi produktif",
+    "ur": "Latin American Economic Outlook 2025، پیداواری تبدیلی کی حکمت عملیاں"
+  },
+  "TCU (2022), 10 passos para aprimoramento da gestão tributária": {
+    "es": "TCU (2022), 10 pasos para mejorar la gestión tributaria",
+    "fr": "TCU (2022), 10 étapes pour améliorer la gestion fiscale",
+    "zh": "TCU（2022），改善税务管理的10个步骤",
+    "hi": "TCU (2022), कर प्रबंधन सुधारने के 10 कदम",
+    "ar": "TCU (2022)، 10 خطوات لتحسين الإدارة الضريبية",
+    "bn": "TCU (2022), কর ব্যবস্থাপনা উন্নত করার 10টি ধাপ",
+    "id": "TCU (2022), 10 langkah memperbaiki pengelolaan perpajakan",
+    "ur": "TCU (2022)، ٹیکس انتظام بہتر بنانے کے 10 اقدامات"
+  }
+});
