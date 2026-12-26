@@ -23720,3 +23720,289 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "ur": "مدت {1}–{2}: ہر سال کو برابر وزن دے کر سالانہ اوسطوں کا اوسط اور ابتدائی و آخری سال کا فرق۔"
   }
 });
+
+// Native dynamic policy and interpretation messages.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "O que pode melhorar nos municípios do Paraná?": [
+    "What could improve in Paraná's municipalities?",
+    "O que pode melhorar nos municípios do Paraná?"
+  ],
+  "A ordem destaca dimensões cuja média municipal aumentou no intervalo, quando há dois anos.": [
+    "When two years are selected, the order highlights dimensions whose municipal mean increased over the interval.",
+    "A ordem destaca as dimensões cuja média municipal aumentou no intervalo, quando há dois anos."
+  ],
+  "A ordem destaca sinais de atenção: escore acima da mediana no ano final e piora entre os anos escolhidos.": [
+    "The order highlights warning signs: a score above the median in the final year and deterioration between the selected years.",
+    "A ordem destaca sinais de atenção: pontuação acima da mediana no ano final e agravamento entre os anos escolhidos."
+  ],
+  "Selecione os subíndices para identificar áreas de atuação; o IVEEM agregado, sozinho, não identifica a ação adequada.": [
+    "Select subindices to identify areas for action; the aggregate IVEEM alone does not identify the appropriate action.",
+    "Selecione os subíndices para identificar áreas de intervenção; o IVEEM agregado, por si só, não identifica a ação adequada."
+  ],
+  "Dados insuficientes no ano final. Priorize verificar a cobertura e a qualidade dos dados antes de formular ações.": [
+    "Insufficient data in the final year. Prioritize checking data coverage and quality before formulating actions.",
+    "Dados insuficientes no ano final. Dê prioridade à verificação da cobertura e da qualidade dos dados antes de formular ações."
+  ],
+  "Sem os sinais de atenção definidos nesta triagem. Ações preventivas ainda podem ser avaliadas.": [
+    "None of the warning signs defined in this screening are present. Preventive actions may still be considered.",
+    "Não se verificam os sinais de atenção definidos nesta triagem. Podem ainda ser avaliadas ações preventivas."
+  ],
+  "A evolução não pôde ser avaliada: escore inicial ausente.": [
+    "Change could not be assessed: the initial score is missing.",
+    "Não foi possível avaliar a evolução: falta a pontuação inicial."
+  ],
+  "Um único ano não permite dizer se melhorou ou piorou.": [
+    "A single year does not establish whether conditions improved or worsened.",
+    "Um único ano não permite determinar se houve melhoria ou agravamento."
+  ],
+  "O IVEEM não mudou entre os dois anos.": [
+    "IVEEM did not change between the two years.",
+    "O IVEEM não se alterou entre os dois anos."
+  ],
+  "O IVEEM apresentou uma diferença inferior a 0,0001 ponto.": [
+    "IVEEM showed a difference of less than 0.0001 points.",
+    "O IVEEM apresentou uma diferença inferior a 0,0001 ponto."
+  ],
+  "Não é possível dizer se o IVEEM melhorou ou piorou: falta um dos escores.": [
+    "It is not possible to determine whether IVEEM improved or worsened: one score is missing.",
+    "Não é possível determinar se o IVEEM melhorou ou piorou: falta uma das pontuações."
+  ],
+  "Não há dados suficientes para comparar os indicadores escolhidos.": [
+    "There are insufficient data to compare the selected indicators.",
+    "Não existem dados suficientes para comparar os indicadores escolhidos."
+  ],
+  "Os indicadores comparáveis apresentaram diferenças nulas ou inferiores a 0,0001 ponto.": [
+    "Comparable indicators showed zero differences or differences below 0.0001 points.",
+    "Os indicadores comparáveis apresentaram diferenças nulas ou inferiores a 0,0001 ponto."
+  ],
+  "Os indicadores comparáveis não mudaram entre os dois anos.": [
+    "Comparable indicators did not change between the two years.",
+    "Os indicadores comparáveis não se alteraram entre os dois anos."
+  ],
+  "Há indicador(es) sem dados em uma das pontas; não foi possível avaliar sua evolução.": [
+    "One or more indicators lack data at an endpoint; their change could not be assessed.",
+    "Há indicadores sem dados num dos extremos; não foi possível avaliar a sua evolução."
+  ],
+  "Falta escore no ano inicial ou final.": [
+    "A score is missing in the initial or final year.",
+    "Falta uma pontuação no ano inicial ou final."
+  ],
+  "A mediana é uma referência descritiva, não um limite de segurança. Selecione um intervalo para avaliar a evolução.": [
+    "The median is a descriptive reference, not a safety threshold. Select a period to assess change.",
+    "A mediana é uma referência descritiva, não um limiar de segurança. Selecione um intervalo para avaliar a evolução."
+  ],
+  "As médias não definem se a economia é boa ou ruim. Selecione dois anos para avaliar a evolução.": [
+    "Means do not determine whether the economy is good or bad. Select two years to assess change.",
+    "As médias não determinam se a economia é boa ou má. Selecione dois anos para avaliar a evolução."
+  ],
+  "Média dos escores anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é porcentagem de exportações.": [
+    "Mean of annual external exposure scores, combining normalized export intensity and sectoral exposure; it is not an export percentage.",
+    "Média das pontuações anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é uma percentagem de exportações."
+  ],
+  "Média aritmética dos IVEEM anuais calculáveis, cada um composto por quatro dimensões de peso 25%. Não é um novo índice estimado para o intervalo.": [
+    "Arithmetic mean of calculable annual IVEEM scores, each composed of four dimensions weighted at 25%. It is not a new index estimated for the interval.",
+    "Média aritmética dos IVEEM anuais calculáveis, cada um composto por quatro dimensões com peso de 25%. Não é um novo índice estimado para o intervalo."
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "O que pode melhorar nos municípios do Paraná?": {
+    "es": "¿Qué puede mejorar en los municipios de Paraná?",
+    "fr": "Que peut-on améliorer dans les municipalités du Paraná ?",
+    "zh": "巴拉那州各市镇有哪些改善空间？",
+    "hi": "पराना की नगरपालिकाओं में क्या सुधार हो सकता है?",
+    "ar": "ما الذي يمكن تحسينه في بلديات بارانا؟",
+    "bn": "পারানার পৌরসভাগুলোতে কী উন্নত করা যেতে পারে?",
+    "id": "Apa yang dapat diperbaiki di munisipalitas Paraná?",
+    "ur": "پارانا کی بلدیات میں کیا بہتر ہو سکتا ہے؟"
+  },
+  "A ordem destaca dimensões cuja média municipal aumentou no intervalo, quando há dois anos.": {
+    "es": "Cuando hay dos años, el orden destaca las dimensiones cuya media municipal aumentó en el intervalo.",
+    "fr": "Lorsque deux années sont sélectionnées, l’ordre met en évidence les dimensions dont la moyenne municipale a augmenté sur la période.",
+    "zh": "选择两个年份时，排序突出市镇平均值在该期间上升的维度。",
+    "hi": "दो वर्ष चुने जाने पर क्रम उन आयामों को प्रमुखता देता है जिनका नगरपालिका औसत अवधि में बढ़ा।",
+    "ar": "عند اختيار سنتين، يبرز الترتيب الأبعاد التي ارتفع متوسطها البلدي خلال الفترة.",
+    "bn": "দুটি বছর নির্বাচিত হলে, ক্রমটি সেই মাত্রাগুলো তুলে ধরে যেগুলোর পৌর গড় সময়কালে বেড়েছে।",
+    "id": "Jika dua tahun dipilih, urutan menyoroti dimensi yang rata-rata munisipalnya meningkat selama interval.",
+    "ur": "دو سال منتخب ہونے پر ترتیب ان جہتوں کو نمایاں کرتی ہے جن کا بلدیاتی اوسط مدت میں بڑھا۔"
+  },
+  "A ordem destaca sinais de atenção: escore acima da mediana no ano final e piora entre os anos escolhidos.": {
+    "es": "El orden destaca señales de atención: puntuación superior a la mediana en el año final y deterioro entre los años elegidos.",
+    "fr": "L’ordre souligne les signaux d’attention : score supérieur à la médiane la dernière année et détérioration entre les années choisies.",
+    "zh": "排序突出需关注的信号：末年得分高于中位数，以及所选年份之间的恶化。",
+    "hi": "क्रम ध्यान देने योग्य संकेत दर्शाता है: अंतिम वर्ष में माध्यिका से अधिक स्कोर और चुने गए वर्षों के बीच गिरावट।",
+    "ar": "يبرز الترتيب إشارات تستدعي الانتباه: درجة أعلى من الوسيط في السنة الأخيرة وتدهور بين السنتين المختارتين.",
+    "bn": "ক্রমটি সতর্কতার সংকেত তুলে ধরে: শেষ বছরে মধ্যকের চেয়ে বেশি স্কোর এবং নির্বাচিত বছরগুলোর মধ্যে অবনতি।",
+    "id": "Urutan menyoroti tanda perhatian: skor di atas median pada tahun akhir dan memburuk antara tahun yang dipilih.",
+    "ur": "ترتیب توجہ طلب اشارے نمایاں کرتی ہے: آخری سال میں میڈین سے بلند اسکور اور منتخب سالوں کے درمیان بگاڑ۔"
+  },
+  "Selecione os subíndices para identificar áreas de atuação; o IVEEM agregado, sozinho, não identifica a ação adequada.": {
+    "es": "Seleccione los subíndices para identificar ámbitos de actuación; el IVEEM agregado, por sí solo, no identifica la acción adecuada.",
+    "fr": "Sélectionnez les sous-indices pour repérer les domaines d’action ; l’IVEEM agrégé ne permet pas à lui seul d’identifier l’action appropriée.",
+    "zh": "请选择子指数以确定行动领域；仅凭综合 IVEEM 无法确定适当措施。",
+    "hi": "कार्रवाई के क्षेत्र पहचानने के लिए उपसूचकांक चुनें; समग्र IVEEM अकेले उचित कार्रवाई नहीं बताता।",
+    "ar": "اختر المؤشرات الفرعية لتحديد مجالات العمل؛ لا يكفي IVEEM المجمع وحده لتحديد الإجراء المناسب.",
+    "bn": "কর্মক্ষেত্র চিহ্নিত করতে উপসূচক নির্বাচন করুন; সামগ্রিক IVEEM একা উপযুক্ত পদক্ষেপ চিহ্নিত করে না।",
+    "id": "Pilih subindeks untuk mengidentifikasi bidang tindakan; IVEEM agregat saja tidak menunjukkan tindakan yang tepat.",
+    "ur": "عمل کے شعبے شناخت کرنے کے لیے ذیلی اشاریے منتخب کریں؛ مجموعی IVEEM اکیلا مناسب اقدام نہیں بتاتا۔"
+  },
+  "Dados insuficientes no ano final. Priorize verificar a cobertura e a qualidade dos dados antes de formular ações.": {
+    "es": "Datos insuficientes en el año final. Priorice verificar la cobertura y la calidad de los datos antes de formular acciones.",
+    "fr": "Données insuffisantes pour la dernière année. Vérifiez en priorité la couverture et la qualité des données avant de formuler des actions.",
+    "zh": "末年数据不足。制定措施前应优先核查数据覆盖范围和质量。",
+    "hi": "अंतिम वर्ष में अपर्याप्त डेटा। कार्रवाई तैयार करने से पहले डेटा कवरेज और गुणवत्ता की जाँच को प्राथमिकता दें।",
+    "ar": "البيانات غير كافية في السنة الأخيرة. أعط الأولوية للتحقق من تغطية البيانات وجودتها قبل صياغة الإجراءات.",
+    "bn": "শেষ বছরে অপর্যাপ্ত তথ্য। পদক্ষেপ নির্ধারণের আগে তথ্যের আওতা ও মান যাচাইকে অগ্রাধিকার দিন।",
+    "id": "Data tahun akhir tidak memadai. Utamakan pemeriksaan cakupan dan kualitas data sebelum merumuskan tindakan.",
+    "ur": "آخری سال میں ڈیٹا ناکافی ہے۔ اقدامات وضع کرنے سے پہلے ڈیٹا کی کوریج اور معیار کی جانچ کو ترجیح دیں۔"
+  },
+  "Sem os sinais de atenção definidos nesta triagem. Ações preventivas ainda podem ser avaliadas.": {
+    "es": "No se observan las señales de atención definidas en esta evaluación preliminar. Aún pueden evaluarse acciones preventivas.",
+    "fr": "Aucun des signaux d’attention définis dans ce repérage n’est présent. Des actions préventives peuvent néanmoins être envisagées.",
+    "zh": "未出现本次筛查设定的关注信号。仍可评估预防措施。",
+    "hi": "इस प्रारंभिक जाँच में निर्धारित चेतावनी संकेत नहीं मिले। निवारक कार्रवाइयों का फिर भी मूल्यांकन किया जा सकता है।",
+    "ar": "لا تظهر إشارات الانتباه المحددة في هذا الفرز. لا يزال من الممكن تقييم الإجراءات الوقائية.",
+    "bn": "এই প্রাথমিক যাচাইয়ে নির্ধারিত সতর্কতার সংকেত নেই। তবুও প্রতিরোধমূলক পদক্ষেপ মূল্যায়ন করা যেতে পারে।",
+    "id": "Tidak ada tanda perhatian yang ditetapkan dalam penyaringan ini. Tindakan pencegahan tetap dapat dipertimbangkan.",
+    "ur": "اس ابتدائی جانچ میں مقررہ توجہ طلب اشارے موجود نہیں۔ احتیاطی اقدامات کا پھر بھی جائزہ لیا جا سکتا ہے۔"
+  },
+  "A evolução não pôde ser avaliada: escore inicial ausente.": {
+    "es": "No se pudo evaluar la evolución: falta la puntuación inicial.",
+    "fr": "L’évolution n’a pas pu être évaluée : le score initial est manquant.",
+    "zh": "无法评估变化：缺少初始得分。",
+    "hi": "बदलाव का आकलन नहीं हो सका: प्रारंभिक स्कोर अनुपलब्ध है।",
+    "ar": "تعذر تقييم التطور: الدرجة الأولية مفقودة.",
+    "bn": "পরিবর্তন মূল্যায়ন করা যায়নি: প্রাথমিক স্কোর অনুপস্থিত।",
+    "id": "Perubahan tidak dapat dinilai: skor awal tidak tersedia.",
+    "ur": "تبدیلی کا جائزہ نہیں لیا جا سکا: ابتدائی اسکور موجود نہیں۔"
+  },
+  "Um único ano não permite dizer se melhorou ou piorou.": {
+    "es": "Un solo año no permite determinar si hubo mejora o deterioro.",
+    "fr": "Une seule année ne permet pas de déterminer s’il y a eu amélioration ou détérioration.",
+    "zh": "仅凭一个年份无法判断改善或恶化。",
+    "hi": "एक वर्ष से यह निर्धारित नहीं हो सकता कि सुधार हुआ या गिरावट।",
+    "ar": "لا تكفي سنة واحدة لتحديد حدوث تحسن أو تدهور.",
+    "bn": "একটি বছর দিয়ে উন্নতি বা অবনতি নির্ধারণ করা যায় না।",
+    "id": "Satu tahun saja tidak cukup untuk menentukan apakah terjadi perbaikan atau kemunduran.",
+    "ur": "ایک سال سے یہ طے نہیں ہو سکتا کہ بہتری ہوئی یا بگاڑ۔"
+  },
+  "O IVEEM não mudou entre os dois anos.": {
+    "es": "El IVEEM no cambió entre los dos años.",
+    "fr": "L’IVEEM n’a pas changé entre les deux années.",
+    "zh": "两年之间 IVEEM 未发生变化。",
+    "hi": "दो वर्षों के बीच IVEEM नहीं बदला।",
+    "ar": "لم يتغير IVEEM بين السنتين.",
+    "bn": "দুই বছরের মধ্যে IVEEM বদলায়নি।",
+    "id": "IVEEM tidak berubah antara kedua tahun.",
+    "ur": "دونوں سالوں کے درمیان IVEEM تبدیل نہیں ہوا۔"
+  },
+  "O IVEEM apresentou uma diferença inferior a 0,0001 ponto.": {
+    "es": "El IVEEM presentó una diferencia inferior a 0,0001 puntos.",
+    "fr": "L’IVEEM a présenté un écart inférieur à 0,0001 point.",
+    "zh": "IVEEM 的差值小于 0.0001 点。",
+    "hi": "IVEEM का अंतर 0.0001 अंक से कम था।",
+    "ar": "أظهر IVEEM فرقًا يقل عن 0.0001 نقطة.",
+    "bn": "IVEEM-এর পার্থক্য 0.0001 পয়েন্টের কম ছিল।",
+    "id": "IVEEM menunjukkan selisih kurang dari 0,0001 poin.",
+    "ur": "IVEEM کا فرق 0.0001 پوائنٹ سے کم تھا۔"
+  },
+  "Não é possível dizer se o IVEEM melhorou ou piorou: falta um dos escores.": {
+    "es": "No es posible determinar si el IVEEM mejoró o empeoró: falta una puntuación.",
+    "fr": "Impossible de déterminer si l’IVEEM s’est amélioré ou détérioré : un score est manquant.",
+    "zh": "无法判断 IVEEM 改善还是恶化：缺少一个得分。",
+    "hi": "यह निर्धारित नहीं किया जा सकता कि IVEEM सुधरा या बिगड़ा: एक स्कोर अनुपलब्ध है।",
+    "ar": "لا يمكن تحديد ما إذا كان IVEEM قد تحسن أو تدهور: إحدى الدرجات مفقودة.",
+    "bn": "IVEEM উন্নত না অবনতি হয়েছে তা নির্ধারণ করা যায় না: একটি স্কোর অনুপস্থিত।",
+    "id": "Tidak dapat ditentukan apakah IVEEM membaik atau memburuk: salah satu skor tidak tersedia.",
+    "ur": "یہ طے نہیں کیا جا سکتا کہ IVEEM بہتر ہوا یا بگڑا: ایک اسکور غائب ہے۔"
+  },
+  "Não há dados suficientes para comparar os indicadores escolhidos.": {
+    "es": "No hay datos suficientes para comparar los indicadores elegidos.",
+    "fr": "Les données sont insuffisantes pour comparer les indicateurs choisis.",
+    "zh": "数据不足，无法比较所选指标。",
+    "hi": "चुने गए संकेतकों की तुलना के लिए पर्याप्त डेटा नहीं है।",
+    "ar": "لا توجد بيانات كافية لمقارنة المؤشرات المختارة.",
+    "bn": "নির্বাচিত সূচকগুলো তুলনা করার জন্য পর্যাপ্ত তথ্য নেই।",
+    "id": "Data tidak cukup untuk membandingkan indikator yang dipilih.",
+    "ur": "منتخب اشاریوں کا موازنہ کرنے کے لیے کافی ڈیٹا نہیں۔"
+  },
+  "Os indicadores comparáveis apresentaram diferenças nulas ou inferiores a 0,0001 ponto.": {
+    "es": "Los indicadores comparables presentaron diferencias nulas o inferiores a 0,0001 puntos.",
+    "fr": "Les indicateurs comparables présentent des écarts nuls ou inférieurs à 0,0001 point.",
+    "zh": "可比较指标的差值为零或小于 0.0001 点。",
+    "hi": "तुलनीय संकेतकों के अंतर शून्य या 0.0001 अंक से कम थे।",
+    "ar": "أظهرت المؤشرات القابلة للمقارنة فروقًا معدومة أو أقل من 0.0001 نقطة.",
+    "bn": "তুলনাযোগ্য সূচকের পার্থক্য শূন্য বা 0.0001 পয়েন্টের কম।",
+    "id": "Indikator yang dapat dibandingkan menunjukkan selisih nol atau kurang dari 0,0001 poin.",
+    "ur": "قابل موازنہ اشاریوں کے فرق صفر یا 0.0001 پوائنٹ سے کم تھے۔"
+  },
+  "Os indicadores comparáveis não mudaram entre os dois anos.": {
+    "es": "Los indicadores comparables no cambiaron entre los dos años.",
+    "fr": "Les indicateurs comparables n’ont pas changé entre les deux années.",
+    "zh": "两年之间可比较指标未发生变化。",
+    "hi": "दो वर्षों के बीच तुलनीय संकेतक नहीं बदले।",
+    "ar": "لم تتغير المؤشرات القابلة للمقارنة بين السنتين.",
+    "bn": "দুই বছরের মধ্যে তুলনাযোগ্য সূচকগুলো বদলায়নি।",
+    "id": "Indikator yang dapat dibandingkan tidak berubah antara kedua tahun.",
+    "ur": "دونوں سالوں کے درمیان قابل موازنہ اشاریے تبدیل نہیں ہوئے۔"
+  },
+  "Há indicador(es) sem dados em uma das pontas; não foi possível avaliar sua evolução.": {
+    "es": "Hay indicadores sin datos en uno de los extremos; no se pudo evaluar su evolución.",
+    "fr": "Certains indicateurs manquent de données à une extrémité de la période ; leur évolution n’a pas pu être évaluée.",
+    "zh": "部分指标在一个端点缺少数据，无法评估其变化。",
+    "hi": "एक या अधिक संकेतकों के लिए एक छोर पर डेटा नहीं है; उनके बदलाव का आकलन नहीं हो सका।",
+    "ar": "تفتقر بعض المؤشرات إلى البيانات عند أحد طرفي الفترة؛ تعذر تقييم تطورها.",
+    "bn": "এক বা একাধিক সূচকের একটি প্রান্তে তথ্য নেই; তাদের পরিবর্তন মূল্যায়ন করা যায়নি।",
+    "id": "Satu atau beberapa indikator tidak memiliki data pada salah satu titik akhir; perubahannya tidak dapat dinilai.",
+    "ur": "ایک یا زیادہ اشاریوں کا ایک سرے پر ڈیٹا نہیں؛ ان کی تبدیلی کا جائزہ نہیں لیا جا سکا۔"
+  },
+  "Falta escore no ano inicial ou final.": {
+    "es": "Falta una puntuación en el año inicial o final.",
+    "fr": "Un score manque pour l’année initiale ou finale.",
+    "zh": "初年或末年缺少得分。",
+    "hi": "प्रारंभिक या अंतिम वर्ष का स्कोर अनुपलब्ध है।",
+    "ar": "الدرجة مفقودة في السنة الأولى أو الأخيرة.",
+    "bn": "প্রাথমিক বা শেষ বছরের স্কোর অনুপস্থিত।",
+    "id": "Skor tahun awal atau akhir tidak tersedia.",
+    "ur": "ابتدائی یا آخری سال کا اسکور غائب ہے۔"
+  },
+  "A mediana é uma referência descritiva, não um limite de segurança. Selecione um intervalo para avaliar a evolução.": {
+    "es": "La mediana es una referencia descriptiva, no un umbral de seguridad. Seleccione un intervalo para evaluar la evolución.",
+    "fr": "La médiane est une référence descriptive, non un seuil de sécurité. Sélectionnez une période pour évaluer l’évolution.",
+    "zh": "中位数是描述性参考值，而非安全阈值。请选择时间区间以评估变化。",
+    "hi": "माध्यिका वर्णनात्मक संदर्भ है, सुरक्षा सीमा नहीं। बदलाव का आकलन करने के लिए अवधि चुनें।",
+    "ar": "الوسيط مرجع وصفي وليس حدًا للأمان. اختر فترة لتقييم التطور.",
+    "bn": "মধ্যক একটি বর্ণনামূলক মানদণ্ড, নিরাপত্তার সীমা নয়। পরিবর্তন মূল্যায়নে একটি সময়কাল নির্বাচন করুন।",
+    "id": "Median adalah acuan deskriptif, bukan ambang keamanan. Pilih interval untuk menilai perubahan.",
+    "ur": "میڈین ایک توضیحی حوالہ ہے، حفاظتی حد نہیں۔ تبدیلی کا جائزہ لینے کے لیے مدت منتخب کریں۔"
+  },
+  "As médias não definem se a economia é boa ou ruim. Selecione dois anos para avaliar a evolução.": {
+    "es": "Las medias no determinan si la economía es buena o mala. Seleccione dos años para evaluar la evolución.",
+    "fr": "Les moyennes ne déterminent pas si l’économie est bonne ou mauvaise. Sélectionnez deux années pour évaluer l’évolution.",
+    "zh": "平均值不能判定经济好坏。请选择两个年份以评估变化。",
+    "hi": "औसत से अर्थव्यवस्था अच्छी या बुरी होना निर्धारित नहीं होता। बदलाव का आकलन करने के लिए दो वर्ष चुनें।",
+    "ar": "لا تحدد المتوسطات ما إذا كان الاقتصاد جيدًا أم سيئًا. اختر سنتين لتقييم التطور.",
+    "bn": "গড় দিয়ে অর্থনীতি ভালো না খারাপ তা নির্ধারণ করা যায় না। পরিবর্তন মূল্যায়নে দুটি বছর নির্বাচন করুন।",
+    "id": "Rata-rata tidak menentukan apakah perekonomian baik atau buruk. Pilih dua tahun untuk menilai perubahan.",
+    "ur": "اوسط سے معیشت اچھی یا بری ہونا طے نہیں ہوتا۔ تبدیلی کے جائزے کے لیے دو سال منتخب کریں।"
+  },
+  "Média dos escores anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é porcentagem de exportações.": {
+    "es": "Media de las puntuaciones anuales de exposición externa, que combinan intensidad exportadora y exposición sectorial normalizadas; no es un porcentaje de exportaciones.",
+    "fr": "Moyenne des scores annuels d’exposition externe, combinant intensité exportatrice et exposition sectorielle normalisées ; ce n’est pas un pourcentage d’exportations.",
+    "zh": "外部暴露年度得分的平均值，综合标准化出口强度和行业暴露；并非出口百分比。",
+    "hi": "बाहरी जोखिम के वार्षिक स्कोर का औसत, जो सामान्यीकृत निर्यात तीव्रता और क्षेत्रीय जोखिम को जोड़ता है; यह निर्यात का प्रतिशत नहीं है।",
+    "ar": "متوسط درجات التعرض الخارجي السنوية التي تجمع بين كثافة التصدير والتعرض القطاعي بعد التطبيع؛ وليس نسبة مئوية للصادرات.",
+    "bn": "বাহ্যিক উন্মুক্ততার বার্ষিক স্কোরের গড়, যা স্বাভাবিকীকৃত রপ্তানি তীব্রতা ও খাতভিত্তিক উন্মুক্ততা একত্র করে; এটি রপ্তানির শতাংশ নয়।",
+    "id": "Rata-rata skor paparan eksternal tahunan, yang menggabungkan intensitas ekspor dan paparan sektoral yang dinormalisasi; bukan persentase ekspor.",
+    "ur": "بیرونی زد پذیری کے سالانہ اسکورز کا اوسط، جس میں معمول پر لائی گئی برآمدی شدت اور شعبہ جاتی زد پذیری شامل ہیں؛ یہ برآمدات کا فیصد نہیں۔"
+  },
+  "Média aritmética dos IVEEM anuais calculáveis, cada um composto por quatro dimensões de peso 25%. Não é um novo índice estimado para o intervalo.": {
+    "es": "Media aritmética de los IVEEM anuales calculables, cada uno compuesto por cuatro dimensiones con peso del 25%. No es un nuevo índice estimado para el intervalo.",
+    "fr": "Moyenne arithmétique des IVEEM annuels calculables, chacun composé de quatre dimensions pondérées à 25 %. Ce n’est pas un nouvel indice estimé pour la période.",
+    "zh": "可计算的年度 IVEEM 算术平均值，每个由四个权重各为 25% 的维度组成。并非针对该期间重新估计的指数。",
+    "hi": "गणना योग्य वार्षिक IVEEM का अंकगणितीय औसत, प्रत्येक चार 25% भार वाले आयामों से बना है। यह अवधि के लिए अनुमानित नया सूचकांक नहीं है।",
+    "ar": "المتوسط الحسابي لقيم IVEEM السنوية القابلة للحساب، وكل منها يتألف من أربعة أبعاد بوزن 25% لكل بعد. ليس مؤشرًا جديدًا مقدرًا للفترة.",
+    "bn": "গণনাযোগ্য বার্ষিক IVEEM-এর গাণিতিক গড়, যার প্রতিটি চারটি 25% ওজনের মাত্রা নিয়ে গঠিত। এটি সময়কালের জন্য নতুনভাবে প্রাক্কলিত সূচক নয়।",
+    "id": "Rata-rata aritmetika IVEEM tahunan yang dapat dihitung, masing-masing terdiri atas empat dimensi berbobot 25%. Ini bukan indeks baru yang diestimasi untuk interval.",
+    "ur": "قابل حساب سالانہ IVEEM کا حسابی اوسط، جس میں چار جہتیں ہر ایک 25% وزن کے ساتھ شامل ہیں۔ یہ مدت کے لیے نیا تخمینہ شدہ اشاریہ نہیں۔"
+  }
+});
