@@ -20786,3 +20786,407 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "۔ اوپن ڈیٹا پورٹل کی پالیسی کو تمام تاریخی ڈیٹا جمع کرنے کا لائسنس فرض نہیں کیا جاتا۔"
   }
 });
+
+// Legal information headings and labels.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "Termos de uso": {
+    "es": "Condiciones de uso",
+    "fr": "Conditions d’utilisation",
+    "zh": "使用条款",
+    "hi": "उपयोग की शर्तें",
+    "ar": "شروط الاستخدام",
+    "bn": "ব্যবহারের শর্তাবলি",
+    "id": "Ketentuan penggunaan",
+    "ur": "استعمال کی شرائط"
+  },
+  "Privacidade e dados pessoais": {
+    "es": "Privacidad y datos personales",
+    "fr": "Confidentialité et données personnelles",
+    "zh": "隐私与个人数据",
+    "hi": "गोपनीयता और व्यक्तिगत डेटा",
+    "ar": "الخصوصية والبيانات الشخصية",
+    "bn": "গোপনীয়তা ও ব্যক্তিগত তথ্য",
+    "id": "Privasi dan data pribadi",
+    "ur": "رازداری اور ذاتی ڈیٹا"
+  },
+  "Direitos autorais e licenciamento": {
+    "es": "Derechos de autor y licencias",
+    "fr": "Droits d’auteur et licences",
+    "zh": "著作权与许可",
+    "hi": "कॉपीराइट और लाइसेंस",
+    "ar": "حقوق المؤلف والترخيص",
+    "bn": "কপিরাইট ও লাইসেন্স",
+    "id": "Hak cipta dan lisensi",
+    "ur": "کاپی رائٹ اور لائسنس"
+  },
+  "Integridade científica e limites de interpretação": {
+    "es": "Integridad científica y límites de interpretación",
+    "fr": "Intégrité scientifique et limites d’interprétation",
+    "zh": "科研诚信与解读局限",
+    "hi": "वैज्ञानिक सत्यनिष्ठा और व्याख्या की सीमाएँ",
+    "ar": "النزاهة العلمية وحدود التفسير",
+    "bn": "বৈজ্ঞানিক সততা ও ব্যাখ্যার সীমা",
+    "id": "Integritas ilmiah dan batas interpretasi",
+    "ur": "سائنسی دیانت اور تشریح کی حدود"
+  },
+  "Correções, atualizações e versionamento": {
+    "es": "Correcciones, actualizaciones y control de versiones",
+    "fr": "Corrections, mises à jour et gestion des versions",
+    "zh": "更正、更新与版本管理",
+    "hi": "सुधार, अद्यतन और संस्करण प्रबंधन",
+    "ar": "التصحيحات والتحديثات وإدارة النسخ",
+    "bn": "সংশোধন, হালনাগাদ ও সংস্করণ ব্যবস্থাপনা",
+    "id": "Koreksi, pembaruan dan pengelolaan versi",
+    "ur": "اصلاحات، اپ ڈیٹس اور ورژن کا انتظام"
+  },
+  "Acessibilidade digital": {
+    "es": "Accesibilidad digital",
+    "fr": "Accessibilité numérique",
+    "zh": "数字无障碍",
+    "hi": "डिजिटल अभिगम्यता",
+    "ar": "إمكانية الوصول الرقمي",
+    "bn": "ডিজিটাল প্রবেশগম্যতা",
+    "id": "Aksesibilitas digital",
+    "ur": "ڈیجیٹل رسائی پذیری"
+  },
+  "Responsabilidade editorial e contato": {
+    "es": "Responsabilidad editorial y contacto",
+    "fr": "Responsabilité éditoriale et contact",
+    "zh": "编辑责任与联系方式",
+    "hi": "संपादकीय उत्तरदायित्व और संपर्क",
+    "ar": "المسؤولية التحريرية والاتصال",
+    "bn": "সম্পাদকীয় দায়িত্ব ও যোগাযোগ",
+    "id": "Tanggung jawab editorial dan kontak",
+    "ur": "ادارتی ذمہ داری اور رابطہ"
+  },
+  "Versão 1.0 · 23 de dezembro de 2026": {
+    "es": "Versión 1.0 · 23 de diciembre de 2026",
+    "fr": "Version 1.0 · 23 décembre 2026",
+    "zh": "版本1.0 · 2026年12月23日",
+    "hi": "संस्करण 1.0 · 23 दिसंबर 2026",
+    "ar": "النسخة 1.0 · 23 ديسمبر 2026",
+    "bn": "সংস্করণ 1.0 · 23 ডিসেম্বর 2026",
+    "id": "Versi 1.0 · 23 Desember 2026",
+    "ur": "ورژن 1.0 · 23 دسمبر 2026"
+  },
+  "Versão 1.0 · 22 de dezembro de 2026": {
+    "es": "Versión 1.0 · 22 de diciembre de 2026",
+    "fr": "Version 1.0 · 22 décembre 2026",
+    "zh": "版本1.0 · 2026年12月22日",
+    "hi": "संस्करण 1.0 · 22 दिसंबर 2026",
+    "ar": "النسخة 1.0 · 22 ديسمبر 2026",
+    "bn": "সংস্করণ 1.0 · 22 ডিসেম্বর 2026",
+    "id": "Versi 1.0 · 22 Desember 2026",
+    "ur": "ورژن 1.0 · 22 دسمبر 2026"
+  },
+  "Consulte a": {
+    "es": "Consulte la",
+    "fr": "Consultez la",
+    "zh": "请参阅",
+    "hi": "देखें",
+    "ar": "راجع",
+    "bn": "দেখুন",
+    "id": "Lihat",
+    "ur": "دیکھیں"
+  },
+  "política de privacidade, gratuidade e segurança do portal": {
+    "es": "política de privacidad, gratuidad y seguridad del portal",
+    "fr": "politique de confidentialité, de gratuité et de sécurité du portail",
+    "zh": "门户隐私、免费使用与安全政策",
+    "hi": "पोर्टल की गोपनीयता, मुफ्त पहुँच और सुरक्षा नीति",
+    "ar": "سياسة الخصوصية والمجانية والأمن للبوابة",
+    "bn": "পোর্টালের গোপনীয়তা, বিনামূল্যে ব্যবহার ও নিরাপত্তা নীতি",
+    "id": "kebijakan privasi, akses gratis dan keamanan portal",
+    "ur": "پورٹل کی رازداری، مفت رسائی اور سکیورٹی پالیسی"
+  },
+  "documentação do GitHub Pages": {
+    "es": "documentación de GitHub Pages",
+    "fr": "documentation de GitHub Pages",
+    "zh": "GitHub Pages文档",
+    "hi": "GitHub Pages दस्तावेज",
+    "ar": "وثائق GitHub Pages",
+    "bn": "GitHub Pages ডকুমেন্টেশন",
+    "id": "dokumentasi GitHub Pages",
+    "ur": "GitHub Pages دستاویزات"
+  },
+  "política de privacidade do Google": {
+    "es": "política de privacidad de Google",
+    "fr": "politique de confidentialité de Google",
+    "zh": "Google隐私政策",
+    "hi": "Google गोपनीयता नीति",
+    "ar": "سياسة خصوصية Google",
+    "bn": "Google গোপনীয়তা নীতি",
+    "id": "kebijakan privasi Google",
+    "ur": "Google رازداری پالیسی"
+  },
+  ". Links externos estão sujeitos às condições dos respectivos serviços.": {
+    "es": ". Los enlaces externos están sujetos a las condiciones de los respectivos servicios.",
+    "fr": ". Les liens externes sont soumis aux conditions des services respectifs.",
+    "zh": "。外部链接受各相应服务的条款约束。",
+    "hi": "। बाहरी लिंक संबंधित सेवाओं की शर्तों के अधीन हैं।",
+    "ar": ". تخضع الروابط الخارجية لشروط الخدمات المعنية.",
+    "bn": "। বাহ্যিক লিংক সংশ্লিষ্ট সেবার শর্তাধীন।",
+    "id": ". Tautan eksternal tunduk pada ketentuan layanan masing-masing.",
+    "ur": "۔ بیرونی لنکس متعلقہ خدمات کی شرائط کے تابع ہیں۔"
+  },
+  "canais da ANPD": {
+    "es": "canales de la ANPD",
+    "fr": "canaux de l’ANPD",
+    "zh": "ANPD渠道",
+    "hi": "ANPD के माध्यम",
+    "ar": "قنوات ANPD",
+    "bn": "ANPD-এর যোগাযোগ মাধ্যম",
+    "id": "saluran ANPD",
+    "ur": "ANPD کے ذرائع"
+  },
+  "A autorização para consultar, baixar e utilizar os resultados agregados encontra-se na": {
+    "es": "La autorización para consultar, descargar y utilizar los resultados agregados se encuentra en la",
+    "fr": "L’autorisation de consulter, télécharger et utiliser les résultats agrégés figure dans la",
+    "zh": "查阅、下载及使用汇总结果的授权见",
+    "hi": "समेकित परिणाम देखने, डाउनलोड करने और उपयोग करने की अनुमति इसमें है",
+    "ar": "يرد الإذن بالاطلاع على النتائج المجمعة وتنزيلها واستخدامها في",
+    "bn": "সমন্বিত ফল দেখা, ডাউনলোড ও ব্যবহারের অনুমতি রয়েছে",
+    "id": "Izin mengakses, mengunduh dan menggunakan hasil agregat tercantum dalam",
+    "ur": "مجموعی نتائج دیکھنے، ڈاؤن لوڈ کرنے اور استعمال کی اجازت یہاں ہے"
+  },
+  "Licença de acesso e uso dos resultados agregados, versão 1.0": {
+    "es": "Licencia de acceso y uso de los resultados agregados, versión 1.0",
+    "fr": "Licence d’accès et d’utilisation des résultats agrégés, version 1.0",
+    "zh": "汇总结果访问与使用许可，版本1.0",
+    "hi": "समेकित परिणामों की पहुँच और उपयोग का लाइसेंस, संस्करण 1.0",
+    "ar": "ترخيص الوصول إلى النتائج المجمعة واستخدامها، النسخة 1.0",
+    "bn": "সমন্বিত ফলের প্রবেশাধিকার ও ব্যবহারের লাইসেন্স, সংস্করণ 1.0",
+    "id": "Lisensi akses dan penggunaan hasil agregat, versi 1.0",
+    "ur": "مجموعی نتائج تک رسائی اور استعمال کا لائسنس، ورژن 1.0"
+  },
+  ", as": {
+    "es": ", las",
+    "fr": ", les",
+    "zh": "、",
+    "hi": ",",
+    "ar": "، و",
+    "bn": ",",
+    "id": ",",
+    "ur": "، اور"
+  },
+  "fontes e documentação": {
+    "es": "fuentes y documentación",
+    "fr": "sources et documentation",
+    "zh": "来源与文档",
+    "hi": "स्रोत और दस्तावेज",
+    "ar": "المصادر والوثائق",
+    "bn": "সূত্র ও ডকুমেন্টেশন",
+    "id": "sumber dan dokumentasi",
+    "ur": "ذرائع اور دستاویزات"
+  },
+  "e a seção de": {
+    "es": "y la sección de",
+    "fr": "et la section de",
+    "zh": "以及以下部分：",
+    "hi": "और अनुभाग",
+    "ar": "وقسم",
+    "bn": "এবং বিভাগ",
+    "id": "dan bagian",
+    "ur": "اور سیکشن"
+  },
+  "transparência científica": {
+    "es": "transparencia científica",
+    "fr": "transparence scientifique",
+    "zh": "科学透明度",
+    "hi": "वैज्ञानिक पारदर्शिता",
+    "ar": "الشفافية العلمية",
+    "bn": "বৈজ্ঞানিক স্বচ্ছতা",
+    "id": "transparansi ilmiah",
+    "ur": "سائنسی شفافیت"
+  },
+  "registro de qualidade": {
+    "es": "registro de calidad",
+    "fr": "registre de qualité",
+    "zh": "质量记录",
+    "hi": "गुणवत्ता अभिलेख",
+    "ar": "سجل الجودة",
+    "bn": "মানের রেকর্ড",
+    "id": "catatan kualitas",
+    "ur": "معیار کا ریکارڈ"
+  },
+  "histórico público do repositório": {
+    "es": "historial público del repositorio",
+    "fr": "historique public du dépôt",
+    "zh": "代码库公开历史",
+    "hi": "रिपॉजिटरी का सार्वजनिक इतिहास",
+    "ar": "السجل العام للمستودع",
+    "bn": "রিপোজিটরির প্রকাশ্য ইতিহাস",
+    "id": "riwayat publik repositori",
+    "ur": "ریپوزٹری کی عوامی تاریخ"
+  },
+  "Responsável pelo portal:": {
+    "es": "Responsable del portal:",
+    "fr": "Responsable du portail :",
+    "zh": "门户负责人：",
+    "hi": "पोर्टल के उत्तरदायी:",
+    "ar": "المسؤول عن البوابة:",
+    "bn": "পোর্টালের দায়িত্বপ্রাপ্ত:",
+    "id": "Penanggung jawab portal:",
+    "ur": "پورٹل کے ذمہ دار:"
+  },
+  "Lucas Luft, bacharel em Ciências Econômicas pela UEPG.": {
+    "es": "Lucas Luft, graduado en Ciencias Económicas por la UEPG.",
+    "fr": "Lucas Luft, diplômé en sciences économiques de l’UEPG.",
+    "zh": "Lucas Luft，UEPG经济学学士。",
+    "hi": "Lucas Luft, UEPG से अर्थशास्त्र में स्नातक।",
+    "ar": "Lucas Luft، حاصل على بكالوريوس العلوم الاقتصادية من UEPG.",
+    "bn": "Lucas Luft, UEPG থেকে অর্থনীতিতে স্নাতক।",
+    "id": "Lucas Luft, sarjana Ilmu Ekonomi dari UEPG.",
+    "ur": "Lucas Luft، UEPG سے معاشیات میں بیچلر ڈگری یافتہ۔"
+  },
+  "Canal oficial:": {
+    "es": "Canal oficial:",
+    "fr": "Canal officiel :",
+    "zh": "官方渠道：",
+    "hi": "आधिकारिक माध्यम:",
+    "ar": "القناة الرسمية:",
+    "bn": "আনুষ্ঠানিক মাধ্যম:",
+    "id": "Saluran resmi:",
+    "ur": "باضابطہ ذریعہ:"
+  },
+  "Referências normativas:": {
+    "es": "Referencias normativas:",
+    "fr": "Références réglementaires :",
+    "zh": "法律规范依据：",
+    "hi": "विधिक संदर्भ:",
+    "ar": "المراجع التنظيمية:",
+    "bn": "আইনি বিধানের সূত্র:",
+    "id": "Referensi peraturan:",
+    "ur": "قانونی ضابطوں کے حوالے:"
+  },
+  "LGPD (Lei nº 13.709/2018)": {
+    "es": "LGPD (Ley n.º 13.709/2018)",
+    "fr": "LGPD (loi nº 13.709/2018)",
+    "zh": "LGPD（第13.709/2018号法律）",
+    "hi": "LGPD (कानून संख्या 13.709/2018)",
+    "ar": "LGPD (القانون رقم 13.709/2018)",
+    "bn": "LGPD (আইন নং 13.709/2018)",
+    "id": "LGPD (Undang-Undang No. 13.709/2018)",
+    "ur": "LGPD (قانون نمبر 13.709/2018)"
+  },
+  "Marco Civil da Internet (Lei nº 12.965/2014)": {
+    "es": "Marco Civil da Internet (Ley n.º 12.965/2014)",
+    "fr": "Marco Civil da Internet (loi nº 12.965/2014)",
+    "zh": "互联网民事框架法（第12.965/2014号法律）",
+    "hi": "Marco Civil da Internet (कानून संख्या 12.965/2014)",
+    "ar": "Marco Civil da Internet (القانون رقم 12.965/2014)",
+    "bn": "Marco Civil da Internet (আইন নং 12.965/2014)",
+    "id": "Marco Civil da Internet (Undang-Undang No. 12.965/2014)",
+    "ur": "Marco Civil da Internet (قانون نمبر 12.965/2014)"
+  },
+  "Lei de Direitos Autorais (Lei nº 9.610/1998)": {
+    "es": "Ley de Derechos de Autor (Ley n.º 9.610/1998)",
+    "fr": "Loi sur les droits d’auteur (loi nº 9.610/1998)",
+    "zh": "著作权法（第9.610/1998号法律）",
+    "hi": "कॉपीराइट कानून (कानून संख्या 9.610/1998)",
+    "ar": "قانون حقوق المؤلف (القانون رقم 9.610/1998)",
+    "bn": "কপিরাইট আইন (আইন নং 9.610/1998)",
+    "id": "Undang-Undang Hak Cipta (No. 9.610/1998)",
+    "ur": "کاپی رائٹ قانون (قانون نمبر 9.610/1998)"
+  },
+  "Lei Brasileira de Inclusão (Lei nº 13.146/2015)": {
+    "es": "Ley Brasileña de Inclusión (Ley n.º 13.146/2015)",
+    "fr": "Loi brésilienne sur l’inclusion (loi nº 13.146/2015)",
+    "zh": "巴西包容法（第13.146/2015号法律）",
+    "hi": "ब्राज़ील का समावेशन कानून (कानून संख्या 13.146/2015)",
+    "ar": "قانون الإدماج البرازيلي (القانون رقم 13.146/2015)",
+    "bn": "ব্রাজিলীয় অন্তর্ভুক্তি আইন (আইন নং 13.146/2015)",
+    "id": "Undang-Undang Inklusi Brasil (No. 13.146/2015)",
+    "ur": "برازیلی شمولیت قانون (قانون نمبر 13.146/2015)"
+  },
+  "Licença dos dados": {
+    "es": "Licencia de los datos",
+    "fr": "Licence des données",
+    "zh": "数据许可",
+    "hi": "डेटा लाइसेंस",
+    "ar": "ترخيص البيانات",
+    "bn": "উপাত্তের লাইসেন্স",
+    "id": "Lisensi data",
+    "ur": "ڈیٹا لائسنس"
+  },
+  "Seções das informações legais": {
+    "es": "Secciones de la información legal",
+    "fr": "Sections des informations légales",
+    "zh": "法律信息章节",
+    "hi": "कानूनी जानकारी के अनुभाग",
+    "ar": "أقسام المعلومات القانونية",
+    "bn": "আইনি তথ্যের বিভাগ",
+    "id": "Bagian informasi hukum",
+    "ur": "قانونی معلومات کے حصے"
+  },
+  "1. Termos de uso": {
+    "es": "1. Condiciones de uso",
+    "fr": "1. Conditions d’utilisation",
+    "zh": "1. 使用条款",
+    "hi": "1. उपयोग की शर्तें",
+    "ar": "1. شروط الاستخدام",
+    "bn": "1. ব্যবহারের শর্তাবলি",
+    "id": "1. Ketentuan penggunaan",
+    "ur": "1. استعمال کی شرائط"
+  },
+  "2. Privacidade e dados pessoais": {
+    "es": "2. Privacidad y datos personales",
+    "fr": "2. Confidentialité et données personnelles",
+    "zh": "2. 隐私与个人数据",
+    "hi": "2. गोपनीयता और व्यक्तिगत डेटा",
+    "ar": "2. الخصوصية والبيانات الشخصية",
+    "bn": "2. গোপনীয়তা ও ব্যক্তিগত তথ্য",
+    "id": "2. Privasi dan data pribadi",
+    "ur": "2. رازداری اور ذاتی ڈیٹا"
+  },
+  "3. Direitos autorais e licenciamento": {
+    "es": "3. Derechos de autor y licencias",
+    "fr": "3. Droits d’auteur et licences",
+    "zh": "3. 著作权与许可",
+    "hi": "3. कॉपीराइट और लाइसेंस",
+    "ar": "3. حقوق المؤلف والترخيص",
+    "bn": "3. কপিরাইট ও লাইসেন্স",
+    "id": "3. Hak cipta dan lisensi",
+    "ur": "3. کاپی رائٹ اور لائسنس"
+  },
+  "4. Integridade científica e limites de interpretação": {
+    "es": "4. Integridad científica y límites de interpretación",
+    "fr": "4. Intégrité scientifique et limites d’interprétation",
+    "zh": "4. 科研诚信与解读局限",
+    "hi": "4. वैज्ञानिक सत्यनिष्ठा और व्याख्या की सीमाएँ",
+    "ar": "4. النزاهة العلمية وحدود التفسير",
+    "bn": "4. বৈজ্ঞানিক সততা ও ব্যাখ্যার সীমা",
+    "id": "4. Integritas ilmiah dan batas interpretasi",
+    "ur": "4. سائنسی دیانت اور تشریح کی حدود"
+  },
+  "5. Correções, atualizações e versionamento": {
+    "es": "5. Correcciones, actualizaciones y control de versiones",
+    "fr": "5. Corrections, mises à jour et gestion des versions",
+    "zh": "5. 更正、更新与版本管理",
+    "hi": "5. सुधार, अद्यतन और संस्करण प्रबंधन",
+    "ar": "5. التصحيحات والتحديثات وإدارة النسخ",
+    "bn": "5. সংশোধন, হালনাগাদ ও সংস্করণ ব্যবস্থাপনা",
+    "id": "5. Koreksi, pembaruan dan pengelolaan versi",
+    "ur": "5. اصلاحات، اپ ڈیٹس اور ورژن کا انتظام"
+  },
+  "6. Acessibilidade digital": {
+    "es": "6. Accesibilidad digital",
+    "fr": "6. Accessibilité numérique",
+    "zh": "6. 数字无障碍",
+    "hi": "6. डिजिटल अभिगम्यता",
+    "ar": "6. إمكانية الوصول الرقمي",
+    "bn": "6. ডিজিটাল প্রবেশগম্যতা",
+    "id": "6. Aksesibilitas digital",
+    "ur": "6. ڈیجیٹل رسائی پذیری"
+  },
+  "7. Responsabilidade editorial e contato": {
+    "es": "7. Responsabilidad editorial y contacto",
+    "fr": "7. Responsabilité éditoriale et contact",
+    "zh": "7. 编辑责任与联系方式",
+    "hi": "7. संपादकीय उत्तरदायित्व और संपर्क",
+    "ar": "7. المسؤولية التحريرية والاتصال",
+    "bn": "7. সম্পাদকীয় দায়িত্ব ও যোগাযোগ",
+    "id": "7. Tanggung jawab editorial dan kontak",
+    "ur": "7. ادارتی ذمہ داری اور رابطہ"
+  }
+});
