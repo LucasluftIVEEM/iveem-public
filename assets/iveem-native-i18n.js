@@ -24006,3 +24006,99 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "قابل حساب سالانہ IVEEM کا حسابی اوسط، جس میں چار جہتیں ہر ایک 25% وزن کے ساتھ شامل ہیں۔ یہ مدت کے لیے نیا تخمینہ شدہ اشاریہ نہیں۔"
   }
 });
+
+// Municipal benchmark comparisons: explicit direction variants, no numerical transformations.
+window.IVEEM_NATIVE_PATTERNS.unshift(...[
+  [
+    "^Referência Paraná: média das medianas municipais anuais nos mesmos (.+?) anos disponíveis = (.+?)\\. A média do município está igual à referência; não é classificação de risco\\.$",
+    "Paraná reference: mean of annual municipal medians for the same {1} available years = {2}. The municipality's mean is equal to the reference; this is not a risk classification."
+  ],
+  [
+    "^Referência Paraná: média das medianas municipais anuais nos mesmos (.+?) anos disponíveis = (.+?)\\. A média do município está acima da referência; não é classificação de risco\\.$",
+    "Paraná reference: mean of annual municipal medians for the same {1} available years = {2}. The municipality's mean is above the reference; this is not a risk classification."
+  ],
+  [
+    "^Referência Paraná: média das medianas municipais anuais nos mesmos (.+?) anos disponíveis = (.+?)\\. A média do município está abaixo da referência; não é classificação de risco\\.$",
+    "Paraná reference: mean of annual municipal medians for the same {1} available years = {2}. The municipality's mean is below the reference; this is not a risk classification."
+  ],
+  [
+    "^Referência Paraná \\((.+?)\\): mediana (.+?) entre (.+?) municípios com escore disponível\\. O município está igual à mediana, considerando a precisão integral disponível\\. Essa comparação é descritiva, não um limite de segurança\\.$",
+    "Paraná reference ({1}): median {2} among {3} municipalities with available scores. The municipality is equal to the median, considering the full available precision. This comparison is descriptive, not a safety threshold."
+  ],
+  [
+    "^Referência Paraná \\((.+?)\\): mediana (.+?) entre (.+?) municípios com escore disponível\\. O município está acima da mediana, considerando a precisão integral disponível\\. Essa comparação é descritiva, não um limite de segurança\\.$",
+    "Paraná reference ({1}): median {2} among {3} municipalities with available scores. The municipality is above the median, considering the full available precision. This comparison is descriptive, not a safety threshold."
+  ],
+  [
+    "^Referência Paraná \\((.+?)\\): mediana (.+?) entre (.+?) municípios com escore disponível\\. O município está abaixo da mediana, considerando a precisão integral disponível\\. Essa comparação é descritiva, não um limite de segurança\\.$",
+    "Paraná reference ({1}): median {2} among {3} municipalities with available scores. The municipality is below the median, considering the full available precision. This comparison is descriptive, not a safety threshold."
+  ]
+]);
+Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
+  "^Referência Paraná: média das medianas municipais anuais nos mesmos (.+?) anos disponíveis = (.+?)\\. A média do município está igual à referência; não é classificação de risco\\.$": {
+    "pt-PT": "Referência do Paraná: média das medianas municipais anuais nos mesmos {1} anos disponíveis = {2}. A média do município está igual à referência; não é uma classificação de risco.",
+    "es": "Referencia de Paraná: media de las medianas municipales anuales en los mismos {1} años disponibles = {2}. La media del municipio está igual a la referencia; no es una clasificación de riesgo.",
+    "fr": "Référence du Paraná : moyenne des médianes municipales annuelles pour les mêmes {1} années disponibles = {2}. La moyenne de la municipalité est égale à la référence ; ce n’est pas une classification du risque.",
+    "zh": "巴拉那州参考值：相同的 {1} 个可用年份的年度市镇中位数平均值 = {2}。该市镇平均值等于参考值；这并非风险分类。",
+    "hi": "पराना संदर्भ: उन्हीं {1} उपलब्ध वर्षों के वार्षिक नगरपालिका माध्यिकाओं का औसत = {2}। नगरपालिका का औसत संदर्भ के बराबर है; यह जोखिम वर्गीकरण नहीं है।",
+    "ar": "مرجع بارانا: متوسط الوسيط البلدي السنوي لنفس السنوات المتاحة وعددها {1} = {2}. متوسط البلدية مساوية لـ القيمة المرجعية؛ وهذا ليس تصنيفًا للمخاطر.",
+    "bn": "পারানা মানদণ্ড: একই {1} উপলব্ধ বছরের বার্ষিক পৌর মধ্যকের গড় = {2}। পৌরসভার গড় মানদণ্ডের সমান; এটি ঝুঁকির শ্রেণিবিন্যাস নয়।",
+    "id": "Acuan Paraná: rata-rata median munisipal tahunan pada {1} tahun tersedia yang sama = {2}. Rata-rata munisipalitas berada sama dengan acuan; ini bukan klasifikasi risiko.",
+    "ur": "پارانا کا حوالہ: انہی {1} دستیاب سالوں کے سالانہ بلدیاتی میڈین کا اوسط = {2}۔ بلدیہ کا اوسط حوالے کے برابر ہے؛ یہ خطرے کی درجہ بندی نہیں۔"
+  },
+  "^Referência Paraná: média das medianas municipais anuais nos mesmos (.+?) anos disponíveis = (.+?)\\. A média do município está acima da referência; não é classificação de risco\\.$": {
+    "pt-PT": "Referência do Paraná: média das medianas municipais anuais nos mesmos {1} anos disponíveis = {2}. A média do município está acima da referência; não é uma classificação de risco.",
+    "es": "Referencia de Paraná: media de las medianas municipales anuales en los mismos {1} años disponibles = {2}. La media del municipio está por encima de la referencia; no es una clasificación de riesgo.",
+    "fr": "Référence du Paraná : moyenne des médianes municipales annuelles pour les mêmes {1} années disponibles = {2}. La moyenne de la municipalité est supérieure à la référence ; ce n’est pas une classification du risque.",
+    "zh": "巴拉那州参考值：相同的 {1} 个可用年份的年度市镇中位数平均值 = {2}。该市镇平均值高于参考值；这并非风险分类。",
+    "hi": "पराना संदर्भ: उन्हीं {1} उपलब्ध वर्षों के वार्षिक नगरपालिका माध्यिकाओं का औसत = {2}। नगरपालिका का औसत संदर्भ से अधिक है; यह जोखिम वर्गीकरण नहीं है।",
+    "ar": "مرجع بارانا: متوسط الوسيط البلدي السنوي لنفس السنوات المتاحة وعددها {1} = {2}. متوسط البلدية أعلى من القيمة المرجعية؛ وهذا ليس تصنيفًا للمخاطر.",
+    "bn": "পারানা মানদণ্ড: একই {1} উপলব্ধ বছরের বার্ষিক পৌর মধ্যকের গড় = {2}। পৌরসভার গড় মানদণ্ডের চেয়ে বেশি; এটি ঝুঁকির শ্রেণিবিন্যাস নয়।",
+    "id": "Acuan Paraná: rata-rata median munisipal tahunan pada {1} tahun tersedia yang sama = {2}. Rata-rata munisipalitas berada di atas acuan; ini bukan klasifikasi risiko.",
+    "ur": "پارانا کا حوالہ: انہی {1} دستیاب سالوں کے سالانہ بلدیاتی میڈین کا اوسط = {2}۔ بلدیہ کا اوسط حوالے سے زیادہ ہے؛ یہ خطرے کی درجہ بندی نہیں۔"
+  },
+  "^Referência Paraná: média das medianas municipais anuais nos mesmos (.+?) anos disponíveis = (.+?)\\. A média do município está abaixo da referência; não é classificação de risco\\.$": {
+    "pt-PT": "Referência do Paraná: média das medianas municipais anuais nos mesmos {1} anos disponíveis = {2}. A média do município está abaixo da referência; não é uma classificação de risco.",
+    "es": "Referencia de Paraná: media de las medianas municipales anuales en los mismos {1} años disponibles = {2}. La media del municipio está por debajo de la referencia; no es una clasificación de riesgo.",
+    "fr": "Référence du Paraná : moyenne des médianes municipales annuelles pour les mêmes {1} années disponibles = {2}. La moyenne de la municipalité est inférieure à la référence ; ce n’est pas une classification du risque.",
+    "zh": "巴拉那州参考值：相同的 {1} 个可用年份的年度市镇中位数平均值 = {2}。该市镇平均值低于参考值；这并非风险分类。",
+    "hi": "पराना संदर्भ: उन्हीं {1} उपलब्ध वर्षों के वार्षिक नगरपालिका माध्यिकाओं का औसत = {2}। नगरपालिका का औसत संदर्भ से कम है; यह जोखिम वर्गीकरण नहीं है।",
+    "ar": "مرجع بارانا: متوسط الوسيط البلدي السنوي لنفس السنوات المتاحة وعددها {1} = {2}. متوسط البلدية أقل من القيمة المرجعية؛ وهذا ليس تصنيفًا للمخاطر.",
+    "bn": "পারানা মানদণ্ড: একই {1} উপলব্ধ বছরের বার্ষিক পৌর মধ্যকের গড় = {2}। পৌরসভার গড় মানদণ্ডের চেয়ে কম; এটি ঝুঁকির শ্রেণিবিন্যাস নয়।",
+    "id": "Acuan Paraná: rata-rata median munisipal tahunan pada {1} tahun tersedia yang sama = {2}. Rata-rata munisipalitas berada di bawah acuan; ini bukan klasifikasi risiko.",
+    "ur": "پارانا کا حوالہ: انہی {1} دستیاب سالوں کے سالانہ بلدیاتی میڈین کا اوسط = {2}۔ بلدیہ کا اوسط حوالے سے کم ہے؛ یہ خطرے کی درجہ بندی نہیں۔"
+  },
+  "^Referência Paraná \\((.+?)\\): mediana (.+?) entre (.+?) municípios com escore disponível\\. O município está igual à mediana, considerando a precisão integral disponível\\. Essa comparação é descritiva, não um limite de segurança\\.$": {
+    "pt-PT": "Referência do Paraná ({1}): mediana {2} entre {3} municípios com pontuação disponível. O município está igual à mediana, considerando toda a precisão disponível. Esta comparação é descritiva, não um limiar de segurança.",
+    "es": "Referencia de Paraná ({1}): mediana {2} entre {3} municipios con puntuación disponible. El municipio está igual a la mediana, considerando toda la precisión disponible. Esta comparación es descriptiva, no un umbral de seguridad.",
+    "fr": "Référence du Paraná ({1}) : médiane {2} parmi {3} municipalités disposant d’un score. La municipalité se situe au niveau de la médiane, compte tenu de toute la précision disponible. Cette comparaison est descriptive, non un seuil de sécurité.",
+    "zh": "巴拉那州参考值（{1}）：{3} 个有可用得分的市镇的中位数为 {2}。按可用的完整精度，该市镇得分等于中位数。此比较为描述性比较，并非安全阈值。",
+    "hi": "पराना संदर्भ ({1}): उपलब्ध स्कोर वाली {3} नगरपालिकाओं की माध्यिका {2} है। पूर्ण उपलब्ध परिशुद्धता के अनुसार नगरपालिका का स्कोर माध्यिका के बराबर है। यह तुलना वर्णनात्मक है, सुरक्षा सीमा नहीं।",
+    "ar": "مرجع بارانا ({1}): الوسيط {2} بين {3} بلدية تتوفر لها درجات. درجة البلدية مساوية لـ الوسيط، مع مراعاة الدقة الكاملة المتاحة. هذه مقارنة وصفية وليست حدًا للأمان.",
+    "bn": "পারানা মানদণ্ড ({1}): স্কোর উপলব্ধ এমন {3} পৌরসভার মধ্যক {2}। সম্পূর্ণ উপলব্ধ নির্ভুলতা বিবেচনায় পৌরসভার স্কোর মধ্যকের সমান। এই তুলনা বর্ণনামূলক, নিরাপত্তার সীমা নয়।",
+    "id": "Acuan Paraná ({1}): median {2} di antara {3} munisipalitas dengan skor tersedia. Skor munisipalitas berada sama dengan median, dengan mempertimbangkan seluruh presisi yang tersedia. Perbandingan ini deskriptif, bukan ambang keamanan.",
+    "ur": "پارانا کا حوالہ ({1}): دستیاب اسکور والی {3} بلدیات کا میڈین {2} ہے۔ مکمل دستیاب درستگی کے مطابق بلدیہ کا اسکور میڈین کے برابر ہے۔ یہ تقابل توضیحی ہے، حفاظتی حد نہیں۔"
+  },
+  "^Referência Paraná \\((.+?)\\): mediana (.+?) entre (.+?) municípios com escore disponível\\. O município está acima da mediana, considerando a precisão integral disponível\\. Essa comparação é descritiva, não um limite de segurança\\.$": {
+    "pt-PT": "Referência do Paraná ({1}): mediana {2} entre {3} municípios com pontuação disponível. O município está acima da mediana, considerando toda a precisão disponível. Esta comparação é descritiva, não um limiar de segurança.",
+    "es": "Referencia de Paraná ({1}): mediana {2} entre {3} municipios con puntuación disponible. El municipio está por encima de la mediana, considerando toda la precisión disponible. Esta comparación es descriptiva, no un umbral de seguridad.",
+    "fr": "Référence du Paraná ({1}) : médiane {2} parmi {3} municipalités disposant d’un score. La municipalité se situe au-dessus de la médiane, compte tenu de toute la précision disponible. Cette comparaison est descriptive, non un seuil de sécurité.",
+    "zh": "巴拉那州参考值（{1}）：{3} 个有可用得分的市镇的中位数为 {2}。按可用的完整精度，该市镇得分高于中位数。此比较为描述性比较，并非安全阈值。",
+    "hi": "पराना संदर्भ ({1}): उपलब्ध स्कोर वाली {3} नगरपालिकाओं की माध्यिका {2} है। पूर्ण उपलब्ध परिशुद्धता के अनुसार नगरपालिका का स्कोर माध्यिका से अधिक है। यह तुलना वर्णनात्मक है, सुरक्षा सीमा नहीं।",
+    "ar": "مرجع بارانا ({1}): الوسيط {2} بين {3} بلدية تتوفر لها درجات. درجة البلدية أعلى من الوسيط، مع مراعاة الدقة الكاملة المتاحة. هذه مقارنة وصفية وليست حدًا للأمان.",
+    "bn": "পারানা মানদণ্ড ({1}): স্কোর উপলব্ধ এমন {3} পৌরসভার মধ্যক {2}। সম্পূর্ণ উপলব্ধ নির্ভুলতা বিবেচনায় পৌরসভার স্কোর মধ্যকের চেয়ে বেশি। এই তুলনা বর্ণনামূলক, নিরাপত্তার সীমা নয়।",
+    "id": "Acuan Paraná ({1}): median {2} di antara {3} munisipalitas dengan skor tersedia. Skor munisipalitas berada di atas median, dengan mempertimbangkan seluruh presisi yang tersedia. Perbandingan ini deskriptif, bukan ambang keamanan.",
+    "ur": "پارانا کا حوالہ ({1}): دستیاب اسکور والی {3} بلدیات کا میڈین {2} ہے۔ مکمل دستیاب درستگی کے مطابق بلدیہ کا اسکور میڈین سے زیادہ ہے۔ یہ تقابل توضیحی ہے، حفاظتی حد نہیں۔"
+  },
+  "^Referência Paraná \\((.+?)\\): mediana (.+?) entre (.+?) municípios com escore disponível\\. O município está abaixo da mediana, considerando a precisão integral disponível\\. Essa comparação é descritiva, não um limite de segurança\\.$": {
+    "pt-PT": "Referência do Paraná ({1}): mediana {2} entre {3} municípios com pontuação disponível. O município está abaixo da mediana, considerando toda a precisão disponível. Esta comparação é descritiva, não um limiar de segurança.",
+    "es": "Referencia de Paraná ({1}): mediana {2} entre {3} municipios con puntuación disponible. El municipio está por debajo de la mediana, considerando toda la precisión disponible. Esta comparación es descriptiva, no un umbral de seguridad.",
+    "fr": "Référence du Paraná ({1}) : médiane {2} parmi {3} municipalités disposant d’un score. La municipalité se situe au-dessous de la médiane, compte tenu de toute la précision disponible. Cette comparaison est descriptive, non un seuil de sécurité.",
+    "zh": "巴拉那州参考值（{1}）：{3} 个有可用得分的市镇的中位数为 {2}。按可用的完整精度，该市镇得分低于中位数。此比较为描述性比较，并非安全阈值。",
+    "hi": "पराना संदर्भ ({1}): उपलब्ध स्कोर वाली {3} नगरपालिकाओं की माध्यिका {2} है। पूर्ण उपलब्ध परिशुद्धता के अनुसार नगरपालिका का स्कोर माध्यिका से कम है। यह तुलना वर्णनात्मक है, सुरक्षा सीमा नहीं।",
+    "ar": "مرجع بارانا ({1}): الوسيط {2} بين {3} بلدية تتوفر لها درجات. درجة البلدية أقل من الوسيط، مع مراعاة الدقة الكاملة المتاحة. هذه مقارنة وصفية وليست حدًا للأمان.",
+    "bn": "পারানা মানদণ্ড ({1}): স্কোর উপলব্ধ এমন {3} পৌরসভার মধ্যক {2}। সম্পূর্ণ উপলব্ধ নির্ভুলতা বিবেচনায় পৌরসভার স্কোর মধ্যকের চেয়ে কম। এই তুলনা বর্ণনামূলক, নিরাপত্তার সীমা নয়।",
+    "id": "Acuan Paraná ({1}): median {2} di antara {3} munisipalitas dengan skor tersedia. Skor munisipalitas berada di bawah median, dengan mempertimbangkan seluruh presisi yang tersedia. Perbandingan ini deskriptif, bukan ambang keamanan.",
+    "ur": "پارانا کا حوالہ ({1}): دستیاب اسکور والی {3} بلدیات کا میڈین {2} ہے۔ مکمل دستیاب درستگی کے مطابق بلدیہ کا اسکور میڈین سے کم ہے۔ یہ تقابل توضیحی ہے، حفاظتی حد نہیں۔"
+  }
+});
