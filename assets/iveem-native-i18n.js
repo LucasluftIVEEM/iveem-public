@@ -19168,3 +19168,441 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "کیا معاون بحث کے دوران اپنی رائے بدل سکتی ہے؟"
   }
 });
+
+// Resolve Urdu alias collision: diversity versus diversification.
+window.IVEEM_NATIVE_EXTRA['diversidade relacionada e nao relacionada'].ur='متعلقہ اور غیر متعلقہ اقسام کا تنوع';
+// Additional site controls and contact/bulletin copy.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "FF — Fragilidade fiscal. Mostrar explicação": [
+    "FF — Fiscal fragility. Show explanation",
+    "FF — Fragilidade fiscal. Mostrar explicação"
+  ],
+  "DEXT — Exposição externa": [
+    "DEXT — External exposure",
+    "DEXT — Exposição externa"
+  ],
+  "DEXT — Exposição externa. Mostrar explicação": [
+    "DEXT — External exposure. Show explanation",
+    "DEXT — Exposição externa. Mostrar explicação"
+  ],
+  "IVEEM agregado — entender o resultado geral do índice": [
+    "Aggregate IVEEM — understand the overall index result",
+    "IVEEM agregado — compreender o resultado global do índice"
+  ],
+  "IVEEM — Índice de Vulnerabilidade Econômica Estrutural Municipal. Mostrar explicação": [
+    "IVEEM — Municipal Structural Economic Vulnerability Index. Show explanation",
+    "IVEEM — Índice de Vulnerabilidade Económica Estrutural Municipal. Mostrar explicação"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "Fonte:": {
+    "es": "Fuente:",
+    "fr": "Source :",
+    "zh": "来源：",
+    "hi": "स्रोत:",
+    "ar": "المصدر:",
+    "bn": "সূত্র:",
+    "id": "Sumber:",
+    "ur": "ماخذ:"
+  },
+  "O gráfico setorial e a tabela de vínculos dependem de revisão de divulgação de pequenas células.": {
+    "es": "El gráfico sectorial y la tabla de relaciones laborales dependen de una revisión de divulgación de celdas pequeñas.",
+    "fr": "Le graphique sectoriel et le tableau des liens d’emploi dépendent d’un examen de la divulgation des petites cellules.",
+    "zh": "行业图表和就业关系表须经过小单元格披露审查。",
+    "hi": "क्षेत्रीय चार्ट और रोजगार संबंध तालिका छोटे सेल के प्रकटीकरण की समीक्षा पर निर्भर हैं।",
+    "ar": "يعتمد الرسم القطاعي وجدول علاقات العمل على مراجعة الإفصاح عن الخلايا الصغيرة.",
+    "bn": "খাতভিত্তিক চার্ট ও কর্মসংস্থান সম্পর্কের সারণি ছোট সেলের প্রকাশ পর্যালোচনার ওপর নির্ভরশীল।",
+    "id": "Grafik sektoral dan tabel hubungan kerja bergantung pada tinjauan pengungkapan sel kecil.",
+    "ur": "شعبہ وار چارٹ اور ملازمتی تعلقات کا جدول چھوٹے خانوں کے افشا کے جائزے پر منحصر ہیں۔"
+  },
+  "Receitas em reais, fontes e indicadores de tratamento serão exibidos apenas conforme a cobertura homologada.": {
+    "es": "Los ingresos en reales, fuentes e indicadores de tratamiento se mostrarán solo según la cobertura validada.",
+    "fr": "Les recettes en réais, sources et indicateurs de traitement seront affichés uniquement selon la couverture validée.",
+    "zh": "以雷亚尔计的收入、来源及处理指标仅按已核准的覆盖范围显示。",
+    "hi": "रियाल में राजस्व, स्रोत और उपचार संकेतक केवल अनुमोदित कवरेज के अनुसार दिखेंगे।",
+    "ar": "تعرض الإيرادات بالريال والمصادر ومؤشرات المعالجة وفق التغطية المعتمدة فقط.",
+    "bn": "রিয়ালে রাজস্ব, উৎস ও প্রক্রিয়াকরণ সূচক শুধু অনুমোদিত আওতা অনুযায়ী প্রদর্শিত হবে।",
+    "id": "Pendapatan dalam real, sumber dan indikator pengolahan hanya ditampilkan sesuai cakupan yang disahkan.",
+    "ur": "ریئل میں آمدن، ماخذ اور پروسیسنگ اشاریے صرف منظور شدہ کوریج کے مطابق دکھائے جائیں گے۔"
+  },
+  "As médias do período atribuem peso igual a cada ano; mudanças não demonstram causalidade. Consulte a": {
+    "es": "Los promedios del periodo asignan igual peso a cada año; los cambios no demuestran causalidad. Consulte la",
+    "fr": "Les moyennes de la période donnent un poids égal à chaque année ; les changements ne démontrent pas la causalité. Consultez la",
+    "zh": "期间平均值对每年赋予相同权重；变化不证明因果关系。请参阅",
+    "hi": "अवधि औसत हर वर्ष को समान भार देता है; बदलाव कारणता सिद्ध नहीं करते। देखें",
+    "ar": "تعطي متوسطات الفترة وزناً متساوياً لكل سنة؛ ولا تثبت التغيرات السببية. راجع",
+    "bn": "সময়ের গড় প্রতি বছরকে সমান ওজন দেয়; পরিবর্তন কার্যকারণ প্রমাণ করে না। দেখুন",
+    "id": "Rata-rata periode memberi bobot sama pada setiap tahun; perubahan tidak membuktikan kausalitas. Lihat",
+    "ur": "مدت کے اوسط ہر سال کو برابر وزن دیتے ہیں؛ تبدیلیاں سببیت ثابت نہیں کرتیں۔ دیکھیں"
+  },
+  ". Acesso em 22/12/2026.": {
+    "es": ". Consultado el 22/12/2026.",
+    "fr": ". Consulté le 22/12/2026.",
+    "zh": "。访问日期：22/12/2026。",
+    "hi": "। अभिगमन 22/12/2026।",
+    "ar": ". تاريخ الاطلاع 22/12/2026.",
+    "bn": "। প্রবেশের তারিখ 22/12/2026।",
+    "id": ". Diakses 22/12/2026.",
+    "ur": "۔ رسائی کی تاریخ 22/12/2026۔"
+  },
+  "CP — Concentração produtiva": {
+    "es": "CP — Concentración productiva",
+    "fr": "CP — Concentration productive",
+    "zh": "CP — 生产集中度",
+    "hi": "CP — उत्पादन संकेंद्रण",
+    "ar": "CP — التركز الإنتاجي",
+    "bn": "CP — উৎপাদন কেন্দ্রীভবন",
+    "id": "CP — Konsentrasi produksi",
+    "ur": "CP — پیداواری ارتکاز"
+  },
+  "CP — Concentração produtiva. Mostrar explicação": {
+    "es": "CP — Concentración productiva. Mostrar explicación",
+    "fr": "CP — Concentration productive. Afficher l’explication",
+    "zh": "CP — 生产集中度。显示解释",
+    "hi": "CP — उत्पादन संकेंद्रण। व्याख्या दिखाएँ",
+    "ar": "CP — التركز الإنتاجي. عرض الشرح",
+    "bn": "CP — উৎপাদন কেন্দ্রীভবন। ব্যাখ্যা দেখান",
+    "id": "CP — Konsentrasi produksi. Tampilkan penjelasan",
+    "ur": "CP — پیداواری ارتکاز۔ وضاحت دکھائیں"
+  },
+  "FF — Fragilidade fiscal": {
+    "es": "FF — Fragilidad fiscal",
+    "fr": "FF — Fragilité budgétaire",
+    "zh": "FF — 财政脆弱性",
+    "hi": "FF — राजकोषीय भेद्यता",
+    "ar": "FF — الهشاشة المالية",
+    "bn": "FF — রাজস্ব ভঙ্গুরতা",
+    "id": "FF — Kerentanan fiskal",
+    "ur": "FF — مالیاتی کمزوری"
+  },
+  "FF — Fragilidade fiscal. Mostrar explicação": {
+    "es": "FF — Fragilidad fiscal. Mostrar explicación",
+    "fr": "FF — Fragilité budgétaire. Afficher l’explication",
+    "zh": "FF — 财政脆弱性。显示解释",
+    "hi": "FF — राजकोषीय भेद्यता। व्याख्या दिखाएँ",
+    "ar": "FF — الهشاشة المالية. عرض الشرح",
+    "bn": "FF — রাজস্ব ভঙ্গুরতা। ব্যাখ্যা দেখান",
+    "id": "FF — Kerentanan fiskal. Tampilkan penjelasan",
+    "ur": "FF — مالیاتی کمزوری۔ وضاحت دکھائیں"
+  },
+  "BSOF — Baixa sofisticação setorial": {
+    "es": "BSOF — Baja sofisticación sectorial",
+    "fr": "BSOF — Faible sophistication sectorielle",
+    "zh": "BSOF — 低行业复杂程度",
+    "hi": "BSOF — कम क्षेत्रीय परिष्करण",
+    "ar": "BSOF — انخفاض التطور القطاعي",
+    "bn": "BSOF — খাতের কম পরিশীলন",
+    "id": "BSOF — Rendahnya kecanggihan sektoral",
+    "ur": "BSOF — کم شعبہ وار نفاست"
+  },
+  "BSOF — Baixa sofisticação setorial. Mostrar explicação": {
+    "es": "BSOF — Baja sofisticación sectorial. Mostrar explicación",
+    "fr": "BSOF — Faible sophistication sectorielle. Afficher l’explication",
+    "zh": "BSOF — 低行业复杂程度。显示解释",
+    "hi": "BSOF — कम क्षेत्रीय परिष्करण। व्याख्या दिखाएँ",
+    "ar": "BSOF — انخفاض التطور القطاعي. عرض الشرح",
+    "bn": "BSOF — খাতের কম পরিশীলন। ব্যাখ্যা দেখান",
+    "id": "BSOF — Rendahnya kecanggihan sektoral. Tampilkan penjelasan",
+    "ur": "BSOF — کم شعبہ وار نفاست۔ وضاحت دکھائیں"
+  },
+  "DEXT — Exposição externa": {
+    "es": "DEXT — Exposición externa",
+    "fr": "DEXT — Exposition externe",
+    "zh": "DEXT — 对外暴露度",
+    "hi": "DEXT — बाहरी जोखिम-संपर्क",
+    "ar": "DEXT — التعرض الخارجي",
+    "bn": "DEXT — বাহ্যিক উন্মুক্ততা",
+    "id": "DEXT — Paparan eksternal",
+    "ur": "DEXT — بیرونی معرضیت"
+  },
+  "DEXT — Exposição externa. Mostrar explicação": {
+    "es": "DEXT — Exposición externa. Mostrar explicación",
+    "fr": "DEXT — Exposition externe. Afficher l’explication",
+    "zh": "DEXT — 对外暴露度。显示解释",
+    "hi": "DEXT — बाहरी जोखिम-संपर्क। व्याख्या दिखाएँ",
+    "ar": "DEXT — التعرض الخارجي. عرض الشرح",
+    "bn": "DEXT — বাহ্যিক উন্মুক্ততা। ব্যাখ্যা দেখান",
+    "id": "DEXT — Paparan eksternal. Tampilkan penjelasan",
+    "ur": "DEXT — بیرونی معرضیت۔ وضاحت دکھائیں"
+  },
+  "Incluir IVEEM oficial no gráfico": {
+    "es": "Incluir IVEEM oficial en el gráfico",
+    "fr": "Inclure l’IVEEM officiel dans le graphique",
+    "zh": "在图表中包含正式IVEEM",
+    "hi": "चार्ट में आधिकारिक IVEEM शामिल करें",
+    "ar": "إدراج IVEEM الرسمي في الرسم",
+    "bn": "চার্টে প্রকাশিত IVEEM অন্তর্ভুক্ত করুন",
+    "id": "Sertakan IVEEM resmi pada grafik",
+    "ur": "چارٹ میں باضابطہ IVEEM شامل کریں"
+  },
+  "IVEEM agregado — entender o resultado geral do índice": {
+    "es": "IVEEM agregado — entender el resultado general del índice",
+    "fr": "IVEEM agrégé — comprendre le résultat global de l’indice",
+    "zh": "综合IVEEM — 理解指数总体结果",
+    "hi": "समेकित IVEEM — सूचकांक का समग्र परिणाम समझें",
+    "ar": "IVEEM المجمع — فهم النتيجة العامة للمؤشر",
+    "bn": "সমন্বিত IVEEM — সূচকের সামগ্রিক ফল বুঝুন",
+    "id": "IVEEM agregat — pahami hasil keseluruhan indeks",
+    "ur": "مجموعی IVEEM — اشاریے کا مجموعی نتیجہ سمجھیں"
+  },
+  "Baixar gráfico": {
+    "es": "Descargar gráfico",
+    "fr": "Télécharger le graphique",
+    "zh": "下载图表",
+    "hi": "चार्ट डाउनलोड करें",
+    "ar": "تنزيل الرسم",
+    "bn": "চার্ট ডাউনলোড করুন",
+    "id": "Unduh grafik",
+    "ur": "چارٹ ڈاؤن لوڈ کریں"
+  },
+  "Interpretação do período completo": {
+    "es": "Interpretación del periodo completo",
+    "fr": "Interprétation de la période complète",
+    "zh": "完整期间解读",
+    "hi": "पूरी अवधि की व्याख्या",
+    "ar": "تفسير الفترة الكاملة",
+    "bn": "পূর্ণ সময়ের ব্যাখ্যা",
+    "id": "Interpretasi periode lengkap",
+    "ur": "مکمل مدت کی تشریح"
+  },
+  "Escores do ano focal": {
+    "es": "Puntuaciones del año de referencia",
+    "fr": "Scores de l’année étudiée",
+    "zh": "焦点年份得分",
+    "hi": "केंद्रित वर्ष के स्कोर",
+    "ar": "درجات السنة محل الدراسة",
+    "bn": "নির্বাচিত বছরের স্কোর",
+    "id": "Skor tahun fokus",
+    "ur": "زیر مطالعہ سال کے اسکور"
+  },
+  "IVEEM — Índice de Vulnerabilidade Econômica Estrutural Municipal": {
+    "es": "IVEEM — Índice de Vulnerabilidad Económica Estructural Municipal",
+    "fr": "IVEEM — Indice de vulnérabilité économique structurelle municipale",
+    "zh": "IVEEM — 市镇结构性经济脆弱性指数",
+    "hi": "IVEEM — नगरपालिका संरचनात्मक आर्थिक भेद्यता सूचकांक",
+    "ar": "IVEEM — مؤشر الهشاشة الاقتصادية الهيكلية للبلديات",
+    "bn": "IVEEM — পৌর কাঠামোগত অর্থনৈতিক ভঙ্গুরতা সূচক",
+    "id": "IVEEM — Indeks Kerentanan Ekonomi Struktural Munisipal",
+    "ur": "IVEEM — بلدیاتی ساختی معاشی کمزوری کا اشاریہ"
+  },
+  "IVEEM — Índice de Vulnerabilidade Econômica Estrutural Municipal. Mostrar explicação": {
+    "es": "IVEEM — Índice de Vulnerabilidad Económica Estructural Municipal. Mostrar explicación",
+    "fr": "IVEEM — Indice de vulnérabilité économique structurelle municipale. Afficher l’explication",
+    "zh": "IVEEM — 市镇结构性经济脆弱性指数。显示解释",
+    "hi": "IVEEM — नगरपालिका संरचनात्मक आर्थिक भेद्यता सूचकांक। व्याख्या दिखाएँ",
+    "ar": "IVEEM — مؤشر الهشاشة الاقتصادية الهيكلية للبلديات. عرض الشرح",
+    "bn": "IVEEM — পৌর কাঠামোগত অর্থনৈতিক ভঙ্গুরতা সূচক। ব্যাখ্যা দেখান",
+    "id": "IVEEM — Indeks Kerentanan Ekonomi Struktural Munisipal. Tampilkan penjelasan",
+    "ur": "IVEEM — بلدیاتی ساختی معاشی کمزوری کا اشاریہ۔ وضاحت دکھائیں"
+  },
+  "Interpretação do panorama estadual": {
+    "es": "Interpretación del panorama estatal",
+    "fr": "Interprétation du panorama de l’État",
+    "zh": "州级概况解读",
+    "hi": "राज्य परिदृश्य की व्याख्या",
+    "ar": "تفسير النظرة العامة للولاية",
+    "bn": "রাজ্যের সামগ্রিক চিত্রের ব্যাখ্যা",
+    "id": "Interpretasi gambaran negara bagian",
+    "ur": "ریاستی جائزے کی تشریح"
+  },
+  "Limitações da comparação municipal": {
+    "es": "Limitaciones de la comparación municipal",
+    "fr": "Limites de la comparaison municipale",
+    "zh": "市镇比较的局限",
+    "hi": "नगरपालिका तुलना की सीमाएँ",
+    "ar": "قيود المقارنة البلدية",
+    "bn": "পৌরসভার তুলনার সীমাবদ্ধতা",
+    "id": "Keterbatasan perbandingan munisipal",
+    "ur": "بلدیاتی موازنے کی حدود"
+  },
+  "Interpretação dos escores municipais": {
+    "es": "Interpretación de las puntuaciones municipales",
+    "fr": "Interprétation des scores municipaux",
+    "zh": "市镇得分解读",
+    "hi": "नगरपालिका स्कोर की व्याख्या",
+    "ar": "تفسير درجات البلديات",
+    "bn": "পৌর স্কোরের ব্যাখ্যা",
+    "id": "Interpretasi skor munisipal",
+    "ur": "بلدیاتی اسکوروں کی تشریح"
+  },
+  "Ex.: inflação, emprego, vulnerabilidade": {
+    "es": "Ej.: inflación, empleo, vulnerabilidad",
+    "fr": "Ex. : inflation, emploi, vulnérabilité",
+    "zh": "例如：通胀、就业、脆弱性",
+    "hi": "उदा.: मुद्रास्फीति, रोजगार, भेद्यता",
+    "ar": "مثال: التضخم، العمالة، الهشاشة",
+    "bn": "যেমন: মূল্যস্ফীতি, কর্মসংস্থান, ভঙ্গুরতা",
+    "id": "Contoh: inflasi, pekerjaan, kerentanan",
+    "ur": "مثلاً: مہنگائی، روزگار، کمزوری"
+  },
+  "Entre em contato com o autor do IVEEM, Lucas Luft, ou conheça seus perfis acadêmicos e profissionais.": {
+    "es": "Póngase en contacto con el autor de IVEEM, Lucas Luft, o conozca sus perfiles académicos y profesionales.",
+    "fr": "Contactez l’auteur de l’IVEEM, Lucas Luft, ou découvrez ses profils universitaires et professionnels.",
+    "zh": "联系IVEEM作者Lucas Luft，或了解他的学术和职业资料。",
+    "hi": "IVEEM के लेखक Lucas Luft से संपर्क करें या उनके शैक्षणिक और पेशेवर प्रोफाइल देखें।",
+    "ar": "تواصل مع مؤلف IVEEM، Lucas Luft، أو تعرف على ملفاته الأكاديمية والمهنية.",
+    "bn": "IVEEM-এর লেখক Lucas Luft-এর সঙ্গে যোগাযোগ করুন বা তাঁর একাডেমিক ও পেশাগত প্রোফাইল দেখুন।",
+    "id": "Hubungi penulis IVEEM, Lucas Luft, atau lihat profil akademik dan profesionalnya.",
+    "ur": "IVEEM کے مصنف Lucas Luft سے رابطہ کریں یا ان کے تعلیمی اور پیشہ ورانہ پروفائل دیکھیں۔"
+  },
+  "Canal principal de contato.": {
+    "es": "Canal principal de contacto.",
+    "fr": "Canal de contact principal.",
+    "zh": "主要联系渠道。",
+    "hi": "मुख्य संपर्क माध्यम।",
+    "ar": "قناة الاتصال الرئيسية.",
+    "bn": "প্রধান যোগাযোগ মাধ্যম।",
+    "id": "Saluran kontak utama.",
+    "ur": "رابطے کا بنیادی ذریعہ۔"
+  },
+  "Formação acadêmica, produção científica e atividades de pesquisa do autor.": {
+    "es": "Formación académica, producción científica y actividades de investigación del autor.",
+    "fr": "Formation universitaire, production scientifique et activités de recherche de l’auteur.",
+    "zh": "作者的学术背景、科研成果和研究活动。",
+    "hi": "लेखक की शैक्षणिक पृष्ठभूमि, वैज्ञानिक प्रकाशन और शोध गतिविधियाँ।",
+    "ar": "التكوين الأكاديمي والإنتاج العلمي وأنشطة البحث للمؤلف.",
+    "bn": "লেখকের শিক্ষাগত পটভূমি, বৈজ্ঞানিক প্রকাশনা ও গবেষণা কার্যক্রম।",
+    "id": "Pendidikan akademik, karya ilmiah dan kegiatan penelitian penulis.",
+    "ur": "مصنف کی تعلیمی تربیت، سائنسی کام اور تحقیقی سرگرمیاں۔"
+  },
+  "Lucas Luft · Plataforma Lattes (CNPq)": {
+    "es": "Lucas Luft · Plataforma Lattes (CNPq)",
+    "fr": "Lucas Luft · Plateforme Lattes (CNPq)",
+    "zh": "Lucas Luft · Lattes平台（CNPq）",
+    "hi": "Lucas Luft · Lattes प्लेटफ़ॉर्म (CNPq)",
+    "ar": "Lucas Luft · منصة Lattes (CNPq)",
+    "bn": "Lucas Luft · Lattes প্ল্যাটফর্ম (CNPq)",
+    "id": "Lucas Luft · Platform Lattes (CNPq)",
+    "ur": "Lucas Luft · Lattes پلیٹ فارم (CNPq)"
+  },
+  "Trajetória acadêmica e profissional do autor.": {
+    "es": "Trayectoria académica y profesional del autor.",
+    "fr": "Parcours universitaire et professionnel de l’auteur.",
+    "zh": "作者的学术及职业历程。",
+    "hi": "लेखक की शैक्षणिक और पेशेवर यात्रा।",
+    "ar": "المسار الأكاديمي والمهني للمؤلف.",
+    "bn": "লেখকের শিক্ষাগত ও পেশাগত পথচলা।",
+    "id": "Perjalanan akademik dan profesional penulis.",
+    "ur": "مصنف کا تعلیمی اور پیشہ ورانہ سفر۔"
+  },
+  "Canal oficial de divulgação do projeto, com os destaques do Boletim Semanal e conteúdos de educação econômica.": {
+    "es": "Canal oficial de difusión del proyecto, con los destacados del Boletín Semanal y contenidos de educación económica.",
+    "fr": "Canal officiel de diffusion du projet, avec les faits marquants du Bulletin hebdomadaire et des contenus d’éducation économique.",
+    "zh": "项目官方传播渠道，发布每周简报重点及经济教育内容。",
+    "hi": "परियोजना का आधिकारिक प्रसार माध्यम, साप्ताहिक बुलेटिन की मुख्य बातें और आर्थिक शिक्षा सामग्री।",
+    "ar": "قناة النشر الرسمية للمشروع، مع أبرز مواد النشرة الأسبوعية ومحتوى التثقيف الاقتصادي.",
+    "bn": "প্রকল্পের আনুষ্ঠানিক প্রচারমাধ্যম, সাপ্তাহিক বুলেটিনের প্রধান বিষয় ও অর্থনৈতিক শিক্ষা উপকরণসহ।",
+    "id": "Saluran publikasi resmi proyek, dengan sorotan Buletin Mingguan dan konten edukasi ekonomi.",
+    "ur": "منصوبے کا باضابطہ اشاعتی ذریعہ، ہفتہ وار بلیٹن کی جھلکیوں اور معاشی تعلیم کے مواد کے ساتھ۔"
+  },
+  "Acesse o Boletim Semanal": {
+    "es": "Acceda al Boletín Semanal",
+    "fr": "Accéder au Bulletin hebdomadaire",
+    "zh": "查看每周简报",
+    "hi": "साप्ताहिक बुलेटिन खोलें",
+    "ar": "اطلع على النشرة الأسبوعية",
+    "bn": "সাপ্তাহিক বুলেটিন দেখুন",
+    "id": "Akses Buletin Mingguan",
+    "ur": "ہفتہ وار بلیٹن دیکھیں"
+  },
+  "Perfil pessoal do autor.": {
+    "es": "Perfil personal del autor.",
+    "fr": "Profil personnel de l’auteur.",
+    "zh": "作者个人资料。",
+    "hi": "लेखक का व्यक्तिगत प्रोफाइल।",
+    "ar": "الملف الشخصي للمؤلف.",
+    "bn": "লেখকের ব্যক্তিগত প্রোফাইল।",
+    "id": "Profil pribadi penulis.",
+    "ur": "مصنف کا ذاتی پروفائل۔"
+  },
+  "Os perfis pessoais do autor não são canais institucionais da UEPG.": {
+    "es": "Los perfiles personales del autor no son canales institucionales de UEPG.",
+    "fr": "Les profils personnels de l’auteur ne sont pas des canaux institutionnels de l’UEPG.",
+    "zh": "作者的个人资料并非UEPG机构渠道。",
+    "hi": "लेखक के व्यक्तिगत प्रोफाइल UEPG के संस्थागत माध्यम नहीं हैं।",
+    "ar": "ملفات المؤلف الشخصية ليست قنوات مؤسسية لـ UEPG.",
+    "bn": "লেখকের ব্যক্তিগত প্রোফাইল UEPG-এর প্রাতিষ্ঠানিক মাধ্যম নয়।",
+    "id": "Profil pribadi penulis bukan saluran institusional UEPG.",
+    "ur": "مصنف کے ذاتی پروفائل UEPG کے ادارہ جاتی ذرائع نہیں۔"
+  },
+  "Economia regional · Divulgação científica": {
+    "es": "Economía regional · Divulgación científica",
+    "fr": "Économie régionale · Diffusion scientifique",
+    "zh": "区域经济 · 科学传播",
+    "hi": "क्षेत्रीय अर्थव्यवस्था · विज्ञान प्रसार",
+    "ar": "الاقتصاد الإقليمي · نشر المعرفة العلمية",
+    "bn": "আঞ্চলিক অর্থনীতি · বিজ্ঞান প্রচার",
+    "id": "Ekonomi regional · Diseminasi ilmiah",
+    "ur": "علاقائی معیشت · سائنسی آگاہی"
+  },
+  "Ainda não há boletins publicados. Acompanhe esta página e o Instagram oficial para conhecer as próximas edições.": {
+    "es": "Todavía no hay boletines publicados. Siga esta página y el Instagram oficial para conocer las próximas ediciones.",
+    "fr": "Aucun bulletin n’a encore été publié. Suivez cette page et l’Instagram officiel pour découvrir les prochaines éditions.",
+    "zh": "尚无已发布简报。关注此页面及官方Instagram以了解后续期刊。",
+    "hi": "अभी कोई बुलेटिन प्रकाशित नहीं हुआ है। आगामी संस्करणों के लिए यह पृष्ठ और आधिकारिक Instagram देखें।",
+    "ar": "لم تُنشر نشرات بعد. تابع هذه الصفحة وحساب Instagram الرسمي لمعرفة الإصدارات المقبلة.",
+    "bn": "এখনো বুলেটিন প্রকাশিত হয়নি। পরবর্তী সংস্করণের জন্য এই পৃষ্ঠা ও আনুষ্ঠানিক Instagram অনুসরণ করুন।",
+    "id": "Belum ada buletin yang diterbitkan. Ikuti halaman ini dan Instagram resmi untuk edisi mendatang.",
+    "ur": "ابھی کوئی بلیٹن شائع نہیں ہوا۔ آئندہ شماروں کے لیے یہ صفحہ اور باضابطہ Instagram دیکھیں۔"
+  },
+  "Acompanhar @iveem.br ↗": {
+    "es": "Seguir @iveem.br ↗",
+    "fr": "Suivre @iveem.br ↗",
+    "zh": "关注 @iveem.br ↗",
+    "hi": "@iveem.br को फ़ॉलो करें ↗",
+    "ar": "تابع @iveem.br ↗",
+    "bn": "@iveem.br অনুসরণ করুন ↗",
+    "id": "Ikuti @iveem.br ↗",
+    "ur": "@iveem.br کو فالو کریں ↗"
+  },
+  "Explorar o IVEEM": {
+    "es": "Explorar IVEEM",
+    "fr": "Explorer l’IVEEM",
+    "zh": "探索IVEEM",
+    "hi": "IVEEM देखें",
+    "ar": "استكشف IVEEM",
+    "bn": "IVEEM অন্বেষণ করুন",
+    "id": "Jelajahi IVEEM",
+    "ur": "IVEEM دریافت کریں"
+  },
+  "Nenhuma edição disponível até o momento.": {
+    "es": "Ninguna edición disponible hasta ahora.",
+    "fr": "Aucune édition disponible pour le moment.",
+    "zh": "目前尚无可用期刊。",
+    "hi": "अभी कोई संस्करण उपलब्ध नहीं है।",
+    "ar": "لا يوجد إصدار متاح حتى الآن.",
+    "bn": "এখন পর্যন্ত কোনো সংস্করণ নেই।",
+    "id": "Belum ada edisi tersedia.",
+    "ur": "ابھی کوئی شمارہ دستیاب نہیں۔"
+  },
+  "Como funciona": {
+    "es": "Cómo funciona",
+    "fr": "Fonctionnement",
+    "zh": "运作方式",
+    "hi": "यह कैसे काम करता है",
+    "ar": "كيف يعمل",
+    "bn": "কীভাবে কাজ করে",
+    "id": "Cara kerja",
+    "ur": "یہ کیسے کام کرتا ہے"
+  },
+  "Transparência científica:": {
+    "es": "Transparencia científica:",
+    "fr": "Transparence scientifique :",
+    "zh": "科学透明度：",
+    "hi": "वैज्ञानिक पारदर्शिता:",
+    "ar": "الشفافية العلمية:",
+    "bn": "বৈজ্ঞানিক স্বচ্ছতা:",
+    "id": "Transparansi ilmiah:",
+    "ur": "سائنسی شفافیت:"
+  },
+  "para compreender o alcance do IVEEM.": {
+    "es": "para comprender el alcance de IVEEM.",
+    "fr": "pour comprendre la portée de l’IVEEM.",
+    "zh": "以了解IVEEM的适用范围。",
+    "hi": "IVEEM का दायरा समझने के लिए।",
+    "ar": "لفهم نطاق IVEEM.",
+    "bn": "IVEEM-এর পরিধি বুঝতে।",
+    "id": "untuk memahami cakupan IVEEM.",
+    "ur": "IVEEM کا دائرہ سمجھنے کے لیے۔"
+  }
+});
