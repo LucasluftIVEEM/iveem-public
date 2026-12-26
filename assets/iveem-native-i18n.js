@@ -24304,3 +24304,205 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "منتقلیاں جائز ہیں؛ تناسب کو مصنوعی طور پر بہتر بنانے کے لیے خدمات کم نہ کریں یا آمدنی مسترد نہ کریں۔"
   }
 });
+
+// Policy card guidance for sector sophistication and external exposure.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "Ampliar competências, inovação e valor agregado": [
+    "Expand skills, innovation, and added value",
+    "Ampliar competências, inovação e valor acrescentado"
+  ],
+  "Identificar demandas de qualificação das empresas e articular formação técnica com instituições de ensino.": [
+    "Identify companies' skills needs and coordinate technical training with educational institutions.",
+    "Identificar as necessidades de qualificação das empresas e articular a formação técnica com instituições de ensino."
+  ],
+  "Apoiar digitalização, inovação e encadeamentos produtivos, inclusive em setores tradicionais com potencial de agregar valor.": [
+    "Support digitalization, innovation, and productive linkages, including in traditional sectors with value-adding potential.",
+    "Apoiar a digitalização, a inovação e as ligações produtivas, incluindo nos setores tradicionais com potencial de acrescentar valor."
+  ],
+  "Mapear ocupações, vagas, competências, produtividade e atividades da classificação adotada; confirmar gargalos com empresas e trabalhadores.": [
+    "Map occupations, vacancies, skills, productivity, and activities in the adopted classification; confirm bottlenecks with businesses and workers.",
+    "Mapear profissões, vagas, competências, produtividade e atividades da classificação adotada; confirmar os estrangulamentos com as empresas e os trabalhadores."
+  ],
+  "Acompanhar BSOF, conclusão de cursos, inserção profissional, produtividade e qualidade dos empregos.": [
+    "Monitor BSOF, course completion, entry into employment, productivity, and job quality.",
+    "Acompanhar a BSOF, a conclusão de cursos, a inserção profissional, a produtividade e a qualidade do emprego."
+  ],
+  "Município, instituições de ensino, empresas e entidades de apoio à inovação.": [
+    "Municipal government, educational institutions, businesses, and innovation support organizations.",
+    "Município, instituições de ensino, empresas e entidades de apoio à inovação."
+  ],
+  "A classificação setorial não mede a qualidade individual de trabalhadores ou empresas; evitar privilegiar atividades apenas pela classificação.": [
+    "Sectoral classification does not measure the individual quality of workers or firms; avoid favoring activities solely on the basis of their classification.",
+    "A classificação setorial não mede a qualidade individual dos trabalhadores ou das empresas; evitar privilegiar atividades apenas pela sua classificação."
+  ],
+  "Aumentar a capacidade de enfrentar choques externos": [
+    "Increase capacity to withstand external shocks",
+    "Aumentar a capacidade de enfrentar choques externos"
+  ],
+  "Mapear produtos, destinos, compradores e dependências de insumos; estudar alternativas de mercado e fornecimento.": [
+    "Map products, destinations, buyers, and input dependencies; study alternative markets and sources of supply.",
+    "Mapear produtos, destinos, compradores e dependências de fatores de produção; estudar alternativas de mercado e de fornecimento."
+  ],
+  "Articular capacitação exportadora, planejamento de contingência e gestão de riscos pelas empresas, sem desestimular exportações competitivas.": [
+    "Coordinate export training, contingency planning, and business risk management without discouraging competitive exports.",
+    "Articular a formação para a exportação, o planeamento de contingência e a gestão de riscos pelas empresas, sem desincentivar exportações competitivas."
+  ],
+  "Conferir Comex Stat, VAF, emprego setorial e informações das empresas; identificar quais riscos são efetivamente relevantes.": [
+    "Check Comex Stat, VAF, sectoral employment, and business information; identify which risks are actually relevant.",
+    "Verificar o Comex Stat, o VAF, o emprego setorial e as informações das empresas; identificar os riscos efetivamente relevantes."
+  ],
+  "Acompanhar DEXT, diversidade de mercados e produtos, volatilidade do emprego e desempenho exportador.": [
+    "Monitor DEXT, market and product diversity, employment volatility, and export performance.",
+    "Acompanhar a DEXT, a diversidade de mercados e produtos, a volatilidade do emprego e o desempenho exportador."
+  ],
+  "Desenvolvimento econômico municipal, empresas, governo estadual e programas federais.": [
+    "Municipal economic development authorities, businesses, state government, and federal programs.",
+    "Serviços municipais de desenvolvimento económico, empresas, governo estadual e programas federais."
+  ],
+  "Diversificar mercados pode reduzir riscos sem reduzir DEXT; exportar mais pode aumentar o escore sem piorar o bem-estar.": [
+    "Diversifying markets may reduce risks without reducing DEXT; exporting more may increase the score without worsening well-being.",
+    "Diversificar mercados pode reduzir riscos sem reduzir a DEXT; exportar mais pode aumentar a pontuação sem piorar o bem-estar."
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "Ampliar competências, inovação e valor agregado": {
+    "es": "Ampliar competencias, innovación y valor agregado",
+    "fr": "Développer les compétences, l’innovation et la valeur ajoutée",
+    "zh": "提升技能、创新和增加值",
+    "hi": "कौशल, नवाचार और मूल्यवर्धन बढ़ाएँ",
+    "ar": "توسيع المهارات والابتكار والقيمة المضافة",
+    "bn": "দক্ষতা, উদ্ভাবন ও মূল্য সংযোজন বাড়ানো",
+    "id": "Memperluas keterampilan, inovasi, dan nilai tambah",
+    "ur": "مہارتوں، اختراع اور اضافی قدر کو بڑھانا"
+  },
+  "Identificar demandas de qualificação das empresas e articular formação técnica com instituições de ensino.": {
+    "es": "Identificar las necesidades de capacitación de las empresas y coordinar la formación técnica con instituciones educativas.",
+    "fr": "Identifier les besoins de qualification des entreprises et coordonner la formation technique avec les établissements d’enseignement.",
+    "zh": "识别企业技能培训需求，并与教育机构协调技术培训。",
+    "hi": "कंपनियों की कौशल आवश्यकताओं की पहचान करें और शिक्षण संस्थानों के साथ तकनीकी प्रशिक्षण का समन्वय करें।",
+    "ar": "تحديد احتياجات الشركات من المهارات وتنسيق التدريب التقني مع المؤسسات التعليمية.",
+    "bn": "প্রতিষ্ঠানের দক্ষতার চাহিদা চিহ্নিত করা এবং শিক্ষা প্রতিষ্ঠানের সঙ্গে কারিগরি প্রশিক্ষণের সমন্বয় করা।",
+    "id": "Mengidentifikasi kebutuhan keterampilan perusahaan dan mengoordinasikan pelatihan teknis dengan lembaga pendidikan.",
+    "ur": "کمپنیوں کی مہارتوں کی ضروریات شناخت کرنا اور تعلیمی اداروں کے ساتھ تکنیکی تربیت کا انتظام کرنا۔"
+  },
+  "Apoiar digitalização, inovação e encadeamentos produtivos, inclusive em setores tradicionais com potencial de agregar valor.": {
+    "es": "Apoyar la digitalización, la innovación y los encadenamientos productivos, incluso en sectores tradicionales con potencial de agregar valor.",
+    "fr": "Soutenir la numérisation, l’innovation et les liens productifs, y compris dans les secteurs traditionnels présentant un potentiel de création de valeur.",
+    "zh": "支持数字化、创新和产业关联，包括具有增加值潜力的传统行业。",
+    "hi": "डिजिटलीकरण, नवाचार और उत्पादक संबंधों का समर्थन करें, जिसमें मूल्यवर्धन की क्षमता वाले पारंपरिक क्षेत्र भी शामिल हैं।",
+    "ar": "دعم الرقمنة والابتكار والترابط الإنتاجي، بما في ذلك القطاعات التقليدية القادرة على إضافة قيمة.",
+    "bn": "ডিজিটালাইজেশন, উদ্ভাবন ও উৎপাদন সংযোগকে সহায়তা করা, মূল্য সংযোজনের সম্ভাবনাযুক্ত ঐতিহ্যবাহী খাতসহ।",
+    "id": "Mendukung digitalisasi, inovasi, dan keterkaitan produktif, termasuk sektor tradisional yang berpotensi menambah nilai.",
+    "ur": "ڈیجیٹلائزیشن، اختراع اور پیداواری روابط کی معاونت کرنا، بشمول قدر بڑھانے کی صلاحیت رکھنے والے روایتی شعبے۔"
+  },
+  "Mapear ocupações, vagas, competências, produtividade e atividades da classificação adotada; confirmar gargalos com empresas e trabalhadores.": {
+    "es": "Identificar ocupaciones, vacantes, competencias, productividad y actividades de la clasificación adoptada; confirmar los cuellos de botella con empresas y trabajadores.",
+    "fr": "Cartographier les métiers, les postes vacants, les compétences, la productivité et les activités de la classification retenue ; confirmer les obstacles auprès des entreprises et des travailleurs.",
+    "zh": "梳理职业、岗位空缺、技能、生产率和所采用分类中的活动；与企业及劳动者确认瓶颈。",
+    "hi": "व्यवसायों, रिक्तियों, कौशल, उत्पादकता और अपनाए गए वर्गीकरण की गतिविधियों का मानचित्रण करें; कंपनियों और श्रमिकों से बाधाओं की पुष्टि करें।",
+    "ar": "رسم خريطة للمهن والشواغر والمهارات والإنتاجية وأنشطة التصنيف المعتمد؛ والتحقق من الاختناقات مع الشركات والعاملين.",
+    "bn": "পেশা, শূন্যপদ, দক্ষতা, উৎপাদনশীলতা ও গৃহীত শ্রেণিবিন্যাসের কার্যক্রম চিহ্নিত করা; প্রতিষ্ঠান ও শ্রমিকদের সঙ্গে প্রতিবন্ধকতা নিশ্চিত করা।",
+    "id": "Memetakan pekerjaan, lowongan, keterampilan, produktivitas, dan kegiatan dalam klasifikasi yang digunakan; mengonfirmasi hambatan bersama perusahaan dan pekerja.",
+    "ur": "پیشوں، خالی آسامیوں، مہارتوں، پیداواریت اور اختیار کردہ درجہ بندی کی سرگرمیوں کی نشاندہی کرنا؛ کمپنیوں اور کارکنوں سے رکاوٹوں کی تصدیق کرنا۔"
+  },
+  "Acompanhar BSOF, conclusão de cursos, inserção profissional, produtividade e qualidade dos empregos.": {
+    "es": "Monitorear BSOF, la finalización de cursos, la inserción laboral, la productividad y la calidad del empleo.",
+    "fr": "Suivre la BSOF, l’achèvement des formations, l’insertion professionnelle, la productivité et la qualité de l’emploi.",
+    "zh": "跟踪 BSOF、课程完成情况、就业融入、生产率和就业质量。",
+    "hi": "BSOF, पाठ्यक्रम पूर्णता, रोजगार में प्रवेश, उत्पादकता और नौकरी की गुणवत्ता की निगरानी करें।",
+    "ar": "متابعة BSOF وإتمام الدورات والاندماج المهني والإنتاجية وجودة الوظائف.",
+    "bn": "BSOF, কোর্স সমাপ্তি, কর্মসংস্থানে প্রবেশ, উৎপাদনশীলতা ও চাকরির মান পর্যবেক্ষণ করা।",
+    "id": "Memantau BSOF, penyelesaian kursus, penempatan kerja, produktivitas, dan kualitas pekerjaan.",
+    "ur": "BSOF، کورسز کی تکمیل، روزگار میں شمولیت، پیداواریت اور ملازمتوں کے معیار کی نگرانی کرنا۔"
+  },
+  "Município, instituições de ensino, empresas e entidades de apoio à inovação.": {
+    "es": "Municipio, instituciones educativas, empresas y entidades de apoyo a la innovación.",
+    "fr": "Municipalité, établissements d’enseignement, entreprises et organismes de soutien à l’innovation.",
+    "zh": "市镇政府、教育机构、企业和创新支持组织。",
+    "hi": "नगरपालिका, शिक्षण संस्थान, कंपनियाँ और नवाचार सहायता संगठन।",
+    "ar": "البلدية والمؤسسات التعليمية والشركات وهيئات دعم الابتكار.",
+    "bn": "পৌরসভা, শিক্ষা প্রতিষ্ঠান, ব্যবসা ও উদ্ভাবন সহায়তা সংস্থা।",
+    "id": "Pemerintah munisipal, lembaga pendidikan, perusahaan, dan organisasi pendukung inovasi.",
+    "ur": "بلدیہ، تعلیمی ادارے، کمپنیاں اور اختراع کی معاون تنظیمیں۔"
+  },
+  "A classificação setorial não mede a qualidade individual de trabalhadores ou empresas; evitar privilegiar atividades apenas pela classificação.": {
+    "es": "La clasificación sectorial no mide la calidad individual de trabajadores o empresas; evitar privilegiar actividades únicamente por su clasificación.",
+    "fr": "La classification sectorielle ne mesure pas la qualité individuelle des travailleurs ou des entreprises ; éviter de privilégier des activités uniquement selon leur classification.",
+    "zh": "行业分类不能衡量劳动者或企业的个体质量；避免仅凭分类优先支持某些活动。",
+    "hi": "क्षेत्रीय वर्गीकरण श्रमिकों या कंपनियों की व्यक्तिगत गुणवत्ता नहीं मापता; केवल वर्गीकरण के आधार पर गतिविधियों को प्राथमिकता न दें।",
+    "ar": "لا يقيس التصنيف القطاعي الجودة الفردية للعاملين أو الشركات؛ تجنب تفضيل الأنشطة لمجرد تصنيفها.",
+    "bn": "খাতভিত্তিক শ্রেণিবিন্যাস শ্রমিক বা প্রতিষ্ঠানের ব্যক্তিগত মান পরিমাপ করে না; শুধু শ্রেণিবিন্যাসের ভিত্তিতে কোনো কার্যক্রমকে অগ্রাধিকার না দেওয়া।",
+    "id": "Klasifikasi sektoral tidak mengukur kualitas individual pekerja atau perusahaan; hindari mengutamakan kegiatan semata-mata berdasarkan klasifikasinya.",
+    "ur": "شعبہ جاتی درجہ بندی کارکنوں یا کمپنیوں کے انفرادی معیار کی پیمائش نہیں کرتی؛ محض درجہ بندی کی بنیاد پر سرگرمیوں کو ترجیح دینے سے گریز کریں۔"
+  },
+  "Aumentar a capacidade de enfrentar choques externos": {
+    "es": "Aumentar la capacidad de afrontar shocks externos",
+    "fr": "Renforcer la capacité à faire face aux chocs externes",
+    "zh": "增强应对外部冲击的能力",
+    "hi": "बाहरी झटकों का सामना करने की क्षमता बढ़ाएँ",
+    "ar": "زيادة القدرة على مواجهة الصدمات الخارجية",
+    "bn": "বাহ্যিক অভিঘাত মোকাবিলার সক্ষমতা বাড়ানো",
+    "id": "Meningkatkan kemampuan menghadapi guncangan eksternal",
+    "ur": "بیرونی جھٹکوں کا سامنا کرنے کی صلاحیت بڑھانا"
+  },
+  "Mapear produtos, destinos, compradores e dependências de insumos; estudar alternativas de mercado e fornecimento.": {
+    "es": "Identificar productos, destinos, compradores y dependencias de insumos; estudiar alternativas de mercado y suministro.",
+    "fr": "Cartographier les produits, destinations, acheteurs et dépendances aux intrants ; étudier les alternatives en matière de marchés et d’approvisionnement.",
+    "zh": "梳理产品、目的地、买家和投入品依赖关系；研究替代市场和供应来源。",
+    "hi": "उत्पादों, गंतव्यों, खरीदारों और आगत निर्भरताओं का मानचित्रण करें; वैकल्पिक बाजारों और आपूर्ति स्रोतों का अध्ययन करें।",
+    "ar": "رسم خريطة للمنتجات والوجهات والمشترين والاعتماد على المدخلات؛ ودراسة بدائل الأسواق والتوريد.",
+    "bn": "পণ্য, গন্তব্য, ক্রেতা ও উপকরণনির্ভরতা চিহ্নিত করা; বাজার ও সরবরাহের বিকল্প অধ্যয়ন করা।",
+    "id": "Memetakan produk, tujuan, pembeli, dan ketergantungan input; mengkaji alternatif pasar dan pasokan.",
+    "ur": "مصنوعات، منازل، خریداروں اور پیداواری مداخل پر انحصار کی نشاندہی کرنا؛ متبادل منڈیوں اور رسد کا مطالعہ کرنا۔"
+  },
+  "Articular capacitação exportadora, planejamento de contingência e gestão de riscos pelas empresas, sem desestimular exportações competitivas.": {
+    "es": "Coordinar la capacitación exportadora, la planificación de contingencias y la gestión de riesgos empresariales, sin desincentivar las exportaciones competitivas.",
+    "fr": "Coordonner la formation à l’exportation, la planification d’urgence et la gestion des risques par les entreprises, sans décourager les exportations compétitives.",
+    "zh": "协调出口培训、应急规划和企业风险管理，同时不抑制有竞争力的出口。",
+    "hi": "प्रतिस्पर्धी निर्यात को हतोत्साहित किए बिना निर्यात प्रशिक्षण, आकस्मिक योजना और उद्यम जोखिम प्रबंधन का समन्वय करें।",
+    "ar": "تنسيق التدريب على التصدير والتخطيط للطوارئ وإدارة المخاطر لدى الشركات، دون تثبيط الصادرات التنافسية.",
+    "bn": "প্রতিযোগিতামূলক রপ্তানিকে নিরুৎসাহিত না করে রপ্তানি প্রশিক্ষণ, আপৎকালীন পরিকল্পনা ও প্রতিষ্ঠানের ঝুঁকি ব্যবস্থাপনার সমন্বয় করা।",
+    "id": "Mengoordinasikan pelatihan ekspor, perencanaan kontingensi, dan pengelolaan risiko perusahaan tanpa menghambat ekspor yang kompetitif.",
+    "ur": "مسابقتی برآمدات کی حوصلہ شکنی کیے بغیر برآمدی تربیت، ہنگامی منصوبہ بندی اور کاروباری خطرات کے انتظام کو مربوط کرنا۔"
+  },
+  "Conferir Comex Stat, VAF, emprego setorial e informações das empresas; identificar quais riscos são efetivamente relevantes.": {
+    "es": "Comprobar Comex Stat, VAF, empleo sectorial e información empresarial; identificar qué riesgos son realmente relevantes.",
+    "fr": "Vérifier Comex Stat, le VAF, l’emploi sectoriel et les informations des entreprises ; identifier les risques réellement pertinents.",
+    "zh": "核查 Comex Stat、VAF、行业就业和企业信息；确定哪些风险确实相关。",
+    "hi": "Comex Stat, VAF, क्षेत्रीय रोजगार और कंपनियों की जानकारी की जाँच करें; वास्तविक रूप से प्रासंगिक जोखिमों की पहचान करें।",
+    "ar": "التحقق من Comex Stat وVAF والعمالة القطاعية ومعلومات الشركات؛ وتحديد المخاطر ذات الصلة فعليًا.",
+    "bn": "Comex Stat, VAF, খাতভিত্তিক কর্মসংস্থান ও প্রতিষ্ঠানের তথ্য যাচাই করা; বাস্তবে প্রাসঙ্গিক ঝুঁকি চিহ্নিত করা।",
+    "id": "Memeriksa Comex Stat, VAF, pekerjaan sektoral, dan informasi perusahaan; mengidentifikasi risiko yang benar-benar relevan.",
+    "ur": "Comex Stat، VAF، شعبہ جاتی روزگار اور کمپنیوں کی معلومات کی جانچ کرنا؛ حقیقتاً متعلقہ خطرات کی شناخت کرنا۔"
+  },
+  "Acompanhar DEXT, diversidade de mercados e produtos, volatilidade do emprego e desempenho exportador.": {
+    "es": "Monitorear DEXT, la diversidad de mercados y productos, la volatilidad del empleo y el desempeño exportador.",
+    "fr": "Suivre la DEXT, la diversité des marchés et produits, la volatilité de l’emploi et les performances à l’exportation.",
+    "zh": "跟踪 DEXT、市场和产品多样性、就业波动及出口表现。",
+    "hi": "DEXT, बाजारों और उत्पादों की विविधता, रोजगार की अस्थिरता और निर्यात प्रदर्शन की निगरानी करें।",
+    "ar": "متابعة DEXT وتنوع الأسواق والمنتجات وتقلب العمالة وأداء الصادرات.",
+    "bn": "DEXT, বাজার ও পণ্যের বৈচিত্র্য, কর্মসংস্থানের অস্থিরতা ও রপ্তানি কর্মক্ষমতা পর্যবেক্ষণ করা।",
+    "id": "Memantau DEXT, keragaman pasar dan produk, volatilitas pekerjaan, dan kinerja ekspor.",
+    "ur": "DEXT، منڈیوں اور مصنوعات کے تنوع، روزگار کے اتار چڑھاؤ اور برآمدی کارکردگی کی نگرانی کرنا۔"
+  },
+  "Desenvolvimento econômico municipal, empresas, governo estadual e programas federais.": {
+    "es": "Autoridades municipales de desarrollo económico, empresas, gobierno estatal y programas federales.",
+    "fr": "Services municipaux de développement économique, entreprises, gouvernement de l’État et programmes fédéraux.",
+    "zh": "市镇经济发展部门、企业、州政府和联邦项目。",
+    "hi": "नगरपालिका आर्थिक विकास प्राधिकरण, कंपनियाँ, राज्य सरकार और संघीय कार्यक्रम।",
+    "ar": "هيئات التنمية الاقتصادية البلدية والشركات وحكومة الولاية والبرامج الاتحادية.",
+    "bn": "পৌর অর্থনৈতিক উন্নয়ন কর্তৃপক্ষ, ব্যবসা, রাজ্য সরকার ও ফেডারেল কর্মসূচি।",
+    "id": "Otoritas pembangunan ekonomi munisipal, perusahaan, pemerintah negara bagian, dan program federal.",
+    "ur": "بلدیاتی اقتصادی ترقی کے ادارے، کمپنیاں، ریاستی حکومت اور وفاقی پروگرام۔"
+  },
+  "Diversificar mercados pode reduzir riscos sem reduzir DEXT; exportar mais pode aumentar o escore sem piorar o bem-estar.": {
+    "es": "Diversificar mercados puede reducir riesgos sin reducir DEXT; exportar más puede aumentar la puntuación sin empeorar el bienestar.",
+    "fr": "Diversifier les marchés peut réduire les risques sans réduire la DEXT ; exporter davantage peut accroître le score sans dégrader le bien-être.",
+    "zh": "市场多元化可能在不降低 DEXT 的情况下减少风险；增加出口可能提高得分，但并不损害福祉。",
+    "hi": "बाजारों में विविधता DEXT घटाए बिना जोखिम कम कर सकती है; अधिक निर्यात कल्याण बिगाड़े बिना स्कोर बढ़ा सकता है।",
+    "ar": "قد يقلل تنويع الأسواق المخاطر دون خفض DEXT؛ وقد يؤدي زيادة التصدير إلى رفع الدرجة دون تدهور الرفاه.",
+    "bn": "বাজারের বৈচিত্র্য DEXT না কমিয়েও ঝুঁকি কমাতে পারে; বেশি রপ্তানি কল্যাণের অবনতি ছাড়াই স্কোর বাড়াতে পারে।",
+    "id": "Diversifikasi pasar dapat mengurangi risiko tanpa mengurangi DEXT; peningkatan ekspor dapat menaikkan skor tanpa memperburuk kesejahteraan.",
+    "ur": "منڈیوں میں تنوع DEXT کم کیے بغیر خطرات گھٹا سکتا ہے؛ زیادہ برآمدات فلاح میں خرابی کے بغیر اسکور بڑھا سکتی ہیں۔"
+  }
+});
