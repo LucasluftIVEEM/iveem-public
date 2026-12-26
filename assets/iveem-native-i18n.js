@@ -15806,3 +15806,793 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "کیا تنگ وقفہ صداقت ثابت کرتا ہے؟"
   }
 });
+
+// Localized repertoire aliases M091–M118.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "por que variar pesos?": [
+    "why vary weights?",
+    "porque variar os pesos?"
+  ],
+  "como testar escolhas do índice?": [
+    "how to test index choices?",
+    "como testar as escolhas do índice?"
+  ],
+  "ranking pode ser usado para normalizar?": [
+    "can rankings be used to normalize?",
+    "a classificação pode ser usada para normalizar?"
+  ],
+  "por que usar ranks?": [
+    "why use ranks?",
+    "porque utilizar postos?"
+  ],
+  "peso por entropia mede importância?": [
+    "does entropy weighting measure importance?",
+    "o peso por entropia mede importância?"
+  ],
+  "como interpretar ponderação por entropia?": [
+    "how to interpret entropy weighting?",
+    "como interpretar a ponderação por entropia?"
+  ],
+  "municípios vizinhos têm resultados relacionados?": [
+    "do neighboring municipalities have related results?",
+    "municípios vizinhos têm resultados relacionados?"
+  ],
+  "o que o moran mede?": [
+    "what does Moran's I measure?",
+    "o que mede o Moran?"
+  ],
+  "selecionar só crises pode enviesar o resultado?": [
+    "can selecting only crises bias the result?",
+    "seleccionar apenas crises pode enviesar o resultado?"
+  ],
+  "por que estudar casos que deram certo também?": [
+    "why also study successful cases?",
+    "porque estudar também casos bem-sucedidos?"
+  ],
+  "como testar o índice em novos dados?": [
+    "how to test the index on new data?",
+    "como testar o índice com novos dados?"
+  ],
+  "por que separar treino e teste?": [
+    "why separate training and testing?",
+    "porque separar treino e teste?"
+  ],
+  "usar dados futuros para normalizar é problema?": [
+    "is using future data for normalization a problem?",
+    "utilizar dados futuros para normalizar é um problema?"
+  ],
+  "o que é look ahead bias?": [
+    "what is look-ahead bias?",
+    "o que é o viés de antecipação?"
+  ],
+  "como interpretar o ranking responsavelmente?": [
+    "how to interpret the ranking responsibly?",
+    "como interpretar a classificação de forma responsável?"
+  ],
+  "qual a melhor forma de utilizar o índice?": [
+    "what is the best way to use the index?",
+    "qual é a melhor forma de utilizar o índice?"
+  ],
+  "devo investir onde o índice é maior?": [
+    "should I invest where the index is higher?",
+    "devo investir onde o índice é mais elevado?"
+  ],
+  "o índice define prioridades de gasto?": [
+    "does the index define spending priorities?",
+    "o índice define prioridades de despesa?"
+  ],
+  "um município com iveem baixo é melhor para morar?": [
+    "is a municipality with low IVEEM better to live in?",
+    "um município com IVEEM baixo é melhor para viver?"
+  ],
+  "posso escolher minha cidade pelo índice?": [
+    "can I choose my city based on the index?",
+    "posso escolher a minha cidade pelo índice?"
+  ],
+  "devo abrir empresa na cidade com menor iveem?": [
+    "should I open a business in the city with the lowest IVEEM?",
+    "devo abrir uma empresa na cidade com menor IVEEM?"
+  ],
+  "o índice indica oportunidades de negócio?": [
+    "does the index indicate business opportunities?",
+    "o índice indica oportunidades de negócio?"
+  ],
+  "a meta da prefeitura deveria ser zerar o índice?": [
+    "should the municipal government's goal be to reduce the index to zero?",
+    "o objectivo da autarquia deveria ser reduzir o índice a zero?"
+  ],
+  "melhor política é baixar o escore?": [
+    "is lowering the score the best policy?",
+    "a melhor política é baixar a pontuação?"
+  ],
+  "o que melhora a adaptação econômica?": [
+    "what improves economic adaptation?",
+    "o que melhora a adaptação económica?"
+  ],
+  "como fortalecer a economia local?": [
+    "how to strengthen the local economy?",
+    "como fortalecer a economia local?"
+  ],
+  "como saber se diversificar deu certo?": [
+    "how to know whether diversification worked?",
+    "como saber se diversificar resultou?"
+  ],
+  "o que medir após uma política produtiva?": [
+    "what to measure after a productive policy?",
+    "o que medir após uma política produtiva?"
+  ],
+  "o índice mede distribuição de renda?": [
+    "does the index measure income distribution?",
+    "o índice mede a distribuição do rendimento?"
+  ],
+  "iveem é um indicador de justiça social?": [
+    "is IVEEM a social justice indicator?",
+    "o IVEEM é um indicador de justiça social?"
+  ],
+  "pib alto garante baixa vulnerabilidade?": [
+    "does high GDP guarantee low vulnerability?",
+    "um PIB elevado garante baixa vulnerabilidade?"
+  ],
+  "uma cidade produtiva pode ter iveem alto?": [
+    "can a productive city have high IVEEM?",
+    "uma cidade produtiva pode ter IVEEM elevado?"
+  ],
+  "o índice é de esquerda ou direita?": [
+    "is the index left-wing or right-wing?",
+    "o índice é de esquerda ou de direita?"
+  ],
+  "o iveem favorece algum partido?": [
+    "does IVEEM favor any party?",
+    "o IVEEM favorece algum partido?"
+  ],
+  "posso ensinar economia com o iveem?": [
+    "can I teach economics with IVEEM?",
+    "posso ensinar economia com o IVEEM?"
+  ],
+  "o portal serve para estudantes?": [
+    "is the portal useful for students?",
+    "o portal serve para estudantes?"
+  ],
+  "posso pesquisar com esses dados?": [
+    "can I conduct research with these data?",
+    "posso investigar com estes dados?"
+  ],
+  "o índice serve para dissertação?": [
+    "is the index useful for a master's thesis?",
+    "o índice serve para uma dissertação?"
+  ],
+  "como colaborar com o iveem?": [
+    "how to collaborate with IVEEM?",
+    "como colaborar com o IVEEM?"
+  ],
+  "como propor pesquisa conjunta?": [
+    "how to propose joint research?",
+    "como propor investigação conjunta?"
+  ],
+  "a marie é embaixadora do iveem?": [
+    "is Marie IVEEM's ambassador?",
+    "a Marie é embaixadora do IVEEM?"
+  ],
+  "por que criaram a assistente?": [
+    "why was the assistant created?",
+    "porque criaram a assistente?"
+  ],
+  "a marie é propaganda do lucas?": [
+    "is Marie publicity for Lucas?",
+    "a Marie é publicidade ao Lucas?"
+  ],
+  "a assistente tem conflito de interesse?": [
+    "does the assistant have a conflict of interest?",
+    "a assistente tem um conflito de interesses?"
+  ],
+  "você consegue responder tudo?": [
+    "can you answer everything?",
+    "consegues responder a tudo?"
+  ],
+  "você sabe tudo sobre economia?": [
+    "do you know everything about economics?",
+    "sabes tudo sobre economia?"
+  ],
+  "você aceita críticas?": [
+    "do you accept criticism?",
+    "aceitas críticas?"
+  ],
+  "a marie aceita ser corrigida?": [
+    "does Marie accept corrections?",
+    "a Marie aceita ser corrigida?"
+  ],
+  "você guarda minha conversa?": [
+    "do you store my conversation?",
+    "guardas a minha conversa?"
+  ],
+  "você aprende automaticamente?": [
+    "do you learn automatically?",
+    "aprendes automaticamente?"
+  ],
+  "qual o propósito social do projeto?": [
+    "what is the social purpose of the project?",
+    "qual é o propósito social do projecto?"
+  ],
+  "por que democratizar conhecimento econômico?": [
+    "why democratize economic knowledge?",
+    "porque democratizar o conhecimento económico?"
+  ],
+  "por que Lucas valoriza a educação?": [
+    "why does Lucas value education?",
+    "porque valoriza Lucas a educação?"
+  ],
+  "qual a mensagem de superação do Lucas?": [
+    "what is Lucas's message about overcoming adversity?",
+    "qual é a mensagem de superação do Lucas?"
+  ],
+  "o autor tem uma autobiografia?": [
+    "does the author have an autobiography?",
+    "o autor tem uma autobiografia?"
+  ],
+  "onde posso comprar o livro do Lucas?": [
+    "where can I buy Lucas's book?",
+    "onde posso comprar o livro do Lucas?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "por que variar pesos?": {
+    "es": "¿por qué variar los pesos?",
+    "fr": "pourquoi faire varier les poids ?",
+    "zh": "为何改变权重？",
+    "hi": "भार क्यों बदलें?",
+    "ar": "لماذا نغير الأوزان؟",
+    "bn": "ওজন কেন বদলাব?",
+    "id": "mengapa memvariasikan bobot?",
+    "ur": "وزن کیوں بدلیں؟"
+  },
+  "como testar escolhas do índice?": {
+    "es": "¿cómo probar las decisiones del índice?",
+    "fr": "comment tester les choix de l’indice ?",
+    "zh": "如何检验指数的选择？",
+    "hi": "सूचकांक के विकल्प कैसे परखें?",
+    "ar": "كيف نختبر اختيارات المؤشر؟",
+    "bn": "সূচকের নির্বাচন কীভাবে পরীক্ষা করব?",
+    "id": "bagaimana menguji pilihan indeks?",
+    "ur": "اشاریے کے انتخاب کیسے جانچیں؟"
+  },
+  "ranking pode ser usado para normalizar?": {
+    "es": "¿se puede usar la clasificación para normalizar?",
+    "fr": "peut-on utiliser le classement pour normaliser ?",
+    "zh": "能用排名进行标准化吗？",
+    "hi": "क्या रैंकिंग से सामान्यीकरण हो सकता है?",
+    "ar": "هل يمكن استخدام الترتيب للتطبيع؟",
+    "bn": "র‌্যাঙ্কিং দিয়ে কি স্বাভাবিকীকরণ করা যায়?",
+    "id": "bisakah peringkat dipakai untuk normalisasi?",
+    "ur": "کیا درجہ بندی سے نارملائزیشن ہو سکتی ہے؟"
+  },
+  "por que usar ranks?": {
+    "es": "¿por qué usar rangos?",
+    "fr": "pourquoi utiliser les rangs ?",
+    "zh": "为何使用秩？",
+    "hi": "रैंक क्यों उपयोग करें?",
+    "ar": "لماذا نستخدم الرتب؟",
+    "bn": "র‌্যাঙ্ক কেন ব্যবহার করব?",
+    "id": "mengapa memakai peringkat?",
+    "ur": "درجے کیوں استعمال کریں؟"
+  },
+  "peso por entropia mede importância?": {
+    "es": "¿la ponderación por entropía mide importancia?",
+    "fr": "la pondération par entropie mesure-t-elle l’importance ?",
+    "zh": "熵权衡量重要性吗？",
+    "hi": "क्या एंट्रॉपी भार महत्व मापता है?",
+    "ar": "هل يقيس الترجيح بالإنتروبيا الأهمية؟",
+    "bn": "এনট্রপি ওজন কি গুরুত্ব মাপে?",
+    "id": "apakah bobot entropi mengukur kepentingan?",
+    "ur": "کیا انٹروپی وزن اہمیت ناپتا ہے؟"
+  },
+  "como interpretar ponderação por entropia?": {
+    "es": "¿cómo interpretar la ponderación por entropía?",
+    "fr": "comment interpréter la pondération par entropie ?",
+    "zh": "如何解读熵权法？",
+    "hi": "एंट्रॉपी भार की व्याख्या कैसे करें?",
+    "ar": "كيف نفسر الترجيح بالإنتروبيا؟",
+    "bn": "এনট্রপি ওজন কীভাবে ব্যাখ্যা করব?",
+    "id": "bagaimana menafsirkan pembobotan entropi?",
+    "ur": "انٹروپی وزن کی تشریح کیسے کریں؟"
+  },
+  "municípios vizinhos têm resultados relacionados?": {
+    "es": "¿los municipios vecinos tienen resultados relacionados?",
+    "fr": "les communes voisines ont-elles des résultats liés ?",
+    "zh": "相邻市镇结果相关吗？",
+    "hi": "क्या पड़ोसी नगरपालिकाओं के परिणाम संबंधित हैं?",
+    "ar": "هل نتائج البلديات المتجاورة مترابطة؟",
+    "bn": "প্রতিবেশী পৌরসভার ফল কি সম্পর্কিত?",
+    "id": "apakah hasil munisipalitas bertetangga terkait?",
+    "ur": "کیا ہمسایہ بلدیات کے نتائج متعلق ہیں؟"
+  },
+  "o que o moran mede?": {
+    "es": "¿qué mide Moran?",
+    "fr": "que mesure Moran ?",
+    "zh": "Moran指数衡量什么？",
+    "hi": "Moran I क्या मापता है?",
+    "ar": "ماذا يقيس Moran؟",
+    "bn": "Moran কী মাপে?",
+    "id": "apa yang diukur Moran?",
+    "ur": "Moran کیا ناپتا ہے؟"
+  },
+  "selecionar só crises pode enviesar o resultado?": {
+    "es": "¿seleccionar solo crisis puede sesgar el resultado?",
+    "fr": "ne sélectionner que les crises peut-il biaiser le résultat ?",
+    "zh": "只选择危机可能使结果有偏吗？",
+    "hi": "क्या केवल संकट चुनने से परिणाम पक्षपाती हो सकता है?",
+    "ar": "هل اختيار الأزمات فقط قد يحيز النتيجة؟",
+    "bn": "শুধু সংকট বাছলে কি ফল পক্ষপাতদুষ্ট হতে পারে?",
+    "id": "apakah hanya memilih krisis dapat membiaskan hasil?",
+    "ur": "کیا صرف بحران چننے سے نتیجہ متعصب ہو سکتا ہے؟"
+  },
+  "por que estudar casos que deram certo também?": {
+    "es": "¿por qué estudiar también casos exitosos?",
+    "fr": "pourquoi étudier aussi les cas réussis ?",
+    "zh": "为何也研究成功案例？",
+    "hi": "सफल मामलों का भी अध्ययन क्यों करें?",
+    "ar": "لماذا ندرس أيضاً الحالات الناجحة؟",
+    "bn": "সফল ঘটনাগুলিও কেন গবেষণা করব?",
+    "id": "mengapa juga meneliti kasus berhasil?",
+    "ur": "کامیاب مثالوں کا بھی مطالعہ کیوں کریں؟"
+  },
+  "como testar o índice em novos dados?": {
+    "es": "¿cómo probar el índice con nuevos datos?",
+    "fr": "comment tester l’indice sur de nouvelles données ?",
+    "zh": "如何在新数据上检验指数？",
+    "hi": "नए डेटा पर सूचकांक कैसे परखें?",
+    "ar": "كيف نختبر المؤشر على بيانات جديدة؟",
+    "bn": "নতুন উপাত্তে সূচক কীভাবে পরীক্ষা করব?",
+    "id": "bagaimana menguji indeks pada data baru?",
+    "ur": "نئے ڈیٹا پر اشاریہ کیسے جانچیں؟"
+  },
+  "por que separar treino e teste?": {
+    "es": "¿por qué separar entrenamiento y prueba?",
+    "fr": "pourquoi séparer entraînement et test ?",
+    "zh": "为何分离训练集与测试集？",
+    "hi": "प्रशिक्षण और परीक्षण अलग क्यों करें?",
+    "ar": "لماذا نفصل التدريب والاختبار؟",
+    "bn": "প্রশিক্ষণ ও পরীক্ষা আলাদা কেন?",
+    "id": "mengapa memisahkan pelatihan dan pengujian?",
+    "ur": "تربیت اور جانچ الگ کیوں کریں؟"
+  },
+  "usar dados futuros para normalizar é problema?": {
+    "es": "¿usar datos futuros para normalizar es un problema?",
+    "fr": "utiliser des données futures pour normaliser pose-t-il problème ?",
+    "zh": "用未来数据标准化有问题吗？",
+    "hi": "क्या भविष्य डेटा से सामान्यीकरण समस्या है?",
+    "ar": "هل استخدام بيانات مستقبلية للتطبيع مشكلة؟",
+    "bn": "ভবিষ্যৎ উপাত্ত দিয়ে স্বাভাবিকীকরণ কি সমস্যা?",
+    "id": "apakah memakai data masa depan untuk normalisasi bermasalah?",
+    "ur": "کیا مستقبل کے ڈیٹا سے نارملائزیشن مسئلہ ہے؟"
+  },
+  "o que é look ahead bias?": {
+    "es": "¿qué es el sesgo de anticipación?",
+    "fr": "qu’est-ce que le biais d’anticipation ?",
+    "zh": "什么是前视偏差？",
+    "hi": "भविष्य सूचना पक्षपात क्या है?",
+    "ar": "ما تحيز استباق المعلومات؟",
+    "bn": "ভবিষ্যৎ তথ্যজনিত পক্ষপাত কী?",
+    "id": "apa itu bias melihat ke depan?",
+    "ur": "مستقبل کی معلومات کا تعصب کیا ہے؟"
+  },
+  "como interpretar o ranking responsavelmente?": {
+    "es": "¿cómo interpretar la clasificación responsablemente?",
+    "fr": "comment interpréter le classement de manière responsable ?",
+    "zh": "如何负责任地解读排名？",
+    "hi": "रैंकिंग की जिम्मेदारी से व्याख्या कैसे करें?",
+    "ar": "كيف نفسر الترتيب بمسؤولية؟",
+    "bn": "দায়িত্বশীলভাবে র‌্যাঙ্কিং কীভাবে ব্যাখ্যা করব?",
+    "id": "bagaimana menafsirkan peringkat secara bertanggung jawab?",
+    "ur": "درجہ بندی کی ذمہ دارانہ تشریح کیسے کریں؟"
+  },
+  "qual a melhor forma de utilizar o índice?": {
+    "es": "¿cuál es la mejor forma de utilizar el índice?",
+    "fr": "quelle est la meilleure façon d’utiliser l’indice ?",
+    "zh": "如何最好地使用指数？",
+    "hi": "सूचकांक उपयोग का सर्वोत्तम तरीका क्या है?",
+    "ar": "ما أفضل طريقة لاستخدام المؤشر؟",
+    "bn": "সূচক ব্যবহারের সেরা উপায় কী?",
+    "id": "apa cara terbaik menggunakan indeks?",
+    "ur": "اشاریہ استعمال کرنے کا بہترین طریقہ کیا ہے؟"
+  },
+  "devo investir onde o índice é maior?": {
+    "es": "¿debo invertir donde el índice es mayor?",
+    "fr": "dois-je investir là où l’indice est plus élevé ?",
+    "zh": "应该在指数更高的地方投资吗？",
+    "hi": "क्या अधिक सूचकांक वाले स्थान पर निवेश करूँ?",
+    "ar": "هل أستثمر حيث المؤشر أعلى؟",
+    "bn": "সূচক বেশি যেখানে সেখানে কি বিনিয়োগ করব?",
+    "id": "haruskah berinvestasi di tempat indeks lebih tinggi?",
+    "ur": "کیا زیادہ اشاریے والی جگہ سرمایہ کاری کروں؟"
+  },
+  "o índice define prioridades de gasto?": {
+    "es": "¿el índice define prioridades de gasto?",
+    "fr": "l’indice définit-il les priorités de dépenses ?",
+    "zh": "指数决定支出优先级吗？",
+    "hi": "क्या सूचकांक व्यय प्राथमिकताएँ तय करता है?",
+    "ar": "هل يحدد المؤشر أولويات الإنفاق؟",
+    "bn": "সূচক কি ব্যয়ের অগ্রাধিকার নির্ধারণ করে?",
+    "id": "apakah indeks menentukan prioritas belanja?",
+    "ur": "کیا اشاریہ اخراجات کی ترجیحات طے کرتا ہے؟"
+  },
+  "um município com iveem baixo é melhor para morar?": {
+    "es": "¿un municipio con IVEEM bajo es mejor para vivir?",
+    "fr": "une commune à faible IVEEM est-elle préférable pour y vivre ?",
+    "zh": "IVEEM低的市镇更适合居住吗？",
+    "hi": "क्या कम IVEEM वाली नगरपालिका रहने के लिए बेहतर है?",
+    "ar": "هل البلدية ذات IVEEM منخفض أفضل للسكن؟",
+    "bn": "কম IVEEM-যুক্ত পৌরসভা কি বসবাসের জন্য ভালো?",
+    "id": "apakah munisipalitas dengan IVEEM rendah lebih baik untuk tinggal?",
+    "ur": "کیا کم IVEEM والی بلدیہ رہنے کے لیے بہتر ہے؟"
+  },
+  "posso escolher minha cidade pelo índice?": {
+    "es": "¿puedo elegir mi ciudad por el índice?",
+    "fr": "puis-je choisir ma ville à partir de l’indice ?",
+    "zh": "可以根据指数选择居住城市吗？",
+    "hi": "क्या सूचकांक से अपना शहर चुन सकता हूँ?",
+    "ar": "هل أختار مدينتي وفق المؤشر؟",
+    "bn": "সূচক দেখে কি শহর বাছতে পারি?",
+    "id": "bisakah memilih kota berdasarkan indeks?",
+    "ur": "کیا اشاریے سے اپنا شہر منتخب کر سکتا ہوں؟"
+  },
+  "devo abrir empresa na cidade com menor iveem?": {
+    "es": "¿debo abrir una empresa en la ciudad con menor IVEEM?",
+    "fr": "dois-je créer une entreprise dans la ville au plus faible IVEEM ?",
+    "zh": "应在IVEEM最低的城市开公司吗？",
+    "hi": "क्या न्यूनतम IVEEM वाले नगर में व्यवसाय खोलूँ?",
+    "ar": "هل أفتح شركة في المدينة ذات أقل IVEEM؟",
+    "bn": "সবচেয়ে কম IVEEM-যুক্ত শহরে কি প্রতিষ্ঠান খুলব?",
+    "id": "haruskah membuka usaha di kota dengan IVEEM terendah?",
+    "ur": "کیا سب سے کم IVEEM والے شہر میں کاروبار کھولوں؟"
+  },
+  "o índice indica oportunidades de negócio?": {
+    "es": "¿el índice indica oportunidades de negocio?",
+    "fr": "l’indice indique-t-il des débouchés commerciaux ?",
+    "zh": "指数显示商业机会吗？",
+    "hi": "क्या सूचकांक व्यावसायिक अवसर बताता है?",
+    "ar": "هل يشير المؤشر إلى فرص أعمال؟",
+    "bn": "সূচক কি ব্যবসার সুযোগ দেখায়?",
+    "id": "apakah indeks menunjukkan peluang bisnis?",
+    "ur": "کیا اشاریہ کاروباری مواقع بتاتا ہے؟"
+  },
+  "a meta da prefeitura deveria ser zerar o índice?": {
+    "es": "¿la meta del gobierno municipal debería ser llevar el índice a cero?",
+    "fr": "l’objectif municipal devrait-il être de ramener l’indice à zéro ?",
+    "zh": "市政府目标应该是将指数降至零吗？",
+    "hi": "क्या नगरपालिका सरकार का लक्ष्य सूचकांक शून्य करना होना चाहिए?",
+    "ar": "هل ينبغي أن يكون هدف البلدية تصفير المؤشر؟",
+    "bn": "পৌর সরকারের লক্ষ্য কি সূচক শূন্য করা হওয়া উচিত?",
+    "id": "haruskah tujuan pemerintah kota menurunkan indeks ke nol?",
+    "ur": "کیا بلدیاتی حکومت کا ہدف اشاریہ صفر کرنا ہونا چاہیے؟"
+  },
+  "melhor política é baixar o escore?": {
+    "es": "¿la mejor política es bajar la puntuación?",
+    "fr": "la meilleure politique est-elle de réduire le score ?",
+    "zh": "降低得分是最佳政策吗？",
+    "hi": "क्या स्कोर घटाना सर्वोत्तम नीति है?",
+    "ar": "هل خفض الدرجة أفضل سياسة؟",
+    "bn": "স্কোর কমানো কি সেরা নীতি?",
+    "id": "apakah menurunkan skor kebijakan terbaik?",
+    "ur": "کیا اسکور کم کرنا بہترین پالیسی ہے؟"
+  },
+  "o que melhora a adaptação econômica?": {
+    "es": "¿qué mejora la adaptación económica?",
+    "fr": "qu’est-ce qui améliore l’adaptation économique ?",
+    "zh": "什么能改善经济适应能力？",
+    "hi": "आर्थिक अनुकूलन क्या सुधारता है?",
+    "ar": "ما الذي يحسن التكيف الاقتصادي؟",
+    "bn": "কী অর্থনৈতিক অভিযোজন উন্নত করে?",
+    "id": "apa yang meningkatkan adaptasi ekonomi?",
+    "ur": "معاشی موافقت کیا بہتر کرتا ہے؟"
+  },
+  "como fortalecer a economia local?": {
+    "es": "¿cómo fortalecer la economía local?",
+    "fr": "comment renforcer l’économie locale ?",
+    "zh": "如何增强地方经济？",
+    "hi": "स्थानीय अर्थव्यवस्था कैसे मजबूत करें?",
+    "ar": "كيف نعزز الاقتصاد المحلي؟",
+    "bn": "স্থানীয় অর্থনীতি কীভাবে শক্তিশালী করব?",
+    "id": "bagaimana memperkuat ekonomi lokal?",
+    "ur": "مقامی معیشت کیسے مضبوط کریں؟"
+  },
+  "como saber se diversificar deu certo?": {
+    "es": "¿cómo saber si diversificar funcionó?",
+    "fr": "comment savoir si la diversification a réussi ?",
+    "zh": "如何知道多元化是否成功？",
+    "hi": "विविधीकरण सफल हुआ या नहीं कैसे जानें?",
+    "ar": "كيف نعرف إن نجح التنويع؟",
+    "bn": "বৈচিত্র্যায়ন সফল কি না কীভাবে জানব?",
+    "id": "bagaimana mengetahui apakah diversifikasi berhasil?",
+    "ur": "کیسے جانیں تنوع کامیاب ہوا؟"
+  },
+  "o que medir após uma política produtiva?": {
+    "es": "¿qué medir tras una política productiva?",
+    "fr": "que mesurer après une politique productive ?",
+    "zh": "生产政策实施后衡量什么？",
+    "hi": "उत्पादन नीति के बाद क्या मापें?",
+    "ar": "ماذا نقيس بعد سياسة إنتاجية؟",
+    "bn": "উৎপাদন নীতির পরে কী মাপব?",
+    "id": "apa yang diukur setelah kebijakan produktif?",
+    "ur": "پیداواری پالیسی کے بعد کیا ناپیں؟"
+  },
+  "o índice mede distribuição de renda?": {
+    "es": "¿el índice mide distribución del ingreso?",
+    "fr": "l’indice mesure-t-il la distribution des revenus ?",
+    "zh": "指数衡量收入分配吗？",
+    "hi": "क्या सूचकांक आय वितरण मापता है?",
+    "ar": "هل يقيس المؤشر توزيع الدخل؟",
+    "bn": "সূচক কি আয় বণ্টন মাপে?",
+    "id": "apakah indeks mengukur distribusi pendapatan?",
+    "ur": "کیا اشاریہ آمدنی کی تقسیم ناپتا ہے؟"
+  },
+  "iveem é um indicador de justiça social?": {
+    "es": "¿IVEEM es un indicador de justicia social?",
+    "fr": "l’IVEEM est-il un indicateur de justice sociale ?",
+    "zh": "IVEEM是社会正义指标吗？",
+    "hi": "क्या IVEEM सामाजिक न्याय का संकेतक है?",
+    "ar": "هل IVEEM مؤشر للعدالة الاجتماعية؟",
+    "bn": "IVEEM কি সামাজিক ন্যায়বিচারের সূচক?",
+    "id": "apakah IVEEM indikator keadilan sosial?",
+    "ur": "کیا IVEEM سماجی انصاف کا اشاریہ ہے؟"
+  },
+  "pib alto garante baixa vulnerabilidade?": {
+    "es": "¿un PIB alto garantiza baja vulnerabilidad?",
+    "fr": "un PIB élevé garantit-il une faible vulnérabilité ?",
+    "zh": "高GDP保证低脆弱性吗？",
+    "hi": "क्या उच्च GDP कम भेद्यता की गारंटी है?",
+    "ar": "هل يضمن الناتج المحلي المرتفع هشاشة منخفضة؟",
+    "bn": "উচ্চ GDP কি কম ভঙ্গুরতা নিশ্চিত করে?",
+    "id": "apakah PDB tinggi menjamin kerentanan rendah?",
+    "ur": "کیا زیادہ GDP کم کمزوری کی ضمانت ہے؟"
+  },
+  "uma cidade produtiva pode ter iveem alto?": {
+    "es": "¿una ciudad productiva puede tener IVEEM alto?",
+    "fr": "une ville productive peut-elle avoir un IVEEM élevé ?",
+    "zh": "高生产率城市可能有高IVEEM吗？",
+    "hi": "क्या उत्पादक नगर का IVEEM अधिक हो सकता है?",
+    "ar": "هل يمكن لمدينة منتجة أن يكون لديها IVEEM مرتفع؟",
+    "bn": "উৎপাদনশীল শহরের IVEEM কি বেশি হতে পারে?",
+    "id": "bisakah kota produktif memiliki IVEEM tinggi?",
+    "ur": "کیا پیداواری شہر کا IVEEM زیادہ ہو سکتا ہے؟"
+  },
+  "o índice é de esquerda ou direita?": {
+    "es": "¿el índice es de izquierda o derecha?",
+    "fr": "l’indice est-il de gauche ou de droite ?",
+    "zh": "指数属于左翼还是右翼？",
+    "hi": "क्या सूचकांक वामपंथी या दक्षिणपंथी है?",
+    "ar": "هل المؤشر يساري أم يميني؟",
+    "bn": "সূচক কি বামপন্থী না ডানপন্থী?",
+    "id": "apakah indeks berhaluan kiri atau kanan?",
+    "ur": "کیا اشاریہ بائیں بازو کا ہے یا دائیں بازو کا؟"
+  },
+  "o iveem favorece algum partido?": {
+    "es": "¿IVEEM favorece a algún partido?",
+    "fr": "l’IVEEM favorise-t-il un parti ?",
+    "zh": "IVEEM偏袒某个政党吗？",
+    "hi": "क्या IVEEM किसी दल का पक्ष लेता है?",
+    "ar": "هل يحابي IVEEM حزباً؟",
+    "bn": "IVEEM কি কোনো দলের পক্ষ নেয়?",
+    "id": "apakah IVEEM memihak partai tertentu?",
+    "ur": "کیا IVEEM کسی جماعت کی حمایت کرتا ہے؟"
+  },
+  "posso ensinar economia com o iveem?": {
+    "es": "¿puedo enseñar economía con IVEEM?",
+    "fr": "puis-je enseigner l’économie avec l’IVEEM ?",
+    "zh": "可以用IVEEM教授经济学吗？",
+    "hi": "क्या IVEEM से अर्थशास्त्र पढ़ा सकता हूँ?",
+    "ar": "هل يمكنني تدريس الاقتصاد باستخدام IVEEM؟",
+    "bn": "IVEEM দিয়ে কি অর্থনীতি শেখাতে পারি?",
+    "id": "bisakah mengajar ekonomi dengan IVEEM?",
+    "ur": "کیا IVEEM سے معاشیات پڑھا سکتا ہوں؟"
+  },
+  "o portal serve para estudantes?": {
+    "es": "¿el portal sirve para estudiantes?",
+    "fr": "le portail est-il utile aux étudiants ?",
+    "zh": "门户适合学生吗？",
+    "hi": "क्या पोर्टल विद्यार्थियों के लिए उपयोगी है?",
+    "ar": "هل البوابة مفيدة للطلاب؟",
+    "bn": "পোর্টাল কি শিক্ষার্থীদের কাজে লাগে?",
+    "id": "apakah portal berguna untuk pelajar?",
+    "ur": "کیا پورٹل طلبہ کے لیے مفید ہے؟"
+  },
+  "posso pesquisar com esses dados?": {
+    "es": "¿puedo investigar con estos datos?",
+    "fr": "puis-je faire des recherches avec ces données ?",
+    "zh": "可以用这些数据研究吗？",
+    "hi": "क्या इन डेटा से शोध कर सकता हूँ?",
+    "ar": "هل يمكنني البحث بهذه البيانات؟",
+    "bn": "এই উপাত্ত দিয়ে গবেষণা করতে পারি কি?",
+    "id": "bisakah meneliti dengan data ini?",
+    "ur": "کیا ان ڈیٹا سے تحقیق کر سکتا ہوں؟"
+  },
+  "o índice serve para dissertação?": {
+    "es": "¿el índice sirve para una tesis de maestría?",
+    "fr": "l’indice est-il utile pour un mémoire de master ?",
+    "zh": "指数适合硕士论文吗？",
+    "hi": "क्या सूचकांक मास्टर शोध-प्रबंध के लिए उपयोगी है?",
+    "ar": "هل المؤشر مفيد لرسالة ماجستير؟",
+    "bn": "সূচক কি মাস্টার্স গবেষণাপত্রে কাজে লাগে?",
+    "id": "apakah indeks berguna untuk tesis magister?",
+    "ur": "کیا اشاریہ ماسٹرز کے مقالے کے لیے مفید ہے؟"
+  },
+  "como colaborar com o iveem?": {
+    "es": "¿cómo colaborar con IVEEM?",
+    "fr": "comment collaborer avec l’IVEEM ?",
+    "zh": "如何与IVEEM合作？",
+    "hi": "IVEEM के साथ सहयोग कैसे करें?",
+    "ar": "كيف نتعاون مع IVEEM؟",
+    "bn": "IVEEM-এর সঙ্গে কীভাবে সহযোগিতা করব?",
+    "id": "bagaimana berkolaborasi dengan IVEEM?",
+    "ur": "IVEEM کے ساتھ تعاون کیسے کریں؟"
+  },
+  "como propor pesquisa conjunta?": {
+    "es": "¿cómo proponer una investigación conjunta?",
+    "fr": "comment proposer une recherche commune ?",
+    "zh": "如何提出联合研究？",
+    "hi": "संयुक्त शोध का प्रस्ताव कैसे दें?",
+    "ar": "كيف نقترح بحثاً مشتركاً؟",
+    "bn": "যৌথ গবেষণার প্রস্তাব কীভাবে দেব?",
+    "id": "bagaimana mengusulkan penelitian bersama?",
+    "ur": "مشترکہ تحقیق کی تجویز کیسے دیں؟"
+  },
+  "a marie é embaixadora do iveem?": {
+    "es": "¿Marie es embajadora de IVEEM?",
+    "fr": "Marie est-elle ambassadrice de l’IVEEM ?",
+    "zh": "Marie是IVEEM的形象大使吗？",
+    "hi": "क्या Marie IVEEM की राजदूत है?",
+    "ar": "هل Marie سفيرة IVEEM؟",
+    "bn": "Marie কি IVEEM-এর প্রতিনিধি?",
+    "id": "apakah Marie duta IVEEM?",
+    "ur": "کیا Marie، IVEEM کی سفیر ہے؟"
+  },
+  "por que criaram a assistente?": {
+    "es": "¿por qué crearon la asistente?",
+    "fr": "pourquoi l’assistante a-t-elle été créée ?",
+    "zh": "为何创建助手？",
+    "hi": "सहायक क्यों बनाई गई?",
+    "ar": "لماذا أُنشئت المساعدة؟",
+    "bn": "সহকারী কেন তৈরি করা হয়েছে?",
+    "id": "mengapa asisten dibuat?",
+    "ur": "معاون کیوں بنائی گئی؟"
+  },
+  "a marie é propaganda do lucas?": {
+    "es": "¿Marie es propaganda de Lucas?",
+    "fr": "Marie est-elle une publicité pour Lucas ?",
+    "zh": "Marie是为Lucas做宣传的吗？",
+    "hi": "क्या Marie Lucas का प्रचार है?",
+    "ar": "هل Marie دعاية لـ Lucas؟",
+    "bn": "Marie কি Lucas-এর প্রচারণা?",
+    "id": "apakah Marie promosi Lucas?",
+    "ur": "کیا Marie، Lucas کی تشہیر ہے؟"
+  },
+  "a assistente tem conflito de interesse?": {
+    "es": "¿la asistente tiene un conflicto de intereses?",
+    "fr": "l’assistante a-t-elle un conflit d’intérêts ?",
+    "zh": "助手存在利益冲突吗？",
+    "hi": "क्या सहायक का हितों का टकराव है?",
+    "ar": "هل لدى المساعدة تضارب مصالح؟",
+    "bn": "সহকারীর কি স্বার্থের সংঘাত আছে?",
+    "id": "apakah asisten memiliki konflik kepentingan?",
+    "ur": "کیا معاون کا مفادات کا ٹکراؤ ہے؟"
+  },
+  "você consegue responder tudo?": {
+    "es": "¿puedes responder a todo?",
+    "fr": "peux-tu répondre à tout ?",
+    "zh": "你能回答所有问题吗？",
+    "hi": "क्या आप हर सवाल का जवाब दे सकती हैं?",
+    "ar": "هل تستطيعين الإجابة عن كل شيء؟",
+    "bn": "তুমি কি সব উত্তর দিতে পারো?",
+    "id": "bisakah kamu menjawab semuanya?",
+    "ur": "کیا تم ہر سوال کا جواب دے سکتی ہو؟"
+  },
+  "você sabe tudo sobre economia?": {
+    "es": "¿sabes todo sobre economía?",
+    "fr": "sais-tu tout sur l’économie ?",
+    "zh": "你了解经济学的一切吗？",
+    "hi": "क्या आप अर्थशास्त्र के बारे में सब जानती हैं?",
+    "ar": "هل تعرفين كل شيء عن الاقتصاد؟",
+    "bn": "তুমি কি অর্থনীতি সম্পর্কে সব জানো?",
+    "id": "apakah kamu tahu segala hal tentang ekonomi?",
+    "ur": "کیا تم معاشیات کے بارے میں سب جانتی ہو؟"
+  },
+  "você aceita críticas?": {
+    "es": "¿aceptas críticas?",
+    "fr": "acceptes-tu les critiques ?",
+    "zh": "你接受批评吗？",
+    "hi": "क्या आप आलोचना स्वीकार करती हैं?",
+    "ar": "هل تقبلين النقد؟",
+    "bn": "তুমি কি সমালোচনা গ্রহণ করো?",
+    "id": "apakah kamu menerima kritik?",
+    "ur": "کیا تم تنقید قبول کرتی ہو؟"
+  },
+  "a marie aceita ser corrigida?": {
+    "es": "¿Marie acepta que la corrijan?",
+    "fr": "Marie accepte-t-elle d’être corrigée ?",
+    "zh": "Marie接受纠正吗？",
+    "hi": "क्या Marie सुधार स्वीकार करती है?",
+    "ar": "هل تقبل Marie التصحيح؟",
+    "bn": "Marie কি সংশোধন মেনে নেয়?",
+    "id": "apakah Marie menerima koreksi?",
+    "ur": "کیا Marie اصلاح قبول کرتی ہے؟"
+  },
+  "você guarda minha conversa?": {
+    "es": "¿guardas mi conversación?",
+    "fr": "conserves-tu ma conversation ?",
+    "zh": "你保存我的对话吗？",
+    "hi": "क्या आप मेरी बातचीत संग्रहीत करती हैं?",
+    "ar": "هل تحفظين محادثتي؟",
+    "bn": "তুমি কি আমার কথোপকথন সংরক্ষণ করো?",
+    "id": "apakah kamu menyimpan percakapan saya?",
+    "ur": "کیا تم میری گفتگو محفوظ کرتی ہو؟"
+  },
+  "você aprende automaticamente?": {
+    "es": "¿aprendes automáticamente?",
+    "fr": "apprends-tu automatiquement ?",
+    "zh": "你会自动学习吗？",
+    "hi": "क्या आप अपने आप सीखती हैं?",
+    "ar": "هل تتعلمين تلقائياً؟",
+    "bn": "তুমি কি স্বয়ংক্রিয়ভাবে শেখো?",
+    "id": "apakah kamu belajar otomatis?",
+    "ur": "کیا تم خودکار طور پر سیکھتی ہو؟"
+  },
+  "qual o propósito social do projeto?": {
+    "es": "¿cuál es el propósito social del proyecto?",
+    "fr": "quel est l’objectif social du projet ?",
+    "zh": "项目的社会目的是什么？",
+    "hi": "परियोजना का सामाजिक उद्देश्य क्या है?",
+    "ar": "ما الهدف الاجتماعي للمشروع؟",
+    "bn": "প্রকল্পের সামাজিক উদ্দেশ্য কী?",
+    "id": "apa tujuan sosial proyek?",
+    "ur": "منصوبے کا سماجی مقصد کیا ہے؟"
+  },
+  "por que democratizar conhecimento econômico?": {
+    "es": "¿por qué democratizar el conocimiento económico?",
+    "fr": "pourquoi démocratiser les connaissances économiques ?",
+    "zh": "为何普及经济知识？",
+    "hi": "आर्थिक ज्ञान का लोकतंत्रीकरण क्यों करें?",
+    "ar": "لماذا نجعل المعرفة الاقتصادية متاحة للجميع؟",
+    "bn": "অর্থনৈতিক জ্ঞান সবার কাছে পৌঁছানো কেন?",
+    "id": "mengapa mendemokratisasi pengetahuan ekonomi?",
+    "ur": "معاشی علم سب کے لیے عام کیوں کریں؟"
+  },
+  "por que Lucas valoriza a educação?": {
+    "es": "¿por qué Lucas valora la educación?",
+    "fr": "pourquoi Lucas valorise-t-il l’éducation ?",
+    "zh": "Lucas为何重视教育？",
+    "hi": "Lucas शिक्षा को महत्व क्यों देता है?",
+    "ar": "لماذا يقدر Lucas التعليم؟",
+    "bn": "Lucas শিক্ষাকে গুরুত্ব দেন কেন?",
+    "id": "mengapa Lucas menghargai pendidikan?",
+    "ur": "Lucas تعلیم کی قدر کیوں کرتا ہے؟"
+  },
+  "qual a mensagem de superação do Lucas?": {
+    "es": "¿cuál es el mensaje de superación de Lucas?",
+    "fr": "quel est le message de Lucas sur le dépassement des difficultés ?",
+    "zh": "Lucas关于克服逆境的信息是什么？",
+    "hi": "प्रतिकूलता पर विजय के बारे में Lucas का संदेश क्या है?",
+    "ar": "ما رسالة Lucas حول تجاوز الصعاب؟",
+    "bn": "প্রতিকূলতা জয়ের বিষয়ে Lucas-এর বার্তা কী?",
+    "id": "apa pesan Lucas tentang mengatasi kesulitan?",
+    "ur": "مشکلات پر قابو پانے کے بارے میں Lucas کا پیغام کیا ہے؟"
+  },
+  "o autor tem uma autobiografia?": {
+    "es": "¿el autor tiene una autobiografía?",
+    "fr": "l’auteur a-t-il une autobiographie ?",
+    "zh": "作者有自传吗？",
+    "hi": "क्या लेखक की आत्मकथा है?",
+    "ar": "هل للمؤلف سيرة ذاتية؟",
+    "bn": "লেখকের কি আত্মজীবনী আছে?",
+    "id": "apakah penulis memiliki autobiografi?",
+    "ur": "کیا مصنف کی خودنوشت ہے؟"
+  },
+  "onde posso comprar o livro do Lucas?": {
+    "es": "¿dónde puedo comprar el libro de Lucas?",
+    "fr": "où puis-je acheter le livre de Lucas ?",
+    "zh": "在哪里购买Lucas的书？",
+    "hi": "Lucas की पुस्तक कहाँ खरीद सकता हूँ?",
+    "ar": "أين يمكنني شراء كتاب Lucas؟",
+    "bn": "Lucas-এর বই কোথায় কিনতে পারি?",
+    "id": "di mana saya bisa membeli buku Lucas?",
+    "ur": "Lucas کی کتاب کہاں خرید سکتا ہوں؟"
+  }
+});
