@@ -13106,3 +13106,578 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "A38": {
+    "pt-PT": {
+      "q": "Porque comparar 2006 e 2023 se há ruptura na RAIS?",
+      "a": "A comparação é descritiva; a alteração da recolha de dados RAIS/eSocial exige cautela, inclusive antes de 2022. O exercício histórico até 2021 também indicou redução, mas não prova comparabilidade plena. Não interprete toda a mudança como transformação económica real.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 38"
+    },
+    "en-US": {
+      "q": "Why compare 2006 and 2023 if there is a break in RAIS?",
+      "a": "The comparison is descriptive; changes in RAIS/eSocial data collection require caution, including before 2022. The historical exercise through 2021 also indicated a decline but does not establish full comparability. Do not interpret every change as a real economic transformation.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 38"
+    },
+    "es": {
+      "q": "¿Por qué comparar 2006 y 2023 si hay una ruptura en RAIS?",
+      "a": "La comparación es descriptiva; el cambio de captación de datos de RAIS/eSocial exige cautela, incluso antes de 2022. El ejercicio histórico hasta 2021 también indicó una reducción, pero no demuestra comparabilidad plena. No interprete todo cambio como transformación económica real.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 38"
+    },
+    "fr": {
+      "q": "Pourquoi comparer 2006 et 2023 alors qu’il existe une rupture dans RAIS ?",
+      "a": "La comparaison est descriptive ; le changement de collecte des données RAIS/eSocial impose la prudence, y compris avant 2022. L’exercice historique jusqu’en 2021 indiquait aussi une baisse, sans prouver une comparabilité totale. N’interprétez pas tout changement comme une transformation économique réelle.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 38"
+    },
+    "zh": {
+      "q": "RAIS存在统计断点，为何比较2006年和2023年？",
+      "a": "该比较是描述性的；RAIS/eSocial数据采集变化要求谨慎，包括2022年以前。历史检验截至2021年也显示下降，但不能证明完全可比。不要将所有变化解释为真实经济转型。",
+      "source": "论文答辩补充问题指南（2026年10月），问题38"
+    },
+    "hi": {
+      "q": "RAIS में श्रृंखला विच्छेद है तो 2006 और 2023 की तुलना क्यों करें?",
+      "a": "तुलना वर्णनात्मक है; RAIS/eSocial डेटा संग्रह में बदलाव के कारण 2022 से पहले भी सावधानी चाहिए। 2021 तक के ऐतिहासिक परीक्षण में भी गिरावट दिखी, पर पूर्ण तुलनीयता सिद्ध नहीं होती। हर बदलाव को वास्तविक आर्थिक परिवर्तन न मानें।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 38"
+    },
+    "ar": {
+      "q": "لماذا مقارنة 2006 و2023 مع وجود انقطاع في سلسلة RAIS؟",
+      "a": "المقارنة وصفية؛ يستلزم تغير جمع بيانات RAIS/eSocial الحذر حتى قبل 2022. أشار التمرين التاريخي حتى 2021 أيضاً إلى انخفاض، لكنه لا يثبت قابلية المقارنة الكاملة. لا تفسر كل تغير على أنه تحول اقتصادي حقيقي.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 38"
+    },
+    "bn": {
+      "q": "RAIS-এ ধারাবাহিকতা ভাঙলে 2006 ও 2023 তুলনা কেন?",
+      "a": "তুলনা বর্ণনামূলক; RAIS/eSocial উপাত্ত সংগ্রহের পরিবর্তনে 2022-এর আগেও সতর্কতা প্রয়োজন। 2021 পর্যন্ত ঐতিহাসিক পরীক্ষাতেও হ্রাস দেখা গেছে, কিন্তু পূর্ণ তুলনীয়তা প্রমাণিত নয়। সব পরিবর্তনকে বাস্তব অর্থনৈতিক রূপান্তর ভাববেন না।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 38"
+    },
+    "id": {
+      "q": "Mengapa membandingkan 2006 dan 2023 jika ada putus seri RAIS?",
+      "a": "Perbandingan bersifat deskriptif; perubahan pengumpulan data RAIS/eSocial menuntut kehati-hatian, termasuk sebelum 2022. Pengujian historis hingga 2021 juga menunjukkan penurunan, tetapi tidak membuktikan keterbandingan penuh. Jangan menafsirkan semua perubahan sebagai transformasi ekonomi nyata.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 38"
+    },
+    "ur": {
+      "q": "اگر RAIS کے سلسلے میں انقطاع ہے تو 2006 اور 2023 کا موازنہ کیوں؟",
+      "a": "موازنہ توصیفی ہے؛ RAIS/eSocial کے ڈیٹا جمع کرنے میں تبدیلی 2022 سے پہلے بھی احتیاط چاہتی ہے۔ 2021 تک تاریخی تجربے نے بھی کمی دکھائی مگر مکمل تقابل ثابت نہیں کیا۔ ہر تبدیلی کو حقیقی معاشی تبدیلی نہ سمجھیں۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 38"
+    }
+  },
+  "A39": {
+    "pt-PT": {
+      "q": "O IVEEM confirmou a hipótese inicial?",
+      "a": "A hipótese de relação monotónica com a magnitude contínua das perdas não recebeu apoio nos testes históricos. Os modelos binários acrescentados posteriormente sugeriram associação com contracções mais severas, com discriminação limitada. O apoio é parcial e exploratório.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 39"
+    },
+    "en-US": {
+      "q": "Did IVEEM confirm the initial hypothesis?",
+      "a": "The hypothesis of a monotonic relationship with the continuous magnitude of losses was not supported in the historical tests. Binary models added later suggested an association with more severe contractions, with limited discrimination. The support is partial and exploratory.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 39"
+    },
+    "es": {
+      "q": "¿Confirmó IVEEM la hipótesis inicial?",
+      "a": "La hipótesis de una relación monotónica con la magnitud continua de las pérdidas no recibió apoyo en las pruebas históricas. Los modelos binarios añadidos posteriormente sugirieron asociación con contracciones más severas, con discriminación limitada. El apoyo es parcial y exploratorio.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 39"
+    },
+    "fr": {
+      "q": "L’IVEEM a-t-il confirmé l’hypothèse initiale ?",
+      "a": "L’hypothèse d’une relation monotone avec l’ampleur continue des pertes n’a pas été étayée par les tests historiques. Les modèles binaires ajoutés ensuite ont suggéré une association avec des contractions plus sévères, avec un pouvoir discriminant limité. L’appui est partiel et exploratoire.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 39"
+    },
+    "zh": {
+      "q": "IVEEM验证了初始假设吗？",
+      "a": "历史检验并不支持指数与连续损失幅度之间存在单调关系的假设。后来增加的二元模型提示与更严重收缩存在关联，但区分能力有限。支持是部分且探索性的。",
+      "source": "论文答辩补充问题指南（2026年10月），问题39"
+    },
+    "hi": {
+      "q": "क्या IVEEM ने प्रारंभिक परिकल्पना की पुष्टि की?",
+      "a": "हानि के सतत परिमाण के साथ एकदिश संबंध की परिकल्पना को ऐतिहासिक परीक्षणों में समर्थन नहीं मिला। बाद में जोड़े द्विआधारी मॉडलों ने अधिक गंभीर संकुचन से संबंध सुझाया, लेकिन भेद करने की क्षमता सीमित थी। समर्थन आंशिक और अन्वेषणात्मक है।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 39"
+    },
+    "ar": {
+      "q": "هل أكد IVEEM الفرضية الأولية؟",
+      "a": "لم تدعم الاختبارات التاريخية فرضية العلاقة الرتيبة مع المقدار المستمر للخسائر. أشارت النماذج الثنائية المضافة لاحقاً إلى ارتباط بانكماشات أشد، مع قدرة تمييز محدودة. الدعم جزئي واستكشافي.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 39"
+    },
+    "bn": {
+      "q": "IVEEM কি প্রাথমিক অনুমান নিশ্চিত করেছে?",
+      "a": "ক্ষতির অবিচ্ছিন্ন মাত্রার সঙ্গে একমুখী সম্পর্কের অনুমান ঐতিহাসিক পরীক্ষায় সমর্থন পায়নি। পরে যোগ করা দ্বিমিক মডেলে বেশি তীব্র সংকোচনের সঙ্গে সম্পর্কের ইঙ্গিত ছিল, তবে পার্থক্য নির্ণয়ের ক্ষমতা সীমিত। সমর্থন আংশিক ও অনুসন্ধানমূলক।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 39"
+    },
+    "id": {
+      "q": "Apakah IVEEM mengonfirmasi hipotesis awal?",
+      "a": "Hipotesis hubungan monoton dengan besaran kerugian kontinu tidak didukung dalam pengujian historis. Model biner yang ditambahkan kemudian menunjukkan kemungkinan asosiasi dengan kontraksi lebih parah, dengan daya diskriminasi terbatas. Dukungannya parsial dan eksploratoris.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 39"
+    },
+    "ur": {
+      "q": "کیا IVEEM نے ابتدائی مفروضے کی تصدیق کی؟",
+      "a": "نقصانات کی مسلسل مقدار کے ساتھ یک سمتی تعلق کے مفروضے کو تاریخی تجربات میں تائید نہیں ملی۔ بعد میں شامل ثنائی ماڈلز نے زیادہ شدید سکڑاؤ سے تعلق کا اشارہ دیا، مگر امتیازی صلاحیت محدود تھی۔ تائید جزوی اور تحقیقی نوعیت کی ہے۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 39"
+    }
+  },
+  "A40": {
+    "pt-PT": {
+      "q": "O limiar de tratamento fiscal tem robustez independente?",
+      "a": "A documentação histórica não estabeleceu a reprodução independente de todos os cenários de sensibilidade do limiar fiscal. O critério adoptado foi exploratório. Consulte as ressalvas fiscais da versão pública; não se deve afirmar uma validação que não foi demonstrada.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 40"
+    },
+    "en-US": {
+      "q": "Does the fiscal treatment threshold have independent robustness evidence?",
+      "a": "Historical documentation did not establish independent reproduction of all fiscal threshold sensitivity scenarios. The adopted criterion was exploratory. Consult the public version's fiscal caveats; do not claim validation that has not been demonstrated.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 40"
+    },
+    "es": {
+      "q": "¿Tiene el umbral de tratamiento fiscal evidencia de robustez independiente?",
+      "a": "La documentación histórica no estableció la reproducción independiente de todos los escenarios de sensibilidad del umbral fiscal. El criterio adoptado fue exploratorio. Consulte las salvedades fiscales de la versión pública; no afirme una validación no demostrada.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 40"
+    },
+    "fr": {
+      "q": "Le seuil de traitement budgétaire bénéficie-t-il d’une robustesse établie indépendamment ?",
+      "a": "La documentation historique n’a pas établi la reproduction indépendante de tous les scénarios de sensibilité du seuil budgétaire. Le critère retenu était exploratoire. Consultez les réserves budgétaires de la version publique ; n’affirmez pas une validation non démontrée.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 40"
+    },
+    "zh": {
+      "q": "财政数据处理阈值是否具有独立的稳健性证据？",
+      "a": "历史文档未能确立所有财政阈值敏感性情景的独立复现。所采用的标准是探索性的。请查阅公开版本的财政数据限制说明；不要声称尚未证实的验证。",
+      "source": "论文答辩补充问题指南（2026年10月），问题40"
+    },
+    "hi": {
+      "q": "क्या राजकोषीय डेटा उपचार की सीमा की स्वतंत्र मजबूती प्रमाणित है?",
+      "a": "ऐतिहासिक दस्तावेज सभी राजकोषीय सीमा संवेदनशीलता परिदृश्यों की स्वतंत्र पुनरुत्पत्ति स्थापित नहीं करते। चुना गया मानदंड अन्वेषणात्मक था। सार्वजनिक संस्करण की राजकोषीय सावधानियाँ देखें; अप्रमाणित सत्यापन का दावा न करें।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 40"
+    },
+    "ar": {
+      "q": "هل توجد أدلة مستقلة على متانة عتبة المعالجة المالية؟",
+      "a": "لم تثبت الوثائق التاريخية إعادة إنتاج جميع سيناريوهات حساسية العتبة المالية بصورة مستقلة. كان المعيار المعتمد استكشافياً. راجع التحفظات المالية للنسخة العامة، ولا تدّع تحققاً لم يُثبت.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 40"
+    },
+    "bn": {
+      "q": "রাজস্ব উপাত্ত প্রক্রিয়াকরণের সীমার স্বাধীন দৃঢ়তার প্রমাণ আছে কি?",
+      "a": "ঐতিহাসিক নথি রাজস্ব সীমার সংবেদনশীলতার সব পরিস্থিতির স্বাধীন পুনরুৎপাদন প্রতিষ্ঠা করেনি। নির্বাচিত মানদণ্ড ছিল অনুসন্ধানমূলক। প্রকাশ্য সংস্করণের রাজস্বসংক্রান্ত সতর্কতা দেখুন; অপ্রমাণিত যাচাই দাবি করবেন না।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 40"
+    },
+    "id": {
+      "q": "Apakah ambang penanganan fiskal memiliki bukti ketahanan independen?",
+      "a": "Dokumentasi historis tidak menetapkan reproduksi independen semua skenario sensitivitas ambang fiskal. Kriteria yang dipakai bersifat eksploratoris. Lihat catatan fiskal versi publik; jangan mengklaim validasi yang belum dibuktikan.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 40"
+    },
+    "ur": {
+      "q": "کیا مالیاتی ڈیٹا کی معالجة کی حد کی آزاد مضبوطی کے شواہد ہیں؟",
+      "a": "تاریخی دستاویزات نے مالیاتی حد کی حساسیت کے تمام منظرناموں کی آزادانہ بازتولید قائم نہیں کی۔ اختیار کردہ معیار تحقیقی نوعیت کا تھا۔ عوامی ورژن کے مالیاتی تحفظات دیکھیں؛ غیر ثابت شدہ توثیق کا دعویٰ نہ کریں۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 40"
+    }
+  },
+  "A41": {
+    "pt-PT": {
+      "q": "Qual o método e a semente dos intervalos bootstrap?",
+      "a": "O material histórico regista reamostragens, mas não comprova todos os detalhes da rotina que gerou os intervalos publicados. Não é adequado inventar o método ou a semente. Consulte a documentação e o código da versão pertinente.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 41"
+    },
+    "en-US": {
+      "q": "What method and random seed were used for the bootstrap intervals?",
+      "a": "Historical materials record resampling but do not establish all details of the routine generating the published intervals. It would be inappropriate to invent a method or seed. Consult the documentation and code for the relevant version.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 41"
+    },
+    "es": {
+      "q": "¿Qué método y semilla se utilizaron para los intervalos bootstrap?",
+      "a": "El material histórico registra remuestreos, pero no demuestra todos los detalles de la rutina que generó los intervalos publicados. No es adecuado inventar método o semilla. Consulte la documentación y el código de la versión pertinente.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 41"
+    },
+    "fr": {
+      "q": "Quelle méthode et quelle graine ont été utilisées pour les intervalles bootstrap ?",
+      "a": "Le matériel historique indique des rééchantillonnages, sans établir tous les détails de la routine ayant produit les intervalles publiés. Il ne convient pas d’inventer une méthode ou une graine. Consultez la documentation et le code de la version pertinente.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 41"
+    },
+    "zh": {
+      "q": "bootstrap区间采用了什么方法和随机种子？",
+      "a": "历史材料记录了重抽样，但未证实生成已公布区间的程序的全部细节。不应编造方法或种子。请查阅相关版本的文档与代码。",
+      "source": "论文答辩补充问题指南（2026年10月），问题41"
+    },
+    "hi": {
+      "q": "bootstrap अंतरालों के लिए कौन सी विधि और यादृच्छिक सीड उपयोग हुई?",
+      "a": "ऐतिहासिक सामग्री में पुनर्नमूना दर्ज है, लेकिन प्रकाशित अंतराल उत्पन्न करने वाली प्रक्रिया के सभी विवरण प्रमाणित नहीं हैं। विधि या सीड गढ़ना उचित नहीं है। संबंधित संस्करण के दस्तावेज और कोड देखें।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 41"
+    },
+    "ar": {
+      "q": "ما الطريقة والبذرة العشوائية المستخدمة لفترات bootstrap؟",
+      "a": "تسجل المواد التاريخية إعادة أخذ العينات لكنها لا تثبت جميع تفاصيل الإجراء الذي ولّد الفترات المنشورة. لا يصح اختلاق طريقة أو بذرة. راجع وثائق النسخة المعنية وشيفرتها.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 41"
+    },
+    "bn": {
+      "q": "bootstrap ব্যবধানের পদ্ধতি ও র‌্যান্ডম সিড কী ছিল?",
+      "a": "ঐতিহাসিক উপকরণে পুনঃনমুনায়ন নথিভুক্ত, কিন্তু প্রকাশিত ব্যবধান তৈরি করার প্রক্রিয়ার সব বিবরণ প্রমাণিত নয়। পদ্ধতি বা সিড বানানো অনুচিত। সংশ্লিষ্ট সংস্করণের নথি ও কোড দেখুন।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 41"
+    },
+    "id": {
+      "q": "Metode dan seed acak apa yang digunakan untuk interval bootstrap?",
+      "a": "Materi historis mencatat pengambilan sampel ulang, tetapi tidak membuktikan semua rincian prosedur pembentuk interval yang diterbitkan. Tidak tepat mengarang metode atau seed. Lihat dokumentasi dan kode versi yang relevan.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 41"
+    },
+    "ur": {
+      "q": "bootstrap وقفوں کے لیے کون سا طریقہ اور بے ترتیب سیڈ استعمال ہوا؟",
+      "a": "تاریخی مواد میں دوبارہ نمونہ گیری درج ہے مگر شائع شدہ وقفے بنانے والے طریقۂ کار کی تمام تفصیلات ثابت نہیں۔ طریقہ یا سیڈ گھڑنا مناسب نہیں۔ متعلقہ ورژن کی دستاویزات اور کوڈ دیکھیں۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 41"
+    }
+  },
+  "A42": {
+    "pt-PT": {
+      "q": "Porque aparecem números com diferentes casas decimais?",
+      "a": "As tabelas técnicas podem apresentar mais casas para distinguir valores próximos, enquanto o texto utiliza menos casas para facilitar a leitura. A precisão de apresentação não deve alterar os cálculos intermédios.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 42"
+    },
+    "en-US": {
+      "q": "Why are numbers shown with different decimal places?",
+      "a": "Technical tables may display more decimal places to distinguish close values, while prose uses fewer to improve readability. Display precision should not alter intermediate calculations.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 42"
+    },
+    "es": {
+      "q": "¿Por qué aparecen números con diferentes decimales?",
+      "a": "Las tablas técnicas pueden mostrar más decimales para distinguir valores próximos, mientras el texto usa menos para facilitar la lectura. La precisión de presentación no debe alterar los cálculos intermedios.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 42"
+    },
+    "fr": {
+      "q": "Pourquoi les nombres sont-ils présentés avec des nombres de décimales différents ?",
+      "a": "Les tableaux techniques peuvent afficher davantage de décimales pour distinguer des valeurs proches, alors que le texte en utilise moins pour faciliter la lecture. La précision d’affichage ne doit pas modifier les calculs intermédiaires.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 42"
+    },
+    "zh": {
+      "q": "为什么数字显示的小数位数不同？",
+      "a": "技术表格可能显示更多小数位以区分接近的数值，而正文用较少位数便于阅读。显示精度不应改变中间计算。",
+      "source": "论文答辩补充问题指南（2026年10月），问题42"
+    },
+    "hi": {
+      "q": "संख्याएँ अलग-अलग दशमलव स्थानों के साथ क्यों दिखाई देती हैं?",
+      "a": "तकनीकी तालिकाएँ निकट मानों को अलग करने के लिए अधिक दशमलव दिखा सकती हैं, जबकि पाठ पठनीयता के लिए कम स्थान उपयोग करता है। प्रदर्शन की परिशुद्धता से मध्यवर्ती गणनाएँ नहीं बदलनी चाहिए।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 42"
+    },
+    "ar": {
+      "q": "لماذا تظهر الأعداد بمنازل عشرية مختلفة؟",
+      "a": "قد تعرض الجداول الفنية منازل أكثر لتمييز القيم المتقاربة، بينما يستخدم النص منازل أقل لتسهيل القراءة. لا ينبغي لدقة العرض أن تغير الحسابات الوسيطة.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 42"
+    },
+    "bn": {
+      "q": "সংখ্যাগুলি কেন ভিন্ন দশমিক স্থান দিয়ে দেখানো হয়?",
+      "a": "প্রযুক্তিগত সারণিতে কাছাকাছি মান আলাদা করতে বেশি দশমিক স্থান থাকতে পারে; পাঠ সহজ করতে লেখায় কম থাকে। প্রদর্শনের নির্ভুলতা যেন মধ্যবর্তী গণনা না বদলায়।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 42"
+    },
+    "id": {
+      "q": "Mengapa angka ditampilkan dengan jumlah desimal berbeda?",
+      "a": "Tabel teknis dapat menampilkan lebih banyak desimal untuk membedakan nilai berdekatan, sementara teks memakai lebih sedikit agar mudah dibaca. Presisi tampilan tidak boleh mengubah perhitungan antara.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 42"
+    },
+    "ur": {
+      "q": "اعداد مختلف اعشاری مقامات کے ساتھ کیوں دکھائے جاتے ہیں؟",
+      "a": "تکنیکی جدول قریبی اقدار میں فرق کے لیے زیادہ اعشاری مقامات دکھا سکتے ہیں جبکہ متن پڑھنے میں آسانی کے لیے کم استعمال کرتا ہے۔ نمائشی دقت کو درمیانی حسابات نہیں بدلنے چاہییں۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 42"
+    }
+  },
+  "A43": {
+    "pt-PT": {
+      "q": "p inferior a 0,0001 contradiz p inferior a 0,001?",
+      "a": "Não. Um valor-p inferior a 0,0001 também é inferior a 0,001. São limites de apresentação, não valores exactos. A significância não mede magnitude económica nem causalidade.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 43"
+    },
+    "en-US": {
+      "q": "Does p below 0.0001 contradict p below 0.001?",
+      "a": "No. A p-value below 0.0001 is also below 0.001. These are reporting thresholds, not exact values. Statistical significance does not measure economic magnitude or causality.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 43"
+    },
+    "es": {
+      "q": "¿Contradice p menor que 0,0001 a p menor que 0,001?",
+      "a": "No. Un valor p inferior a 0,0001 también es inferior a 0,001. Son umbrales de presentación, no valores exactos. La significación estadística no mide magnitud económica ni causalidad.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 43"
+    },
+    "fr": {
+      "q": "p inférieur à 0,0001 contredit-il p inférieur à 0,001 ?",
+      "a": "Non. Une valeur p inférieure à 0,0001 est aussi inférieure à 0,001. Ce sont des seuils de présentation, pas des valeurs exactes. La significativité statistique ne mesure ni l’ampleur économique ni la causalité.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 43"
+    },
+    "zh": {
+      "q": "p小于0.0001与p小于0.001矛盾吗？",
+      "a": "不矛盾。小于0.0001的p值也小于0.001。这些是报告阈值而非精确值。统计显著性不衡量经济效应大小或因果关系。",
+      "source": "论文答辩补充问题指南（2026年10月），问题43"
+    },
+    "hi": {
+      "q": "क्या p का 0.0001 से कम होना p के 0.001 से कम होने का विरोध करता है?",
+      "a": "नहीं। 0.0001 से कम p-मूल्य 0.001 से भी कम होता है। ये प्रस्तुति की सीमाएँ हैं, सटीक मान नहीं। सांख्यिकीय सार्थकता आर्थिक परिमाण या कारणता नहीं मापती।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 43"
+    },
+    "ar": {
+      "q": "هل يتناقض كون p أقل من 0.0001 مع كونها أقل من 0.001؟",
+      "a": "لا. قيمة p الأقل من 0.0001 تكون أيضاً أقل من 0.001. هذه عتبات للعرض وليست قيماً دقيقة. لا تقيس الدلالة الإحصائية الحجم الاقتصادي أو السببية.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 43"
+    },
+    "bn": {
+      "q": "p 0.0001-এর কম হওয়া কি p 0.001-এর কম হওয়ার বিরোধী?",
+      "a": "না। 0.0001-এর কম p-মান 0.001-এরও কম। এগুলি উপস্থাপনের সীমা, সঠিক মান নয়। পরিসংখ্যানগত তাৎপর্য অর্থনৈতিক মাত্রা বা কার্যকারণ মাপে না।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 43"
+    },
+    "id": {
+      "q": "Apakah p kurang dari 0,0001 bertentangan dengan p kurang dari 0,001?",
+      "a": "Tidak. Nilai p kurang dari 0,0001 juga kurang dari 0,001. Ini adalah ambang pelaporan, bukan nilai eksak. Signifikansi statistik tidak mengukur besaran ekonomi atau kausalitas.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 43"
+    },
+    "ur": {
+      "q": "کیا p کا 0.0001 سے کم ہونا p کے 0.001 سے کم ہونے سے متصادم ہے؟",
+      "a": "نہیں۔ 0.0001 سے کم p قدر 0.001 سے بھی کم ہے۔ یہ رپورٹنگ کی حدیں ہیں، عین اقدار نہیں۔ شماریاتی معنی خیزی معاشی مقدار یا سببیت نہیں ناپتی۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 43"
+    }
+  },
+  "A44": {
+    "pt-PT": {
+      "q": "Porque apresentar resultados fiscais no texto e no apêndice?",
+      "a": "O texto interpreta os resultados e o apêndice documenta os procedimentos e as condições de reprodução. A repetição pode ser útil quando permite uma leitura autónoma, sem duplicação desnecessária.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 44"
+    },
+    "en-US": {
+      "q": "Why present fiscal results in both the main text and appendix?",
+      "a": "The text interprets the results, and the appendix documents procedures and reproduction conditions. Repetition can be useful when it allows independent reading without unnecessary duplication.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 44"
+    },
+    "es": {
+      "q": "¿Por qué presentar resultados fiscales en el texto y en el apéndice?",
+      "a": "El texto interpreta los resultados y el apéndice documenta procedimientos y condiciones de reproducción. La repetición puede ser útil si permite una lectura autónoma sin duplicación innecesaria.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 44"
+    },
+    "fr": {
+      "q": "Pourquoi présenter les résultats budgétaires dans le texte et dans l’annexe ?",
+      "a": "Le texte interprète les résultats et l’annexe documente les procédures et conditions de reproduction. La répétition peut être utile lorsqu’elle permet une lecture autonome sans duplication superflue.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 44"
+    },
+    "zh": {
+      "q": "为什么正文和附录都呈现财政结果？",
+      "a": "正文解释结果，附录记录程序与复现条件。如果重复有助于各部分独立阅读且不造成不必要的重复，就是有用的。",
+      "source": "论文答辩补充问题指南（2026年10月），问题44"
+    },
+    "hi": {
+      "q": "राजकोषीय परिणाम मुख्य पाठ और परिशिष्ट दोनों में क्यों प्रस्तुत करें?",
+      "a": "पाठ परिणामों की व्याख्या करता है और परिशिष्ट प्रक्रियाओं व पुनरुत्पादन की शर्तों को दर्ज करता है। अनावश्यक दोहराव के बिना स्वतंत्र पठन संभव बनाने पर पुनरावृत्ति उपयोगी हो सकती है।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 44"
+    },
+    "ar": {
+      "q": "لماذا عرض النتائج المالية في النص والملحق معاً؟",
+      "a": "يفسر النص النتائج ويوثق الملحق الإجراءات وشروط إعادة الإنتاج. قد يفيد التكرار عندما يسمح بقراءة مستقلة دون ازدواج غير ضروري.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 44"
+    },
+    "bn": {
+      "q": "মূল লেখা ও পরিশিষ্ট উভয়টিতে রাজস্ব ফল কেন উপস্থাপন করা হয়?",
+      "a": "লেখা ফল ব্যাখ্যা করে, পরিশিষ্ট প্রক্রিয়া ও পুনরুৎপাদনের শর্ত নথিভুক্ত করে। অপ্রয়োজনীয় পুনরাবৃত্তি ছাড়া স্বাধীন পাঠ সম্ভব করলে পুনরুল্লেখ উপকারী হতে পারে।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 44"
+    },
+    "id": {
+      "q": "Mengapa menyajikan hasil fiskal dalam teks utama dan lampiran?",
+      "a": "Teks menafsirkan hasil, dan lampiran mendokumentasikan prosedur serta syarat reproduksi. Pengulangan dapat berguna jika memungkinkan pembacaan mandiri tanpa duplikasi yang tidak perlu.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 44"
+    },
+    "ur": {
+      "q": "مالیاتی نتائج اصل متن اور ضمیمے دونوں میں کیوں پیش کیے جاتے ہیں؟",
+      "a": "متن نتائج کی تشریح کرتا ہے اور ضمیمہ طریقہ کار اور بازتولید کی شرائط درج کرتا ہے۔ غیر ضروری تکرار کے بغیر آزادانہ مطالعہ ممکن ہو تو دہرانا مفید ہو سکتا ہے۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 44"
+    }
+  },
+  "A45": {
+    "pt-PT": {
+      "q": "Porque não está a divisão 75 na BSOF, enquanto a 69 está?",
+      "a": "O recorte é uma classificação operacional de sectores intensivos em conhecimento, não a lista integral KIS. A presença de serviços profissionais especializados motivou a inclusão da divisão 69; a exclusão dos serviços veterinários (75) é uma escolha discutível, não prova de menor sofisticação. São pertinentes testes com classificações alternativas.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 45"
+    },
+    "en-US": {
+      "q": "Why is division 75 excluded from BSOF while division 69 is included?",
+      "a": "The scope is an operational classification of knowledge-intensive sectors, not the complete KIS list. Specialized professional services motivated inclusion of division 69; excluding veterinary services (75) is a debatable choice, not proof of lower sophistication. Tests with alternative classifications are appropriate.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 45"
+    },
+    "es": {
+      "q": "¿Por qué no figura la división 75 en BSOF mientras sí figura la 69?",
+      "a": "El recorte es una clasificación operativa de sectores intensivos en conocimiento, no la lista KIS completa. Los servicios profesionales especializados motivaron incluir la división 69; excluir los servicios veterinarios (75) es una elección discutible, no prueba de menor sofisticación. Son pertinentes pruebas con clasificaciones alternativas.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 45"
+    },
+    "fr": {
+      "q": "Pourquoi la division 75 n’est-elle pas dans BSOF alors que la 69 l’est ?",
+      "a": "Le périmètre constitue une classification opérationnelle des secteurs à forte intensité de connaissances, non la liste KIS intégrale. Les services professionnels spécialisés ont motivé l’inclusion de la division 69 ; exclure les services vétérinaires (75) est un choix discutable, pas une preuve de moindre sophistication. Des tests avec d’autres classifications sont pertinents.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 45"
+    },
+    "zh": {
+      "q": "为什么BSOF包含第69类却不包含第75类？",
+      "a": "该范围是知识密集型行业的操作性分类，而非完整KIS清单。专业化职业服务是纳入第69类的理由；排除兽医服务（75）是可讨论的选择，并非复杂程度较低的证明。适合检验其他分类。",
+      "source": "论文答辩补充问题指南（2026年10月），问题45"
+    },
+    "hi": {
+      "q": "BSOF में प्रभाग 75 नहीं है लेकिन 69 क्यों है?",
+      "a": "यह ज्ञान-प्रधान क्षेत्रों का परिचालन वर्गीकरण है, पूरी KIS सूची नहीं। विशिष्ट पेशेवर सेवाओं के कारण प्रभाग 69 शामिल किया गया; पशु चिकित्सा सेवाओं (75) को बाहर रखना बहस योग्य चयन है, कम परिष्करण का प्रमाण नहीं। वैकल्पिक वर्गीकरणों से परीक्षण उचित हैं।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 45"
+    },
+    "ar": {
+      "q": "لماذا لا يشمل BSOF القسم 75 بينما يشمل 69؟",
+      "a": "النطاق تصنيف إجرائي للقطاعات كثيفة المعرفة، وليس قائمة KIS الكاملة. دفعت الخدمات المهنية المتخصصة إلى إدراج القسم 69؛ واستبعاد الخدمات البيطرية (75) خيار قابل للنقاش وليس دليلاً على تدنّي التطور. الاختبارات بتصنيفات بديلة مناسبة.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 45"
+    },
+    "bn": {
+      "q": "BSOF-এ বিভাগ 69 থাকলেও 75 কেন নেই?",
+      "a": "এটি জ্ঞাননির্ভর খাতের কার্যকর শ্রেণিবিন্যাস, পূর্ণ KIS তালিকা নয়। বিশেষায়িত পেশাগত পরিষেবার কারণে 69 অন্তর্ভুক্ত; পশুচিকিৎসা পরিষেবা (75) বাদ দেওয়া বিতর্কযোগ্য সিদ্ধান্ত, কম পরিশীলনের প্রমাণ নয়। বিকল্প শ্রেণিবিন্যাস দিয়ে পরীক্ষা প্রাসঙ্গিক।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 45"
+    },
+    "id": {
+      "q": "Mengapa divisi 75 tidak masuk BSOF sementara divisi 69 masuk?",
+      "a": "Cakupan ini merupakan klasifikasi operasional sektor intensif pengetahuan, bukan daftar KIS lengkap. Jasa profesional khusus mendasari penyertaan divisi 69; pengecualian jasa veteriner (75) adalah pilihan yang dapat diperdebatkan, bukan bukti kecanggihan lebih rendah. Pengujian klasifikasi alternatif relevan.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 45"
+    },
+    "ur": {
+      "q": "BSOF میں ڈویژن 69 شامل مگر 75 کیوں نہیں؟",
+      "a": "دائرہ علم پر مبنی شعبوں کی عملی درجہ بندی ہے، مکمل KIS فہرست نہیں۔ تخصص یافتہ پیشہ ورانہ خدمات کی بنا پر 69 شامل ہوئی؛ حیوانی طبی خدمات (75) کو خارج کرنا قابل بحث انتخاب ہے، کم نفاست کا ثبوت نہیں۔ متبادل درجہ بندیوں کی جانچ مناسب ہے۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 45"
+    }
+  },
+  "A46": {
+    "pt-PT": {
+      "q": "Como verificar o ano de uma nota técnica da RAIS?",
+      "a": "A data no nome do ficheiro não comprova, por si só, a data de publicação. É necessário verificar a página oficial, a ficha técnica e a edição. Se a data não puder ser autenticada, a incerteza bibliográfica deve ser explicitada.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 46"
+    },
+    "en-US": {
+      "q": "How can the year of a RAIS technical note be verified?",
+      "a": "The date in a filename alone does not establish the publication date. Check the official page, publication credits and edition. If the date cannot be authenticated, disclose the bibliographic uncertainty.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 46"
+    },
+    "es": {
+      "q": "¿Cómo verificar el año de una nota técnica de RAIS?",
+      "a": "La fecha en el nombre del archivo no demuestra por sí sola la fecha de publicación. Hay que comprobar la página oficial, los créditos editoriales y la edición. Si no se puede autenticar la fecha, explicite la incertidumbre bibliográfica.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 46"
+    },
+    "fr": {
+      "q": "Comment vérifier l’année d’une note technique de RAIS ?",
+      "a": "La date dans le nom du fichier ne suffit pas à établir la date de publication. Vérifiez la page officielle, les mentions éditoriales et l’édition. Si la date ne peut être authentifiée, explicitez l’incertitude bibliographique.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 46"
+    },
+    "zh": {
+      "q": "如何核实RAIS技术说明的年份？",
+      "a": "文件名中的日期本身不能证明发布日期。必须核查官方网页、出版信息及版本。如无法验证日期，应明确说明书目信息的不确定性。",
+      "source": "论文答辩补充问题指南（2026年10月），问题46"
+    },
+    "hi": {
+      "q": "RAIS तकनीकी नोट के वर्ष को कैसे सत्यापित करें?",
+      "a": "फ़ाइल नाम में तारीख अकेले प्रकाशन तिथि प्रमाणित नहीं करती। आधिकारिक पृष्ठ, प्रकाशन विवरण और संस्करण जाँचें। तारीख प्रमाणित न हो सके तो ग्रंथसूची संबंधी अनिश्चितता स्पष्ट करें।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 46"
+    },
+    "ar": {
+      "q": "كيف يمكن التحقق من سنة مذكرة فنية لـ RAIS؟",
+      "a": "لا يثبت التاريخ في اسم الملف وحده تاريخ النشر. تحقق من الصفحة الرسمية وبيانات النشر والطبعة. وإذا تعذر توثيق التاريخ فصرّح بعدم اليقين الببليوغرافي.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 46"
+    },
+    "bn": {
+      "q": "RAIS প্রযুক্তিগত নোটের বছর কীভাবে যাচাই করবেন?",
+      "a": "ফাইলের নামের তারিখ একা প্রকাশের তারিখ প্রমাণ করে না। সরকারি পৃষ্ঠা, প্রকাশনা-সংক্রান্ত বিবরণ ও সংস্করণ পরীক্ষা করুন। তারিখ প্রমাণ করা না গেলে গ্রন্থপঞ্জিগত অনিশ্চয়তা স্পষ্ট করুন।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 46"
+    },
+    "id": {
+      "q": "Bagaimana memverifikasi tahun catatan teknis RAIS?",
+      "a": "Tanggal dalam nama berkas saja tidak membuktikan tanggal publikasi. Periksa halaman resmi, informasi penerbitan dan edisi. Jika tanggal tidak dapat diautentikasi, ungkapkan ketidakpastian bibliografis.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 46"
+    },
+    "ur": {
+      "q": "RAIS کے تکنیکی نوٹ کا سال کیسے تصدیق کیا جائے؟",
+      "a": "فائل کے نام کی تاریخ تنہا تاریخ اشاعت ثابت نہیں کرتی۔ سرکاری صفحہ، اشاعتی تفصیلات اور ایڈیشن دیکھیں۔ اگر تاریخ کی تصدیق نہ ہو سکے تو کتابیاتی غیر یقینی واضح کریں۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 46"
+    }
+  },
+  "A47": {
+    "pt-PT": {
+      "q": "Uma figura distorcida altera os resultados espaciais?",
+      "a": "Uma distorção de apresentação pode prejudicar a leitura, mesmo que os dados estejam correctos. É necessário verificar a geometria, os valores, a proporção e a origem da imagem; corrigir a apresentação não equivale a reestimar o índice.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 47"
+    },
+    "en-US": {
+      "q": "Does a distorted figure change spatial results?",
+      "a": "A presentation distortion can impair interpretation even if the data are correct. Check the geometry, values, proportions and image origin; correcting the presentation is not equivalent to re-estimating the index.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 47"
+    },
+    "es": {
+      "q": "¿Una figura distorsionada altera los resultados espaciales?",
+      "a": "Una distorsión de presentación puede dificultar la lectura aunque los datos sean correctos. Hay que comprobar la geometría, los valores, la proporción y el origen de la imagen; corregir la presentación no equivale a reestimar el índice.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 47"
+    },
+    "fr": {
+      "q": "Une figure déformée modifie-t-elle les résultats spatiaux ?",
+      "a": "Une déformation de présentation peut gêner la lecture même si les données sont correctes. Vérifiez la géométrie, les valeurs, les proportions et l’origine de l’image ; corriger la présentation ne revient pas à réestimer l’indice.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 47"
+    },
+    "zh": {
+      "q": "图形失真会改变空间分析结果吗？",
+      "a": "即使数据正确，展示失真也可能妨碍解读。应核查几何形状、数值、比例及图像来源；纠正展示不等于重新估计指数。",
+      "source": "论文答辩补充问题指南（2026年10月），问题47"
+    },
+    "hi": {
+      "q": "क्या विकृत चित्र स्थानिक परिणाम बदलता है?",
+      "a": "प्रस्तुति की विकृति सही डेटा होने पर भी व्याख्या कठिन कर सकती है। ज्यामिति, मान, अनुपात और चित्र का स्रोत जाँचें; प्रस्तुति सुधारना सूचकांक का पुनः आकलन नहीं है।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 47"
+    },
+    "ar": {
+      "q": "هل يغير الشكل المشوه النتائج المكانية؟",
+      "a": "قد يشوش تشوه العرض على القراءة حتى لو كانت البيانات صحيحة. تحقق من الهندسة والقيم والنسب ومصدر الصورة؛ تصحيح العرض لا يعادل إعادة تقدير المؤشر.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 47"
+    },
+    "bn": {
+      "q": "বিকৃত চিত্র কি স্থানিক ফল বদলায়?",
+      "a": "উপাত্ত সঠিক হলেও উপস্থাপনার বিকৃতি ব্যাখ্যা কঠিন করতে পারে। জ্যামিতি, মান, অনুপাত ও চিত্রের উৎস পরীক্ষা করুন; উপস্থাপনা সংশোধন মানে সূচক পুনরায় হিসাব করা নয়।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 47"
+    },
+    "id": {
+      "q": "Apakah gambar terdistorsi mengubah hasil spasial?",
+      "a": "Distorsi penyajian dapat mengganggu pembacaan meskipun data benar. Periksa geometri, nilai, proporsi dan sumber gambar; memperbaiki penyajian tidak sama dengan mengestimasi ulang indeks.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 47"
+    },
+    "ur": {
+      "q": "کیا بگڑی ہوئی شکل مکانی نتائج بدل دیتی ہے؟",
+      "a": "نمائش میں بگاڑ درست ڈیٹا کے باوجود تشریح متاثر کر سکتا ہے۔ ہندسہ، اقدار، تناسب اور تصویر کا ماخذ دیکھیں؛ نمائش درست کرنا اشاریہ دوبارہ تخمینہ کرنے کے برابر نہیں۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 47"
+    }
+  },
+  "A48": {
+    "pt-PT": {
+      "q": "Porque aparece várias vezes uma mesma referência?",
+      "a": "Uma obra pode fundamentar aspectos diferentes, como conceito, mecanismo, escolha metodológica e limitação. Cada citação deve sustentar a afirmação correspondente; a repetição, por si só, não prova erro nem qualidade.",
+      "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 48"
+    },
+    "en-US": {
+      "q": "Why does the same reference appear several times?",
+      "a": "A work can support different aspects, such as a concept, mechanism, methodological choice and limitation. Each citation must support its corresponding claim; repetition alone proves neither error nor quality.",
+      "source": "Supplementary thesis defense question guide (October 2026), question 48"
+    },
+    "es": {
+      "q": "¿Por qué aparece varias veces una misma referencia?",
+      "a": "Una obra puede fundamentar aspectos distintos, como concepto, mecanismo, elección metodológica y limitación. Cada cita debe sostener la afirmación correspondiente; repetirla no demuestra por sí solo error ni calidad.",
+      "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 48"
+    },
+    "fr": {
+      "q": "Pourquoi une même référence apparaît-elle plusieurs fois ?",
+      "a": "Un ouvrage peut étayer différents aspects, notamment un concept, un mécanisme, un choix méthodologique et une limite. Chaque citation doit soutenir l’affirmation correspondante ; la répétition seule ne prouve ni erreur ni qualité.",
+      "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 48"
+    },
+    "zh": {
+      "q": "为什么同一参考文献出现多次？",
+      "a": "一项研究可支撑不同方面，如概念、机制、方法选择和局限。每处引用都必须支持对应论断；重复本身既不能证明错误，也不能证明质量。",
+      "source": "论文答辩补充问题指南（2026年10月），问题48"
+    },
+    "hi": {
+      "q": "एक ही संदर्भ कई बार क्यों दिखाई देता है?",
+      "a": "एक रचना अवधारणा, तंत्र, पद्धतिगत चयन और सीमा जैसे अलग पहलुओं का आधार हो सकती है। हर उद्धरण को संबंधित कथन का समर्थन करना चाहिए; पुनरावृत्ति अकेले त्रुटि या गुणवत्ता सिद्ध नहीं करती।",
+      "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 48"
+    },
+    "ar": {
+      "q": "لماذا يظهر المرجع نفسه عدة مرات؟",
+      "a": "قد يدعم عمل واحد جوانب مختلفة مثل المفهوم والآلية والاختيار المنهجي والقيد. يجب أن يدعم كل استشهاد الادعاء المقابل؛ التكرار وحده لا يثبت الخطأ ولا الجودة.",
+      "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 48"
+    },
+    "bn": {
+      "q": "একই সূত্র কেন একাধিকবার আসে?",
+      "a": "একটি কাজ ধারণা, কার্যপ্রক্রিয়া, পদ্ধতি নির্বাচন ও সীমাবদ্ধতার মতো ভিন্ন দিকের ভিত্তি হতে পারে। প্রতিটি উদ্ধৃতি সংশ্লিষ্ট দাবিকে সমর্থন করবে; পুনরাবৃত্তি একা ভুল বা মান প্রমাণ করে না।",
+      "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 48"
+    },
+    "id": {
+      "q": "Mengapa referensi yang sama muncul beberapa kali?",
+      "a": "Satu karya dapat mendukung berbagai aspek seperti konsep, mekanisme, pilihan metodologis dan keterbatasan. Setiap sitasi harus mendukung klaim terkait; pengulangan saja tidak membuktikan kesalahan maupun kualitas.",
+      "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 48"
+    },
+    "ur": {
+      "q": "ایک ہی حوالہ کئی مرتبہ کیوں آتا ہے؟",
+      "a": "ایک کام تصور، طریقۂ اثر، طریقہ کار کے انتخاب اور حد جیسے مختلف پہلوؤں کی بنیاد ہو سکتا ہے۔ ہر حوالہ متعلقہ دعوے کی تائید کرے؛ تکرار تنہا نہ غلطی ثابت کرتی ہے نہ معیار۔",
+      "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 48"
+    }
+  }
+});
