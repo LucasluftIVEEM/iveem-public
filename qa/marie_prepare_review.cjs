@@ -2,8 +2,9 @@
 // A review-only artifact; never publishes or runs visitor input through a model.
 const fs=require("node:fs"),vm=require("node:vm"),crypto=require("node:crypto"),path=require("node:path"),assert=require("node:assert/strict");
 const w={},ctx=vm.createContext({window:w});
-for(const f of ["assets/marie-repertorio.js","assets/marie-banca.js","assets/marie-i18n.js"])vm.runInContext(fs.readFileSync(f,"utf8"),ctx,{filename:f});
+for(const f of ["assets/marie-repertorio.js","assets/marie-banca.js","assets/marie-i18n.js","assets/iveem-native-i18n.js"])vm.runInContext(fs.readFileSync(f,"utf8"),ctx,{filename:f});
 const baseLocales=["en-US","es","fr","zh","hi","ar","bn","id","ur"],locales=["pt-PT",...baseLocales,"en-GB"];
+const localized=(s,l)=>l==="pt-PT"?w.IVEEM_NATIVE_I18N[s]?.[1]:l.startsWith("en-")?w.IVEEM_NATIVE_I18N[s]?.[0]:w.IVEEM_NATIVE_EXTRA[s]?.[l];
 const originals=[...w.IVEEM_MARIE_REPERTOIRE,...w.IVEEM_DEFENSE_FAQ];
 const hash=s=>crypto.createHash("sha256").update(s,"utf8").digest("hex");
 function tokens(s,re){return (s.match(re)||[]).sort().join("|");}
@@ -43,7 +44,7 @@ for(const locale of locales){
   const fields={};
   const add=(name,source,existing)=>{if(typeof source!=="string"||!source)return;const field=reviewField(source,existing,draftMap.get(source.trim()),regional);fields[name]=field;counts[field.status]=(counts[field.status]||0)+1;};
   for(const k of ["q","a","objection","source"])add(k,r[k],approved[k]);
-  r.aliases.forEach((source,i)=>add("alias_"+(i+1),source,null));
+  r.aliases.forEach((source,i)=>add("alias_"+(i+1),source,localized(source,locale)));
   return {id:r.id,href:r.href||"#metodologia",fields};
  });
  summary.locales[locale]={fields:counts,recordsWithNativeAnswer:records.filter(r=>r.fields.a?.status==="native_existing").length,recordsWithoutNativeAnswer:records.filter(r=>r.fields.a?.status!=="native_existing").length};

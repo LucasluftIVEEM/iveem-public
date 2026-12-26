@@ -8,20 +8,22 @@ const locales=["pt-PT","en-US","en-GB","es","fr","zh","hi","ar","bn","id","ur"];
 const faq=[...fs.readFileSync("perguntas/index.html","utf8").matchAll(/<details class="faq-item" data-faq-id="faq-(\d+)"><summary>([^<]+)<\/summary><p>([^<]+)<\/p>/g)];
 assert.equal(faq.length,100);
 assert.equal(new Set(orig.map(r=>r.id)).size,orig.length);
-const tr=(s,l)=>l==="pt-PT"?w.IVEEM_NATIVE_I18N[s]?.[1]??s:l.startsWith("en-")?w.IVEEM_NATIVE_I18N[s]?.[0]??s:w.IVEEM_NATIVE_EXTRA[s]?.[l]??s;
+const localized=(s,l)=>l==="pt-PT"?w.IVEEM_NATIVE_I18N[s]?.[1]:l.startsWith("en-")?w.IVEEM_NATIVE_I18N[s]?.[0]:w.IVEEM_NATIVE_EXTRA[s]?.[l];
+const tr=(s,l)=>localized(s,l)??s;
 const known=new Set(orig.map(r=>r.id));
 for(const id of Object.keys(w.IVEEM_MARIE_LOCAL_RECORDS))assert.ok(known.has(id),"Unknown ID "+id);
 const originalFormulations=new Set([...faq.map(r=>r[2]),...orig.flatMap(r=>[r.q,...r.aliases])].map(s=>m.norm(s,"pt-BR")));
 const report={kind:"native_catalog_coverage_not_certification",originalFormulations:originalFormulations.size,baseAnswers:faq.length+orig.length,locales:{}};
 for(const l of locales){
  const rows=faq.map(r=>({id:"faq-"+r[1],q:tr(r[2],l),a:tr(r[3],l),phrases:[tr(r[2],l),r[2]]}));
- const missing=[],aliasMissing=[];let specialized=0,translatedAliases=0,aliasTotal=0;
+ const missing=[],aliasMissing=[],aliasChecks=[];let specialized=0,translatedAliases=0,aliasTotal=0;
  for(const r of orig){
   const v=m.record(r.id,l);
   aliasTotal+=r.aliases.length;
-  // A source-language alias is not counted as a localized alias.
+  // Count explicit native catalog entries, including legitimate unchanged technical terms.
   for(const s of r.aliases){
-   if(tr(s,l)!==s)translatedAliases++;else aliasMissing.push({id:r.id,alias:s});
+   const value=localized(s,l);
+   if(typeof value==="string"&&value.trim()){translatedAliases++;aliasChecks.push({id:r.id,alias:s,value});}else aliasMissing.push({id:r.id,alias:s});
   }
   if(!v?.q||!v?.a){missing.push(r.id);continue;}
   if(r.id.startsWith("M"))assert.ok(v.objection,"Missing counterpoint "+r.id+" "+l);
@@ -37,11 +39,13 @@ for(const l of locales){
   else if(hit.kind==="suggest"&&hit.entries.some(x=>x.id===e.id))ambiguous++;
   else assert.fail("Unreachable canonical question "+l+" "+e.id);
  }
- report.locales[l]={nativeBaseAnswers:rows.length,specialized,exact,ambiguous,missing,translatedAliases,aliasTotal,aliasMissing};
+ let aliasExact=0,aliasAmbiguous=0;const aliasUnreachable=[];
+ for(const a of aliasChecks){const hit=m.match(a.value,rows,l);if(hit.kind==="exact"&&hit.entry.id===a.id)aliasExact++;else if(hit.kind==="suggest"&&hit.entries.some(x=>x.id===a.id))aliasAmbiguous++;else aliasUnreachable.push({id:a.id,alias:a.alias});}
+ report.locales[l]={nativeBaseAnswers:rows.length,specialized,exact,ambiguous,missing,translatedAliases,aliasTotal,aliasMissing,aliasExact,aliasAmbiguous,aliasUnreachable};
 }
-const complete=Object.values(report.locales).every(r=>r.missing.length===0&&r.aliasMissing.length===0);
+const complete=Object.values(report.locales).every(r=>r.missing.length===0&&r.aliasMissing.length===0&&r.aliasUnreachable.length===0);
 report.completeCatalog=complete;
 fs.mkdirSync("marie-coverage",{recursive:true});
 fs.writeFileSync("marie-coverage/report.json",JSON.stringify(report,null,2)+"\n");
-console.log(JSON.stringify({originalFormulations:report.originalFormulations,baseAnswers:report.baseAnswers,completeCatalog:complete,locales:Object.fromEntries(Object.entries(report.locales).map(([l,r])=>[l,{nativeBaseAnswers:r.nativeBaseAnswers,missing:r.missing.length,exact:r.exact,ambiguous:r.ambiguous,translatedAliases:r.translatedAliases,aliasTotal:r.aliasTotal}]))},null,2));
+console.log(JSON.stringify({originalFormulations:report.originalFormulations,baseAnswers:report.baseAnswers,completeCatalog:complete,locales:Object.fromEntries(Object.entries(report.locales).map(([l,r])=>[l,{nativeBaseAnswers:r.nativeBaseAnswers,missing:r.missing.length,exact:r.exact,ambiguous:r.ambiguous,translatedAliases:r.translatedAliases,aliasTotal:r.aliasTotal,aliasExact:r.aliasExact,aliasAmbiguous:r.aliasAmbiguous,aliasUnreachable:r.aliasUnreachable.length}]))},null,2));
 if(process.argv.includes("--require-complete"))assert.ok(complete,"Native catalog is incomplete; do not remove the partial-translation notice");

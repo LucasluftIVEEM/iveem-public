@@ -6,7 +6,7 @@ This report measures native source-catalog coverage, not independent linguistic 
 - Original public FAQ: 100.
 - Distinct normalized original formulations (including aliases): 1001.
 - All 257 specialized canonical question/answer records and all 100 public FAQ are now available in each non-original locale. The GitHub Actions local coverage audit for commit `c605c30adb2603df662d6d6b18b0a6d9bd7d3858` found 357 exact canonical matches and zero missing or ambiguous canonical records per locale.
-- 645 original alias entries per locale remain to be explicitly translated/reviewed; source-language aliases are recognized, but not counted as native localized aliases. The browser translator is an optional local fallback, not a guarantee of native matching.
+- After the canonical audit above, 50 of 645 original alias entries (defense B51–B70) were added explicitly to each locale catalog, including terms legitimately unchanged across languages. 595 entries per locale still need localization. The JSON below is the historical canonical audit, not the post-alias audit. The updated audit distinguishes explicit catalog coverage from exact or ambiguous matches; consult its latest workflow logs. The browser translator is an optional local fallback, not a guarantee of native matching.
 
 ```json
 {
