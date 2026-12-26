@@ -21,7 +21,8 @@ let control,note,status,applyButton,external,choice,summary,warning,capability="
 const nativeLocales=new Set(Object.keys(languages).filter(l=>l!==source));
 const nativeAttributes=new Map();
 let nativeObserver=null,nativeScheduled=false;
-function nativeText(raw,locale){
+function nativeText(raw,locale,depth=0){
+ if(depth>4)return null;
  const key=raw.trim(),hit=window.IVEEM_NATIVE_I18N?.[key],english=locale==="en-US"||locale==="en-GB";
  let value=english?hit?.[0]:locale==="pt-PT"?hit?.[1]:window.IVEEM_NATIVE_EXTRA?.[key]?.[locale];
  if(value===undefined){
@@ -32,7 +33,10 @@ function nativeText(raw,locale){
     if(!title)continue;value=title+" · "+m[2];
    }else{
     const local=english?template:window.IVEEM_LOCALIZED_PATTERNS?.[pattern]?.[locale];if(!local)continue;
-    value=local.replace(/\{(\d+)\}/g,(_,n)=>m[Number(n)]);
+    const parts={};let missing=false;
+    if(Array.isArray(kind))for(const n of kind){const translated=nativeText(m[n],locale,depth+1);if(translated===null){missing=true;break;}parts[n]=translated;}
+    if(missing)continue;
+    value=local.replace(/\{(\d+)\}/g,(_,n)=>parts[Number(n)]??m[Number(n)]);
    }break;
   }
  }

@@ -11,6 +11,7 @@ on:
       - 'portal.js'
       - 'qa/marie_i18n.cjs'
       - 'qa/marie_coverage.cjs'
+      - 'qa/site_i18n.cjs'
       - 'perguntas/index.html'
       - '.github/workflows/marie-i18n.yml'
   workflow_dispatch:
@@ -30,7 +31,8 @@ jobs:
       - run: node --check assets/iveem-language.js
       - run: node --check portal.js
       - run: node qa/marie_i18n.cjs
-      - run: node qa/marie_coverage.cjs
+      - run: node qa/marie_coverage.cjs --require-complete
+      - run: node qa/site_i18n.cjs
       - uses: actions/upload-artifact@v4
         with:
           name: marie-native-coverage

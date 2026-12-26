@@ -23462,3 +23462,261 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "یہ بحران کا احتمال، غربت کا پیمانہ، حکومت کے معیار کی درجہ بندی یا معیشت کو اچھی یا بری قرار دینے کی درجہ بندی نہیں۔"
   }
 });
+
+// Native, anchored dynamic templates for consultation results; listed captures are themselves catalog entries.
+window.IVEEM_NATIVE_PATTERNS.unshift(...[
+  [
+    "^A consulta apresenta os resultados de (.+?)\\. A escala vai de 0 a 1: valores maiores representam maior vulnerabilidade medida, não uma porcentagem de risco\\.$",
+    "The query presents the results for {1}. The scale ranges from 0 to 1: higher values represent greater measured vulnerability, not a risk percentage."
+  ],
+  [
+    "^(.+?) · (.+?)–(.+?) · (.+?) anos selecionados\\. Médias, extremos e diferenças entre os anos inicial e final, quando disponíveis\\.$",
+    "{1} · {2}–{3} · {4} selected years. Means, extremes and differences between the first and last years, where available."
+  ],
+  [
+    "^HHI médio implícito: (.+?)\\. É a média dos HHI anuais implícitos, não a concentração calculada sobre o emprego somado do período\\.$",
+    "Implied mean HHI: {1}. This is the mean of the implied annual HHIs, not concentration calculated using total employment pooled over the period."
+  ],
+  [
+    "^Autonomia tributária implícita média: (.+?)%\\. É a média das razões anuais implícitas, não a razão entre receitas somadas\\.$",
+    "Mean implied tax autonomy: {1}%. It is the mean of the implied annual ratios, not the ratio between pooled revenues."
+  ],
+  [
+    "^Participação média implícita nas divisões sofisticadas: (.+?)% dos vínculos elegíveis por ano\\. Não é uma participação calculada sobre vínculos somados\\.$",
+    "Mean implied share in sophisticated divisions: {1}% of eligible employment relationships per year. It is not a share calculated from pooled employment relationships."
+  ],
+  [
+    "^Entre os dois anos, o escore aumentou, indicando (.+?) no ano final em relação ao inicial\\.$",
+    "Between the two years, the score increased, indicating {1} in the final year relative to the initial year.",
+    [
+      1
+    ]
+  ],
+  [
+    "^Entre os dois anos, o escore diminuiu, indicando (.+?) no ano final em relação ao inicial\\.$",
+    "Between the two years, the score decreased, indicating {1} in the final year relative to the initial year.",
+    [
+      1
+    ]
+  ],
+  [
+    "^(.+?): (.+?) → (.+?): (.+?)\\. Diferença: (.+?) ponto do índice\\. (.+?)$",
+    "{1}: {2} → {3}: {4}. Difference: {5} index points. {6}",
+    [
+      6
+    ]
+  ],
+  [
+    "^A comparação entre (.+?) e (.+?) não está disponível porque pelo menos uma das pontas não tem escore\\. Não foi substituída por outro ano\\.$",
+    "The comparison between {1} and {2} is unavailable because at least one endpoint has no score. No other year was substituted."
+  ],
+  [
+    "^Comparação de (.+?) \\(A\\) com (.+?) \\(B\\)\\. Valores positivos indicam aumento do escore; negativos indicam redução em B em relação a A\\.$",
+    "Comparison of {1} (A) with {2} (B). Positive values indicate an increase in the score; negative values indicate a decrease in B relative to A."
+  ],
+  [
+    "^(.+?): comparação indisponível; ausência não equivale a zero\\.$",
+    "{1}: comparison unavailable; missing values are not zero.",
+    [
+      1
+    ]
+  ],
+  [
+    "^Comparação de escores de (.+?) e (.+?)\\. Os anos da comparação são independentes do intervalo do gráfico; diferenças não são taxas de crescimento\\.$",
+    "Comparison of scores for {1} and {2}. The comparison years are independent of the chart interval; differences are not growth rates."
+  ],
+  [
+    "^Escore: (.+?) · mediana: (.+?)$",
+    "Score: {1} · median: {2}"
+  ],
+  [
+    "^Possibilidades de ação orientadas pelos indicadores selecionados em (.+?)\\. Os dados são históricos; confirme a situação atual antes de agir\\.$",
+    "Possible actions informed by the indicators selected for {1}. The data are historical; confirm the current situation before acting."
+  ],
+  [
+    "^Resultados de (.+?): média e mediana dos municípios com escore disponível\\.$",
+    "Results for {1}: mean and median of municipalities with available scores."
+  ],
+  [
+    "^Período (.+?)–(.+?): médias das médias anuais, com peso igual para cada ano, e diferença entre os anos inicial e final\\.$",
+    "Period {1}–{2}: means of the annual means, weighting each year equally, and the difference between the first and last years."
+  ]
+]);
+Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
+  "^A consulta apresenta os resultados de (.+?)\\. A escala vai de 0 a 1: valores maiores representam maior vulnerabilidade medida, não uma porcentagem de risco\\.$": {
+    "pt-PT": "A consulta apresenta os resultados de {1}. A escala vai de 0 a 1: valores mais elevados representam maior vulnerabilidade medida, não uma percentagem de risco.",
+    "es": "La consulta presenta los resultados de {1}. La escala va de 0 a 1: valores mayores representan mayor vulnerabilidad medida, no un porcentaje de riesgo.",
+    "fr": "La consultation présente les résultats de {1}. L’échelle va de 0 à 1 : les valeurs élevées représentent une vulnérabilité mesurée plus forte, non un pourcentage de risque.",
+    "zh": "查询显示{1}年的结果。量表范围为0至1：数值越高表示测得的脆弱性越高，而非风险百分比。",
+    "hi": "परामर्श {1} के परिणाम दिखाता है। पैमाना 0 से 1 तक है: अधिक मान अधिक मापी गई भेद्यता दर्शाते हैं, जोखिम का प्रतिशत नहीं।",
+    "ar": "يعرض الاستعلام نتائج {1}. يمتد المقياس من 0 إلى 1: تدل القيم الأعلى على هشاشة مقاسة أكبر، لا نسبة مئوية للمخاطر.",
+    "bn": "অনুসন্ধানে {1} সালের ফল দেখানো হয়। স্কেল 0 থেকে 1: বেশি মান পরিমাপিত ভঙ্গুরতা বেশি বোঝায়, ঝুঁকির শতাংশ নয়।",
+    "id": "Konsultasi menyajikan hasil {1}. Skala 0 hingga 1: nilai lebih tinggi menunjukkan kerentanan terukur lebih tinggi, bukan persentase risiko.",
+    "ur": "استفسار {1} کے نتائج پیش کرتا ہے۔ پیمانہ 0 سے 1 تک ہے: زیادہ اقدار زیادہ پیمائش شدہ کمزوری بتاتی ہیں، خطرے کا فیصد نہیں۔"
+  },
+  "^(.+?) · (.+?)–(.+?) · (.+?) anos selecionados\\. Médias, extremos e diferenças entre os anos inicial e final, quando disponíveis\\.$": {
+    "pt-PT": "{1} · {2}–{3} · {4} anos seleccionados. Médias, extremos e diferenças entre os anos inicial e final, quando disponíveis.",
+    "es": "{1} · {2}–{3} · {4} años seleccionados. Medias, extremos y diferencias entre los años inicial y final, cuando estén disponibles.",
+    "fr": "{1} · {2}–{3} · {4} années sélectionnées. Moyennes, extrêmes et écarts entre les années initiale et finale, lorsque disponibles.",
+    "zh": "{1} · {2}–{3} · 已选择{4}年。展示可用的平均值、极值及起止年份差异。",
+    "hi": "{1} · {2}–{3} · {4} चुने वर्ष। उपलब्ध होने पर औसत, चरम मान और आरंभ व अंत के वर्षों के अंतर।",
+    "ar": "{1} · {2}–{3} · {4} سنوات مختارة. المتوسطات والقيم القصوى والفروق بين السنتين الأولى والأخيرة عند توفرها.",
+    "bn": "{1} · {2}–{3} · {4} নির্বাচিত বছর। উপলব্ধ হলে গড়, চরম মান ও শুরু-শেষ বছরের পার্থক্য।",
+    "id": "{1} · {2}–{3} · {4} tahun dipilih. Rata-rata, ekstrem dan selisih antara tahun awal dan akhir, jika tersedia.",
+    "ur": "{1} · {2}–{3} · {4} منتخب سال۔ دستیاب ہونے پر اوسط، انتہائی اقدار اور ابتدائی و آخری سال کے فرق۔"
+  },
+  "^HHI médio implícito: (.+?)\\. É a média dos HHI anuais implícitos, não a concentração calculada sobre o emprego somado do período\\.$": {
+    "pt-PT": "HHI médio implícito: {1}. É a média dos HHI anuais implícitos, não a concentração calculada sobre o emprego somado no período.",
+    "es": "HHI medio implícito: {1}. Es la media de los HHI anuales implícitos, no la concentración calculada sobre el empleo acumulado del periodo.",
+    "fr": "HHI moyen implicite : {1}. C’est la moyenne des HHI annuels implicites, non la concentration calculée sur les emplois cumulés de la période.",
+    "zh": "隐含HHI平均值：{1}。这是年度隐含HHI的平均值，而非按期间就业汇总数计算的集中度。",
+    "hi": "निहित औसत HHI: {1}। यह वार्षिक निहित HHI का औसत है, अवधि के कुल रोजगार पर गणित संकेंद्रण नहीं।",
+    "ar": "متوسط HHI الضمني: {1}. هو متوسط HHI السنوي الضمني، لا التركز المحسوب على مجموع العمالة للفترة.",
+    "bn": "অন্তর্নিহিত গড় HHI: {1}। এটি বার্ষিক অন্তর্নিহিত HHI-এর গড়, সময়কালের মোট কর্মসংস্থানের ওপর গণিত কেন্দ্রীভবন নয়।",
+    "id": "Rata-rata HHI implisit: {1}. Ini rata-rata HHI tahunan implisit, bukan konsentrasi yang dihitung dari jumlah pekerjaan sepanjang periode.",
+    "ur": "ضمنی اوسط HHI: {1}۔ یہ سالانہ ضمنی HHI کا اوسط ہے، مدت کے مجموعی روزگار سے حساب کردہ ارتکاز نہیں۔"
+  },
+  "^Autonomia tributária implícita média: (.+?)%\\. É a média das razões anuais implícitas, não a razão entre receitas somadas\\.$": {
+    "pt-PT": "Autonomia tributária implícita média: {1}%. É a média dos rácios anuais implícitos, não o rácio entre receitas somadas.",
+    "es": "Autonomía tributaria implícita media: {1}%. Es la media de las razones anuales implícitas, no la razón entre ingresos acumulados.",
+    "fr": "Autonomie fiscale implicite moyenne : {1} %. C’est la moyenne des ratios annuels implicites, non le ratio des recettes cumulées.",
+    "zh": "平均隐含税收自主权：{1}%。这是年度隐含比率的平均值，而非汇总收入之间的比率。",
+    "hi": "औसत निहित कर स्वायत्तता: {1}%। यह वार्षिक निहित अनुपातों का औसत है, संचित राजस्व का अनुपात नहीं।",
+    "ar": "متوسط الاستقلال الضريبي الضمني: {1}%. هو متوسط النسب السنوية الضمنية، لا نسبة الإيرادات المجمعة.",
+    "bn": "গড় অন্তর্নিহিত কর স্বায়ত্তশাসন: {1}%। এটি বার্ষিক অন্তর্নিহিত অনুপাতের গড়, সমষ্টিকৃত রাজস্বের অনুপাত নয়।",
+    "id": "Rata-rata otonomi pajak implisit: {1}%. Ini rata-rata rasio tahunan implisit, bukan rasio pendapatan yang dijumlahkan.",
+    "ur": "اوسط ضمنی ٹیکس خودمختاری: {1}%۔ یہ سالانہ ضمنی نسبتوں کا اوسط ہے، مجموعی آمدنیوں کی نسبت نہیں۔"
+  },
+  "^Participação média implícita nas divisões sofisticadas: (.+?)% dos vínculos elegíveis por ano\\. Não é uma participação calculada sobre vínculos somados\\.$": {
+    "pt-PT": "Participação média implícita nas divisões sofisticadas: {1}% dos vínculos elegíveis por ano. Não é uma participação calculada sobre vínculos somados.",
+    "es": "Participación media implícita en las divisiones sofisticadas: {1}% de las relaciones laborales elegibles por año. No es una proporción calculada sobre relaciones laborales acumuladas.",
+    "fr": "Part moyenne implicite dans les divisions sophistiquées : {1} % des liens d’emploi admissibles par an. Ce n’est pas une part calculée sur les liens cumulés.",
+    "zh": "高复杂程度行业的平均隐含占比：每年合格就业关系的{1}%。这并非根据汇总就业关系计算的占比。",
+    "hi": "परिष्कृत प्रभागों में औसत निहित हिस्सा: प्रति वर्ष पात्र रोजगार संबंधों का {1}%। यह संचित रोजगार संबंधों पर गणित हिस्सा नहीं।",
+    "ar": "متوسط الحصة الضمنية في الأقسام المتطورة: {1}% من علاقات العمل المؤهلة سنوياً. ليست حصة محسوبة على العلاقات المجمعة.",
+    "bn": "পরিশীলিত বিভাগের গড় অন্তর্নিহিত অংশ: বছরে যোগ্য কর্মসংস্থান সম্পর্কের {1}%। এটি সমষ্টিকৃত সম্পর্কের ওপর গণিত অংশ নয়।",
+    "id": "Rata-rata pangsa implisit dalam divisi canggih: {1}% hubungan kerja yang memenuhi syarat per tahun. Ini bukan pangsa yang dihitung atas hubungan kerja yang dijumlahkan.",
+    "ur": "نفیس ڈویژنوں میں اوسط ضمنی حصہ: سالانہ اہل ملازمتی تعلقات کا {1}%۔ یہ مجموعی تعلقات سے حساب کردہ حصہ نہیں۔"
+  },
+  "^Entre os dois anos, o escore aumentou, indicando (.+?) no ano final em relação ao inicial\\.$": {
+    "pt-PT": "Entre os dois anos, a pontuação aumentou, indicando {1} no ano final em relação ao inicial.",
+    "es": "Entre los dos años, la puntuación aumentó, indicando {1} en el año final respecto al inicial.",
+    "fr": "Entre les deux années, le score a augmenté, indiquant {1} durant l’année finale par rapport à l’année initiale.",
+    "zh": "两年之间得分上升，意味着末年相较于初年：{1}。",
+    "hi": "दो वर्षों के बीच स्कोर बढ़ा, जो अंतिम वर्ष की प्रारंभिक वर्ष से तुलना में {1} दर्शाता है।",
+    "ar": "بين السنتين ارتفعت الدرجة، مما يشير إلى {1} في السنة الأخيرة مقارنة بالأولى.",
+    "bn": "দুই বছরের মধ্যে স্কোর বেড়েছে, যা শুরুর বছরের তুলনায় শেষ বছরে {1} নির্দেশ করে।",
+    "id": "Antara kedua tahun, skor meningkat, menunjukkan {1} pada tahun akhir dibandingkan tahun awal.",
+    "ur": "دونوں سالوں کے درمیان اسکور بڑھا، جو ابتدائی سال کے مقابلے میں آخری سال میں {1} بتاتا ہے۔"
+  },
+  "^Entre os dois anos, o escore diminuiu, indicando (.+?) no ano final em relação ao inicial\\.$": {
+    "pt-PT": "Entre os dois anos, a pontuação diminuiu, indicando {1} no ano final em relação ao inicial.",
+    "es": "Entre los dos años, la puntuación disminuyó, indicando {1} en el año final respecto al inicial.",
+    "fr": "Entre les deux années, le score a diminué, indiquant {1} durant l’année finale par rapport à l’année initiale.",
+    "zh": "两年之间得分下降，意味着末年相较于初年：{1}。",
+    "hi": "दो वर्षों के बीच स्कोर घटा, जो अंतिम वर्ष की प्रारंभिक वर्ष से तुलना में {1} दर्शाता है।",
+    "ar": "بين السنتين انخفضت الدرجة، مما يشير إلى {1} في السنة الأخيرة مقارنة بالأولى.",
+    "bn": "দুই বছরের মধ্যে স্কোর কমেছে, যা শুরুর বছরের তুলনায় শেষ বছরে {1} নির্দেশ করে।",
+    "id": "Antara kedua tahun, skor menurun, menunjukkan {1} pada tahun akhir dibandingkan tahun awal.",
+    "ur": "دونوں سالوں کے درمیان اسکور گھٹا، جو ابتدائی سال کے مقابلے میں آخری سال میں {1} بتاتا ہے۔"
+  },
+  "^(.+?): (.+?) → (.+?): (.+?)\\. Diferença: (.+?) ponto do índice\\. (.+?)$": {
+    "pt-PT": "{1}: {2} → {3}: {4}. Diferença: {5} ponto do índice. {6}",
+    "es": "{1}: {2} → {3}: {4}. Diferencia: {5} puntos del índice. {6}",
+    "fr": "{1} : {2} → {3} : {4}. Écart : {5} points d’indice. {6}",
+    "zh": "{1}：{2} → {3}：{4}。差异：{5}指数点。{6}",
+    "hi": "{1}: {2} → {3}: {4}। अंतर: {5} सूचकांक अंक। {6}",
+    "ar": "{1}: {2} → {3}: {4}. الفرق: {5} نقطة مؤشر. {6}",
+    "bn": "{1}: {2} → {3}: {4}। পার্থক্য: {5} সূচক পয়েন্ট। {6}",
+    "id": "{1}: {2} → {3}: {4}. Selisih: {5} poin indeks. {6}",
+    "ur": "{1}: {2} → {3}: {4}۔ فرق: {5} اشاریہ پوائنٹس۔ {6}"
+  },
+  "^A comparação entre (.+?) e (.+?) não está disponível porque pelo menos uma das pontas não tem escore\\. Não foi substituída por outro ano\\.$": {
+    "pt-PT": "A comparação entre {1} e {2} não está disponível porque pelo menos um dos extremos não tem pontuação. Não foi substituído por outro ano.",
+    "es": "La comparación entre {1} y {2} no está disponible porque al menos uno de los extremos no tiene puntuación. No se sustituyó por otro año.",
+    "fr": "La comparaison entre {1} et {2} est indisponible, car au moins une borne n’a pas de score. Aucune autre année ne l’a remplacée.",
+    "zh": "无法比较{1}年与{2}年，因为至少一个端点缺少得分。未使用其他年份替代。",
+    "hi": "{1} और {2} के बीच तुलना उपलब्ध नहीं है क्योंकि कम से कम एक सिरे का स्कोर नहीं है। किसी दूसरे वर्ष से प्रतिस्थापन नहीं किया गया।",
+    "ar": "لا تتاح المقارنة بين {1} و{2} لأن إحدى النقطتين على الأقل بلا درجة. لم تستبدل بسنة أخرى.",
+    "bn": "{1} ও {2} সালের তুলনা সম্ভব নয়, কারণ অন্তত এক প্রান্তে স্কোর নেই। অন্য বছর দিয়ে প্রতিস্থাপন করা হয়নি।",
+    "id": "Perbandingan antara {1} dan {2} tidak tersedia karena sedikitnya satu titik akhir tidak memiliki skor. Tidak diganti dengan tahun lain.",
+    "ur": "{1} اور {2} کا موازنہ دستیاب نہیں کیونکہ کم از کم ایک سرے پر اسکور نہیں۔ کسی دوسرے سال سے تبدیل نہیں کیا گیا۔"
+  },
+  "^Comparação de (.+?) \\(A\\) com (.+?) \\(B\\)\\. Valores positivos indicam aumento do escore; negativos indicam redução em B em relação a A\\.$": {
+    "pt-PT": "Comparação de {1} (A) com {2} (B). Valores positivos indicam aumento da pontuação; negativos indicam redução em B face a A.",
+    "es": "Comparación de {1} (A) con {2} (B). Los valores positivos indican aumento de la puntuación; los negativos indican reducción en B respecto a A.",
+    "fr": "Comparaison de {1} (A) avec {2} (B). Les valeurs positives indiquent une hausse du score ; les valeurs négatives une baisse en B par rapport à A.",
+    "zh": "比较{1}年（A）与{2}年（B）。正值表示B相较A得分上升；负值表示下降。",
+    "hi": "{1} (A) की {2} (B) से तुलना। धनात्मक मान स्कोर वृद्धि और ऋणात्मक मान A की तुलना में B में कमी दिखाते हैं।",
+    "ar": "مقارنة {1} (A) بـ {2} (B). تشير القيم الموجبة إلى ارتفاع الدرجة والسالبة إلى انخفاض B مقارنة بـ A.",
+    "bn": "{1} (A)-এর সঙ্গে {2} (B)-এর তুলনা। ধনাত্মক মান স্কোর বৃদ্ধি এবং ঋণাত্মক মান A-এর তুলনায় B-তে হ্রাস নির্দেশ করে।",
+    "id": "Perbandingan {1} (A) dengan {2} (B). Nilai positif menunjukkan kenaikan skor; negatif menunjukkan penurunan B relatif terhadap A.",
+    "ur": "{1} (A) کا {2} (B) سے موازنہ۔ مثبت اقدار اسکور میں اضافہ، منفی اقدار A کے مقابلے میں B میں کمی بتاتی ہیں۔"
+  },
+  "^(.+?): comparação indisponível; ausência não equivale a zero\\.$": {
+    "pt-PT": "{1}: comparação indisponível; a ausência de dados não equivale a zero.",
+    "es": "{1}: comparación no disponible; la ausencia no equivale a cero.",
+    "fr": "{1} : comparaison indisponible ; une valeur manquante n’est pas zéro.",
+    "zh": "{1}：无法比较；缺失值不等于零。",
+    "hi": "{1}: तुलना अनुपलब्ध; अनुपलब्ध मान शून्य नहीं है।",
+    "ar": "{1}: المقارنة غير متاحة؛ القيمة المفقودة ليست صفراً.",
+    "bn": "{1}: তুলনা অনুপলব্ধ; অনুপস্থিত মান শূন্য নয়।",
+    "id": "{1}: perbandingan tidak tersedia; nilai hilang bukan nol.",
+    "ur": "{1}: موازنہ دستیاب نہیں؛ گم شدہ قدر صفر نہیں۔"
+  },
+  "^Comparação de escores de (.+?) e (.+?)\\. Os anos da comparação são independentes do intervalo do gráfico; diferenças não são taxas de crescimento\\.$": {
+    "pt-PT": "Comparação das pontuações de {1} e {2}. Os anos da comparação são independentes do intervalo do gráfico; as diferenças não são taxas de crescimento.",
+    "es": "Comparación de puntuaciones de {1} y {2}. Los años de comparación son independientes del intervalo del gráfico; las diferencias no son tasas de crecimiento.",
+    "fr": "Comparaison des scores de {1} et {2}. Les années comparées sont indépendantes de l’intervalle du graphique ; les écarts ne sont pas des taux de croissance.",
+    "zh": "比较{1}年与{2}年的得分。比较年份独立于图表区间；差异并非增长率。",
+    "hi": "{1} और {2} के स्कोर की तुलना। तुलना के वर्ष चार्ट की अवधि से स्वतंत्र हैं; अंतर वृद्धि दर नहीं हैं।",
+    "ar": "مقارنة درجات {1} و{2}. سنوات المقارنة مستقلة عن فترة الرسم؛ الفروق ليست معدلات نمو.",
+    "bn": "{1} ও {2} সালের স্কোরের তুলনা। তুলনার বছর চার্টের সময়সীমা থেকে স্বাধীন; পার্থক্য প্রবৃদ্ধির হার নয়।",
+    "id": "Perbandingan skor {1} dan {2}. Tahun perbandingan independen dari interval grafik; selisih bukan laju pertumbuhan.",
+    "ur": "{1} اور {2} کے اسکور کا موازنہ۔ موازنے کے سال چارٹ کی مدت سے آزاد ہیں؛ فرق شرح نمو نہیں۔"
+  },
+  "^Escore: (.+?) · mediana: (.+?)$": {
+    "pt-PT": "Pontuação: {1} · mediana: {2}",
+    "es": "Puntuación: {1} · mediana: {2}",
+    "fr": "Score : {1} · médiane : {2}",
+    "zh": "得分：{1} · 中位数：{2}",
+    "hi": "स्कोर: {1} · माध्यिका: {2}",
+    "ar": "الدرجة: {1} · الوسيط: {2}",
+    "bn": "স্কোর: {1} · মধ্যক: {2}",
+    "id": "Skor: {1} · median: {2}",
+    "ur": "اسکور: {1} · میڈین: {2}"
+  },
+  "^Possibilidades de ação orientadas pelos indicadores selecionados em (.+?)\\. Os dados são históricos; confirme a situação atual antes de agir\\.$": {
+    "pt-PT": "Possibilidades de acção orientadas pelos indicadores seleccionados em {1}. Os dados são históricos; confirme a situação actual antes de agir.",
+    "es": "Posibilidades de acción orientadas por los indicadores seleccionados en {1}. Los datos son históricos; confirme la situación actual antes de actuar.",
+    "fr": "Possibilités d’action éclairées par les indicateurs sélectionnés pour {1}. Les données sont historiques ; confirmez la situation actuelle avant d’agir.",
+    "zh": "根据{1}年所选指标提出可能的行动方向。数据为历史数据；行动前请确认当前情况。",
+    "hi": "{1} के चुने संकेतकों द्वारा निर्देशित संभावित कार्रवाई। डेटा ऐतिहासिक है; कार्रवाई से पहले वर्तमान स्थिति की पुष्टि करें।",
+    "ar": "إمكانات للعمل تسترشد بالمؤشرات المختارة في {1}. البيانات تاريخية؛ تحقق من الوضع الحالي قبل اتخاذ إجراء.",
+    "bn": "{1}-এর নির্বাচিত সূচকের ভিত্তিতে সম্ভাব্য পদক্ষেপ। উপাত্ত ঐতিহাসিক; পদক্ষেপের আগে বর্তমান পরিস্থিতি যাচাই করুন।",
+    "id": "Kemungkinan tindakan berdasarkan indikator terpilih pada {1}. Data bersifat historis; konfirmasi situasi saat ini sebelum bertindak.",
+    "ur": "{1} کے منتخب اشاریوں سے رہنمائی یافتہ ممکنہ اقدامات۔ ڈیٹا تاریخی ہے؛ عمل سے پہلے موجودہ صورت حال کی تصدیق کریں۔"
+  },
+  "^Resultados de (.+?): média e mediana dos municípios com escore disponível\\.$": {
+    "pt-PT": "Resultados de {1}: média e mediana dos municípios com pontuação disponível.",
+    "es": "Resultados de {1}: media y mediana de los municipios con puntuación disponible.",
+    "fr": "Résultats de {1} : moyenne et médiane des communes ayant un score disponible.",
+    "zh": "{1}年结果：有可用得分市镇的平均值及中位数。",
+    "hi": "{1} के परिणाम: उपलब्ध स्कोर वाली नगरपालिकाओं का औसत और माध्यिका।",
+    "ar": "نتائج {1}: المتوسط والوسيط للبلديات ذات الدرجات المتاحة.",
+    "bn": "{1} সালের ফল: উপলব্ধ স্কোরযুক্ত পৌরসভার গড় ও মধ্যক।",
+    "id": "Hasil {1}: rata-rata dan median munisipalitas dengan skor tersedia.",
+    "ur": "{1} کے نتائج: دستیاب اسکور والی بلدیات کا اوسط اور میڈین۔"
+  },
+  "^Período (.+?)–(.+?): médias das médias anuais, com peso igual para cada ano, e diferença entre os anos inicial e final\\.$": {
+    "pt-PT": "Período {1}–{2}: médias das médias anuais, com peso igual para cada ano, e diferença entre os anos inicial e final.",
+    "es": "Periodo {1}–{2}: medias de las medias anuales, con igual peso para cada año, y diferencia entre los años inicial y final.",
+    "fr": "Période {1}–{2} : moyennes des moyennes annuelles, avec un poids égal pour chaque année, et écart entre les années initiale et finale.",
+    "zh": "{1}–{2}年期间：年度平均值的平均值，每年等权，以及起止年份之间的差异。",
+    "hi": "अवधि {1}–{2}: प्रत्येक वर्ष के समान भार से वार्षिक औसतों का औसत और आरंभ व अंत वर्ष का अंतर।",
+    "ar": "الفترة {1}–{2}: متوسطات المتوسطات السنوية بوزن متساوٍ لكل سنة والفرق بين السنتين الأولى والأخيرة.",
+    "bn": "সময়কাল {1}–{2}: প্রতি বছর সমান ওজন দিয়ে বার্ষিক গড়গুলির গড় ও শুরু-শেষ বছরের পার্থক্য।",
+    "id": "Periode {1}–{2}: rata-rata dari rata-rata tahunan, dengan bobot sama setiap tahun, dan selisih antara tahun awal dan akhir.",
+    "ur": "مدت {1}–{2}: ہر سال کو برابر وزن دے کر سالانہ اوسطوں کا اوسط اور ابتدائی و آخری سال کا فرق۔"
+  }
+});
