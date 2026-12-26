@@ -22450,3 +22450,147 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "یہ معلومات پورٹل کی شرائط اور عہد کا بیان ہیں، قانونی تعمیل کا سرٹیفکیٹ یا آزاد قانونی رائے نہیں۔"
   }
 });
+
+// Data coverage and scientific limitations.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e arquivos internos permanecem fora da distribuição.": {
+    "es": "El panel IVEEM Paraná reúne 7.182 registros de los 399 municipios entre 2006 y 2023, de los cuales 7.179 tienen puntuaciones completas. Publicamos el panel agregado de puntuaciones municipales, el diccionario, la versión y los controles de integridad. Los microdatos, recuentos sectoriales pequeños, partidas brutas y archivos internos quedan fuera de la distribución.",
+    "fr": "Le panel IVEEM Paraná rassemble 7.182 enregistrements des 399 communes entre 2006 et 2023, dont 7.179 disposent de scores complets. Nous diffusons le panel agrégé de scores municipaux, le dictionnaire, la version et les contrôles d’intégrité. Les microdonnées, petits effectifs sectoriels, rubriques brutes et fichiers internes restent exclus de la diffusion.",
+    "zh": "IVEEM Paraná面板包含2006至2023年399个市镇的7.182条记录，其中7.179条具有完整得分。我们提供汇总市镇得分面板、数据字典、版本及完整性检查。微观数据、小样本行业计数、原始科目及内部文件不在分发范围内。",
+    "hi": "IVEEM Paraná पैनल में 2006 से 2023 तक 399 नगरपालिकाओं के 7.182 रिकॉर्ड हैं, जिनमें 7.179 के पूर्ण स्कोर हैं। हम समेकित नगरपालिका स्कोर पैनल, शब्दकोश, संस्करण और अखंडता जाँच उपलब्ध कराते हैं। सूक्ष्म डेटा, छोटे क्षेत्रीय गणना-समूह, कच्चे लेखा मद और आंतरिक फाइलें वितरण से बाहर हैं।",
+    "ar": "تجمع لوحة IVEEM Paraná عدد 7.182 سجلاً للبلديات الـ399 بين 2006 و2023، منها 7.179 بدرجات كاملة. نتيح اللوحة المجمعة لدرجات البلديات والقاموس والنسخة وضوابط السلامة. تبقى البيانات الجزئية والأعداد القطاعية الصغيرة والبنود الخام والملفات الداخلية خارج التوزيع.",
+    "bn": "IVEEM Paraná প্যানেলে 2006 থেকে 2023 পর্যন্ত 399টি পৌরসভার 7.182টি রেকর্ড রয়েছে, যার 7.179টিতে পূর্ণ স্কোর আছে। সমন্বিত পৌর স্কোর প্যানেল, অভিধান, সংস্করণ ও অখণ্ডতা পরীক্ষা উপলব্ধ। মাইক্রোডেটা, ক্ষুদ্র খাতভিত্তিক গণনা, কাঁচা হিসাবখাত ও অভ্যন্তরীণ ফাইল বিতরণের বাইরে।",
+    "id": "Panel IVEEM Paraná mencakup 7.182 catatan dari 399 munisipalitas antara 2006 dan 2023, dengan 7.179 skor lengkap. Kami menyediakan panel agregat skor munisipal, kamus, versi dan pemeriksaan integritas. Mikrodata, jumlah sektoral kecil, pos mentah dan berkas internal tidak didistribusikan.",
+    "ur": "IVEEM Paraná پینل میں 2006 سے 2023 تک 399 بلدیات کے 7.182 ریکارڈ ہیں، جن میں 7.179 کے مکمل اسکور ہیں۔ مجموعی بلدیاتی اسکور پینل، لغت، ورژن اور سالمیت کی جانچ دستیاب ہیں۔ مائیکرو ڈیٹا، چھوٹی شعبہ وار گنتیاں، خام حسابی مدات اور اندرونی فائلیں تقسیم سے باہر ہیں۔"
+  },
+  "O índice agregado combina quatro dimensões com pesos iguais na especificação de referência. Os filtros de período não recalcularão pesos ou normalização.": {
+    "es": "El índice agregado combina cuatro dimensiones con pesos iguales en la especificación de referencia. Los filtros de periodo no recalculan los pesos ni la normalización.",
+    "fr": "L’indice agrégé combine quatre dimensions à poids égaux dans la spécification de référence. Les filtres de période ne recalculent ni les poids ni la normalisation.",
+    "zh": "综合指数在参考设定中等权组合四个维度。期间筛选不会重新计算权重或标准化。",
+    "hi": "समेकित सूचकांक संदर्भ विनिर्देश में चार आयामों को समान भार से जोड़ता है। अवधि फ़िल्टर भार या सामान्यीकरण की पुनर्गणना नहीं करेंगे।",
+    "ar": "يجمع المؤشر المجمع أربعة أبعاد بأوزان متساوية في المواصفة المرجعية. لا تعيد مرشحات الفترة حساب الأوزان أو التطبيع.",
+    "bn": "সমন্বিত সূচক রেফারেন্স নির্দিষ্টকরণে চার মাত্রাকে সমান ওজনে যুক্ত করে। সময়ের ফিল্টার ওজন বা স্বাভাবিকীকরণ পুনর্গণনা করে না।",
+    "id": "Indeks agregat menggabungkan empat dimensi berbobot sama dalam spesifikasi referensi. Filter periode tidak menghitung ulang bobot atau normalisasi.",
+    "ur": "مجموعی اشاریہ حوالہ جاتی تخصیص میں چار ابعاد کو برابر وزن سے ملاتا ہے۔ مدت کے فلٹر وزن یا نارملائزیشن دوبارہ حساب نہیں کریں گے۔"
+  },
+  ". Auditoria anterior registra identidade binária dos 18 arquivos anuais com o FTP oficial nas datas verificadas. Isso não elimina rupturas de comparabilidade.": {
+    "es": ". Una auditoría anterior registra identidad binaria de los 18 archivos anuales con el FTP oficial en las fechas verificadas. Esto no elimina las rupturas de comparabilidad.",
+    "fr": ". Un audit antérieur consigne l’identité binaire des 18 fichiers annuels avec le FTP officiel aux dates vérifiées. Cela n’élimine pas les ruptures de comparabilité.",
+    "zh": "。此前审计记录了18个年度文件在核查日期与官方FTP文件的二进制一致性。这并不能消除可比性断点。",
+    "hi": "। पहले के ऑडिट में सत्यापित तारीखों पर आधिकारिक FTP से 18 वार्षिक फाइलों की बाइनरी समानता दर्ज है। इससे तुलनीयता के विच्छेद समाप्त नहीं होते।",
+    "ar": ". يسجل تدقيق سابق التطابق الثنائي للملفات السنوية الـ18 مع FTP الرسمي في التواريخ المتحقق منها. لا يلغي ذلك انقطاعات قابلية المقارنة.",
+    "bn": "। আগের নিরীক্ষায় যাচাইকৃত তারিখে আনুষ্ঠানিক FTP-এর সঙ্গে 18টি বার্ষিক ফাইলের বাইনারি অভিন্নতা নথিভুক্ত। এতে তুলনীয়তার বিচ্ছেদ দূর হয় না।",
+    "id": ". Audit sebelumnya mencatat identitas biner 18 berkas tahunan dengan FTP resmi pada tanggal terverifikasi. Hal ini tidak menghilangkan putusnya keterbandingan.",
+    "ur": "۔ سابقہ آڈٹ تصدیق شدہ تاریخوں پر 18 سالانہ فائلوں کی باضابطہ FTP سے بائنری یکسانیت درج کرتا ہے۔ اس سے تقابل کے انقطاع ختم نہیں ہوتے۔"
+  },
+  ". Demonstrativos fiscais requerem conciliação de classificação, perímetro e versões. Auditorias anteriores registram autenticação dos sete arquivos FINBRA de 2006–2012; a autenticação não prova a correção de cada rubrica.": {
+    "es": ". Los estados fiscales requieren conciliar clasificación, perímetro y versiones. Auditorías anteriores registran la autenticación de los siete archivos FINBRA de 2006–2012; la autenticación no demuestra la corrección de cada partida.",
+    "fr": ". Les états budgétaires nécessitent un rapprochement des classifications, périmètres et versions. Les audits antérieurs consignent l’authentification des sept fichiers FINBRA de 2006–2012 ; l’authentification ne prouve pas l’exactitude de chaque rubrique.",
+    "zh": "。财政报表需要协调分类、范围及版本。此前审计记录了2006–2012年七个FINBRA文件的真实性核验；真实性核验不能证明每个科目正确。",
+    "hi": "। राजकोषीय विवरणों में वर्गीकरण, दायरे और संस्करण का मिलान आवश्यक है। पूर्व ऑडिट में 2006–2012 की सात FINBRA फाइलों का प्रमाणीकरण दर्ज है; प्रमाणीकरण प्रत्येक मद की शुद्धता सिद्ध नहीं करता।",
+    "ar": ". تتطلب الكشوف المالية التوفيق بين التصنيف والنطاق والنسخ. تسجل التدقيقات السابقة توثيق ملفات FINBRA السبعة للفترة 2006–2012؛ ولا يثبت التوثيق صحة كل بند.",
+    "bn": "। রাজস্ব বিবরণীতে শ্রেণিবিন্যাস, পরিধি ও সংস্করণ মিলিয়ে দেখা প্রয়োজন। আগের নিরীক্ষায় 2006–2012-এর সাতটি FINBRA ফাইলের প্রামাণিকতা নথিভুক্ত; এতে প্রতিটি হিসাবখাতের যথার্থতা প্রমাণিত হয় না।",
+    "id": ". Laporan fiskal memerlukan rekonsiliasi klasifikasi, cakupan dan versi. Audit sebelumnya mencatat autentikasi tujuh berkas FINBRA 2006–2012; autentikasi tidak membuktikan kebenaran setiap pos.",
+    "ur": "۔ مالیاتی گوشواروں میں درجہ بندی، دائرے اور ورژن کا ملاپ ضروری ہے۔ سابقہ آڈٹ 2006–2012 کی سات FINBRA فائلوں کی توثیق درج کرتے ہیں؛ توثیق ہر مد کی درستی ثابت نہیں کرتی۔"
+  },
+  ". A concordância das médias não prova identidade binária dos CSV históricos.": {
+    "es": ". La coincidencia de los promedios no demuestra la identidad binaria de los CSV históricos.",
+    "fr": ". La concordance des moyennes ne prouve pas l’identité binaire des CSV historiques.",
+    "zh": "。平均值一致并不能证明历史CSV文件的二进制一致性。",
+    "hi": "। औसतों की सहमति ऐतिहासिक CSV की बाइनरी समानता सिद्ध नहीं करती।",
+    "ar": ". لا يثبت توافق المتوسطات التطابق الثنائي لملفات CSV التاريخية.",
+    "bn": "। গড়ের মিল ঐতিহাসিক CSV ফাইলের বাইনারি অভিন্নতা প্রমাণ করে না।",
+    "id": ". Kesesuaian rata-rata tidak membuktikan identitas biner CSV historis.",
+    "ur": "۔ اوسط کی مطابقت تاریخی CSV فائلوں کی بائنری یکسانیت ثابت نہیں کرتی۔"
+  },
+  ". A malha é referência cartográfica fixa, não uma série de limites históricos.": {
+    "es": ". La malla es una referencia cartográfica fija, no una serie de límites históricos.",
+    "fr": ". Le maillage est une référence cartographique fixe, non une série de limites historiques.",
+    "zh": "。边界数据是固定的制图参考，并非历史边界序列。",
+    "hi": "। सीमा डेटा एक स्थिर मानचित्रण संदर्भ है, ऐतिहासिक सीमाओं की श्रृंखला नहीं।",
+    "ar": ". الخريطة مرجع خرائطي ثابت وليست سلسلة للحدود التاريخية.",
+    "bn": "। সীমানা উপাত্ত স্থির মানচিত্রগত রেফারেন্স, ঐতিহাসিক সীমানার ধারা নয়।",
+    "id": ". Data batas adalah referensi kartografis tetap, bukan seri batas historis.",
+    "ur": "۔ حدود کا ڈیٹا مستقل نقشہ جاتی حوالہ ہے، تاریخی حدود کا سلسلہ نہیں۔"
+  },
+  ". Acesso e análise gratuitos; as condições das fontes originais continuam aplicáveis. Não é uma licença aberta geral de redistribuição.": {
+    "es": ". Acceso y análisis gratuitos; siguen aplicándose las condiciones de las fuentes originales. No es una licencia abierta general de redistribución.",
+    "fr": ". Accès et analyse gratuits ; les conditions des sources originales restent applicables. Il ne s’agit pas d’une licence ouverte générale de redistribution.",
+    "zh": "。免费访问与分析；原始来源的条件仍适用。这不是通用的开放再分发许可。",
+    "hi": "। निःशुल्क पहुँच और विश्लेषण; मूल स्रोतों की शर्तें लागू रहेंगी। यह पुनर्वितरण का सामान्य खुला लाइसेंस नहीं है।",
+    "ar": ". الوصول والتحليل مجانيان؛ تظل شروط المصادر الأصلية سارية. ليس هذا ترخيصاً مفتوحاً عاماً لإعادة التوزيع.",
+    "bn": "। বিনামূল্যে প্রবেশ ও বিশ্লেষণ; মূল উৎসের শর্ত প্রযোজ্য থাকবে। এটি সাধারণ উন্মুক্ত পুনর্বিতরণ লাইসেন্স নয়।",
+    "id": ". Akses dan analisis gratis; ketentuan sumber asli tetap berlaku. Ini bukan lisensi terbuka umum untuk redistribusi.",
+    "ur": "۔ رسائی اور تجزیہ مفت؛ اصل ذرائع کی شرائط لاگو رہیں گی۔ یہ دوبارہ تقسیم کا عمومی کھلا لائسنس نہیں۔"
+  },
+  "CSV com separador ponto e vírgula, vírgula decimal e precisão integral disponível. Campos vazios representam ausência; inclui versão e sinalizadores.": {
+    "es": "CSV con separador de punto y coma, coma decimal y toda la precisión disponible. Los campos vacíos representan ausencia; incluye versión e indicadores.",
+    "fr": "CSV avec séparateur point-virgule, virgule décimale et toute la précision disponible. Les champs vides représentent des valeurs manquantes ; version et indicateurs inclus.",
+    "zh": "CSV使用分号分隔、小数逗号及全部可用精度。空字段表示缺失；包含版本及标记。",
+    "hi": "CSV में अर्धविराम विभाजक, दशमलव अल्पविराम और पूरी उपलब्ध परिशुद्धता है। खाली क्षेत्र अनुपलब्धता दर्शाते हैं; संस्करण और संकेतक शामिल हैं।",
+    "ar": "CSV بفاصل الفاصلة المنقوطة وفاصلة عشرية والدقة الكاملة المتاحة. تمثل الحقول الفارغة قيماً مفقودة؛ ويتضمن النسخة والعلامات.",
+    "bn": "CSV-তে সেমিকোলন বিভাজক, দশমিক কমা ও পূর্ণ উপলব্ধ নির্ভুলতা। খালি ঘর অনুপস্থিতি বোঝায়; সংস্করণ ও সংকেত অন্তর্ভুক্ত।",
+    "id": "CSV dengan pemisah titik koma, koma desimal dan seluruh presisi tersedia. Kolom kosong berarti data hilang; mencakup versi dan penanda.",
+    "ur": "CSV میں سیمی کولن جداکار، اعشاری کوما اور پوری دستیاب دقت ہے۔ خالی خانے عدم موجودگی ظاہر کرتے ہیں؛ ورژن اور نشانیاں شامل ہیں۔"
+  },
+  "O IVEEM é uma medida composta de características estruturais. Não representa, por si só, probabilidade de crise, medida de bem-estar ou evidência de causalidade.": {
+    "es": "IVEEM es una medida compuesta de características estructurales. Por sí solo no representa una probabilidad de crisis, una medida de bienestar ni evidencia de causalidad.",
+    "fr": "L’IVEEM est une mesure composite des caractéristiques structurelles. Il ne représente pas à lui seul une probabilité de crise, une mesure du bien-être ni une preuve de causalité.",
+    "zh": "IVEEM是结构性特征的综合度量。其本身不代表危机概率、福祉度量或因果证据。",
+    "hi": "IVEEM संरचनात्मक विशेषताओं का समग्र माप है। अपने आप में यह संकट की संभावना, कल्याण का माप या कारणता का साक्ष्य नहीं है।",
+    "ar": "IVEEM مقياس مركب للخصائص الهيكلية. لا يمثل بحد ذاته احتمال أزمة أو مقياساً للرفاه أو دليلاً على السببية.",
+    "bn": "IVEEM কাঠামোগত বৈশিষ্ট্যের যৌগিক পরিমাপ। নিজে থেকে এটি সংকটের সম্ভাবনা, কল্যাণের পরিমাপ বা কার্যকারণের প্রমাণ নয়।",
+    "id": "IVEEM merupakan ukuran komposit karakteristik struktural. Dengan sendirinya, ini bukan probabilitas krisis, ukuran kesejahteraan atau bukti kausalitas.",
+    "ur": "IVEEM ساختی خصوصیات کا مرکب پیمانہ ہے۔ بذات خود بحران کا احتمال، فلاح کا پیمانہ یا سببیت کا ثبوت نہیں۔"
+  },
+  "Farol, Nova Prata do Iguaçu e Pato Branco: classificação CNAE incompleta; CP, BSOF, DEXT e IVEEM indisponíveis. A FF permanece calculável. Nenhuma ausência é substituída por zero.": {
+    "es": "Farol, Nova Prata do Iguaçu y Pato Branco: clasificación CNAE incompleta; CP, BSOF, DEXT e IVEEM no disponibles. FF sigue siendo calculable. Ninguna ausencia se sustituye por cero.",
+    "fr": "Farol, Nova Prata do Iguaçu et Pato Branco : classification CNAE incomplète ; CP, BSOF, DEXT et IVEEM indisponibles. FF reste calculable. Aucune valeur manquante n’est remplacée par zéro.",
+    "zh": "Farol、Nova Prata do Iguaçu及Pato Branco：CNAE分类不完整；CP、BSOF、DEXT及IVEEM不可用。FF仍可计算。缺失值均不以零替代。",
+    "hi": "Farol, Nova Prata do Iguaçu और Pato Branco: CNAE वर्गीकरण अपूर्ण; CP, BSOF, DEXT और IVEEM अनुपलब्ध हैं। FF की गणना संभव है। किसी अनुपलब्ध मान को शून्य से नहीं बदला जाता।",
+    "ar": "Farol وNova Prata do Iguaçu وPato Branco: تصنيف CNAE غير مكتمل؛ CP وBSOF وDEXT وIVEEM غير متاحة. تظل FF قابلة للحساب. لا تستبدل أي قيمة مفقودة بصفر.",
+    "bn": "Farol, Nova Prata do Iguaçu ও Pato Branco: CNAE শ্রেণিবিন্যাস অসম্পূর্ণ; CP, BSOF, DEXT ও IVEEM অনুপলব্ধ। FF গণনাযোগ্য রয়েছে। কোনো অনুপস্থিত মান শূন্য দিয়ে বদলানো হয় না।",
+    "id": "Farol, Nova Prata do Iguaçu dan Pato Branco: klasifikasi CNAE tidak lengkap; CP, BSOF, DEXT dan IVEEM tidak tersedia. FF tetap dapat dihitung. Tidak ada nilai hilang yang diganti nol.",
+    "ur": "Farol، Nova Prata do Iguaçu اور Pato Branco: CNAE درجہ بندی نامکمل؛ CP، BSOF، DEXT اور IVEEM دستیاب نہیں۔ FF قابل حساب ہے۔ کسی گم شدہ قدر کو صفر سے نہیں بدلا جاتا۔"
+  },
+  "Os anos de 2022 e 2023 representam mudança de captação. A revisão oficial da CNAE da RAIS 2022 ocorreu em 2024. Identidade do arquivo histórico com a edição consultada não assegura comparabilidade plena.": {
+    "es": "Los años 2022 y 2023 representan un cambio de captación. La revisión oficial de CNAE de RAIS 2022 ocurrió en 2024. La identidad del archivo histórico con la edición consultada no garantiza comparabilidad plena.",
+    "fr": "Les années 2022 et 2023 correspondent à un changement de collecte. La révision officielle de la CNAE de RAIS 2022 a eu lieu en 2024. L’identité du fichier historique avec l’édition consultée ne garantit pas la comparabilité intégrale.",
+    "zh": "2022年和2023年代表采集方式变化。RAIS 2022的CNAE官方修订发生于2024年。历史文件与所查询版本一致不保证完全可比。",
+    "hi": "2022 और 2023 में संग्रह पद्धति बदली। RAIS 2022 के CNAE का आधिकारिक संशोधन 2024 में हुआ। ऐतिहासिक फाइल की देखे गए संस्करण से समानता पूर्ण तुलनीयता सुनिश्चित नहीं करती।",
+    "ar": "يمثل عاما 2022 و2023 تغيراً في جمع البيانات. جرت المراجعة الرسمية لـ CNAE في RAIS 2022 عام 2024. لا يضمن تطابق الملف التاريخي مع النسخة المستشارَة قابلية المقارنة الكاملة.",
+    "bn": "2022 ও 2023 সালে সংগ্রহ পদ্ধতির পরিবর্তন ঘটে। RAIS 2022-এর CNAE-র আনুষ্ঠানিক সংশোধন 2024 সালে হয়। ঐতিহাসিক ফাইল ও দেখা সংস্করণের অভিন্নতা পূর্ণ তুলনীয়তা নিশ্চিত করে না।",
+    "id": "Tahun 2022 dan 2023 mencerminkan perubahan pengumpulan data. Revisi resmi CNAE RAIS 2022 terjadi pada 2024. Identitas berkas historis dengan edisi yang diperiksa tidak menjamin keterbandingan penuh.",
+    "ur": "2022 اور 2023 ڈیٹا جمع کرنے میں تبدیلی کے سال ہیں۔ RAIS 2022 کی CNAE کی باضابطہ نظرثانی 2024 میں ہوئی۔ تاریخی فائل اور دیکھی گئی ایڈیشن کی یکسانیت مکمل تقابل کی ضمانت نہیں۔"
+  },
+  "Pesos iguais são uma escolha metodológica, não prova de igual relevância econômica. A média permite compensação entre dimensões. Robustez não comprova validade externa; avaliações retrospectivas dos choques não estabelecem previsão prospectiva, causalidade ou superioridade conclusiva frente a todos os indicadores alternativos.": {
+    "es": "Los pesos iguales son una elección metodológica, no una prueba de igual relevancia económica. La media permite compensación entre dimensiones. La robustez no demuestra validez externa; las evaluaciones retrospectivas de los choques no establecen predicción prospectiva, causalidad ni superioridad concluyente frente a todos los indicadores alternativos.",
+    "fr": "Les poids égaux constituent un choix méthodologique, non une preuve d’importance économique égale. La moyenne permet la compensation entre dimensions. La robustesse ne prouve pas la validité externe ; les évaluations rétrospectives des chocs n’établissent ni prévision prospective, ni causalité, ni supériorité concluante sur tous les indicateurs alternatifs.",
+    "zh": "等权重是方法选择，并不证明经济重要性相等。平均值允许维度间补偿。稳健性不能证明外部效度；冲击的回顾性评估不能确立前瞻预测、因果关系或相对于所有替代指标的确定优势。",
+    "hi": "समान भार एक पद्धतिगत चयन हैं, समान आर्थिक महत्व का प्रमाण नहीं। औसत आयामों के बीच भरपाई की अनुमति देता है। मजबूती बाहरी वैधता सिद्ध नहीं करती; आघातों के पश्चदर्शी मूल्यांकन भविष्यवाणी, कारणता या सभी वैकल्पिक संकेतकों पर निर्णायक श्रेष्ठता स्थापित नहीं करते।",
+    "ar": "الأوزان المتساوية اختيار منهجي وليست دليلاً على تساوي الأهمية الاقتصادية. يسمح المتوسط بالتعويض بين الأبعاد. لا تثبت المتانة الصدق الخارجي؛ ولا تثبت تقييمات الصدمات بأثر رجعي التنبؤ المستقبلي أو السببية أو التفوق الحاسم على جميع المؤشرات البديلة.",
+    "bn": "সমান ওজন একটি পদ্ধতিগত নির্বাচন, সমান অর্থনৈতিক গুরুত্বের প্রমাণ নয়। গড় মাত্রাগুলির মধ্যে ক্ষতিপূরণ সম্ভব করে। দৃঢ়তা বাহ্যিক বৈধতা প্রমাণ করে না; অভিঘাতের পশ্চাৎমুখী মূল্যায়ন ভবিষ্যৎ পূর্বাভাস, কার্যকারণ বা সব বিকল্প সূচকের তুলনায় চূড়ান্ত শ্রেষ্ঠত্ব প্রতিষ্ঠা করে না।",
+    "id": "Bobot sama merupakan pilihan metodologis, bukan bukti relevansi ekonomi yang sama. Rata-rata memungkinkan kompensasi antardimensi. Ketahanan tidak membuktikan validitas eksternal; evaluasi guncangan retrospektif tidak menetapkan prediksi prospektif, kausalitas atau keunggulan konklusif atas seluruh indikator alternatif.",
+    "ur": "برابر وزن طریقہ کار کا انتخاب ہے، برابر معاشی اہمیت کا ثبوت نہیں۔ اوسط ابعاد میں تلافی کی اجازت دیتا ہے۔ مضبوطی بیرونی صداقت ثابت نہیں کرتی؛ جھٹکوں کے ماضی پر مبنی جائزے مستقبل کی پیش گوئی، سببیت یا تمام متبادل اشاریوں پر قطعی برتری قائم نہیں کرتے۔"
+  },
+  "O escopo é Paraná, 2006–2023. Não extrapolar automaticamente para outros estados ou anos. Emprego formal não cobre toda a economia; a FF não mede solvência; VAF não equivale ao PIB. A malha de 2022 é fixa.": {
+    "es": "El alcance es Paraná, 2006–2023. No extrapolar automáticamente a otros estados o años. El empleo formal no cubre toda la economía; FF no mide solvencia; VAF no equivale al PIB. La malla de 2022 es fija.",
+    "fr": "Le périmètre est le Paraná, 2006–2023. Ne pas extrapoler automatiquement à d’autres États ou années. L’emploi formel ne couvre pas toute l’économie ; FF ne mesure pas la solvabilité ; le VAF n’équivaut pas au PIB. Le maillage de 2022 est fixe.",
+    "zh": "范围为Paraná，2006–2023年。不要自动外推至其他州或年份。正式就业不覆盖整个经济；FF不衡量偿付能力；VAF不等同于GDP。2022年边界数据固定。",
+    "hi": "दायरा Paraná, 2006–2023 है। अन्य राज्यों या वर्षों तक स्वतः विस्तार न करें। औपचारिक रोजगार पूरी अर्थव्यवस्था नहीं समेटता; FF शोधन क्षमता नहीं मापता; VAF, GDP के समान नहीं है। 2022 का सीमा डेटा स्थिर है।",
+    "ar": "النطاق Paraná، 2006–2023. لا تعمم تلقائياً على ولايات أو سنوات أخرى. لا تغطي العمالة الرسمية الاقتصاد كله؛ ولا يقيس FF الملاءة المالية؛ وVAF لا يعادل الناتج المحلي الإجمالي. خريطة حدود 2022 ثابتة.",
+    "bn": "পরিধি Paraná, 2006–2023। অন্য রাজ্য বা বছরে স্বয়ংক্রিয়ভাবে সম্প্রসারণ করবেন না। আনুষ্ঠানিক কর্মসংস্থান পুরো অর্থনীতি অন্তর্ভুক্ত করে না; FF পরিশোধক্ষমতা মাপে না; VAF GDP-এর সমান নয়। 2022-এর সীমানা উপাত্ত স্থির।",
+    "id": "Cakupan adalah Paraná, 2006–2023. Jangan mengekstrapolasi otomatis ke negara bagian atau tahun lain. Pekerjaan formal tidak mencakup seluruh ekonomi; FF tidak mengukur solvabilitas; VAF tidak setara PDB. Data batas 2022 tetap.",
+    "ur": "دائرہ Paraná، 2006–2023 ہے۔ خودکار طور پر دیگر ریاستوں یا سالوں پر اطلاق نہ کریں۔ رسمی روزگار پوری معیشت کا احاطہ نہیں کرتا؛ FF ادائیگی کی صلاحیت نہیں ناپتا؛ VAF، GDP کے برابر نہیں۔ 2022 کی حدود کا ڈیٹا مستقل ہے۔"
+  },
+  "Correções que alterem escores deverão gerar nova versão identificável, preservando a R13 e o histórico da monografia. Ausências, interpolações, tratamentos e limitações documentais serão diferenciados no painel e nos downloads.": {
+    "es": "Las correcciones que alteren puntuaciones deberán generar una nueva versión identificable, preservando R13 y el historial de la tesis. Las ausencias, interpolaciones, tratamientos y limitaciones documentales se distinguirán en el panel y las descargas.",
+    "fr": "Les corrections modifiant les scores devront produire une nouvelle version identifiable, en préservant R13 et l’historique du mémoire. Les absences, interpolations, traitements et limites documentaires seront distingués dans le panel et les téléchargements.",
+    "zh": "改变得分的纠正应生成可识别的新版本，保留R13及论文历史。面板和下载文件将区分缺失值、插值、处理及文档局限。",
+    "hi": "स्कोर बदलने वाले सुधारों से नया पहचानने योग्य संस्करण बनना चाहिए, R13 और शोध-प्रबंध का इतिहास सुरक्षित रहे। अनुपलब्धता, अंतर्वेशन, उपचार और दस्तावेजी सीमाएँ पैनल और डाउनलोड में अलग दिखेंगी।",
+    "ar": "يجب أن تنتج التصحيحات التي تغير الدرجات نسخة جديدة قابلة للتحديد، مع الحفاظ على R13 وتاريخ بحث التخرج. ستميز القيم المفقودة والاستيفاءات والمعالجات والقيود الوثائقية في اللوحة والتنزيلات.",
+    "bn": "স্কোর বদলানো সংশোধনে শনাক্তযোগ্য নতুন সংস্করণ তৈরি করতে হবে, R13 ও গবেষণাপত্রের ইতিহাস অক্ষুণ্ণ রেখে। অনুপস্থিতি, ইন্টারপোলেশন, প্রক্রিয়াকরণ ও নথিগত সীমাবদ্ধতা প্যানেল ও ডাউনলোডে আলাদা করা হবে।",
+    "id": "Koreksi yang mengubah skor harus menghasilkan versi baru yang dapat diidentifikasi, dengan mempertahankan R13 dan riwayat skripsi. Data hilang, interpolasi, pengolahan dan keterbatasan dokumentasi dibedakan di panel dan unduhan.",
+    "ur": "اسکور بدلنے والی اصلاحات سے قابل شناخت نیا ورژن بننا چاہیے، R13 اور مقالے کی تاریخ محفوظ رہے۔ گم شدہ اقدار، انٹرپولیشن، پروسیسنگ اور دستاویزی حدود پینل اور ڈاؤن لوڈز میں الگ ظاہر ہوں گی۔"
+  }
+});
