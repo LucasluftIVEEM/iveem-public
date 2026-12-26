@@ -11381,3 +11381,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "B51": {
+    "pt-PT": {
+      "q": "A exportação pode diversificar mercados e aumentar a resiliência em vez de elevar a vulnerabilidade?",
+      "a": "Sim. Exportar pode abrir mercados e aumentar oportunidades. A dimensão externa do IVEEM procura medir a exposição a mudanças internacionais, não afirmar que exportar seja sempre prejudicial. O efeito real depende dos produtos, destinos e condições do mercado.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 51"
+    },
+    "en-US": {
+      "q": "Can exports diversify markets and increase resilience rather than increase vulnerability?",
+      "a": "Yes. Exporting can open markets and expand opportunities. IVEEM's external dimension seeks to measure exposure to international changes, not to claim that exporting is always harmful. Actual effects depend on products, destinations and market conditions.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 51"
+    },
+    "es": {
+      "q": "¿Pueden las exportaciones diversificar mercados y aumentar la resiliencia en vez de elevar la vulnerabilidad?",
+      "a": "Sí. Exportar puede abrir mercados y ampliar oportunidades. La dimensión externa del IVEEM mide la exposición a cambios internacionales, no afirma que exportar sea siempre perjudicial. El efecto real depende de los productos, destinos y condiciones del mercado.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 51"
+    },
+    "fr": {
+      "q": "Les exportations peuvent-elles diversifier les marchés et renforcer la résilience plutôt qu’accroître la vulnérabilité ?",
+      "a": "Oui. Exporter peut ouvrir des marchés et multiplier les débouchés. La dimension externe de l’IVEEM vise à mesurer l’exposition aux changements internationaux, non à affirmer que l’exportation est toujours nuisible. L’effet réel dépend des produits, des destinations et des conditions du marché.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 51"
+    },
+    "zh": {
+      "q": "出口能否通过市场多元化增强韧性，而不是提高脆弱性？",
+      "a": "可以。出口能开拓市场并增加机会。IVEEM的外部维度旨在衡量对国际变化的暴露程度，并非认为出口总是有害。实际影响取决于产品、出口目的地和市场状况。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题51"
+    },
+    "hi": {
+      "q": "क्या निर्यात बाजारों में विविधता लाकर भेद्यता बढ़ाने के बजाय आर्थिक लचीलापन बढ़ा सकता है?",
+      "a": "हाँ। निर्यात नए बाजार खोल सकता है और अवसर बढ़ा सकता है। IVEEM का बाहरी आयाम अंतरराष्ट्रीय बदलावों के प्रति जोखिम-संपर्क को मापता है, यह नहीं कहता कि निर्यात हमेशा हानिकारक है। वास्तविक प्रभाव उत्पादों, गंतव्यों और बाजार परिस्थितियों पर निर्भर है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 51"
+    },
+    "ar": {
+      "q": "هل يمكن للصادرات تنويع الأسواق وتعزيز القدرة على الصمود بدلاً من زيادة الهشاشة؟",
+      "a": "نعم. يمكن للتصدير فتح أسواق وتوسيع الفرص. يهدف البعد الخارجي في IVEEM إلى قياس التعرض للتغيرات الدولية، لا إلى القول إن التصدير ضار دائماً. يتوقف الأثر الفعلي على المنتجات والوجهات وظروف السوق.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 51"
+    },
+    "bn": {
+      "q": "রপ্তানি কি ঝুঁকি বাড়ানোর বদলে বাজারের বৈচিত্র্য ও অভিঘাত সহনক্ষমতা বাড়াতে পারে?",
+      "a": "হ্যাঁ। রপ্তানি নতুন বাজার খুলতে ও সুযোগ বাড়াতে পারে। IVEEM-এর বাহ্যিক মাত্রা আন্তর্জাতিক পরিবর্তনের প্রতি উন্মুক্ততা মাপে, রপ্তানি সবসময় ক্ষতিকর বলে না। প্রকৃত প্রভাব পণ্য, গন্তব্য ও বাজারের অবস্থার ওপর নির্ভর করে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 51"
+    },
+    "id": {
+      "q": "Bisakah ekspor mendiversifikasi pasar dan meningkatkan ketahanan alih-alih kerentanan?",
+      "a": "Ya. Ekspor dapat membuka pasar dan memperluas peluang. Dimensi eksternal IVEEM mengukur paparan terhadap perubahan internasional, bukan menyatakan bahwa ekspor selalu merugikan. Dampak nyata bergantung pada produk, tujuan dan kondisi pasar.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 51"
+    },
+    "ur": {
+      "q": "کیا برآمدات کمزوری بڑھانے کے بجائے منڈیوں میں تنوع اور معاشی لچک بڑھا سکتی ہیں؟",
+      "a": "ہاں۔ برآمدات نئی منڈیاں کھول اور مواقع بڑھا سکتی ہیں۔ IVEEM کا بیرونی بُعد بین الاقوامی تبدیلیوں کے سامنے معرضیت ناپتا ہے، یہ نہیں کہ برآمدات ہمیشہ نقصان دہ ہیں۔ حقیقی اثر مصنوعات، منزلوں اور منڈی کے حالات پر منحصر ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 51"
+    }
+  },
+  "B52": {
+    "pt-PT": {
+      "q": "Porque integra a BSOF o índice, se a classificação tecnológica não mede toda a complexidade e a capacidade de adaptação?",
+      "a": "A composição do emprego em sectores de maior tecnologia e conhecimento oferece uma aproximação útil da estrutura produtiva. Não mede directamente a qualificação de cada trabalhador, a capacidade de inovar ou de adaptação. É um indicador parcial.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 52"
+    },
+    "en-US": {
+      "q": "Why include BSOF if technological classification does not capture all complexity and adaptive capacity?",
+      "a": "Employment composition in more technology- and knowledge-intensive sectors provides a useful proxy for productive structure. It does not directly measure each worker's qualifications or the capacity to innovate or adapt. It is a partial indicator.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 52"
+    },
+    "es": {
+      "q": "¿Por qué incluir BSOF si la clasificación tecnológica no mide toda la complejidad y capacidad de adaptación?",
+      "a": "La composición del empleo en sectores más intensivos en tecnología y conocimiento ofrece una aproximación útil a la estructura productiva. No mide directamente la cualificación de cada trabajador ni la capacidad de innovar o adaptarse. Es un indicador parcial.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 52"
+    },
+    "fr": {
+      "q": "Pourquoi inclure BSOF si la classification technologique ne mesure pas toute la complexité et la capacité d’adaptation ?",
+      "a": "La composition de l’emploi dans les secteurs à plus forte intensité technologique et de connaissances constitue un indicateur indirect utile de la structure productive. Elle ne mesure directement ni les qualifications de chaque travailleur ni la capacité d’innover ou de s’adapter. C’est un indicateur partiel.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 52"
+    },
+    "zh": {
+      "q": "既然技术分类不能衡量全部复杂性与适应能力，为何纳入BSOF？",
+      "a": "技术和知识密集程度较高行业的就业构成能为生产结构提供有用的代理指标，但不能直接衡量每名劳动者的技能、创新能力或适应能力。这是一个局部指标。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题52"
+    },
+    "hi": {
+      "q": "यदि तकनीकी वर्गीकरण पूरी जटिलता और अनुकूलन क्षमता नहीं मापता, तो BSOF क्यों शामिल है?",
+      "a": "अधिक प्रौद्योगिकी और ज्ञान-प्रधान क्षेत्रों में रोजगार की संरचना उत्पादन संरचना का उपयोगी परोक्ष संकेतक है। यह प्रत्येक श्रमिक की योग्यता या नवाचार और अनुकूलन क्षमता को सीधे नहीं मापता। यह आंशिक संकेतक है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 52"
+    },
+    "ar": {
+      "q": "لماذا إدراج BSOF إذا كان التصنيف التكنولوجي لا يقيس كل التعقيد والقدرة على التكيف؟",
+      "a": "يوفر تركيب العمالة في القطاعات الأكثر كثافة في التكنولوجيا والمعرفة مؤشراً تقريبياً مفيداً للبنية الإنتاجية. لكنه لا يقيس مباشرة مؤهلات كل عامل أو القدرة على الابتكار والتكيف. إنه مؤشر جزئي.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 52"
+    },
+    "bn": {
+      "q": "প্রযুক্তিগত শ্রেণিবিন্যাস সব জটিলতা ও অভিযোজনক্ষমতা না মাপলে BSOF কেন অন্তর্ভুক্ত?",
+      "a": "অধিক প্রযুক্তি ও জ্ঞাননির্ভর খাতে কর্মসংস্থানের গঠন উৎপাদন কাঠামোর একটি কার্যকর পরোক্ষ সূচক। এটি প্রতিটি কর্মীর যোগ্যতা বা উদ্ভাবন ও অভিযোজনক্ষমতা সরাসরি মাপে না। এটি আংশিক সূচক।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 52"
+    },
+    "id": {
+      "q": "Mengapa memasukkan BSOF jika klasifikasi teknologi tidak mengukur seluruh kompleksitas dan kemampuan adaptasi?",
+      "a": "Komposisi pekerjaan di sektor yang lebih intensif teknologi dan pengetahuan merupakan proksi yang berguna bagi struktur produksi. Ini tidak mengukur langsung kualifikasi setiap pekerja, kemampuan berinovasi atau beradaptasi. Ini indikator parsial.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 52"
+    },
+    "ur": {
+      "q": "اگر تکنیکی درجہ بندی پوری پیچیدگی اور موافقت کی صلاحیت نہیں ناپتی تو BSOF کیوں شامل ہے؟",
+      "a": "زیادہ ٹیکنالوجی اور علم پر مبنی شعبوں میں روزگار کی ساخت پیداواری ڈھانچے کا مفید بالواسطہ پیمانہ ہے۔ یہ ہر کارکن کی اہلیت یا اختراع اور موافقت کی صلاحیت براہ راست نہیں ناپتا۔ یہ جزوی اشاریہ ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 52"
+    }
+  },
+  "B53": {
+    "pt-PT": {
+      "q": "Porque é a DEXT um pilar, se a inserção externa pode diversificar mercados e reduzir perdas?",
+      "a": "Mudanças nos preços e na procura internacionais podem atingir municípios ligados ao mercado externo. A DEXT combina intensidade exportadora e emprego em sectores expostos. Mede possíveis canais de transmissão de choques, não significa que toda a inserção externa aumente as perdas.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 53"
+    },
+    "en-US": {
+      "q": "Why is DEXT a pillar if external integration can diversify markets and reduce losses?",
+      "a": "Changes in international prices and demand can affect municipalities connected to foreign markets. DEXT combines export intensity and employment in exposed sectors. It measures potential shock transmission channels, not that all external integration increases losses.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 53"
+    },
+    "es": {
+      "q": "¿Por qué DEXT es un pilar si la inserción externa puede diversificar mercados y reducir pérdidas?",
+      "a": "Los cambios en precios y demanda internacionales pueden afectar a municipios vinculados a mercados externos. DEXT combina intensidad exportadora y empleo en sectores expuestos. Mide posibles canales de transmisión de perturbaciones, no significa que toda inserción externa aumente las pérdidas.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 53"
+    },
+    "fr": {
+      "q": "Pourquoi DEXT constitue-t-il un pilier si l’intégration extérieure peut diversifier les marchés et réduire les pertes ?",
+      "a": "Les variations des prix et de la demande internationaux peuvent toucher les communes liées aux marchés extérieurs. DEXT combine intensité des exportations et emploi dans les secteurs exposés. Il mesure des canaux possibles de transmission des chocs, sans signifier que toute intégration extérieure accroît les pertes.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 53"
+    },
+    "zh": {
+      "q": "既然对外融入可以实现市场多元化并减少损失，为何DEXT是一个支柱？",
+      "a": "国际价格和需求变化可能影响与外部市场相连的市镇。DEXT结合出口强度与暴露行业的就业。它衡量可能的冲击传导渠道，并不意味着所有对外融入都会增加损失。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题53"
+    },
+    "hi": {
+      "q": "बाहरी एकीकरण बाजारों में विविधता और नुकसान कम कर सकता है, तो DEXT एक स्तंभ क्यों है?",
+      "a": "अंतरराष्ट्रीय कीमतों और मांग में बदलाव बाहरी बाजारों से जुड़ी नगरपालिकाओं को प्रभावित कर सकते हैं। DEXT निर्यात तीव्रता और प्रभावित हो सकने वाले क्षेत्रों के रोजगार को जोड़ता है। यह संभावित आघात संचरण मार्ग मापता है, यह नहीं कि हर बाहरी एकीकरण नुकसान बढ़ाता है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 53"
+    },
+    "ar": {
+      "q": "لماذا يعد DEXT ركناً إذا كان الاندماج الخارجي قد ينوع الأسواق ويقلل الخسائر؟",
+      "a": "قد تؤثر تغيرات الأسعار والطلب الدولي في البلديات المرتبطة بالأسواق الخارجية. يجمع DEXT بين كثافة التصدير والعمالة في القطاعات المعرضة. وهو يقيس قنوات محتملة لانتقال الصدمات، ولا يعني أن كل اندماج خارجي يزيد الخسائر.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 53"
+    },
+    "bn": {
+      "q": "বাহ্যিক বাজারে সংযুক্তি বৈচিত্র্য আনতে ও ক্ষতি কমাতে পারলে DEXT কেন একটি স্তম্ভ?",
+      "a": "আন্তর্জাতিক দাম ও চাহিদার পরিবর্তন বাইরের বাজারের সঙ্গে যুক্ত পৌরসভাকে প্রভাবিত করতে পারে। DEXT রপ্তানির তীব্রতা ও উন্মুক্ত খাতে কর্মসংস্থান একত্র করে। এটি অভিঘাত সঞ্চালনের সম্ভাব্য পথ মাপে, সব বাহ্যিক সংযুক্তি ক্ষতি বাড়ায় বলে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 53"
+    },
+    "id": {
+      "q": "Mengapa DEXT menjadi pilar jika integrasi eksternal dapat mendiversifikasi pasar dan mengurangi kerugian?",
+      "a": "Perubahan harga dan permintaan internasional dapat memengaruhi munisipalitas yang terhubung ke pasar luar negeri. DEXT menggabungkan intensitas ekspor dan pekerjaan di sektor terpapar. Ini mengukur saluran transmisi guncangan yang mungkin, bukan berarti semua integrasi eksternal meningkatkan kerugian.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 53"
+    },
+    "ur": {
+      "q": "اگر بیرونی انضمام منڈیوں میں تنوع اور نقصان میں کمی لا سکتا ہے تو DEXT ایک ستون کیوں ہے؟",
+      "a": "بین الاقوامی قیمتوں اور طلب کی تبدیلیاں بیرونی منڈیوں سے جڑی بلدیات کو متاثر کر سکتی ہیں۔ DEXT برآمدی شدت اور معرض شعبوں میں روزگار کو یکجا کرتا ہے۔ یہ معاشی جھٹکوں کی منتقلی کے ممکنہ راستے ناپتا ہے، یہ نہیں کہ ہر بیرونی انضمام نقصان بڑھاتا ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 53"
+    }
+  },
+  "B54": {
+    "pt-PT": {
+      "q": "O que justifica manter FF, BSOF e DEXT se a CP isolada explica grande parte da validação externa?",
+      "a": "A proposta representa diferentes características da vulnerabilidade estrutural, não apenas a previsão de perdas de emprego. A concentração produtiva teve a relação estatística mais consistente, mas isso não prova que as outras dimensões sejam irrelevantes. Também não podemos afirmar que melhoraram a previsão nos testes realizados.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 54"
+    },
+    "en-US": {
+      "q": "Why retain FF, BSOF and DEXT if CP alone accounts for much of the external validation?",
+      "a": "Our aim is to represent different features of structural vulnerability, not simply predict job losses. Productive concentration had the most consistent statistical relationship, but that does not prove the other dimensions are irrelevant. Nor can we claim that they improved prediction in the tests performed.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 54"
+    },
+    "es": {
+      "q": "¿Por qué mantener FF, BSOF y DEXT si CP por sí sola explica gran parte de la validación externa?",
+      "a": "La propuesta representa distintas características de la vulnerabilidad estructural, no solo predice pérdidas de empleo. La concentración productiva mostró la relación estadística más consistente, pero eso no prueba que las demás dimensiones sean irrelevantes. Tampoco podemos afirmar que hayan mejorado la predicción en las pruebas realizadas.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 54"
+    },
+    "fr": {
+      "q": "Pourquoi conserver FF, BSOF et DEXT si CP seule explique une grande partie de la validation externe ?",
+      "a": "Notre objectif est de représenter différentes caractéristiques de la vulnérabilité structurelle, pas seulement de prévoir les pertes d’emploi. La concentration productive a présenté la relation statistique la plus constante, mais cela ne prouve pas que les autres dimensions soient sans intérêt. Nous ne pouvons pas non plus affirmer qu’elles ont amélioré la prédiction dans les tests réalisés.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 54"
+    },
+    "zh": {
+      "q": "如果单独CP就能解释外部验证的大部分结果，为何保留FF、BSOF和DEXT？",
+      "a": "我们的目标是刻画结构性脆弱性的不同特征，而非仅预测就业损失。生产集中度呈现最一致的统计关联，但这并不能证明其他维度无关紧要，也不能声称它们在已开展的检验中改善了预测。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题54"
+    },
+    "hi": {
+      "q": "यदि अकेला CP बाहरी सत्यापन का बड़ा हिस्सा समझाता है तो FF, BSOF और DEXT क्यों रखें?",
+      "a": "हमारा उद्देश्य संरचनात्मक भेद्यता की विभिन्न विशेषताओं को दर्शाना है, केवल रोजगार हानि का पूर्वानुमान नहीं। उत्पादन संकेंद्रण का सांख्यिकीय संबंध सबसे सुसंगत था, लेकिन इससे अन्य आयाम अप्रासंगिक सिद्ध नहीं होते। न ही हम कह सकते हैं कि उन्होंने किए गए परीक्षणों में पूर्वानुमान सुधारा।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 54"
+    },
+    "ar": {
+      "q": "لماذا الإبقاء على FF وBSOF وDEXT إذا كان CP وحده يفسر جزءاً كبيراً من التحقق الخارجي؟",
+      "a": "هدفنا تمثيل خصائص مختلفة للهشاشة الهيكلية، لا مجرد التنبؤ بفقدان الوظائف. أظهر التركّز الإنتاجي العلاقة الإحصائية الأكثر اتساقاً، لكن ذلك لا يثبت عدم أهمية الأبعاد الأخرى. ولا يمكننا القول إنها حسّنت التنبؤ في الاختبارات المنفذة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 54"
+    },
+    "bn": {
+      "q": "শুধু CP বাহ্যিক যাচাইয়ের বড় অংশ ব্যাখ্যা করলে FF, BSOF ও DEXT কেন রাখা হবে?",
+      "a": "আমাদের লক্ষ্য কাঠামোগত ঝুঁকির বিভিন্ন বৈশিষ্ট্য তুলে ধরা, শুধু চাকরি হারানোর পূর্বাভাস নয়। উৎপাদনের কেন্দ্রীভবনের পরিসংখ্যানগত সম্পর্ক ছিল সবচেয়ে সঙ্গতিপূর্ণ, কিন্তু তাতে অন্য মাত্রাগুলি অপ্রাসঙ্গিক প্রমাণিত হয় না। সম্পন্ন পরীক্ষায় সেগুলি পূর্বাভাস উন্নত করেছে বলাও যায় না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 54"
+    },
+    "id": {
+      "q": "Mengapa mempertahankan FF, BSOF dan DEXT jika CP sendiri menjelaskan banyak hasil validasi eksternal?",
+      "a": "Tujuan kami menggambarkan berbagai karakteristik kerentanan struktural, bukan sekadar memprediksi kehilangan pekerjaan. Konsentrasi produksi memiliki hubungan statistik paling konsisten, tetapi itu tidak membuktikan dimensi lain tidak relevan. Kami juga tidak dapat mengklaim bahwa dimensi tersebut memperbaiki prediksi dalam pengujian yang dilakukan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 54"
+    },
+    "ur": {
+      "q": "اگر صرف CP بیرونی توثیق کا بڑا حصہ واضح کرتا ہے تو FF، BSOF اور DEXT کیوں برقرار رکھیں؟",
+      "a": "ہمارا مقصد ساختی کمزوری کی مختلف خصوصیات کی نمائندگی ہے، محض روزگار کے نقصان کی پیش گوئی نہیں۔ پیداواری ارتکاز کا شماریاتی تعلق سب سے مستقل تھا، مگر اس سے دیگر ابعاد غیر متعلق ثابت نہیں ہوتے۔ یہ دعویٰ بھی نہیں کر سکتے کہ انہوں نے کیے گئے تجربات میں پیش گوئی بہتر بنائی۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 54"
+    }
+  },
+  "B55": {
+    "pt-PT": {
+      "q": "Porque utilizar Queen? Os resultados dependem da matriz espacial?",
+      "a": "Queen considera vizinhos os municípios que partilham uma fronteira ou um ponto. É uma forma de estudar padrões espaciais. Testámos também outras definições de vizinhança e a associação espacial dos níveis do IVEEM manteve-se nos testes.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 55"
+    },
+    "en-US": {
+      "q": "Why use Queen contiguity? Do results depend on the spatial matrix?",
+      "a": "Queen treats municipalities sharing a boundary or point as neighbors. It is one way to study spatial patterns. We also tested other neighborhood definitions, and spatial association in IVEEM levels persisted in those tests.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 55"
+    },
+    "es": {
+      "q": "¿Por qué usar contigüidad Queen? ¿Dependen los resultados de la matriz espacial?",
+      "a": "Queen considera vecinos los municipios que comparten una frontera o un punto. Es una forma de estudiar patrones espaciales. También probamos otras definiciones de vecindad y la asociación espacial de los niveles del IVEEM se mantuvo en las pruebas.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 55"
+    },
+    "fr": {
+      "q": "Pourquoi utiliser la contiguïté Queen ? Les résultats dépendent-ils de la matrice spatiale ?",
+      "a": "Queen considère comme voisines les communes partageant une frontière ou un point. C’est une manière d’étudier les configurations spatiales. Nous avons aussi testé d’autres définitions du voisinage et l’association spatiale des niveaux de l’IVEEM a persisté dans ces tests.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 55"
+    },
+    "zh": {
+      "q": "为何使用Queen邻接？结果是否取决于空间权重矩阵？",
+      "a": "Queen将共享边界或顶点的市镇视为邻居。这是研究空间模式的一种方式。我们还检验了其他邻接定义，IVEEM水平的空间关联在这些检验中仍然存在。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题55"
+    },
+    "hi": {
+      "q": "Queen सन्निकटता क्यों इस्तेमाल करें? क्या परिणाम स्थानिक मैट्रिक्स पर निर्भर हैं?",
+      "a": "Queen साझा सीमा या बिंदु वाली नगरपालिकाओं को पड़ोसी मानता है। यह स्थानिक प्रतिरूपों के अध्ययन का एक तरीका है। हमने पड़ोस की अन्य परिभाषाएँ भी परखीं और उन परीक्षणों में IVEEM स्तरों का स्थानिक संबंध बना रहा।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 55"
+    },
+    "ar": {
+      "q": "لماذا استخدام تجاور Queen؟ وهل تعتمد النتائج على المصفوفة المكانية؟",
+      "a": "يعتبر Queen البلديات التي تشترك في حد أو نقطة متجاورة. إنها طريقة لدراسة الأنماط المكانية. اختبرنا أيضاً تعريفات أخرى للجوار، واستمر الارتباط المكاني لمستويات IVEEM في تلك الاختبارات.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 55"
+    },
+    "bn": {
+      "q": "Queen সংলগ্নতা কেন ব্যবহার করা হয়? ফল কি স্থানিক ম্যাট্রিক্সের ওপর নির্ভর করে?",
+      "a": "Queen পদ্ধতিতে সীমানা বা একটি বিন্দু ভাগ করা পৌরসভাগুলিকে প্রতিবেশী ধরা হয়। এটি স্থানিক বিন্যাস অধ্যয়নের একটি পদ্ধতি। প্রতিবেশের অন্য সংজ্ঞাও পরীক্ষা করেছি; সেসব পরীক্ষায় IVEEM স্তরের স্থানিক সম্পর্ক বজায় ছিল।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 55"
+    },
+    "id": {
+      "q": "Mengapa memakai ketetanggaan Queen? Apakah hasil bergantung pada matriks spasial?",
+      "a": "Queen menganggap munisipalitas yang berbagi batas atau titik sebagai tetangga. Ini salah satu cara mempelajari pola spasial. Kami juga menguji definisi ketetanggaan lain dan asosiasi spasial tingkat IVEEM tetap ada dalam pengujian tersebut.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 55"
+    },
+    "ur": {
+      "q": "Queen مجاورت کیوں استعمال کی گئی؟ کیا نتائج مکانی میٹرکس پر منحصر ہیں؟",
+      "a": "Queen مشترک سرحد یا نقطہ رکھنے والی بلدیات کو ہمسایہ سمجھتا ہے۔ یہ مکانی نمونوں کے مطالعے کا ایک طریقہ ہے۔ ہم نے ہمسائیگی کی دیگر تعریفیں بھی آزمائیں اور ان تجربات میں IVEEM کی سطحوں کا مکانی تعلق برقرار رہا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 55"
+    }
+  },
+  "B56": {
+    "pt-PT": {
+      "q": "As interpolações fiscais podem determinar os resultados?",
+      "a": "No exercício histórico da monografia, excluir as observações fiscais interpoladas produziu diferenças pequenas nas conclusões relatadas. Isso não elimina a necessidade de verificar a proveniência fiscal, nem demonstra que todas as imputações estejam correctas. A versão pública possui documentação e ressalvas próprias.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 56"
+    },
+    "en-US": {
+      "q": "Can fiscal interpolations determine the results?",
+      "a": "In the thesis's historical exercise, excluding interpolated fiscal observations produced small differences in the reported conclusions. This does not eliminate the need to verify fiscal data provenance or demonstrate that all imputations are correct. The public version has its own documentation and caveats.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 56"
+    },
+    "es": {
+      "q": "¿Pueden las interpolaciones fiscales determinar los resultados?",
+      "a": "En el ejercicio histórico de la monografía, excluir las observaciones fiscales interpoladas produjo pequeñas diferencias en las conclusiones comunicadas. Esto no elimina la necesidad de verificar la procedencia fiscal ni demuestra que todas las imputaciones sean correctas. La versión pública tiene documentación y salvedades propias.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 56"
+    },
+    "fr": {
+      "q": "Les interpolations budgétaires peuvent-elles déterminer les résultats ?",
+      "a": "Dans l’exercice historique du mémoire, l’exclusion des observations budgétaires interpolées a peu modifié les conclusions rapportées. Cela ne dispense pas de vérifier la provenance des données budgétaires et ne démontre pas que toutes les imputations soient correctes. La version publique possède sa propre documentation et ses réserves.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 56"
+    },
+    "zh": {
+      "q": "财政数据插值会决定研究结果吗？",
+      "a": "在论文的历史检验中，剔除插值的财政观测值对报告的结论影响较小。这并不免除核查财政数据来源的必要性，也不能证明所有插补值均正确。公开版本有其自身的文档与说明。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题56"
+    },
+    "hi": {
+      "q": "क्या राजकोषीय प्रक्षेपण परिणाम तय कर सकते हैं?",
+      "a": "शोध-प्रबंध के ऐतिहासिक परीक्षण में अंतर्वेशित राजकोषीय प्रेक्षण हटाने पर रिपोर्ट किए गए निष्कर्षों में छोटे अंतर आए। इससे राजकोषीय डेटा का स्रोत सत्यापित करने की जरूरत समाप्त नहीं होती और सभी आरोपित मान सही सिद्ध नहीं होते। सार्वजनिक संस्करण के अपने दस्तावेज और सावधानियाँ हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 56"
+    },
+    "ar": {
+      "q": "هل يمكن للاستيفاء في البيانات المالية أن يحدد النتائج؟",
+      "a": "في التمرين التاريخي للرسالة، أدى استبعاد المشاهدات المالية المستوفاة إلى فروق صغيرة في الاستنتاجات المبلغ عنها. لا يلغي ذلك ضرورة التحقق من منشأ البيانات المالية ولا يثبت صحة جميع القيم المعوضة. للنسخة العامة وثائق وتحفظات خاصة بها.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 56"
+    },
+    "bn": {
+      "q": "রাজস্বসংক্রান্ত ইন্টারপোলেশন কি ফল নির্ধারণ করতে পারে?",
+      "a": "গবেষণাপত্রের ঐতিহাসিক পরীক্ষায় ইন্টারপোলেশন করা রাজস্বসংক্রান্ত পর্যবেক্ষণ বাদ দিলে প্রতিবেদিত সিদ্ধান্তে সামান্য পার্থক্য দেখা গেছে। তাতে উপাত্তের উৎস যাচাইয়ের প্রয়োজন দূর হয় না বা সব প্রতিস্থাপিত মান সঠিক প্রমাণিত হয় না। প্রকাশ্য সংস্করণের নিজস্ব নথি ও সতর্কতা রয়েছে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 56"
+    },
+    "id": {
+      "q": "Dapatkah interpolasi fiskal menentukan hasil?",
+      "a": "Dalam pengujian historis skripsi, mengeluarkan observasi fiskal yang diinterpolasi menghasilkan perbedaan kecil pada kesimpulan yang dilaporkan. Ini tidak menghapus kebutuhan memeriksa asal data fiskal atau membuktikan semua imputasi benar. Versi publik memiliki dokumentasi dan catatan keterbatasannya sendiri.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 56"
+    },
+    "ur": {
+      "q": "کیا مالیاتی ڈیٹا کی انٹرپولیشن نتائج کا تعین کر سکتی ہے؟",
+      "a": "مقالے کے تاریخی تجربے میں انٹرپولیٹ شدہ مالیاتی مشاہدات نکالنے سے رپورٹ شدہ نتائج میں معمولی فرق آیا۔ اس سے مالیاتی ڈیٹا کے ماخذ کی تصدیق کی ضرورت ختم نہیں ہوتی اور نہ ہی تمام متبادل اقدار درست ثابت ہوتی ہیں۔ عوامی ورژن کی اپنی دستاویزات اور تحفظات ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 56"
+    }
+  },
+  "B57": {
+    "pt-PT": {
+      "q": "Guaratuba tem IVEEM em 2023? Porque aparecia sem pontuação em versões anteriores?",
+      "a": "O guia histórico registava ausência fiscal numa versão anterior. Na base pública R13 recuperada, Guaratuba em 2023 possui IVEEM de 0,4246. Consulte a documentação fiscal e as ressalvas da versão actual; não se devem transferir automaticamente ausências de versões antigas para a base publicada.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 57"
+    },
+    "en-US": {
+      "q": "Does Guaratuba have an IVEEM score in 2023? Why was it missing in earlier versions?",
+      "a": "The historical guide recorded missing fiscal data in an earlier version. In the recovered public R13 dataset, Guaratuba has an IVEEM score of 0.4246 in 2023. Consult the fiscal documentation and caveats of the current version; missing values in older versions should not be automatically carried over to the published dataset.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 57"
+    },
+    "es": {
+      "q": "¿Tiene Guaratuba un valor IVEEM en 2023? ¿Por qué faltaba en versiones anteriores?",
+      "a": "La guía histórica registraba datos fiscales ausentes en una versión anterior. En la base pública R13 recuperada, Guaratuba tiene un IVEEM de 0,4246 en 2023. Consulte la documentación fiscal y las salvedades de la versión actual; no traslade automáticamente las ausencias de versiones antiguas a la base publicada.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 57"
+    },
+    "fr": {
+      "q": "Guaratuba possède-t-elle un score IVEEM en 2023 ? Pourquoi manquait-il dans les versions précédentes ?",
+      "a": "Le guide historique signalait des données budgétaires manquantes dans une version antérieure. Dans la base publique R13 récupérée, Guaratuba possède un IVEEM de 0,4246 en 2023. Consultez la documentation budgétaire et les réserves de la version actuelle ; ne transposez pas automatiquement les valeurs manquantes des anciennes versions à la base publiée.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 57"
+    },
+    "zh": {
+      "q": "Guaratuba在2023年有IVEEM得分吗？为什么早期版本缺失？",
+      "a": "历史指南记录了早期版本财政数据缺失。在恢复的公开R13数据集中，Guaratuba在2023年的IVEEM为0.4246。请查阅当前版本的财政文档及限制说明，不应将旧版本的缺失值自动套用到公开数据集。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题57"
+    },
+    "hi": {
+      "q": "क्या Guaratuba का 2023 में IVEEM स्कोर है? पुराने संस्करणों में वह अनुपलब्ध क्यों था?",
+      "a": "ऐतिहासिक मार्गदर्शिका में पुराने संस्करण में राजकोषीय डेटा की अनुपलब्धता दर्ज थी। पुनर्प्राप्त सार्वजनिक R13 डेटासेट में Guaratuba का 2023 का IVEEM 0.4246 है। वर्तमान संस्करण के राजकोषीय दस्तावेज और सावधानियाँ देखें; पुराने संस्करणों के अनुपलब्ध मान प्रकाशित डेटासेट पर स्वतः लागू न करें।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 57"
+    },
+    "ar": {
+      "q": "هل لدى Guaratuba درجة IVEEM في 2023؟ ولماذا كانت مفقودة في النسخ السابقة؟",
+      "a": "سجل الدليل التاريخي غياب بيانات مالية في نسخة سابقة. في قاعدة R13 العامة المستعادة، بلغت درجة IVEEM لبلدية Guaratuba في 2023 مقدار 0.4246. راجع الوثائق المالية وتحفظات النسخة الحالية، ولا تنقل القيم المفقودة من النسخ القديمة تلقائياً إلى القاعدة المنشورة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 57"
+    },
+    "bn": {
+      "q": "2023 সালে Guaratuba-র IVEEM স্কোর আছে কি? আগের সংস্করণে কেন অনুপস্থিত ছিল?",
+      "a": "ঐতিহাসিক নির্দেশিকায় আগের সংস্করণে রাজস্বসংক্রান্ত উপাত্তের অনুপস্থিতি নথিভুক্ত ছিল। পুনরুদ্ধারকৃত প্রকাশ্য R13 উপাত্তে 2023 সালে Guaratuba-র IVEEM 0.4246। বর্তমান সংস্করণের রাজস্বসংক্রান্ত নথি ও সতর্কতা দেখুন; পুরোনো সংস্করণের অনুপস্থিত মান প্রকাশিত উপাত্তে স্বয়ংক্রিয়ভাবে প্রয়োগ করবেন না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 57"
+    },
+    "id": {
+      "q": "Apakah Guaratuba memiliki skor IVEEM pada 2023? Mengapa tidak tersedia pada versi sebelumnya?",
+      "a": "Panduan historis mencatat data fiskal yang hilang pada versi terdahulu. Dalam basis data publik R13 yang dipulihkan, Guaratuba memiliki IVEEM sebesar 0,4246 pada 2023. Lihat dokumentasi fiskal dan catatan versi kini; jangan otomatis memindahkan nilai hilang versi lama ke basis data terbitan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 57"
+    },
+    "ur": {
+      "q": "کیا Guaratuba کا 2023 میں IVEEM اسکور ہے؟ سابقہ ورژن میں کیوں موجود نہیں تھا؟",
+      "a": "تاریخی رہنما میں ایک سابقہ ورژن میں مالیاتی ڈیٹا کی عدم دستیابی درج تھی۔ بحال شدہ عوامی R13 ڈیٹاسیٹ میں Guaratuba کا 2023 کا IVEEM اسکور 0.4246 ہے۔ موجودہ ورژن کی مالیاتی دستاویزات اور تحفظات دیکھیں؛ پرانے ورژن کی گم شدہ اقدار خودکار طور پر شائع شدہ ڈیٹاسیٹ پر لاگو نہ کریں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 57"
+    }
+  },
+  "B58": {
+    "pt-PT": {
+      "q": "A dependência espacial pode tornar os erros-padrão do logit excessivamente optimistas?",
+      "a": "Sim. Municípios próximos podem sofrer influências semelhantes, e tratá-los como totalmente independentes pode dar uma impressão exagerada de precisão. Por isso, testámos também formas de calcular a incerteza considerando agrupamentos regionais.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 58"
+    },
+    "en-US": {
+      "q": "Can spatial dependence make logit standard errors overly optimistic?",
+      "a": "Yes. Nearby municipalities may face similar influences, and treating them as fully independent can exaggerate apparent precision. We therefore also tested ways to calculate uncertainty accounting for regional clustering.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 58"
+    },
+    "es": {
+      "q": "¿Puede la dependencia espacial hacer que los errores estándar del logit sean demasiado optimistas?",
+      "a": "Sí. Los municipios cercanos pueden recibir influencias similares; tratarlos como totalmente independientes puede exagerar la precisión aparente. Por ello también probamos formas de calcular la incertidumbre teniendo en cuenta agrupaciones regionales.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 58"
+    },
+    "fr": {
+      "q": "La dépendance spatiale peut-elle rendre les erreurs-types du logit excessivement optimistes ?",
+      "a": "Oui. Des communes proches peuvent subir des influences similaires ; les traiter comme entièrement indépendantes peut exagérer la précision apparente. Nous avons donc aussi testé des méthodes de calcul de l’incertitude tenant compte des regroupements régionaux.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 58"
+    },
+    "zh": {
+      "q": "空间依赖是否会使logit模型的标准误过于乐观？",
+      "a": "会。邻近市镇可能受到相似因素影响，将其视为完全独立会夸大估计精度。因此我们还检验了考虑区域聚类的不确定性计算方法。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题58"
+    },
+    "hi": {
+      "q": "क्या स्थानिक निर्भरता logit की मानक त्रुटियों को अत्यधिक आशावादी बना सकती है?",
+      "a": "हाँ। नजदीकी नगरपालिकाएँ समान प्रभाव झेल सकती हैं; उन्हें पूरी तरह स्वतंत्र मानना परिशुद्धता को बढ़ा-चढ़ाकर दिखा सकता है। इसलिए हमने क्षेत्रीय समूहों को ध्यान में रखते हुए अनिश्चितता की गणना के तरीके भी परखे।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 58"
+    },
+    "ar": {
+      "q": "هل يمكن للاعتماد المكاني أن يجعل الأخطاء المعيارية لنموذج logit متفائلة أكثر من اللازم؟",
+      "a": "نعم. قد تتعرض البلديات المتقاربة لتأثيرات متشابهة، ومعاملتها على أنها مستقلة تماماً قد تبالغ في الدقة الظاهرية. لذلك اختبرنا أيضاً طرقاً لحساب عدم اليقين تراعي التجميع الإقليمي.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 58"
+    },
+    "bn": {
+      "q": "স্থানিক নির্ভরতা কি logit-এর মানক ত্রুটিকে অতিরিক্ত আশাবাদী করতে পারে?",
+      "a": "হ্যাঁ। কাছের পৌরসভাগুলি একই ধরনের প্রভাবে পড়তে পারে; তাদের সম্পূর্ণ স্বাধীন ধরলে নির্ভুলতা অতিরঞ্জিত মনে হতে পারে। তাই আঞ্চলিক গুচ্ছ বিবেচনায় অনিশ্চয়তা গণনার পদ্ধতিও পরীক্ষা করেছি।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 58"
+    },
+    "id": {
+      "q": "Bisakah dependensi spasial membuat galat baku logit terlalu optimistis?",
+      "a": "Ya. Munisipalitas berdekatan dapat menghadapi pengaruh serupa; memperlakukannya sepenuhnya independen dapat melebih-lebihkan presisi. Karena itu kami juga menguji perhitungan ketidakpastian yang memperhitungkan pengelompokan regional.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 58"
+    },
+    "ur": {
+      "q": "کیا مکانی انحصار logit کی معیاری خطاؤں کو حد سے زیادہ خوش آئند بنا سکتا ہے؟",
+      "a": "ہاں۔ قریبی بلدیات ایک جیسے اثرات کا سامنا کر سکتی ہیں؛ انہیں مکمل طور پر آزاد سمجھنے سے تخمینے کی ظاہری دقت بڑھا چڑھا کر ظاہر ہو سکتی ہے۔ اس لیے ہم نے علاقائی گروہ بندی کو مدنظر رکھتے ہوئے غیر یقینی کی پیمائش کے طریقے بھی آزمائے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 58"
+    }
+  },
+  "B59": {
+    "pt-PT": {
+      "q": "Porque interpretar o odds ratio para +0,1 no IVEEM se 0,1 é elevado face à dispersão observada?",
+      "a": "O aumento de 0,1 ponto facilita apresentar o rácio de chances (odds ratio), mas é uma mudança relativamente grande na nossa amostra. É também importante apresentar resultados para uma alteração mais típica, como um desvio-padrão. O odds ratio não equivale a um aumento directo de probabilidade.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 59"
+    },
+    "en-US": {
+      "q": "Why interpret the odds ratio for +0.1 in IVEEM if 0.1 is large relative to the observed dispersion?",
+      "a": "A 0.1-point increase makes the odds ratio easy to present, but it is a relatively large change in our sample. It is also important to report results for a more typical change, such as one standard deviation. An odds ratio is not a direct increase in probability.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 59"
+    },
+    "es": {
+      "q": "¿Por qué interpretar la razón de momios para +0,1 en IVEEM si 0,1 es grande respecto a la dispersión observada?",
+      "a": "Un aumento de 0,1 puntos facilita presentar la razón de momios, pero es un cambio relativamente grande en nuestra muestra. También importa presentar resultados para un cambio más típico, como una desviación estándar. La razón de momios no equivale a un aumento directo de probabilidad.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 59"
+    },
+    "fr": {
+      "q": "Pourquoi interpréter le rapport de cotes pour +0,1 d’IVEEM si 0,1 est élevé par rapport à la dispersion observée ?",
+      "a": "Une hausse de 0,1 point facilite la présentation du rapport de cotes, mais constitue un changement relativement important dans notre échantillon. Il importe aussi de présenter les résultats pour un changement plus typique, comme un écart-type. Le rapport de cotes n’est pas une augmentation directe de probabilité.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 59"
+    },
+    "zh": {
+      "q": "若0.1相对于观察到的离散程度较大，为何解释IVEEM增加0.1的优势比？",
+      "a": "增加0.1点便于报告优势比，但在我们的样本中是较大的变化。因此也应报告更典型变化的结果，例如一个标准差。优势比不等于概率的直接增加。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题59"
+    },
+    "hi": {
+      "q": "देखे गए बिखराव की तुलना में 0.1 बड़ा है, तो IVEEM में +0.1 के लिए ऑड्स अनुपात की व्याख्या क्यों?",
+      "a": "0.1 अंक की वृद्धि ऑड्स अनुपात प्रस्तुत करना आसान बनाती है, लेकिन हमारे नमूने में यह अपेक्षाकृत बड़ा बदलाव है। अधिक सामान्य बदलाव, जैसे एक मानक विचलन, के परिणाम भी बताना महत्वपूर्ण है। ऑड्स अनुपात प्रायिकता में सीधे वृद्धि नहीं है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 59"
+    },
+    "ar": {
+      "q": "لماذا تفسير نسبة الأرجحية لزيادة 0.1 في IVEEM إذا كانت 0.1 كبيرة قياساً بالتشتت المرصود؟",
+      "a": "تسهل زيادة 0.1 نقطة عرض نسبة الأرجحية، لكنها تغير كبير نسبياً في عينتنا. ومن المهم أيضاً عرض النتائج لتغير أكثر اعتيادية مثل انحراف معياري واحد. نسبة الأرجحية ليست زيادة مباشرة في الاحتمال.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 59"
+    },
+    "bn": {
+      "q": "পর্যবেক্ষিত বিচ্ছুরণের তুলনায় 0.1 বড় হলে IVEEM-এ +0.1-এর জন্য অডস অনুপাত ব্যাখ্যা করা হয় কেন?",
+      "a": "0.1 পয়েন্ট বৃদ্ধি অডস অনুপাত উপস্থাপন সহজ করে, তবে নমুনায় এটি তুলনামূলক বড় পরিবর্তন। একটি মানক বিচ্যুতির মতো আরও সাধারণ পরিবর্তনের ফলও উপস্থাপন করা গুরুত্বপূর্ণ। অডস অনুপাত সম্ভাবনার সরাসরি বৃদ্ধি নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 59"
+    },
+    "id": {
+      "q": "Mengapa menafsirkan odds ratio untuk +0,1 pada IVEEM jika 0,1 besar dibandingkan dispersi teramati?",
+      "a": "Kenaikan 0,1 poin memudahkan penyajian odds ratio, tetapi relatif besar dalam sampel kami. Penting pula menyajikan hasil untuk perubahan yang lebih lazim, seperti satu simpangan baku. Odds ratio bukan kenaikan langsung probabilitas.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 59"
+    },
+    "ur": {
+      "q": "جب مشاہدہ شدہ پھیلاؤ کے لحاظ سے 0.1 بڑا ہے تو IVEEM میں +0.1 کے لیے اوڈز ریشو کی تشریح کیوں؟",
+      "a": "0.1 پوائنٹ کا اضافہ اوڈز ریشو پیش کرنا آسان بناتا ہے مگر ہمارے نمونے میں نسبتاً بڑی تبدیلی ہے۔ زیادہ عام تبدیلی، مثلاً ایک معیاری انحراف، کے نتائج پیش کرنا بھی اہم ہے۔ اوڈز ریشو احتمال میں براہ راست اضافہ نہیں ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 59"
+    }
+  },
+  "B60": {
+    "pt-PT": {
+      "q": "Os logits por limiar foram acrescentados após o resultado contínuo nulo? Existe risco de selecção de especificações?",
+      "a": "Sim, os modelos por limiar foram acrescentados depois. Isso cria o risco de destacar apenas resultados favoráveis. Para evitar conclusões exageradas, mantivemos o teste contínuo não significativo e tratámos os modelos posteriores como análises exploratórias e complementares.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 60"
+    },
+    "en-US": {
+      "q": "Were threshold logit models added after the null continuous result? Is there a risk of specification selection?",
+      "a": "Yes, the threshold models were added later. This creates a risk of highlighting only favorable results. To avoid overstating conclusions, we retained the nonsignificant continuous test and treated the later models as exploratory and complementary analyses.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 60"
+    },
+    "es": {
+      "q": "¿Se añadieron los modelos logit por umbral tras el resultado continuo nulo? ¿Existe riesgo de selección de especificaciones?",
+      "a": "Sí, los modelos por umbral se añadieron después. Esto genera riesgo de destacar solo resultados favorables. Para evitar conclusiones exageradas, mantuvimos la prueba continua no significativa y tratamos los modelos posteriores como análisis exploratorios y complementarios.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 60"
+    },
+    "fr": {
+      "q": "Les modèles logit par seuil ont-ils été ajoutés après le résultat continu nul ? Existe-t-il un risque de sélection des spécifications ?",
+      "a": "Oui, les modèles par seuil ont été ajoutés ensuite. Cela crée un risque de ne mettre en avant que les résultats favorables. Pour éviter des conclusions excessives, nous avons conservé le test continu non significatif et traité les modèles ultérieurs comme des analyses exploratoires et complémentaires.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 60"
+    },
+    "zh": {
+      "q": "阈值logit模型是在连续结果不显著之后添加的吗？是否存在模型设定筛选风险？",
+      "a": "是的，阈值模型是后来增加的。这会带来只强调有利结果的风险。为避免夸大结论，我们保留了不显著的连续变量检验，并将后续模型视为探索性和补充性分析。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题60"
+    },
+    "hi": {
+      "q": "क्या निरंतर परिणाम शून्य आने के बाद सीमा-आधारित logit मॉडल जोड़े गए? क्या विनिर्देश चयन का जोखिम है?",
+      "a": "हाँ, सीमा-आधारित मॉडल बाद में जोड़े गए। इससे केवल अनुकूल परिणामों को प्रमुखता देने का जोखिम पैदा होता है। निष्कर्षों को बढ़ा-चढ़ाकर प्रस्तुत करने से बचने के लिए हमने गैर-सार्थक निरंतर परीक्षण बनाए रखा और बाद के मॉडल को अन्वेषणात्मक तथा पूरक विश्लेषण माना।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 60"
+    },
+    "ar": {
+      "q": "هل أضيفت نماذج logit القائمة على العتبات بعد النتيجة المستمرة الصفرية؟ وهل يوجد خطر انتقاء المواصفات؟",
+      "a": "نعم، أضيفت نماذج العتبات لاحقاً. وهذا يخلق خطر إبراز النتائج المؤيدة وحدها. لتجنب المبالغة في الاستنتاجات أبقينا الاختبار المستمر غير الدال إحصائياً وعاملنا النماذج اللاحقة بوصفها تحليلات استكشافية وتكميلية.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 60"
+    },
+    "bn": {
+      "q": "অবিচ্ছিন্ন ফল শূন্য পাওয়ার পর কি সীমাভিত্তিক logit মডেল যোগ করা হয়েছিল? মডেল নির্দিষ্টকরণ বাছাইয়ের ঝুঁকি আছে?",
+      "a": "হ্যাঁ, সীমাভিত্তিক মডেল পরে যোগ করা হয়। এতে শুধু অনুকূল ফল তুলে ধরার ঝুঁকি তৈরি হয়। অতিরঞ্জিত সিদ্ধান্ত এড়াতে পরিসংখ্যানগতভাবে তাৎপর্যহীন অবিচ্ছিন্ন পরীক্ষাটি রেখেছি এবং পরবর্তী মডেলগুলিকে অনুসন্ধানমূলক ও পরিপূরক বিশ্লেষণ হিসেবে গণ্য করেছি।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 60"
+    },
+    "id": {
+      "q": "Apakah model logit berbasis ambang ditambahkan setelah hasil kontinu nol? Apakah ada risiko pemilihan spesifikasi?",
+      "a": "Ya, model ambang ditambahkan kemudian. Ini menimbulkan risiko hanya menonjolkan hasil yang mendukung. Agar kesimpulan tidak berlebihan, kami mempertahankan uji kontinu yang tidak signifikan dan memperlakukan model berikutnya sebagai analisis eksploratoris dan pelengkap.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 60"
+    },
+    "ur": {
+      "q": "کیا مسلسل نتیجہ غیر معنی خیز آنے کے بعد حد پر مبنی logit ماڈل شامل ہوئے؟ کیا مواصفات کے انتخاب کا خطرہ ہے؟",
+      "a": "ہاں، حد پر مبنی ماڈل بعد میں شامل ہوئے۔ اس سے صرف موافق نتائج نمایاں کرنے کا خطرہ پیدا ہوتا ہے۔ مبالغہ آمیز نتیجے سے بچنے کے لیے ہم نے غیر معنی خیز مسلسل جانچ برقرار رکھی اور بعد کے ماڈلز کو اکتشافی اور تکمیلی تجزیہ سمجھا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 60"
+    }
+  }
+});
