@@ -10772,3 +10772,667 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "IVEEM اور خطرہ و منافع کا اشاریہ"
   }
 });
+
+// Localized defense aliases B71–B83 and A38–A48.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "origem da hipotese": [
+    "origin of the hypothesis",
+    "origem da hipótese"
+  ],
+  "como surgiu a hipotese": [
+    "how did the hypothesis arise",
+    "como surgiu a hipótese"
+  ],
+  "racionalizacao ex post": [
+    "ex post rationalization",
+    "racionalização ex post"
+  ],
+  "fundamentacao teorica posterior": [
+    "subsequent theoretical grounding",
+    "fundamentação teórica posterior"
+  ],
+  "capacidade de reinvencao": [
+    "capacity for reinvention",
+    "capacidade de reinvenção"
+  ],
+  "iveem mede adaptacao tecnologica": [
+    "does IVEEM measure technological adaptation",
+    "IVEEM mede adaptação tecnológica"
+  ],
+  "tipos de diversificacao": [
+    "types of diversification",
+    "tipos de diversificação"
+  ],
+  "diversidade relacionada e nao relacionada": [
+    "related and unrelated variety",
+    "diversidade relacionada e não relacionada"
+  ],
+  "especializacao e mudanca tecnologica": [
+    "specialization and technological change",
+    "especialização e mudança tecnológica"
+  ],
+  "choque tecnologico e especializacao": [
+    "technological shock and specialization",
+    "choque tecnológico e especialização"
+  ],
+  "choques no longo prazo": [
+    "long-run shocks",
+    "choques a longo prazo"
+  ],
+  "choque externo horizonte infinito": [
+    "external shock infinite horizon",
+    "choque externo horizonte infinito"
+  ],
+  "fordlandia": [
+    "Fordlândia",
+    "Fordlândia"
+  ],
+  "hipotese formulada primeiro": [
+    "hypothesis formulated first",
+    "hipótese formulada primeiro"
+  ],
+  "einstein e hipotese": [
+    "Einstein and hypothesis",
+    "Einstein e hipótese"
+  ],
+  "kodak": [
+    "Kodak",
+    "Kodak"
+  ],
+  "colapso de civilizacoes": [
+    "collapse of civilizations",
+    "colapso de civilizações"
+  ],
+  "casos empresariais e causalidade": [
+    "business cases and causality",
+    "casos empresariais e causalidade"
+  ],
+  "dez empresas": [
+    "ten companies",
+    "dez empresas"
+  ],
+  "diversificacao e risco retorno": [
+    "diversification and risk-return",
+    "diversificação e risco-retorno"
+  ],
+  "carteira 100 em acoes": [
+    "100 percent equity portfolio",
+    "carteira 100% em acções"
+  ],
+  "fujifilm e netflix": [
+    "Fujifilm and Netflix",
+    "Fujifilm e Netflix"
+  ],
+  "casos de adaptacao bem sucedida": [
+    "successful adaptation cases",
+    "casos de adaptação bem-sucedida"
+  ],
+  "rais quebra comparabilidade": [
+    "RAIS comparability break",
+    "RAIS quebra de comparabilidade"
+  ],
+  "rais 2006 e 2023": [
+    "RAIS 2006 and 2023",
+    "RAIS 2006 e 2023"
+  ],
+  "hipotese inicial confirmada": [
+    "initial hypothesis confirmed",
+    "hipótese inicial confirmada"
+  ],
+  "confirmou a hipotese": [
+    "did it confirm the hypothesis",
+    "confirmou a hipótese"
+  ],
+  "limiar fiscal tau": [
+    "fiscal threshold tau",
+    "limiar fiscal tau"
+  ],
+  "sensibilidade do limiar fiscal": [
+    "fiscal threshold sensitivity",
+    "sensibilidade do limiar fiscal"
+  ],
+  "semente bootstrap": [
+    "bootstrap seed",
+    "semente bootstrap"
+  ],
+  "intervalos bootstrap tabela 10": [
+    "bootstrap intervals table 10",
+    "intervalos bootstrap tabela 10"
+  ],
+  "casas decimais": [
+    "decimal places",
+    "casas decimais"
+  ],
+  "truncamento percentuais": [
+    "percentage truncation",
+    "truncamento de percentagens"
+  ],
+  "p valor 0 0001": [
+    "p value 0.0001",
+    "valor-p 0,0001"
+  ],
+  "p valor 0 001": [
+    "p value 0.001",
+    "valor-p 0,001"
+  ],
+  "redundancia resultados fiscais": [
+    "redundancy in fiscal results",
+    "redundância dos resultados fiscais"
+  ],
+  "apendice fiscal": [
+    "fiscal appendix",
+    "apêndice fiscal"
+  ],
+  "divisao 75": [
+    "division 75",
+    "divisão 75"
+  ],
+  "divisao 69": [
+    "division 69",
+    "divisão 69"
+  ],
+  "cnae 75": [
+    "CNAE 75",
+    "CNAE 75"
+  ],
+  "cnae 69": [
+    "CNAE 69",
+    "CNAE 69"
+  ],
+  "ano nota tecnica rais": [
+    "RAIS technical note year",
+    "ano da nota técnica RAIS"
+  ],
+  "data nota tecnica rais": [
+    "RAIS technical note date",
+    "data da nota técnica RAIS"
+  ],
+  "figura distorcida": [
+    "distorted figure",
+    "figura distorcida"
+  ],
+  "mapa distorcido": [
+    "distorted map",
+    "mapa distorcido"
+  ],
+  "referencias repetidas": [
+    "repeated references",
+    "referências repetidas"
+  ],
+  "frenken imbs wacziarg guillaumont": [
+    "Frenken Imbs Wacziarg Guillaumont",
+    "Frenken Imbs Wacziarg Guillaumont"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "origem da hipotese": {
+    "es": "origen de la hipótesis",
+    "fr": "origine de l’hypothèse",
+    "zh": "假设的起源",
+    "hi": "परिकल्पना की उत्पत्ति",
+    "ar": "أصل الفرضية",
+    "bn": "অনুমানের উৎস",
+    "id": "asal hipotesis",
+    "ur": "مفروضے کی ابتدا"
+  },
+  "como surgiu a hipotese": {
+    "es": "cómo surgió la hipótesis",
+    "fr": "comment l’hypothèse est-elle née",
+    "zh": "假设是如何提出的",
+    "hi": "परिकल्पना कैसे बनी",
+    "ar": "كيف نشأت الفرضية",
+    "bn": "অনুমান কীভাবে তৈরি হলো",
+    "id": "bagaimana hipotesis muncul",
+    "ur": "مفروضہ کیسے پیدا ہوا"
+  },
+  "racionalizacao ex post": {
+    "es": "racionalización ex post",
+    "fr": "rationalisation ex post",
+    "zh": "事后合理化",
+    "hi": "पश्चात् औचित्यीकरण",
+    "ar": "التبرير بأثر رجعي",
+    "bn": "পশ্চাৎ যৌক্তিকীকরণ",
+    "id": "rasionalisasi ex post",
+    "ur": "بعد از وقوع جواز"
+  },
+  "fundamentacao teorica posterior": {
+    "es": "fundamentación teórica posterior",
+    "fr": "fondement théorique ultérieur",
+    "zh": "后续理论依据",
+    "hi": "बाद में सैद्धांतिक आधार",
+    "ar": "التأصيل النظري اللاحق",
+    "bn": "পরবর্তী তাত্ত্বিক ভিত্তি",
+    "id": "landasan teori setelahnya",
+    "ur": "بعد کی نظریاتی بنیاد"
+  },
+  "capacidade de reinvencao": {
+    "es": "capacidad de reinvención",
+    "fr": "capacité de réinvention",
+    "zh": "自我重塑能力",
+    "hi": "नए सिरे से ढलने की क्षमता",
+    "ar": "القدرة على إعادة تشكيل الذات",
+    "bn": "পুনর্গঠনের ক্ষমতা",
+    "id": "kemampuan reinventasi",
+    "ur": "ازسرنو تشکیل کی صلاحیت"
+  },
+  "iveem mede adaptacao tecnologica": {
+    "es": "IVEEM mide adaptación tecnológica",
+    "fr": "l’IVEEM mesure-t-il l’adaptation technologique",
+    "zh": "IVEEM衡量技术适应吗",
+    "hi": "क्या IVEEM तकनीकी अनुकूलन मापता है",
+    "ar": "هل يقيس IVEEM التكيف التكنولوجي",
+    "bn": "IVEEM কি প্রযুক্তিগত অভিযোজন মাপে",
+    "id": "apakah IVEEM mengukur adaptasi teknologi",
+    "ur": "کیا IVEEM تکنیکی موافقت ناپتا ہے"
+  },
+  "tipos de diversificacao": {
+    "es": "tipos de diversificación",
+    "fr": "types de diversification",
+    "zh": "多元化的类型",
+    "hi": "विविधीकरण के प्रकार",
+    "ar": "أنواع التنويع",
+    "bn": "বৈচিত্র্যায়নের ধরন",
+    "id": "jenis diversifikasi",
+    "ur": "تنوع کی اقسام"
+  },
+  "diversidade relacionada e nao relacionada": {
+    "es": "variedad relacionada y no relacionada",
+    "fr": "variété liée et non liée",
+    "zh": "相关与非相关多样性",
+    "hi": "संबंधित और असंबंधित विविधता",
+    "ar": "التنوع المرتبط وغير المرتبط",
+    "bn": "সম্পর্কিত ও অসম্পর্কিত বৈচিত্র্য",
+    "id": "keragaman terkait dan tidak terkait",
+    "ur": "متعلقہ اور غیر متعلقہ تنوع"
+  },
+  "especializacao e mudanca tecnologica": {
+    "es": "especialización y cambio tecnológico",
+    "fr": "spécialisation et changement technologique",
+    "zh": "专业化与技术变革",
+    "hi": "विशिष्टीकरण और तकनीकी परिवर्तन",
+    "ar": "التخصص والتغير التكنولوجي",
+    "bn": "বিশেষায়ন ও প্রযুক্তিগত পরিবর্তন",
+    "id": "spesialisasi dan perubahan teknologi",
+    "ur": "تخصص اور تکنیکی تبدیلی"
+  },
+  "choque tecnologico e especializacao": {
+    "es": "choque tecnológico y especialización",
+    "fr": "choc technologique et spécialisation",
+    "zh": "技术冲击与专业化",
+    "hi": "तकनीकी आघात और विशिष्टीकरण",
+    "ar": "الصدمة التكنولوجية والتخصص",
+    "bn": "প্রযুক্তিগত অভিঘাত ও বিশেষায়ন",
+    "id": "guncangan teknologi dan spesialisasi",
+    "ur": "تکنیکی جھٹکا اور تخصص"
+  },
+  "choques no longo prazo": {
+    "es": "perturbaciones a largo plazo",
+    "fr": "chocs à long terme",
+    "zh": "长期冲击",
+    "hi": "दीर्घकालीन आघात",
+    "ar": "الصدمات على المدى الطويل",
+    "bn": "দীর্ঘমেয়াদি অভিঘাত",
+    "id": "guncangan jangka panjang",
+    "ur": "طویل مدتی جھٹکے"
+  },
+  "choque externo horizonte infinito": {
+    "es": "choque externo horizonte infinito",
+    "fr": "choc externe horizon infini",
+    "zh": "无限时间跨度的外部冲击",
+    "hi": "अनंत क्षितिज पर बाहरी आघात",
+    "ar": "صدمة خارجية أفق لا نهائي",
+    "bn": "অসীম সময়সীমায় বাহ্যিক অভিঘাত",
+    "id": "guncangan eksternal horizon tak terhingga",
+    "ur": "لامحدود افق پر بیرونی جھٹکا"
+  },
+  "fordlandia": {
+    "es": "Fordlândia",
+    "fr": "Fordlândia",
+    "zh": "福特兰迪亚",
+    "hi": "Fordlândia",
+    "ar": "Fordlândia",
+    "bn": "Fordlândia",
+    "id": "Fordlândia",
+    "ur": "Fordlândia"
+  },
+  "hipotese formulada primeiro": {
+    "es": "hipótesis formulada primero",
+    "fr": "hypothèse formulée d’abord",
+    "zh": "先提出假设",
+    "hi": "पहले परिकल्पना बनाना",
+    "ar": "صياغة الفرضية أولاً",
+    "bn": "আগে অনুমান গঠন",
+    "id": "hipotesis dirumuskan dahulu",
+    "ur": "پہلے مفروضہ بنانا"
+  },
+  "einstein e hipotese": {
+    "es": "Einstein e hipótesis",
+    "fr": "Einstein et hypothèse",
+    "zh": "爱因斯坦与假设",
+    "hi": "Einstein और परिकल्पना",
+    "ar": "أينشتاين والفرضية",
+    "bn": "Einstein ও অনুমান",
+    "id": "Einstein dan hipotesis",
+    "ur": "Einstein اور مفروضہ"
+  },
+  "kodak": {
+    "es": "Kodak",
+    "fr": "Kodak",
+    "zh": "柯达",
+    "hi": "Kodak",
+    "ar": "Kodak",
+    "bn": "Kodak",
+    "id": "Kodak",
+    "ur": "Kodak"
+  },
+  "colapso de civilizacoes": {
+    "es": "colapso de civilizaciones",
+    "fr": "effondrement des civilisations",
+    "zh": "文明崩溃",
+    "hi": "सभ्यताओं का पतन",
+    "ar": "انهيار الحضارات",
+    "bn": "সভ্যতার পতন",
+    "id": "keruntuhan peradaban",
+    "ur": "تہذیبوں کا انہدام"
+  },
+  "casos empresariais e causalidade": {
+    "es": "casos empresariales y causalidad",
+    "fr": "cas d’entreprises et causalité",
+    "zh": "企业案例与因果关系",
+    "hi": "व्यावसायिक मामले और कारणता",
+    "ar": "حالات الشركات والسببية",
+    "bn": "ব্যবসায়িক ঘটনা ও কার্যকারণ",
+    "id": "kasus perusahaan dan kausalitas",
+    "ur": "کاروباری مثالیں اور سببیت"
+  },
+  "dez empresas": {
+    "es": "diez empresas",
+    "fr": "dix entreprises",
+    "zh": "十家公司",
+    "hi": "दस कंपनियाँ",
+    "ar": "عشر شركات",
+    "bn": "দশটি কোম্পানি",
+    "id": "sepuluh perusahaan",
+    "ur": "دس کمپنیاں"
+  },
+  "diversificacao e risco retorno": {
+    "es": "diversificación y riesgo-rendimiento",
+    "fr": "diversification et risque-rendement",
+    "zh": "多元化与风险收益",
+    "hi": "विविधीकरण और जोखिम-प्रतिफल",
+    "ar": "التنويع والمخاطر والعائد",
+    "bn": "বৈচিত্র্যায়ন ও ঝুঁকি-রিটার্ন",
+    "id": "diversifikasi dan risiko-imbal hasil",
+    "ur": "تنوع اور خطرہ و منافع"
+  },
+  "carteira 100 em acoes": {
+    "es": "cartera 100% en acciones",
+    "fr": "portefeuille 100 % en actions",
+    "zh": "100%股票投资组合",
+    "hi": "100% शेयर पोर्टफोलियो",
+    "ar": "محفظة أسهم بنسبة 100%",
+    "bn": "100% শেয়ারের পোর্টফোলিও",
+    "id": "portofolio 100% saham",
+    "ur": "100% حصص کا پورٹ فولیو"
+  },
+  "fujifilm e netflix": {
+    "es": "Fujifilm y Netflix",
+    "fr": "Fujifilm et Netflix",
+    "zh": "Fujifilm与Netflix",
+    "hi": "Fujifilm और Netflix",
+    "ar": "Fujifilm وNetflix",
+    "bn": "Fujifilm ও Netflix",
+    "id": "Fujifilm dan Netflix",
+    "ur": "Fujifilm اور Netflix"
+  },
+  "casos de adaptacao bem sucedida": {
+    "es": "casos de adaptación exitosa",
+    "fr": "cas d’adaptation réussie",
+    "zh": "成功适应的案例",
+    "hi": "सफल अनुकूलन के मामले",
+    "ar": "حالات تكيف ناجحة",
+    "bn": "সফল অভিযোজনের ঘটনা",
+    "id": "kasus adaptasi berhasil",
+    "ur": "کامیاب موافقت کی مثالیں"
+  },
+  "rais quebra comparabilidade": {
+    "es": "ruptura de comparabilidad RAIS",
+    "fr": "rupture de comparabilité RAIS",
+    "zh": "RAIS可比性断点",
+    "hi": "RAIS तुलनीयता विच्छेद",
+    "ar": "انقطاع قابلية المقارنة في RAIS",
+    "bn": "RAIS তুলনীয়তার বিচ্ছেদ",
+    "id": "putus keterbandingan RAIS",
+    "ur": "RAIS میں تقابل کا انقطاع"
+  },
+  "rais 2006 e 2023": {
+    "es": "RAIS 2006 y 2023",
+    "fr": "RAIS 2006 et 2023",
+    "zh": "RAIS 2006与2023",
+    "hi": "RAIS 2006 और 2023",
+    "ar": "RAIS 2006 و2023",
+    "bn": "RAIS 2006 ও 2023",
+    "id": "RAIS 2006 dan 2023",
+    "ur": "RAIS 2006 اور 2023"
+  },
+  "hipotese inicial confirmada": {
+    "es": "hipótesis inicial confirmada",
+    "fr": "hypothèse initiale confirmée",
+    "zh": "初始假设得到验证",
+    "hi": "प्रारंभिक परिकल्पना की पुष्टि",
+    "ar": "تأكيد الفرضية الأولية",
+    "bn": "প্রাথমিক অনুমান নিশ্চিত",
+    "id": "hipotesis awal terkonfirmasi",
+    "ur": "ابتدائی مفروضے کی تصدیق"
+  },
+  "confirmou a hipotese": {
+    "es": "confirmó la hipótesis",
+    "fr": "a-t-il confirmé l’hypothèse",
+    "zh": "是否证实假设",
+    "hi": "क्या परिकल्पना की पुष्टि हुई",
+    "ar": "هل أكد الفرضية",
+    "bn": "অনুমান কি নিশ্চিত হয়েছে",
+    "id": "apakah hipotesis terkonfirmasi",
+    "ur": "کیا مفروضے کی تصدیق ہوئی"
+  },
+  "limiar fiscal tau": {
+    "es": "umbral fiscal tau",
+    "fr": "seuil budgétaire tau",
+    "zh": "财政阈值tau",
+    "hi": "राजकोषीय सीमा tau",
+    "ar": "العتبة المالية tau",
+    "bn": "রাজস্ব সীমা tau",
+    "id": "ambang fiskal tau",
+    "ur": "مالیاتی حد tau"
+  },
+  "sensibilidade do limiar fiscal": {
+    "es": "sensibilidad del umbral fiscal",
+    "fr": "sensibilité du seuil budgétaire",
+    "zh": "财政阈值敏感性",
+    "hi": "राजकोषीय सीमा की संवेदनशीलता",
+    "ar": "حساسية العتبة المالية",
+    "bn": "রাজস্ব সীমার সংবেদনশীলতা",
+    "id": "sensitivitas ambang fiskal",
+    "ur": "مالیاتی حد کی حساسیت"
+  },
+  "semente bootstrap": {
+    "es": "semilla bootstrap",
+    "fr": "graine bootstrap",
+    "zh": "bootstrap随机种子",
+    "hi": "bootstrap सीड",
+    "ar": "بذرة bootstrap",
+    "bn": "bootstrap সিড",
+    "id": "seed bootstrap",
+    "ur": "bootstrap سیڈ"
+  },
+  "intervalos bootstrap tabela 10": {
+    "es": "intervalos bootstrap tabla 10",
+    "fr": "intervalles bootstrap tableau 10",
+    "zh": "表10的bootstrap区间",
+    "hi": "bootstrap अंतराल तालिका 10",
+    "ar": "فترات bootstrap الجدول 10",
+    "bn": "bootstrap ব্যবধান সারণি 10",
+    "id": "interval bootstrap tabel 10",
+    "ur": "bootstrap وقفے جدول 10"
+  },
+  "casas decimais": {
+    "es": "decimales",
+    "fr": "nombre de décimales",
+    "zh": "小数位数",
+    "hi": "दशमलव स्थान",
+    "ar": "المنازل العشرية",
+    "bn": "দশমিক স্থান",
+    "id": "tempat desimal",
+    "ur": "اعشاری مقامات"
+  },
+  "truncamento percentuais": {
+    "es": "truncamiento de porcentajes",
+    "fr": "troncature des pourcentages",
+    "zh": "百分比截断",
+    "hi": "प्रतिशत का छंटन",
+    "ar": "اقتطاع النسب المئوية",
+    "bn": "শতাংশ ছাঁটাই",
+    "id": "pemotongan persentase",
+    "ur": "فیصد کی قطع کاری"
+  },
+  "p valor 0 0001": {
+    "es": "valor p 0,0001",
+    "fr": "valeur p 0,0001",
+    "zh": "p值0.0001",
+    "hi": "p मूल्य 0.0001",
+    "ar": "قيمة p 0.0001",
+    "bn": "p মান 0.0001",
+    "id": "nilai p 0,0001",
+    "ur": "p قدر 0.0001"
+  },
+  "p valor 0 001": {
+    "es": "valor p 0,001",
+    "fr": "valeur p 0,001",
+    "zh": "p值0.001",
+    "hi": "p मूल्य 0.001",
+    "ar": "قيمة p 0.001",
+    "bn": "p মান 0.001",
+    "id": "nilai p 0,001",
+    "ur": "p قدر 0.001"
+  },
+  "redundancia resultados fiscais": {
+    "es": "redundancia de resultados fiscales",
+    "fr": "redondance des résultats budgétaires",
+    "zh": "财政结果重复",
+    "hi": "राजकोषीय परिणामों की पुनरावृत्ति",
+    "ar": "تكرار النتائج المالية",
+    "bn": "রাজস্ব ফলের পুনরাবৃত্তি",
+    "id": "redundansi hasil fiskal",
+    "ur": "مالیاتی نتائج کی تکرار"
+  },
+  "apendice fiscal": {
+    "es": "apéndice fiscal",
+    "fr": "annexe budgétaire",
+    "zh": "财政附录",
+    "hi": "राजकोषीय परिशिष्ट",
+    "ar": "الملحق المالي",
+    "bn": "রাজস্ব পরিশিষ্ট",
+    "id": "lampiran fiskal",
+    "ur": "مالیاتی ضمیمہ"
+  },
+  "divisao 75": {
+    "es": "división 75",
+    "fr": "division 75",
+    "zh": "第75类",
+    "hi": "प्रभाग 75",
+    "ar": "القسم 75",
+    "bn": "বিভাগ 75",
+    "id": "divisi 75",
+    "ur": "ڈویژن 75"
+  },
+  "divisao 69": {
+    "es": "división 69",
+    "fr": "division 69",
+    "zh": "第69类",
+    "hi": "प्रभाग 69",
+    "ar": "القسم 69",
+    "bn": "বিভাগ 69",
+    "id": "divisi 69",
+    "ur": "ڈویژن 69"
+  },
+  "cnae 75": {
+    "es": "CNAE 75",
+    "fr": "CNAE 75",
+    "zh": "CNAE 75",
+    "hi": "CNAE 75",
+    "ar": "CNAE 75",
+    "bn": "CNAE 75",
+    "id": "CNAE 75",
+    "ur": "CNAE 75"
+  },
+  "cnae 69": {
+    "es": "CNAE 69",
+    "fr": "CNAE 69",
+    "zh": "CNAE 69",
+    "hi": "CNAE 69",
+    "ar": "CNAE 69",
+    "bn": "CNAE 69",
+    "id": "CNAE 69",
+    "ur": "CNAE 69"
+  },
+  "ano nota tecnica rais": {
+    "es": "año de la nota técnica RAIS",
+    "fr": "année de la note technique RAIS",
+    "zh": "RAIS技术说明年份",
+    "hi": "RAIS तकनीकी नोट का वर्ष",
+    "ar": "سنة المذكرة الفنية RAIS",
+    "bn": "RAIS প্রযুক্তিগত নোটের বছর",
+    "id": "tahun catatan teknis RAIS",
+    "ur": "RAIS کے تکنیکی نوٹ کا سال"
+  },
+  "data nota tecnica rais": {
+    "es": "fecha de la nota técnica RAIS",
+    "fr": "date de la note technique RAIS",
+    "zh": "RAIS技术说明日期",
+    "hi": "RAIS तकनीकी नोट की तारीख",
+    "ar": "تاريخ المذكرة الفنية RAIS",
+    "bn": "RAIS প্রযুক্তিগত নোটের তারিখ",
+    "id": "tanggal catatan teknis RAIS",
+    "ur": "RAIS کے تکنیکی نوٹ کی تاریخ"
+  },
+  "figura distorcida": {
+    "es": "figura distorsionada",
+    "fr": "figure déformée",
+    "zh": "失真图形",
+    "hi": "विकृत चित्र",
+    "ar": "شكل مشوه",
+    "bn": "বিকৃত চিত্র",
+    "id": "gambar terdistorsi",
+    "ur": "بگڑی ہوئی شکل"
+  },
+  "mapa distorcido": {
+    "es": "mapa distorsionado",
+    "fr": "carte déformée",
+    "zh": "失真地图",
+    "hi": "विकृत मानचित्र",
+    "ar": "خريطة مشوهة",
+    "bn": "বিকৃত মানচিত্র",
+    "id": "peta terdistorsi",
+    "ur": "بگڑا ہوا نقشہ"
+  },
+  "referencias repetidas": {
+    "es": "referencias repetidas",
+    "fr": "références répétées",
+    "zh": "重复参考文献",
+    "hi": "दोहराए गए संदर्भ",
+    "ar": "مراجع متكررة",
+    "bn": "পুনরাবৃত্ত সূত্র",
+    "id": "referensi berulang",
+    "ur": "دہرائے گئے حوالہ جات"
+  },
+  "frenken imbs wacziarg guillaumont": {
+    "es": "Frenken Imbs Wacziarg Guillaumont",
+    "fr": "Frenken Imbs Wacziarg Guillaumont",
+    "zh": "Frenken Imbs Wacziarg Guillaumont",
+    "hi": "Frenken Imbs Wacziarg Guillaumont",
+    "ar": "Frenken Imbs Wacziarg Guillaumont",
+    "bn": "Frenken Imbs Wacziarg Guillaumont",
+    "id": "Frenken Imbs Wacziarg Guillaumont",
+    "ur": "Frenken Imbs Wacziarg Guillaumont"
+  }
+});
