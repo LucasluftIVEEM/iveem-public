@@ -17162,3 +17162,569 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "کیا واریئنس اور مشترکہ تغیر مؤثر وزن کو متاثر کرتے ہیں؟"
   }
 });
+
+// Localized repertoire aliases M129–M138.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "por que testar agregação geométrica?": [
+    "why test geometric aggregation?",
+    "porque testar a agregação geométrica?"
+  ],
+  "produto dos subíndices em vez de média aritmética": [
+    "product of subindices instead of arithmetic mean",
+    "produto dos subíndices em vez da média aritmética"
+  ],
+  "como reduzir compensação entre dimensões?": [
+    "how to reduce compensation between dimensions?",
+    "como reduzir a compensação entre dimensões?"
+  ],
+  "qual o problema da média geométrica com zeros?": [
+    "what is the problem with zeros in the geometric mean?",
+    "qual é o problema da média geométrica com zeros?"
+  ],
+  "padronizar com média e desvio padrão em vez de min max": [
+    "standardize using mean and standard deviation instead of min-max",
+    "padronizar com média e desvio-padrão em vez de min-max"
+  ],
+  "z score é alternativa ao iveem?": [
+    "is z-score an alternative to IVEEM?",
+    "o z-score é uma alternativa ao IVEEM?"
+  ],
+  "por que um escore padronizado pode ser negativo?": [
+    "why can a standardized score be negative?",
+    "porque pode uma pontuação padronizada ser negativa?"
+  ],
+  "comparar normalização z com min max": [
+    "compare z normalization with min-max",
+    "comparar a normalização z com min-max"
+  ],
+  "limitar valores extremos melhora o iveem?": [
+    "does limiting extreme values improve IVEEM?",
+    "limitar valores extremos melhora o IVEEM?"
+  ],
+  "winsorizar é apagar observações?": [
+    "does winsorization delete observations?",
+    "winsorizar é eliminar observações?"
+  ],
+  "como tratar outliers sem esconder evidências?": [
+    "how to treat outliers without hiding evidence?",
+    "como tratar valores atípicos sem ocultar evidências?"
+  ],
+  "cortar extremos altera a posição municipal?": [
+    "does trimming extremes change municipal rank?",
+    "cortar extremos altera a posição municipal?"
+  ],
+  "rankings parecidos provam validade do construto?": [
+    "do similar rankings prove construct validity?",
+    "classificações semelhantes provam validade do constructo?"
+  ],
+  "como interpretar estabilidade de posições?": [
+    "how to interpret rank stability?",
+    "como interpretar a estabilidade das posições?"
+  ],
+  "concordância ordinal entre versões é suficiente?": [
+    "is ordinal agreement between versions sufficient?",
+    "a concordância ordinal entre versões é suficiente?"
+  ],
+  "robustez de ranking garante previsão de crises?": [
+    "does ranking robustness guarantee crisis prediction?",
+    "a robustez da classificação garante previsão de crises?"
+  ],
+  "posso usar critérios não compensatórios para municípios?": [
+    "can I use non-compensatory criteria for municipalities?",
+    "posso utilizar critérios não compensatórios para municípios?"
+  ],
+  "comparação multicritério sem somar dimensões": [
+    "multicriteria comparison without summing dimensions",
+    "comparação multicritério sem somar dimensões"
+  ],
+  "dominância de pareto entre cidades no iveem": [
+    "Pareto dominance among cities in IVEEM",
+    "dominância de Pareto entre cidades no IVEEM"
+  ],
+  "vale examinar os quatro pilares sem agregação?": [
+    "is it worth examining the four pillars without aggregation?",
+    "vale a pena examinar os quatro pilares sem agregação?"
+  ],
+  "há como medir incerteza dos escores?": [
+    "can score uncertainty be measured?",
+    "é possível medir a incerteza das pontuações?"
+  ],
+  "simular diferentes pesos e normalizações": [
+    "simulate different weights and normalizations",
+    "simular diferentes pesos e normalizações"
+  ],
+  "como avaliar intervalo de posição municipal?": [
+    "how to assess a municipal rank interval?",
+    "como avaliar o intervalo da posição municipal?"
+  ],
+  "qual a diferença entre sensibilidade e incerteza do índice?": [
+    "what is the difference between index sensitivity and uncertainty?",
+    "qual é a diferença entre sensibilidade e incerteza do índice?"
+  ],
+  "como saber o que aconteceria sem uma política?": [
+    "how to know what would happen without a policy?",
+    "como saber o que aconteceria sem uma política?"
+  ],
+  "qual o cenário alternativo para avaliar um programa?": [
+    "what is the alternative scenario for evaluating a program?",
+    "qual é o cenário alternativo para avaliar um programa?"
+  ],
+  "comparar antes e depois identifica impacto?": [
+    "does comparing before and after identify impact?",
+    "comparar antes e depois identifica o impacto?"
+  ],
+  "município tratado e contrafactual o que significa?": [
+    "what do treated municipality and counterfactual mean?",
+    "o que significam município tratado e contrafactual?"
+  ],
+  "diferenças em diferenças serve para avaliar políticas locais?": [
+    "can difference-in-differences evaluate local policies?",
+    "diferenças-em-diferenças serve para avaliar políticas locais?"
+  ],
+  "como comparar mudança em cidades tratadas e controles?": [
+    "how to compare changes in treated and control cities?",
+    "como comparar alterações em cidades tratadas e de controlo?"
+  ],
+  "o que é hipótese de tendências paralelas?": [
+    "what is the parallel trends assumption?",
+    "o que é a hipótese de tendências paralelas?"
+  ],
+  "did pode identificar efeito de um programa sobre o emprego?": [
+    "can DiD identify a program's effect on employment?",
+    "o DiD pode identificar o efeito de um programa sobre o emprego?"
+  ],
+  "efeitos fixos retiram características constantes das cidades?": [
+    "do fixed effects remove time-invariant city characteristics?",
+    "os efeitos fixos retiram características constantes das cidades?"
+  ],
+  "painel com efeitos fixos resolve endogeneidade?": [
+    "does panel data with fixed effects solve endogeneity?",
+    "um painel com efeitos fixos resolve a endogeneidade?"
+  ],
+  "o que controlar com efeitos fixos de ano e município?": [
+    "what do year and municipality fixed effects control for?",
+    "o que controlar com efeitos fixos de ano e município?"
+  ],
+  "regressão municipal elimina todos os confundidores?": [
+    "does municipal regression remove all confounders?",
+    "a regressão municipal elimina todos os factores de confundimento?"
+  ],
+  "qual a diferença entre hipótese prévia e hipótese após os dados?": [
+    "what is the difference between a prior and post-data hypothesis?",
+    "qual é a diferença entre hipótese prévia e hipótese após os dados?"
+  ],
+  "descobrir padrão e testar no mesmo conjunto": [
+    "discovering a pattern and testing it in the same dataset",
+    "descobrir um padrão e testá-lo no mesmo conjunto"
+  ],
+  "análise exploratória é proibida?": [
+    "is exploratory analysis prohibited?",
+    "a análise exploratória é proibida?"
+  ],
+  "como evitar transformar descoberta em previsão?": [
+    "how to avoid turning discovery into prediction?",
+    "como evitar transformar uma descoberta em previsão?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "por que testar agregação geométrica?": {
+    "es": "¿por qué probar la agregación geométrica?",
+    "fr": "pourquoi tester l’agrégation géométrique ?",
+    "zh": "为什么检验几何聚合？",
+    "hi": "ज्यामितीय समेकन क्यों परखें?",
+    "ar": "لماذا نختبر التجميع الهندسي؟",
+    "bn": "জ্যামিতিক সমন্বয় কেন পরীক্ষা করব?",
+    "id": "mengapa menguji agregasi geometrik?",
+    "ur": "ہندسی اجتماع کیوں آزمائیں؟"
+  },
+  "produto dos subíndices em vez de média aritmética": {
+    "es": "producto de los subíndices en vez de la media aritmética",
+    "fr": "produit des sous-indices au lieu de la moyenne arithmétique",
+    "zh": "子指数乘积而非算术平均",
+    "hi": "अंकगणितीय माध्य के बजाय उपसूचकांकों का गुणनफल",
+    "ar": "حاصل ضرب المؤشرات الفرعية بدلاً من المتوسط الحسابي",
+    "bn": "গাণিতিক গড়ের বদলে উপসূচকের গুণফল",
+    "id": "hasil kali subindeks alih-alih rata-rata aritmetika",
+    "ur": "حسابی اوسط کی بجائے ذیلی اشاریوں کا حاصل ضرب"
+  },
+  "como reduzir compensação entre dimensões?": {
+    "es": "¿cómo reducir la compensación entre dimensiones?",
+    "fr": "comment réduire la compensation entre dimensions ?",
+    "zh": "如何减少维度间补偿？",
+    "hi": "आयामों के बीच भरपाई कैसे घटाएँ?",
+    "ar": "كيف نقلل التعويض بين الأبعاد؟",
+    "bn": "মাত্রাগুলির মধ্যে ক্ষতিপূরণ কীভাবে কমাব?",
+    "id": "bagaimana mengurangi kompensasi antardimensi?",
+    "ur": "ابعاد کے درمیان تلافی کیسے کم کریں؟"
+  },
+  "qual o problema da média geométrica com zeros?": {
+    "es": "¿cuál es el problema de la media geométrica con ceros?",
+    "fr": "quel est le problème des zéros dans la moyenne géométrique ?",
+    "zh": "几何平均中的零值有什么问题？",
+    "hi": "ज्यामितीय माध्य में शून्य की समस्या क्या है?",
+    "ar": "ما مشكلة الأصفار في المتوسط الهندسي؟",
+    "bn": "জ্যামিতিক গড়ে শূন্যের সমস্যা কী?",
+    "id": "apa masalah nol dalam rata-rata geometrik?",
+    "ur": "ہندسی اوسط میں صفر کا مسئلہ کیا ہے؟"
+  },
+  "padronizar com média e desvio padrão em vez de min max": {
+    "es": "estandarizar con media y desviación estándar en vez de min-max",
+    "fr": "standardiser avec moyenne et écart-type au lieu de min-max",
+    "zh": "使用均值和标准差标准化而非最小最大法",
+    "hi": "min-max के बजाय माध्य और मानक विचलन से मानकीकरण",
+    "ar": "التوحيد بالمتوسط والانحراف المعياري بدلاً من min-max",
+    "bn": "min-max-এর বদলে গড় ও মানক বিচ্যুতি দিয়ে মানকীকরণ",
+    "id": "standardisasi dengan rata-rata dan simpangan baku alih-alih min-max",
+    "ur": "min-max کی بجائے اوسط اور معیاری انحراف سے معیار بندی"
+  },
+  "z score é alternativa ao iveem?": {
+    "es": "¿el z-score es una alternativa al IVEEM?",
+    "fr": "le score z est-il une alternative à l’IVEEM ?",
+    "zh": "z分数是IVEEM的替代方案吗？",
+    "hi": "क्या z-score IVEEM का विकल्प है?",
+    "ar": "هل الدرجة z بديل لـ IVEEM؟",
+    "bn": "z-score কি IVEEM-এর বিকল্প?",
+    "id": "apakah z-score alternatif IVEEM?",
+    "ur": "کیا z-score، IVEEM کا متبادل ہے؟"
+  },
+  "por que um escore padronizado pode ser negativo?": {
+    "es": "¿por qué una puntuación estandarizada puede ser negativa?",
+    "fr": "pourquoi un score standardisé peut-il être négatif ?",
+    "zh": "为什么标准化得分可能为负？",
+    "hi": "मानकीकृत स्कोर ऋणात्मक क्यों हो सकता है?",
+    "ar": "لماذا قد تكون الدرجة المعيارية سالبة؟",
+    "bn": "মানকীকৃত স্কোর ঋণাত্মক হতে পারে কেন?",
+    "id": "mengapa skor terstandar dapat negatif?",
+    "ur": "معیار بند اسکور منفی کیوں ہو سکتا ہے؟"
+  },
+  "comparar normalização z com min max": {
+    "es": "comparar normalización z con min-max",
+    "fr": "comparer la normalisation z à min-max",
+    "zh": "比较z标准化与最小最大法",
+    "hi": "z सामान्यीकरण और min-max की तुलना",
+    "ar": "مقارنة التطبيع z مع min-max",
+    "bn": "z স্বাভাবিকীকরণ ও min-max তুলনা",
+    "id": "membandingkan normalisasi z dengan min-max",
+    "ur": "z نارملائزیشن کا min-max سے موازنہ"
+  },
+  "limitar valores extremos melhora o iveem?": {
+    "es": "¿limitar valores extremos mejora IVEEM?",
+    "fr": "limiter les valeurs extrêmes améliore-t-il l’IVEEM ?",
+    "zh": "限制极端值能改善IVEEM吗？",
+    "hi": "क्या चरम मान सीमित करने से IVEEM सुधरता है?",
+    "ar": "هل تقييد القيم المتطرفة يحسن IVEEM؟",
+    "bn": "চরম মান সীমিত করলে কি IVEEM উন্নত হয়?",
+    "id": "apakah membatasi nilai ekstrem memperbaiki IVEEM?",
+    "ur": "کیا انتہائی اقدار محدود کرنے سے IVEEM بہتر ہوتا ہے؟"
+  },
+  "winsorizar é apagar observações?": {
+    "es": "¿winsorizar es eliminar observaciones?",
+    "fr": "winsoriser revient-il à supprimer des observations ?",
+    "zh": "缩尾处理就是删除观测值吗？",
+    "hi": "क्या विंसरीकरण प्रेक्षण हटाना है?",
+    "ar": "هل تعني معالجة وينسور حذف المشاهدات؟",
+    "bn": "উইনসরাইজেশন কি পর্যবেক্ষণ মুছে ফেলা?",
+    "id": "apakah winsorisasi menghapus observasi?",
+    "ur": "کیا ونسرائزیشن مشاہدات حذف کرنا ہے؟"
+  },
+  "como tratar outliers sem esconder evidências?": {
+    "es": "¿cómo tratar valores atípicos sin ocultar evidencia?",
+    "fr": "comment traiter les valeurs aberrantes sans dissimuler les preuves ?",
+    "zh": "如何处理异常值而不隐瞒证据？",
+    "hi": "साक्ष्य छिपाए बिना अपवाद मान कैसे संभालें?",
+    "ar": "كيف نعالج القيم الشاذة دون إخفاء الأدلة؟",
+    "bn": "প্রমাণ না লুকিয়ে ব্যতিক্রমী মান কীভাবে সামলাব?",
+    "id": "bagaimana menangani pencilan tanpa menyembunyikan bukti?",
+    "ur": "شواہد چھپائے بغیر غیر معمولی اقدار کیسے سنبھالیں؟"
+  },
+  "cortar extremos altera a posição municipal?": {
+    "es": "¿recortar extremos altera la posición municipal?",
+    "fr": "tronquer les extrêmes modifie-t-il le rang municipal ?",
+    "zh": "截除极端值会改变市镇排名吗？",
+    "hi": "क्या चरम मान काटने से नगरपालिका की रैंक बदलती है?",
+    "ar": "هل حذف القيم القصوى يغير ترتيب البلدية؟",
+    "bn": "চরম মান ছাঁটলে কি পৌরসভার অবস্থান বদলায়?",
+    "id": "apakah memangkas nilai ekstrem mengubah peringkat munisipal?",
+    "ur": "کیا انتہائی اقدار کاٹنے سے بلدیاتی درجہ بدلتا ہے؟"
+  },
+  "rankings parecidos provam validade do construto?": {
+    "es": "¿clasificaciones parecidas prueban validez de constructo?",
+    "fr": "des classements similaires prouvent-ils la validité du construit ?",
+    "zh": "相似排名能证明构念效度吗？",
+    "hi": "क्या समान रैंकिंग निर्मिति वैधता सिद्ध करती हैं?",
+    "ar": "هل تثبت الترتيبات المتشابهة صدق البناء؟",
+    "bn": "অনুরূপ র‌্যাঙ্কিং কি গঠনগত বৈধতা প্রমাণ করে?",
+    "id": "apakah peringkat serupa membuktikan validitas konstruk?",
+    "ur": "کیا ملتی جلتی درجہ بندیاں ساختی تصور کی صداقت ثابت کرتی ہیں؟"
+  },
+  "como interpretar estabilidade de posições?": {
+    "es": "¿cómo interpretar la estabilidad de posiciones?",
+    "fr": "comment interpréter la stabilité des rangs ?",
+    "zh": "如何解读排名稳定性？",
+    "hi": "रैंक स्थिरता की व्याख्या कैसे करें?",
+    "ar": "كيف نفسر استقرار المراتب؟",
+    "bn": "অবস্থানের স্থিতিশীলতা কীভাবে ব্যাখ্যা করব?",
+    "id": "bagaimana menafsirkan stabilitas peringkat?",
+    "ur": "درجوں کے استحکام کی تشریح کیسے کریں؟"
+  },
+  "concordância ordinal entre versões é suficiente?": {
+    "es": "¿es suficiente la concordancia ordinal entre versiones?",
+    "fr": "la concordance ordinale entre versions suffit-elle ?",
+    "zh": "版本间顺序一致性足够吗？",
+    "hi": "क्या संस्करणों की क्रमिक सहमति पर्याप्त है?",
+    "ar": "هل يكفي الاتفاق الرتبي بين النسخ؟",
+    "bn": "সংস্করণগুলির ক্রমগত সম্মতি কি যথেষ্ট?",
+    "id": "apakah kesesuaian ordinal antarversi cukup?",
+    "ur": "کیا ورژنز کی ترتیبی مطابقت کافی ہے؟"
+  },
+  "robustez de ranking garante previsão de crises?": {
+    "es": "¿la robustez de la clasificación garantiza predicción de crisis?",
+    "fr": "la robustesse du classement garantit-elle la prévision des crises ?",
+    "zh": "排名稳健性保证危机预测吗？",
+    "hi": "क्या रैंकिंग की मजबूती संकट पूर्वानुमान की गारंटी है?",
+    "ar": "هل تضمن متانة الترتيب التنبؤ بالأزمات؟",
+    "bn": "র‌্যাঙ্কিংয়ের দৃঢ়তা কি সংকট পূর্বাভাস নিশ্চিত করে?",
+    "id": "apakah ketahanan peringkat menjamin prediksi krisis?",
+    "ur": "کیا درجہ بندی کی مضبوطی بحران کی پیش گوئی کی ضمانت ہے؟"
+  },
+  "posso usar critérios não compensatórios para municípios?": {
+    "es": "¿puedo usar criterios no compensatorios para municipios?",
+    "fr": "puis-je utiliser des critères non compensatoires pour les communes ?",
+    "zh": "可以对市镇使用非补偿性准则吗？",
+    "hi": "क्या नगरपालिकाओं के लिए गैर-प्रतिपूरक मानदंड उपयोग कर सकता हूँ?",
+    "ar": "هل يمكنني استخدام معايير غير تعويضية للبلديات؟",
+    "bn": "পৌরসভার জন্য অ-ক্ষতিপূরণমূলক মানদণ্ড ব্যবহার করতে পারি কি?",
+    "id": "bisakah memakai kriteria nonkompensatoris untuk munisipalitas?",
+    "ur": "کیا بلدیات کے لیے غیر تلافیاتی معیار استعمال کر سکتا ہوں؟"
+  },
+  "comparação multicritério sem somar dimensões": {
+    "es": "comparación multicriterio sin sumar dimensiones",
+    "fr": "comparaison multicritère sans additionner les dimensions",
+    "zh": "不加总维度的多准则比较",
+    "hi": "आयाम जोड़े बिना बहुमानदंड तुलना",
+    "ar": "مقارنة متعددة المعايير دون جمع الأبعاد",
+    "bn": "মাত্রা যোগ না করে বহুমানদণ্ড তুলনা",
+    "id": "perbandingan multikriteria tanpa menjumlahkan dimensi",
+    "ur": "ابعاد جمع کیے بغیر کثیر معیاری موازنہ"
+  },
+  "dominância de pareto entre cidades no iveem": {
+    "es": "dominancia de Pareto entre ciudades en IVEEM",
+    "fr": "dominance de Pareto entre villes dans l’IVEEM",
+    "zh": "IVEEM中城市间帕累托支配",
+    "hi": "IVEEM में नगरों के बीच Pareto प्रभुत्व",
+    "ar": "هيمنة Pareto بين المدن في IVEEM",
+    "bn": "IVEEM-এ শহরগুলির মধ্যে Pareto প্রাধান্য",
+    "id": "dominasi Pareto antarkota dalam IVEEM",
+    "ur": "IVEEM میں شہروں کے درمیان Pareto غلبہ"
+  },
+  "vale examinar os quatro pilares sem agregação?": {
+    "es": "¿vale la pena examinar los cuatro pilares sin agregación?",
+    "fr": "vaut-il la peine d’examiner les quatre piliers sans agrégation ?",
+    "zh": "值得不聚合地分析四个支柱吗？",
+    "hi": "क्या चार स्तंभ बिना समेकन देखना उपयोगी है?",
+    "ar": "هل يجدر فحص الأركان الأربعة دون تجميع؟",
+    "bn": "সমন্বয় ছাড়া চার স্তম্ভ পরীক্ষা করা কি উপযোগী?",
+    "id": "apakah layak memeriksa empat pilar tanpa agregasi?",
+    "ur": "کیا چار ستونوں کو جمع کیے بغیر جانچنا مفید ہے؟"
+  },
+  "há como medir incerteza dos escores?": {
+    "es": "¿se puede medir la incertidumbre de las puntuaciones?",
+    "fr": "peut-on mesurer l’incertitude des scores ?",
+    "zh": "能衡量得分不确定性吗？",
+    "hi": "क्या स्कोर की अनिश्चितता मापी जा सकती है?",
+    "ar": "هل يمكن قياس عدم يقين الدرجات؟",
+    "bn": "স্কোরের অনিশ্চয়তা কি মাপা যায়?",
+    "id": "bisakah mengukur ketidakpastian skor?",
+    "ur": "کیا اسکور کی غیر یقینی ناپی جا سکتی ہے؟"
+  },
+  "simular diferentes pesos e normalizações": {
+    "es": "simular diferentes pesos y normalizaciones",
+    "fr": "simuler différents poids et normalisations",
+    "zh": "模拟不同权重与标准化方法",
+    "hi": "अलग भार और सामान्यीकरण का अनुकरण",
+    "ar": "محاكاة أوزان وطرق تطبيع مختلفة",
+    "bn": "বিভিন্ন ওজন ও স্বাভাবিকীকরণ অনুকরণ",
+    "id": "simulasi berbagai bobot dan normalisasi",
+    "ur": "مختلف وزن اور نارملائزیشن کی نقل"
+  },
+  "como avaliar intervalo de posição municipal?": {
+    "es": "¿cómo evaluar un intervalo de posición municipal?",
+    "fr": "comment évaluer un intervalle de rang municipal ?",
+    "zh": "如何评估市镇排名区间？",
+    "hi": "नगरपालिका रैंक अंतराल कैसे आँकें?",
+    "ar": "كيف نقيم نطاق ترتيب البلدية؟",
+    "bn": "পৌরসভার অবস্থান ব্যবধান কীভাবে মূল্যায়ন করব?",
+    "id": "bagaimana menilai interval peringkat munisipal?",
+    "ur": "بلدیاتی درجے کے وقفے کا جائزہ کیسے لیں؟"
+  },
+  "qual a diferença entre sensibilidade e incerteza do índice?": {
+    "es": "¿cuál es la diferencia entre sensibilidad e incertidumbre del índice?",
+    "fr": "quelle est la différence entre sensibilité et incertitude de l’indice ?",
+    "zh": "指数敏感性与不确定性有何区别？",
+    "hi": "सूचकांक संवेदनशीलता और अनिश्चितता में क्या अंतर है?",
+    "ar": "ما الفرق بين حساسية المؤشر وعدم يقينه؟",
+    "bn": "সূচকের সংবেদনশীলতা ও অনিশ্চয়তার পার্থক্য কী?",
+    "id": "apa perbedaan sensitivitas dan ketidakpastian indeks?",
+    "ur": "اشاریے کی حساسیت اور غیر یقینی میں کیا فرق ہے؟"
+  },
+  "como saber o que aconteceria sem uma política?": {
+    "es": "¿cómo saber qué ocurriría sin una política?",
+    "fr": "comment savoir ce qui se serait passé sans politique ?",
+    "zh": "如何知道没有政策时会发生什么？",
+    "hi": "नीति न होती तो क्या होता, कैसे जानें?",
+    "ar": "كيف نعرف ما كان سيحدث دون سياسة؟",
+    "bn": "নীতি না থাকলে কী ঘটত তা কীভাবে জানব?",
+    "id": "bagaimana mengetahui apa yang terjadi tanpa kebijakan?",
+    "ur": "پالیسی کے بغیر کیا ہوتا، کیسے جانیں؟"
+  },
+  "qual o cenário alternativo para avaliar um programa?": {
+    "es": "¿cuál es el escenario alternativo para evaluar un programa?",
+    "fr": "quel est le scénario alternatif pour évaluer un programme ?",
+    "zh": "评估项目的替代情景是什么？",
+    "hi": "कार्यक्रम मूल्यांकन का वैकल्पिक परिदृश्य क्या है?",
+    "ar": "ما السيناريو البديل لتقييم برنامج؟",
+    "bn": "কর্মসূচি মূল্যায়নের বিকল্প পরিস্থিতি কী?",
+    "id": "apa skenario alternatif untuk mengevaluasi program?",
+    "ur": "پروگرام کے جائزے کا متبادل منظرنامہ کیا ہے؟"
+  },
+  "comparar antes e depois identifica impacto?": {
+    "es": "¿comparar antes y después identifica impacto?",
+    "fr": "comparer avant et après identifie-t-il l’impact ?",
+    "zh": "前后比较能识别影响吗？",
+    "hi": "क्या पहले और बाद की तुलना प्रभाव पहचानती है?",
+    "ar": "هل تحدد مقارنة ما قبل وما بعد الأثر؟",
+    "bn": "আগে ও পরে তুলনা কি প্রভাব শনাক্ত করে?",
+    "id": "apakah perbandingan sebelum dan sesudah mengidentifikasi dampak?",
+    "ur": "کیا پہلے اور بعد کا موازنہ اثر شناخت کرتا ہے؟"
+  },
+  "município tratado e contrafactual o que significa?": {
+    "es": "¿qué significan municipio tratado y contrafactual?",
+    "fr": "que signifient commune traitée et contrefactuel ?",
+    "zh": "处理组市镇与反事实是什么意思？",
+    "hi": "उपचारित नगरपालिका और प्रतितथ्य का क्या अर्थ है?",
+    "ar": "ماذا تعني البلدية المعالجة والواقع المضاد؟",
+    "bn": "চিকিৎসাপ্রাপ্ত পৌরসভা ও প্রতিকল্প বলতে কী বোঝায়?",
+    "id": "apa arti munisipalitas perlakuan dan kontrafaktual?",
+    "ur": "زیر علاج بلدیہ اور خلاف واقعہ کا کیا مطلب ہے؟"
+  },
+  "diferenças em diferenças serve para avaliar políticas locais?": {
+    "es": "¿diferencias en diferencias sirve para evaluar políticas locales?",
+    "fr": "les doubles différences servent-elles à évaluer les politiques locales ?",
+    "zh": "双重差分能评估地方政策吗？",
+    "hi": "क्या अंतर-में-अंतर स्थानीय नीतियों का मूल्यांकन कर सकता है?",
+    "ar": "هل تصلح الفروق في الفروق لتقييم السياسات المحلية؟",
+    "bn": "পার্থক্যের পার্থক্য কি স্থানীয় নীতি মূল্যায়নে কাজে লাগে?",
+    "id": "apakah difference-in-differences dapat mengevaluasi kebijakan lokal?",
+    "ur": "کیا فرق در فرق مقامی پالیسیوں کا جائزہ لے سکتا ہے؟"
+  },
+  "como comparar mudança em cidades tratadas e controles?": {
+    "es": "¿cómo comparar cambios en ciudades tratadas y de control?",
+    "fr": "comment comparer les changements dans les villes traitées et témoins ?",
+    "zh": "如何比较处理组与对照组城市的变化？",
+    "hi": "उपचारित और नियंत्रण नगरों में बदलाव कैसे तुलना करें?",
+    "ar": "كيف نقارن التغير في المدن المعالجة والضابطة؟",
+    "bn": "চিকিৎসাপ্রাপ্ত ও নিয়ন্ত্রণ শহরের পরিবর্তন কীভাবে তুলনা করব?",
+    "id": "bagaimana membandingkan perubahan kota perlakuan dan kontrol?",
+    "ur": "زیر علاج اور کنٹرول شہروں کی تبدیلی کیسے موازنہ کریں؟"
+  },
+  "o que é hipótese de tendências paralelas?": {
+    "es": "¿qué es el supuesto de tendencias paralelas?",
+    "fr": "qu’est-ce que l’hypothèse de tendances parallèles ?",
+    "zh": "什么是平行趋势假设？",
+    "hi": "समानांतर प्रवृत्ति मान्यता क्या है?",
+    "ar": "ما افتراض الاتجاهات المتوازية؟",
+    "bn": "সমান্তরাল প্রবণতার অনুমান কী?",
+    "id": "apa asumsi tren paralel?",
+    "ur": "متوازی رجحانات کا مفروضہ کیا ہے؟"
+  },
+  "did pode identificar efeito de um programa sobre o emprego?": {
+    "es": "¿DiD puede identificar el efecto de un programa sobre el empleo?",
+    "fr": "le DiD peut-il identifier l’effet d’un programme sur l’emploi ?",
+    "zh": "DiD能识别项目对就业的影响吗？",
+    "hi": "क्या DiD रोजगार पर कार्यक्रम का प्रभाव पहचान सकता है?",
+    "ar": "هل يمكن لـ DiD تحديد أثر برنامج على العمالة؟",
+    "bn": "DiD কি কর্মসংস্থানে কর্মসূচির প্রভাব শনাক্ত করতে পারে?",
+    "id": "apakah DiD dapat mengidentifikasi dampak program pada pekerjaan?",
+    "ur": "کیا DiD روزگار پر پروگرام کا اثر شناخت کر سکتا ہے؟"
+  },
+  "efeitos fixos retiram características constantes das cidades?": {
+    "es": "¿los efectos fijos eliminan características constantes de las ciudades?",
+    "fr": "les effets fixes éliminent-ils les caractéristiques constantes des villes ?",
+    "zh": "固定效应能消除城市不随时间变化的特征吗？",
+    "hi": "क्या स्थिर प्रभाव नगरों की समय-अपरिवर्तित विशेषताएँ हटाते हैं?",
+    "ar": "هل تزيل الآثار الثابتة خصائص المدن الثابتة عبر الزمن؟",
+    "bn": "স্থির প্রভাব কি শহরের সময়-অপরিবর্তিত বৈশিষ্ট্য বাদ দেয়?",
+    "id": "apakah efek tetap menghilangkan karakteristik kota yang konstan?",
+    "ur": "کیا ثابت اثرات شہروں کی وقت کے ساتھ مستقل خصوصیات ہٹاتے ہیں؟"
+  },
+  "painel com efeitos fixos resolve endogeneidade?": {
+    "es": "¿un panel con efectos fijos resuelve la endogeneidad?",
+    "fr": "un panel à effets fixes résout-il l’endogénéité ?",
+    "zh": "固定效应面板解决内生性吗？",
+    "hi": "क्या स्थिर प्रभाव वाला पैनल अंतर्जातता हल करता है?",
+    "ar": "هل تحل بيانات اللوحة ذات الآثار الثابتة مشكلة الداخلية؟",
+    "bn": "স্থির প্রভাবসহ প্যানেল কি অন্তর্জাততা সমাধান করে?",
+    "id": "apakah panel dengan efek tetap mengatasi endogenitas?",
+    "ur": "کیا ثابت اثرات والا پینل درون زائیت حل کرتا ہے؟"
+  },
+  "o que controlar com efeitos fixos de ano e município?": {
+    "es": "¿qué se controla con efectos fijos de año y municipio?",
+    "fr": "que contrôler avec des effets fixes d’année et de commune ?",
+    "zh": "年份和市镇固定效应控制什么？",
+    "hi": "वर्ष और नगरपालिका स्थिर प्रभाव से क्या नियंत्रित होता है?",
+    "ar": "ما الذي نضبطه بآثار السنة والبلدية الثابتة؟",
+    "bn": "বছর ও পৌরসভার স্থির প্রভাবে কী নিয়ন্ত্রণ হয়?",
+    "id": "apa yang dikendalikan dengan efek tetap tahun dan munisipalitas?",
+    "ur": "سال اور بلدیہ کے ثابت اثرات سے کیا کنٹرول ہوتا ہے؟"
+  },
+  "regressão municipal elimina todos os confundidores?": {
+    "es": "¿la regresión municipal elimina todos los factores de confusión?",
+    "fr": "la régression municipale élimine-t-elle tous les facteurs de confusion ?",
+    "zh": "市镇回归能消除所有混杂因素吗？",
+    "hi": "क्या नगरपालिका प्रतिगमन सभी भ्रमकारी कारक हटाता है?",
+    "ar": "هل يزيل الانحدار البلدي جميع العوامل المربكة؟",
+    "bn": "পৌর রিগ্রেশন কি সব বিভ্রান্তিকারী চলক বাদ দেয়?",
+    "id": "apakah regresi munisipal menghilangkan semua perancu?",
+    "ur": "کیا بلدیاتی ریگریشن تمام خلط پیدا کرنے والے عوامل ہٹاتی ہے؟"
+  },
+  "qual a diferença entre hipótese prévia e hipótese após os dados?": {
+    "es": "¿cuál es la diferencia entre hipótesis previa e hipótesis posterior a los datos?",
+    "fr": "quelle est la différence entre hypothèse préalable et hypothèse après les données ?",
+    "zh": "事前假设与数据分析后提出的假设有何区别？",
+    "hi": "पूर्व परिकल्पना और डेटा के बाद परिकल्पना में क्या अंतर है?",
+    "ar": "ما الفرق بين الفرضية المسبقة والفرضية بعد البيانات؟",
+    "bn": "আগের অনুমান ও উপাত্তের পরে অনুমানের পার্থক্য কী?",
+    "id": "apa perbedaan hipotesis awal dan hipotesis setelah data?",
+    "ur": "پیشگی مفروضے اور ڈیٹا کے بعد مفروضے میں کیا فرق ہے؟"
+  },
+  "descobrir padrão e testar no mesmo conjunto": {
+    "es": "descubrir un patrón y probarlo en el mismo conjunto",
+    "fr": "découvrir un motif et le tester dans le même jeu de données",
+    "zh": "在同一数据集中发现并检验模式",
+    "hi": "उसी डेटा समूह में प्रतिरूप खोजना और परखना",
+    "ar": "اكتشاف نمط واختباره في مجموعة البيانات نفسها",
+    "bn": "একই উপাত্তে বিন্যাস আবিষ্কার ও পরীক্ষা",
+    "id": "menemukan pola dan mengujinya pada data yang sama",
+    "ur": "ایک ہی ڈیٹا میں نمونہ دریافت اور جانچنا"
+  },
+  "análise exploratória é proibida?": {
+    "es": "¿está prohibido el análisis exploratorio?",
+    "fr": "l’analyse exploratoire est-elle interdite ?",
+    "zh": "探索性分析被禁止吗？",
+    "hi": "क्या अन्वेषणात्मक विश्लेषण निषिद्ध है?",
+    "ar": "هل التحليل الاستكشافي محظور؟",
+    "bn": "অনুসন্ধানমূলক বিশ্লেষণ কি নিষিদ্ধ?",
+    "id": "apakah analisis eksploratoris dilarang?",
+    "ur": "کیا تحقیقی جستجوئی تجزیہ ممنوع ہے؟"
+  },
+  "como evitar transformar descoberta em previsão?": {
+    "es": "¿cómo evitar convertir un descubrimiento en predicción?",
+    "fr": "comment éviter de transformer une découverte en prévision ?",
+    "zh": "如何避免将发现当作预测？",
+    "hi": "खोज को पूर्वानुमान में बदलने से कैसे बचें?",
+    "ar": "كيف نتجنب تحويل الاكتشاف إلى تنبؤ؟",
+    "bn": "আবিষ্কারকে পূর্বাভাসে রূপান্তর কীভাবে এড়াব?",
+    "id": "bagaimana menghindari mengubah penemuan menjadi prediksi?",
+    "ur": "دریافت کو پیش گوئی بنانے سے کیسے بچیں؟"
+  }
+});
