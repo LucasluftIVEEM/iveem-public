@@ -18406,3 +18406,765 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "کیا FF سے سرکاری ملازمین کو تنخواہ دینے کی صلاحیت اخذ کر سکتا ہوں؟"
   }
 });
+
+// Localized repertoire aliases M151–M163.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "maior autonomia fiscal justifica qualquer aumento de tributo?": [
+    "does greater fiscal autonomy justify any tax increase?",
+    "maior autonomia fiscal justifica qualquer aumento de tributo?"
+  ],
+  "a prefeitura deve elevar impostos para melhorar o escore?": [
+    "should the municipal government raise taxes to improve the score?",
+    "a autarquia deve aumentar impostos para melhorar a pontuação?"
+  ],
+  "como equilibrar arrecadação e atividade econômica?": [
+    "how to balance revenue collection and economic activity?",
+    "como equilibrar cobrança de receitas e actividade económica?"
+  ],
+  "reduzir ff pode gerar custos aos contribuintes?": [
+    "can reducing FF impose costs on taxpayers?",
+    "reduzir a FF pode gerar custos para os contribuintes?"
+  ],
+  "vender para vários países protege de qualquer crise?": [
+    "does selling to several countries protect against any crisis?",
+    "vender para vários países protege de qualquer crise?"
+  ],
+  "concentração de destinos e produtos são diferentes?": [
+    "are destination and product concentration different?",
+    "a concentração de destinos e a de produtos são diferentes?"
+  ],
+  "diversificação geográfica das exportações": [
+    "geographic diversification of exports",
+    "diversificação geográfica das exportações"
+  ],
+  "mercados externos correlacionados sofrem choques juntos?": [
+    "do correlated external markets experience shocks together?",
+    "mercados externos correlacionados sofrem choques em conjunto?"
+  ],
+  "queda no preço da commodity pode afetar emprego local?": [
+    "can falling commodity prices affect local employment?",
+    "uma queda no preço da commodity pode afectar o emprego local?"
+  ],
+  "aumento de preço externo garante prosperidade municipal?": [
+    "does an increase in external prices guarantee municipal prosperity?",
+    "um aumento do preço externo garante prosperidade municipal?"
+  ],
+  "choque de termos de troca e economia regional": [
+    "terms-of-trade shock and regional economy",
+    "choque nos termos de troca e economia regional"
+  ],
+  "exportação em valor pode crescer sem aumento de volume?": [
+    "can export value grow without an increase in volume?",
+    "o valor das exportações pode crescer sem aumento do volume?"
+  ],
+  "dólar alto beneficia toda cidade exportadora?": [
+    "does a strong dollar benefit every exporting city?",
+    "um dólar forte beneficia todas as cidades exportadoras?"
+  ],
+  "câmbio afeta exportadores e insumos importados": [
+    "exchange rates affect exporters and imported inputs",
+    "o câmbio afecta exportadores e factores de produção importados"
+  ],
+  "desvalorização do real sempre melhora exportações?": [
+    "does depreciation of the real always improve exports?",
+    "a desvalorização do real melhora sempre as exportações?"
+  ],
+  "custos importados podem neutralizar ganho cambial?": [
+    "can imported input costs offset exchange-rate gains?",
+    "os custos de importação podem neutralizar o ganho cambial?"
+  ],
+  "tecnologia local é igual ao setor em que a firma atua?": [
+    "is local technology the same as the sector in which a firm operates?",
+    "a tecnologia local é igual ao sector em que a empresa actua?"
+  ],
+  "competências tecnológicas dentro de uma atividade": [
+    "technological capabilities within an activity",
+    "competências tecnológicas dentro de uma actividade"
+  ],
+  "uma indústria tradicional pode ter processos avançados?": [
+    "can a traditional industry have advanced processes?",
+    "uma indústria tradicional pode ter processos avançados?"
+  ],
+  "classificação setorial capta inovação dentro das empresas?": [
+    "does sectoral classification capture innovation within firms?",
+    "a classificação sectorial capta a inovação dentro das empresas?"
+  ],
+  "muitos setores podem ser pouco sofisticados?": [
+    "can many sectors have low sophistication?",
+    "muitos sectores podem ser pouco sofisticados?"
+  ],
+  "variedade de atividades e conhecimento produtivo são distintos?": [
+    "are variety of activities and productive knowledge distinct?",
+    "a variedade de actividades e o conhecimento produtivo são distintos?"
+  ],
+  "cp baixa significa bsof baixa?": [
+    "does low CP mean low BSOF?",
+    "CP baixa significa BSOF baixa?"
+  ],
+  "uma economia diversificada pode ter baixa capacidade tecnológica?": [
+    "can a diversified economy have low technological capacity?",
+    "uma economia diversificada pode ter baixa capacidade tecnológica?"
+  ],
+  "uma revisão de dados significa fraude?": [
+    "does a data revision mean fraud?",
+    "uma revisão dos dados significa fraude?"
+  ],
+  "corrigir uma série invalida toda a pesquisa?": [
+    "does correcting a series invalidate the entire research?",
+    "corrigir uma série invalida toda a investigação?"
+  ],
+  "por que versões de uma base oficial mudam?": [
+    "why do versions of an official dataset change?",
+    "porque mudam as versões de uma base oficial?"
+  ],
+  "como registrar alteração de fonte ou cálculo?": [
+    "how to document a change of source or calculation?",
+    "como registar uma alteração de fonte ou cálculo?"
+  ],
+  "como reproduzir o índice de ponta a ponta?": [
+    "how to reproduce the index end to end?",
+    "como reproduzir o índice do princípio ao fim?"
+  ],
+  "quais arquivos ajudam a repetir uma análise municipal?": [
+    "which files help reproduce a municipal analysis?",
+    "que ficheiros ajudam a repetir uma análise municipal?"
+  ],
+  "script dados dicionário e versões para replicação": [
+    "script data dictionary and versions for replication",
+    "script dados dicionário e versões para replicação"
+  ],
+  "como documentar ambiente computacional da pesquisa?": [
+    "how to document the research computing environment?",
+    "como documentar o ambiente computacional da investigação?"
+  ],
+  "como rastrear cada indicador até a fonte original?": [
+    "how to trace each indicator to its original source?",
+    "como rastrear cada indicador até à fonte original?"
+  ],
+  "proveniência e linhagem dos dados": [
+    "data provenance and lineage",
+    "proveniência e linhagem dos dados"
+  ],
+  "qual a diferença entre fonte original e arquivo processado?": [
+    "what is the difference between an original source and a processed file?",
+    "qual é a diferença entre fonte original e ficheiro processado?"
+  ],
+  "como auditar a transformação de uma variável?": [
+    "how to audit the transformation of a variable?",
+    "como auditar a transformação de uma variável?"
+  ],
+  "qual dimensão deveria receber recursos primeiro?": [
+    "which dimension should receive resources first?",
+    "qual dimensão deveria receber recursos primeiro?"
+  ],
+  "como escolher políticas sem olhar só o pior escore?": [
+    "how to choose policies without looking only at the worst score?",
+    "como escolher políticas sem olhar apenas para a pior pontuação?"
+  ],
+  "priorizar pelo custo benefício em vez do ranking": [
+    "prioritize by cost-benefit instead of ranking",
+    "priorizar pela relação custo-benefício em vez da classificação"
+  ],
+  "uma prefeitura deve agir no maior subíndice?": [
+    "should a municipal government act on the highest subindex?",
+    "uma autarquia deve actuar sobre o maior subíndice?"
+  ],
+  "acompanhar indicadores prova resultado de um programa?": [
+    "does monitoring indicators prove a program's effect?",
+    "acompanhar indicadores prova o resultado de um programa?"
+  ],
+  "monitoramento de metas versus avaliação de impacto": [
+    "target monitoring versus impact evaluation",
+    "monitorização de metas versus avaliação de impacto"
+  ],
+  "como definir linha de base de política municipal?": [
+    "how to define a baseline for municipal policy?",
+    "como definir a linha de base de uma política municipal?"
+  ],
+  "o escore mudou depois da política então ela funcionou?": [
+    "the score changed after the policy, so did it work?",
+    "a pontuação mudou depois da política, então resultou?"
+  ],
+  "quero questionar uma escolha metodológica do índice": [
+    "I want to question a methodological choice of the index",
+    "quero questionar uma escolha metodológica do índice"
+  ],
+  "como enviar uma objeção com evidências?": [
+    "how to submit an objection with evidence?",
+    "como enviar uma objecção com evidências?"
+  ],
+  "que tipo de crítica ajuda a melhorar a pesquisa?": [
+    "what kind of criticism helps improve research?",
+    "que tipo de crítica ajuda a melhorar a investigação?"
+  ],
+  "discordo do método e quero fundamentar minha posição": [
+    "I disagree with the method and want to substantiate my position",
+    "discordo do método e quero fundamentar a minha posição"
+  ],
+  "como propor uma hipótese rival ao iveem?": [
+    "how to propose a rival hypothesis to IVEEM?",
+    "como propor uma hipótese rival ao IVEEM?"
+  ],
+  "você admite que não sabe uma resposta?": [
+    "do you admit when you do not know an answer?",
+    "admites quando não sabes uma resposta?"
+  ],
+  "como a assistente lida com uma objeção nova?": [
+    "how does the assistant handle a new objection?",
+    "como lida a assistente com uma nova objecção?"
+  ],
+  "a marie pode verificar artigos que eu indicar?": [
+    "can Marie verify papers I suggest?",
+    "a Marie pode verificar artigos que eu indicar?"
+  ],
+  "você consegue refutar qualquer argumento?": [
+    "can you refute any argument?",
+    "consegues refutar qualquer argumento?"
+  ],
+  "a assistente consegue mudar de opinião durante um debate?": [
+    "can the assistant change its mind during a debate?",
+    "a assistente consegue mudar de opinião durante um debate?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "maior autonomia fiscal justifica qualquer aumento de tributo?": {
+    "es": "¿una mayor autonomía fiscal justifica cualquier aumento de impuestos?",
+    "fr": "une plus grande autonomie fiscale justifie-t-elle toute hausse d’impôt ?",
+    "zh": "更高财政自主权能证明任何增税合理吗？",
+    "hi": "क्या अधिक राजकोषीय स्वायत्तता हर कर वृद्धि को उचित ठहराती है?",
+    "ar": "هل يبرر استقلال مالي أكبر أي زيادة ضريبية؟",
+    "bn": "বেশি রাজস্ব স্বায়ত্তশাসন কি যেকোনো করবৃদ্ধি ন্যায্য করে?",
+    "id": "apakah otonomi fiskal lebih besar membenarkan setiap kenaikan pajak?",
+    "ur": "کیا زیادہ مالیاتی خودمختاری ہر ٹیکس اضافے کو جائز بناتی ہے؟"
+  },
+  "a prefeitura deve elevar impostos para melhorar o escore?": {
+    "es": "¿debe el gobierno municipal subir impuestos para mejorar la puntuación?",
+    "fr": "la municipalité doit-elle augmenter les impôts pour améliorer le score ?",
+    "zh": "市政府应为提高得分而增税吗？",
+    "hi": "क्या नगरपालिका सरकार स्कोर सुधारने के लिए कर बढ़ाए?",
+    "ar": "هل ينبغي للبلدية رفع الضرائب لتحسين الدرجة؟",
+    "bn": "স্কোর উন্নত করতে পৌর সরকারের কি কর বাড়ানো উচিত?",
+    "id": "haruskah pemerintah kota menaikkan pajak untuk memperbaiki skor?",
+    "ur": "کیا بلدیاتی حکومت اسکور بہتر کرنے کے لیے ٹیکس بڑھائے؟"
+  },
+  "como equilibrar arrecadação e atividade econômica?": {
+    "es": "¿cómo equilibrar recaudación y actividad económica?",
+    "fr": "comment équilibrer recettes fiscales et activité économique ?",
+    "zh": "如何平衡税收征收与经济活动？",
+    "hi": "राजस्व संग्रह और आर्थिक गतिविधि में संतुलन कैसे करें?",
+    "ar": "كيف نوازن بين التحصيل والنشاط الاقتصادي؟",
+    "bn": "রাজস্ব আদায় ও অর্থনৈতিক কার্যক্রমে ভারসাম্য কীভাবে রাখব?",
+    "id": "bagaimana menyeimbangkan penerimaan dan kegiatan ekonomi?",
+    "ur": "وصولی اور معاشی سرگرمی میں توازن کیسے کریں؟"
+  },
+  "reduzir ff pode gerar custos aos contribuintes?": {
+    "es": "¿reducir FF puede generar costes para los contribuyentes?",
+    "fr": "réduire FF peut-il entraîner des coûts pour les contribuables ?",
+    "zh": "降低FF可能给纳税人带来成本吗？",
+    "hi": "क्या FF घटाने से करदाताओं पर लागत आ सकती है?",
+    "ar": "هل يمكن أن يؤدي خفض FF إلى تكاليف على دافعي الضرائب؟",
+    "bn": "FF কমালে কি করদাতাদের খরচ হতে পারে?",
+    "id": "apakah mengurangi FF dapat menimbulkan biaya bagi wajib pajak?",
+    "ur": "کیا FF کم کرنے سے ٹیکس دہندگان پر لاگت آ سکتی ہے؟"
+  },
+  "vender para vários países protege de qualquer crise?": {
+    "es": "¿vender a varios países protege de cualquier crisis?",
+    "fr": "vendre à plusieurs pays protège-t-il de toute crise ?",
+    "zh": "向多个国家销售能抵御任何危机吗？",
+    "hi": "क्या कई देशों को बेचना हर संकट से बचाता है?",
+    "ar": "هل يحمي البيع لعدة دول من أي أزمة؟",
+    "bn": "বিভিন্ন দেশে বিক্রি কি যেকোনো সংকট থেকে রক্ষা করে?",
+    "id": "apakah menjual ke berbagai negara melindungi dari semua krisis?",
+    "ur": "کیا کئی ممالک کو فروخت ہر بحران سے بچاتی ہے؟"
+  },
+  "concentração de destinos e produtos são diferentes?": {
+    "es": "¿son diferentes la concentración de destinos y la de productos?",
+    "fr": "la concentration des destinations et celle des produits sont-elles différentes ?",
+    "zh": "出口目的地集中度与产品集中度不同吗？",
+    "hi": "क्या गंतव्य और उत्पाद संकेंद्रण अलग हैं?",
+    "ar": "هل يختلف تركز الوجهات عن تركز المنتجات؟",
+    "bn": "গন্তব্য ও পণ্যের কেন্দ্রীভবন কি ভিন্ন?",
+    "id": "apakah konsentrasi tujuan dan produk berbeda?",
+    "ur": "کیا منزلوں اور مصنوعات کا ارتکاز مختلف ہے؟"
+  },
+  "diversificação geográfica das exportações": {
+    "es": "diversificación geográfica de las exportaciones",
+    "fr": "diversification géographique des exportations",
+    "zh": "出口地理多元化",
+    "hi": "निर्यात का भौगोलिक विविधीकरण",
+    "ar": "التنويع الجغرافي للصادرات",
+    "bn": "রপ্তানির ভৌগোলিক বৈচিত্র্যায়ন",
+    "id": "diversifikasi geografis ekspor",
+    "ur": "برآمدات کا جغرافیائی تنوع"
+  },
+  "mercados externos correlacionados sofrem choques juntos?": {
+    "es": "¿los mercados externos correlacionados sufren choques juntos?",
+    "fr": "des marchés extérieurs corrélés subissent-ils des chocs ensemble ?",
+    "zh": "相关外部市场会共同遭受冲击吗？",
+    "hi": "क्या सहसंबद्ध बाहरी बाजार साथ आघात झेलते हैं?",
+    "ar": "هل تتعرض الأسواق الخارجية المترابطة للصدمات معاً؟",
+    "bn": "সহসম্পর্কিত বাহ্যিক বাজার কি একসঙ্গে অভিঘাত পায়?",
+    "id": "apakah pasar eksternal berkorelasi mengalami guncangan bersama?",
+    "ur": "کیا مربوط بیرونی منڈیاں اکٹھے جھٹکے سہتی ہیں؟"
+  },
+  "queda no preço da commodity pode afetar emprego local?": {
+    "es": "¿una caída del precio de la materia prima puede afectar al empleo local?",
+    "fr": "une baisse du prix d’une matière première peut-elle affecter l’emploi local ?",
+    "zh": "大宗商品价格下降会影响当地就业吗？",
+    "hi": "क्या कमोडिटी मूल्य गिरने से स्थानीय रोजगार प्रभावित हो सकता है?",
+    "ar": "هل يمكن لانخفاض سعر السلعة الأولية أن يؤثر في العمالة المحلية؟",
+    "bn": "পণ্যের দাম কমলে কি স্থানীয় কর্মসংস্থান প্রভাবিত হয়?",
+    "id": "apakah penurunan harga komoditas dapat memengaruhi pekerjaan lokal?",
+    "ur": "کیا اجناس کی قیمت میں کمی مقامی روزگار متاثر کر سکتی ہے؟"
+  },
+  "aumento de preço externo garante prosperidade municipal?": {
+    "es": "¿un aumento del precio externo garantiza prosperidad municipal?",
+    "fr": "une hausse des prix extérieurs garantit-elle la prospérité municipale ?",
+    "zh": "外部价格上涨能保证市镇繁荣吗？",
+    "hi": "क्या बाहरी मूल्य वृद्धि नगरपालिका समृद्धि सुनिश्चित करती है?",
+    "ar": "هل يضمن ارتفاع الأسعار الخارجية ازدهار البلدية؟",
+    "bn": "বাহ্যিক দাম বৃদ্ধি কি পৌর সমৃদ্ধি নিশ্চিত করে?",
+    "id": "apakah kenaikan harga eksternal menjamin kemakmuran munisipal?",
+    "ur": "کیا بیرونی قیمت میں اضافہ بلدیاتی خوشحالی کی ضمانت ہے؟"
+  },
+  "choque de termos de troca e economia regional": {
+    "es": "choque de términos de intercambio y economía regional",
+    "fr": "choc des termes de l’échange et économie régionale",
+    "zh": "贸易条件冲击与区域经济",
+    "hi": "व्यापार शर्तों का आघात और क्षेत्रीय अर्थव्यवस्था",
+    "ar": "صدمة شروط التبادل التجاري والاقتصاد الإقليمي",
+    "bn": "বাণিজ্য শর্তের অভিঘাত ও আঞ্চলিক অর্থনীতি",
+    "id": "guncangan nilai tukar perdagangan dan ekonomi regional",
+    "ur": "شرائط تجارت کا جھٹکا اور علاقائی معیشت"
+  },
+  "exportação em valor pode crescer sem aumento de volume?": {
+    "es": "¿el valor exportado puede crecer sin aumento del volumen?",
+    "fr": "la valeur des exportations peut-elle croître sans hausse du volume ?",
+    "zh": "出口额能在出口量不增加时增长吗？",
+    "hi": "क्या निर्यात मूल्य मात्रा बढ़े बिना बढ़ सकता है?",
+    "ar": "هل يمكن أن تنمو قيمة الصادرات دون زيادة الحجم؟",
+    "bn": "পরিমাণ না বাড়লেও কি রপ্তানির মূল্য বাড়তে পারে?",
+    "id": "bisakah nilai ekspor naik tanpa kenaikan volume?",
+    "ur": "کیا برآمدی قدر مقدار بڑھے بغیر بڑھ سکتی ہے؟"
+  },
+  "dólar alto beneficia toda cidade exportadora?": {
+    "es": "¿un dólar alto beneficia a toda ciudad exportadora?",
+    "fr": "un dollar fort profite-t-il à toute ville exportatrice ?",
+    "zh": "美元升值有利于所有出口城市吗？",
+    "hi": "क्या मजबूत डॉलर हर निर्यातक नगर को लाभ देता है?",
+    "ar": "هل يفيد الدولار المرتفع كل مدينة مصدرة؟",
+    "bn": "শক্তিশালী ডলার কি সব রপ্তানিকারী শহরের উপকার করে?",
+    "id": "apakah dolar kuat menguntungkan semua kota pengekspor?",
+    "ur": "کیا مضبوط ڈالر ہر برآمدی شہر کو فائدہ دیتا ہے؟"
+  },
+  "câmbio afeta exportadores e insumos importados": {
+    "es": "el tipo de cambio afecta a exportadores e insumos importados",
+    "fr": "le taux de change affecte les exportateurs et les intrants importés",
+    "zh": "汇率影响出口商与进口投入品",
+    "hi": "विनिमय दर निर्यातकों और आयातित इनपुट को प्रभावित करती है",
+    "ar": "يؤثر سعر الصرف في المصدرين والمدخلات المستوردة",
+    "bn": "বিনিময় হার রপ্তানিকারক ও আমদানিকৃত উপকরণকে প্রভাবিত করে",
+    "id": "kurs memengaruhi eksportir dan input impor",
+    "ur": "شرح مبادلہ برآمد کنندگان اور درآمدی مداخل کو متاثر کرتی ہے"
+  },
+  "desvalorização do real sempre melhora exportações?": {
+    "es": "¿la depreciación del real siempre mejora las exportaciones?",
+    "fr": "la dépréciation du réal améliore-t-elle toujours les exportations ?",
+    "zh": "巴西雷亚尔贬值总能改善出口吗？",
+    "hi": "क्या रियाल का अवमूल्यन हमेशा निर्यात सुधारता है?",
+    "ar": "هل يحسن انخفاض الريال البرازيلي الصادرات دائماً؟",
+    "bn": "রিয়ালের অবমূল্যায়ন কি সবসময় রপ্তানি উন্নত করে?",
+    "id": "apakah depresiasi real selalu meningkatkan ekspor?",
+    "ur": "کیا ریئل کی قدر میں کمی ہمیشہ برآمدات بہتر کرتی ہے؟"
+  },
+  "custos importados podem neutralizar ganho cambial?": {
+    "es": "¿los costes de importación pueden neutralizar la ganancia cambiaria?",
+    "fr": "les coûts des intrants importés peuvent-ils neutraliser le gain de change ?",
+    "zh": "进口投入成本可能抵消汇率收益吗？",
+    "hi": "क्या आयातित इनपुट की लागत विनिमय लाभ को निष्प्रभावी कर सकती है?",
+    "ar": "هل يمكن لتكاليف المدخلات المستوردة أن تعادل مكاسب الصرف؟",
+    "bn": "আমদানিকৃত উপকরণের খরচ কি বিনিময় হারের লাভ বাতিল করতে পারে?",
+    "id": "bisakah biaya input impor meniadakan keuntungan kurs?",
+    "ur": "کیا درآمدی مداخل کی لاگت شرح مبادلہ کا فائدہ ختم کر سکتی ہے؟"
+  },
+  "tecnologia local é igual ao setor em que a firma atua?": {
+    "es": "¿la tecnología local equivale al sector en que opera la empresa?",
+    "fr": "la technologie locale équivaut-elle au secteur où opère l’entreprise ?",
+    "zh": "本地技术等于企业所属行业吗？",
+    "hi": "क्या स्थानीय तकनीक कंपनी के कार्यक्षेत्र के समान है?",
+    "ar": "هل التكنولوجيا المحلية هي نفسها القطاع الذي تعمل فيه الشركة؟",
+    "bn": "স্থানীয় প্রযুক্তি কি প্রতিষ্ঠানের কাজের খাতের সমান?",
+    "id": "apakah teknologi lokal sama dengan sektor tempat perusahaan beroperasi?",
+    "ur": "کیا مقامی ٹیکنالوجی کمپنی کے شعبے کے برابر ہے؟"
+  },
+  "competências tecnológicas dentro de uma atividade": {
+    "es": "competencias tecnológicas dentro de una actividad",
+    "fr": "compétences technologiques au sein d’une activité",
+    "zh": "活动内部的技术能力",
+    "hi": "किसी गतिविधि के भीतर तकनीकी क्षमताएँ",
+    "ar": "الكفاءات التكنولوجية داخل نشاط",
+    "bn": "একটি কার্যক্রমের মধ্যে প্রযুক্তিগত দক্ষতা",
+    "id": "kemampuan teknologi dalam suatu kegiatan",
+    "ur": "کسی سرگرمی کے اندر تکنیکی صلاحیتیں"
+  },
+  "uma indústria tradicional pode ter processos avançados?": {
+    "es": "¿una industria tradicional puede tener procesos avanzados?",
+    "fr": "une industrie traditionnelle peut-elle avoir des procédés avancés ?",
+    "zh": "传统产业可以拥有先进工艺吗？",
+    "hi": "क्या पारंपरिक उद्योग में उन्नत प्रक्रियाएँ हो सकती हैं?",
+    "ar": "هل يمكن لصناعة تقليدية أن تمتلك عمليات متقدمة؟",
+    "bn": "ঐতিহ্যবাহী শিল্পে কি উন্নত প্রক্রিয়া থাকতে পারে?",
+    "id": "bisakah industri tradisional memiliki proses maju?",
+    "ur": "کیا روایتی صنعت میں جدید عمل ہو سکتے ہیں؟"
+  },
+  "classificação setorial capta inovação dentro das empresas?": {
+    "es": "¿la clasificación sectorial capta la innovación dentro de las empresas?",
+    "fr": "la classification sectorielle saisit-elle l’innovation au sein des entreprises ?",
+    "zh": "行业分类能捕捉企业内部创新吗？",
+    "hi": "क्या क्षेत्रीय वर्गीकरण कंपनियों के भीतर नवाचार मापता है?",
+    "ar": "هل يرصد التصنيف القطاعي الابتكار داخل الشركات؟",
+    "bn": "খাতভিত্তিক শ্রেণিবিন্যাস কি প্রতিষ্ঠানের অভ্যন্তরীণ উদ্ভাবন ধরে?",
+    "id": "apakah klasifikasi sektoral menangkap inovasi dalam perusahaan?",
+    "ur": "کیا شعبہ وار درجہ بندی کمپنیوں کے اندر اختراع دکھاتی ہے؟"
+  },
+  "muitos setores podem ser pouco sofisticados?": {
+    "es": "¿muchos sectores pueden ser poco sofisticados?",
+    "fr": "de nombreux secteurs peuvent-ils être peu sophistiqués ?",
+    "zh": "许多行业可能复杂度较低吗？",
+    "hi": "क्या कई क्षेत्र कम परिष्कृत हो सकते हैं?",
+    "ar": "هل يمكن أن تكون قطاعات كثيرة قليلة التطور؟",
+    "bn": "অনেক খাত কি কম পরিশীলিত হতে পারে?",
+    "id": "bisakah banyak sektor kurang canggih?",
+    "ur": "کیا بہت سے شعبے کم نفیس ہو سکتے ہیں؟"
+  },
+  "variedade de atividades e conhecimento produtivo são distintos?": {
+    "es": "¿la variedad de actividades y el conocimiento productivo son distintos?",
+    "fr": "la variété des activités et le savoir productif sont-ils distincts ?",
+    "zh": "活动多样性与生产知识不同吗？",
+    "hi": "क्या गतिविधियों की विविधता और उत्पादक ज्ञान अलग हैं?",
+    "ar": "هل تنوع الأنشطة والمعرفة الإنتاجية مختلفان؟",
+    "bn": "কার্যক্রমের বৈচিত্র্য ও উৎপাদন জ্ঞান কি ভিন্ন?",
+    "id": "apakah keragaman kegiatan dan pengetahuan produktif berbeda?",
+    "ur": "کیا سرگرمیوں کا تنوع اور پیداواری علم مختلف ہیں؟"
+  },
+  "cp baixa significa bsof baixa?": {
+    "es": "¿CP baja significa BSOF baja?",
+    "fr": "une CP faible signifie-t-elle une BSOF faible ?",
+    "zh": "低CP意味着低BSOF吗？",
+    "hi": "क्या कम CP का अर्थ कम BSOF है?",
+    "ar": "هل يعني CP منخفض BSOF منخفضاً؟",
+    "bn": "কম CP কি কম BSOF বোঝায়?",
+    "id": "apakah CP rendah berarti BSOF rendah?",
+    "ur": "کیا کم CP کا مطلب کم BSOF ہے؟"
+  },
+  "uma economia diversificada pode ter baixa capacidade tecnológica?": {
+    "es": "¿una economía diversificada puede tener baja capacidad tecnológica?",
+    "fr": "une économie diversifiée peut-elle avoir une faible capacité technologique ?",
+    "zh": "多元化经济可能技术能力较低吗？",
+    "hi": "क्या विविधीकृत अर्थव्यवस्था की तकनीकी क्षमता कम हो सकती है?",
+    "ar": "هل يمكن لاقتصاد متنوع أن تكون قدرته التكنولوجية ضعيفة؟",
+    "bn": "বৈচিত্র্যময় অর্থনীতির প্রযুক্তিগত সক্ষমতা কি কম হতে পারে?",
+    "id": "bisakah ekonomi terdiversifikasi memiliki kapasitas teknologi rendah?",
+    "ur": "کیا متنوع معیشت کی تکنیکی صلاحیت کم ہو سکتی ہے؟"
+  },
+  "uma revisão de dados significa fraude?": {
+    "es": "¿una revisión de datos significa fraude?",
+    "fr": "une révision des données signifie-t-elle une fraude ?",
+    "zh": "数据修订意味着欺诈吗？",
+    "hi": "क्या डेटा संशोधन धोखाधड़ी है?",
+    "ar": "هل تعني مراجعة البيانات احتيالاً؟",
+    "bn": "উপাত্ত সংশোধন কি জালিয়াতি বোঝায়?",
+    "id": "apakah revisi data berarti penipuan?",
+    "ur": "کیا ڈیٹا کی نظرثانی دھوکا دہی ہے؟"
+  },
+  "corrigir uma série invalida toda a pesquisa?": {
+    "es": "¿corregir una serie invalida toda la investigación?",
+    "fr": "corriger une série invalide-t-il toute la recherche ?",
+    "zh": "修正数据序列会使整个研究失效吗？",
+    "hi": "क्या श्रृंखला सुधारना पूरे शोध को अमान्य करता है?",
+    "ar": "هل يؤدي تصحيح سلسلة إلى إبطال البحث كله؟",
+    "bn": "একটি ধারা সংশোধন কি পুরো গবেষণাকে অবৈধ করে?",
+    "id": "apakah memperbaiki seri membatalkan seluruh penelitian?",
+    "ur": "کیا ایک سلسلے کی تصحیح پوری تحقیق کو باطل کرتی ہے؟"
+  },
+  "por que versões de uma base oficial mudam?": {
+    "es": "¿por qué cambian las versiones de una base oficial?",
+    "fr": "pourquoi les versions d’une base officielle changent-elles ?",
+    "zh": "官方数据集版本为何变化？",
+    "hi": "आधिकारिक डेटासेट के संस्करण क्यों बदलते हैं?",
+    "ar": "لماذا تتغير نسخ قاعدة البيانات الرسمية؟",
+    "bn": "সরকারি উপাত্তের সংস্করণ কেন বদলায়?",
+    "id": "mengapa versi basis data resmi berubah?",
+    "ur": "سرکاری ڈیٹاسیٹ کے ورژن کیوں بدلتے ہیں؟"
+  },
+  "como registrar alteração de fonte ou cálculo?": {
+    "es": "¿cómo registrar un cambio de fuente o cálculo?",
+    "fr": "comment consigner un changement de source ou de calcul ?",
+    "zh": "如何记录来源或计算的变更？",
+    "hi": "स्रोत या गणना में बदलाव कैसे दर्ज करें?",
+    "ar": "كيف نوثق تغيير المصدر أو الحساب؟",
+    "bn": "উৎস বা হিসাবের পরিবর্তন কীভাবে নথিভুক্ত করব?",
+    "id": "bagaimana mencatat perubahan sumber atau perhitungan?",
+    "ur": "ماخذ یا حساب میں تبدیلی کیسے درج کریں؟"
+  },
+  "como reproduzir o índice de ponta a ponta?": {
+    "es": "¿cómo reproducir el índice de principio a fin?",
+    "fr": "comment reproduire l’indice de bout en bout ?",
+    "zh": "如何端到端复现指数？",
+    "hi": "सूचकांक शुरू से अंत तक कैसे पुनरुत्पादित करें?",
+    "ar": "كيف نعيد إنتاج المؤشر من البداية إلى النهاية؟",
+    "bn": "সূচক শুরু থেকে শেষ পর্যন্ত কীভাবে পুনরুৎপাদন করব?",
+    "id": "bagaimana mereproduksi indeks dari awal hingga akhir?",
+    "ur": "اشاریہ شروع سے آخر تک کیسے دوبارہ بنائیں؟"
+  },
+  "quais arquivos ajudam a repetir uma análise municipal?": {
+    "es": "¿qué archivos ayudan a repetir un análisis municipal?",
+    "fr": "quels fichiers aident à reproduire une analyse municipale ?",
+    "zh": "哪些文件有助于复现市镇分析？",
+    "hi": "कौन सी फाइलें नगरपालिका विश्लेषण दोहराने में मदद करती हैं?",
+    "ar": "ما الملفات التي تساعد على تكرار تحليل بلدي؟",
+    "bn": "কোন ফাইল পৌর বিশ্লেষণ পুনরুৎপাদনে সাহায্য করে?",
+    "id": "berkas apa yang membantu mengulang analisis munisipal?",
+    "ur": "کون سی فائلیں بلدیاتی تجزیہ دہرانے میں مدد دیتی ہیں؟"
+  },
+  "script dados dicionário e versões para replicação": {
+    "es": "script datos diccionario y versiones para replicación",
+    "fr": "script données dictionnaire et versions pour la réplication",
+    "zh": "复现所需脚本、数据、字典与版本",
+    "hi": "प्रतिकृति के लिए स्क्रिप्ट डेटा शब्दकोश और संस्करण",
+    "ar": "البرنامج والبيانات والقاموس والنسخ للتكرار",
+    "bn": "পুনরুৎপাদনের জন্য স্ক্রিপ্ট উপাত্ত অভিধান ও সংস্করণ",
+    "id": "skrip data kamus dan versi untuk replikasi",
+    "ur": "بازتولید کے لیے اسکرپٹ ڈیٹا لغت اور ورژن"
+  },
+  "como documentar ambiente computacional da pesquisa?": {
+    "es": "¿cómo documentar el entorno computacional de la investigación?",
+    "fr": "comment documenter l’environnement informatique de la recherche ?",
+    "zh": "如何记录研究计算环境？",
+    "hi": "शोध के संगणकीय परिवेश का दस्तावेजीकरण कैसे करें?",
+    "ar": "كيف نوثق البيئة الحاسوبية للبحث؟",
+    "bn": "গবেষণার কম্পিউটেশনাল পরিবেশ কীভাবে নথিভুক্ত করব?",
+    "id": "bagaimana mendokumentasikan lingkungan komputasi penelitian?",
+    "ur": "تحقیق کا کمپیوٹنگ ماحول کیسے دستاویزی بنائیں؟"
+  },
+  "como rastrear cada indicador até a fonte original?": {
+    "es": "¿cómo rastrear cada indicador hasta su fuente original?",
+    "fr": "comment retracer chaque indicateur jusqu’à sa source originale ?",
+    "zh": "如何追溯每个指标至原始来源？",
+    "hi": "हर संकेतक को मूल स्रोत तक कैसे खोजें?",
+    "ar": "كيف نتتبع كل مؤشر إلى مصدره الأصلي؟",
+    "bn": "প্রতিটি সূচক মূল উৎস পর্যন্ত কীভাবে অনুসরণ করব?",
+    "id": "bagaimana melacak tiap indikator ke sumber aslinya?",
+    "ur": "ہر اشاریے کو اصل ماخذ تک کیسے تلاش کریں؟"
+  },
+  "proveniência e linhagem dos dados": {
+    "es": "procedencia y linaje de los datos",
+    "fr": "provenance et filiation des données",
+    "zh": "数据来源与血缘",
+    "hi": "डेटा का स्रोत और वंशक्रम",
+    "ar": "منشأ البيانات ومسارها",
+    "bn": "উপাত্তের উৎস ও বংশধারা",
+    "id": "asal-usul dan silsilah data",
+    "ur": "ڈیٹا کا ماخذ اور نسب"
+  },
+  "qual a diferença entre fonte original e arquivo processado?": {
+    "es": "¿cuál es la diferencia entre fuente original y archivo procesado?",
+    "fr": "quelle est la différence entre source originale et fichier traité ?",
+    "zh": "原始来源与处理后文件有何区别？",
+    "hi": "मूल स्रोत और संसाधित फाइल में क्या अंतर है?",
+    "ar": "ما الفرق بين المصدر الأصلي والملف المعالج؟",
+    "bn": "মূল উৎস ও প্রক্রিয়াকৃত ফাইলের পার্থক্য কী?",
+    "id": "apa perbedaan sumber asli dan berkas terproses?",
+    "ur": "اصل ماخذ اور پراسیس شدہ فائل میں کیا فرق ہے؟"
+  },
+  "como auditar a transformação de uma variável?": {
+    "es": "¿cómo auditar la transformación de una variable?",
+    "fr": "comment auditer la transformation d’une variable ?",
+    "zh": "如何审计变量变换？",
+    "hi": "किसी चर के रूपांतरण का ऑडिट कैसे करें?",
+    "ar": "كيف ندقق تحويل متغير؟",
+    "bn": "চলকের রূপান্তর কীভাবে নিরীক্ষা করব?",
+    "id": "bagaimana mengaudit transformasi variabel?",
+    "ur": "متغیر کی تبدیلی کا آڈٹ کیسے کریں؟"
+  },
+  "qual dimensão deveria receber recursos primeiro?": {
+    "es": "¿qué dimensión debería recibir recursos primero?",
+    "fr": "quelle dimension devrait recevoir des ressources en premier ?",
+    "zh": "哪个维度应优先获得资源？",
+    "hi": "किस आयाम को पहले संसाधन मिलने चाहिए?",
+    "ar": "أي بعد ينبغي أن يحصل على الموارد أولاً؟",
+    "bn": "কোন মাত্রায় আগে সম্পদ দেওয়া উচিত?",
+    "id": "dimensi mana yang sebaiknya menerima sumber daya terlebih dahulu?",
+    "ur": "کس بُعد کو پہلے وسائل ملنے چاہییں؟"
+  },
+  "como escolher políticas sem olhar só o pior escore?": {
+    "es": "¿cómo elegir políticas sin mirar solo la peor puntuación?",
+    "fr": "comment choisir des politiques sans regarder uniquement le pire score ?",
+    "zh": "如何选择政策而不只看最差得分？",
+    "hi": "केवल सबसे खराब स्कोर देखे बिना नीतियाँ कैसे चुनें?",
+    "ar": "كيف نختار السياسات دون النظر إلى أسوأ درجة فقط؟",
+    "bn": "শুধু সবচেয়ে খারাপ স্কোর না দেখে নীতি কীভাবে বাছব?",
+    "id": "bagaimana memilih kebijakan tanpa hanya melihat skor terburuk?",
+    "ur": "صرف بدترین اسکور دیکھے بغیر پالیسیاں کیسے منتخب کریں؟"
+  },
+  "priorizar pelo custo benefício em vez do ranking": {
+    "es": "priorizar por coste-beneficio en vez de clasificación",
+    "fr": "prioriser selon le rapport coût-bénéfice plutôt que le classement",
+    "zh": "按成本效益而非排名确定优先级",
+    "hi": "रैंकिंग की बजाय लागत-लाभ से प्राथमिकता",
+    "ar": "تحديد الأولويات حسب التكلفة والمنفعة بدلاً من الترتيب",
+    "bn": "র‌্যাঙ্কিংয়ের বদলে খরচ-সুবিধা দিয়ে অগ্রাধিকার",
+    "id": "memprioritaskan berdasarkan biaya-manfaat alih-alih peringkat",
+    "ur": "درجہ بندی کی بجائے لاگت و فائدے سے ترجیح"
+  },
+  "uma prefeitura deve agir no maior subíndice?": {
+    "es": "¿un gobierno municipal debe actuar sobre el mayor subíndice?",
+    "fr": "une municipalité doit-elle agir sur le sous-indice le plus élevé ?",
+    "zh": "市政府应针对最高子指数采取行动吗？",
+    "hi": "क्या नगरपालिका सरकार सबसे अधिक उपसूचकांक पर कार्रवाई करे?",
+    "ar": "هل ينبغي للبلدية العمل على أعلى مؤشر فرعي؟",
+    "bn": "পৌর সরকারের কি সর্বোচ্চ উপসূচকে পদক্ষেপ নেওয়া উচিত?",
+    "id": "haruskah pemerintah kota bertindak pada subindeks tertinggi?",
+    "ur": "کیا بلدیاتی حکومت سب سے بلند ذیلی اشاریے پر عمل کرے؟"
+  },
+  "acompanhar indicadores prova resultado de um programa?": {
+    "es": "¿seguir indicadores prueba el resultado de un programa?",
+    "fr": "suivre des indicateurs prouve-t-il le résultat d’un programme ?",
+    "zh": "监测指标能证明项目效果吗？",
+    "hi": "क्या संकेतकों की निगरानी कार्यक्रम का परिणाम सिद्ध करती है?",
+    "ar": "هل تثبت متابعة المؤشرات نتيجة برنامج؟",
+    "bn": "সূচক পর্যবেক্ষণ কি কর্মসূচির ফল প্রমাণ করে?",
+    "id": "apakah pemantauan indikator membuktikan hasil program?",
+    "ur": "کیا اشاریوں کی نگرانی پروگرام کا نتیجہ ثابت کرتی ہے؟"
+  },
+  "monitoramento de metas versus avaliação de impacto": {
+    "es": "seguimiento de metas frente a evaluación de impacto",
+    "fr": "suivi des objectifs et évaluation d’impact",
+    "zh": "目标监测与影响评估",
+    "hi": "लक्ष्य निगरानी बनाम प्रभाव मूल्यांकन",
+    "ar": "رصد الأهداف مقابل تقييم الأثر",
+    "bn": "লক্ষ্য পর্যবেক্ষণ বনাম প্রভাব মূল্যায়ন",
+    "id": "pemantauan target versus evaluasi dampak",
+    "ur": "اہداف کی نگرانی بمقابلہ اثر کا جائزہ"
+  },
+  "como definir linha de base de política municipal?": {
+    "es": "¿cómo definir la línea de base de una política municipal?",
+    "fr": "comment définir une situation de référence pour une politique municipale ?",
+    "zh": "如何确定市镇政策的基线？",
+    "hi": "नगरपालिका नीति की आधाररेखा कैसे तय करें?",
+    "ar": "كيف نحدد خط أساس للسياسة البلدية؟",
+    "bn": "পৌর নীতির ভিত্তিরেখা কীভাবে নির্ধারণ করব?",
+    "id": "bagaimana menetapkan baseline kebijakan munisipal?",
+    "ur": "بلدیاتی پالیسی کی بنیادی لکیر کیسے طے کریں؟"
+  },
+  "o escore mudou depois da política então ela funcionou?": {
+    "es": "¿la puntuación cambió tras la política, entonces funcionó?",
+    "fr": "le score a changé après la politique, a-t-elle donc fonctionné ?",
+    "zh": "政策后得分变化就意味着政策有效吗？",
+    "hi": "नीति के बाद स्कोर बदला, तो क्या नीति सफल रही?",
+    "ar": "تغيرت الدرجة بعد السياسة، فهل نجحت إذن؟",
+    "bn": "নীতির পরে স্কোর বদলেছে, তাই কি নীতি সফল?",
+    "id": "skor berubah setelah kebijakan, apakah berarti berhasil?",
+    "ur": "پالیسی کے بعد اسکور بدلا، تو کیا پالیسی کامیاب ہوئی؟"
+  },
+  "quero questionar uma escolha metodológica do índice": {
+    "es": "quiero cuestionar una elección metodológica del índice",
+    "fr": "je souhaite remettre en question un choix méthodologique de l’indice",
+    "zh": "我想质疑指数的一项方法选择",
+    "hi": "मैं सूचकांक के एक पद्धतिगत चयन पर सवाल करना चाहता हूँ",
+    "ar": "أريد الاعتراض على اختيار منهجي للمؤشر",
+    "bn": "আমি সূচকের একটি পদ্ধতিগত সিদ্ধান্ত প্রশ্ন করতে চাই",
+    "id": "saya ingin mempertanyakan pilihan metodologis indeks",
+    "ur": "میں اشاریے کے طریقہ کار کے ایک انتخاب پر سوال اٹھانا چاہتا ہوں"
+  },
+  "como enviar uma objeção com evidências?": {
+    "es": "¿cómo enviar una objeción con evidencia?",
+    "fr": "comment soumettre une objection étayée par des preuves ?",
+    "zh": "如何提交有证据支持的异议？",
+    "hi": "साक्ष्य सहित आपत्ति कैसे भेजें?",
+    "ar": "كيف أرسل اعتراضاً مدعوماً بالأدلة؟",
+    "bn": "প্রমাণসহ আপত্তি কীভাবে পাঠাব?",
+    "id": "bagaimana mengirim keberatan dengan bukti?",
+    "ur": "شواہد کے ساتھ اعتراض کیسے بھیجیں؟"
+  },
+  "que tipo de crítica ajuda a melhorar a pesquisa?": {
+    "es": "¿qué tipo de crítica ayuda a mejorar la investigación?",
+    "fr": "quel type de critique aide à améliorer la recherche ?",
+    "zh": "什么样的批评有助于改善研究？",
+    "hi": "किस प्रकार की आलोचना शोध सुधारती है?",
+    "ar": "ما نوع النقد الذي يساعد على تحسين البحث؟",
+    "bn": "কোন ধরনের সমালোচনা গবেষণা উন্নত করতে সাহায্য করে?",
+    "id": "kritik seperti apa yang membantu memperbaiki penelitian?",
+    "ur": "کس قسم کی تنقید تحقیق بہتر بنانے میں مدد دیتی ہے؟"
+  },
+  "discordo do método e quero fundamentar minha posição": {
+    "es": "discrepo del método y quiero fundamentar mi postura",
+    "fr": "je conteste la méthode et souhaite étayer ma position",
+    "zh": "我不同意该方法并想说明我的依据",
+    "hi": "मैं विधि से असहमत हूँ और अपना पक्ष प्रमाणित करना चाहता हूँ",
+    "ar": "لا أوافق على المنهج وأريد دعم موقفي بالأدلة",
+    "bn": "আমি পদ্ধতিতে একমত নই এবং নিজের অবস্থানের ভিত্তি দিতে চাই",
+    "id": "saya tidak setuju dengan metode dan ingin mendasari posisi saya",
+    "ur": "میں طریقے سے متفق نہیں اور اپنے موقف کی بنیاد دینا چاہتا ہوں"
+  },
+  "como propor uma hipótese rival ao iveem?": {
+    "es": "¿cómo proponer una hipótesis rival a IVEEM?",
+    "fr": "comment proposer une hypothèse concurrente à l’IVEEM ?",
+    "zh": "如何提出与IVEEM竞争的假设？",
+    "hi": "IVEEM के लिए प्रतिद्वंद्वी परिकल्पना कैसे प्रस्तावित करें?",
+    "ar": "كيف نقترح فرضية منافسة لـ IVEEM؟",
+    "bn": "IVEEM-এর প্রতিদ্বন্দ্বী অনুমান কীভাবে প্রস্তাব করব?",
+    "id": "bagaimana mengusulkan hipotesis tandingan terhadap IVEEM?",
+    "ur": "IVEEM کے مقابل متبادل مفروضہ کیسے تجویز کریں؟"
+  },
+  "você admite que não sabe uma resposta?": {
+    "es": "¿admites cuando no sabes una respuesta?",
+    "fr": "admets-tu quand tu ne connais pas une réponse ?",
+    "zh": "你会承认不知道答案吗？",
+    "hi": "क्या आप उत्तर नहीं जानने पर स्वीकार करती हैं?",
+    "ar": "هل تقرين عندما لا تعرفين الإجابة؟",
+    "bn": "উত্তর না জানলে কি তুমি স্বীকার করো?",
+    "id": "apakah kamu mengakui saat tidak tahu jawabannya?",
+    "ur": "کیا تم جواب نہ جاننے پر تسلیم کرتی ہو؟"
+  },
+  "como a assistente lida com uma objeção nova?": {
+    "es": "¿cómo gestiona la asistente una nueva objeción?",
+    "fr": "comment l’assistante traite-t-elle une nouvelle objection ?",
+    "zh": "助手如何处理新的异议？",
+    "hi": "सहायक नई आपत्ति कैसे संभालती है?",
+    "ar": "كيف تتعامل المساعدة مع اعتراض جديد؟",
+    "bn": "সহকারী নতুন আপত্তি কীভাবে সামলায়?",
+    "id": "bagaimana asisten menangani keberatan baru?",
+    "ur": "معاون نئے اعتراض سے کیسے نمٹتی ہے؟"
+  },
+  "a marie pode verificar artigos que eu indicar?": {
+    "es": "¿Marie puede verificar artículos que yo indique?",
+    "fr": "Marie peut-elle vérifier les articles que je lui indique ?",
+    "zh": "Marie能核实我推荐的论文吗？",
+    "hi": "क्या Marie मेरे सुझाए लेखों की जाँच कर सकती है?",
+    "ar": "هل تستطيع Marie التحقق من المقالات التي أشير إليها؟",
+    "bn": "Marie কি আমার উল্লেখ করা নিবন্ধ যাচাই করতে পারে?",
+    "id": "bisakah Marie memverifikasi artikel yang saya tunjukkan?",
+    "ur": "کیا Marie میرے بتائے ہوئے مقالات کی تصدیق کر سکتی ہے؟"
+  },
+  "você consegue refutar qualquer argumento?": {
+    "es": "¿puedes refutar cualquier argumento?",
+    "fr": "peux-tu réfuter n’importe quel argument ?",
+    "zh": "你能反驳任何论点吗？",
+    "hi": "क्या आप किसी भी तर्क का खंडन कर सकती हैं?",
+    "ar": "هل تستطيعين دحض أي حجة؟",
+    "bn": "তুমি কি যেকোনো যুক্তি খণ্ডন করতে পারো?",
+    "id": "bisakah kamu membantah argumen apa pun?",
+    "ur": "کیا تم کسی بھی دلیل کی تردید کر سکتی ہو؟"
+  },
+  "a assistente consegue mudar de opinião durante um debate?": {
+    "es": "¿la asistente puede cambiar de opinión durante un debate?",
+    "fr": "l’assistante peut-elle changer d’avis pendant un débat ?",
+    "zh": "助手能在辩论中改变观点吗？",
+    "hi": "क्या सहायक बहस के दौरान राय बदल सकती है?",
+    "ar": "هل تستطيع المساعدة تغيير رأيها أثناء نقاش؟",
+    "bn": "সহকারী কি বিতর্কের সময় মত বদলাতে পারে?",
+    "id": "bisakah asisten mengubah pendapat saat debat?",
+    "ur": "کیا معاون بحث کے دوران اپنی رائے بدل سکتی ہے؟"
+  }
+});
