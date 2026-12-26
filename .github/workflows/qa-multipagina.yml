@@ -11,6 +11,7 @@ on:
       - 'release.json'
       - 'data/iveem.json'
       - 'qa/test_multipagina.py'
+      - 'qa/i18n_runtime.py'
       - '.github/workflows/qa-multipagina.yml'
   workflow_dispatch:
 permissions:
@@ -35,3 +36,10 @@ jobs:
         run: |
           python -m http.server 8765 --bind 127.0.0.1 > /tmp/iveem-server.log 2>&1 &
           python qa/test_multipagina.py
+
+      - name: Inventariar textos renderizados para revisão multilíngue
+        run: python qa/i18n_runtime.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: i18n-runtime-review
+          path: qa/i18n-runtime-report.json
