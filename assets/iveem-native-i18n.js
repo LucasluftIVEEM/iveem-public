@@ -14960,3 +14960,849 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "کیا 100% سے زائد برآمدی شدت غلطی ہے؟"
   }
 });
+
+// Localized repertoire aliases M061–M090.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "dext é percentual do pib exportado?": [
+    "is DEXT the percentage of GDP exported?",
+    "a DEXT é a percentagem do PIB exportado?"
+  ],
+  "exposição externa de 0.3 é chance de crise?": [
+    "is external exposure of 0.3 a chance of crisis?",
+    "exposição externa de 0,3 é probabilidade de crise?"
+  ],
+  "sem exportar o dext é zero?": [
+    "is DEXT zero without exports?",
+    "sem exportar a DEXT é zero?"
+  ],
+  "zero exportação elimina exposição externa?": [
+    "do zero exports eliminate external exposure?",
+    "exportações nulas eliminam a exposição externa?"
+  ],
+  "qual câmbio entra no dext?": [
+    "which exchange rate is used in DEXT?",
+    "qual é a taxa de câmbio usada na DEXT?"
+  ],
+  "qual taxa de dólar é utilizada?": [
+    "which dollar exchange rate is used?",
+    "qual é a taxa de câmbio do dólar utilizada?"
+  ],
+  "exportação municipal mostra onde foi fabricado?": [
+    "do municipal exports show where goods were made?",
+    "a exportação municipal mostra onde se fabricou o produto?"
+  ],
+  "comex indica a fábrica de origem?": [
+    "does Comex indicate the factory of origin?",
+    "o Comex indica a fábrica de origem?"
+  ],
+  "dext mede dependência de importados?": [
+    "does DEXT measure import dependence?",
+    "a DEXT mede a dependência de importações?"
+  ],
+  "o índice usa balança comercial?": [
+    "does the index use the trade balance?",
+    "o índice utiliza a balança comercial?"
+  ],
+  "o índice pune exportadores?": [
+    "does the index penalize exporters?",
+    "o índice penaliza os exportadores?"
+  ],
+  "devo reduzir as exportações para melhorar o iveem?": [
+    "should I reduce exports to improve IVEEM?",
+    "devo reduzir as exportações para melhorar o IVEEM?"
+  ],
+  "exposição externa prevê perdas por guerra?": [
+    "does external exposure predict war-related losses?",
+    "a exposição externa prevê perdas causadas por guerra?"
+  ],
+  "o índice mede choques comerciais reais?": [
+    "does the index measure actual trade shocks?",
+    "o índice mede choques comerciais reais?"
+  ],
+  "onde baixo a base do iveem?": [
+    "where can I download the IVEEM dataset?",
+    "onde descarrego a base do IVEEM?"
+  ],
+  "o painel tem dados para download?": [
+    "does the panel offer downloadable data?",
+    "o painel tem dados para descarregar?"
+  ],
+  "posso republicar tudo?": [
+    "can I republish everything?",
+    "posso republicar tudo?"
+  ],
+  "qual a licença dos dados?": [
+    "what is the data license?",
+    "qual é a licença dos dados?"
+  ],
+  "qual a referência bibliográfica do iveem?": [
+    "what is the bibliographic reference for IVEEM?",
+    "qual é a referência bibliográfica do IVEEM?"
+  ],
+  "como referenciar os dados?": [
+    "how to cite the data?",
+    "como referenciar os dados?"
+  ],
+  "posso reproduzir tudo desde a rais?": [
+    "can I reproduce everything starting from RAIS?",
+    "posso reproduzir tudo a partir da RAIS?"
+  ],
+  "o iveem tem replicação integral?": [
+    "is full replication of IVEEM available?",
+    "o IVEEM tem replicação integral?"
+  ],
+  "por que faltam três índices?": [
+    "why are three indices missing?",
+    "porque faltam três índices?"
+  ],
+  "por que tem valores vazios no csv?": [
+    "why are there empty values in the CSV?",
+    "porque há valores vazios no CSV?"
+  ],
+  "qual o tamanho do painel iveem?": [
+    "what is the size of the IVEEM panel?",
+    "qual é a dimensão do painel IVEEM?"
+  ],
+  "quantas observações existem?": [
+    "how many observations are there?",
+    "quantas observações existem?"
+  ],
+  "o iveem é por pessoa ou município?": [
+    "is IVEEM per person or municipality?",
+    "o IVEEM é por pessoa ou município?"
+  ],
+  "o painel é município ano?": [
+    "is the panel municipality-year?",
+    "o painel é município-ano?"
+  ],
+  "cadê dados de 2024 e 2025?": [
+    "where are the 2024 and 2025 data?",
+    "onde estão os dados de 2024 e 2025?"
+  ],
+  "quando saem os novos dados?": [
+    "when will new data be released?",
+    "quando serão publicados os novos dados?"
+  ],
+  "tem dados de outros estados?": [
+    "are there data for other states?",
+    "há dados de outros estados?"
+  ],
+  "o índice está disponível fora do paraná?": [
+    "is the index available outside Paraná?",
+    "o índice está disponível fora do Paraná?"
+  ],
+  "o mapa representa as fronteiras de cada ano?": [
+    "does the map represent each year's boundaries?",
+    "o mapa representa os limites de cada ano?"
+  ],
+  "o mapa usa limites históricos?": [
+    "does the map use historical boundaries?",
+    "o mapa utiliza limites históricos?"
+  ],
+  "o que significa aviso de qualidade?": [
+    "what does the quality warning mean?",
+    "o que significa o aviso de qualidade?"
+  ],
+  "por que o resultado tem ressalvas?": [
+    "why does the result have caveats?",
+    "porque tem o resultado ressalvas?"
+  ],
+  "para que serve sha256?": [
+    "what is SHA256 for?",
+    "para que serve SHA256?"
+  ],
+  "hash prova que os dados estão corretos?": [
+    "does a hash prove the data are correct?",
+    "um hash prova que os dados estão correctos?"
+  ],
+  "todos os insumos foram verificados?": [
+    "were all inputs verified?",
+    "foram verificados todos os dados de entrada?"
+  ],
+  "a origem histórica dos dados está totalmente confirmada?": [
+    "is the historical data provenance fully confirmed?",
+    "a proveniência histórica dos dados está totalmente confirmada?"
+  ],
+  "o portal arredonda os cálculos?": [
+    "does the portal round calculations?",
+    "o portal arredonda os cálculos?"
+  ],
+  "a tabela mostra toda a precisão?": [
+    "does the table show full precision?",
+    "a tabela apresenta toda a precisão?"
+  ],
+  "posso calcular a média com três indicadores?": [
+    "can I average three indicators?",
+    "posso calcular a média de três indicadores?"
+  ],
+  "o iveem substitui valores ausentes por zero?": [
+    "does IVEEM replace missing values with zero?",
+    "o IVEEM substitui valores em falta por zero?"
+  ],
+  "como saber se o iveem mede vulnerabilidade?": [
+    "how to know whether IVEEM measures vulnerability?",
+    "como saber se o IVEEM mede a vulnerabilidade?"
+  ],
+  "validade conceitual é o que?": [
+    "what is conceptual validity?",
+    "o que é a validade conceptual?"
+  ],
+  "o índice vale para qualquer lugar?": [
+    "does the index apply anywhere?",
+    "o índice é válido para qualquer lugar?"
+  ],
+  "o resultado pode ser generalizado?": [
+    "can the result be generalized?",
+    "o resultado pode ser generalizado?"
+  ],
+  "robustez prova que o iveem está certo?": [
+    "does robustness prove IVEEM is correct?",
+    "a robustez prova que o IVEEM está correcto?"
+  ],
+  "por que testar outras especificações?": [
+    "why test other specifications?",
+    "porque testar outras especificações?"
+  ],
+  "por que o iveem não prova causalidade?": [
+    "why doesn't IVEEM prove causality?",
+    "porque não prova o IVEEM causalidade?"
+  ],
+  "o que é variável endógena?": [
+    "what is an endogenous variable?",
+    "o que é uma variável endógena?"
+  ],
+  "emprego pode afetar o índice e vice versa?": [
+    "can employment affect the index and vice versa?",
+    "o emprego pode afectar o índice e vice-versa?"
+  ],
+  "causa e consequência podem se inverter?": [
+    "can cause and consequence be reversed?",
+    "podem a causa e a consequência inverter-se?"
+  ],
+  "o que é viés por omissão?": [
+    "what is omitted variable bias?",
+    "o que é o viés por omissão de variáveis?"
+  ],
+  "um terceiro fator pode explicar a correlação?": [
+    "can a third factor explain the correlation?",
+    "um terceiro factor pode explicar a correlação?"
+  ],
+  "significância estatística prova verdade?": [
+    "does statistical significance prove truth?",
+    "a significância estatística prova a verdade?"
+  ],
+  "p pequeno prova causalidade?": [
+    "does a small p-value prove causality?",
+    "um p pequeno prova causalidade?"
+  ],
+  "como interpretar um ic?": [
+    "how to interpret a confidence interval?",
+    "como interpretar um intervalo de confiança?"
+  ],
+  "um intervalo estreito prova validade?": [
+    "does a narrow interval prove validity?",
+    "um intervalo estreito prova validade?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "dext é percentual do pib exportado?": {
+    "es": "¿DEXT es el porcentaje del PIB exportado?",
+    "fr": "DEXT est-il le pourcentage du PIB exporté ?",
+    "zh": "DEXT是出口占GDP百分比吗？",
+    "hi": "क्या DEXT निर्यातित GDP का प्रतिशत है?",
+    "ar": "هل DEXT نسبة الناتج المحلي المصدّر؟",
+    "bn": "DEXT কি রপ্তানিকৃত GDP-এর শতাংশ?",
+    "id": "apakah DEXT persentase PDB yang diekspor?",
+    "ur": "کیا DEXT برآمد شدہ GDP کا فیصد ہے؟"
+  },
+  "exposição externa de 0.3 é chance de crise?": {
+    "es": "¿una exposición externa de 0,3 es probabilidad de crisis?",
+    "fr": "une exposition externe de 0,3 est-elle une probabilité de crise ?",
+    "zh": "对外暴露度0.3是危机概率吗？",
+    "hi": "क्या बाहरी जोखिम-संपर्क 0.3 संकट की संभावना है?",
+    "ar": "هل التعرض الخارجي 0.3 احتمال أزمة؟",
+    "bn": "বাহ্যিক উন্মুক্ততা 0.3 কি সংকটের সম্ভাবনা?",
+    "id": "apakah paparan eksternal 0,3 peluang krisis?",
+    "ur": "کیا بیرونی معرضیت 0.3 بحران کا امکان ہے؟"
+  },
+  "sem exportar o dext é zero?": {
+    "es": "¿sin exportaciones DEXT es cero?",
+    "fr": "sans exportations DEXT est-il nul ?",
+    "zh": "没有出口DEXT为零吗？",
+    "hi": "क्या निर्यात बिना DEXT शून्य है?",
+    "ar": "هل DEXT صفر دون تصدير؟",
+    "bn": "রপ্তানি ছাড়া DEXT কি শূন্য?",
+    "id": "apakah DEXT nol tanpa ekspor?",
+    "ur": "کیا برآمدات کے بغیر DEXT صفر ہے؟"
+  },
+  "zero exportação elimina exposição externa?": {
+    "es": "¿cero exportaciones elimina la exposición externa?",
+    "fr": "des exportations nulles éliminent-elles l’exposition externe ?",
+    "zh": "零出口能消除对外暴露吗？",
+    "hi": "क्या शून्य निर्यात बाहरी जोखिम-संपर्क मिटाता है?",
+    "ar": "هل انعدام الصادرات يلغي التعرض الخارجي؟",
+    "bn": "শূন্য রপ্তানি কি বাহ্যিক উন্মুক্ততা দূর করে?",
+    "id": "apakah ekspor nol menghilangkan paparan eksternal?",
+    "ur": "کیا صفر برآمدات بیرونی معرضیت ختم کرتی ہیں؟"
+  },
+  "qual câmbio entra no dext?": {
+    "es": "¿qué tipo de cambio se usa en DEXT?",
+    "fr": "quel taux de change entre dans DEXT ?",
+    "zh": "DEXT使用什么汇率？",
+    "hi": "DEXT में कौन सी विनिमय दर है?",
+    "ar": "ما سعر الصرف المستخدم في DEXT؟",
+    "bn": "DEXT-তে কোন বিনিময় হার ব্যবহৃত হয়?",
+    "id": "kurs apa yang dipakai dalam DEXT?",
+    "ur": "DEXT میں کون سی شرح مبادلہ ہے؟"
+  },
+  "qual taxa de dólar é utilizada?": {
+    "es": "¿qué tipo de cambio del dólar se usa?",
+    "fr": "quel taux de change du dollar est utilisé ?",
+    "zh": "使用哪种美元汇率？",
+    "hi": "डॉलर की कौन सी दर उपयोग होती है?",
+    "ar": "ما سعر صرف الدولار المستخدم؟",
+    "bn": "কোন ডলার বিনিময় হার ব্যবহৃত হয়?",
+    "id": "kurs dolar apa yang digunakan?",
+    "ur": "ڈالر کی کون سی شرح استعمال ہوتی ہے؟"
+  },
+  "exportação municipal mostra onde foi fabricado?": {
+    "es": "¿la exportación municipal muestra dónde se fabricó?",
+    "fr": "les exportations municipales indiquent-elles le lieu de fabrication ?",
+    "zh": "市镇出口数据表明生产地吗？",
+    "hi": "क्या नगरपालिका निर्यात उत्पादन स्थल दिखाता है?",
+    "ar": "هل تظهر صادرات البلدية مكان التصنيع؟",
+    "bn": "পৌর রপ্তানি কি উৎপাদনের স্থান দেখায়?",
+    "id": "apakah ekspor munisipal menunjukkan lokasi produksi?",
+    "ur": "کیا بلدیاتی برآمدات مقام پیداوار دکھاتی ہیں؟"
+  },
+  "comex indica a fábrica de origem?": {
+    "es": "¿Comex indica la fábrica de origen?",
+    "fr": "Comex indique-t-il l’usine d’origine ?",
+    "zh": "Comex标明原产工厂吗？",
+    "hi": "क्या Comex मूल कारखाना बताता है?",
+    "ar": "هل يحدد Comex المصنع الأصلي؟",
+    "bn": "Comex কি মূল কারখানা দেখায়?",
+    "id": "apakah Comex menunjukkan pabrik asal?",
+    "ur": "کیا Comex اصل کارخانہ بتاتا ہے؟"
+  },
+  "dext mede dependência de importados?": {
+    "es": "¿DEXT mide dependencia de importaciones?",
+    "fr": "DEXT mesure-t-il la dépendance aux importations ?",
+    "zh": "DEXT衡量进口依赖吗？",
+    "hi": "क्या DEXT आयात निर्भरता मापता है?",
+    "ar": "هل يقيس DEXT الاعتماد على الواردات؟",
+    "bn": "DEXT কি আমদানি নির্ভরতা মাপে?",
+    "id": "apakah DEXT mengukur ketergantungan impor?",
+    "ur": "کیا DEXT درآمدی انحصار ناپتا ہے؟"
+  },
+  "o índice usa balança comercial?": {
+    "es": "¿el índice usa la balanza comercial?",
+    "fr": "l’indice utilise-t-il la balance commerciale ?",
+    "zh": "指数使用贸易差额吗？",
+    "hi": "क्या सूचकांक व्यापार संतुलन उपयोग करता है?",
+    "ar": "هل يستخدم المؤشر الميزان التجاري؟",
+    "bn": "সূচক কি বাণিজ্য ভারসাম্য ব্যবহার করে?",
+    "id": "apakah indeks menggunakan neraca perdagangan?",
+    "ur": "کیا اشاریہ تجارتی توازن استعمال کرتا ہے؟"
+  },
+  "o índice pune exportadores?": {
+    "es": "¿el índice penaliza a los exportadores?",
+    "fr": "l’indice pénalise-t-il les exportateurs ?",
+    "zh": "指数惩罚出口商吗？",
+    "hi": "क्या सूचकांक निर्यातकों को दंडित करता है?",
+    "ar": "هل يعاقب المؤشر المصدرين؟",
+    "bn": "সূচক কি রপ্তানিকারকদের শাস্তি দেয়?",
+    "id": "apakah indeks menghukum eksportir?",
+    "ur": "کیا اشاریہ برآمد کنندگان کو سزا دیتا ہے؟"
+  },
+  "devo reduzir as exportações para melhorar o iveem?": {
+    "es": "¿debo reducir las exportaciones para mejorar IVEEM?",
+    "fr": "dois-je réduire les exportations pour améliorer l’IVEEM ?",
+    "zh": "应减少出口来改善IVEEM吗？",
+    "hi": "क्या IVEEM सुधारने के लिए निर्यात घटाऊँ?",
+    "ar": "هل ينبغي خفض الصادرات لتحسين IVEEM؟",
+    "bn": "IVEEM উন্নত করতে কি রপ্তানি কমাব?",
+    "id": "haruskah mengurangi ekspor untuk memperbaiki IVEEM?",
+    "ur": "کیا IVEEM بہتر کرنے کے لیے برآمدات کم کروں؟"
+  },
+  "exposição externa prevê perdas por guerra?": {
+    "es": "¿la exposición externa predice pérdidas por guerra?",
+    "fr": "l’exposition externe prédit-elle les pertes liées à la guerre ?",
+    "zh": "对外暴露度预测战争损失吗？",
+    "hi": "क्या बाहरी जोखिम-संपर्क युद्ध से हानि का पूर्वानुमान देता है?",
+    "ar": "هل يتنبأ التعرض الخارجي بخسائر الحرب؟",
+    "bn": "বাহ্যিক উন্মুক্ততা কি যুদ্ধজনিত ক্ষতির পূর্বাভাস দেয়?",
+    "id": "apakah paparan eksternal memprediksi kerugian akibat perang?",
+    "ur": "کیا بیرونی معرضیت جنگ سے نقصان کی پیش گوئی کرتی ہے؟"
+  },
+  "o índice mede choques comerciais reais?": {
+    "es": "¿el índice mide perturbaciones comerciales reales?",
+    "fr": "l’indice mesure-t-il les chocs commerciaux réels ?",
+    "zh": "指数衡量实际贸易冲击吗？",
+    "hi": "क्या सूचकांक वास्तविक व्यापार आघात मापता है?",
+    "ar": "هل يقيس المؤشر الصدمات التجارية الفعلية؟",
+    "bn": "সূচক কি বাস্তব বাণিজ্য অভিঘাত মাপে?",
+    "id": "apakah indeks mengukur guncangan perdagangan nyata?",
+    "ur": "کیا اشاریہ حقیقی تجارتی جھٹکے ناپتا ہے؟"
+  },
+  "onde baixo a base do iveem?": {
+    "es": "¿dónde descargo la base de IVEEM?",
+    "fr": "où télécharger la base IVEEM ?",
+    "zh": "在哪里下载IVEEM数据集？",
+    "hi": "IVEEM डेटासेट कहाँ डाउनलोड करूँ?",
+    "ar": "أين أنزل قاعدة IVEEM؟",
+    "bn": "IVEEM উপাত্ত কোথায় ডাউনলোড করব?",
+    "id": "di mana mengunduh basis data IVEEM?",
+    "ur": "IVEEM ڈیٹاسیٹ کہاں ڈاؤن لوڈ کروں؟"
+  },
+  "o painel tem dados para download?": {
+    "es": "¿el panel ofrece datos para descargar?",
+    "fr": "le tableau de bord propose-t-il des données à télécharger ?",
+    "zh": "面板提供数据下载吗？",
+    "hi": "क्या पैनल डाउनलोड योग्य डेटा देता है?",
+    "ar": "هل توفر اللوحة بيانات للتنزيل؟",
+    "bn": "প্যানেলে কি ডাউনলোডযোগ্য উপাত্ত আছে?",
+    "id": "apakah panel menyediakan data unduhan?",
+    "ur": "کیا پینل میں ڈاؤن لوڈ کے لیے ڈیٹا ہے؟"
+  },
+  "posso republicar tudo?": {
+    "es": "¿puedo republicar todo?",
+    "fr": "puis-je tout republier ?",
+    "zh": "可以重新发布所有内容吗？",
+    "hi": "क्या सब कुछ पुनर्प्रकाशित कर सकता हूँ?",
+    "ar": "هل يمكنني إعادة نشر كل شيء؟",
+    "bn": "সবকিছু কি পুনঃপ্রকাশ করতে পারি?",
+    "id": "bisakah saya menerbitkan ulang semuanya?",
+    "ur": "کیا سب کچھ دوبارہ شائع کر سکتا ہوں؟"
+  },
+  "qual a licença dos dados?": {
+    "es": "¿cuál es la licencia de los datos?",
+    "fr": "quelle est la licence des données ?",
+    "zh": "数据许可证是什么？",
+    "hi": "डेटा का लाइसेंस क्या है?",
+    "ar": "ما ترخيص البيانات؟",
+    "bn": "উপাত্তের লাইসেন্স কী?",
+    "id": "apa lisensi data?",
+    "ur": "ڈیٹا کا لائسنس کیا ہے؟"
+  },
+  "qual a referência bibliográfica do iveem?": {
+    "es": "¿cuál es la referencia bibliográfica de IVEEM?",
+    "fr": "quelle est la référence bibliographique de l’IVEEM ?",
+    "zh": "IVEEM的参考文献是什么？",
+    "hi": "IVEEM का ग्रंथसूची संदर्भ क्या है?",
+    "ar": "ما المرجع الببليوغرافي لـ IVEEM؟",
+    "bn": "IVEEM-এর গ্রন্থপঞ্জিগত সূত্র কী?",
+    "id": "apa referensi bibliografi IVEEM?",
+    "ur": "IVEEM کا کتابیاتی حوالہ کیا ہے؟"
+  },
+  "como referenciar os dados?": {
+    "es": "¿cómo citar los datos?",
+    "fr": "comment citer les données ?",
+    "zh": "如何引用数据？",
+    "hi": "डेटा को कैसे उद्धृत करें?",
+    "ar": "كيف أستشهد بالبيانات؟",
+    "bn": "উপাত্ত কীভাবে উদ্ধৃত করব?",
+    "id": "bagaimana mengutip data?",
+    "ur": "ڈیٹا کا حوالہ کیسے دیں؟"
+  },
+  "posso reproduzir tudo desde a rais?": {
+    "es": "¿puedo reproducir todo desde RAIS?",
+    "fr": "puis-je tout reproduire à partir de RAIS ?",
+    "zh": "可以从RAIS开始复现所有结果吗？",
+    "hi": "क्या RAIS से सब कुछ पुनरुत्पादित कर सकता हूँ?",
+    "ar": "هل يمكنني إعادة إنتاج كل شيء بدءاً من RAIS؟",
+    "bn": "RAIS থেকে সব পুনরুৎপাদন করতে পারি কি?",
+    "id": "bisakah mereproduksi semuanya mulai RAIS?",
+    "ur": "کیا RAIS سے سب کچھ دوبارہ بنا سکتا ہوں؟"
+  },
+  "o iveem tem replicação integral?": {
+    "es": "¿IVEEM tiene replicación integral?",
+    "fr": "l’IVEEM est-il intégralement réplicable ?",
+    "zh": "IVEEM能完整复现吗？",
+    "hi": "क्या IVEEM का पूर्ण पुनरुत्पादन उपलब्ध है?",
+    "ar": "هل تتاح إعادة إنتاج IVEEM بالكامل؟",
+    "bn": "IVEEM কি সম্পূর্ণ পুনরুৎপাদনযোগ্য?",
+    "id": "apakah replikasi penuh IVEEM tersedia?",
+    "ur": "کیا IVEEM کی مکمل بازتولید دستیاب ہے؟"
+  },
+  "por que faltam três índices?": {
+    "es": "¿por qué faltan tres índices?",
+    "fr": "pourquoi trois indices manquent-ils ?",
+    "zh": "为什么缺少三个指数？",
+    "hi": "तीन सूचकांक क्यों अनुपलब्ध हैं?",
+    "ar": "لماذا تغيب ثلاثة مؤشرات؟",
+    "bn": "তিনটি সূচক কেন অনুপস্থিত?",
+    "id": "mengapa tiga indeks hilang?",
+    "ur": "تین اشاریے کیوں غائب ہیں؟"
+  },
+  "por que tem valores vazios no csv?": {
+    "es": "¿por qué hay valores vacíos en el CSV?",
+    "fr": "pourquoi y a-t-il des valeurs vides dans le CSV ?",
+    "zh": "CSV中为什么有空值？",
+    "hi": "CSV में रिक्त मान क्यों हैं?",
+    "ar": "لماذا توجد قيم فارغة في CSV؟",
+    "bn": "CSV-তে ফাঁকা মান কেন?",
+    "id": "mengapa ada nilai kosong dalam CSV?",
+    "ur": "CSV میں خالی اقدار کیوں ہیں؟"
+  },
+  "qual o tamanho do painel iveem?": {
+    "es": "¿cuál es el tamaño del panel IVEEM?",
+    "fr": "quelle est la taille du panel IVEEM ?",
+    "zh": "IVEEM面板规模是多少？",
+    "hi": "IVEEM पैनल का आकार क्या है?",
+    "ar": "ما حجم لوحة IVEEM؟",
+    "bn": "IVEEM প্যানেলের আকার কী?",
+    "id": "berapa ukuran panel IVEEM?",
+    "ur": "IVEEM پینل کا حجم کیا ہے؟"
+  },
+  "quantas observações existem?": {
+    "es": "¿cuántas observaciones hay?",
+    "fr": "combien y a-t-il d’observations ?",
+    "zh": "有多少观测值？",
+    "hi": "कितने प्रेक्षण हैं?",
+    "ar": "كم عدد المشاهدات؟",
+    "bn": "কতটি পর্যবেক্ষণ আছে?",
+    "id": "berapa banyak observasi?",
+    "ur": "کتنے مشاہدات ہیں؟"
+  },
+  "o iveem é por pessoa ou município?": {
+    "es": "¿IVEEM es por persona o municipio?",
+    "fr": "l’IVEEM est-il par personne ou par commune ?",
+    "zh": "IVEEM以个人还是市镇为单位？",
+    "hi": "IVEEM प्रति व्यक्ति है या नगरपालिका?",
+    "ar": "هل IVEEM للفرد أم للبلدية؟",
+    "bn": "IVEEM ব্যক্তি নাকি পৌরসভাভিত্তিক?",
+    "id": "apakah IVEEM per orang atau munisipalitas?",
+    "ur": "IVEEM فی فرد ہے یا بلدیہ؟"
+  },
+  "o painel é município ano?": {
+    "es": "¿el panel es municipio-año?",
+    "fr": "le panel est-il commune-année ?",
+    "zh": "面板是市镇-年份单位吗？",
+    "hi": "क्या पैनल नगरपालिका-वर्ष है?",
+    "ar": "هل اللوحة بوحدة البلدية والسنة؟",
+    "bn": "প্যানেল কি পৌরসভা-বছরভিত্তিক?",
+    "id": "apakah panel munisipalitas-tahun?",
+    "ur": "کیا پینل بلدیہ-سال ہے؟"
+  },
+  "cadê dados de 2024 e 2025?": {
+    "es": "¿dónde están los datos de 2024 y 2025?",
+    "fr": "où sont les données de 2024 et 2025 ?",
+    "zh": "2024和2025年的数据在哪里？",
+    "hi": "2024 और 2025 के डेटा कहाँ हैं?",
+    "ar": "أين بيانات 2024 و2025؟",
+    "bn": "2024 ও 2025-এর উপাত্ত কোথায়?",
+    "id": "di mana data 2024 dan 2025?",
+    "ur": "2024 اور 2025 کا ڈیٹا کہاں ہے؟"
+  },
+  "quando saem os novos dados?": {
+    "es": "¿cuándo salen los nuevos datos?",
+    "fr": "quand les nouvelles données seront-elles publiées ?",
+    "zh": "新数据何时发布？",
+    "hi": "नए डेटा कब जारी होंगे?",
+    "ar": "متى تصدر البيانات الجديدة؟",
+    "bn": "নতুন উপাত্ত কখন প্রকাশ হবে?",
+    "id": "kapan data baru dirilis?",
+    "ur": "نیا ڈیٹا کب جاری ہوگا؟"
+  },
+  "tem dados de outros estados?": {
+    "es": "¿hay datos de otros estados?",
+    "fr": "y a-t-il des données pour d’autres États ?",
+    "zh": "有其他州的数据吗？",
+    "hi": "क्या अन्य राज्यों के डेटा हैं?",
+    "ar": "هل توجد بيانات لولايات أخرى؟",
+    "bn": "অন্য রাজ্যের উপাত্ত আছে কি?",
+    "id": "apakah ada data negara bagian lain?",
+    "ur": "کیا دوسری ریاستوں کا ڈیٹا ہے؟"
+  },
+  "o índice está disponível fora do paraná?": {
+    "es": "¿está disponible el índice fuera de Paraná?",
+    "fr": "l’indice est-il disponible hors du Paraná ?",
+    "zh": "指数在Paraná以外可用吗？",
+    "hi": "क्या सूचकांक Paraná के बाहर उपलब्ध है?",
+    "ar": "هل المؤشر متاح خارج Paraná؟",
+    "bn": "Paraná-র বাইরে সূচক পাওয়া যায় কি?",
+    "id": "apakah indeks tersedia di luar Paraná?",
+    "ur": "کیا اشاریہ Paraná سے باہر دستیاب ہے؟"
+  },
+  "o mapa representa as fronteiras de cada ano?": {
+    "es": "¿el mapa representa los límites de cada año?",
+    "fr": "la carte représente-t-elle les limites de chaque année ?",
+    "zh": "地图代表各年份的边界吗？",
+    "hi": "क्या मानचित्र हर वर्ष की सीमाएँ दिखाता है?",
+    "ar": "هل تمثل الخريطة حدود كل سنة؟",
+    "bn": "মানচিত্র কি প্রতি বছরের সীমানা দেখায়?",
+    "id": "apakah peta menggambarkan batas setiap tahun?",
+    "ur": "کیا نقشہ ہر سال کی حدود دکھاتا ہے؟"
+  },
+  "o mapa usa limites históricos?": {
+    "es": "¿el mapa usa límites históricos?",
+    "fr": "la carte utilise-t-elle les limites historiques ?",
+    "zh": "地图使用历史边界吗？",
+    "hi": "क्या मानचित्र ऐतिहासिक सीमाएँ उपयोग करता है?",
+    "ar": "هل تستخدم الخريطة الحدود التاريخية؟",
+    "bn": "মানচিত্র কি ঐতিহাসিক সীমানা ব্যবহার করে?",
+    "id": "apakah peta menggunakan batas historis?",
+    "ur": "کیا نقشہ تاریخی حدود استعمال کرتا ہے؟"
+  },
+  "o que significa aviso de qualidade?": {
+    "es": "¿qué significa el aviso de calidad?",
+    "fr": "que signifie l’avertissement de qualité ?",
+    "zh": "质量提示是什么意思？",
+    "hi": "गुणवत्ता चेतावनी का क्या अर्थ है?",
+    "ar": "ماذا يعني تنبيه الجودة؟",
+    "bn": "মানের সতর্কতার অর্থ কী?",
+    "id": "apa arti peringatan kualitas?",
+    "ur": "معیار کی تنبیہ کا کیا مطلب ہے؟"
+  },
+  "por que o resultado tem ressalvas?": {
+    "es": "¿por qué tiene salvedades el resultado?",
+    "fr": "pourquoi le résultat comporte-t-il des réserves ?",
+    "zh": "为什么结果有局限说明？",
+    "hi": "परिणाम में सावधानियाँ क्यों हैं?",
+    "ar": "لماذا توجد تحفظات على النتيجة؟",
+    "bn": "ফলের সঙ্গে সতর্কতা কেন?",
+    "id": "mengapa hasil memiliki catatan keterbatasan?",
+    "ur": "نتیجے کے ساتھ تحفظات کیوں ہیں؟"
+  },
+  "para que serve sha256?": {
+    "es": "¿para qué sirve SHA256?",
+    "fr": "à quoi sert SHA256 ?",
+    "zh": "SHA256有什么用途？",
+    "hi": "SHA256 किस काम आता है?",
+    "ar": "ما فائدة SHA256؟",
+    "bn": "SHA256 কী কাজে লাগে?",
+    "id": "untuk apa SHA256?",
+    "ur": "SHA256 کس کام آتا ہے؟"
+  },
+  "hash prova que os dados estão corretos?": {
+    "es": "¿un hash prueba que los datos son correctos?",
+    "fr": "un hash prouve-t-il que les données sont correctes ?",
+    "zh": "哈希能证明数据正确吗？",
+    "hi": "क्या हैश डेटा सही होना सिद्ध करता है?",
+    "ar": "هل يثبت التجزئة صحة البيانات؟",
+    "bn": "হ্যাশ কি উপাত্ত সঠিক প্রমাণ করে?",
+    "id": "apakah hash membuktikan data benar?",
+    "ur": "کیا ہیش ڈیٹا درست ثابت کرتا ہے؟"
+  },
+  "todos os insumos foram verificados?": {
+    "es": "¿se verificaron todos los insumos?",
+    "fr": "toutes les données d’entrée ont-elles été vérifiées ?",
+    "zh": "所有输入数据都已核实吗？",
+    "hi": "क्या सभी इनपुट सत्यापित हैं?",
+    "ar": "هل تم التحقق من جميع المدخلات؟",
+    "bn": "সব ইনপুট কি যাচাই হয়েছে?",
+    "id": "apakah semua input diverifikasi?",
+    "ur": "کیا تمام ان پٹس کی تصدیق ہوئی؟"
+  },
+  "a origem histórica dos dados está totalmente confirmada?": {
+    "es": "¿está totalmente confirmada la procedencia histórica de los datos?",
+    "fr": "la provenance historique des données est-elle entièrement confirmée ?",
+    "zh": "数据历史来源已完全确认吗？",
+    "hi": "क्या डेटा का ऐतिहासिक स्रोत पूरी तरह पुष्ट है?",
+    "ar": "هل تم تأكيد المنشأ التاريخي للبيانات بالكامل؟",
+    "bn": "উপাত্তের ঐতিহাসিক উৎস কি পুরোপুরি নিশ্চিত?",
+    "id": "apakah asal historis data sepenuhnya terkonfirmasi?",
+    "ur": "کیا ڈیٹا کا تاریخی ماخذ مکمل طور پر تصدیق شدہ ہے؟"
+  },
+  "o portal arredonda os cálculos?": {
+    "es": "¿el portal redondea los cálculos?",
+    "fr": "le portail arrondit-il les calculs ?",
+    "zh": "门户会舍入计算吗？",
+    "hi": "क्या पोर्टल गणना राउंड करता है?",
+    "ar": "هل تقرب البوابة الحسابات؟",
+    "bn": "পোর্টাল কি হিসাব রাউন্ড করে?",
+    "id": "apakah portal membulatkan perhitungan?",
+    "ur": "کیا پورٹل حساب کو راؤنڈ کرتا ہے؟"
+  },
+  "a tabela mostra toda a precisão?": {
+    "es": "¿la tabla muestra toda la precisión?",
+    "fr": "le tableau affiche-t-il toute la précision ?",
+    "zh": "表格显示完整精度吗？",
+    "hi": "क्या तालिका पूर्ण परिशुद्धता दिखाती है?",
+    "ar": "هل يعرض الجدول الدقة الكاملة؟",
+    "bn": "সারণি কি সম্পূর্ণ নির্ভুলতা দেখায়?",
+    "id": "apakah tabel menampilkan presisi penuh?",
+    "ur": "کیا جدول مکمل دقت دکھاتا ہے؟"
+  },
+  "posso calcular a média com três indicadores?": {
+    "es": "¿puedo calcular la media con tres indicadores?",
+    "fr": "puis-je calculer la moyenne de trois indicateurs ?",
+    "zh": "可以用三个指标求平均吗？",
+    "hi": "क्या तीन संकेतकों का औसत निकाल सकता हूँ?",
+    "ar": "هل يمكن حساب متوسط ثلاثة مؤشرات؟",
+    "bn": "তিনটি সূচকের গড় করতে পারি কি?",
+    "id": "bisakah menghitung rata-rata tiga indikator?",
+    "ur": "کیا تین اشاریوں کا اوسط نکال سکتا ہوں؟"
+  },
+  "o iveem substitui valores ausentes por zero?": {
+    "es": "¿IVEEM sustituye valores ausentes por cero?",
+    "fr": "l’IVEEM remplace-t-il les valeurs manquantes par zéro ?",
+    "zh": "IVEEM用零替代缺失值吗？",
+    "hi": "क्या IVEEM अनुपलब्ध मान शून्य से बदलता है?",
+    "ar": "هل يستبدل IVEEM القيم المفقودة بصفر؟",
+    "bn": "IVEEM কি অনুপস্থিত মান শূন্য দিয়ে প্রতিস্থাপন করে?",
+    "id": "apakah IVEEM mengganti nilai hilang dengan nol?",
+    "ur": "کیا IVEEM گم شدہ اقدار کو صفر سے بدلتا ہے؟"
+  },
+  "como saber se o iveem mede vulnerabilidade?": {
+    "es": "¿cómo saber si IVEEM mide vulnerabilidad?",
+    "fr": "comment savoir si l’IVEEM mesure la vulnérabilité ?",
+    "zh": "如何判断IVEEM是否衡量脆弱性？",
+    "hi": "कैसे जानें IVEEM भेद्यता मापता है?",
+    "ar": "كيف نعرف إن كان IVEEM يقيس الهشاشة؟",
+    "bn": "IVEEM ভঙ্গুরতা মাপে কি না কীভাবে জানব?",
+    "id": "bagaimana mengetahui apakah IVEEM mengukur kerentanan?",
+    "ur": "کیسے جانیں IVEEM کمزوری ناپتا ہے؟"
+  },
+  "validade conceitual é o que?": {
+    "es": "¿qué es la validez conceptual?",
+    "fr": "qu’est-ce que la validité conceptuelle ?",
+    "zh": "什么是概念效度？",
+    "hi": "अवधारणात्मक वैधता क्या है?",
+    "ar": "ما الصدق المفاهيمي؟",
+    "bn": "ধারণাগত বৈধতা কী?",
+    "id": "apa itu validitas konseptual?",
+    "ur": "تصوراتی صداقت کیا ہے؟"
+  },
+  "o índice vale para qualquer lugar?": {
+    "es": "¿el índice vale para cualquier lugar?",
+    "fr": "l’indice est-il valable partout ?",
+    "zh": "指数适用于任何地方吗？",
+    "hi": "क्या सूचकांक हर जगह लागू है?",
+    "ar": "هل يصلح المؤشر لأي مكان؟",
+    "bn": "সূচক কি যেকোনো স্থানে প্রযোজ্য?",
+    "id": "apakah indeks berlaku di mana saja?",
+    "ur": "کیا اشاریہ ہر جگہ قابل اطلاق ہے؟"
+  },
+  "o resultado pode ser generalizado?": {
+    "es": "¿puede generalizarse el resultado?",
+    "fr": "le résultat peut-il être généralisé ?",
+    "zh": "结果能推广吗？",
+    "hi": "क्या परिणाम सामान्यीकृत हो सकता है?",
+    "ar": "هل يمكن تعميم النتيجة؟",
+    "bn": "ফল কি সাধারণীকরণ করা যায়?",
+    "id": "bisakah hasil digeneralisasi?",
+    "ur": "کیا نتیجہ عام کیا جا سکتا ہے؟"
+  },
+  "robustez prova que o iveem está certo?": {
+    "es": "¿la robustez prueba que IVEEM es correcto?",
+    "fr": "la robustesse prouve-t-elle que l’IVEEM est correct ?",
+    "zh": "稳健性能证明IVEEM正确吗？",
+    "hi": "क्या मजबूती IVEEM सही होना सिद्ध करती है?",
+    "ar": "هل تثبت المتانة صحة IVEEM؟",
+    "bn": "দৃঢ়তা কি IVEEM সঠিক প্রমাণ করে?",
+    "id": "apakah ketahanan membuktikan IVEEM benar?",
+    "ur": "کیا مضبوطی IVEEM درست ثابت کرتی ہے؟"
+  },
+  "por que testar outras especificações?": {
+    "es": "¿por qué probar otras especificaciones?",
+    "fr": "pourquoi tester d’autres spécifications ?",
+    "zh": "为什么检验其他设定？",
+    "hi": "अन्य विनिर्देश क्यों परखें?",
+    "ar": "لماذا نختبر مواصفات أخرى؟",
+    "bn": "অন্য নির্দিষ্টকরণ কেন পরীক্ষা?",
+    "id": "mengapa menguji spesifikasi lain?",
+    "ur": "دوسری تخصیصات کیوں آزمائیں؟"
+  },
+  "por que o iveem não prova causalidade?": {
+    "es": "¿por qué IVEEM no prueba causalidad?",
+    "fr": "pourquoi l’IVEEM ne prouve-t-il pas la causalité ?",
+    "zh": "为什么IVEEM不能证明因果？",
+    "hi": "IVEEM कारणता सिद्ध क्यों नहीं करता?",
+    "ar": "لماذا لا يثبت IVEEM السببية؟",
+    "bn": "IVEEM কার্যকারণ প্রমাণ করে না কেন?",
+    "id": "mengapa IVEEM tidak membuktikan kausalitas?",
+    "ur": "IVEEM سببیت ثابت کیوں نہیں کرتا؟"
+  },
+  "o que é variável endógena?": {
+    "es": "¿qué es una variable endógena?",
+    "fr": "qu’est-ce qu’une variable endogène ?",
+    "zh": "什么是内生变量？",
+    "hi": "अंतर्जात चर क्या है?",
+    "ar": "ما المتغير الداخلي؟",
+    "bn": "অন্তর্জাত চলক কী?",
+    "id": "apa itu variabel endogen?",
+    "ur": "درون زا متغیر کیا ہے؟"
+  },
+  "emprego pode afetar o índice e vice versa?": {
+    "es": "¿el empleo puede afectar el índice y viceversa?",
+    "fr": "l’emploi peut-il affecter l’indice et inversement ?",
+    "zh": "就业能影响指数且反之亦然吗？",
+    "hi": "क्या रोजगार सूचकांक को और सूचकांक रोजगार को प्रभावित कर सकता है?",
+    "ar": "هل يمكن للعمالة التأثير في المؤشر والعكس؟",
+    "bn": "কর্মসংস্থান কি সূচককে এবং বিপরীতভাবে প্রভাবিত করে?",
+    "id": "bisakah pekerjaan memengaruhi indeks dan sebaliknya?",
+    "ur": "کیا روزگار اشاریے کو اور اشاریہ روزگار کو متاثر کر سکتا ہے؟"
+  },
+  "causa e consequência podem se inverter?": {
+    "es": "¿pueden invertirse causa y consecuencia?",
+    "fr": "cause et conséquence peuvent-elles s’inverser ?",
+    "zh": "因果能颠倒吗？",
+    "hi": "क्या कारण और परिणाम उलट सकते हैं?",
+    "ar": "هل يمكن عكس السبب والنتيجة؟",
+    "bn": "কারণ ও ফল কি উল্টাতে পারে?",
+    "id": "bisakah sebab dan akibat terbalik?",
+    "ur": "کیا سبب اور نتیجہ الٹ سکتے ہیں؟"
+  },
+  "o que é viés por omissão?": {
+    "es": "¿qué es el sesgo por omisión?",
+    "fr": "qu’est-ce que le biais de variable omise ?",
+    "zh": "什么是遗漏变量偏差？",
+    "hi": "लुप्त चर पक्षपात क्या है?",
+    "ar": "ما تحيز المتغير المحذوف؟",
+    "bn": "বাদ দেওয়া চলকের পক্ষপাত কী?",
+    "id": "apa itu bias variabel terlewat?",
+    "ur": "حذف شدہ متغیر کا تعصب کیا ہے؟"
+  },
+  "um terceiro fator pode explicar a correlação?": {
+    "es": "¿un tercer factor puede explicar la correlación?",
+    "fr": "un troisième facteur peut-il expliquer la corrélation ?",
+    "zh": "第三因素能解释相关性吗？",
+    "hi": "क्या तीसरा कारक सहसंबंध समझा सकता है?",
+    "ar": "هل يمكن لعامل ثالث تفسير الارتباط؟",
+    "bn": "তৃতীয় কোনো কারণ কি সহসম্পর্ক ব্যাখ্যা করতে পারে?",
+    "id": "bisakah faktor ketiga menjelaskan korelasi?",
+    "ur": "کیا تیسرا عامل ارتباط کی وضاحت کر سکتا ہے؟"
+  },
+  "significância estatística prova verdade?": {
+    "es": "¿la significación estadística prueba la verdad?",
+    "fr": "la significativité statistique prouve-t-elle la vérité ?",
+    "zh": "统计显著性能证明真实性吗？",
+    "hi": "क्या सांख्यिकीय सार्थकता सत्य सिद्ध करती है?",
+    "ar": "هل تثبت الدلالة الإحصائية الحقيقة؟",
+    "bn": "পরিসংখ্যানগত তাৎপর্য কি সত্য প্রমাণ করে?",
+    "id": "apakah signifikansi statistik membuktikan kebenaran?",
+    "ur": "کیا شماریاتی معنی خیزی سچ ثابت کرتی ہے؟"
+  },
+  "p pequeno prova causalidade?": {
+    "es": "¿un valor p pequeño prueba causalidad?",
+    "fr": "une petite valeur p prouve-t-elle la causalité ?",
+    "zh": "小p值能证明因果吗？",
+    "hi": "क्या छोटा p-मूल्य कारणता सिद्ध करता है?",
+    "ar": "هل تثبت قيمة p صغيرة السببية؟",
+    "bn": "ছোট p-মান কি কার্যকারণ প্রমাণ করে?",
+    "id": "apakah nilai p kecil membuktikan kausalitas?",
+    "ur": "کیا چھوٹی p قدر سببیت ثابت کرتی ہے؟"
+  },
+  "como interpretar um ic?": {
+    "es": "¿cómo interpretar un intervalo de confianza?",
+    "fr": "comment interpréter un intervalle de confiance ?",
+    "zh": "如何解读置信区间？",
+    "hi": "विश्वास अंतराल की व्याख्या कैसे करें?",
+    "ar": "كيف نفسر فترة الثقة؟",
+    "bn": "আস্থা ব্যবধান কীভাবে ব্যাখ্যা করব?",
+    "id": "bagaimana menafsirkan interval kepercayaan?",
+    "ur": "اعتماد کے وقفے کی تشریح کیسے کریں؟"
+  },
+  "um intervalo estreito prova validade?": {
+    "es": "¿un intervalo estrecho prueba validez?",
+    "fr": "un intervalle étroit prouve-t-il la validité ?",
+    "zh": "窄区间能证明效度吗？",
+    "hi": "क्या संकीर्ण अंतराल वैधता सिद्ध करता है?",
+    "ar": "هل تثبت فترة ضيقة الصدق؟",
+    "bn": "সংকীর্ণ ব্যবধান কি বৈধতা প্রমাণ করে?",
+    "id": "apakah interval sempit membuktikan validitas?",
+    "ur": "کیا تنگ وقفہ صداقت ثابت کرتا ہے؟"
+  }
+});
