@@ -508,7 +508,7 @@ window.IVEEM_MARIE_LOCAL_COPY={
 window.IVEEM_MARIE_MATCHER=(()=>{
  const key=l=>l==="en-GB"?"en-US":l;
  function norm(s,l){return String(s).normalize("NFKC").toLocaleLowerCase(l).replace(/[\p{P}\p{S}]+/gu," ").replace(/\s+/g," ").trim();}
- function record(id,l){const r=window.IVEEM_MARIE_LOCAL_RECORDS[id]?.[key(l)];return r&&l==="en-GB"?Object.fromEntries(Object.entries(r).map(([k,v])=>[k,v.replace(/\bnormalization\b/g,"normalisation").replace(/\bdefense\b/g,"defence")])):r;}
+ function record(id,l){const r=window.IVEEM_MARIE_LOCAL_RECORDS[id]?.[key(l)];return r&&l==="en-GB"?Object.fromEntries(Object.entries(r).map(([k,v])=>[k,v.replace(/\bnormalization\b/g,"normalisation").replace(/\bdefense\b/g,"defence").replace(/\bneighbors\b/g,"neighbours").replace(/\bneighborhood\b/g,"neighbourhood").replace(/\bspecialized\b/g,"specialised").replace(/\bspecialization\b/g,"specialisation").replace(/\bfavorable\b/g,"favourable").replace(/\bbehavior\b/g,"behaviour").replace(/\bmodeling\b/g,"modelling").replace(/\banalyze\b/g,"analyse")])):r;}
  function distance(a,b){const x=Array.from(a),y=Array.from(b);let row=Array.from({length:y.length+1},(_,i)=>i);for(let i=0;i<x.length;i++){const n=[i+1];for(let j=0;j<y.length;j++)n.push(Math.min(n[j]+1,row[j+1]+1,row[j]+Number(x[i]!==y[j])));row=n;}return row[y.length];}
  function match(raw,entries,l){const q=norm(raw,l),unique=a=>[...new Map(a.map(e=>[e.id,e])).values()];const exact=unique(entries.filter(e=>e.phrases.some(s=>norm(s,l)===q)));if(exact.length===1)return {kind:"exact",entry:exact[0]};if(exact.length>1)return {kind:"suggest",entries:exact.slice(0,3)};if(q.length<7||q.length>160)return {kind:"none"};
  const nums=s=>(s.match(/\p{N}+/gu)||[]).join("|"),ids=s=>(s.match(/\b(?:IVEEM|CP|FF|BSOF|DEXT|HHI|CNAE|ECI|VAF|RAIS|IBGE|GDP|PIB)\b/gi)||[]).map(x=>x.toUpperCase()).sort().join("|");
@@ -11670,7 +11670,7 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
       "source": "IVEEM论文答辩学习指南（2026年11月），问题56"
     },
     "hi": {
-      "q": "क्या राजकोषीय प्रक्षेपण परिणाम तय कर सकते हैं?",
+      "q": "क्या राजकोषीय डेटा का अंतर्वेशन परिणाम तय कर सकता है?",
       "a": "शोध-प्रबंध के ऐतिहासिक परीक्षण में अंतर्वेशित राजकोषीय प्रेक्षण हटाने पर रिपोर्ट किए गए निष्कर्षों में छोटे अंतर आए। इससे राजकोषीय डेटा का स्रोत सत्यापित करने की जरूरत समाप्त नहीं होती और सभी आरोपित मान सही सिद्ध नहीं होते। सार्वजनिक संस्करण के अपने दस्तावेज और सावधानियाँ हैं।",
       "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 56"
     },
@@ -13259,7 +13259,7 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
       "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 40"
     },
     "ur": {
-      "q": "کیا مالیاتی ڈیٹا کی معالجة کی حد کی آزاد مضبوطی کے شواہد ہیں؟",
+      "q": "کیا مالیاتی ڈیٹا کی پروسیسنگ کی حد کی آزاد مضبوطی کے شواہد ہیں؟",
       "a": "تاریخی دستاویزات نے مالیاتی حد کی حساسیت کے تمام منظرناموں کی آزادانہ بازتولید قائم نہیں کی۔ اختیار کردہ معیار تحقیقی نوعیت کا تھا۔ عوامی ورژن کے مالیاتی تحفظات دیکھیں؛ غیر ثابت شدہ توثیق کا دعویٰ نہ کریں۔",
       "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 40"
     }

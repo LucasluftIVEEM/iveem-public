@@ -25,7 +25,7 @@ for(const l of locales){
   }
   if(!v?.q||!v?.a){missing.push(r.id);continue;}
   if(r.id.startsWith("M"))assert.ok(v.objection,"Missing counterpoint "+r.id+" "+l);
-  if(r.id.startsWith("B"))assert.ok(v.source,"Missing source "+r.id+" "+l);
+  if(r.source)assert.ok(v.source,"Missing source "+r.id+" "+l);
   specialized++;
   rows.push({id:r.id,q:v.q,a:v.a,phrases:[v.q,r.q,...r.aliases,...r.aliases.map(s=>tr(s,l))]});
  }
