@@ -12,6 +12,14 @@ O português brasileiro é a versão científica de referência. A seleção inc
 
 A cobertura de chaves não mede qualidade científica. Não se deve publicar traduções automáticas de termos legais ou interpretações científicas sem revisão. As traduções em português europeu podem coincidir com o texto brasileiro; coincidências não são contadas como revisões linguísticas confirmadas. Não alterar bases, fórmulas, pesos, rankings, parâmetros de normalização ou arquivos de dados para fins de tradução.
 
+## Testes do catálogo publicado
+
+Execute `node qa/site_i18n.cjs` para verificar se todas as chaves têm traduções explícitas nas onze opções do seletor, se os modelos preservam os campos variáveis e se as mensagens de consulta e comparação mantêm os valores e as siglas esperados.
+
+Com o portal servido em `http://127.0.0.1:8765` e o Chromium do Playwright instalado, execute `python qa/i18n_runtime.py`. O teste percorre as doze páginas públicas, alterna os idiomas em consultas e comparações e confere o retorno ao português brasileiro. Inclui o caso de dados ausentes de Pato Branco em 2008 e confere o glossário e o relatório para impressão em inglês britânico e árabe.
+
+O arquivo gerado em `qa/i18n-runtime-report.json` reúne os textos que precisam de conferência. O inventário considera a frase inteira, inclusive quando uma sigla abre uma explicação. Nomes, referências e códigos podem permanecer idênticos.
+
 ## Consolidação dos rascunhos
 
 Após o término da geração em lote, o workflow `i18n-assemble.yml` reconstrói o inventário da versão atual e consolida os artefatos em `i18n-consolidated-review`. O script `qa/i18n_prepare_review.cjs` preserva as traduções existentes, distingue lacunas e chaves obsoletas e revalida números, siglas e marcadores. O relatório não equivale a aprovação editorial, nem modifica o catálogo público. As variantes pt-PT e en-GB têm filas próprias de revisão. Execute `node qa/i18n_prepare_review.cjs --self-test` para testar as regras de consolidação.

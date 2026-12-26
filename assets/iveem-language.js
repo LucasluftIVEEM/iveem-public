@@ -16,18 +16,84 @@ const browser=()=>{for(const tag of navigator.languages?.length?navigator.langua
 let pref="auto";try{const s=localStorage.getItem(key);if(s==="auto")pref=s;else if(s)pref=normalize(s)||"auto";}catch{}
 let lang=pref==="auto"?browser():pref,engine=null,reverse=null,reversePending=null,generation=0,observer=null,timer=0,running=false,failed=false;
 const saved=new Map(),cache=new Map(),pending=new Set();
-const excluded="script,style,noscript,textarea,input,select,option,code,pre,kbd,samp,svg,.formula,.brand,.assistant-message.user,[aria-busy=true],[translate=no],#iveem-language-control,#iveem-language-note,#citation-text,[contenteditable=true],#municipio-sugestoes,#assistant-messages,a[href^=mailto]";
+const excluded="script,style,noscript,textarea,input,select,option,code,pre,kbd,samp,svg,.formula,.abbr-text,.brand,.assistant-message.user,[aria-busy=true],[translate=no],#iveem-language-control,#iveem-language-note,#citation-text,[contenteditable=true],#municipio-sugestoes,#assistant-messages,a[href^=mailto]";
 let control,note,status,applyButton,external,choice,summary,warning,capability="unchecked",activating=false,activationController=null;
 const nativeLocales=new Set(Object.keys(languages).filter(l=>l!==source));
 const nativeAttributes=new Map();
-let nativeObserver=null,nativeScheduled=false;
+const patterns=(window.IVEEM_NATIVE_PATTERNS||[]).map(([pattern,template,kind])=>[new RegExp(pattern,"u"),pattern,template,kind]);
+let nativeObserver=null;
+// The portal composes these strings from complete sentences, flags and
+// numerical fragments. Only combine translations when every part is known.
+function compose(key,locale,depth){
+ const tr=s=>nativeText(s,locale,depth+1);
+ const join=(parts,separator=" ")=>{
+  const values=parts.map(tr);
+  return values.every(v=>v!==null)?values.join(separator):undefined;
+ };
+ let m;
+ if((m=key.match(/^([3-7])\. (.+)$/u))){
+  const n={"IVEEM agregado":4,"Entenda os resultados do município":5,"Compare dois anos do mesmo município (opcional)":6,"Leitura orientada":7}[m[2]];
+  if(n&&m[1]!==String(n))return tr(n+". "+m[2])?.replace(String(n),m[1]);
+ }
+ if((m=key.match(/^(.+?) — (.+)\. Mostrar explicação$/u))){
+  const term=m[1]==="IVEEM agregado"?tr(m[1]):m[1],definition=tr(m[2]),action=tr("Mostrar explicação");
+  if(term&&definition&&action)return term+" — "+definition+". "+action;
+ }
+ if((m=key.match(/^(.+ · IBGE \d{7} · 20\d\d–20\d\d(?: · |\. ))(.+)$/u))){
+  const status=tr(m[2]);
+  if(status!==null)return m[1]+status;
+ }
+ if((m=key.match(/^(Paraná inteiro · 20\d\d–20\d\d · panorama dos 399 municípios)\. (.+)$/u)))return join([m[1],m[2]],". ");
+ if((m=key.match(/^(.+) (Os avisos seguintes descrevem limitações conhecidas da pesquisa\.)$/u)))return join([m[1],m[2]]);
+ if(key==="Escolha dois anos diferentes.")return tr("Escolha dois anos distintos.")??undefined;
+ if((m=key.match(/^(.+?) \(nova aba\)$/u)))return join([m[1],"(nova aba)"]);
+ if((m=key.match(/^(.+?\/20\d\d: )(.+)$/u))){
+  const note=tr(m[2]);
+  if(note!==null)return m[1]+note;
+ }
+ if((m=key.match(/^(.+?) (Ausência não é zero\.|Consulte a proveniência e o tratamento\.|Todos os municípios disponíveis têm peso igual dentro de cada ano\.|Isso não demonstra mudança contínua ou causalidade\.)$/u))){
+  return join([m[2].startsWith("Consulte")?m[1].replace(/\.$/u,""):m[1],m[2]]);
+ }
+ if((m=key.match(/^(.+?)\. (Diferença B − A|Variação do IVEEM): ([-−+\d,]+)(\.$| ponto do índice\. ?)(.*)$/u))){
+  const first=m[1],label=tr(m[2]),points=m[4].startsWith(" ")?tr(m[3]+" ponto do índice."):m[3]+".";
+  const lead=/\p{L}/u.test(first)&&!/^.+: [\d,]+ · .+: [\d,]+$/u.test(first)?tr(first+"."):first+".";
+  const end=m[5]?tr(m[5]):"";
+  if(lead&&label&&points&&end!==null)return [lead,label+": "+points,end].filter(Boolean).join(" ");
+ }
+ if((m=key.match(/^(20\d\d: [\d,]+) · (mediana estadual: [\d,]+|variação: [-−\d,]+ ponto)(?: · (variação: [-−\d,]+ ponto))?\.$/u))){
+  const items=[m[1],m[2].startsWith("mediana")?m[2].replace("mediana estadual",tr("mediana estadual")):tr(m[2])];
+  if(m[3])items.push(tr(m[3]));
+  if(items.every(Boolean))return items.join(" · ")+".";
+ }
+ if((m=key.match(/^(.+?): ([\d,]+ → [\d,]+\. )(O escore .+)$/u))){
+  const title=tr(m[1]),description=tr(m[3]);
+  if(title&&description)return title+": "+m[2]+description;
+ }
+ if(key.startsWith("Resultado misto: ")||/^\d+ indicadores /u.test(key)){
+  const normalized=key.replace("indicadores melhoraram","indicador melhorou").replace("indicadores pioraram","indicador piorou").replace("pioraram.","piorou.");
+  if(normalized!==key)return locale==="pt-PT"?key:tr(normalized)??undefined;
+ }
+ if(key.startsWith("Melhora ou piora refere-se apenas")&&key.includes("Consulte os alertas")){
+  return join(key.split(/ (?=São médias municipais|Não foi calculado|Consulte os alertas)/u));
+ }
+ if(key.endsWith("série temporal.")){
+  const title=tr(key.slice(0,-1));
+  if(title)return title+".";
+ }
+ if(key.includes(") e ")&&key.endsWith(")"))return join(key.split(/(?<=\)) e /u)," "+tr("e")+" ");
+ if(key.includes("; ")&&!key.includes(". "))return join(key.split("; "),locale==="ar"||locale==="ur"?"، ":", ");
+ if(key.includes(". ")){
+  const sentences=key.split(/(?<=\.) (?=[A-ZÀ-Ú])/u);
+  if(sentences.length>1)return join(sentences);
+ }
+}
 function nativeText(raw,locale,depth=0){
- if(depth>4)return null;
+ if(depth>6||!raw||!/[a-zÀ-ÿ]/i.test(raw))return null;
  const key=raw.trim(),hit=window.IVEEM_NATIVE_I18N?.[key],english=locale==="en-US"||locale==="en-GB";
  let value=english?hit?.[0]:locale==="pt-PT"?hit?.[1]:window.IVEEM_NATIVE_EXTRA?.[key]?.[locale];
  if(value===undefined){
-  for(const [pattern,template,kind] of window.IVEEM_NATIVE_PATTERNS||[]){
-   const m=key.match(new RegExp(pattern,"u"));if(!m)continue;
+  for(const [regex,pattern,template,kind] of patterns){
+   const m=key.match(regex);if(!m)continue;
    if(kind==="heading"){
     const title=english?window.IVEEM_NATIVE_I18N?.[m[1]]?.[0]:locale==="pt-PT"?window.IVEEM_NATIVE_I18N?.[m[1]]?.[1]:window.IVEEM_NATIVE_EXTRA?.[m[1]]?.[locale];
     if(!title)continue;value=title+" · "+m[2];
@@ -40,7 +106,8 @@ function nativeText(raw,locale,depth=0){
    }break;
   }
  }
- if(value===undefined)return null;if(locale==="en-GB")value=value.replace(/\bGray\b/g,"Grey").replace(/\bgray\b/g,"grey").replace(/\banalyze\b/g,"analyse").replace(/\banalyzes\b/g,"analyses").replace(/\bCatalog\b/g,"Catalogue").replace(/\blabor\b/g,"labour").replace(/\bspecialization\b/gi,m=>m[0]==="S"?"Specialisation":"specialisation").replace(/\brealized\b/g,"realised").replace(/\bstabilize\b/g,"stabilise").replace(/\bnormalization\b/g,"normalisation").replace(/\bnormalized\b/g,"normalised");return raw.replace(key,()=>value);
+ if(value===undefined)value=compose(key,locale,depth);
+ if(value===undefined)return null;if(locale==="en-GB")value=value.replace(/\bLabor\b/g,"Labour").replace(/\blicense\b/g,"licence").replace(/\bcatalog\b/g,"catalogue").replace(/\bdialog\b/g,"dialogue").replace(/\bGray\b/g,"Grey").replace(/\bgray\b/g,"grey").replace(/\banalyze\b/g,"analyse").replace(/\banalyzes\b/g,"analyses").replace(/\bCatalog\b/g,"Catalogue").replace(/\blabor\b/g,"labour").replace(/\bspecialization\b/gi,m=>m[0]==="S"?"Specialisation":"specialisation").replace(/\brealized\b/g,"realised").replace(/\bstabilize\b/g,"stabilise").replace(/\bnormalization\b/g,"normalisation").replace(/\bnormalized\b/g,"normalised");return raw.replace(key,()=>value);
 }
 // Static editorial strings have an immutable Portuguese source. Browser page
 // translation and repeated locale changes must never become their new source.
@@ -52,16 +119,40 @@ function syncStatic(locale){
   el.lang=value===sourceText?source:locale;
  }
 }
-function nativeTranslate(root){if(!root||!nativeLocales.has(lang))return;syncStatic(lang);const denied='script,style,noscript,textarea,input,code,pre,kbd,samp,.brand,.assistant-message.user,[aria-busy=true],[translate=no],#iveem-language-control,#iveem-language-note,#citation-text,[contenteditable=true],#municipio-sugestoes,#assistant-messages';const isDenied=el=>!el||el.closest(denied)||el.closest('option:not([value])');function node(n){if(isDenied(n.parentElement))return;const raw=n.nodeValue,r=saved.get(n);if(r&&raw===r.translated)return;const value=nativeText(raw,lang);if(value!==null&&value!==raw){saved.set(n,{original:raw,translated:value});n.nodeValue=value;}}if(root.nodeType===3){node(root);return;}if(root.nodeType!==1&&root.nodeType!==9)return;if(root.nodeType===1&&isDenied(root))return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);while(walker.nextNode())node(walker.currentNode);const elements=[...(root.nodeType===1?[root]:[]),...root.querySelectorAll('[aria-label],[placeholder],[title],[alt]')];for(const el of elements){if(el.closest('#iveem-language-control,#iveem-language-note,#assistant-messages,[translate=no]'))continue;for(const attr of ['aria-label','placeholder','title','alt']){const raw=el.getAttribute(attr);if(!raw)continue;const existing=nativeAttributes.get(el)?.[attr];if(existing&&raw===existing.translated)continue;const value=nativeText(raw,lang);if(value!==null&&value!==raw){const r=nativeAttributes.get(el)||{};r[attr]={original:raw,translated:value};nativeAttributes.set(el,r);el.setAttribute(attr,value);}}}}
-function startNative(){nativeTranslate(document.body);nativeObserver=new MutationObserver(()=>{if(nativeScheduled)return;nativeScheduled=true;queueMicrotask(()=>{nativeScheduled=false;if(!nativeObserver)return;for(const n of saved.keys())if(!n.isConnected)saved.delete(n);for(const el of nativeAttributes.keys())if(!el.isConnected)nativeAttributes.delete(el);nativeTranslate(document.body);});});nativeObserver.observe(document.body,{subtree:true,childList:true,characterData:true});}
+function nativeTranslate(root){if(!root||!nativeLocales.has(lang))return;const denied='script,style,noscript,textarea,input,code,pre,kbd,samp,.formula,.abbr-text,.brand,.assistant-message.user,[aria-busy=true],[translate=no],#iveem-language-control,#iveem-language-note,#citation-text,[contenteditable=true],#municipio-sugestoes,#assistant-messages';const isDenied=el=>!el||el.closest(denied)||el.closest('option:not([value])');function node(n){if(isDenied(n.parentElement))return;const raw=n.nodeValue,r=saved.get(n);if(r&&raw===r.translated)return;const value=nativeText(raw,lang);if(value!==null&&value!==raw){saved.set(n,{original:raw,translated:value});n.nodeValue=value;}}if(root.nodeType===3){node(root);return;}if(root.nodeType!==1&&root.nodeType!==9)return;if(root.nodeType===1&&isDenied(root))return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);while(walker.nextNode())node(walker.currentNode);const elements=[...(root.nodeType===1?[root]:[]),...root.querySelectorAll('[aria-label],[placeholder],[title],[alt]')];for(const el of elements){if(el.closest('#iveem-language-control,#iveem-language-note,#assistant-messages,.abbr-text,[translate=no]'))continue;for(const attr of ['aria-label','placeholder','title','alt']){const raw=el.getAttribute(attr);if(!raw)continue;const existing=nativeAttributes.get(el)?.[attr];if(existing&&raw===existing.translated)continue;const value=nativeText(raw,lang);if(value!==null&&value!==raw){const r=nativeAttributes.get(el)||{};r[attr]={original:raw,translated:value};nativeAttributes.set(el,r);el.setAttribute(attr,value);}}}}
+function startNative(){
+ nativeTranslate(document.body);
+ nativeObserver=new MutationObserver(records=>{
+  const changed=new Set();
+  for(const record of records){
+   if(record.type==="childList"){
+    for(const n of record.addedNodes)changed.add(n);
+   }else changed.add(record.target);
+  }
+  for(const n of saved.keys())if(!n.isConnected)saved.delete(n);
+  for(const el of nativeAttributes.keys())if(!el.isConnected)nativeAttributes.delete(el);
+  syncStatic(lang);
+  for(const n of changed)if(n.isConnected&&!changed.has(n.parentNode))nativeTranslate(n);
+ });
+ nativeObserver.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["aria-label","placeholder","title","alt","aria-busy"]});
+}
 function stopNative(){nativeObserver?.disconnect();nativeObserver=null;for(const [el,attrs] of nativeAttributes){if(!el.isConnected)continue;for(const [attr,r] of Object.entries(attrs))if(el.getAttribute(attr)===r.translated)el.setAttribute(attr,r.original);}nativeAttributes.clear();}
-function nativeNotice(){if(window.IVEEM_NATIVE_NOTICES?.[lang])return window.IVEEM_NATIVE_NOTICES[lang];return lang==="pt-PT"?"Adaptação inicial ao português europeu. Os textos científicos e resultados ainda não traduzidos mantêm a versão original em português do Brasil.":"English preview: navigation, introductory content and selected controls are translated. Some scientific text, results and Marie's replies remain in Portuguese. The Portuguese version is authoritative.";}
+function nativeNotice(){
+ return window.IVEEM_NATIVE_NOTICES?.[lang]||(lang==="pt-PT"
+  ?"Adaptação ao português europeu em revisão. Alguns trechos podem manter a redação original. A referência científica é a versão em português do Brasil."
+  :"Translation under review. Some passages may remain in Portuguese. The Brazilian Portuguese version is the scientific reference.");
+}
 
 function add(tag,txt,attrs={}){const el=document.createElement(tag);if(txt)el.textContent=txt;for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);return el;}
 function text(){const base=copy[primary(lang)]||copy.en,own=window.IVEEM_LANGUAGE_CONTROL_COPY?.[primary(lang)];return own?[...own,...base.slice(3)]:base;}
-function original(){stopNative();generation++;activationController?.abort();activationController=null;activating=false;capability="unchecked";observer?.disconnect();observer=null;clearTimeout(timer);pending.clear();running=false;for(const [n,r] of saved){if(n.isConnected&&n.nodeValue===r.translated)n.nodeValue=r.original;}saved.clear();cache.clear();syncStatic(source);engine?.destroy?.();reverse?.destroy?.();engine=reverse=null;reversePending=null;document.documentElement.lang="pt-BR";}
+function original(){stopNative();document.dispatchEvent(new CustomEvent("iveem:beforelanguagechange"));generation++;activationController?.abort();activationController=null;activating=false;capability="unchecked";observer?.disconnect();observer=null;clearTimeout(timer);pending.clear();running=false;for(const [n,r] of saved){if(n.isConnected&&n.nodeValue===r.translated)n.nodeValue=r.original;}saved.clear();cache.clear();syncStatic(source);engine?.destroy?.();reverse?.destroy?.();engine=reverse=null;reversePending=null;document.documentElement.lang="pt-BR";}
 function setNote(msg){if(msg&&primary(lang)==="en"&&!nativeLocales.has(lang))msg+=" Automatic translation is generic English; US/UK spelling is not guaranteed.";status.textContent=msg;note.hidden=!msg;status.lang=window.IVEEM_NATIVE_NOTICES?.[lang]||copy[primary(lang)]?lang:"en";status.dir=["ar","ur"].includes(lang)?"rtl":"auto";}
-function refresh(){document.title=lang===source?originalTitle:(nativeText(originalTitle,lang)??originalTitle);const c=text();summary.setAttribute("aria-label",c[0]+": "+languages[lang]);summary.title=c[0];summary.querySelector(".iveem-globe").style.display=pref==="auto"?"":"none";const flag=summary.querySelector(".iveem-flag");flag.hidden=pref==="auto";flag.textContent=pref==="auto"?"":flags[lang];summary.querySelector(".iveem-language-code").textContent=pref==="auto"?"AUTO":lang.toUpperCase();choice.value=pref;choice.setAttribute("aria-label",c[0]);choice.options[0].textContent="🌐 "+(window.IVEEM_NATIVE_AUTO?.[lang]||c[1]);applyButton.textContent=c[2];external.textContent=c[6]+" ↗";warning.textContent=c[7];applyButton.hidden=true;external.hidden=warning.hidden=true;const u=new URL("https://translate.google.com/translate");u.searchParams.set("sl","pt");u.searchParams.set("tl",lang==="zh"?"zh-CN":primary(lang));u.searchParams.set("u",location.origin+location.pathname);external.href=u.href;control.lang=copy[primary(lang)]||window.IVEEM_LANGUAGE_CONTROL_COPY?.[primary(lang)]?lang:"en";syncStatic(lang);if(lang===source)setNote("");else if(nativeLocales.has(lang))setNote(nativeNotice());}
+function refresh(){
+ document.documentElement.lang=lang;
+ const rtl=["ar","ur"].includes(lang);
+ for(const el of document.querySelectorAll("main, footer, #assistant-panel"))el.dir=rtl?"rtl":"ltr";
+ note.querySelector("button").setAttribute("aria-label",text()[0]);
+ document.title=lang===source?originalTitle:(nativeText(originalTitle,lang)??originalTitle);const c=text();summary.setAttribute("aria-label",c[0]+": "+languages[lang]);summary.title=c[0];summary.querySelector(".iveem-globe").style.display=pref==="auto"?"":"none";const flag=summary.querySelector(".iveem-flag");flag.hidden=pref==="auto";flag.textContent=pref==="auto"?"":flags[lang];summary.querySelector(".iveem-language-code").textContent=pref==="auto"?"AUTO":lang.toUpperCase();choice.value=pref;choice.setAttribute("aria-label",c[0]);choice.options[0].textContent="🌐 "+(window.IVEEM_NATIVE_AUTO?.[lang]||c[1]);applyButton.textContent=c[2];external.textContent=c[6]+" ↗";warning.textContent=c[7];applyButton.hidden=true;external.hidden=warning.hidden=true;const u=new URL("https://translate.google.com/translate");u.searchParams.set("sl","pt");u.searchParams.set("tl",lang==="zh"?"zh-CN":primary(lang));u.searchParams.set("u",location.origin+location.pathname);external.href=u.href;control.lang=copy[primary(lang)]||window.IVEEM_LANGUAGE_CONTROL_COPY?.[primary(lang)]?lang:"en";syncStatic(lang);if(lang===source)setNote("");else if(nativeLocales.has(lang))setNote(nativeNotice());}
 function valid(n){const p=n.parentElement,raw=n.nodeValue?.trim()||"",r=saved.get(n);return n.isConnected&&p&&!p.closest(excluded)&&!(r&&r.translated===n.nodeValue)&&nativeText(n.nodeValue,lang)===null&&/\p{L}{2}/u.test(raw)&&raw.length<=4000&&!/^(IVEEM|RAIS|IBGE|SICONFI|HHI|ECI|CNAE|CP|FF|BSOF|DEXT|Paraná|Lucas Luft|Marie)$/i.test(raw)&&!(window.IVEEM_CITIES||[]).some(x=>x[1]===raw)&&!/^https?:\/\/|^[\w.+-]+@[\w.-]+\.\w+$/.test(raw)&&!/^[A-Z0-9 .·/–−+()=²³%*-]{2,}$/.test(raw);}
 function enqueue(root){if(!root)return;if(root.nodeType===3){if(valid(root))pending.add(root);return;}if(root.nodeType!==1&&root.nodeType!==9)return;if(root.nodeType===1&&root.closest(excluded))return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);while(walker.nextNode())if(valid(walker.currentNode))pending.add(walker.currentNode);}
 function digits(s){return s.match(/\d+(?:[.,]\d+)*/g)||[];}
@@ -94,7 +185,7 @@ async function activate(gesture=false){
  finally{if(g===generation){activating=false;applyButton.disabled=false;activationController=null;}}
 }
 function select(next){original();pref=next;lang=next==="auto"?browser():next;try{localStorage.setItem(key,pref);}catch{}applyButton.disabled=false;refresh();control.open=false;if(lang!==source)void activate(true);document.dispatchEvent(new CustomEvent("iveem:languagechange",{detail:{locale:lang}}));}
-window.IVEEM_LANGUAGE={get current(){return primary(lang);},get locale(){return lang;},get active(){return Boolean(engine);},get capability(){return capability;},translateText(value,locale=lang){return locale===source?value:(nativeText(String(value),locale)??value);},async fromPortuguese(value){
+window.IVEEM_LANGUAGE={sourceText(node){const r=saved.get(node);return r&&r.translated===node.nodeValue?r.original:node.nodeValue;},get current(){return primary(lang);},get locale(){return lang;},get active(){return Boolean(engine);},get capability(){return capability;},translateText(value,locale=lang){return locale===source?value:(nativeText(String(value),locale)??value);},async fromPortuguese(value){
  const text=String(value),native=nativeText(text,lang);
  if(lang===source||primary(lang)==="pt")return native??text;
  if(native!==null&&native!==text)return native;

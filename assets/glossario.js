@@ -120,13 +120,25 @@
   ]
 };
  const roots=[document.getElementById("principal"),document.getElementById("assistant-messages")].filter(Boolean);
- const pattern=new RegExp("(?<![\\p{L}\\p{N}_])(?:"+Object.keys(terms).sort((a,b)=>b.length-a.length).join("|")+")(?![\\p{L}\\p{N}_])","gu");
- const blocked="a,button,label,summary,select,option,input,textarea,script,style,code,pre,svg,.formula,.abbr-tooltip,[contenteditable=true],[role=button],[role=option],[role=listbox],.chart-year-tooltip,.chart-year-live";
+ // Keep a complete source sentence for each decorated run, even after a language switch.
+ const originals=new WeakMap();
+ const tr=value=>window.IVEEM_LANGUAGE?.translateText(value)??value;
+ const label=term=>tr(term)+" — "+tr(terms[term][0]);
+ // A translated multi-word term may place the acronym last. Match the whole
+ // label first, including in scripts that do not separate words with spaces.
+ let pattern,labels;
+ function setTerms(){
+  labels=new Map(Object.keys(terms).map(term=>[tr(term),term]));
+  const names=[...labels.keys()].sort((a,b)=>b.length-a.length).map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
+  pattern=new RegExp("(?<![\\p{Script=Latin}0-9_])(?:"+names.join("|")+")(?![\\p{Script=Latin}0-9_])","gu");
+ }
+ setTerms();
+ const blocked="a,button,label,summary,.abbr-text,.assistant-message.user,[aria-busy=true],#citation-text,select,option,input,textarea,script,style,code,pre,svg,.formula,.abbr-tooltip,[contenteditable=true],[role=button],[role=option],[role=listbox],.chart-year-tooltip,.chart-year-live";
  const tooltip=document.createElement("div");tooltip.id="abbr-tooltip";tooltip.className="abbr-tooltip";tooltip.setAttribute("role","tooltip");tooltip.hidden=true;
  const heading=document.createElement("strong"),body=document.createElement("p");tooltip.append(heading,body);document.body.append(tooltip);
  let active=null,pinned=false,timer=null;
  function button(term,parent){
-  const b=document.createElement("button");b.type="button";b.className="abbr-help";b.dataset.term=term;b.textContent=term;b.setAttribute("aria-label",term+" — "+terms[term][0]+". Mostrar explicação");b.setAttribute("aria-expanded","false");
+  const b=document.createElement("button");b.type="button";b.className="abbr-help";b.dataset.term=term;b.textContent=tr(term);b.setAttribute("aria-label",label(term)+". "+tr("Mostrar explicação"));b.setAttribute("aria-expanded","false");
   // Repetições na tabela estadual não devem criar dezenas de paradas de Tab.
   // Os mesmos termos permanecem acessíveis pelo teclado nas legendas e nos filtros.
   if(parent.closest("#pr-table"))b.tabIndex=-1;
@@ -134,10 +146,20 @@
  }
  function decorate(text){
   const parent=text.parentElement;if(!parent||!parent.isConnected||parent.closest(blocked)||!roots.some(r=>r.contains(parent)))return;
-  const original=text.nodeValue||"";const matches=[...original.matchAll(pattern)];if(!matches.length)return;
+  const source=window.IVEEM_LANGUAGE?.sourceText(text)??text.nodeValue;
+  pattern.lastIndex=0;
+  if(!pattern.test(text.nodeValue))return;
+  pattern.lastIndex=0;
+  const display=parent.closest("#assistant-messages")?text.nodeValue:tr(source);
+  const matches=[...display.matchAll(pattern)];if(!matches.length)return;
   const fragment=document.createDocumentFragment();let start=0;
-  for(const m of matches){fragment.append(original.slice(start,m.index),button(m[0],parent));start=m.index+m[0].length;}
-  fragment.append(original.slice(start));text.replaceWith(fragment);
+  for(const m of matches){fragment.append(display.slice(start,m.index),button(labels.get(m[0]),parent));start=m.index+m[0].length;}
+  fragment.append(display.slice(start));
+  const span=document.createElement("span");
+  span.className="abbr-text";
+  span.append(fragment);
+  originals.set(span,source);
+  text.replaceWith(span);
  }
  function scan(node){
   if(node.nodeType===Node.TEXT_NODE){decorate(node);return;}
@@ -160,18 +182,28 @@
  function show(el,pin=false){
   cancel();const key=el.dataset.term;if(!terms[key])return;
   if(active===el){pinned=pinned||pin;place();return;}
-  hide();active=el;pinned=pin;heading.textContent=key+" — "+terms[key][0];body.textContent=terms[key][1];tooltip.hidden=false;
+  hide();active=el;pinned=pin;heading.textContent=label(key);body.textContent=tr(terms[key][1]);tooltip.dir=["ar","ur"].includes(window.IVEEM_LANGUAGE?.locale)?"rtl":"ltr";tooltip.hidden=false;
   if(el.tagName==="BUTTON"){el.setAttribute("aria-expanded","true");el.setAttribute("aria-describedby",tooltip.id);}
   place();
  }
  function target(node){const el=node instanceof Element?node.closest(".abbr-help, .chart-bar-name[data-term]"):null;return el&&terms[el.dataset.term]?el:null;}
  function deferHide(){cancel();timer=setTimeout(()=>{if(!pinned&&!tooltip.matches(":hover")&&!(active&&active.matches(":hover,:focus-visible")))hide();},140);}
- for(const root of roots)scan(root);
+ function scanAll(){setTerms();for(const root of roots)scan(root);}
+ // The language selector is mounted on DOMContentLoaded, after deferred scripts.
+ if(document.readyState==="complete")scanAll();
+ else document.addEventListener("DOMContentLoaded",scanAll,{once:true});
+ document.addEventListener("iveem:beforelanguagechange",()=>{
+  hide();
+  for(const span of document.querySelectorAll(".abbr-text")){
+   if(originals.has(span))span.replaceWith(originals.get(span));
+  }
+ });
+ document.addEventListener("iveem:languagechange",scanAll);
  const observer=new MutationObserver(records=>{
-  for(const record of records){if(record.type==="characterData")decorate(record.target);else for(const node of record.addedNodes)scan(node);}
+  for(const record of records){if(record.type==="characterData")decorate(record.target);else if(record.type==="attributes")scan(record.target);else for(const node of record.addedNodes)scan(node);}
   if(active&&!active.isConnected)hide();
  });
- for(const root of roots)observer.observe(root,{subtree:true,childList:true,characterData:true});
+ for(const root of roots)observer.observe(root,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["aria-busy"]});
  document.addEventListener("pointerover",e=>{const el=target(e.target);if(el&&e.pointerType!=="touch"&&!el.contains(e.relatedTarget)&&(!pinned||active===el))show(el);});
  document.addEventListener("pointerout",e=>{const el=target(e.target);if(el&&el===active&&!el.contains(e.relatedTarget)&&!tooltip.contains(e.relatedTarget))deferHide();});
  tooltip.addEventListener("pointerenter",cancel);tooltip.addEventListener("pointerleave",deferHide);

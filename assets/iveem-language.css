@@ -34,3 +34,19 @@
 .header .brand{flex:0 0 auto;gap:4px}
 .header .brand-map{width:30px}
 }
+
+/* Keep numeric axes and mathematical notation in their original direction. */
+main[dir="rtl"] :is(.formula, svg, .chart-area, .score-track, .score-labels, #citation-text) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+main[dir="rtl"] :is(input, select), #assistant-panel[dir="rtl"] textarea {
+  text-align: start;
+}
+/* The glossary wrapper is part of the sentence, even inside metric cards. */
+.focus-summary .abbr-text, .hero-metrics .abbr-text {
+  display: inline;
+  font: inherit;
+  color: inherit;
+  margin: 0;
+}
