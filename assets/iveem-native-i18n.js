@@ -16596,3 +16596,569 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "Lucas کی کتاب کہاں خرید سکتا ہوں؟"
   }
 });
+
+// Localized repertoire aliases M119–M128.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "uma cidade pobre pode ser pouco vulnerável estruturalmente?": [
+    "can a poor city have low structural vulnerability?",
+    "uma cidade pobre pode ser pouco vulnerável estruturalmente?"
+  ],
+  "pobreza e vulnerabilidade estrutural são sinônimos?": [
+    "are poverty and structural vulnerability synonymous?",
+    "pobreza e vulnerabilidade estrutural são sinónimos?"
+  ],
+  "como distinguir renda baixa de fragilidade estrutural?": [
+    "how to distinguish low income from structural fragility?",
+    "como distinguir baixo rendimento de fragilidade estrutural?"
+  ],
+  "renda das famílias e iveem medem a mesma coisa?": [
+    "do household income and IVEEM measure the same thing?",
+    "o rendimento das famílias e o IVEEM medem o mesmo?"
+  ],
+  "o índice separa choque e capacidade adaptativa?": [
+    "does the index distinguish shocks from adaptive capacity?",
+    "o índice distingue choque e capacidade adaptativa?"
+  ],
+  "sensibilidade econômica é igual a exposição?": [
+    "is economic sensitivity the same as exposure?",
+    "a sensibilidade económica é igual à exposição?"
+  ],
+  "capacidade de adaptação foi medida diretamente?": [
+    "was adaptive capacity measured directly?",
+    "a capacidade de adaptação foi medida directamente?"
+  ],
+  "quais aspectos do risco estrutural estão no iveem?": [
+    "which aspects of structural risk are in IVEEM?",
+    "que aspectos do risco estrutural estão no IVEEM?"
+  ],
+  "instabilidade histórica equivale a fragilidade estrutural?": [
+    "is historical instability equivalent to structural fragility?",
+    "a instabilidade histórica equivale à fragilidade estrutural?"
+  ],
+  "o iveem calcula variância do crescimento?": [
+    "does IVEEM calculate growth variance?",
+    "o IVEEM calcula a variância do crescimento?"
+  ],
+  "uma economia estável pode ter risco estrutural?": [
+    "can a stable economy have structural risk?",
+    "uma economia estável pode ter risco estrutural?"
+  ],
+  "vulnerabilidade é o desvio padrão do pib?": [
+    "is vulnerability the standard deviation of GDP?",
+    "a vulnerabilidade é o desvio-padrão do PIB?"
+  ],
+  "dimensões do iveem se contradizem e agora?": [
+    "what if IVEEM dimensions contradict each other?",
+    "as dimensões do IVEEM contradizem-se, e agora?"
+  ],
+  "cp cai e ff sobe como interpretar?": [
+    "CP falls and FF rises, how to interpret?",
+    "a CP desce e a FF sobe, como interpretar?"
+  ],
+  "um componente melhora e outro piora o que significa?": [
+    "one component improves and another worsens, what does it mean?",
+    "um componente melhora e outro piora, o que significa?"
+  ],
+  "como ler movimentos divergentes dos subíndices?": [
+    "how to read divergent movements of subindices?",
+    "como interpretar movimentos divergentes dos subíndices?"
+  ],
+  "posição relativa melhora sem progresso local?": [
+    "can relative position improve without local progress?",
+    "a posição relativa melhora sem progresso local?"
+  ],
+  "normalização relativa depende dos extremos?": [
+    "does relative normalization depend on extremes?",
+    "a normalização relativa depende dos extremos?"
+  ],
+  "meu município não mudou mas o escore mudou?": [
+    "my municipality did not change but its score did?",
+    "o meu município não mudou, mas a pontuação mudou?"
+  ],
+  "a referência min max interfere nas comparações?": [
+    "does the min-max reference affect comparisons?",
+    "a referência min-max interfere nas comparações?"
+  ],
+  "uma variação mínima no índice merece preocupação?": [
+    "is a tiny index change cause for concern?",
+    "uma variação mínima no índice merece preocupação?"
+  ],
+  "como avaliar relevância econômica da diferença de escores?": [
+    "how to assess the economic relevance of score differences?",
+    "como avaliar a relevância económica da diferença de pontuações?"
+  ],
+  "mudou só um pouquinho no iveem e agora?": [
+    "IVEEM changed only slightly, what now?",
+    "o IVEEM mudou só um pouco, e agora?"
+  ],
+  "alteração de escore garante mudança estrutural?": [
+    "does a score change guarantee structural change?",
+    "uma alteração da pontuação garante mudança estrutural?"
+  ],
+  "faz sentido comparar municípios de portes muito diferentes?": [
+    "does it make sense to compare municipalities of very different sizes?",
+    "faz sentido comparar municípios de dimensões muito diferentes?"
+  ],
+  "como considerar tamanho populacional ao ler o iveem?": [
+    "how to account for population size when reading IVEEM?",
+    "como considerar a dimensão populacional ao interpretar o IVEEM?"
+  ],
+  "comparação capital interior pelo índice é justa?": [
+    "is comparing the capital with inland municipalities using the index fair?",
+    "a comparação da capital com o interior pelo índice é justa?"
+  ],
+  "municípios pequenos precisam de referência própria?": [
+    "do small municipalities need their own benchmark?",
+    "os pequenos municípios precisam de uma referência própria?"
+  ],
+  "a média do paraná esconde diferenças locais?": [
+    "does the Paraná mean hide local differences?",
+    "a média do Paraná esconde diferenças locais?"
+  ],
+  "média municipal é igual à mediana?": [
+    "is the municipal mean equal to the median?",
+    "a média municipal é igual à mediana?"
+  ],
+  "a média estadual considera população?": [
+    "does the state mean account for population?",
+    "a média estadual considera a população?"
+  ],
+  "curitiba tem o mesmo peso que municípios pequenos na média?": [
+    "does Curitiba have the same weight as small municipalities in the mean?",
+    "Curitiba tem o mesmo peso que pequenos municípios na média?"
+  ],
+  "dimensões correlacionadas contam a mesma coisa duas vezes?": [
+    "do correlated dimensions count the same thing twice?",
+    "dimensões correlacionadas contam a mesma coisa duas vezes?"
+  ],
+  "redundância entre componentes do iveem": [
+    "redundancy among IVEEM components",
+    "redundância entre componentes do IVEEM"
+  ],
+  "como diagnosticar dupla contagem num índice?": [
+    "how to diagnose double counting in an index?",
+    "como diagnosticar a dupla contagem num índice?"
+  ],
+  "correlação entre pilares invalida o índice?": [
+    "does correlation between pillars invalidate the index?",
+    "a correlação entre pilares invalida o índice?"
+  ],
+  "peso igual significa contribuição igual à variância?": [
+    "do equal weights mean equal contributions to variance?",
+    "peso igual significa contribuição igual para a variância?"
+  ],
+  "como um pilar domina mesmo com peso de um quarto?": [
+    "how can a pillar dominate even with a weight of one quarter?",
+    "como pode um pilar dominar mesmo com peso de um quarto?"
+  ],
+  "dimensões têm a mesma importância estatística?": [
+    "do dimensions have the same statistical importance?",
+    "as dimensões têm a mesma importância estatística?"
+  ],
+  "variância e covariância afetam o peso efetivo?": [
+    "do variance and covariance affect effective weight?",
+    "a variância e a covariância afectam o peso efectivo?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "uma cidade pobre pode ser pouco vulnerável estruturalmente?": {
+    "es": "¿una ciudad pobre puede ser poco vulnerable estructuralmente?",
+    "fr": "une ville pauvre peut-elle être peu vulnérable structurellement ?",
+    "zh": "贫困城市的结构性脆弱性可能较低吗？",
+    "hi": "क्या गरीब नगर की संरचनात्मक भेद्यता कम हो सकती है?",
+    "ar": "هل يمكن أن تكون مدينة فقيرة قليلة الهشاشة الهيكلية؟",
+    "bn": "দরিদ্র শহরের কাঠামোগত ভঙ্গুরতা কি কম হতে পারে?",
+    "id": "bisakah kota miskin memiliki kerentanan struktural rendah?",
+    "ur": "کیا غریب شہر کی ساختی کمزوری کم ہو سکتی ہے؟"
+  },
+  "pobreza e vulnerabilidade estrutural são sinônimos?": {
+    "es": "¿pobreza y vulnerabilidad estructural son sinónimos?",
+    "fr": "pauvreté et vulnérabilité structurelle sont-elles synonymes ?",
+    "zh": "贫困与结构性脆弱性是同义词吗？",
+    "hi": "क्या गरीबी और संरचनात्मक भेद्यता समानार्थी हैं?",
+    "ar": "هل الفقر والهشاشة الهيكلية مترادفان؟",
+    "bn": "দারিদ্র্য ও কাঠামোগত ভঙ্গুরতা কি সমার্থক?",
+    "id": "apakah kemiskinan dan kerentanan struktural sinonim?",
+    "ur": "کیا غربت اور ساختی کمزوری مترادف ہیں؟"
+  },
+  "como distinguir renda baixa de fragilidade estrutural?": {
+    "es": "¿cómo distinguir ingresos bajos de fragilidad estructural?",
+    "fr": "comment distinguer faibles revenus et fragilité structurelle ?",
+    "zh": "如何区分低收入与结构性脆弱？",
+    "hi": "कम आय और संरचनात्मक कमजोरी में अंतर कैसे करें?",
+    "ar": "كيف نميز انخفاض الدخل عن الهشاشة الهيكلية؟",
+    "bn": "কম আয় ও কাঠামোগত ভঙ্গুরতা কীভাবে আলাদা করব?",
+    "id": "bagaimana membedakan pendapatan rendah dari kerentanan struktural?",
+    "ur": "کم آمدن اور ساختی کمزوری میں فرق کیسے کریں؟"
+  },
+  "renda das famílias e iveem medem a mesma coisa?": {
+    "es": "¿los ingresos familiares e IVEEM miden lo mismo?",
+    "fr": "le revenu des ménages et l’IVEEM mesurent-ils la même chose ?",
+    "zh": "家庭收入与IVEEM衡量同一事物吗？",
+    "hi": "क्या घरेलू आय और IVEEM एक ही चीज मापते हैं?",
+    "ar": "هل يقيس دخل الأسر وIVEEM الشيء نفسه؟",
+    "bn": "পরিবারের আয় ও IVEEM কি একই জিনিস মাপে?",
+    "id": "apakah pendapatan rumah tangga dan IVEEM mengukur hal sama?",
+    "ur": "کیا گھریلو آمدن اور IVEEM ایک ہی چیز ناپتے ہیں؟"
+  },
+  "o índice separa choque e capacidade adaptativa?": {
+    "es": "¿el índice distingue choque y capacidad adaptativa?",
+    "fr": "l’indice distingue-t-il choc et capacité d’adaptation ?",
+    "zh": "指数区分冲击与适应能力吗？",
+    "hi": "क्या सूचकांक आघात और अनुकूलन क्षमता में अंतर करता है?",
+    "ar": "هل يميز المؤشر الصدمة عن القدرة على التكيف؟",
+    "bn": "সূচক কি অভিঘাত ও অভিযোজন ক্ষমতা আলাদা করে?",
+    "id": "apakah indeks membedakan guncangan dan kapasitas adaptif?",
+    "ur": "کیا اشاریہ جھٹکے اور موافقت کی صلاحیت میں فرق کرتا ہے؟"
+  },
+  "sensibilidade econômica é igual a exposição?": {
+    "es": "¿la sensibilidad económica equivale a exposición?",
+    "fr": "la sensibilité économique équivaut-elle à l’exposition ?",
+    "zh": "经济敏感性等于暴露度吗？",
+    "hi": "क्या आर्थिक संवेदनशीलता जोखिम-संपर्क के समान है?",
+    "ar": "هل الحساسية الاقتصادية تساوي التعرض؟",
+    "bn": "অর্থনৈতিক সংবেদনশীলতা কি উন্মুক্ততার সমান?",
+    "id": "apakah sensitivitas ekonomi sama dengan paparan?",
+    "ur": "کیا معاشی حساسیت معرضیت کے برابر ہے؟"
+  },
+  "capacidade de adaptação foi medida diretamente?": {
+    "es": "¿se midió directamente la capacidad de adaptación?",
+    "fr": "la capacité d’adaptation a-t-elle été mesurée directement ?",
+    "zh": "是否直接衡量适应能力？",
+    "hi": "क्या अनुकूलन क्षमता सीधे मापी गई?",
+    "ar": "هل قيست القدرة على التكيف مباشرة؟",
+    "bn": "অভিযোজন ক্ষমতা কি সরাসরি মাপা হয়েছে?",
+    "id": "apakah kapasitas adaptasi diukur langsung?",
+    "ur": "کیا موافقت کی صلاحیت براہ راست ناپی گئی؟"
+  },
+  "quais aspectos do risco estrutural estão no iveem?": {
+    "es": "¿qué aspectos del riesgo estructural están en IVEEM?",
+    "fr": "quels aspects du risque structurel figurent dans l’IVEEM ?",
+    "zh": "IVEEM包含结构性风险的哪些方面？",
+    "hi": "IVEEM में संरचनात्मक जोखिम के कौन से पहलू हैं?",
+    "ar": "ما جوانب المخاطر الهيكلية في IVEEM؟",
+    "bn": "IVEEM-এ কাঠামোগত ঝুঁকির কোন দিক আছে?",
+    "id": "aspek risiko struktural apa yang ada dalam IVEEM?",
+    "ur": "IVEEM میں ساختی خطرے کے کون سے پہلو ہیں؟"
+  },
+  "instabilidade histórica equivale a fragilidade estrutural?": {
+    "es": "¿la inestabilidad histórica equivale a fragilidad estructural?",
+    "fr": "l’instabilité historique équivaut-elle à la fragilité structurelle ?",
+    "zh": "历史不稳定性等同于结构性脆弱吗？",
+    "hi": "क्या ऐतिहासिक अस्थिरता संरचनात्मक कमजोरी के समान है?",
+    "ar": "هل عدم الاستقرار التاريخي يعادل الهشاشة الهيكلية؟",
+    "bn": "ঐতিহাসিক অস্থিরতা কি কাঠামোগত ভঙ্গুরতার সমান?",
+    "id": "apakah ketidakstabilan historis setara kerentanan struktural?",
+    "ur": "کیا تاریخی عدم استحکام ساختی کمزوری کے برابر ہے؟"
+  },
+  "o iveem calcula variância do crescimento?": {
+    "es": "¿IVEEM calcula la varianza del crecimiento?",
+    "fr": "l’IVEEM calcule-t-il la variance de la croissance ?",
+    "zh": "IVEEM计算增长方差吗？",
+    "hi": "क्या IVEEM वृद्धि का प्रसरण गणना करता है?",
+    "ar": "هل يحسب IVEEM تباين النمو؟",
+    "bn": "IVEEM কি প্রবৃদ্ধির ভেদাঙ্ক গণনা করে?",
+    "id": "apakah IVEEM menghitung varians pertumbuhan?",
+    "ur": "کیا IVEEM نمو کا واریئنس حساب کرتا ہے؟"
+  },
+  "uma economia estável pode ter risco estrutural?": {
+    "es": "¿una economía estable puede tener riesgo estructural?",
+    "fr": "une économie stable peut-elle présenter un risque structurel ?",
+    "zh": "稳定经济可能存在结构性风险吗？",
+    "hi": "क्या स्थिर अर्थव्यवस्था में संरचनात्मक जोखिम हो सकता है?",
+    "ar": "هل يمكن أن ينطوي اقتصاد مستقر على مخاطر هيكلية؟",
+    "bn": "স্থিতিশীল অর্থনীতিতে কি কাঠামোগত ঝুঁকি থাকতে পারে?",
+    "id": "bisakah ekonomi stabil memiliki risiko struktural?",
+    "ur": "کیا مستحکم معیشت میں ساختی خطرہ ہو سکتا ہے؟"
+  },
+  "vulnerabilidade é o desvio padrão do pib?": {
+    "es": "¿la vulnerabilidad es la desviación estándar del PIB?",
+    "fr": "la vulnérabilité est-elle l’écart-type du PIB ?",
+    "zh": "脆弱性就是GDP标准差吗？",
+    "hi": "क्या भेद्यता GDP का मानक विचलन है?",
+    "ar": "هل الهشاشة هي الانحراف المعياري للناتج المحلي؟",
+    "bn": "ভঙ্গুরতা কি GDP-এর মানক বিচ্যুতি?",
+    "id": "apakah kerentanan adalah simpangan baku PDB?",
+    "ur": "کیا کمزوری GDP کا معیاری انحراف ہے؟"
+  },
+  "dimensões do iveem se contradizem e agora?": {
+    "es": "¿qué pasa si las dimensiones de IVEEM se contradicen?",
+    "fr": "que faire si les dimensions de l’IVEEM se contredisent ?",
+    "zh": "IVEEM各维度相互矛盾怎么办？",
+    "hi": "IVEEM के आयाम एक-दूसरे से विरोध करें तो क्या करें?",
+    "ar": "ماذا إذا تعارضت أبعاد IVEEM؟",
+    "bn": "IVEEM-এর মাত্রাগুলি পরস্পরবিরোধী হলে কী করব?",
+    "id": "bagaimana jika dimensi IVEEM saling bertentangan?",
+    "ur": "اگر IVEEM کے ابعاد متضاد ہوں تو کیا کریں؟"
+  },
+  "cp cai e ff sobe como interpretar?": {
+    "es": "CP cae y FF sube, ¿cómo interpretar?",
+    "fr": "CP baisse et FF augmente, comment interpréter ?",
+    "zh": "CP下降而FF上升，如何解读？",
+    "hi": "CP गिरता और FF बढ़ता है, कैसे समझें?",
+    "ar": "ينخفض CP ويرتفع FF، كيف نفسر؟",
+    "bn": "CP কমে ও FF বাড়ে, কীভাবে ব্যাখ্যা করব?",
+    "id": "CP turun dan FF naik, bagaimana menafsirkannya?",
+    "ur": "CP گرتا اور FF بڑھتا ہے، کیسے سمجھیں؟"
+  },
+  "um componente melhora e outro piora o que significa?": {
+    "es": "un componente mejora y otro empeora, ¿qué significa?",
+    "fr": "une composante s’améliore et une autre se détériore, que signifie cela ?",
+    "zh": "一个组成部分改善另一个恶化意味着什么？",
+    "hi": "एक घटक सुधरता और दूसरा बिगड़ता है, क्या अर्थ है?",
+    "ar": "يتحسن مكون ويسوء آخر، ماذا يعني ذلك؟",
+    "bn": "এক উপাদান উন্নত ও অন্যটি খারাপ হলে অর্থ কী?",
+    "id": "satu komponen membaik dan lainnya memburuk, apa artinya?",
+    "ur": "ایک جز بہتر اور دوسرا خراب ہو، کیا مطلب ہے؟"
+  },
+  "como ler movimentos divergentes dos subíndices?": {
+    "es": "¿cómo interpretar movimientos divergentes de los subíndices?",
+    "fr": "comment lire les mouvements divergents des sous-indices ?",
+    "zh": "如何解读子指数的分化变化？",
+    "hi": "उपसूचकांकों की विपरीत चाल कैसे समझें?",
+    "ar": "كيف نفسر التحركات المتباينة للمؤشرات الفرعية؟",
+    "bn": "উপসূচকের ভিন্নমুখী পরিবর্তন কীভাবে বুঝব?",
+    "id": "bagaimana membaca pergerakan subindeks yang berbeda arah?",
+    "ur": "ذیلی اشاریوں کی مختلف سمتوں کو کیسے سمجھیں؟"
+  },
+  "posição relativa melhora sem progresso local?": {
+    "es": "¿la posición relativa mejora sin progreso local?",
+    "fr": "la position relative s’améliore-t-elle sans progrès local ?",
+    "zh": "相对排名能在本地无进步时改善吗？",
+    "hi": "क्या स्थानीय प्रगति बिना सापेक्ष स्थान सुधर सकता है?",
+    "ar": "هل يتحسن الموقع النسبي دون تقدم محلي؟",
+    "bn": "স্থানীয় উন্নতি ছাড়াই কি আপেক্ষিক অবস্থান ভালো হয়?",
+    "id": "bisakah posisi relatif membaik tanpa kemajuan lokal?",
+    "ur": "کیا مقامی ترقی کے بغیر نسبتی مقام بہتر ہوتا ہے؟"
+  },
+  "normalização relativa depende dos extremos?": {
+    "es": "¿la normalización relativa depende de los extremos?",
+    "fr": "la normalisation relative dépend-elle des extrêmes ?",
+    "zh": "相对标准化取决于极值吗？",
+    "hi": "क्या सापेक्ष सामान्यीकरण चरम मानों पर निर्भर है?",
+    "ar": "هل يعتمد التطبيع النسبي على القيم القصوى؟",
+    "bn": "আপেক্ষিক স্বাভাবিকীকরণ কি চরম মানের ওপর নির্ভর করে?",
+    "id": "apakah normalisasi relatif bergantung pada nilai ekstrem?",
+    "ur": "کیا نسبتی نارملائزیشن انتہائی اقدار پر منحصر ہے؟"
+  },
+  "meu município não mudou mas o escore mudou?": {
+    "es": "¿mi municipio no cambió pero cambió su puntuación?",
+    "fr": "ma commune n’a pas changé mais son score a changé ?",
+    "zh": "我的市镇没变但得分变了？",
+    "hi": "मेरी नगरपालिका नहीं बदली लेकिन स्कोर बदल गया?",
+    "ar": "لم تتغير بلديتي لكن درجتها تغيرت؟",
+    "bn": "আমার পৌরসভা বদলায়নি কিন্তু স্কোর বদলেছে?",
+    "id": "munisipalitas saya tidak berubah tetapi skornya berubah?",
+    "ur": "میری بلدیہ نہیں بدلی مگر اسکور بدل گیا؟"
+  },
+  "a referência min max interfere nas comparações?": {
+    "es": "¿la referencia min-max afecta las comparaciones?",
+    "fr": "la référence min-max affecte-t-elle les comparaisons ?",
+    "zh": "最小最大参考值会影响比较吗？",
+    "hi": "क्या min-max संदर्भ तुलनाओं को प्रभावित करता है?",
+    "ar": "هل يؤثر مرجع min-max في المقارنات؟",
+    "bn": "min-max রেফারেন্স কি তুলনাকে প্রভাবিত করে?",
+    "id": "apakah referensi min-max memengaruhi perbandingan?",
+    "ur": "کیا min-max حوالہ موازنے کو متاثر کرتا ہے؟"
+  },
+  "uma variação mínima no índice merece preocupação?": {
+    "es": "¿una variación mínima del índice merece preocupación?",
+    "fr": "une variation minime de l’indice est-elle préoccupante ?",
+    "zh": "指数微小变化值得担忧吗？",
+    "hi": "क्या सूचकांक में बहुत छोटा बदलाव चिंता का कारण है?",
+    "ar": "هل يستدعي تغير طفيف في المؤشر القلق؟",
+    "bn": "সূচকের অতি সামান্য পরিবর্তন কি উদ্বেগের কারণ?",
+    "id": "apakah perubahan indeks sangat kecil perlu dikhawatirkan?",
+    "ur": "کیا اشاریے کی معمولی تبدیلی تشویش کا باعث ہے؟"
+  },
+  "como avaliar relevância econômica da diferença de escores?": {
+    "es": "¿cómo evaluar la relevancia económica de la diferencia de puntuaciones?",
+    "fr": "comment évaluer la pertinence économique des écarts de scores ?",
+    "zh": "如何评估得分差异的经济意义？",
+    "hi": "स्कोर अंतर का आर्थिक महत्व कैसे आँकें?",
+    "ar": "كيف نقيم الأهمية الاقتصادية لفروق الدرجات؟",
+    "bn": "স্কোর পার্থক্যের অর্থনৈতিক গুরুত্ব কীভাবে মূল্যায়ন করব?",
+    "id": "bagaimana menilai relevansi ekonomi selisih skor?",
+    "ur": "اسکور کے فرق کی معاشی اہمیت کیسے جانچیں؟"
+  },
+  "mudou só um pouquinho no iveem e agora?": {
+    "es": "IVEEM cambió solo un poco, ¿y ahora?",
+    "fr": "l’IVEEM n’a que légèrement changé, et maintenant ?",
+    "zh": "IVEEM仅略有变化，怎么办？",
+    "hi": "IVEEM थोड़ा ही बदला, अब क्या करें?",
+    "ar": "تغير IVEEM قليلاً فقط، ماذا الآن؟",
+    "bn": "IVEEM সামান্য বদলেছে, এখন কী করব?",
+    "id": "IVEEM hanya berubah sedikit, lalu bagaimana?",
+    "ur": "IVEEM ذرا سا بدلا، اب کیا کریں؟"
+  },
+  "alteração de escore garante mudança estrutural?": {
+    "es": "¿un cambio de puntuación garantiza cambio estructural?",
+    "fr": "un changement de score garantit-il un changement structurel ?",
+    "zh": "得分变化保证结构性变化吗？",
+    "hi": "क्या स्कोर बदलाव संरचनात्मक बदलाव की गारंटी है?",
+    "ar": "هل يضمن تغير الدرجة تغيراً هيكلياً؟",
+    "bn": "স্কোর পরিবর্তন কি কাঠামোগত পরিবর্তন নিশ্চিত করে?",
+    "id": "apakah perubahan skor menjamin perubahan struktural?",
+    "ur": "کیا اسکور کی تبدیلی ساختی تبدیلی کی ضمانت ہے؟"
+  },
+  "faz sentido comparar municípios de portes muito diferentes?": {
+    "es": "¿tiene sentido comparar municipios de tamaños muy diferentes?",
+    "fr": "est-il pertinent de comparer des communes de tailles très différentes ?",
+    "zh": "比较规模差异很大的市镇有意义吗？",
+    "hi": "बहुत अलग आकार की नगरपालिकाओं की तुलना उचित है?",
+    "ar": "هل من المنطقي مقارنة بلديات مختلفة جداً في الحجم؟",
+    "bn": "খুব ভিন্ন আকারের পৌরসভা তুলনা করা কি যুক্তিযুক্ত?",
+    "id": "apakah masuk akal membandingkan munisipalitas berukuran sangat berbeda?",
+    "ur": "کیا بہت مختلف حجم کی بلدیات کا موازنہ مناسب ہے؟"
+  },
+  "como considerar tamanho populacional ao ler o iveem?": {
+    "es": "¿cómo considerar el tamaño poblacional al interpretar IVEEM?",
+    "fr": "comment tenir compte de la taille de la population en lisant l’IVEEM ?",
+    "zh": "解读IVEEM时如何考虑人口规模？",
+    "hi": "IVEEM पढ़ते समय जनसंख्या आकार कैसे ध्यान में रखें?",
+    "ar": "كيف نراعي حجم السكان عند قراءة IVEEM؟",
+    "bn": "IVEEM পড়ার সময় জনসংখ্যার আকার কীভাবে বিবেচনা করব?",
+    "id": "bagaimana mempertimbangkan ukuran populasi saat membaca IVEEM?",
+    "ur": "IVEEM سمجھتے وقت آبادی کا حجم کیسے مدنظر رکھیں؟"
+  },
+  "comparação capital interior pelo índice é justa?": {
+    "es": "¿es justa la comparación entre la capital y el interior mediante el índice?",
+    "fr": "comparer la capitale à l’intérieur de l’État avec l’indice est-il équitable ?",
+    "zh": "用指数比较州首府与内陆市镇公平吗？",
+    "hi": "सूचकांक से राजधानी और अंदरूनी नगरों की तुलना उचित है?",
+    "ar": "هل مقارنة العاصمة بالبلديات الداخلية عبر المؤشر عادلة؟",
+    "bn": "সূচক দিয়ে রাজধানী ও অভ্যন্তরীণ পৌরসভা তুলনা কি ন্যায্য?",
+    "id": "apakah perbandingan ibu kota dan wilayah pedalaman dengan indeks adil?",
+    "ur": "کیا اشاریے سے دارالحکومت اور اندرونی علاقوں کا موازنہ منصفانہ ہے؟"
+  },
+  "municípios pequenos precisam de referência própria?": {
+    "es": "¿los municipios pequeños necesitan su propia referencia?",
+    "fr": "les petites communes ont-elles besoin de leur propre référence ?",
+    "zh": "小市镇需要独立基准吗？",
+    "hi": "क्या छोटी नगरपालिकाओं को अपना बेंचमार्क चाहिए?",
+    "ar": "هل تحتاج البلديات الصغيرة إلى مرجع خاص بها؟",
+    "bn": "ছোট পৌরসভার কি নিজস্ব রেফারেন্স দরকার?",
+    "id": "apakah munisipalitas kecil memerlukan acuan tersendiri?",
+    "ur": "کیا چھوٹی بلدیات کو اپنا معیار درکار ہے؟"
+  },
+  "a média do paraná esconde diferenças locais?": {
+    "es": "¿la media de Paraná oculta diferencias locales?",
+    "fr": "la moyenne du Paraná masque-t-elle les différences locales ?",
+    "zh": "Paraná平均值掩盖地方差异吗？",
+    "hi": "क्या Paraná का औसत स्थानीय अंतर छिपाता है?",
+    "ar": "هل يخفي متوسط Paraná الفروق المحلية؟",
+    "bn": "Paraná-র গড় কি স্থানীয় পার্থক্য আড়াল করে?",
+    "id": "apakah rata-rata Paraná menyembunyikan perbedaan lokal?",
+    "ur": "کیا Paraná کا اوسط مقامی فرق چھپاتا ہے؟"
+  },
+  "média municipal é igual à mediana?": {
+    "es": "¿la media municipal es igual a la mediana?",
+    "fr": "la moyenne municipale est-elle égale à la médiane ?",
+    "zh": "市镇均值等于中位数吗？",
+    "hi": "क्या नगरपालिका औसत माध्यिका के बराबर है?",
+    "ar": "هل المتوسط البلدي يساوي الوسيط؟",
+    "bn": "পৌর গড় কি মধ্যকের সমান?",
+    "id": "apakah rata-rata munisipal sama dengan median?",
+    "ur": "کیا بلدیاتی اوسط میڈین کے برابر ہے؟"
+  },
+  "a média estadual considera população?": {
+    "es": "¿la media estatal considera la población?",
+    "fr": "la moyenne de l’État tient-elle compte de la population ?",
+    "zh": "州平均值考虑人口吗？",
+    "hi": "क्या राज्य औसत जनसंख्या ध्यान में रखता है?",
+    "ar": "هل يراعي متوسط الولاية عدد السكان؟",
+    "bn": "রাজ্যের গড় কি জনসংখ্যা বিবেচনা করে?",
+    "id": "apakah rata-rata negara bagian memperhitungkan populasi?",
+    "ur": "کیا ریاستی اوسط آبادی کو مدنظر رکھتا ہے؟"
+  },
+  "curitiba tem o mesmo peso que municípios pequenos na média?": {
+    "es": "¿Curitiba tiene el mismo peso que municipios pequeños en la media?",
+    "fr": "Curitiba a-t-elle le même poids que les petites communes dans la moyenne ?",
+    "zh": "Curitiba在平均值中的权重与小市镇相同吗？",
+    "hi": "क्या औसत में Curitiba का भार छोटी नगरपालिकाओं के बराबर है?",
+    "ar": "هل وزن Curitiba في المتوسط مساوٍ لوزن البلديات الصغيرة؟",
+    "bn": "গড়ে Curitiba ও ছোট পৌরসভার ওজন কি সমান?",
+    "id": "apakah Curitiba berbobot sama dengan munisipalitas kecil dalam rata-rata?",
+    "ur": "کیا اوسط میں Curitiba کا وزن چھوٹی بلدیات کے برابر ہے؟"
+  },
+  "dimensões correlacionadas contam a mesma coisa duas vezes?": {
+    "es": "¿las dimensiones correlacionadas cuentan lo mismo dos veces?",
+    "fr": "des dimensions corrélées comptent-elles deux fois la même chose ?",
+    "zh": "相关维度会重复计算吗？",
+    "hi": "क्या सहसंबद्ध आयाम एक चीज दो बार गिनते हैं?",
+    "ar": "هل تحسب الأبعاد المترابطة الشيء نفسه مرتين؟",
+    "bn": "সহসম্পর্কিত মাত্রা কি একই জিনিস দুবার গোনে?",
+    "id": "apakah dimensi berkorelasi menghitung hal yang sama dua kali?",
+    "ur": "کیا مربوط ابعاد ایک چیز دو بار گنتے ہیں؟"
+  },
+  "redundância entre componentes do iveem": {
+    "es": "redundancia entre componentes de IVEEM",
+    "fr": "redondance entre composantes de l’IVEEM",
+    "zh": "IVEEM组成部分的冗余",
+    "hi": "IVEEM घटकों में पुनरावृत्ति",
+    "ar": "التكرار بين مكونات IVEEM",
+    "bn": "IVEEM উপাদানের পুনরাবৃত্তি",
+    "id": "redundansi antar komponen IVEEM",
+    "ur": "IVEEM اجزا میں تکرار"
+  },
+  "como diagnosticar dupla contagem num índice?": {
+    "es": "¿cómo diagnosticar el doble conteo en un índice?",
+    "fr": "comment diagnostiquer un double comptage dans un indice ?",
+    "zh": "如何诊断指数中的重复计数？",
+    "hi": "सूचकांक में दोहरी गणना कैसे पहचानें?",
+    "ar": "كيف نشخص العد المزدوج في مؤشر؟",
+    "bn": "সূচকে দ্বিগুণ গণনা কীভাবে শনাক্ত করব?",
+    "id": "bagaimana mendiagnosis penghitungan ganda dalam indeks?",
+    "ur": "اشاریے میں دوہری گنتی کیسے پہچانیں؟"
+  },
+  "correlação entre pilares invalida o índice?": {
+    "es": "¿la correlación entre pilares invalida el índice?",
+    "fr": "la corrélation entre piliers invalide-t-elle l’indice ?",
+    "zh": "支柱间相关性会使指数无效吗？",
+    "hi": "क्या स्तंभों का सहसंबंध सूचकांक अमान्य करता है?",
+    "ar": "هل يبطل الارتباط بين الأركان المؤشر؟",
+    "bn": "স্তম্ভের সহসম্পর্ক কি সূচককে অবৈধ করে?",
+    "id": "apakah korelasi antarpilar membatalkan indeks?",
+    "ur": "کیا ستونوں کا ارتباط اشاریہ باطل کرتا ہے؟"
+  },
+  "peso igual significa contribuição igual à variância?": {
+    "es": "¿peso igual significa contribución igual a la varianza?",
+    "fr": "un poids égal signifie-t-il une contribution égale à la variance ?",
+    "zh": "等权重意味着对方差贡献相等吗？",
+    "hi": "क्या समान भार का अर्थ प्रसरण में समान योगदान है?",
+    "ar": "هل يعني الوزن المتساوي مساهمة متساوية في التباين؟",
+    "bn": "সমান ওজন কি ভেদাঙ্কে সমান অবদান বোঝায়?",
+    "id": "apakah bobot sama berarti kontribusi varians sama?",
+    "ur": "کیا برابر وزن واریئنس میں برابر حصہ ہے؟"
+  },
+  "como um pilar domina mesmo com peso de um quarto?": {
+    "es": "¿cómo domina un pilar aun con peso de un cuarto?",
+    "fr": "comment un pilier peut-il dominer avec un poids d’un quart ?",
+    "zh": "一个支柱权重只有四分之一为何仍会主导？",
+    "hi": "एक स्तंभ एक चौथाई भार के बावजूद कैसे हावी होता है?",
+    "ar": "كيف يهيمن ركن رغم أن وزنه ربع؟",
+    "bn": "এক-চতুর্থাংশ ওজনেও একটি স্তম্ভ কীভাবে প্রাধান্য পায়?",
+    "id": "bagaimana satu pilar mendominasi meski bobotnya seperempat?",
+    "ur": "ایک ستون چوتھائی وزن کے باوجود کیسے غالب آتا ہے؟"
+  },
+  "dimensões têm a mesma importância estatística?": {
+    "es": "¿las dimensiones tienen la misma importancia estadística?",
+    "fr": "les dimensions ont-elles la même importance statistique ?",
+    "zh": "各维度统计重要性相同吗？",
+    "hi": "क्या आयामों का सांख्यिकीय महत्व समान है?",
+    "ar": "هل للأبعاد الأهمية الإحصائية نفسها؟",
+    "bn": "মাত্রাগুলির পরিসংখ্যানগত গুরুত্ব কি সমান?",
+    "id": "apakah dimensi memiliki kepentingan statistik yang sama?",
+    "ur": "کیا ابعاد کی شماریاتی اہمیت برابر ہے؟"
+  },
+  "variância e covariância afetam o peso efetivo?": {
+    "es": "¿la varianza y la covarianza afectan el peso efectivo?",
+    "fr": "variance et covariance affectent-elles le poids effectif ?",
+    "zh": "方差和协方差影响实际权重吗？",
+    "hi": "क्या प्रसरण और सहप्रसरण प्रभावी भार प्रभावित करते हैं?",
+    "ar": "هل يؤثر التباين والتغاير في الوزن الفعلي؟",
+    "bn": "ভেদাঙ্ক ও সহভেদাঙ্ক কি কার্যকর ওজন প্রভাবিত করে?",
+    "id": "apakah varians dan kovarians memengaruhi bobot efektif?",
+    "ur": "کیا واریئنس اور مشترکہ تغیر مؤثر وزن کو متاثر کرتے ہیں؟"
+  }
+});
