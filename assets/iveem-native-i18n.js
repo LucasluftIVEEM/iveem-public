@@ -11436,3 +11436,765 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "Frenken Imbs Wacziarg Guillaumont"
   }
 });
+
+// Localized defense aliases B01–B20.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "resultado principal": [
+    "main result",
+    "resultado principal"
+  ],
+  "conclusao do tcc": [
+    "thesis conclusion",
+    "conclusão da monografia"
+  ],
+  "qual foi o resultado da pesquisa": [
+    "what was the research result",
+    "qual foi o resultado da investigação"
+  ],
+  "o que o iveem mede": [
+    "what does IVEEM measure",
+    "o que mede o IVEEM"
+  ],
+  "o que esse indice mede": [
+    "what does this index measure",
+    "o que mede este índice"
+  ],
+  "utilidade do iveem": [
+    "usefulness of IVEEM",
+    "utilidade do IVEEM"
+  ],
+  "para que serve o indice": [
+    "what is the index for",
+    "para que serve o índice"
+  ],
+  "o que o iveem nao permite concluir": [
+    "what cannot be concluded from IVEEM",
+    "o que o IVEEM não permite concluir"
+  ],
+  "contribuicao a literatura": [
+    "contribution to the literature",
+    "contribuição para a literatura"
+  ],
+  "contribuicao cientifica": [
+    "scientific contribution",
+    "contribuição científica"
+  ],
+  "por que quatro dimensoes": [
+    "why four dimensions",
+    "porquê quatro dimensões"
+  ],
+  "por que quatro pilares": [
+    "why four pillars",
+    "porquê quatro pilares"
+  ],
+  "por que pesos iguais": [
+    "why equal weights",
+    "porquê pesos iguais"
+  ],
+  "por que 25 por cento": [
+    "why 25 percent",
+    "porquê 25 por cento"
+  ],
+  "por que 25%": [
+    "why 25%",
+    "porquê 25%"
+  ],
+  "resultado continuo nao significativo": [
+    "nonsignificant continuous result",
+    "resultado contínuo não significativo"
+  ],
+  "magnitude das perdas": [
+    "magnitude of losses",
+    "magnitude das perdas"
+  ],
+  "correlacao nas crises": [
+    "correlation during crises",
+    "correlação nas crises"
+  ],
+  "perdas e recuperacao": [
+    "losses and recovery",
+    "perdas e recuperação"
+  ],
+  "recuperacao apos crises": [
+    "recovery after crises",
+    "recuperação após crises"
+  ],
+  "cp isolada versus iveem": [
+    "CP alone versus IVEEM",
+    "CP isolada versus IVEEM"
+  ],
+  "hhi sozinho": [
+    "HHI alone",
+    "HHI isolado"
+  ],
+  "cp sozinha": [
+    "CP on its own",
+    "CP por si só"
+  ],
+  "Se a concentração produtiva, medida por CP/HHI, discrimina resultados adversos quase tão bem quanto o IVEEM, por que construir um índice composto?": [
+    "If productive concentration measured by CP/HHI discriminates adverse outcomes almost as well as IVEEM, why construct a composite index?",
+    "Se a concentração produtiva, medida por CP/HHI, discrimina resultados adversos quase tão bem como o IVEEM, porquê construir um índice composto?"
+  ],
+  "principal limitacao": [
+    "main limitation",
+    "principal limitação"
+  ],
+  "limitacoes do iveem": [
+    "limitations of IVEEM",
+    "limitações do IVEEM"
+  ],
+  "associacao nao e causalidade": [
+    "association is not causality",
+    "associação não é causalidade"
+  ],
+  "causa perda de emprego": [
+    "causes job losses",
+    "causa perda de emprego"
+  ],
+  "validade do construto": [
+    "construct validity",
+    "validade do constructo"
+  ],
+  "validade conceitual": [
+    "conceptual validity",
+    "validade conceptual"
+  ],
+  "originalidade do iveem": [
+    "originality of IVEEM",
+    "originalidade do IVEEM"
+  ],
+  "inovacao do indice": [
+    "innovation of the index",
+    "inovação do índice"
+  ],
+  "uso em politicas publicas": [
+    "use in public policy",
+    "uso em políticas públicas"
+  ],
+  "como usar o iveem em politicas publicas": [
+    "how to use IVEEM in public policy",
+    "como utilizar o IVEEM em políticas públicas"
+  ],
+  "replicabilidade": [
+    "replicability",
+    "replicabilidade"
+  ],
+  "reprodutibilidade": [
+    "reproducibility",
+    "reprodutibilidade"
+  ],
+  "vulnerabilidade e resiliencia": [
+    "vulnerability and resilience",
+    "vulnerabilidade e resiliência"
+  ],
+  "diferenca entre vulnerabilidade e resiliencia": [
+    "difference between vulnerability and resilience",
+    "diferença entre vulnerabilidade e resiliência"
+  ],
+  "defesa metodologica": [
+    "methodological defense",
+    "defesa metodológica"
+  ],
+  "rigor metodologico": [
+    "methodological rigor",
+    "rigor metodológico"
+  ],
+  "diversificacao versus especializacao": [
+    "diversification versus specialization",
+    "diversificação versus especialização"
+  ],
+  "diversificar sempre e melhor": [
+    "is diversifying always better",
+    "diversificar é sempre melhor"
+  ],
+  "diferenca para idhm e ifdm": [
+    "difference from IDHM and IFDM",
+    "diferença face ao IDHM e IFDM"
+  ],
+  "diferenca entre iveem e firjan": [
+    "difference between IVEEM and Firjan",
+    "diferença entre IVEEM e Firjan"
+  ],
+  "iveem vs ifdm": [
+    "IVEEM vs IFDM",
+    "IVEEM vs IFDM"
+  ],
+  "iveem e idhm": [
+    "IVEEM and IDHM",
+    "IVEEM e IDHM"
+  ],
+  "outros indices compostos": [
+    "other composite indices",
+    "outros índices compostos"
+  ],
+  "qual a diferenca do iveem para o ifdm": [
+    "how does IVEEM differ from IFDM",
+    "qual a diferença do IVEEM face ao IFDM"
+  ],
+  "oque esse indice tem de diferente para os outros indices compostos tipo o firjam": [
+    "how is this index different from other composite indices such as Firjan",
+    "o que distingue este índice de outros índices compostos como o Firjan"
+  ],
+  "Como sabemos que o IVEEM não é apenas outro índice de desenvolvimento?": [
+    "How do we know IVEEM is not merely another development index?",
+    "Como sabemos que o IVEEM não é apenas mais um índice de desenvolvimento?"
+  ],
+  "o iveem e diferente do firjan": [
+    "is IVEEM different from Firjan",
+    "o IVEEM é diferente do Firjan"
+  ],
+  "qual o diferencial do iveem em relacao ao ifdm": [
+    "what sets IVEEM apart from IFDM",
+    "o que distingue o IVEEM do IFDM"
+  ],
+  "exemplo saquarema": [
+    "Saquarema example",
+    "exemplo de Saquarema"
+  ],
+  "pib per capita saquarema": [
+    "GDP per capita Saquarema",
+    "PIB per capita de Saquarema"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "resultado principal": {
+    "es": "resultado principal",
+    "fr": "résultat principal",
+    "zh": "主要结果",
+    "hi": "मुख्य परिणाम",
+    "ar": "النتيجة الرئيسية",
+    "bn": "প্রধান ফল",
+    "id": "hasil utama",
+    "ur": "اہم نتیجہ"
+  },
+  "conclusao do tcc": {
+    "es": "conclusión de la tesis",
+    "fr": "conclusion du mémoire",
+    "zh": "论文结论",
+    "hi": "शोध-प्रबंध का निष्कर्ष",
+    "ar": "خلاصة الرسالة",
+    "bn": "গবেষণাপত্রের উপসংহার",
+    "id": "kesimpulan skripsi",
+    "ur": "مقالے کا نتیجہ"
+  },
+  "qual foi o resultado da pesquisa": {
+    "es": "cuál fue el resultado de la investigación",
+    "fr": "quel était le résultat de la recherche",
+    "zh": "研究结果是什么",
+    "hi": "शोध का परिणाम क्या था",
+    "ar": "ما نتيجة البحث",
+    "bn": "গবেষণার ফল কী ছিল",
+    "id": "apa hasil penelitian",
+    "ur": "تحقیق کا نتیجہ کیا تھا"
+  },
+  "o que o iveem mede": {
+    "es": "qué mide IVEEM",
+    "fr": "que mesure l’IVEEM",
+    "zh": "IVEEM衡量什么",
+    "hi": "IVEEM क्या मापता है",
+    "ar": "ماذا يقيس IVEEM",
+    "bn": "IVEEM কী মাপে",
+    "id": "apa yang diukur IVEEM",
+    "ur": "IVEEM کیا ناپتا ہے"
+  },
+  "o que esse indice mede": {
+    "es": "qué mide este índice",
+    "fr": "que mesure cet indice",
+    "zh": "这个指数衡量什么",
+    "hi": "यह सूचकांक क्या मापता है",
+    "ar": "ماذا يقيس هذا المؤشر",
+    "bn": "এই সূচক কী মাপে",
+    "id": "apa yang diukur indeks ini",
+    "ur": "یہ اشاریہ کیا ناپتا ہے"
+  },
+  "utilidade do iveem": {
+    "es": "utilidad del IVEEM",
+    "fr": "utilité de l’IVEEM",
+    "zh": "IVEEM的用途",
+    "hi": "IVEEM की उपयोगिता",
+    "ar": "فائدة IVEEM",
+    "bn": "IVEEM-এর উপযোগিতা",
+    "id": "kegunaan IVEEM",
+    "ur": "IVEEM کی افادیت"
+  },
+  "para que serve o indice": {
+    "es": "para qué sirve el índice",
+    "fr": "à quoi sert l’indice",
+    "zh": "指数有什么用途",
+    "hi": "सूचकांक किस काम आता है",
+    "ar": "ما فائدة المؤشر",
+    "bn": "সূচক কী কাজে লাগে",
+    "id": "untuk apa indeks ini",
+    "ur": "اشاریہ کس کام آتا ہے"
+  },
+  "o que o iveem nao permite concluir": {
+    "es": "qué no permite concluir IVEEM",
+    "fr": "que ne permet pas de conclure l’IVEEM",
+    "zh": "IVEEM不能得出哪些结论",
+    "hi": "IVEEM से क्या निष्कर्ष नहीं निकाल सकते",
+    "ar": "ما الذي لا يمكن استنتاجه من IVEEM",
+    "bn": "IVEEM থেকে কী সিদ্ধান্ত নেওয়া যায় না",
+    "id": "apa yang tidak dapat disimpulkan dari IVEEM",
+    "ur": "IVEEM سے کیا نتیجہ نہیں نکالا جا سکتا"
+  },
+  "contribuicao a literatura": {
+    "es": "contribución a la literatura",
+    "fr": "contribution à la littérature",
+    "zh": "对文献的贡献",
+    "hi": "साहित्य में योगदान",
+    "ar": "المساهمة في الأدبيات",
+    "bn": "গবেষণা সাহিত্যে অবদান",
+    "id": "kontribusi pada literatur",
+    "ur": "ادبیات میں تحقیقی حصہ"
+  },
+  "contribuicao cientifica": {
+    "es": "contribución científica",
+    "fr": "contribution scientifique",
+    "zh": "科学贡献",
+    "hi": "वैज्ञानिक योगदान",
+    "ar": "المساهمة العلمية",
+    "bn": "বৈজ্ঞানিক অবদান",
+    "id": "kontribusi ilmiah",
+    "ur": "سائنسی حصہ"
+  },
+  "por que quatro dimensoes": {
+    "es": "por qué cuatro dimensiones",
+    "fr": "pourquoi quatre dimensions",
+    "zh": "为何四个维度",
+    "hi": "चार आयाम क्यों",
+    "ar": "لماذا أربعة أبعاد",
+    "bn": "চার মাত্রা কেন",
+    "id": "mengapa empat dimensi",
+    "ur": "چار ابعاد کیوں"
+  },
+  "por que quatro pilares": {
+    "es": "por qué cuatro pilares",
+    "fr": "pourquoi quatre piliers",
+    "zh": "为何四个支柱",
+    "hi": "चार स्तंभ क्यों",
+    "ar": "لماذا أربعة أركان",
+    "bn": "চার স্তম্ভ কেন",
+    "id": "mengapa empat pilar",
+    "ur": "چار ستون کیوں"
+  },
+  "por que pesos iguais": {
+    "es": "por qué pesos iguales",
+    "fr": "pourquoi des poids égaux",
+    "zh": "为何等权重",
+    "hi": "समान भार क्यों",
+    "ar": "لماذا أوزان متساوية",
+    "bn": "সমান ওজন কেন",
+    "id": "mengapa bobot sama",
+    "ur": "برابر وزن کیوں"
+  },
+  "por que 25 por cento": {
+    "es": "por qué 25 por ciento",
+    "fr": "pourquoi 25 pour cent",
+    "zh": "为什么25个百分点的权重",
+    "hi": "25 प्रतिशत क्यों",
+    "ar": "لماذا 25 بالمئة",
+    "bn": "25 শতাংশ কেন",
+    "id": "mengapa 25 persen",
+    "ur": "25 فیصد کیوں"
+  },
+  "por que 25%": {
+    "es": "por qué 25%",
+    "fr": "pourquoi 25%",
+    "zh": "为什么25%",
+    "hi": "25% क्यों",
+    "ar": "لماذا 25%",
+    "bn": "25% কেন",
+    "id": "mengapa 25%",
+    "ur": "25% کیوں"
+  },
+  "resultado continuo nao significativo": {
+    "es": "resultado continuo no significativo",
+    "fr": "résultat continu non significatif",
+    "zh": "连续结果不显著",
+    "hi": "असार्थक सतत परिणाम",
+    "ar": "نتيجة مستمرة غير دالة",
+    "bn": "তাৎপর্যহীন অবিচ্ছিন্ন ফল",
+    "id": "hasil kontinu tidak signifikan",
+    "ur": "مسلسل غیر معنی خیز نتیجہ"
+  },
+  "magnitude das perdas": {
+    "es": "magnitud de las pérdidas",
+    "fr": "ampleur des pertes",
+    "zh": "损失幅度",
+    "hi": "हानि का परिमाण",
+    "ar": "حجم الخسائر",
+    "bn": "ক্ষতির মাত্রা",
+    "id": "besaran kerugian",
+    "ur": "نقصانات کی مقدار"
+  },
+  "correlacao nas crises": {
+    "es": "correlación durante las crisis",
+    "fr": "corrélation pendant les crises",
+    "zh": "危机期间的相关性",
+    "hi": "संकटों में सहसंबंध",
+    "ar": "الارتباط أثناء الأزمات",
+    "bn": "সংকটকালে সহসম্পর্ক",
+    "id": "korelasi selama krisis",
+    "ur": "بحرانوں کے دوران ارتباط"
+  },
+  "perdas e recuperacao": {
+    "es": "pérdidas y recuperación",
+    "fr": "pertes et reprise",
+    "zh": "损失与恢复",
+    "hi": "हानि और पुनर्प्राप्ति",
+    "ar": "الخسائر والتعافي",
+    "bn": "ক্ষতি ও পুনরুদ্ধার",
+    "id": "kerugian dan pemulihan",
+    "ur": "نقصان اور بحالی"
+  },
+  "recuperacao apos crises": {
+    "es": "recuperación tras las crisis",
+    "fr": "reprise après les crises",
+    "zh": "危机后恢复",
+    "hi": "संकट के बाद पुनर्प्राप्ति",
+    "ar": "التعافي بعد الأزمات",
+    "bn": "সংকটের পর পুনরুদ্ধার",
+    "id": "pemulihan setelah krisis",
+    "ur": "بحران کے بعد بحالی"
+  },
+  "cp isolada versus iveem": {
+    "es": "CP sola frente a IVEEM",
+    "fr": "CP seule face à IVEEM",
+    "zh": "单独CP与IVEEM对比",
+    "hi": "अकेला CP बनाम IVEEM",
+    "ar": "CP وحده مقابل IVEEM",
+    "bn": "একা CP বনাম IVEEM",
+    "id": "CP saja versus IVEEM",
+    "ur": "صرف CP بمقابلہ IVEEM"
+  },
+  "hhi sozinho": {
+    "es": "HHI por sí solo",
+    "fr": "HHI seul",
+    "zh": "单独HHI",
+    "hi": "केवल HHI",
+    "ar": "HHI وحده",
+    "bn": "একা HHI",
+    "id": "HHI saja",
+    "ur": "صرف HHI"
+  },
+  "cp sozinha": {
+    "es": "CP por sí sola",
+    "fr": "CP à elle seule",
+    "zh": "仅用CP",
+    "hi": "केवल CP",
+    "ar": "CP بمفرده",
+    "bn": "শুধু CP",
+    "id": "hanya CP",
+    "ur": "تنہا CP"
+  },
+  "Se a concentração produtiva, medida por CP/HHI, discrimina resultados adversos quase tão bem quanto o IVEEM, por que construir um índice composto?": {
+    "es": "Si la concentración productiva medida por CP/HHI discrimina resultados adversos casi tan bien como IVEEM, ¿por qué construir un índice compuesto?",
+    "fr": "Si la concentration productive mesurée par CP/HHI discrimine les résultats défavorables presque aussi bien que l’IVEEM, pourquoi construire un indice composite ?",
+    "zh": "如果CP/HHI衡量的生产集中度区分不利结果的能力几乎与IVEEM相当，为什么构建综合指数？",
+    "hi": "यदि CP/HHI द्वारा मापा उत्पादन संकेंद्रण प्रतिकूल परिणामों को IVEEM के लगभग समान पहचानता है तो समग्र सूचकांक क्यों बनाएँ?",
+    "ar": "إذا كان التركز الإنتاجي المقاس بـ CP/HHI يميز النتائج السلبية تقريباً مثل IVEEM فلماذا نبني مؤشراً مركباً؟",
+    "bn": "CP/HHI দিয়ে মাপা উৎপাদন কেন্দ্রীভবন IVEEM-এর প্রায় সমানভাবে প্রতিকূল ফল আলাদা করলে যৌগিক সূচক কেন তৈরি করা হবে?",
+    "id": "Jika konsentrasi produksi yang diukur CP/HHI membedakan hasil buruk hampir sebaik IVEEM, mengapa membangun indeks komposit?",
+    "ur": "اگر CP/HHI سے ماپا پیداواری ارتکاز منفی نتائج میں تقریباً IVEEM جیسا امتیاز کرتا ہے تو مرکب اشاریہ کیوں بنائیں؟"
+  },
+  "principal limitacao": {
+    "es": "limitación principal",
+    "fr": "principale limite",
+    "zh": "主要局限",
+    "hi": "मुख्य सीमा",
+    "ar": "القيد الرئيسي",
+    "bn": "প্রধান সীমাবদ্ধতা",
+    "id": "keterbatasan utama",
+    "ur": "اہم حد"
+  },
+  "limitacoes do iveem": {
+    "es": "limitaciones del IVEEM",
+    "fr": "limites de l’IVEEM",
+    "zh": "IVEEM的局限",
+    "hi": "IVEEM की सीमाएँ",
+    "ar": "قيود IVEEM",
+    "bn": "IVEEM-এর সীমাবদ্ধতা",
+    "id": "keterbatasan IVEEM",
+    "ur": "IVEEM کی حدود"
+  },
+  "associacao nao e causalidade": {
+    "es": "asociación no es causalidad",
+    "fr": "association ne signifie pas causalité",
+    "zh": "关联不等于因果",
+    "hi": "संबंध कारणता नहीं है",
+    "ar": "الارتباط ليس سببية",
+    "bn": "সম্পর্ক কার্যকারণ নয়",
+    "id": "asosiasi bukan kausalitas",
+    "ur": "تعلق سببیت نہیں"
+  },
+  "causa perda de emprego": {
+    "es": "causa pérdida de empleo",
+    "fr": "cause des pertes d’emploi",
+    "zh": "导致就业损失",
+    "hi": "रोजगार हानि का कारण",
+    "ar": "يسبب فقدان الوظائف",
+    "bn": "কর্মসংস্থান ক্ষতির কারণ",
+    "id": "menyebabkan kehilangan pekerjaan",
+    "ur": "روزگار کا نقصان پیدا کرتا ہے"
+  },
+  "validade do construto": {
+    "es": "validez de constructo",
+    "fr": "validité du construit",
+    "zh": "构念效度",
+    "hi": "निर्मिति वैधता",
+    "ar": "صدق البناء",
+    "bn": "গঠনগত বৈধতা",
+    "id": "validitas konstruk",
+    "ur": "ساختی تصور کی صداقت"
+  },
+  "validade conceitual": {
+    "es": "validez conceptual",
+    "fr": "validité conceptuelle",
+    "zh": "概念效度",
+    "hi": "अवधारणात्मक वैधता",
+    "ar": "الصدق المفاهيمي",
+    "bn": "ধারণাগত বৈধতা",
+    "id": "validitas konseptual",
+    "ur": "تصوراتی صداقت"
+  },
+  "originalidade do iveem": {
+    "es": "originalidad del IVEEM",
+    "fr": "originalité de l’IVEEM",
+    "zh": "IVEEM的原创性",
+    "hi": "IVEEM की मौलिकता",
+    "ar": "أصالة IVEEM",
+    "bn": "IVEEM-এর মৌলিকতা",
+    "id": "orisinalitas IVEEM",
+    "ur": "IVEEM کی جدت"
+  },
+  "inovacao do indice": {
+    "es": "innovación del índice",
+    "fr": "innovation de l’indice",
+    "zh": "指数的创新",
+    "hi": "सूचकांक का नवाचार",
+    "ar": "ابتكار المؤشر",
+    "bn": "সূচকের উদ্ভাবন",
+    "id": "inovasi indeks",
+    "ur": "اشاریے کی جدت"
+  },
+  "uso em politicas publicas": {
+    "es": "uso en políticas públicas",
+    "fr": "usage dans les politiques publiques",
+    "zh": "用于公共政策",
+    "hi": "सार्वजनिक नीति में उपयोग",
+    "ar": "الاستخدام في السياسات العامة",
+    "bn": "জননীতিতে ব্যবহার",
+    "id": "penggunaan dalam kebijakan publik",
+    "ur": "عوامی پالیسی میں استعمال"
+  },
+  "como usar o iveem em politicas publicas": {
+    "es": "cómo usar IVEEM en políticas públicas",
+    "fr": "comment utiliser l’IVEEM dans les politiques publiques",
+    "zh": "如何将IVEEM用于公共政策",
+    "hi": "सार्वजनिक नीति में IVEEM का उपयोग कैसे करें",
+    "ar": "كيف نستخدم IVEEM في السياسات العامة",
+    "bn": "জননীতিতে IVEEM কীভাবে ব্যবহার করবেন",
+    "id": "cara menggunakan IVEEM dalam kebijakan publik",
+    "ur": "عوامی پالیسی میں IVEEM کیسے استعمال کریں"
+  },
+  "replicabilidade": {
+    "es": "replicabilidad",
+    "fr": "réplicabilité",
+    "zh": "可重复验证性",
+    "hi": "प्रतिकृति क्षमता",
+    "ar": "قابلية التكرار",
+    "bn": "প্রতিলিপিযোগ্যতা",
+    "id": "replikabilitas",
+    "ur": "تکرار پذیری"
+  },
+  "reprodutibilidade": {
+    "es": "reproducibilidad",
+    "fr": "reproductibilité",
+    "zh": "可复现性",
+    "hi": "पुनरुत्पादकता",
+    "ar": "قابلية إعادة الإنتاج",
+    "bn": "পুনরুৎপাদনযোগ্যতা",
+    "id": "reprodusibilitas",
+    "ur": "بازتولید پذیری"
+  },
+  "vulnerabilidade e resiliencia": {
+    "es": "vulnerabilidad y resiliencia",
+    "fr": "vulnérabilité et résilience",
+    "zh": "脆弱性与韧性",
+    "hi": "भेद्यता और लचीलापन",
+    "ar": "الهشاشة والصمود",
+    "bn": "ভঙ্গুরতা ও অভিঘাত সহনক্ষমতা",
+    "id": "kerentanan dan ketahanan",
+    "ur": "کمزوری اور معاشی لچک"
+  },
+  "diferenca entre vulnerabilidade e resiliencia": {
+    "es": "diferencia entre vulnerabilidad y resiliencia",
+    "fr": "différence entre vulnérabilité et résilience",
+    "zh": "脆弱性与韧性的区别",
+    "hi": "भेद्यता और लचीलेपन का अंतर",
+    "ar": "الفرق بين الهشاشة والصمود",
+    "bn": "ভঙ্গুরতা ও অভিঘাত সহনক্ষমতার পার্থক্য",
+    "id": "perbedaan kerentanan dan ketahanan",
+    "ur": "کمزوری اور معاشی لچک کا فرق"
+  },
+  "defesa metodologica": {
+    "es": "defensa metodológica",
+    "fr": "défense méthodologique",
+    "zh": "方法论辩护",
+    "hi": "पद्धतिगत बचाव",
+    "ar": "الدفاع المنهجي",
+    "bn": "পদ্ধতিগত সমর্থন",
+    "id": "pembelaan metodologis",
+    "ur": "طریقہ کار کا دفاع"
+  },
+  "rigor metodologico": {
+    "es": "rigor metodológico",
+    "fr": "rigueur méthodologique",
+    "zh": "方法严谨性",
+    "hi": "पद्धतिगत कठोरता",
+    "ar": "الصرامة المنهجية",
+    "bn": "পদ্ধতিগত কঠোরতা",
+    "id": "ketelitian metodologis",
+    "ur": "طریقہ کار کی سختی"
+  },
+  "diversificacao versus especializacao": {
+    "es": "diversificación frente a especialización",
+    "fr": "diversification contre spécialisation",
+    "zh": "多元化与专业化对比",
+    "hi": "विविधीकरण बनाम विशिष्टीकरण",
+    "ar": "التنويع مقابل التخصص",
+    "bn": "বৈচিত্র্যায়ন বনাম বিশেষায়ন",
+    "id": "diversifikasi versus spesialisasi",
+    "ur": "تنوع بمقابلہ تخصص"
+  },
+  "diversificar sempre e melhor": {
+    "es": "diversificar siempre es mejor",
+    "fr": "diversifier est-il toujours préférable",
+    "zh": "多元化总是更好吗",
+    "hi": "क्या विविधीकरण हमेशा बेहतर है",
+    "ar": "هل التنويع أفضل دائماً",
+    "bn": "বৈচিত্র্যায়ন কি সবসময় ভালো",
+    "id": "apakah diversifikasi selalu lebih baik",
+    "ur": "کیا تنوع ہمیشہ بہتر ہے"
+  },
+  "diferenca para idhm e ifdm": {
+    "es": "diferencia respecto a IDHM e IFDM",
+    "fr": "différence avec IDHM et IFDM",
+    "zh": "与IDHM和IFDM的区别",
+    "hi": "IDHM और IFDM से अंतर",
+    "ar": "الفرق عن IDHM وIFDM",
+    "bn": "IDHM ও IFDM থেকে পার্থক্য",
+    "id": "perbedaan dengan IDHM dan IFDM",
+    "ur": "IDHM اور IFDM سے فرق"
+  },
+  "diferenca entre iveem e firjan": {
+    "es": "diferencia entre IVEEM y Firjan",
+    "fr": "différence entre IVEEM et Firjan",
+    "zh": "IVEEM与Firjan的区别",
+    "hi": "IVEEM और Firjan का अंतर",
+    "ar": "الفرق بين IVEEM وFirjan",
+    "bn": "IVEEM ও Firjan-এর পার্থক্য",
+    "id": "perbedaan IVEEM dan Firjan",
+    "ur": "IVEEM اور Firjan کا فرق"
+  },
+  "iveem vs ifdm": {
+    "es": "IVEEM vs IFDM",
+    "fr": "IVEEM vs IFDM",
+    "zh": "IVEEM与IFDM对比",
+    "hi": "IVEEM बनाम IFDM",
+    "ar": "IVEEM مقابل IFDM",
+    "bn": "IVEEM বনাম IFDM",
+    "id": "IVEEM vs IFDM",
+    "ur": "IVEEM بمقابلہ IFDM"
+  },
+  "iveem e idhm": {
+    "es": "IVEEM e IDHM",
+    "fr": "IVEEM et IDHM",
+    "zh": "IVEEM与IDHM",
+    "hi": "IVEEM और IDHM",
+    "ar": "IVEEM وIDHM",
+    "bn": "IVEEM ও IDHM",
+    "id": "IVEEM dan IDHM",
+    "ur": "IVEEM اور IDHM"
+  },
+  "outros indices compostos": {
+    "es": "otros índices compuestos",
+    "fr": "autres indices composites",
+    "zh": "其他综合指数",
+    "hi": "अन्य समग्र सूचकांक",
+    "ar": "مؤشرات مركبة أخرى",
+    "bn": "অন্যান্য যৌগিক সূচক",
+    "id": "indeks komposit lain",
+    "ur": "دیگر مرکب اشاریے"
+  },
+  "qual a diferenca do iveem para o ifdm": {
+    "es": "en qué se diferencia IVEEM de IFDM",
+    "fr": "en quoi l’IVEEM diffère-t-il de l’IFDM",
+    "zh": "IVEEM与IFDM有何不同",
+    "hi": "IVEEM, IFDM से कैसे अलग है",
+    "ar": "كيف يختلف IVEEM عن IFDM",
+    "bn": "IVEEM কীভাবে IFDM থেকে আলাদা",
+    "id": "apa perbedaan IVEEM dengan IFDM",
+    "ur": "IVEEM، IFDM سے کیسے مختلف ہے"
+  },
+  "oque esse indice tem de diferente para os outros indices compostos tipo o firjam": {
+    "es": "qué distingue este índice de otros índices compuestos como Firjan",
+    "fr": "qu’est-ce qui distingue cet indice des autres indices composites comme Firjan",
+    "zh": "该指数与Firjan等其他综合指数有何不同",
+    "hi": "यह सूचकांक Firjan जैसे अन्य समग्र सूचकांकों से कैसे अलग है",
+    "ar": "ما الذي يميز هذا المؤشر عن المؤشرات المركبة الأخرى مثل Firjan",
+    "bn": "Firjan-এর মতো অন্যান্য যৌগিক সূচক থেকে এই সূচক কীভাবে আলাদা",
+    "id": "apa yang membedakan indeks ini dari indeks komposit lain seperti Firjan",
+    "ur": "یہ اشاریہ Firjan جیسے دیگر مرکب اشاریوں سے کیسے مختلف ہے"
+  },
+  "Como sabemos que o IVEEM não é apenas outro índice de desenvolvimento?": {
+    "es": "¿Cómo sabemos que IVEEM no es solo otro índice de desarrollo?",
+    "fr": "Comment savons-nous que l’IVEEM n’est pas simplement un autre indice de développement ?",
+    "zh": "如何知道IVEEM不只是另一个发展指数？",
+    "hi": "कैसे पता कि IVEEM महज एक और विकास सूचकांक नहीं है?",
+    "ar": "كيف نعلم أن IVEEM ليس مجرد مؤشر تنمية آخر؟",
+    "bn": "কীভাবে জানব IVEEM শুধু আরেকটি উন্নয়ন সূচক নয়?",
+    "id": "Bagaimana kita tahu IVEEM bukan sekadar indeks pembangunan lain?",
+    "ur": "ہم کیسے جانیں کہ IVEEM محض ایک اور ترقیاتی اشاریہ نہیں؟"
+  },
+  "o iveem e diferente do firjan": {
+    "es": "IVEEM es diferente de Firjan",
+    "fr": "l’IVEEM est-il différent de Firjan",
+    "zh": "IVEEM是否不同于Firjan",
+    "hi": "क्या IVEEM Firjan से अलग है",
+    "ar": "هل يختلف IVEEM عن Firjan",
+    "bn": "IVEEM কি Firjan থেকে আলাদা",
+    "id": "apakah IVEEM berbeda dari Firjan",
+    "ur": "کیا IVEEM، Firjan سے مختلف ہے"
+  },
+  "qual o diferencial do iveem em relacao ao ifdm": {
+    "es": "qué distingue IVEEM de IFDM",
+    "fr": "qu’est-ce qui distingue l’IVEEM de l’IFDM",
+    "zh": "IVEEM相对于IFDM的独特之处是什么",
+    "hi": "IVEEM की IFDM से विशिष्टता क्या है",
+    "ar": "ما الذي يميز IVEEM عن IFDM",
+    "bn": "IFDM থেকে IVEEM-এর বিশেষত্ব কী",
+    "id": "apa keunggulan pembeda IVEEM dibanding IFDM",
+    "ur": "IVEEM کو IFDM سے کیا ممتاز کرتا ہے"
+  },
+  "exemplo saquarema": {
+    "es": "ejemplo de Saquarema",
+    "fr": "exemple de Saquarema",
+    "zh": "Saquarema的例子",
+    "hi": "Saquarema का उदाहरण",
+    "ar": "مثال Saquarema",
+    "bn": "Saquarema-র উদাহরণ",
+    "id": "contoh Saquarema",
+    "ur": "Saquarema کی مثال"
+  },
+  "pib per capita saquarema": {
+    "es": "PIB per cápita de Saquarema",
+    "fr": "PIB par habitant de Saquarema",
+    "zh": "Saquarema人均GDP",
+    "hi": "Saquarema प्रति व्यक्ति GDP",
+    "ar": "نصيب الفرد من الناتج المحلي في Saquarema",
+    "bn": "Saquarema-র মাথাপিছু GDP",
+    "id": "PDB per kapita Saquarema",
+    "ur": "Saquarema کی فی کس GDP"
+  }
+});
