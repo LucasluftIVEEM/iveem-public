@@ -20332,3 +20332,373 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "قانونی معلومات اور ذاتی ڈیٹا سے متعلق حقوق"
   }
 });
+
+// License page headings and labels.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "IVEEM Paraná · Voltar ao portal": [
+    "IVEEM Paraná · Return to the portal",
+    "IVEEM Paraná · Voltar ao portal"
+  ],
+  "Voltar ao IVEEM": [
+    "Return to IVEEM",
+    "Voltar ao IVEEM"
+  ],
+  "Licença de acesso e uso dos resultados agregados": [
+    "License for access to and use of aggregate results",
+    "Licença de acesso e utilização dos resultados agregados"
+  ],
+  "Acesso gratuito.": [
+    "Free access.",
+    "Acesso gratuito."
+  ],
+  "1. Uso autorizado": [
+    "1. Authorized use",
+    "1. Utilização autorizada"
+  ],
+  "2. Atribuição e integridade científica": [
+    "2. Attribution and scientific integrity",
+    "2. Atribuição e integridade científica"
+  ],
+  "Referência sugerida: LUFT, Lucas.": [
+    "Suggested citation: LUFT, Lucas.",
+    "Referência sugerida: LUFT, Lucas."
+  ],
+  "IVEEM Paraná: painel de resultados agregados, 2006–2023": [
+    "IVEEM Paraná: aggregate results panel, 2006–2023",
+    "IVEEM Paraná: painel de resultados agregados, 2006–2023"
+  ],
+  ". Versão 2026.12.22-r13-recup.1. 2026. Disponível em:": [
+    ". Version 2026.12.22-r13-recup.1. 2026. Available at:",
+    ". Versão 2026.12.22-r13-recup.1. 2026. Disponível em:"
+  ],
+  ". Informe a data de acesso.": [
+    ". Include the access date.",
+    ". Indique a data de acesso."
+  ],
+  "3. Direitos reservados e direitos de terceiros": [
+    "3. Reserved rights and third-party rights",
+    "3. Direitos reservados e direitos de terceiros"
+  ],
+  "A licença do BCB para a série SGS 1 é a": [
+    "The BCB license for series SGS 1 is",
+    "A licença do BCB para a série SGS 1 é a"
+  ],
+  "4. Proveniência, fontes e limitações": [
+    "4. Provenance, sources and limitations",
+    "4. Proveniência, fontes e limitações"
+  ],
+  "O painel contém escores agregados, não microdados nem rubricas brutas. Consulte o": [
+    "The panel contains aggregate scores, not microdata or raw accounting items. Consult the",
+    "O painel contém pontuações agregadas, não microdados nem rubricas brutas. Consulte o"
+  ],
+  "dicionário, proveniência e condições das fontes": [
+    "dictionary, provenance and source conditions",
+    "dicionário, proveniência e condições das fontes"
+  ],
+  "manifesto de versão": [
+    "version manifest",
+    "manifesto de versão"
+  ],
+  "Tesouro Nacional — FINBRA/SICONFI": [
+    "National Treasury — FINBRA/SICONFI",
+    "Tesouro Nacional — FINBRA/SICONFI"
+  ],
+  "Banco Central — SGS 1": [
+    "Central Bank — SGS 1",
+    "Banco Central — SGS 1"
+  ],
+  "Dados Abertos do Paraná": [
+    "Paraná Open Data",
+    "Dados Abertos do Paraná"
+  ],
+  "IPARDES — orientações de atribuição": [
+    "IPARDES — attribution guidelines",
+    "IPARDES — orientações de atribuição"
+  ],
+  "Referência jurídica geral:": [
+    "General legal reference:",
+    "Referência jurídica geral:"
+  ],
+  "Lei nº 9.610/1998, especialmente arts. 7º e 8º": [
+    "Law No. 9.610/1998, especially Articles 7 and 8",
+    "Lei n.º 9.610/1998, especialmente arts. 7.º e 8.º"
+  ],
+  ". Esta página não constitui parecer jurídico definitivo sobre todas as bases.": [
+    ". This page is not a definitive legal opinion on all datasets.",
+    ". Esta página não constitui parecer jurídico definitivo sobre todas as bases."
+  ],
+  "5. Contato": [
+    "5. Contact",
+    "5. Contacto"
+  ],
+  "Para dúvidas, pedidos de autorização adicional ou correções:": [
+    "For questions, additional authorization requests or corrections:",
+    "Para dúvidas, pedidos de autorização adicional ou correcções:"
+  ],
+  "Dados científicos do IVEEM": [
+    "IVEEM scientific data",
+    "Dados científicos do IVEEM"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "IVEEM Paraná · Voltar ao portal": {
+    "es": "IVEEM Paraná · Volver al portal",
+    "fr": "IVEEM Paraná · Retour au portail",
+    "zh": "IVEEM Paraná · 返回门户",
+    "hi": "IVEEM Paraná · पोर्टल पर लौटें",
+    "ar": "IVEEM Paraná · العودة إلى البوابة",
+    "bn": "IVEEM Paraná · পোর্টালে ফিরুন",
+    "id": "IVEEM Paraná · Kembali ke portal",
+    "ur": "IVEEM Paraná · پورٹل پر واپس جائیں"
+  },
+  "Voltar ao IVEEM": {
+    "es": "Volver a IVEEM",
+    "fr": "Retour à l’IVEEM",
+    "zh": "返回IVEEM",
+    "hi": "IVEEM पर लौटें",
+    "ar": "العودة إلى IVEEM",
+    "bn": "IVEEM-এ ফিরুন",
+    "id": "Kembali ke IVEEM",
+    "ur": "IVEEM پر واپس جائیں"
+  },
+  "Licença de acesso e uso dos resultados agregados": {
+    "es": "Licencia de acceso y uso de los resultados agregados",
+    "fr": "Licence d’accès et d’utilisation des résultats agrégés",
+    "zh": "汇总结果访问与使用许可",
+    "hi": "समेकित परिणामों की पहुँच और उपयोग का लाइसेंस",
+    "ar": "ترخيص الوصول إلى النتائج المجمعة واستخدامها",
+    "bn": "সমন্বিত ফলের প্রবেশাধিকার ও ব্যবহারের লাইসেন্স",
+    "id": "Lisensi akses dan penggunaan hasil agregat",
+    "ur": "مجموعی نتائج تک رسائی اور استعمال کا لائسنس"
+  },
+  "Acesso gratuito.": {
+    "es": "Acceso gratuito.",
+    "fr": "Accès gratuit.",
+    "zh": "免费访问。",
+    "hi": "मुफ्त पहुँच।",
+    "ar": "وصول مجاني.",
+    "bn": "বিনামূল্যে প্রবেশাধিকার।",
+    "id": "Akses gratis.",
+    "ur": "مفت رسائی۔"
+  },
+  "1. Uso autorizado": {
+    "es": "1. Uso autorizado",
+    "fr": "1. Utilisation autorisée",
+    "zh": "1. 授权使用",
+    "hi": "1. अधिकृत उपयोग",
+    "ar": "1. الاستخدام المصرح به",
+    "bn": "1. অনুমোদিত ব্যবহার",
+    "id": "1. Penggunaan yang diizinkan",
+    "ur": "1. مجاز استعمال"
+  },
+  "2. Atribuição e integridade científica": {
+    "es": "2. Atribución e integridad científica",
+    "fr": "2. Attribution et intégrité scientifique",
+    "zh": "2. 署名与科研诚信",
+    "hi": "2. श्रेय और वैज्ञानिक सत्यनिष्ठा",
+    "ar": "2. الإسناد والنزاهة العلمية",
+    "bn": "2. স্বীকৃতি ও বৈজ্ঞানিক সততা",
+    "id": "2. Atribusi dan integritas ilmiah",
+    "ur": "2. انتساب اور سائنسی دیانت"
+  },
+  "Referência sugerida: LUFT, Lucas.": {
+    "es": "Referencia sugerida: LUFT, Lucas.",
+    "fr": "Référence suggérée : LUFT, Lucas.",
+    "zh": "建议引用：LUFT, Lucas.",
+    "hi": "सुझाया संदर्भ: LUFT, Lucas.",
+    "ar": "المرجع المقترح: LUFT, Lucas.",
+    "bn": "প্রস্তাবিত সূত্র: LUFT, Lucas.",
+    "id": "Sitasi yang disarankan: LUFT, Lucas.",
+    "ur": "تجویز کردہ حوالہ: LUFT, Lucas."
+  },
+  "IVEEM Paraná: painel de resultados agregados, 2006–2023": {
+    "es": "IVEEM Paraná: panel de resultados agregados, 2006–2023",
+    "fr": "IVEEM Paraná : tableau de résultats agrégés, 2006–2023",
+    "zh": "IVEEM Paraná：汇总结果面板，2006–2023年",
+    "hi": "IVEEM Paraná: समेकित परिणाम पैनल, 2006–2023",
+    "ar": "IVEEM Paraná: لوحة النتائج المجمعة، 2006–2023",
+    "bn": "IVEEM Paraná: সমন্বিত ফলের প্যানেল, 2006–2023",
+    "id": "IVEEM Paraná: panel hasil agregat, 2006–2023",
+    "ur": "IVEEM Paraná: مجموعی نتائج کا پینل، 2006–2023"
+  },
+  ". Versão 2026.12.22-r13-recup.1. 2026. Disponível em:": {
+    "es": ". Versión 2026.12.22-r13-recup.1. 2026. Disponible en:",
+    "fr": ". Version 2026.12.22-r13-recup.1. 2026. Disponible sur :",
+    "zh": "。版本2026.12.22-r13-recup.1。2026。可访问：",
+    "hi": "। संस्करण 2026.12.22-r13-recup.1. 2026. उपलब्ध:",
+    "ar": ". النسخة 2026.12.22-r13-recup.1. 2026. متاح على:",
+    "bn": "। সংস্করণ 2026.12.22-r13-recup.1. 2026. পাওয়া যাবে:",
+    "id": ". Versi 2026.12.22-r13-recup.1. 2026. Tersedia di:",
+    "ur": "۔ ورژن 2026.12.22-r13-recup.1. 2026. دستیاب:"
+  },
+  ". Informe a data de acesso.": {
+    "es": ". Indique la fecha de acceso.",
+    "fr": ". Indiquez la date de consultation.",
+    "zh": "。注明访问日期。",
+    "hi": "। अभिगमन की तारीख दर्ज करें।",
+    "ar": ". اذكر تاريخ الاطلاع.",
+    "bn": "। প্রবেশের তারিখ উল্লেখ করুন।",
+    "id": ". Cantumkan tanggal akses.",
+    "ur": "۔ رسائی کی تاریخ درج کریں۔"
+  },
+  "3. Direitos reservados e direitos de terceiros": {
+    "es": "3. Derechos reservados y derechos de terceros",
+    "fr": "3. Droits réservés et droits de tiers",
+    "zh": "3. 保留权利与第三方权利",
+    "hi": "3. आरक्षित अधिकार और तृतीय पक्ष के अधिकार",
+    "ar": "3. الحقوق المحفوظة وحقوق الغير",
+    "bn": "3. সংরক্ষিত অধিকার ও তৃতীয় পক্ষের অধিকার",
+    "id": "3. Hak yang dilindungi dan hak pihak ketiga",
+    "ur": "3. محفوظ حقوق اور تیسرے فریق کے حقوق"
+  },
+  "A licença do BCB para a série SGS 1 é a": {
+    "es": "La licencia del BCB para la serie SGS 1 es",
+    "fr": "La licence du BCB pour la série SGS 1 est",
+    "zh": "BCB对SGS 1序列的许可为",
+    "hi": "SGS 1 श्रृंखला के लिए BCB का लाइसेंस है",
+    "ar": "ترخيص BCB للسلسلة SGS 1 هو",
+    "bn": "SGS 1 ধারার জন্য BCB-এর লাইসেন্স হলো",
+    "id": "Lisensi BCB untuk seri SGS 1 adalah",
+    "ur": "SGS 1 سلسلے کے لیے BCB کا لائسنس ہے"
+  },
+  "4. Proveniência, fontes e limitações": {
+    "es": "4. Procedencia, fuentes y limitaciones",
+    "fr": "4. Provenance, sources et limites",
+    "zh": "4. 数据来源、资料与局限",
+    "hi": "4. उत्पत्ति, स्रोत और सीमाएँ",
+    "ar": "4. المنشأ والمصادر والقيود",
+    "bn": "4. উৎস, সূত্র ও সীমাবদ্ধতা",
+    "id": "4. Asal-usul, sumber dan keterbatasan",
+    "ur": "4. ماخذ، ذرائع اور حدود"
+  },
+  "O painel contém escores agregados, não microdados nem rubricas brutas. Consulte o": {
+    "es": "El panel contiene puntuaciones agregadas, no microdatos ni partidas brutas. Consulte el",
+    "fr": "Le tableau contient des scores agrégés, non des microdonnées ni des rubriques brutes. Consultez le",
+    "zh": "面板包含汇总得分，而非微观数据或原始会计科目。请参阅",
+    "hi": "पैनल में समेकित स्कोर हैं, सूक्ष्म डेटा या कच्चे लेखा मद नहीं। देखें",
+    "ar": "تتضمن اللوحة درجات مجمعة لا بيانات جزئية أو بنوداً محاسبية خاماً. راجع",
+    "bn": "প্যানেলে সমন্বিত স্কোর আছে, মাইক্রোডেটা বা কাঁচা হিসাবের খাত নয়। দেখুন",
+    "id": "Panel memuat skor agregat, bukan mikrodata atau pos akuntansi mentah. Lihat",
+    "ur": "پینل میں مجموعی اسکور ہیں، مائیکرو ڈیٹا یا خام حسابی مدات نہیں۔ دیکھیں"
+  },
+  "dicionário, proveniência e condições das fontes": {
+    "es": "diccionario, procedencia y condiciones de las fuentes",
+    "fr": "dictionnaire, provenance et conditions des sources",
+    "zh": "数据字典、来源及使用条件",
+    "hi": "शब्दकोश, उत्पत्ति और स्रोतों की शर्तें",
+    "ar": "القاموس والمنشأ وشروط المصادر",
+    "bn": "অভিধান, উৎস ও সূত্রের শর্ত",
+    "id": "kamus, asal-usul dan ketentuan sumber",
+    "ur": "لغت، ماخذ اور ذرائع کی شرائط"
+  },
+  "manifesto de versão": {
+    "es": "manifiesto de versión",
+    "fr": "manifeste de version",
+    "zh": "版本清单",
+    "hi": "संस्करण मैनिफेस्ट",
+    "ar": "بيان النسخة",
+    "bn": "সংস্করণ ম্যানিফেস্ট",
+    "id": "manifest versi",
+    "ur": "ورژن مینی فیسٹ"
+  },
+  "Tesouro Nacional — FINBRA/SICONFI": {
+    "es": "Tesoro Nacional — FINBRA/SICONFI",
+    "fr": "Trésor national — FINBRA/SICONFI",
+    "zh": "巴西国库 — FINBRA/SICONFI",
+    "hi": "राष्ट्रीय कोषागार — FINBRA/SICONFI",
+    "ar": "الخزانة الوطنية — FINBRA/SICONFI",
+    "bn": "জাতীয় কোষাগার — FINBRA/SICONFI",
+    "id": "Perbendaharaan Nasional — FINBRA/SICONFI",
+    "ur": "قومی خزانہ — FINBRA/SICONFI"
+  },
+  "Banco Central — SGS 1": {
+    "es": "Banco Central — SGS 1",
+    "fr": "Banque centrale — SGS 1",
+    "zh": "中央银行 — SGS 1",
+    "hi": "केंद्रीय बैंक — SGS 1",
+    "ar": "البنك المركزي — SGS 1",
+    "bn": "কেন্দ্রীয় ব্যাংক — SGS 1",
+    "id": "Bank Sentral — SGS 1",
+    "ur": "مرکزی بینک — SGS 1"
+  },
+  "Dados Abertos do Paraná": {
+    "es": "Datos abiertos de Paraná",
+    "fr": "Données ouvertes du Paraná",
+    "zh": "Paraná开放数据",
+    "hi": "Paraná खुला डेटा",
+    "ar": "بيانات Paraná المفتوحة",
+    "bn": "Paraná উন্মুক্ত উপাত্ত",
+    "id": "Data Terbuka Paraná",
+    "ur": "Paraná اوپن ڈیٹا"
+  },
+  "IPARDES — orientações de atribuição": {
+    "es": "IPARDES — orientaciones de atribución",
+    "fr": "IPARDES — consignes d’attribution",
+    "zh": "IPARDES — 署名指南",
+    "hi": "IPARDES — श्रेय संबंधी दिशानिर्देश",
+    "ar": "IPARDES — إرشادات الإسناد",
+    "bn": "IPARDES — স্বীকৃতির নির্দেশনা",
+    "id": "IPARDES — panduan atribusi",
+    "ur": "IPARDES — انتساب کی ہدایات"
+  },
+  "Referência jurídica geral:": {
+    "es": "Referencia jurídica general:",
+    "fr": "Référence juridique générale :",
+    "zh": "一般法律依据：",
+    "hi": "सामान्य कानूनी संदर्भ:",
+    "ar": "مرجع قانوني عام:",
+    "bn": "সাধারণ আইনি সূত্র:",
+    "id": "Rujukan hukum umum:",
+    "ur": "عمومی قانونی حوالہ:"
+  },
+  "Lei nº 9.610/1998, especialmente arts. 7º e 8º": {
+    "es": "Ley n.º 9.610/1998, especialmente arts. 7 y 8",
+    "fr": "Loi nº 9.610/1998, notamment les articles 7 et 8",
+    "zh": "第9.610/1998号法律，尤其第7和8条",
+    "hi": "कानून संख्या 9.610/1998, विशेष रूप से अनुच्छेद 7 और 8",
+    "ar": "القانون رقم 9.610/1998، ولا سيما المادتان 7 و8",
+    "bn": "আইন নং 9.610/1998, বিশেষত ধারা 7 ও 8",
+    "id": "Undang-Undang No. 9.610/1998, khususnya pasal 7 dan 8",
+    "ur": "قانون نمبر 9.610/1998، بالخصوص دفعات 7 اور 8"
+  },
+  ". Esta página não constitui parecer jurídico definitivo sobre todas as bases.": {
+    "es": ". Esta página no constituye un dictamen jurídico definitivo sobre todas las bases.",
+    "fr": ". Cette page ne constitue pas un avis juridique définitif sur toutes les bases.",
+    "zh": "。本页面不构成对所有数据集的最终法律意见。",
+    "hi": "। यह पृष्ठ सभी डेटासेट पर अंतिम कानूनी राय नहीं है।",
+    "ar": ". لا تشكل هذه الصفحة رأياً قانونياً نهائياً بشأن جميع القواعد.",
+    "bn": "। এই পাতা সব উপাত্তভাণ্ডার সম্পর্কে চূড়ান্ত আইনি মতামত নয়।",
+    "id": ". Halaman ini bukan pendapat hukum definitif mengenai semua basis data.",
+    "ur": "۔ یہ صفحہ تمام ڈیٹاسیٹس پر حتمی قانونی رائے نہیں۔"
+  },
+  "5. Contato": {
+    "es": "5. Contacto",
+    "fr": "5. Contact",
+    "zh": "5. 联系方式",
+    "hi": "5. संपर्क",
+    "ar": "5. الاتصال",
+    "bn": "5. যোগাযোগ",
+    "id": "5. Kontak",
+    "ur": "5. رابطہ"
+  },
+  "Para dúvidas, pedidos de autorização adicional ou correções:": {
+    "es": "Para dudas, solicitudes de autorización adicional o correcciones:",
+    "fr": "Pour toute question, demande d’autorisation supplémentaire ou correction :",
+    "zh": "如有疑问、额外授权申请或更正：",
+    "hi": "प्रश्नों, अतिरिक्त अनुमति अनुरोधों या सुधारों के लिए:",
+    "ar": "للاستفسارات أو طلبات الإذن الإضافي أو التصحيحات:",
+    "bn": "প্রশ্ন, অতিরিক্ত অনুমতির অনুরোধ বা সংশোধনের জন্য:",
+    "id": "Untuk pertanyaan, permintaan izin tambahan atau koreksi:",
+    "ur": "سوالات، اضافی اجازت کی درخواستوں یا اصلاحات کے لیے:"
+  },
+  "Dados científicos do IVEEM": {
+    "es": "Datos científicos de IVEEM",
+    "fr": "Données scientifiques de l’IVEEM",
+    "zh": "IVEEM科学数据",
+    "hi": "IVEEM वैज्ञानिक डेटा",
+    "ar": "البيانات العلمية لـ IVEEM",
+    "bn": "IVEEM বৈজ্ঞানিক উপাত্ত",
+    "id": "Data ilmiah IVEEM",
+    "ur": "IVEEM سائنسی ڈیٹا"
+  }
+});
