@@ -19606,3 +19606,177 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "IVEEM کا دائرہ سمجھنے کے لیے۔"
   }
 });
+
+// Browser tab titles; original canonical metadata remains Portuguese.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "IVEEM Paraná | Vulnerabilidade Econômica Estrutural Municipal": [
+    "IVEEM Paraná | Municipal Structural Economic Vulnerability",
+    "IVEEM Paraná | Vulnerabilidade Económica Estrutural Municipal"
+  ],
+  "Consulta Municipal | IVEEM Paraná": [
+    "Municipal Query | IVEEM Paraná",
+    "Consulta Municipal | IVEEM Paraná"
+  ],
+  "Comparador | IVEEM Paraná": [
+    "Comparison Tool | IVEEM Paraná",
+    "Comparador | IVEEM Paraná"
+  ],
+  "Metodologia | IVEEM Paraná": [
+    "Methodology | IVEEM Paraná",
+    "Metodologia | IVEEM Paraná"
+  ],
+  "Dados | IVEEM Paraná": [
+    "Data | IVEEM Paraná",
+    "Dados | IVEEM Paraná"
+  ],
+  "Perguntas e Respostas | IVEEM Paraná": [
+    "Questions and Answers | IVEEM Paraná",
+    "Perguntas e Respostas | IVEEM Paraná"
+  ],
+  "Sobre | IVEEM Paraná": [
+    "About | IVEEM Paraná",
+    "Sobre | IVEEM Paraná"
+  ],
+  "Contato | IVEEM Paraná": [
+    "Contact | IVEEM Paraná",
+    "Contacto | IVEEM Paraná"
+  ],
+  "Privacidade | IVEEM Paraná": [
+    "Privacy | IVEEM Paraná",
+    "Privacidade | IVEEM Paraná"
+  ],
+  "Boletim Semanal | IVEEM Paraná": [
+    "Weekly Bulletin | IVEEM Paraná",
+    "Boletim Semanal | IVEEM Paraná"
+  ],
+  "Informações legais | IVEEM Paraná": [
+    "Legal Information | IVEEM Paraná",
+    "Informações legais | IVEEM Paraná"
+  ],
+  "Licença de acesso e uso dos resultados agregados | IVEEM Paraná": [
+    "License for Access to and Use of Aggregate Results | IVEEM Paraná",
+    "Licença de acesso e utilização dos resultados agregados | IVEEM Paraná"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "IVEEM Paraná | Vulnerabilidade Econômica Estrutural Municipal": {
+    "es": "IVEEM Paraná | Vulnerabilidad económica estructural municipal",
+    "fr": "IVEEM Paraná | Vulnérabilité économique structurelle municipale",
+    "zh": "IVEEM Paraná | 市镇结构性经济脆弱性",
+    "hi": "IVEEM Paraná | नगरपालिका संरचनात्मक आर्थिक भेद्यता",
+    "ar": "IVEEM Paraná | الهشاشة الاقتصادية الهيكلية للبلديات",
+    "bn": "IVEEM Paraná | পৌর কাঠামোগত অর্থনৈতিক ভঙ্গুরতা",
+    "id": "IVEEM Paraná | Kerentanan Ekonomi Struktural Munisipal",
+    "ur": "IVEEM Paraná | بلدیاتی ساختی معاشی کمزوری"
+  },
+  "Consulta Municipal | IVEEM Paraná": {
+    "es": "Consulta municipal | IVEEM Paraná",
+    "fr": "Consultation municipale | IVEEM Paraná",
+    "zh": "市镇查询 | IVEEM Paraná",
+    "hi": "नगरपालिका परामर्श | IVEEM Paraná",
+    "ar": "استعلام بلدي | IVEEM Paraná",
+    "bn": "পৌর অনুসন্ধান | IVEEM Paraná",
+    "id": "Konsultasi Munisipal | IVEEM Paraná",
+    "ur": "بلدیاتی استفسار | IVEEM Paraná"
+  },
+  "Comparador | IVEEM Paraná": {
+    "es": "Comparador | IVEEM Paraná",
+    "fr": "Comparateur | IVEEM Paraná",
+    "zh": "比较工具 | IVEEM Paraná",
+    "hi": "तुलना उपकरण | IVEEM Paraná",
+    "ar": "أداة المقارنة | IVEEM Paraná",
+    "bn": "তুলনার সরঞ্জাম | IVEEM Paraná",
+    "id": "Alat Perbandingan | IVEEM Paraná",
+    "ur": "موازنے کا آلہ | IVEEM Paraná"
+  },
+  "Metodologia | IVEEM Paraná": {
+    "es": "Metodología | IVEEM Paraná",
+    "fr": "Méthodologie | IVEEM Paraná",
+    "zh": "研究方法 | IVEEM Paraná",
+    "hi": "पद्धति | IVEEM Paraná",
+    "ar": "المنهجية | IVEEM Paraná",
+    "bn": "পদ্ধতি | IVEEM Paraná",
+    "id": "Metodologi | IVEEM Paraná",
+    "ur": "طریقہ کار | IVEEM Paraná"
+  },
+  "Dados | IVEEM Paraná": {
+    "es": "Datos | IVEEM Paraná",
+    "fr": "Données | IVEEM Paraná",
+    "zh": "数据 | IVEEM Paraná",
+    "hi": "डेटा | IVEEM Paraná",
+    "ar": "البيانات | IVEEM Paraná",
+    "bn": "উপাত্ত | IVEEM Paraná",
+    "id": "Data | IVEEM Paraná",
+    "ur": "ڈیٹا | IVEEM Paraná"
+  },
+  "Perguntas e Respostas | IVEEM Paraná": {
+    "es": "Preguntas y respuestas | IVEEM Paraná",
+    "fr": "Questions et réponses | IVEEM Paraná",
+    "zh": "问答 | IVEEM Paraná",
+    "hi": "प्रश्न और उत्तर | IVEEM Paraná",
+    "ar": "أسئلة وأجوبة | IVEEM Paraná",
+    "bn": "প্রশ্নোত্তর | IVEEM Paraná",
+    "id": "Tanya Jawab | IVEEM Paraná",
+    "ur": "سوالات و جوابات | IVEEM Paraná"
+  },
+  "Sobre | IVEEM Paraná": {
+    "es": "Acerca de | IVEEM Paraná",
+    "fr": "À propos | IVEEM Paraná",
+    "zh": "关于 | IVEEM Paraná",
+    "hi": "परिचय | IVEEM Paraná",
+    "ar": "حول المشروع | IVEEM Paraná",
+    "bn": "পরিচিতি | IVEEM Paraná",
+    "id": "Tentang | IVEEM Paraná",
+    "ur": "تعارف | IVEEM Paraná"
+  },
+  "Contato | IVEEM Paraná": {
+    "es": "Contacto | IVEEM Paraná",
+    "fr": "Contact | IVEEM Paraná",
+    "zh": "联系 | IVEEM Paraná",
+    "hi": "संपर्क | IVEEM Paraná",
+    "ar": "اتصال | IVEEM Paraná",
+    "bn": "যোগাযোগ | IVEEM Paraná",
+    "id": "Kontak | IVEEM Paraná",
+    "ur": "رابطہ | IVEEM Paraná"
+  },
+  "Privacidade | IVEEM Paraná": {
+    "es": "Privacidad | IVEEM Paraná",
+    "fr": "Confidentialité | IVEEM Paraná",
+    "zh": "隐私 | IVEEM Paraná",
+    "hi": "गोपनीयता | IVEEM Paraná",
+    "ar": "الخصوصية | IVEEM Paraná",
+    "bn": "গোপনীয়তা | IVEEM Paraná",
+    "id": "Privasi | IVEEM Paraná",
+    "ur": "رازداری | IVEEM Paraná"
+  },
+  "Boletim Semanal | IVEEM Paraná": {
+    "es": "Boletín semanal | IVEEM Paraná",
+    "fr": "Bulletin hebdomadaire | IVEEM Paraná",
+    "zh": "每周简报 | IVEEM Paraná",
+    "hi": "साप्ताहिक बुलेटिन | IVEEM Paraná",
+    "ar": "النشرة الأسبوعية | IVEEM Paraná",
+    "bn": "সাপ্তাহিক বুলেটিন | IVEEM Paraná",
+    "id": "Buletin Mingguan | IVEEM Paraná",
+    "ur": "ہفتہ وار بلیٹن | IVEEM Paraná"
+  },
+  "Informações legais | IVEEM Paraná": {
+    "es": "Información legal | IVEEM Paraná",
+    "fr": "Informations légales | IVEEM Paraná",
+    "zh": "法律信息 | IVEEM Paraná",
+    "hi": "कानूनी जानकारी | IVEEM Paraná",
+    "ar": "المعلومات القانونية | IVEEM Paraná",
+    "bn": "আইনি তথ্য | IVEEM Paraná",
+    "id": "Informasi Hukum | IVEEM Paraná",
+    "ur": "قانونی معلومات | IVEEM Paraná"
+  },
+  "Licença de acesso e uso dos resultados agregados | IVEEM Paraná": {
+    "es": "Licencia de acceso y uso de los resultados agregados | IVEEM Paraná",
+    "fr": "Licence d’accès et d’utilisation des résultats agrégés | IVEEM Paraná",
+    "zh": "汇总结果访问与使用许可 | IVEEM Paraná",
+    "hi": "समेकित परिणामों की पहुँच और उपयोग का लाइसेंस | IVEEM Paraná",
+    "ar": "ترخيص الوصول إلى النتائج المجمعة واستخدامها | IVEEM Paraná",
+    "bn": "সমন্বিত ফলের প্রবেশাধিকার ও ব্যবহারের লাইসেন্স | IVEEM Paraná",
+    "id": "Lisensi Akses dan Penggunaan Hasil Agregat | IVEEM Paraná",
+    "ur": "مجموعی نتائج تک رسائی اور استعمال کا لائسنس | IVEEM Paraná"
+  }
+});
