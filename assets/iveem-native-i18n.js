@@ -24506,3 +24506,117 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "منڈیوں میں تنوع DEXT کم کیے بغیر خطرات گھٹا سکتا ہے؛ زیادہ برآمدات فلاح میں خرابی کے بغیر اسکور بڑھا سکتی ہیں۔"
   }
 });
+
+// Compose fully localized policy-card labels and their known guidance.
+window.IVEEM_NATIVE_PATTERNS.unshift(...[
+  [
+    "^O que investigar: (.+)$",
+    "What to investigate: {1}",
+    [
+      1
+    ]
+  ],
+  [
+    "^Antes de agir: (.+)$",
+    "Before acting: {1}",
+    [
+      1
+    ]
+  ],
+  [
+    "^Quem pode participar: Governos municipais e estadual em coordenação\\. (.+)$",
+    "Who can participate: Municipal and state governments in coordination. {1}",
+    [
+      1
+    ]
+  ],
+  [
+    "^Quem pode participar: (.+)$",
+    "Who can participate: {1}",
+    [
+      1
+    ]
+  ],
+  [
+    "^Como acompanhar: (.+)$",
+    "How to monitor: {1}",
+    [
+      1
+    ]
+  ],
+  [
+    "^Cuidado: (.+)$",
+    "Caution: {1}",
+    [
+      1
+    ]
+  ]
+]);
+Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
+  "^O que investigar: (.+)$": {
+    "pt-PT": "O que investigar: {1}",
+    "es": "Qué investigar: {1}",
+    "fr": "Points à examiner : {1}",
+    "zh": "调查内容：{1}",
+    "hi": "क्या जाँचें: {1}",
+    "ar": "ما ينبغي بحثه: {1}",
+    "bn": "যা তদন্ত করা উচিত: {1}",
+    "id": "Yang perlu diteliti: {1}",
+    "ur": "تحقیق کے نکات: {1}"
+  },
+  "^Antes de agir: (.+)$": {
+    "pt-PT": "Antes de agir: {1}",
+    "es": "Antes de actuar: {1}",
+    "fr": "Avant d’agir : {1}",
+    "zh": "行动之前：{1}",
+    "hi": "कार्रवाई से पहले: {1}",
+    "ar": "قبل اتخاذ إجراء: {1}",
+    "bn": "পদক্ষেপ নেওয়ার আগে: {1}",
+    "id": "Sebelum bertindak: {1}",
+    "ur": "اقدام سے پہلے: {1}"
+  },
+  "^Quem pode participar: Governos municipais e estadual em coordenação\\. (.+)$": {
+    "pt-PT": "Quem pode participar: Governos municipais e estadual em coordenação. {1}",
+    "es": "Quién puede participar: Gobiernos municipales y estatal en coordinación. {1}",
+    "fr": "Qui peut participer : administrations municipales et de l’État en coordination. {1}",
+    "zh": "参与方：市镇政府和州政府协同合作。{1}",
+    "hi": "कौन भाग ले सकता है: नगरपालिका और राज्य सरकारें समन्वय में। {1}",
+    "ar": "من يمكنه المشاركة: الحكومات البلدية وحكومة الولاية بالتنسيق. {1}",
+    "bn": "যারা অংশ নিতে পারে: পৌর ও রাজ্য সরকারের সমন্বয়। {1}",
+    "id": "Siapa yang dapat berpartisipasi: pemerintah munisipal dan negara bagian secara terkoordinasi. {1}",
+    "ur": "کون حصہ لے سکتا ہے: بلدیاتی اور ریاستی حکومتیں باہمی تعاون سے۔ {1}"
+  },
+  "^Quem pode participar: (.+)$": {
+    "pt-PT": "Quem pode participar: {1}",
+    "es": "Quién puede participar: {1}",
+    "fr": "Qui peut participer : {1}",
+    "zh": "参与方：{1}",
+    "hi": "कौन भाग ले सकता है: {1}",
+    "ar": "من يمكنه المشاركة: {1}",
+    "bn": "যারা অংশ নিতে পারে: {1}",
+    "id": "Siapa yang dapat berpartisipasi: {1}",
+    "ur": "کون حصہ لے سکتا ہے: {1}"
+  },
+  "^Como acompanhar: (.+)$": {
+    "pt-PT": "Como acompanhar: {1}",
+    "es": "Cómo hacer seguimiento: {1}",
+    "fr": "Comment assurer le suivi : {1}",
+    "zh": "监测方式：{1}",
+    "hi": "निगरानी कैसे करें: {1}",
+    "ar": "كيفية المتابعة: {1}",
+    "bn": "পর্যবেক্ষণের উপায়: {1}",
+    "id": "Cara memantau: {1}",
+    "ur": "نگرانی کیسے کریں: {1}"
+  },
+  "^Cuidado: (.+)$": {
+    "pt-PT": "Atenção: {1}",
+    "es": "Precaución: {1}",
+    "fr": "Prudence : {1}",
+    "zh": "注意：{1}",
+    "hi": "सावधानी: {1}",
+    "ar": "تنبيه: {1}",
+    "bn": "সতর্কতা: {1}",
+    "id": "Perhatian: {1}",
+    "ur": "احتیاط: {1}"
+  }
+});
