@@ -9621,3 +9621,447 @@ window.IVEEM_LANGUAGE_CONTROL_COPY={
     "آلے پر ترجمہ کریں"
   ]
 };
+
+// Editorially authored shared and municipal consultation translations.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "Não compartilhe dados pessoais. Suas perguntas não são enviadas nem armazenadas pela assistente. A conversa é apagada automaticamente ao sair da página. Os cumprimentos utilizam somente a data e a hora locais do dispositivo, sem consultar sua localização.": {
+    "es": "No comparta datos personales. La asistente no envía ni almacena sus preguntas. La conversación se borra automáticamente al salir de la página. Los saludos solo utilizan la fecha y hora locales del dispositivo, sin consultar su ubicación.",
+    "fr": "Ne partagez pas de données personnelles. L’assistante n’envoie ni ne stocke vos questions. La conversation est automatiquement effacée lorsque vous quittez la page. Les salutations utilisent uniquement la date et l’heure locales de l’appareil, sans consulter votre localisation.",
+    "zh": "请勿分享个人数据。助手不会发送或存储您的问题。离开页面时对话会自动清除。问候语仅使用设备本地日期和时间，不查询您的位置。",
+    "hi": "व्यक्तिगत डेटा साझा न करें। सहायक आपके प्रश्न भेजती या संग्रहीत नहीं करती। पृष्ठ छोड़ने पर बातचीत स्वतः मिट जाती है। अभिवादन केवल उपकरण की स्थानीय तारीख और समय पर आधारित है, आपका स्थान नहीं देखा जाता।",
+    "ar": "لا تشارك بيانات شخصية. لا ترسل المساعدة أسئلتك ولا تخزنها. تُمحى المحادثة تلقائياً عند مغادرة الصفحة. تستخدم التحيات تاريخ الجهاز ووقته المحليين فقط دون معرفة موقعك.",
+    "bn": "ব্যক্তিগত তথ্য শেয়ার করবেন না। সহকারী আপনার প্রশ্ন পাঠায় না বা সংরক্ষণ করে না। পৃষ্ঠা ছাড়লে কথোপকথন স্বয়ংক্রিয়ভাবে মুছে যায়। সম্ভাষণে কেবল ডিভাইসের স্থানীয় তারিখ ও সময় ব্যবহৃত হয়, আপনার অবস্থান দেখা হয় না।",
+    "id": "Jangan bagikan data pribadi. Asisten tidak mengirim atau menyimpan pertanyaan Anda. Percakapan otomatis dihapus saat meninggalkan halaman. Sapaan hanya menggunakan tanggal dan waktu lokal perangkat, tanpa memeriksa lokasi Anda.",
+    "ur": "ذاتی ڈیٹا شیئر نہ کریں۔ معاون آپ کے سوالات نہ بھیجتی ہے نہ محفوظ کرتی ہے۔ صفحہ چھوڑنے پر گفتگو خودکار طور پر مٹ جاتی ہے۔ سلام صرف آلے کی مقامی تاریخ اور وقت استعمال کرتا ہے، آپ کا مقام معلوم نہیں کرتا۔"
+  },
+  "Pesquisa econômica · Transparência científica · Portal v0.2": {
+    "es": "Investigación económica · Transparencia científica · Portal v0.2",
+    "fr": "Recherche économique · Transparence scientifique · Portail v0.2",
+    "zh": "经济研究 · 科学透明度 · 门户 v0.2",
+    "hi": "आर्थिक अनुसंधान · वैज्ञानिक पारदर्शिता · पोर्टल v0.2",
+    "ar": "بحث اقتصادي · شفافية علمية · بوابة v0.2",
+    "bn": "অর্থনৈতিক গবেষণা · বৈজ্ঞানিক স্বচ্ছতা · পোর্টাল v0.2",
+    "id": "Riset ekonomi · Transparansi ilmiah · Portal v0.2",
+    "ur": "معاشی تحقیق · سائنسی شفافیت · پورٹل v0.2"
+  },
+  "Blog pessoal de Lucas Luft (abre em nova aba)": {
+    "es": "Blog personal de Lucas Luft (se abre en otra pestaña)",
+    "fr": "Blog personnel de Lucas Luft (s’ouvre dans un nouvel onglet)",
+    "zh": "Lucas Luft个人博客（在新标签页打开）",
+    "hi": "Lucas Luft का व्यक्तिगत ब्लॉग (नए टैब में खुलेगा)",
+    "ar": "المدونة الشخصية لـ Lucas Luft (تفتح في تبويب جديد)",
+    "bn": "Lucas Luft-এর ব্যক্তিগত ব্লগ (নতুন ট্যাবে খুলবে)",
+    "id": "Blog pribadi Lucas Luft (dibuka di tab baru)",
+    "ur": "Lucas Luft کا ذاتی بلاگ (نئے ٹیب میں کھلتا ہے)"
+  },
+  "Consulta territorial · resultados de pesquisa": {
+    "es": "Consulta territorial · resultados de investigación",
+    "fr": "Consultation territoriale · résultats de recherche",
+    "zh": "地区查询 · 研究结果",
+    "hi": "क्षेत्रीय परामर्श · अनुसंधान परिणाम",
+    "ar": "استعلام إقليمي · نتائج البحث",
+    "bn": "আঞ্চলিক অনুসন্ধান · গবেষণার ফল",
+    "id": "Konsultasi wilayah · hasil penelitian",
+    "ur": "علاقائی استفسار · تحقیقی نتائج"
+  },
+  "Escolha um município ou visualize o conjunto dos 399 municípios do Paraná, em um ano ou intervalo de 2006 a 2023. A visão estadual descreve a distribuição dos escores municipais; não representa um novo índice calculado com os insumos agregados do estado. Use os filtros ou clique em um município no mapa. Os resultados utilizam a versão recuperada da referência R13, com limitações explícitas.": {
+    "es": "Elija un municipio o visualice los 399 municipios de Paraná en un año o intervalo de 2006 a 2023. La vista estatal describe la distribución de las puntuaciones municipales; no representa un índice nuevo calculado con los insumos agregados del estado. Use los filtros o haga clic en un municipio del mapa. Los resultados usan la versión recuperada de la referencia R13, con limitaciones explícitas.",
+    "fr": "Choisissez une commune ou visualisez les 399 communes du Paraná pour une année ou une période de 2006 à 2023. La vue de l’État décrit la distribution des scores municipaux ; elle ne représente pas un nouvel indice calculé à partir des données agrégées de l’État. Utilisez les filtres ou cliquez sur une commune sur la carte. Les résultats utilisent la version récupérée de la référence R13, avec des limites explicites.",
+    "zh": "选择一个市镇，或查看Paraná全部399个市镇在2006至2023年间某一年或某个区间的数据。州级视图描述市镇得分的分布，并非使用州级汇总投入重新计算的指数。使用筛选器或点击地图上的市镇。结果采用恢复的R13参考版本，附有明确的局限说明。",
+    "hi": "2006 से 2023 के बीच किसी वर्ष या अवधि के लिए एक नगरपालिका या Paraná की सभी 399 नगरपालिकाएँ देखें। राज्य दृश्य नगरपालिका स्कोरों के वितरण का वर्णन करता है; यह राज्य के समेकित इनपुट से नया सूचकांक नहीं है। फ़िल्टर प्रयोग करें या मानचित्र पर नगरपालिका चुनें। परिणाम R13 के पुनर्प्राप्त संदर्भ संस्करण पर आधारित हैं, जिसकी सीमाएँ स्पष्ट हैं।",
+    "ar": "اختر بلدية أو اعرض بلديات Paraná البالغ عددها 399 في سنة أو فترة من 2006 إلى 2023. يصف عرض الولاية توزيع الدرجات البلدية، وليس مؤشراً جديداً محسوباً من مدخلات الولاية المجمعة. استخدم المرشحات أو انقر على بلدية في الخريطة. تستخدم النتائج النسخة المستعادة من مرجع R13 مع قيود صريحة.",
+    "bn": "2006 থেকে 2023-এর মধ্যে একটি বছর বা সময়ের জন্য একটি পৌরসভা বাছুন অথবা Paraná-র সব 399টি পৌরসভা দেখুন। রাজ্যভিত্তিক দৃশ্য পৌর স্কোরের বণ্টন বর্ণনা করে; রাজ্যের সমষ্টিগত ইনপুট দিয়ে গণনা করা নতুন সূচক নয়। ফিল্টার ব্যবহার করুন বা মানচিত্রে পৌরসভায় ক্লিক করুন। ফলাফল স্পষ্ট সীমাবদ্ধতাসহ পুনরুদ্ধার করা R13 রেফারেন্স সংস্করণ ব্যবহার করে।",
+    "id": "Pilih satu munisipalitas atau lihat seluruh 399 munisipalitas Paraná pada satu tahun atau rentang 2006 hingga 2023. Tampilan negara bagian menggambarkan distribusi skor munisipal; bukan indeks baru yang dihitung dari input agregat negara bagian. Gunakan filter atau klik munisipalitas di peta. Hasil menggunakan versi referensi R13 yang dipulihkan, dengan keterbatasan yang dinyatakan.",
+    "ur": "2006 سے 2023 کے درمیان کسی سال یا مدت میں ایک بلدیہ یا Paraná کی تمام 399 بلدیات دیکھیں۔ ریاستی منظر بلدیاتی اسکوروں کی تقسیم بیان کرتا ہے؛ یہ ریاست کے مجموعی ان پٹس سے نیا اشاریہ نہیں۔ فلٹر استعمال کریں یا نقشے پر بلدیہ منتخب کریں۔ نتائج واضح حدود کے ساتھ بحال شدہ حوالہ R13 استعمال کرتے ہیں۔"
+  },
+  "Passe o mouse ou toque nas siglas sublinhadas para ver seus significados sem sair da consulta. Pelo teclado, use Tab e Enter.": {
+    "es": "Pase el ratón o toque las siglas subrayadas para ver su significado sin salir de la consulta. Con el teclado, use Tab y Enter.",
+    "fr": "Survolez ou touchez les sigles soulignés pour voir leur signification sans quitter la consultation. Au clavier, utilisez Tab et Entrée.",
+    "zh": "悬停或轻触带下划线的缩写即可查看含义，无需离开查询。使用键盘时按Tab和Enter。",
+    "hi": "रेखांकित संक्षेपों पर माउस रखें या टैप करें ताकि परामर्श छोड़े बिना उनका अर्थ देखें। कीबोर्ड पर Tab और Enter का उपयोग करें।",
+    "ar": "مرر المؤشر فوق الاختصارات المسطّرة أو المسها لمعرفة معناها دون مغادرة الاستعلام. استخدم Tab وEnter بلوحة المفاتيح.",
+    "bn": "দাগ দেওয়া সংক্ষিপ্ত রূপগুলিতে মাউস রাখুন বা স্পর্শ করুন, পৃষ্ঠা না ছেড়েই অর্থ দেখুন। কিবোর্ডে Tab ও Enter ব্যবহার করুন।",
+    "id": "Arahkan kursor atau ketuk singkatan bergaris bawah untuk melihat artinya tanpa meninggalkan konsultasi. Gunakan Tab dan Enter pada papan ketik.",
+    "ur": "زیر خط مخففات پر ماؤس لے جائیں یا چھوئیں، استفسار چھوڑے بغیر معنی دیکھیں۔ کی بورڈ پر Tab اور Enter استعمال کریں۔"
+  },
+  "Digite parte do nome ou código IBGE e selecione uma sugestão. Também é possível usar as setas e Enter.": {
+    "es": "Escriba parte del nombre o código IBGE y seleccione una sugerencia. También puede usar las flechas y Enter.",
+    "fr": "Saisissez une partie du nom ou le code IBGE et sélectionnez une suggestion. Vous pouvez aussi utiliser les flèches et Entrée.",
+    "zh": "输入部分名称或IBGE代码并选择建议项。也可使用方向键和Enter。",
+    "hi": "नाम का हिस्सा या IBGE कोड लिखें और सुझाव चुनें। तीर कुंजियों और Enter का भी उपयोग कर सकते हैं।",
+    "ar": "اكتب جزءاً من الاسم أو رمز IBGE واختر اقتراحاً. يمكنك أيضاً استخدام مفاتيح الأسهم وEnter.",
+    "bn": "নামের অংশ বা IBGE কোড লিখে একটি প্রস্তাব বাছুন। তিরচিহ্ন কী ও Enter-ও ব্যবহার করা যায়।",
+    "id": "Ketik sebagian nama atau kode IBGE dan pilih saran. Tombol panah dan Enter juga dapat digunakan.",
+    "ur": "نام کا کچھ حصہ یا IBGE کوڈ لکھیں اور تجویز منتخب کریں۔ تیر والے بٹن اور Enter بھی استعمال کر سکتے ہیں۔"
+  },
+  "Links externos; informações institucionais não integram o cálculo do IVEEM.": {
+    "es": "Enlaces externos; la información institucional no forma parte del cálculo del IVEEM.",
+    "fr": "Liens externes ; les informations institutionnelles n’entrent pas dans le calcul de l’IVEEM.",
+    "zh": "外部链接；机构信息不参与IVEEM计算。",
+    "hi": "बाहरी लिंक; संस्थागत जानकारी IVEEM की गणना में शामिल नहीं है।",
+    "ar": "روابط خارجية؛ لا تدخل المعلومات المؤسسية في حساب IVEEM.",
+    "bn": "বাহ্যিক লিংক; প্রাতিষ্ঠানিক তথ্য IVEEM গণনায় অন্তর্ভুক্ত নয়।",
+    "id": "Tautan eksternal; informasi kelembagaan tidak termasuk dalam perhitungan IVEEM.",
+    "ur": "بیرونی لنکس؛ ادارہ جاتی معلومات IVEEM کے حساب میں شامل نہیں۔"
+  },
+  "O CSV contém os quatro subíndices e o IVEEM oficial para o município e período escolhidos, mesmo quando a visualização está filtrada.": {
+    "es": "El CSV contiene los cuatro subíndices y el IVEEM oficial para el municipio y periodo elegidos, incluso cuando la visualización está filtrada.",
+    "fr": "Le CSV contient les quatre sous-indices et l’IVEEM officiel pour la commune et la période choisies, même lorsque l’affichage est filtré.",
+    "zh": "CSV包含所选市镇和期间的四个子指数及正式IVEEM，即使视图已筛选也是如此。",
+    "hi": "CSV में चुनी गई नगरपालिका और अवधि के चार उपसूचकांक तथा आधिकारिक IVEEM हैं, भले ही दृश्य फ़िल्टर किया गया हो।",
+    "ar": "يحتوي CSV على المؤشرات الفرعية الأربعة وIVEEM الرسمي للبلدية والفترة المختارتين حتى عند ترشيح العرض.",
+    "bn": "CSV-তে নির্বাচিত পৌরসভা ও সময়ের চার উপসূচক এবং প্রকাশিত IVEEM থাকে, দৃশ্য ফিল্টার করা হলেও।",
+    "id": "CSV berisi empat subindeks dan IVEEM resmi untuk munisipalitas dan periode terpilih, meskipun tampilan difilter.",
+    "ur": "CSV میں منتخب بلدیہ اور مدت کے چار ذیلی اشاریے اور باضابطہ IVEEM شامل ہیں، چاہے منظر فلٹر کیا ہو۔"
+  },
+  "Carregando resultados. Consulte as limitações documentadas abaixo.": {
+    "es": "Cargando resultados. Consulte las limitaciones documentadas abajo.",
+    "fr": "Chargement des résultats. Consultez les limites documentées ci-dessous.",
+    "zh": "正在加载结果。请查看下方记录的局限。",
+    "hi": "परिणाम लोड हो रहे हैं। नीचे प्रलेखित सीमाएँ देखें।",
+    "ar": "جارٍ تحميل النتائج. راجع القيود الموثقة أدناه.",
+    "bn": "ফল লোড হচ্ছে। নিচে নথিভুক্ত সীমাবদ্ধতাগুলি দেখুন।",
+    "id": "Memuat hasil. Lihat keterbatasan yang didokumentasikan di bawah.",
+    "ur": "نتائج لوڈ ہو رہے ہیں۔ نیچے دستاویزی حدود دیکھیں۔"
+  },
+  "Passe o mouse para identificar um município; clique ou toque para selecioná-lo.": {
+    "es": "Pase el ratón para identificar un municipio; haga clic o toque para seleccionarlo.",
+    "fr": "Survolez pour identifier une commune ; cliquez ou touchez pour la sélectionner.",
+    "zh": "悬停识别市镇，点击或轻触进行选择。",
+    "hi": "नगरपालिका पहचानने के लिए माउस रखें; चुनने के लिए क्लिक या टैप करें।",
+    "ar": "مرر المؤشر لتحديد اسم البلدية؛ انقر أو المس لاختيارها.",
+    "bn": "পৌরসভা শনাক্ত করতে মাউস রাখুন; বাছতে ক্লিক বা স্পর্শ করুন।",
+    "id": "Arahkan kursor untuk mengidentifikasi munisipalitas; klik atau ketuk untuk memilihnya.",
+    "ur": "بلدیہ کی شناخت کے لیے ماؤس لے جائیں؛ منتخب کرنے کے لیے کلک یا چھوئیں۔"
+  },
+  "O azul escuro destaca apenas o município selecionado. A busca por nome ou código IBGE oferece a mesma seleção por teclado. Escolha o ano inicial e final nos filtros acima; também é possível selecionar um único ano.": {
+    "es": "El azul oscuro solo resalta el municipio seleccionado. La búsqueda por nombre o código IBGE ofrece la misma selección mediante teclado. Elija el año inicial y final en los filtros de arriba; también puede seleccionar un solo año.",
+    "fr": "Le bleu foncé met uniquement en évidence la commune sélectionnée. La recherche par nom ou code IBGE permet la même sélection au clavier. Choisissez l’année de début et de fin dans les filtres ci-dessus ; une seule année peut aussi être sélectionnée.",
+    "zh": "深蓝色仅突出选中的市镇。按名称或IBGE代码搜索可用键盘进行同样的选择。在上方筛选器选择起始和结束年份，也可选择单一年份。",
+    "hi": "गहरा नीला केवल चुनी हुई नगरपालिका दर्शाता है। नाम या IBGE कोड से खोजने पर कीबोर्ड से वही चयन संभव है। ऊपर के फ़िल्टरों में आरंभ और अंत वर्ष चुनें; एक वर्ष भी चुन सकते हैं।",
+    "ar": "يبرز الأزرق الداكن البلدية المختارة فقط. يتيح البحث بالاسم أو رمز IBGE الاختيار نفسه بلوحة المفاتيح. اختر سنة البداية والنهاية من المرشحات أعلاه؛ ويمكن اختيار سنة واحدة أيضاً.",
+    "bn": "গাঢ় নীল কেবল নির্বাচিত পৌরসভা দেখায়। নাম বা IBGE কোড দিয়ে কিবোর্ডে একই নির্বাচন করা যায়। উপরের ফিল্টারে শুরু ও শেষ বছর বাছুন; একটি বছরও বাছা যায়।",
+    "id": "Biru tua hanya menyoroti munisipalitas terpilih. Pencarian nama atau kode IBGE menyediakan pilihan yang sama melalui papan ketik. Pilih tahun awal dan akhir pada filter di atas; satu tahun juga dapat dipilih.",
+    "ur": "گہرا نیلا صرف منتخب بلدیہ نمایاں کرتا ہے۔ نام یا IBGE کوڈ سے کی بورڈ پر وہی انتخاب ممکن ہے۔ اوپر کے فلٹر میں ابتدائی اور آخری سال منتخب کریں؛ ایک سال بھی چن سکتے ہیں۔"
+  },
+  "A escala automática considera apenas os valores exibidos, mantendo os escores originais. Use a escala completa para comparar magnitudes entre consultas.": {
+    "es": "La escala automática solo considera los valores mostrados y mantiene las puntuaciones originales. Use la escala completa para comparar magnitudes entre consultas.",
+    "fr": "L’échelle automatique tient compte uniquement des valeurs affichées et conserve les scores originaux. Utilisez l’échelle complète pour comparer les amplitudes entre consultations.",
+    "zh": "自动刻度仅考虑显示的数值，保留原始得分。使用完整刻度比较不同查询中的数值大小。",
+    "hi": "स्वचालित पैमाना केवल प्रदर्शित मानों को ध्यान में रखता है, मूल स्कोर नहीं बदलता। परामर्शों के बीच परिमाण की तुलना के लिए पूर्ण पैमाना प्रयोग करें।",
+    "ar": "يأخذ المقياس التلقائي القيم المعروضة فقط في الحسبان مع الحفاظ على الدرجات الأصلية. استخدم المقياس الكامل لمقارنة المقادير بين الاستعلامات.",
+    "bn": "স্বয়ংক্রিয় স্কেল শুধু প্রদর্শিত মান বিবেচনা করে, মূল স্কোর অক্ষুণ্ণ রাখে। অনুসন্ধানগুলির মধ্যে মাত্রা তুলনা করতে পূর্ণ স্কেল ব্যবহার করুন।",
+    "id": "Skala otomatis hanya mempertimbangkan nilai yang ditampilkan dan mempertahankan skor asli. Gunakan skala penuh untuk membandingkan besaran antarkonsultasi.",
+    "ur": "خودکار پیمانہ صرف دکھائی گئی اقدار دیکھتا ہے اور اصل اسکور برقرار رکھتا ہے۔ استفسارات کے درمیان مقدار کا موازنہ کرنے کے لیے مکمل پیمانہ استعمال کریں۔"
+  },
+  "Em telas pequenas, deslize a tabela horizontalmente.": {
+    "es": "En pantallas pequeñas, deslice la tabla horizontalmente.",
+    "fr": "Sur les petits écrans, faites défiler le tableau horizontalement.",
+    "zh": "小屏幕上可横向滑动表格。",
+    "hi": "छोटी स्क्रीन पर तालिका को क्षैतिज रूप से स्क्रॉल करें।",
+    "ar": "على الشاشات الصغيرة، مرر الجدول أفقياً.",
+    "bn": "ছোট পর্দায় সারণি অনুভূমিকভাবে সরান।",
+    "id": "Pada layar kecil, geser tabel secara horizontal.",
+    "ur": "چھوٹی اسکرین پر جدول افقی طور پر سرکائیں۔"
+  },
+  "Os resultados acompanham o período escolhido. A escala vai de 0 a 1: valores maiores representam maior vulnerabilidade medida, não uma porcentagem de risco.": {
+    "es": "Los resultados corresponden al periodo elegido. La escala va de 0 a 1: los valores mayores representan mayor vulnerabilidad medida, no un porcentaje de riesgo.",
+    "fr": "Les résultats correspondent à la période choisie. L’échelle va de 0 à 1 : des valeurs élevées indiquent une vulnérabilité mesurée plus forte, pas un pourcentage de risque.",
+    "zh": "结果对应所选期间。刻度从0到1：数值越大表示测得的脆弱性越高，而非风险百分比。",
+    "hi": "परिणाम चुनी गई अवधि के हैं। पैमाना 0 से 1 तक है: अधिक मान मापी गई अधिक भेद्यता दर्शाते हैं, जोखिम का प्रतिशत नहीं।",
+    "ar": "تتوافق النتائج مع الفترة المختارة. يمتد المقياس من 0 إلى 1: القيم الأعلى تمثل هشاشة مقاسة أكبر، لا نسبة مئوية للمخاطر.",
+    "bn": "ফল নির্বাচিত সময়ের। স্কেল 0 থেকে 1: বেশি মান বেশি পরিমাপিত ভঙ্গুরতা বোঝায়, ঝুঁকির শতাংশ নয়।",
+    "id": "Hasil mengikuti periode terpilih. Skala dari 0 hingga 1: nilai lebih tinggi menunjukkan kerentanan terukur lebih tinggi, bukan persentase risiko.",
+    "ur": "نتائج منتخب مدت کے مطابق ہیں۔ پیمانہ 0 سے 1 تک ہے: زیادہ اقدار زیادہ ناپی گئی کمزوری ظاہر کرتی ہیں، خطرے کی فیصد نہیں۔"
+  },
+  "A referência estadual é a mediana dos escores municipais disponíveis no mesmo ano, sem ponderação pela população; não é um limite de segurança nem uma classificação normativa.": {
+    "es": "La referencia estatal es la mediana de las puntuaciones municipales disponibles en el mismo año, sin ponderación por población; no es un límite de seguridad ni una clasificación normativa.",
+    "fr": "La référence de l’État est la médiane des scores municipaux disponibles la même année, sans pondération par la population ; ce n’est ni un seuil de sécurité ni une classification normative.",
+    "zh": "州级参照值是同一年可用市镇得分的中位数，不按人口加权；并非安全阈值或规范性分类。",
+    "hi": "राज्य संदर्भ उसी वर्ष उपलब्ध नगरपालिका स्कोरों की जनसंख्या-भार रहित माध्यिका है; यह सुरक्षा सीमा या मानक वर्गीकरण नहीं है।",
+    "ar": "المرجع على مستوى الولاية هو وسيط درجات البلديات المتاحة في السنة نفسها دون ترجيح بالسكان؛ ليس حد أمان ولا تصنيفاً معيارياً.",
+    "bn": "রাজ্যভিত্তিক রেফারেন্স একই বছরে উপলব্ধ পৌর স্কোরের জনসংখ্যা-ওজনহীন মধ্যক; নিরাপত্তার সীমা বা বিধানমূলক শ্রেণিবিন্যাস নয়।",
+    "id": "Referensi negara bagian adalah median skor munisipal tersedia pada tahun yang sama, tanpa bobot populasi; bukan batas aman atau klasifikasi normatif.",
+    "ur": "ریاستی حوالہ اسی سال دستیاب بلدیاتی اسکوروں کا آبادی کے وزن کے بغیر میڈین ہے؛ یہ حفاظتی حد یا معیاری درجہ بندی نہیں۔"
+  },
+  "Os valores derivados são calculados com a precisão disponível antes da apresentação.": {
+    "es": "Los valores derivados se calculan con la precisión disponible antes de presentarlos.",
+    "fr": "Les valeurs dérivées sont calculées avec la précision disponible avant leur présentation.",
+    "zh": "派生值在显示前使用可用精度计算。",
+    "hi": "व्युत्पन्न मान प्रस्तुत करने से पहले उपलब्ध परिशुद्धता से गणना किए जाते हैं।",
+    "ar": "تحسب القيم المشتقة بالدقة المتاحة قبل عرضها.",
+    "bn": "উদ্ভূত মান উপস্থাপনের আগে উপলব্ধ নির্ভুলতায় গণনা করা হয়।",
+    "id": "Nilai turunan dihitung dengan presisi yang tersedia sebelum penyajian.",
+    "ur": "اخذ کردہ اقدار پیش کرنے سے پہلے دستیاب دقت سے حساب کی جاتی ہیں۔"
+  },
+  "Detalhes técnicos da concentração produtiva (CP)": {
+    "es": "Detalles técnicos de la concentración productiva (CP)",
+    "fr": "Détails techniques de la concentration productive (CP)",
+    "zh": "生产集中度技术详情（CP）",
+    "hi": "उत्पादन संकेंद्रण के तकनीकी विवरण (CP)",
+    "ar": "التفاصيل الفنية للتركز الإنتاجي (CP)",
+    "bn": "উৎপাদন কেন্দ্রীভবনের প্রযুক্তিগত বিবরণ (CP)",
+    "id": "Rincian teknis konsentrasi produksi (CP)",
+    "ur": "پیداواری ارتکاز کی تکنیکی تفصیلات (CP)"
+  },
+  "Limitação da RAIS e da divulgação setorial": {
+    "es": "Limitación de RAIS y de la divulgación sectorial",
+    "fr": "Limite de RAIS et de la diffusion sectorielle",
+    "zh": "RAIS及行业数据发布的局限",
+    "hi": "RAIS और क्षेत्रीय प्रकटीकरण की सीमा",
+    "ar": "قيود RAIS ونشر البيانات القطاعية",
+    "bn": "RAIS ও খাতভিত্তিক তথ্য প্রকাশের সীমাবদ্ধতা",
+    "id": "Keterbatasan RAIS dan publikasi sektoral",
+    "ur": "RAIS اور شعبہ وار معلومات کی اشاعت کی حد"
+  },
+  "Detalhes técnicos da fragilidade fiscal (FF)": {
+    "es": "Detalles técnicos de la fragilidad fiscal (FF)",
+    "fr": "Détails techniques de la fragilité budgétaire (FF)",
+    "zh": "财政脆弱性技术详情（FF）",
+    "hi": "राजकोषीय भेद्यता के तकनीकी विवरण (FF)",
+    "ar": "التفاصيل الفنية للهشاشة المالية (FF)",
+    "bn": "রাজস্ব ভঙ্গুরতার প্রযুক্তিগত বিবরণ (FF)",
+    "id": "Rincian teknis kerentanan fiskal (FF)",
+    "ur": "مالیاتی کمزوری کی تکنیکی تفصیلات (FF)"
+  },
+  "Detalhes técnicos da baixa sofisticação setorial (BSOF)": {
+    "es": "Detalles técnicos de la baja sofisticación sectorial (BSOF)",
+    "fr": "Détails techniques de la faible sophistication sectorielle (BSOF)",
+    "zh": "行业低复杂程度技术详情（BSOF）",
+    "hi": "कम क्षेत्रीय परिष्करण के तकनीकी विवरण (BSOF)",
+    "ar": "التفاصيل الفنية لانخفاض التطور القطاعي (BSOF)",
+    "bn": "খাতের কম পরিশীলনের প্রযুক্তিগত বিবরণ (BSOF)",
+    "id": "Rincian teknis rendahnya kecanggihan sektoral (BSOF)",
+    "ur": "شعبہ وار کم نفاست کی تکنیکی تفصیلات (BSOF)"
+  },
+  "Detalhes técnicos da exposição externa (DEXT)": {
+    "es": "Detalles técnicos de la exposición externa (DEXT)",
+    "fr": "Détails techniques de l’exposition externe (DEXT)",
+    "zh": "对外暴露度技术详情（DEXT）",
+    "hi": "बाहरी जोखिम-संपर्क के तकनीकी विवरण (DEXT)",
+    "ar": "التفاصيل الفنية للتعرض الخارجي (DEXT)",
+    "bn": "বাহ্যিক উন্মুক্ততার প্রযুক্তিগত বিবরণ (DEXT)",
+    "id": "Rincian teknis paparan eksternal (DEXT)",
+    "ur": "بیرونی معرضیت کی تکنیکی تفصیلات (DEXT)"
+  },
+  "6. Compare dois anos do mesmo município (opcional)": {
+    "es": "6. Compare dos años del mismo municipio (opcional)",
+    "fr": "6. Comparez deux années de la même commune (facultatif)",
+    "zh": "6. 比较同一市镇的两个年份（可选）",
+    "hi": "6. उसी नगरपालिका के दो वर्षों की तुलना करें (वैकल्पिक)",
+    "ar": "6. قارن سنتين للبلدية نفسها (اختياري)",
+    "bn": "6. একই পৌরসভার দুটি বছর তুলনা করুন (ঐচ্ছিক)",
+    "id": "6. Bandingkan dua tahun munisipalitas yang sama (opsional)",
+    "ur": "6. ایک ہی بلدیہ کے دو سالوں کا موازنہ کریں (اختیاری)"
+  },
+  "Variação descritiva dos escores entre os anos selecionados": {
+    "es": "Variación descriptiva de las puntuaciones entre los años seleccionados",
+    "fr": "Variation descriptive des scores entre les années sélectionnées",
+    "zh": "所选年份间得分的描述性变化",
+    "hi": "चुने गए वर्षों के बीच स्कोरों का वर्णनात्मक परिवर्तन",
+    "ar": "التغير الوصفي للدرجات بين السنوات المختارة",
+    "bn": "নির্বাচিত বছরের মধ্যে স্কোরের বর্ণনামূলক পরিবর্তন",
+    "id": "Perubahan deskriptif skor antara tahun terpilih",
+    "ur": "منتخب سالوں کے درمیان اسکوروں کی توصیفی تبدیلی"
+  },
+  "7. Leitura orientada": {
+    "es": "7. Lectura guiada",
+    "fr": "7. Lecture guidée",
+    "zh": "7. 解读指南",
+    "hi": "7. निर्देशित व्याख्या",
+    "ar": "7. قراءة موجهة",
+    "bn": "7. নির্দেশিত পাঠ",
+    "id": "7. Interpretasi terpandu",
+    "ur": "7. رہنمائی کے ساتھ تشریح"
+  },
+  "Escolha um município. A interpretação é descritiva e condicionada à qualidade dos dados.": {
+    "es": "Elija un municipio. La interpretación es descriptiva y está condicionada por la calidad de los datos.",
+    "fr": "Choisissez une commune. L’interprétation est descriptive et dépend de la qualité des données.",
+    "zh": "选择一个市镇。解读为描述性的，并受数据质量制约。",
+    "hi": "नगरपालिका चुनें। व्याख्या वर्णनात्मक है और डेटा गुणवत्ता पर निर्भर है।",
+    "ar": "اختر بلدية. التفسير وصفي ومشروط بجودة البيانات.",
+    "bn": "একটি পৌরসভা বাছুন। ব্যাখ্যা বর্ণনামূলক ও উপাত্তের মানের ওপর নির্ভরশীল।",
+    "id": "Pilih munisipalitas. Interpretasi bersifat deskriptif dan bergantung pada kualitas data.",
+    "ur": "بلدیہ منتخب کریں۔ تشریح توصیفی ہے اور ڈیٹا کے معیار سے مشروط ہے۔"
+  },
+  "1. Panorama dos municípios do Paraná": {
+    "es": "1. Panorama de los municipios de Paraná",
+    "fr": "1. Panorama des communes du Paraná",
+    "zh": "1. Paraná市镇概况",
+    "hi": "1. Paraná की नगरपालिकाओं का अवलोकन",
+    "ar": "1. نظرة عامة على بلديات Paraná",
+    "bn": "1. Paraná-র পৌরসভার সারসংক্ষেপ",
+    "id": "1. Gambaran munisipalitas Paraná",
+    "ur": "1. Paraná کی بلدیات کا جائزہ"
+  },
+  "Escolha os indicadores de interesse. Cada município tem o mesmo peso na média anual; Curitiba e municípios menores contribuem igualmente.": {
+    "es": "Elija los indicadores de interés. Cada municipio tiene el mismo peso en el promedio anual; Curitiba y los municipios menores contribuyen por igual.",
+    "fr": "Choisissez les indicateurs d’intérêt. Chaque commune a le même poids dans la moyenne annuelle ; Curitiba et les petites communes contribuent également.",
+    "zh": "选择感兴趣的指标。每个市镇在年度平均值中权重相同；Curitiba和较小市镇的贡献相等。",
+    "hi": "रुचि के संकेतक चुनें। हर नगरपालिका का वार्षिक औसत में समान भार है; Curitiba और छोटी नगरपालिकाएँ बराबर योगदान देती हैं।",
+    "ar": "اختر المؤشرات التي تهمك. لكل بلدية الوزن نفسه في المتوسط السنوي؛ وتساهم Curitiba والبلديات الأصغر بالتساوي.",
+    "bn": "আগ্রহের সূচক বাছুন। বার্ষিক গড়ে প্রতিটি পৌরসভার সমান ওজন; Curitiba ও ছোট পৌরসভার অবদান সমান।",
+    "id": "Pilih indikator yang diminati. Setiap munisipalitas memiliki bobot yang sama dalam rata-rata tahunan; Curitiba dan munisipalitas kecil berkontribusi sama.",
+    "ur": "دلچسپی کے اشاریے چنیں۔ سالانہ اوسط میں ہر بلدیہ کا وزن برابر ہے؛ Curitiba اور چھوٹی بلدیات یکساں حصہ ڈالتی ہیں۔"
+  },
+  "Indicadores estaduais descritivos": {
+    "es": "Indicadores estatales descriptivos",
+    "fr": "Indicateurs descriptifs de l’État",
+    "zh": "州级描述性指标",
+    "hi": "राज्य के वर्णनात्मक संकेतक",
+    "ar": "المؤشرات الوصفية للولاية",
+    "bn": "রাজ্যের বর্ণনামূলক সূচক",
+    "id": "Indikator deskriptif negara bagian",
+    "ur": "ریاستی توصیفی اشاریے"
+  },
+  "Escolha o período.": {
+    "es": "Elija el periodo.",
+    "fr": "Choisissez la période.",
+    "zh": "选择期间。",
+    "hi": "अवधि चुनें।",
+    "ar": "اختر الفترة.",
+    "bn": "সময় বাছুন।",
+    "id": "Pilih periode.",
+    "ur": "مدت منتخب کریں۔"
+  },
+  "O gráfico apresenta médias municipais anuais. A escala visual não altera os escores.": {
+    "es": "El gráfico presenta promedios municipales anuales. La escala visual no altera las puntuaciones.",
+    "fr": "Le graphique présente les moyennes municipales annuelles. L’échelle visuelle ne modifie pas les scores.",
+    "zh": "图表显示市镇年度平均值。视觉刻度不会改变得分。",
+    "hi": "चार्ट वार्षिक नगरपालिका औसत दिखाता है। दृश्य पैमाना स्कोर नहीं बदलता।",
+    "ar": "يعرض الرسم المتوسطات البلدية السنوية. لا يغير المقياس البصري الدرجات.",
+    "bn": "চার্ট বার্ষিক পৌর গড় দেখায়। দৃশ্যমান স্কেল স্কোর বদলায় না।",
+    "id": "Grafik menampilkan rata-rata munisipal tahunan. Skala visual tidak mengubah skor.",
+    "ur": "چارٹ سالانہ بلدیاتی اوسط دکھاتا ہے۔ بصری پیمانہ اسکور نہیں بدلتا۔"
+  },
+  "2. Distribuição e cobertura por ano": {
+    "es": "2. Distribución y cobertura por año",
+    "fr": "2. Distribution et couverture par année",
+    "zh": "2. 按年份的分布与覆盖",
+    "hi": "2. वर्षवार वितरण और कवरेज",
+    "ar": "2. التوزيع والتغطية حسب السنة",
+    "bn": "2. বছরভিত্তিক বণ্টন ও আওতা",
+    "id": "2. Distribusi dan cakupan per tahun",
+    "ur": "2. سال کے مطابق تقسیم اور کوریج"
+  },
+  "Mediana: valor central entre os municípios com escore disponível. Os extremos identificam a amplitude observada, não limites normativos.": {
+    "es": "Mediana: valor central entre los municipios con puntuación disponible. Los extremos identifican la amplitud observada, no límites normativos.",
+    "fr": "Médiane : valeur centrale parmi les communes disposant d’un score. Les extrêmes indiquent l’étendue observée, non des limites normatives.",
+    "zh": "中位数：具有可用得分的市镇的中央值。极值表明观察到的范围，而非规范性界限。",
+    "hi": "माध्यिका: उपलब्ध स्कोर वाली नगरपालिकाओं का मध्य मान। चरम मान देखी गई सीमा दर्शाते हैं, मानक सीमाएँ नहीं।",
+    "ar": "الوسيط: القيمة المركزية بين البلديات ذات الدرجات المتاحة. تحدد القيم القصوى المدى المرصود لا الحدود المعيارية.",
+    "bn": "মধ্যক: উপলব্ধ স্কোর থাকা পৌরসভার কেন্দ্রীয় মান। চরম মান পর্যবেক্ষিত বিস্তার বোঝায়, বিধানমূলক সীমা নয়।",
+    "id": "Median: nilai tengah antara munisipalitas dengan skor tersedia. Nilai ekstrem menunjukkan rentang teramati, bukan batas normatif.",
+    "ur": "میڈین: دستیاب اسکور والی بلدیات کی مرکزی قدر۔ انتہائی اقدار مشاہدہ شدہ پھیلاؤ ظاہر کرتی ہیں، معیاری حدود نہیں۔"
+  },
+  "Estatísticas descritivas anuais dos escores municipais": {
+    "es": "Estadísticas descriptivas anuales de las puntuaciones municipales",
+    "fr": "Statistiques descriptives annuelles des scores municipaux",
+    "zh": "市镇得分的年度描述性统计",
+    "hi": "नगरपालिका स्कोरों के वार्षिक वर्णनात्मक आँकड़े",
+    "ar": "الإحصاءات الوصفية السنوية لدرجات البلديات",
+    "bn": "পৌর স্কোরের বার্ষিক বর্ণনামূলক পরিসংখ্যান",
+    "id": "Statistik deskriptif tahunan skor munisipal",
+    "ur": "بلدیاتی اسکوروں کے سالانہ توصیفی اعداد و شمار"
+  },
+  "3. Entenda os resultados do Paraná": {
+    "es": "3. Entienda los resultados de Paraná",
+    "fr": "3. Comprenez les résultats du Paraná",
+    "zh": "3. 理解Paraná的结果",
+    "hi": "3. Paraná के परिणाम समझें",
+    "ar": "3. افهم نتائج Paraná",
+    "bn": "3. Paraná-র ফল বুঝুন",
+    "id": "3. Pahami hasil Paraná",
+    "ur": "3. Paraná کے نتائج سمجھیں"
+  },
+  "Limites da visão estadual": {
+    "es": "Límites de la vista estatal",
+    "fr": "Limites de la vue de l’État",
+    "zh": "州级视图的局限",
+    "hi": "राज्य दृश्य की सीमाएँ",
+    "ar": "حدود عرض الولاية",
+    "bn": "রাজ্যভিত্তিক দৃশ্যের সীমাবদ্ধতা",
+    "id": "Batasan tampilan negara bagian",
+    "ur": "ریاستی منظر کی حدود"
+  },
+  "metodologia e as ressalvas científicas": {
+    "es": "metodología y las salvedades científicas",
+    "fr": "méthodologie et les réserves scientifiques",
+    "zh": "方法与科学局限说明",
+    "hi": "पद्धति और वैज्ञानिक सावधानियाँ",
+    "ar": "المنهجية والتحفظات العلمية",
+    "bn": "পদ্ধতি ও বৈজ্ঞানিক সতর্কতা",
+    "id": "metodologi dan catatan ilmiah",
+    "ur": "طریقہ کار اور سائنسی تحفظات"
+  },
+  "Veja o que pode melhorar e possíveis ações": {
+    "es": "Vea qué puede mejorar y las posibles acciones",
+    "fr": "Voyez ce qui peut être amélioré et les actions possibles",
+    "zh": "查看可改进之处及可能行动",
+    "hi": "देखें क्या सुधार हो सकता है और संभावित कदम",
+    "ar": "اطلع على ما يمكن تحسينه والإجراءات المحتملة",
+    "bn": "কী উন্নত হতে পারে ও সম্ভাব্য পদক্ষেপ দেখুন",
+    "id": "Lihat yang dapat diperbaiki dan tindakan yang mungkin",
+    "ur": "دیکھیں کیا بہتر ہو سکتا ہے اور ممکنہ اقدامات"
+  },
+  "Como são escolhidas as sugestões?": {
+    "es": "¿Cómo se eligen las sugerencias?",
+    "fr": "Comment les suggestions sont-elles choisies ?",
+    "zh": "建议如何选取？",
+    "hi": "सुझाव कैसे चुने जाते हैं?",
+    "ar": "كيف تختار الاقتراحات؟",
+    "bn": "প্রস্তাবগুলি কীভাবে বাছা হয়?",
+    "id": "Bagaimana saran dipilih?",
+    "ur": "تجاویز کیسے منتخب کی جاتی ہیں؟"
+  },
+  "Referências gerais:": {
+    "es": "Referencias generales:",
+    "fr": "Références générales :",
+    "zh": "一般参考资料：",
+    "hi": "सामान्य संदर्भ:",
+    "ar": "مراجع عامة:",
+    "bn": "সাধারণ সূত্র:",
+    "id": "Referensi umum:",
+    "ur": "عمومی حوالہ جات:"
+  },
+  "Ex.: Pato, Ponta Grossa ou 4119905": {
+    "es": "Ej.: Pato, Ponta Grossa o 4119905",
+    "fr": "Ex. : Pato, Ponta Grossa ou 4119905",
+    "zh": "例如：Pato、Ponta Grossa或4119905",
+    "hi": "उदा.: Pato, Ponta Grossa या 4119905",
+    "ar": "مثال: Pato أو Ponta Grossa أو 4119905",
+    "bn": "যেমন: Pato, Ponta Grossa বা 4119905",
+    "id": "Contoh: Pato, Ponta Grossa atau 4119905",
+    "ur": "مثلاً: Pato، Ponta Grossa یا 4119905"
+  },
+  "Municípios sugeridos": {
+    "es": "Municipios sugeridos",
+    "fr": "Communes suggérées",
+    "zh": "建议市镇",
+    "hi": "सुझाई गई नगरपालिकाएँ",
+    "ar": "البلديات المقترحة",
+    "bn": "প্রস্তাবিত পৌরসভা",
+    "id": "Munisipalitas yang disarankan",
+    "ur": "تجویز کردہ بلدیات"
+  },
+  "Baixar ou compartilhar a consulta": {
+    "es": "Descargar o compartir la consulta",
+    "fr": "Télécharger ou partager la consultation",
+    "zh": "下载或分享查询",
+    "hi": "परामर्श डाउनलोड या साझा करें",
+    "ar": "تنزيل الاستعلام أو مشاركته",
+    "bn": "অনুসন্ধান ডাউনলোড বা শেয়ার করুন",
+    "id": "Unduh atau bagikan konsultasi",
+    "ur": "استفسار ڈاؤن لوڈ یا شیئر کریں"
+  },
+  "Limitações da série selecionada": {
+    "es": "Limitaciones de la serie seleccionada",
+    "fr": "Limites de la série sélectionnée",
+    "zh": "所选序列的局限",
+    "hi": "चुनी हुई शृंखला की सीमाएँ",
+    "ar": "قيود السلسلة المختارة",
+    "bn": "নির্বাচিত ধারার সীমাবদ্ধতা",
+    "id": "Keterbatasan seri terpilih",
+    "ur": "منتخب سلسلے کی حدود"
+  }
+});
