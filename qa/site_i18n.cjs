@@ -3,6 +3,9 @@ const fs=require("node:fs"),vm=require("node:vm"),assert=require("node:assert/st
 const w={},ctx=vm.createContext({window:w,document:{title:"IVEEM",readyState:"loading",addEventListener(){}},navigator:{languages:["pt-BR"]},localStorage:{getItem(){return null;}}});
 for(const f of ["assets/iveem-native-i18n.js","assets/iveem-language.js"])vm.runInContext(fs.readFileSync(f,"utf8"),ctx,{filename:f});
 const fixtures=[
+ ["média de 396 municípios com escore disponível",["396"]],
+ ["diferença Abatiá menos Curitiba: 0,1474",["Abatiá","Curitiba","0,1474"]],
+ ["Fonte: base pública do IVEEM. Escores não são probabilidades de crise.",["IVEEM"]],
  ["Abatiá · IBGE 4100103 · 2022–2023 · Não foi possível carregar os dados. Use o botão de nova tentativa.",["Abatiá","IBGE","4100103","2022","2023"]],
  ["Paraná inteiro · 2006–2023 · panorama dos 399 municípios. Carregando e verificando os resultados científicos…",["2006","2023","399"]],
  ["Não foi possível carregar os dados. Use o botão de nova tentativa. Os avisos seguintes descrevem limitações conhecidas da pesquisa.",[]],

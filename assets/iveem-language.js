@@ -107,7 +107,7 @@ function nativeText(raw,locale,depth=0){
   }
  }
  if(value===undefined)value=compose(key,locale,depth);
- if(value===undefined)return null;if(locale==="en-GB")value=value.replace(/\bLabor\b/g,"Labour").replace(/\blicense\b/g,"licence").replace(/\bcatalog\b/g,"catalogue").replace(/\bdialog\b/g,"dialogue").replace(/\bGray\b/g,"Grey").replace(/\bgray\b/g,"grey").replace(/\banalyze\b/g,"analyse").replace(/\banalyzes\b/g,"analyses").replace(/\bCatalog\b/g,"Catalogue").replace(/\blabor\b/g,"labour").replace(/\bspecialization\b/gi,m=>m[0]==="S"?"Specialisation":"specialisation").replace(/\brealized\b/g,"realised").replace(/\bstabilize\b/g,"stabilise").replace(/\bnormalization\b/g,"normalisation").replace(/\bnormalized\b/g,"normalised");return raw.replace(key,()=>value);
+ if(value===undefined)return null;if(locale==="en-GB")value=value.replace(/\bLabor\b/g,"Labour").replace(/\blicense\b/g,"licence").replace(/\bcatalog\b/g,"catalogue").replace(/\bdialog\b/g,"dialogue").replace(/\bGray\b/g,"Grey").replace(/\bgray\b/g,"grey").replace(/\banalyze\b/g,"analyse").replace(/\banalyzing\b/g,"analysing").replace(/\banalyzes\b/g,"analyses").replace(/\bCatalog\b/g,"Catalogue").replace(/\blabor\b/g,"labour").replace(/\bspecialization\b/gi,m=>m[0]==="S"?"Specialisation":"specialisation").replace(/\brealized\b/g,"realised").replace(/\bstabilize\b/g,"stabilise").replace(/\bnormalization\b/g,"normalisation").replace(/\bnormalized\b/g,"normalised");return raw.replace(key,()=>value);
 }
 // Static editorial strings have an immutable Portuguese source. Browser page
 // translation and repeated locale changes must never become their new source.
@@ -119,7 +119,48 @@ function syncStatic(locale){
   el.lang=value===sourceText?source:locale;
  }
 }
-function nativeTranslate(root){if(!root||!nativeLocales.has(lang))return;const denied='script,style,noscript,textarea,input,code,pre,kbd,samp,.formula,.abbr-text,.brand,.assistant-message.user,[aria-busy=true],[translate=no],#iveem-language-control,#iveem-language-note,#citation-text,[contenteditable=true],#municipio-sugestoes,#assistant-messages';const isDenied=el=>!el||el.closest(denied)||el.closest('option:not([value])');function node(n){if(isDenied(n.parentElement))return;const raw=n.nodeValue,r=saved.get(n);if(r&&raw===r.translated)return;const value=nativeText(raw,lang);if(value!==null&&value!==raw){saved.set(n,{original:raw,translated:value});n.nodeValue=value;}}if(root.nodeType===3){node(root);return;}if(root.nodeType!==1&&root.nodeType!==9)return;if(root.nodeType===1&&isDenied(root))return;const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);while(walker.nextNode())node(walker.currentNode);const elements=[...(root.nodeType===1?[root]:[]),...root.querySelectorAll('[aria-label],[placeholder],[title],[alt]')];for(const el of elements){if(el.closest('#iveem-language-control,#iveem-language-note,#assistant-messages,.abbr-text,[translate=no]'))continue;for(const attr of ['aria-label','placeholder','title','alt']){const raw=el.getAttribute(attr);if(!raw)continue;const existing=nativeAttributes.get(el)?.[attr];if(existing&&raw===existing.translated)continue;const value=nativeText(raw,lang);if(value!==null&&value!==raw){const r=nativeAttributes.get(el)||{};r[attr]={original:raw,translated:value};nativeAttributes.set(el,r);el.setAttribute(attr,value);}}}}
+function nativeTranslate(root){
+ if(!root||!nativeLocales.has(lang))return;
+ const denied='script,style,noscript,textarea,input,code,pre,kbd,samp,.formula,.abbr-text,.brand,.assistant-message.user,[aria-busy=true],[translate=no],#iveem-language-control,#iveem-language-note,#citation-text,[contenteditable=true],#municipio-sugestoes,#assistant-messages,option:not([value])';
+ const skipAttributes='#iveem-language-control,#iveem-language-note,#assistant-messages *,.abbr-text,[translate=no]';
+ function node(n){
+  if(!n.parentElement||n.parentElement.closest(denied))return;
+  const raw=n.nodeValue,r=saved.get(n);
+  if(r&&raw===r.translated)return;
+  const value=nativeText(raw,lang);
+  if(value!==null&&value!==raw){
+   saved.set(n,{original:raw,translated:value});
+   n.nodeValue=value;
+  }
+ }
+ if(root.nodeType===Node.TEXT_NODE){node(root);return;}
+ if(root.nodeType!==Node.ELEMENT_NODE&&root.nodeType!==Node.DOCUMENT_NODE)return;
+ const element=root.nodeType===Node.ELEMENT_NODE;
+ if(element&&root.closest(skipAttributes))return;
+ if(!element||!root.closest(denied)){
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+  while(walker.nextNode())node(walker.currentNode);
+ }
+ // A newly inserted form control can be the root of a mutation. Translate its
+ // accessible name and hint while leaving the value and any user text alone.
+ const elements=[...(element?[root]:[]),...root.querySelectorAll('[aria-label],[placeholder],[title],[alt]')];
+ for(const el of elements){
+  if(el.closest(skipAttributes))continue;
+  for(const attr of ['aria-label','placeholder','title','alt']){
+   const raw=el.getAttribute(attr);
+   if(!raw)continue;
+   const existing=nativeAttributes.get(el)?.[attr];
+   if(existing&&raw===existing.translated)continue;
+   const value=nativeText(raw,lang);
+   if(value!==null&&value!==raw){
+    const attrs=nativeAttributes.get(el)||{};
+    attrs[attr]={original:raw,translated:value};
+    nativeAttributes.set(el,attrs);
+    el.setAttribute(attr,value);
+   }
+  }
+ }
+}
 function startNative(){
  nativeTranslate(document.body);
  nativeObserver=new MutationObserver(records=>{
@@ -147,8 +188,26 @@ function add(tag,txt,attrs={}){const el=document.createElement(tag);if(txt)el.te
 function text(){const base=copy[primary(lang)]||copy.en,own=window.IVEEM_LANGUAGE_CONTROL_COPY?.[primary(lang)];return own?[...own,...base.slice(3)]:base;}
 function original(){stopNative();document.dispatchEvent(new CustomEvent("iveem:beforelanguagechange"));generation++;activationController?.abort();activationController=null;activating=false;capability="unchecked";observer?.disconnect();observer=null;clearTimeout(timer);pending.clear();running=false;for(const [n,r] of saved){if(n.isConnected&&n.nodeValue===r.translated)n.nodeValue=r.original;}saved.clear();cache.clear();syncStatic(source);engine?.destroy?.();reverse?.destroy?.();engine=reverse=null;reversePending=null;document.documentElement.lang="pt-BR";}
 function setNote(msg){if(msg&&primary(lang)==="en"&&!nativeLocales.has(lang))msg+=" Automatic translation is generic English; US/UK spelling is not guaranteed.";status.textContent=msg;note.hidden=!msg;status.lang=window.IVEEM_NATIVE_NOTICES?.[lang]||copy[primary(lang)]?lang:"en";status.dir=["ar","ur"].includes(lang)?"rtl":"auto";}
+// Retain the published Portuguese metadata for repeated switches and reset.
+// The server's canonical URL and scientific metadata stay unchanged.
+const originalMeta=new WeakMap();
+function syncMetadata(){
+ const selector='meta[name="description"],meta[property="og:description"],meta[name="twitter:description"],meta[property="og:title"],meta[name="twitter:title"]';
+ for(const el of document.head.querySelectorAll(selector)){
+  if(!originalMeta.has(el))originalMeta.set(el,el.content);
+  const raw=originalMeta.get(el);
+  el.content=lang===source?raw:(nativeText(raw,lang)??raw);
+ }
+ const locale=document.head.querySelector('meta[property="og:locale"]');
+ if(locale){
+  if(!originalMeta.has(locale))originalMeta.set(locale,locale.content);
+  const region=new Intl.Locale(lang).maximize().region;
+  locale.content=lang===source?originalMeta.get(locale):primary(lang)+"_"+region;
+ }
+}
 function refresh(){
  document.documentElement.lang=lang;
+ syncMetadata();
  const rtl=["ar","ur"].includes(lang);
  for(const el of document.querySelectorAll("main, footer, #assistant-panel"))el.dir=rtl?"rtl":"ltr";
  note.querySelector("button").setAttribute("aria-label",text()[0]);

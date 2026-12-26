@@ -18,6 +18,8 @@ Execute `node qa/site_i18n.cjs` para verificar se todas as chaves têm traduçõ
 
 Com o portal servido em `http://127.0.0.1:8765` e o Chromium do Playwright instalado, execute `python qa/i18n_runtime.py`. O teste percorre as doze páginas públicas, alterna os idiomas em consultas e comparações e confere o retorno ao português brasileiro. Inclui o caso de dados ausentes de Pato Branco em 2008 e confere o glossário e o relatório para impressão em inglês britânico e árabe.
 
+Em cada opção, o teste compara o título e as descrições da página com o catálogo e verifica o nome acessível da conversa com a Marie. Sem o tradutor do navegador, a Marie deve responder no idioma da consulta sobre Curitiba em 2023, Pato Branco em 2008 e a variação entre anos. Nomes oficiais, números, referências e siglas são preservados. As perguntas livres fora dos padrões reconhecidos continuam sujeitas às limitações do repertório local.
+
 O arquivo gerado em `qa/i18n-runtime-report.json` reúne os textos que precisam de conferência. O inventário considera a frase inteira, inclusive quando uma sigla abre uma explicação. Nomes, referências e códigos podem permanecer idênticos.
 
 ## Consolidação dos rascunhos

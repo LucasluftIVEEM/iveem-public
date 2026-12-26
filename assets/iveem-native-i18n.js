@@ -1194,7 +1194,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Variação descritiva dos escores entre os anos selecionados": [
     "Descriptive change in scores between selected years",
-    "Variação descritiva dos escores entre os anos selecionados"
+    "Variação descritiva dos valores entre os anos selecionados"
   ],
   "7. Leitura orientada": [
     "7. Guided interpretation",
@@ -1226,7 +1226,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O gráfico apresenta médias municipais anuais. A escala visual não altera os escores.": [
     "The chart presents annual municipal means. The visual scale does not change the scores.",
-    "O gráfico apresenta médias municipais anuais. A escala visual não altera os escores."
+    "O gráfico apresenta médias municipais anuais. A escala visual não altera os valores."
   ],
   "2. Distribuição e cobertura por ano": [
     "2. Distribution and coverage by year",
@@ -1234,7 +1234,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Mediana: valor central entre os municípios com escore disponível. Os extremos identificam a amplitude observada, não limites normativos.": [
     "Median: central value among municipalities with available scores. The extremes indicate the observed range, not normative thresholds.",
-    "Mediana: valor central entre os municípios com escore disponível. Os extremos identificam a amplitude observada, não limites normativos."
+    "Mediana: valor central entre os municípios com valor disponível. Os extremos identificam a amplitude observada, não limites normativos."
   ],
   "Estatísticas descritivas anuais dos escores municipais": [
     "Annual descriptive statistics for municipal scores",
@@ -1434,7 +1434,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Mede a proporção do emprego formal elegível fora das 22 divisões classificadas como sofisticadas pela pesquisa.": [
     "Measures the share of eligible formal employment outside the 22 divisions classified as sophisticated by the study.",
-    "Mede a proporção do emprego formal elegível fora das 22 divisões classificadas como sofisticadas pela pesquisa."
+    "Mede a proporção do emprego formal elegível fora das 22 divisões classificadas como sofisticadas pela investigação."
   ],
   "Combina a intensidade de exportações em relação ao VAF e a participação do emprego em divisões externamente expostas, ambos normalizados no painel completo.": [
     "Combines export intensity relative to VAF and the employment share in externally exposed divisions, both normalized across the full panel.",
@@ -1446,7 +1446,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A diferença decorre da composição das receitas consideradas na pesquisa. Transferências podem estabilizar as finanças; FF não é indicador direto de dívida, insolvência ou qualidade da gestão.": [
     "The difference arises from the composition of revenue considered in the study. Transfers may stabilize finances; FF is not a direct indicator of debt, insolvency or management quality.",
-    "A diferença decorre da composição das receitas consideradas na pesquisa. Transferências podem estabilizar as finanças; FF não é indicador direto de dívida, insolvência ou qualidade da gestão."
+    "A diferença decorre da composição das receitas consideradas na investigação. Transferências podem estabilizar as finanças; FF não é indicador direto de dívida, insolvência ou qualidade da gestão."
   ],
   "A diferença reflete a composição setorial do emprego e a taxonomia adotada. Não mede diretamente inovação, produtividade, escolaridade ou complexidade econômica (ECI).": [
     "The difference reflects the sectoral composition of employment and the adopted taxonomy. It does not directly measure innovation, productivity, education or economic complexity (ECI).",
@@ -1678,7 +1678,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Defesa: 12 de novembro de 2026. Agradecemos à orientadora, aos integrantes da banca e à UEPG pelas contribuições à formação acadêmica e à avaliação do trabalho.": [
     "Defense: 12 November 2026. We thank the supervisor, examination committee and UEPG for their contributions to academic training and evaluation of the thesis.",
-    "Defesa: 12 de novembro de 2026. Agradecemos à orientadora, aos integrantes da banca e à UEPG pelas contribuições à formação acadêmica e à avaliação do trabalho."
+    "Defesa: 12 de novembro de 2026. Agradecemos à orientadora, aos integrantes da banca e à UEPG pelas contribuições à formação académica e à avaliação do trabalho."
   ],
   "O portal é uma iniciativa autoral de divulgação científica desenvolvida posteriormente à monografia. Não constitui um site oficial da UEPG; os créditos acadêmicos não implicam responsabilidade dos docentes pelo desenvolvimento ou pelas atualizações do portal.": [
     "The portal is an author-led science communication initiative developed after the thesis. It is not an official UEPG website; academic credits do not imply that faculty members are responsible for development or updates of the portal.",
@@ -1686,7 +1686,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Canal principal de contato.": [
     "Main contact channel.",
-    "Canal principal de contato."
+    "Canal principal de contacto."
   ],
   "Aberto a cidadãos, estudantes, pesquisadores, empresas, prefeituras e demais instituições para dúvidas, sugestões, correções, parcerias e colaborações. O autor, Lucas Luft, responderá às mensagens assim que possível.": [
     "Open to citizens, students, researchers, businesses, municipal governments and other institutions for questions, suggestions, corrections, partnerships and collaborations. The author, Lucas Luft, will respond to messages when possible.",
@@ -1698,7 +1698,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Trajetória acadêmica e profissional do autor.": [
     "The author's academic and professional background.",
-    "Trajetória acadêmica e profissional do autor."
+    "Trajetória académica e profissional do autor."
   ],
   "Canal oficial de divulgação do projeto, com os destaques do Boletim Semanal e conteúdos de educação econômica.": [
     "Official project communication channel, with highlights from the Weekly Bulletin and economic education content.",
@@ -1706,7 +1706,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Acesse o Boletim Semanal": [
     "Access the Weekly Bulletin",
-    "Acesse o Boletim Semanal"
+    "Aceda ao Boletim Semanal"
   ],
   "Perfil pessoal do autor.": [
     "The author's personal profile.",
@@ -1806,7 +1806,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "100 perguntas de economia e do IVEEM, organizadas em oito temas. As explicações gerais são introdutórias; exemplos de mecanismos econômicos não representam resultados causais do índice.": [
     "100 questions on economics and IVEEM organized into eight topics. General explanations are introductory; examples of economic mechanisms do not represent causal findings of the index.",
-    "100 perguntas de economia e do IVEEM, organizadas em oito temas. As explicações gerais são introdutórias; exemplos de mecanismos econômicos não representam resultados causais do índice."
+    "100 perguntas de economia e do IVEEM, organizadas em oito temas. As explicações gerais são introdutórias; exemplos de mecanismos económicos não representam resultados causais do índice."
   ],
   "Pesquise uma dúvida ou escolha um assunto para abrir os resultados automaticamente. Se preferir, explore todas as perguntas abaixo.": [
     "Search for a question or select a topic to open results automatically. Alternatively, explore all the questions below.",
@@ -1946,7 +1946,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "IVEEM significa Índice de Vulnerabilidade Econômica Estrutural Municipal. É uma medida criada na pesquisa para estudar características que podem deixar a economia de uma cidade mais exposta a dificuldades.": [
     "IVEEM stands for the Municipal Structural Economic Vulnerability Index (Portuguese acronym). It is a measure developed in the study to examine characteristics that may leave a local economy more exposed to difficulties.",
-    "IVEEM significa Índice de Vulnerabilidade Económica Estrutural Municipal (designação original em português do Brasil: Índice de Vulnerabilidade Econômica Estrutural Municipal). É uma medida criada na investigação para estudar características que podem tornar a economia de uma cidade mais exposta a dificuldades."
+    "IVEEM significa Índice de Vulnerabilidade Económica Estrutural Municipal (designação original em português do Brasil: Índice de Vulnerabilidade Económica Estrutural Municipal). É uma medida criada na investigação para estudar características que podem tornar a economia de uma cidade mais exposta a dificuldades."
   ],
   "O que o IVEEM pretende medir?": [
     "What does IVEEM aim to measure?",
@@ -2401,8 +2401,8 @@ window.IVEEM_NATIVE_I18N={
     "O que é La Niña?"
   ],
   "La Niña é um fenômeno natural associado ao resfriamento acima do normal das águas do Pacífico equatorial e a mudanças na atmosfera. Seus efeitos sobre chuvas e temperaturas variam por região.": [
-    "La Niña is a natural phenomenon associated with below-normal cooling of equatorial Pacific waters and atmospheric changes. Its effects on rainfall and temperature vary by region.",
-    "La Niña é um fenómeno natural associado ao arrefecimento abaixo do nível normal das águas do Pacífico equatorial e a alterações na atmosfera. Os seus efeitos sobre a precipitação e as temperaturas variam por região."
+    "La Niña is a natural phenomenon associated with cooler-than-normal waters in the equatorial Pacific and changes in the atmosphere. Its effects on rainfall and temperature vary by region.",
+    "La Niña é um fenómeno natural associado a temperaturas da água inferiores ao normal no Pacífico equatorial e a alterações na atmosfera. Os seus efeitos sobre a precipitação e as temperaturas variam por região."
   ],
   "Como El Niño e La Niña podem afetar o IVEEM?": [
     "How can El Niño and La Niña affect IVEEM?",
@@ -2698,11 +2698,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A seleção das 22 divisões é uma proxy operacional fixa da pesquisa, não uma medida direta de tecnologia, produtividade ou complexidade econômica. A exclusão de uma atividade não significa ausência de conhecimento.": [
     "The selection of 22 divisions is a fixed operational proxy in the study, not a direct measure of technology, productivity or economic complexity. Excluding an activity does not imply an absence of knowledge.",
-    "A seleção das 22 divisões é uma proxy operacional fixa da pesquisa, não uma medida direta de tecnologia, produtividade ou complexidade econômica. A exclusão de uma atividade não significa ausência de conhecimento."
+    "A seleção das 22 divisões é uma proxy operacional fixa da investigação, não uma medida direta de tecnologia, produtividade ou complexidade económica. A exclusão de uma atividade não significa ausência de conhecimento."
   ],
   "A especificação combina intensidade exportadora e exposição setorial normalizadas, com pesos iguais. O componente de intensidade considera exportações FOB convertidas em reais em relação ao VAF; VAF não é PIB. O registro da exportação não identifica necessariamente seu local de produção.": [
     "The specification combines normalized export intensity and sectoral exposure with equal weights. The intensity component considers FOB exports converted to Brazilian reais relative to VAF; VAF is not GDP. The export record does not necessarily identify its production location.",
-    "A especificação combina intensidade exportadora e exposição setorial normalizadas, com pesos iguais. O componente de intensidade considera exportações FOB convertidas em reais em relação ao VAF; VAF não é PIB. O registro da exportação não identifica necessariamente seu local de produção."
+    "A especificação combina intensidade exportadora e exposição setorial normalizadas, com pesos iguais. O componente de intensidade considera exportações FOB convertidas em reais em relação ao VAF; VAF não é PIB. O registo da exportação não identifica necessariamente seu local de produção."
   ],
   "O município do declarante no Comex Stat pode ser diferente do local de produção. O VAF não é PIB. A escolha das 19 divisões de ESE precisa de validação externa adicional; as médias anuais do câmbio de 2006–2023 foram revalidadas com a API oficial do BCB em 22/12/2026; a autenticação histórica integral de Comex e VAF e a identidade de cada cotação histórica permanecem pendentes. Valores monetários brutos são nominais.": [
     "The reporting municipality in Comex Stat may differ from the production location. VAF is not GDP. Selection of the 19 ESE divisions requires further external validation; annual average exchange rates for 2006–2023 were revalidated with the official BCB API on 22/12/2026. Full historical authentication of Comex and VAF and the identity of each historical exchange-rate quotation remain pending. Gross monetary values are nominal.",
@@ -2710,7 +2710,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Quer entender como a estrutura econômica mudou ao longo do tempo? Abra esta análise apenas se desejar comparar dois anos. Ela é independente do período da consulta principal e utiliza os indicadores selecionados acima.": [
     "Want to understand how the economic structure changed over time? Open this analysis only if you wish to compare two years. It is independent of the main query period and uses the indicators selected above.",
-    "Quer entender como a estrutura econômica mudou ao longo do tempo? Abra esta análise apenas se desejar comparar dois anos. Ela é independente do período da consulta principal e utiliza os indicadores selecionados acima."
+    "Quer entender como a estrutura económica mudou ao longo do tempo? Abra esta análise apenas se desejar comparar dois anos. Ela é independente do período da consulta principal e utiliza os indicadores selecionados acima."
   ],
   "Diferenças em pontos do índice, não taxas de crescimento ou efeitos causais. A normalização e os pesos da versão publicada não são recalculados.": [
     "Differences are in index points, not growth rates or causal effects. Normalization and weights of the published version are not recalculated.",
@@ -2718,7 +2718,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "As médias são calculadas a partir dos escores municipais disponíveis, sem peso populacional ou econômico. A média do IVEEM municipal não equivale ao IVEEM de uma economia estadual agregada. Ausências não são zero. Em 2008, três municípios não têm CP, BSOF, DEXT e IVEEM, mas têm FF. Médias de indicadores com coberturas diferentes não são diretamente decomponíveis.": [
     "Means are calculated from available municipal scores, without population or economic weighting. The mean municipal IVEEM is not equivalent to an IVEEM for an aggregate state economy. Missing observations are not zero. In 2008, three municipalities lack CP, BSOF, DEXT and IVEEM but have FF. Means of indicators with different coverage cannot be directly decomposed.",
-    "As médias são calculadas a partir dos escores municipais disponíveis, sem peso populacional ou econômico. A média do IVEEM municipal não equivale ao IVEEM de uma economia estadual agregada. Ausências não são zero. Em 2008, três municípios não têm CP, BSOF, DEXT e IVEEM, mas têm FF. Médias de indicadores com coberturas diferentes não são diretamente decomponíveis."
+    "As médias são calculadas a partir dos valores municipais disponíveis, sem peso populacional ou económico. A média do IVEEM municipal não equivale ao IVEEM de uma economia estadual agregada. Ausências não são zero. Em 2008, três municípios não têm CP, BSOF, DEXT e IVEEM, mas têm FF. Médias de indicadores com coberturas diferentes não são diretamente decomponíveis."
   ],
   "As médias do período atribuem peso igual a cada ano; mudanças não demonstram causalidade. Consulte a": [
     "Period means give equal weight to each year; changes do not demonstrate causality. See the",
@@ -2730,11 +2730,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "As sugestões são possibilidades de atuação, não efeitos causais estimados pelo IVEEM. Confirme o diagnóstico com dados atualizados, consulte a população e os agentes econômicos, avalie competências legais, custos, benefícios e alternativas antes de decidir. Não se deve reduzir um escore à custa de emprego, renda, serviços públicos ou competitividade. As referências orientam o desenho das ações, mas não comprovam eficácia no município selecionado.": [
     "Suggestions are possible courses of action, not causal effects estimated by IVEEM. Confirm the diagnosis with up-to-date data, consult residents and economic actors, and assess legal responsibilities, costs, benefits and alternatives before deciding. Scores should not be reduced at the expense of employment, income, public services or competitiveness. References guide the design of actions but do not establish effectiveness in the selected municipality.",
-    "As sugestões são possibilidades de atuação, não efeitos causais estimados pelo IVEEM. Confirme o diagnóstico com dados atualizados, consulte a população e os agentes econômicos, avalie competências legais, custos, benefícios e alternativas antes de decidir. Não se deve reduzir um escore à custa de emprego, renda, serviços públicos ou competitividade. As referências orientam o desenho das ações, mas não comprovam eficácia no município selecionado."
+    "As sugestões são possibilidades de atuação, não efeitos causais estimados pelo IVEEM. Confirme o diagnóstico com dados atualizados, consulte a população e os agentes económicos, avalie competências legais, custos, benefícios e alternativas antes de decidir. Não se deve reduzir um valor à custa de emprego, renda, serviços públicos ou competitividade. As referências orientam o desenho das ações, mas não comprovam eficácia no município selecionado."
   ],
   "Na consulta municipal, a ordem de atenção considera dois sinais descritivos: escore do ano final acima da mediana estadual do mesmo ano e aumento do escore entre as pontas de pelo menos 0,0001 ponto (precisão de apresentação, não significância). Primeiro aparecem dimensões com ambos os sinais, depois com um e depois com nenhum; dimensões sem dados finais recebem orientação de diagnóstico. Na consulta estadual, considera-se apenas a variação das médias municipais. A ordem não é ranking de prioridades de investimento nem limiar validado de risco. Em ano único não há comparação temporal. Os filtros são respeitados; o IVEEM agregado não gera uma política própria sem examinar as dimensões.": [
     "In the municipal explorer, the order of attention considers two descriptive signals: a final-year score above the state median for that year and an increase between endpoints of at least 0.0001 points (display precision, not significance). Dimensions with both signals appear first, then one and then none; dimensions lacking final-year data receive diagnostic guidance. In the state overview, only the change in municipal means is considered. This order is neither an investment priority ranking nor a validated risk threshold. A single year does not permit temporal comparison. Filters are respected; aggregate IVEEM does not identify a separate policy without examining its dimensions.",
-    "Na consulta municipal, a ordem de atenção considera dois sinais descritivos: escore do ano final acima da mediana estadual do mesmo ano e aumento do escore entre as pontas de pelo menos 0,0001 ponto (precisão de apresentação, não significância). Primeiro aparecem dimensões com ambos os sinais, depois com um e depois com nenhum; dimensões sem dados finais recebem orientação de diagnóstico. Na consulta estadual, considera-se apenas a variação das médias municipais. A ordem não é ranking de prioridades de investimento nem limiar validado de risco. Em ano único não há comparação temporal. Os filtros são respeitados; o IVEEM agregado não gera uma política própria sem examinar as dimensões."
+    "Na consulta municipal, a ordem de atenção considera dois sinais descritivos: valor do ano final acima da mediana estadual do mesmo ano e aumento do valor entre as pontas de pelo menos 0,0001 ponto (precisão de apresentação, não significância). Primeiro aparecem dimensões com ambos os sinais, depois com um e depois com nenhum; dimensões sem dados finais recebem orientação de diagnóstico. Na consulta estadual, considera-se apenas a variação das médias municipais. A ordem não é ranking de prioridades de investimento nem limiar validado de risco. Em ano único não há comparação temporal. Os filtros são respeitados; o IVEEM agregado não gera uma política própria sem examinar as dimensões."
   ],
   "Referências gerais:": [
     "General references:",
@@ -2766,7 +2766,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e arquivos internos permanecem fora da distribuição.": [
     "The IVEEM Paraná panel contains 7,182 records for 399 municipalities between 2006 and 2023, of which 7,179 have complete scores. We provide the aggregate municipal score panel, dictionary, version and integrity controls. Microdata, small sectoral counts, raw accounting items and internal files remain outside distribution.",
-    "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e arquivos internos permanecem fora da distribuição."
+    "O painel IVEEM Paraná reúne 7.182 registos dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem valores completos. Disponibilizamos o painel agregado de valores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e ficheiros internos permanecem fora da distribuição."
   ],
   "O índice agregado combina quatro dimensões com pesos iguais na especificação de referência. Os filtros de período não recalcularão pesos ou normalização.": [
     "The aggregate index combines four equally weighted dimensions in the reference specification. Period filters do not recalculate weights or normalization.",
@@ -2814,7 +2814,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   ". Auditoria anterior registra identidade binária dos 18 arquivos anuais com o FTP oficial nas datas verificadas. Isso não elimina rupturas de comparabilidade.": [
     ". A previous audit records binary identity of the 18 annual files with the official FTP on the verified dates. This does not eliminate comparability breaks.",
-    ". Auditoria anterior registra identidade binária dos 18 arquivos anuais com o FTP oficial nas datas verificadas. Isso não elimina rupturas de comparabilidade."
+    ". Auditoria anterior registra identidade binária dos 18 ficheiros anuais com o FTP oficial nas datas verificadas. Isso não elimina rupturas de comparabilidade."
   ],
   "Documentação da API oficial": [
     "Official API documentation",
@@ -2826,7 +2826,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   ". Demonstrativos fiscais requerem conciliação de classificação, perímetro e versões. Auditorias anteriores registram autenticação dos sete arquivos FINBRA de 2006–2012; a autenticação não prova a correção de cada rubrica.": [
     ". Fiscal statements require reconciliation of classification, scope and versions. Previous audits record authentication of the seven FINBRA files for 2006–2012; authentication does not establish the correctness of every item.",
-    ". Demonstrativos fiscais requerem conciliação de classificação, perímetro e versões. Auditorias anteriores registram autenticação dos sete arquivos FINBRA de 2006–2012; a autenticação não prova a correção de cada rubrica."
+    ". Demonstrativos fiscais requerem conciliação de classificação, perímetro e versões. Auditorias anteriores registram autenticação dos sete ficheiros FINBRA de 2006–2012; a autenticação não prova a correção de cada rubrica."
   ],
   "Comex Stat / MDIC — exportações FOB": [
     "Comex Stat / MDIC — FOB exports",
@@ -2834,7 +2834,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Arquivos de dados abertos": [
     "Open data files",
-    "Arquivos de dados abertos"
+    "Ficheiros de dados abertos"
   ],
   "Metodologia e perguntas frequentes": [
     "Methodology and frequently asked questions",
@@ -2842,7 +2842,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   ". O recorte municipal representa o domicílio fiscal do declarante. Em 22/12/2026, os 18 downloads anuais oficiais não puderam ser autenticados por falha de validação TLS, inclusive na tentativa pelo domínio governamental legado; nenhum certificado foi ignorado. A reprodução com os arquivos arquivados já foi registrada pela auditoria A07.": [
     ". The municipal scope represents the reporting party's tax domicile. On 22/12/2026, the 18 official annual downloads could not be authenticated due to TLS validation failure, including an attempt via the legacy government domain; no certificate was bypassed. Replication with archived files was previously recorded in audit A07.",
-    ". O recorte municipal representa o domicílio fiscal do declarante. Em 22/12/2026, os 18 downloads anuais oficiais não puderam ser autenticados por falha de validação TLS, inclusive na tentativa pelo domínio governamental legado; nenhum certificado foi ignorado. A reprodução com os arquivos arquivados já foi registrada pela auditoria A07."
+    ". O recorte municipal representa o domicílio fiscal do declarante. Em 22/12/2026, os 18 downloads anuais oficiais não puderam ser autenticados por falha de validação TLS, inclusive na tentativa pelo domínio governamental legado; nenhum certificado foi ignorado. A reprodução com os ficheiros arquivados já foi registada pela auditoria A07."
   ],
   "Banco Central — câmbio (R$/US$)": [
     "Central Bank — exchange rate (R$/US$)",
@@ -2886,7 +2886,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   ". Reauditoria de 22/12/2026: os 18 HTML arquivados coincidem por SHA-256 com a matriz A15; cada tabela fiscal contém 399 municípios, totalizando 7.182 registros e o cabeçalho do ano-base correto. Os 18 HTML também contêm elementos ocultos de extensão do navegador fora da tabela fiscal; essas capturas não são respostas brutas do servidor. Não são republicadas. A confirmação da edição na SEFA e as condições de redistribuição permanecem abertas.": [
     ". Re-audit on 22/12/2026: all 18 archived HTML files match matrix A15 by SHA-256; each fiscal table contains 399 municipalities, totaling 7,182 records, and the correct base-year heading. The 18 HTML files also contain hidden browser-extension elements outside the fiscal table; these captures are not raw server responses. They are not republished. Confirmation of the SEFA edition and redistribution conditions remains unresolved.",
-    ". Reauditoria de 22/12/2026: os 18 HTML arquivados coincidem por SHA-256 com a matriz A15; cada tabela fiscal contém 399 municípios, totalizando 7.182 registros e o cabeçalho do ano-base correto. Os 18 HTML também contêm elementos ocultos de extensão do navegador fora da tabela fiscal; essas capturas não são respostas brutas do servidor. Não são republicadas. A confirmação da edição na SEFA e as condições de redistribuição permanecem abertas."
+    ". Reauditoria de 22/12/2026: os 18 HTML arquivados coincidem por SHA-256 com a matriz A15; cada tabela fiscal contém 399 municípios, totalizando 7.182 registos e o cabeçalho do ano-base correto. Os 18 HTML também contêm elementos ocultos de extensão do navegador fora da tabela fiscal; essas capturas não são respostas brutas do servidor. Não são republicadas. A confirmação da edição na SEFA e as condições de redistribuição permanecem abertas."
   ],
   "IBGE — classificação e território": [
     "IBGE — classification and territory",
@@ -2902,7 +2902,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Links oficiais de referência consultados em 22/12/2026. A disponibilidade pública das fontes não implica licença automática para redistribuir todos os arquivos derivados. A edição e o hash de cada insumo devem acompanhar o pacote de replicação quando liberado.": [
     "Official reference links consulted on 22/12/2026. Public availability of sources does not imply automatic permission to redistribute all derived files. The edition and hash of each input must accompany the replication package when released.",
-    "Links oficiais de referência consultados em 22/12/2026. A disponibilidade pública das fontes não implica licença automática para redistribuir todos os arquivos derivados. A edição e o hash de cada insumo devem acompanhar o pacote de replicação quando liberado."
+    "Links oficiais de referência consultados em 22/12/2026. A disponibilidade pública das fontes não implica licença automática para redistribuir todos os ficheiros derivados. A edição e o hash de cada insumo devem acompanhar o pacote de replicação quando liberado."
   ],
   "O portal passou em testes funcionais de Chromium desktop e mobile, incluindo o domínio público. A auditoria automatizada de acessibilidade em quatro estados locais e quatro em produção não detectou violações nas regras WCAG testadas. A revisão de atributos ARIA redundantes foi concluída; permanecem verificações manuais de contraste e demais critérios não automatizáveis.": [
     "The portal passed functional Chromium desktop and mobile tests, including the public domain. Automated accessibility audits in four local and four production states detected no violations of the WCAG rules tested. Review of redundant ARIA attributes was completed; manual contrast checks and other non-automatable criteria remain outstanding.",
@@ -2958,11 +2958,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Baixar escores municipais (JSON)": [
     "Download municipal scores (JSON)",
-    "Baixar escores municipais (JSON)"
+    "Descarregar valores municipais (JSON)"
   ],
   "Nenhum arquivo de auditoria interna ou base privada integra esta publicação. O mapa utiliza uma derivação da malha pública do IBGE hospedada junto ao portal, sem transmitir a seleção municipal ao órgão.": [
     "No internal audit file or private dataset forms part of this publication. The map uses a derivative of public IBGE boundaries hosted with the portal, without sending the municipal selection to IBGE.",
-    "Nenhum arquivo de auditoria interna ou base privada integra esta publicação. O mapa utiliza uma derivação da malha pública do IBGE hospedada junto ao portal, sem transmitir a seleção municipal ao órgão."
+    "Nenhum ficheiro de auditoria interna ou base privada integra esta publicação. O mapa utiliza uma derivação da malha pública do IBGE hospedada junto ao portal, sem transmitir a seleção municipal ao órgão."
   ],
   "Transparência científica": [
     "Scientific transparency",
@@ -2974,7 +2974,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A publicação inicial disponibiliza exclusivamente os escores agregados e indicadores de qualidade. A base foi recuperada de uma candidata web anteriormente confrontada com a R13, restaurando o valor de referência de Bela Vista do Paraíso/2014 documentado na auditoria G7. Não constitui homologação integral das fontes primárias, revisão por pares ou endosso institucional.": [
     "The initial publication provides only aggregate scores and quality indicators. The dataset was recovered from a web candidate previously reconciled with R13, restoring the reference value for Bela Vista do Paraíso/2014 documented in audit G7. It does not constitute full validation of primary sources, peer review or institutional endorsement.",
-    "A publicação inicial disponibiliza exclusivamente os escores agregados e indicadores de qualidade. A base foi recuperada de uma candidata web anteriormente confrontada com a R13, restaurando o valor de referência de Bela Vista do Paraíso/2014 documentado na auditoria G7. Não constitui homologação integral das fontes primárias, revisão por pares ou endosso institucional."
+    "A publicação inicial disponibiliza exclusivamente os valores agregados e indicadores de qualidade. A base foi recuperada de uma candidata web anteriormente confrontada com a R13, restaurando o valor de referência de Bela Vista do Paraíso/2014 documentado na auditoria G7. Não constitui homologação integral das fontes primárias, revisão por pares ou endosso institucional."
   ],
   "O IVEEM é uma medida composta de características estruturais. Não representa, por si só, probabilidade de crise, medida de bem-estar ou evidência de causalidade.": [
     "IVEEM is a composite measure of structural characteristics. It does not by itself represent crisis probability, a measure of well-being or evidence of causality.",
@@ -2990,7 +2990,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "399 municípios × 18 anos = 7.182 município-anos; 7.179 índices calculáveis e três ausentes. A igualdade aritmética entre os produtos derivados foi conferida nas auditorias anteriores. Nesta publicação foram verificadas novamente as 7.182 chaves, os limites dos escores, as três ausências e a identidade aritmética nas 7.179 linhas completas.": [
     "399 municipalities × 18 years = 7,182 municipality-years; 7,179 calculable indices and three missing. Arithmetic equality across derived products was checked in previous audits. This publication rechecked the 7,182 keys, score bounds, three missing observations and arithmetic identity in the 7,179 complete rows.",
-    "399 municípios × 18 anos = 7.182 município-anos; 7.179 índices calculáveis e três ausentes. A igualdade aritmética entre os produtos derivados foi conferida nas auditorias anteriores. Nesta publicação foram verificadas novamente as 7.182 chaves, os limites dos escores, as três ausências e a identidade aritmética nas 7.179 linhas completas."
+    "399 municípios × 18 anos = 7.182 município-anos; 7.179 índices calculáveis e três ausentes. A igualdade aritmética entre os produtos derivados foi conferida nas auditorias anteriores. Nesta publicação foram verificadas novamente as 7.182 chaves, os limites dos valores, as três ausências e a identidade aritmética nas 7.179 linhas completas."
   ],
   "1. Ausências de 2008": [
     "1. Missing observations in 2008",
@@ -3006,7 +3006,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Os anos de 2022 e 2023 representam mudança de captação. A revisão oficial da CNAE da RAIS 2022 ocorreu em 2024. Identidade do arquivo histórico com a edição consultada não assegura comparabilidade plena.": [
     "The years 2022 and 2023 represent a data collection change. Official revision of the RAIS 2022 CNAE occurred in 2024. Identity of the historical file with the consulted edition does not ensure full comparability.",
-    "Os anos de 2022 e 2023 representam mudança de captação. A revisão oficial da CNAE da RAIS 2022 ocorreu em 2024. Identidade do arquivo histórico com a edição consultada não assegura comparabilidade plena."
+    "Os anos de 2022 e 2023 representam mudança de captação. A revisão oficial da CNAE da RAIS 2022 ocorreu em 2024. Identidade do ficheiro histórico com a edição consultada não assegura comparabilidade plena."
   ],
   "3. Pendências fiscais específicas": [
     "3. Specific outstanding fiscal issues",
@@ -3014,7 +3014,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Cinco rejeições de valores originais FINBRA permanecem sem confirmação contábil independente: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 e Pato Branco/2012. Três preenchimentos RREO ajustados por mediana (Curiúva/2015, Congonhinhas/2016 e Jataizinho/2016) não demonstram equivalência contábil de fontes. A divergência de Bela Vista do Paraíso/2014 não foi incorporada como correção à série de referência. Há também rastreabilidade pendente em outros confrontos fiscais.": [
     "Five rejections of original FINBRA values remain without independent accounting confirmation: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 and Pato Branco/2012. Three median-adjusted RREO fills (Curiúva/2015, Congonhinhas/2016 and Jataizinho/2016) do not establish accounting equivalence across sources. The discrepancy for Bela Vista do Paraíso/2014 was not incorporated as a correction to the reference series. Traceability also remains unresolved in other fiscal reconciliations.",
-    "Cinco rejeições de valores originais FINBRA permanecem sem confirmação contábil independente: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 e Pato Branco/2012. Três preenchimentos RREO ajustados por mediana (Curiúva/2015, Congonhinhas/2016 e Jataizinho/2016) não demonstram equivalência contábil de fontes. A divergência de Bela Vista do Paraíso/2014 não foi incorporada como correção à série de referência. Há também rastreabilidade pendente em outros confrontos fiscais."
+    "Cinco rejeições de valores originais FINBRA permanecem sem confirmação contabilística independente: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 e Pato Branco/2012. Três preenchimentos RREO ajustados por mediana (Curiúva/2015, Congonhinhas/2016 e Jataizinho/2016) não demonstram equivalência contabilística de fontes. A divergência de Bela Vista do Paraíso/2014 não foi incorporada como correção à série de referência. Há também rastreabilidade pendente em outros confrontos fiscais."
   ],
   "4. Proveniência e direitos de uso": [
     "4. Provenance and usage rights",
@@ -3022,7 +3022,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Reprodução numérica não substitui autenticação de todas as versões primárias. A reconsulta do BCB confirmou as 18 médias anuais e contagens. A origem histórica de Comex e VAF e a identidade binária dos arquivos cambiais ainda requerem conferência. O detalhamento setorial permanece restrito até avaliação de direitos e pequenas células. O acesso público às fontes não equivale a autorização de redistribuição integral.": [
     "Numerical replication does not replace authentication of all primary versions. The BCB re-query confirmed the 18 annual means and counts. Historical provenance of Comex and VAF and binary identity of exchange-rate files still require checking. Sectoral detail remains restricted pending assessment of rights and small cells. Public access to sources is not equivalent to authorization for full redistribution.",
-    "Reprodução numérica não substitui autenticação de todas as versões primárias. A reconsulta do BCB confirmou as 18 médias anuais e contagens. A origem histórica de Comex e VAF e a identidade binária dos arquivos cambiais ainda requerem conferência. O detalhamento setorial permanece restrito até avaliação de direitos e pequenas células. O acesso público às fontes não equivale a autorização de redistribuição integral."
+    "Reprodução numérica não substitui autenticação de todas as versões primárias. A reconsulta do BCB confirmou as 18 médias anuais e contagens. A origem histórica de Comex e VAF e a identidade binária dos ficheiros cambiais ainda requerem conferência. O detalhamento setorial permanece restrito até avaliação de direitos e pequenas células. O acesso público às fontes não equivale a autorização de redistribuição integral."
   ],
   "5. Validade e compensabilidade": [
     "5. Validity and compensability",
@@ -3030,7 +3030,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Pesos iguais são uma escolha metodológica, não prova de igual relevância econômica. A média permite compensação entre dimensões. Robustez não comprova validade externa; avaliações retrospectivas dos choques não estabelecem previsão prospectiva, causalidade ou superioridade conclusiva frente a todos os indicadores alternativos.": [
     "Equal weights are a methodological choice, not proof of equal economic relevance. The mean allows compensation across dimensions. Robustness does not establish external validity; retrospective shock evaluations do not establish prospective prediction, causality or conclusive superiority over all alternative indicators.",
-    "Pesos iguais são uma escolha metodológica, não prova de igual relevância econômica. A média permite compensação entre dimensões. Robustez não comprova validade externa; avaliações retrospectivas dos choques não estabelecem previsão prospectiva, causalidade ou superioridade conclusiva frente a todos os indicadores alternativos."
+    "Pesos iguais são uma escolha metodológica, não prova de igual relevância económica. A média permite compensação entre dimensões. Robustez não comprova validade externa; avaliações retrospectivas dos choques não estabelecem previsão prospectiva, causalidade ou superioridade conclusiva frente a todos os indicadores alternativos."
   ],
   "6. Limites de cobertura": [
     "6. Coverage limitations",
@@ -3042,7 +3042,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Correções que alterem escores deverão gerar nova versão identificável, preservando a R13 e o histórico da monografia. Ausências, interpolações, tratamentos e limitações documentais serão diferenciados no painel e nos downloads.": [
     "Corrections that change scores must produce a new identifiable version, preserving R13 and the thesis history. Missing observations, interpolations, treatments and documentary limitations will be distinguished in the panel and downloads.",
-    "Correções que alterem escores deverão gerar nova versão identificável, preservando a R13 e o histórico da monografia. Ausências, interpolações, tratamentos e limitações documentais serão diferenciados no painel e nos downloads."
+    "Correções que alterem valores deverão gerar nova versão identificável, preservando a R13 e o histórico da monografia. Ausências, interpolações, tratamentos e limitações documentais serão diferenciados no painel e nos downloads."
   ],
   "Se algum dia houver uma iniciativa de arrecadação, ela será anunciada previamente neste portal e pelos canais oficiais do projeto, com finalidade, justificativa e destinação dos recursos claramente informadas. Essa possibilidade não altera a gratuidade do acesso. Não confie em cobranças, pedidos de Pix ou transferências divulgados por terceiros, mesmo que utilizem nosso nome, logotipo ou imagens do autor.": [
     "If a fundraising initiative is ever created, it will be announced in advance on this portal and through official project channels, clearly stating its purpose, justification and use of funds. This possibility does not change free access. Do not trust payment requests, Pix requests or transfers advertised by third parties, even if they use our name, logo or images of the author.",
@@ -3050,15 +3050,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "entre imediatamente em contato com seu banco pelos canais oficiais. Em caso de suspeita de fraude via Pix, solicite a análise pelo Mecanismo Especial de Devolução (MED). Preserve as evidências e registre um boletim de ocorrência. A devolução não é garantida. Não espere uma resposta do projeto para procurar seu banco ou a polícia.": [
     "contact your bank immediately through official channels. In cases of suspected Pix fraud, request assessment through the Special Refund Mechanism (MED). Preserve evidence and file a police report. A refund is not guaranteed. Do not wait for the project to respond before contacting your bank or police.",
-    "entre imediatamente em contato com seu banco pelos canais oficiais. Em caso de suspeita de fraude via Pix, solicite a análise pelo Mecanismo Especial de Devolução (MED). Preserve as evidências e registre um boletim de ocorrência. A devolução não é garantida. Não espere uma resposta do projeto para procurar seu banco ou a polícia."
+    "entre imediatamente em contacto com o seu banco pelos canais oficiais. Em caso de suspeita de fraude via Pix, solicite a análise pelo Mecanismo Especial de Devolução (MED). Preserve as evidências e registre um boletim de ocorrência. A devolução não é garantida. Não espere uma resposta do projeto para procurar seu banco ou a polícia."
   ],
   "Para golpes no Paraná, consulte o serviço gratuito da Polícia Civil do Paraná (PCPR) para registrar boletim de ocorrência de estelionato pela internet. Se o caso não atender aos requisitos do serviço, procure uma delegacia. Em outros estados, consulte a Polícia Civil competente. Informe seus dados pessoais apenas no serviço policial oficial, não ao IVEEM.": [
     "For scams in Paraná, use the Paraná Civil Police (PCPR) free online fraud-reporting service. If your case does not meet the service requirements, visit a police station. In other states, contact the relevant Civil Police. Provide personal data only to official police services, not to IVEEM.",
-    "Para golpes no Paraná, consulte o serviço gratuito da Polícia Civil do Paraná (PCPR) para registrar boletim de ocorrência de estelionato pela internet. Se o caso não atender aos requisitos do serviço, procure uma delegacia. Em outros estados, consulte a Polícia Civil competente. Informe seus dados pessoais apenas no serviço policial oficial, não ao IVEEM."
+    "Para golpes no Paraná, consulte o serviço gratuito da Polícia Civil do Paraná (PCPR) para registar boletim de ocorrência de estelionato pela internet. Se o caso não atender aos requisitos do serviço, procure uma delegacia. Em outros estados, consulte a Polícia Civil competente. Informe seus dados pessoais apenas no serviço policial oficial, não ao IVEEM."
   ],
   "Registrar boletim de ocorrência de estelionato — Polícia Civil do Paraná (nova aba)": [
     "File a fraud police report — Paraná Civil Police (new tab)",
-    "Registrar boletim de ocorrência de estelionato — Polícia Civil do Paraná (nova aba)"
+    "Registar boletim de ocorrência de estelionato — Polícia Civil do Paraná (novo separador)"
   ],
   "Proteja seu CPF ou CNPJ em caso de vazamento de dados": [
     "Protect your CPF or CNPJ in case of a data leak",
@@ -3066,23 +3066,23 @@ window.IVEEM_NATIVE_I18N={
   ],
   "serviço gratuito do Banco Central para impedir a abertura de novas contas e a inclusão como titular ou representante em contas abrangidas pelo serviço enquanto a proteção estiver ativa. Pode ser utilizado preventivamente, mesmo sem suspeita de vazamento. Acesse o serviço oficial com sua conta gov.br de nível prata ou ouro e verificação em duas etapas; ative a proteção no Meu BC. Quando precisar abrir uma conta, poderá desativá-la e reativá-la depois.": [
     "a free Central Bank service that prevents opening new accounts and adding you as an account holder or representative on accounts covered by the service while protection is active. It can be used preventively, even without a suspected data leak. Access the official service with a silver- or gold-level gov.br account and two-step verification; activate protection in Meu BC. If you need to open an account, you can deactivate and reactivate it afterward.",
-    "serviço gratuito do Banco Central para impedir a abertura de novas contas e a inclusão como titular ou representante em contas abrangidas pelo serviço enquanto a proteção estiver ativa. Pode ser utilizado preventivamente, mesmo sem suspeita de vazamento. Acesse o serviço oficial com sua conta gov.br de nível prata ou ouro e verificação em duas etapas; ative a proteção no Meu BC. Quando precisar abrir uma conta, poderá desativá-la e reativá-la depois."
+    "serviço gratuito do Banco Central para impedir a abertura de novas contas e a inclusão como titular ou representante em contas abrangidas pelo serviço enquanto a proteção estiver ativa. Pode ser utilizado preventivamente, mesmo sem suspeita de vazamento. Aceda ao serviço oficial com a sua conta gov.br de nível prata ou ouro e verificação em duas etapas; ative a proteção no Meu BC. Quando precisar abrir uma conta, poderá desativá-la e reativá-la depois."
   ],
   "Essa proteção não apaga dados vazados, não encerra contas existentes e não impede todos os tipos de fraude. Para verificar se existem relacionamentos bancários que você não reconhece, consulte também o relatório de Contas e Relacionamentos (CCS) do Registrato e procure a instituição responsável se encontrar irregularidades.": [
     "This protection does not erase leaked data, close existing accounts or prevent every type of fraud. To check for unrecognized banking relationships, also consult the Accounts and Relationships (CCS) report in Registrato and contact the responsible institution if you find irregularities.",
-    "Essa proteção não apaga dados vazados, não encerra contas existentes e não impede todos os tipos de fraude. Para verificar se existem relacionamentos bancários que você não reconhece, consulte também o relatório de Contas e Relacionamentos (CCS) do Registrato e procure a instituição responsável se encontrar irregularidades."
+    "Essa proteção não apaga dados divulgados indevidamente, não encerra contas existentes e não impede todos os tipos de fraude. Para verificar se existem relações bancárias que não reconheça, consulte também o relatório de Contas e Relacionamentos (CCS) do Registrato e procure a instituição responsável se encontrar irregularidades."
   ],
   "Acessar BC PROTEGE+ — serviço oficial gratuito (nova aba)": [
     "Access BC PROTEGE+ — free official service (new tab)",
-    "Acessar BC PROTEGE+ — serviço oficial gratuito (nova aba)"
+    "Aceder ao BC PROTEGE+ — serviço oficial gratuito (novo separador)"
   ],
   "Consultar contas e relacionamentos — Registrato (nova aba)": [
     "Check accounts and relationships — Registrato (new tab)",
-    "Consultar contas e relacionamentos — Registrato (nova aba)"
+    "Consultar contas e relacionamentos — Registrato (novo separador)"
   ],
   "Em caso de dúvidas sobre mensagens que utilizem o nome do IVEEM, entre em contato com Lucas Luft, bacharel em Ciências Econômicas pela Universidade Estadual de Ponta Grossa (UEPG), pelo": [
     "For questions about messages using IVEEM's name, contact Lucas Luft, a graduate in Economics from Universidade Estadual de Ponta Grossa (UEPG), via the",
-    "Em caso de dúvidas sobre mensagens que utilizem o nome do IVEEM, entre em contato com Lucas Luft, bacharel em Ciências Econômicas pela Universidade Estadual de Ponta Grossa (UEPG), pelo"
+    "Em caso de dúvidas sobre mensagens que utilizem o nome do IVEEM, entre em contacto com Lucas Luft, bacharel em Ciências Econômicas pela Universidade Estadual de Ponta Grossa (UEPG), pelo"
   ],
   "ou pelo": [
     "or via the",
@@ -3090,7 +3090,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "perfil pessoal no Instagram (@lucas.luft_, nova aba)": [
     "personal Instagram profile (@lucas.luft_, new tab)",
-    "perfil pessoal no Instagram (@lucas.luft_, nova aba)"
+    "perfil pessoal no Instagram (@lucas.luft_, novo separador)"
   ],
   ". O autor oferece orientação educativa geral, sem cobrança, e pode indicar os canais competentes. Isso não substitui atendimento bancário, policial ou jurídico especializado. Não envie dados sensíveis ou comprovantes com informações pessoais ao projeto.": [
     ". The author offers general educational guidance free of charge and may direct you to the appropriate channels. This does not replace specialized banking, police or legal assistance. Do not send sensitive data or receipts containing personal information to the project.",
@@ -3098,15 +3098,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Banco Central do Brasil — golpes e fraudes (nova aba)": [
     "Central Bank of Brazil — scams and fraud (new tab)",
-    "Banco Central do Brasil — golpes e fraudes (nova aba)"
+    "Banco Central do Brasil — golpes e fraudes (novo separador)"
   ],
   "Ministério da Justiça e Segurança Pública — falso Pix (nova aba)": [
     "Ministry of Justice and Public Security — fake Pix (new tab)",
-    "Ministério da Justiça e Segurança Pública — falso Pix (nova aba)"
+    "Ministério da Justiça e Segurança Pública — falso Pix (novo separador)"
   ],
   "Os filtros, cálculos, gráficos, relatórios e perguntas à Marie são processados no navegador. A conversa não é enviada a um serviço de inteligência artificial ou armazenada pelo portal; é descartada ao limpar a conversa ou sair da página. A preferência de tema é guardada localmente no navegador. A preferência de idioma também é guardada localmente; a tradução no dispositivo não envia textos ao IVEEM nem a um serviço externo. A tradução externa é opcional e tem política própria; pode não preservar gráficos ou outros recursos interativos. A versão científica de referência é a portuguesa. O portal não utiliza ferramentas próprias de publicidade, rastreamento comportamental ou cadastro de visitantes.": [
     "Filters, calculations, charts, reports and questions to Marie are processed in the browser. The conversation is not sent to an artificial intelligence service or stored by the portal; it is discarded when clearing the conversation or leaving the page. Theme and language preferences are stored locally in the browser. On-device translation does not send texts to IVEEM or an external service. External translation is optional and has its own policy; it may not preserve charts or other interactive features. The authoritative scientific version is Portuguese. The portal does not use its own advertising, behavioral tracking or visitor registration tools.",
-    "Os filtros, cálculos, gráficos, relatórios e perguntas à Marie são processados no navegador. A conversa não é enviada a um serviço de inteligência artificial ou armazenada pelo portal; é descartada ao limpar a conversa ou sair da página. A preferência de tema é guardada localmente no navegador. A preferência de idioma também é guardada localmente; a tradução no dispositivo não envia textos ao IVEEM nem a um serviço externo. A tradução externa é opcional e tem política própria; pode não preservar gráficos ou outros recursos interativos. A versão científica de referência é a portuguesa. O portal não utiliza ferramentas próprias de publicidade, rastreamento comportamental ou cadastro de visitantes."
+    "Os filtros, cálculos, gráficos, relatórios e perguntas à Marie são processados no navegador. A conversa não é enviada a um serviço de inteligência artificial ou armazenada pelo portal; é descartada ao limpar a conversa ou sair da página. A preferência de tema é guardada localmente no navegador. A preferência de idioma também é guardada localmente; a tradução no dispositivo não envia textos ao IVEEM nem a um serviço externo. A tradução externa é opcional e tem política própria; pode não preservar gráficos ou outros recursos interativos. A versão científica de referência é a portuguesa. O portal não utiliza ferramentas próprias de publicidade, rastreamento comportamental ou registo de visitantes."
   ],
   "O site é hospedado no GitHub Pages, que informa registrar endereços IP para segurança. Links para serviços externos seguem as políticas dos respectivos fornecedores. Consulte a": [
     "The site is hosted on GitHub Pages, which states that it logs IP addresses for security. Links to external services follow their providers' policies. See the",
@@ -3178,7 +3178,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Esta página reúne as condições de utilização e os compromissos públicos do Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM), portal gratuito de divulgação científica.": [
     "This page presents the terms of use and public commitments of the Municipal Structural Economic Vulnerability Index (IVEEM), a free science communication portal.",
-    "Esta página reúne as condições de utilização e os compromissos públicos do Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM), portal gratuito de divulgação científica."
+    "Esta página reúne as condições de utilização e os compromissos públicos do Índice de Vulnerabilidade Económica Estrutural Municipal (IVEEM), portal gratuito de divulgação científica."
   ],
   "Termos de uso": [
     "Terms of use",
@@ -3206,7 +3206,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Responsabilidade editorial e contato": [
     "Editorial responsibility and contact",
-    "Responsabilidade editorial e contato"
+    "Responsabilidade editorial e contacto"
   ],
   "1. Termos de uso": [
     "1. Terms of use",
@@ -3214,15 +3214,15 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O portal divulga resultados e materiais derivados da monografia de Ciências Econômicas de Lucas Luft na Universidade Estadual de Ponta Grossa (UEPG), sob orientação da Profa. Dra. Augusta Pelinski Raiher. É mantido pelo autor e não constitui um site institucional da universidade, nem um serviço oficial de órgãos públicos. A identificação das instituições e pessoas envolvidas não implica endosso do conteúdo atual do portal.": [
     "The portal presents results and materials derived from Lucas Luft's undergraduate Economics thesis at Universidade Estadual de Ponta Grossa (UEPG), supervised by Professor Augusta Pelinski Raiher. It is maintained by the author and is neither an institutional university website nor an official public-sector service. Identifying the institutions and persons involved does not imply endorsement of the portal's current content.",
-    "O portal divulga resultados e materiais derivados da monografia de Ciências Econômicas de Lucas Luft na Universidade Estadual de Ponta Grossa (UEPG), sob orientação da Profa. Dra. Augusta Pelinski Raiher. É mantido pelo autor e não constitui um site institucional da universidade, nem um serviço oficial de órgãos públicos. A identificação das instituições e pessoas envolvidas não implica endosso do conteúdo atual do portal."
+    "O portal divulga resultados e materiais derivados da monografia de Ciências Económicas de Lucas Luft na Universidade Estadual de Ponta Grossa (UEPG), sob orientação da Profa. Dra. Augusta Pelinski Raiher. É mantido pelo autor e não constitui um site institucional da universidade, nem um serviço oficial de órgãos públicos. A identificação das instituições e pessoas envolvidas não implica endosso do conteúdo atual do portal."
   ],
   "A consulta é gratuita, sem cadastro, assinatura ou pagamento. O material destina-se à pesquisa, ao ensino, à divulgação e ao apoio a diagnósticos, observadas as condições específicas das fontes e licenças. Não utilize o portal para fraude, falsa representação do projeto, violação de direitos de terceiros ou ações ilícitas que prejudiquem sua segurança ou disponibilidade. Críticas, citações lícitas e análises independentes são bem-vindas.": [
     "Access is free, without registration, subscription or payment. The material is intended for research, teaching, communication and diagnostic support, subject to specific source and license conditions. Do not use the portal for fraud, false representation of the project, infringement of third-party rights or unlawful actions compromising security or availability. Criticism, lawful quotation and independent analysis are welcome.",
-    "A consulta é gratuita, sem cadastro, assinatura ou pagamento. O material destina-se à pesquisa, ao ensino, à divulgação e ao apoio a diagnósticos, observadas as condições específicas das fontes e licenças. Não utilize o portal para fraude, falsa representação do projeto, violação de direitos de terceiros ou ações ilícitas que prejudiquem sua segurança ou disponibilidade. Críticas, citações lícitas e análises independentes são bem-vindas."
+    "A consulta é gratuita, sem registo, assinatura ou pagamento. O material destina-se à investigação, ao ensino, à divulgação e ao apoio a diagnósticos, observadas as condições específicas das fontes e licenças. Não utilize o portal para fraude, falsa representação do projeto, violação de direitos de terceiros ou ações ilícitas que prejudiquem sua segurança ou disponibilidade. Críticas, citações lícitas e análises independentes são bem-vindas."
   ],
   "O conteúdo não constitui recomendação individual de investimento, orientação jurídica ou parecer técnico conclusivo para decisões administrativas. Avalie os dados, a versão, a metodologia e as limitações antes de utilizá-los em decisões. O portal pode apresentar erros, indisponibilidade e revisões. Estas condições não excluem responsabilidades legais nem restringem direitos que a legislação assegure aos usuários.": [
     "The content does not constitute individualized investment recommendations, legal advice or a conclusive technical opinion for administrative decisions. Evaluate the data, version, methodology and limitations before using them in decisions. The portal may contain errors, be unavailable or undergo revision. These conditions do not exclude legal responsibilities or restrict statutory user rights.",
-    "O conteúdo não constitui recomendação individual de investimento, orientação jurídica ou parecer técnico conclusivo para decisões administrativas. Avalie os dados, a versão, a metodologia e as limitações antes de utilizá-los em decisões. O portal pode apresentar erros, indisponibilidade e revisões. Estas condições não excluem responsabilidades legais nem restringem direitos que a legislação assegure aos usuários."
+    "O conteúdo não constitui recomendação individual de investimento, orientação jurídica ou parecer técnico conclusivo para decisões administrativas. Avalie os dados, a versão, a metodologia e as limitações antes de utilizá-los em decisões. O portal pode apresentar erros, indisponibilidade e revisões. Estas condições não excluem responsabilidades legais nem restringem direitos que a legislação assegure aos utilizadores."
   ],
   "2. Privacidade e dados pessoais": [
     "2. Privacy and personal data",
@@ -3262,7 +3262,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Se você escrever ao e-mail do projeto, seu endereço, o conteúdo da mensagem e eventuais anexos serão recebidos para atendimento da solicitação. Envie somente o necessário; não compartilhe documentos pessoais ou dados sensíveis. O tratamento deve observar finalidade, necessidade e a base legal adequada ao caso, como o legítimo interesse em responder a contatos, quando aplicável, ou o cumprimento de obrigação legal. A conservação deve limitar-se ao tempo necessário ao atendimento, ao acompanhamento da solicitação e às obrigações legais pertinentes, sem prejuízo de hipóteses legais de conservação. Não há prazo único aplicável a todas as mensagens. Os prazos e mecanismos de retenção dos provedores não são definidos por este portal.": [
     "If you email the project, your address, message content and any attachments will be received to address your request. Send only what is necessary; do not share personal documents or sensitive data. Processing must observe purpose, necessity and the appropriate legal basis for the case, such as legitimate interest in responding to contacts where applicable, or compliance with a legal obligation. Retention must be limited to the time needed to respond, follow up and meet relevant legal obligations, without prejudice to legally permitted retention. No single period applies to all messages. Provider retention periods and mechanisms are not determined by this portal.",
-    "Se você escrever ao e-mail do projeto, seu endereço, o conteúdo da mensagem e eventuais anexos serão recebidos para atendimento da solicitação. Envie somente o necessário; não compartilhe documentos pessoais ou dados sensíveis. O tratamento deve observar finalidade, necessidade e a base legal adequada ao caso, como o legítimo interesse em responder a contatos, quando aplicável, ou o cumprimento de obrigação legal. A conservação deve limitar-se ao tempo necessário ao atendimento, ao acompanhamento da solicitação e às obrigações legais pertinentes, sem prejuízo de hipóteses legais de conservação. Não há prazo único aplicável a todas as mensagens. Os prazos e mecanismos de retenção dos provedores não são definidos por este portal."
+    "Se escrever para o endereço eletrónico do projeto, o seu endereço, o conteúdo da mensagem e eventuais anexos serão recebidos para dar resposta ao pedido. Envie apenas o necessário. Não partilhe documentos pessoais ou dados sensíveis. O tratamento deve observar finalidade, necessidade e a base legal adequada ao caso, como o legítimo interesse em responder a contactos, quando aplicável, ou o cumprimento de obrigação legal. A conservação deve limitar-se ao tempo necessário ao atendimento, ao acompanhamento da solicitação e às obrigações legais pertinentes, sem prejuízo de hipóteses legais de conservação. Não há prazo único aplicável a todas as mensagens. Os prazos e mecanismos de retenção dos provedores não são definidos por este portal."
   ],
   "Nos termos da LGPD, você pode solicitar confirmação de tratamento, acesso, correção, informações sobre compartilhamento e, quando cabíveis, bloqueio, anonimização, eliminação, portabilidade, oposição e revogação de consentimento, entre outros direitos. Utilize o e-mail acima; eventual verificação de identidade deve ser proporcional à solicitação. Também é possível consultar os": [
     "Under Brazil's General Data Protection Law (LGPD), you may request confirmation of processing, access, correction, sharing information and, where applicable, blocking, anonymization, deletion, portability, objection and withdrawal of consent, among other rights. Use the email above; any identity verification must be proportionate to the request. You may also consult the",
@@ -3282,7 +3282,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A autorização para consultar, baixar e utilizar os resultados agregados encontra-se na": [
     "Authorization to consult, download and use aggregate results is set out in the",
-    "A autorização para consultar, baixar e utilizar os resultados agregados encontra-se na"
+    "A autorização para consultar, descarregar e utilizar os resultados agregados encontra-se na"
   ],
   "Licença de acesso e uso dos resultados agregados, versão 1.0": [
     "License for access and use of aggregate results, version 1.0",
@@ -3294,11 +3294,11 @@ window.IVEEM_NATIVE_I18N={
   ],
   "A disponibilidade pública de uma obra ou do código-fonte não significa autorização irrestrita para reprodução ou exploração de direitos protegidos. A titularidade e as licenças de materiais de terceiros, inclusive bases de dados, devem ser respeitadas. A situação de propriedade intelectual perante a UEPG e a possibilidade de licenças adicionais ainda exigem análise específica. Não se declara registro de marca ou de software, nem titularidade exclusiva não verificada.": [
     "Public availability of a work or source code does not imply unrestricted authorization to reproduce or exploit protected rights. Ownership and licenses of third-party materials, including datasets, must be respected. Intellectual property status in relation to UEPG and the possibility of additional licenses still require specific analysis. No trademark or software registration or unverified exclusive ownership is asserted.",
-    "A disponibilidade pública de uma obra ou do código-fonte não significa autorização irrestrita para reprodução ou exploração de direitos protegidos. A titularidade e as licenças de materiais de terceiros, inclusive bases de dados, devem ser respeitadas. A situação de propriedade intelectual perante a UEPG e a possibilidade de licenças adicionais ainda exigem análise específica. Não se declara registro de marca ou de software, nem titularidade exclusiva não verificada."
+    "A disponibilidade pública de uma obra ou do código-fonte não significa autorização irrestrita para reprodução ou exploração de direitos protegidos. A titularidade e as licenças de materiais de terceiros, inclusive bases de dados, devem ser respeitadas. A situação de propriedade intelectual perante a UEPG e a possibilidade de licenças adicionais ainda exigem análise específica. Não se declara registo de marca ou de software, nem titularidade exclusiva não verificada."
   ],
   "Nada nestas condições limita o uso de fatos e dados não protegidos, citações admitidas em lei, direitos assegurados por licenças aplicáveis ou demais permissões legais. Para pedidos de autorização que excedam as condições disponíveis, entre em contato com o projeto.": [
     "Nothing in these terms restricts the use of unprotected facts and data, legally permitted quotations, rights granted by applicable licenses or other legal permissions. For authorization requests beyond the available terms, contact the project.",
-    "Nada nestas condições limita o uso de fatos e dados não protegidos, citações admitidas em lei, direitos assegurados por licenças aplicáveis ou demais permissões legais. Para pedidos de autorização que excedam as condições disponíveis, entre em contato com o projeto."
+    "Nada nestas condições limita o uso de factos e dados não protegidos, citações admitidas em lei, direitos assegurados por licenças aplicáveis ou demais permissões legais. Para pedidos de autorização que excedam as condições disponíveis, entre em contacto com o projeto."
   ],
   "4. Integridade científica e limites de interpretação": [
     "4. Scientific integrity and interpretation limits",
@@ -3306,7 +3306,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O IVEEM é uma medida composta de características estruturais municipais. A publicação atual abrange os resultados agregados dos municípios paranaenses de 2006 a 2023, com ressalvas documentadas. Os escores não são probabilidades de crise, previsões, estimativas de efeitos causais, certificações da gestão pública ou avaliações pessoais de gestores. Não foi demonstrada superioridade universal sobre outros índices.": [
     "IVEEM is a composite measure of municipal structural characteristics. The current publication covers aggregate results for Paraná's municipalities from 2006 to 2023, with documented caveats. Scores are not crisis probabilities, forecasts, estimates of causal effects, certifications of public management or personal evaluations of officials. Universal superiority over other indices has not been demonstrated.",
-    "O IVEEM é uma medida composta de características estruturais municipais. A publicação atual abrange os resultados agregados dos municípios paranaenses de 2006 a 2023, com ressalvas documentadas. Os escores não são probabilidades de crise, previsões, estimativas de efeitos causais, certificações da gestão pública ou avaliações pessoais de gestores. Não foi demonstrada superioridade universal sobre outros índices."
+    "O IVEEM é uma medida composta de características estruturais municipais. A publicação atual abrange os resultados agregados dos municípios paranaenses de 2006 a 2023, com ressalvas documentadas. Os valores não são probabilidades de crise, previsões, estimativas de efeitos causais, certificações da gestão pública ou avaliações pessoais de gestores. Não foi demonstrada superioridade universal sobre outros índices."
   ],
   "O projeto busca transparência metodológica, distinção entre evidências e interpretações, identificação das fontes, reconhecimento das incertezas e abertura ao escrutínio independente. A versão pública não equivale a revisão por pares ou reprodução integral independente dos dados primários. Consulte a": [
     "The project seeks methodological transparency, distinction between evidence and interpretation, identification of sources, acknowledgement of uncertainties and openness to independent scrutiny. The public version does not constitute peer review or full independent replication of primary data. See the",
@@ -3342,7 +3342,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "registro de qualidade": [
     "quality record",
-    "registro de qualidade"
+    "registo de qualidade"
   ],
   "manifesto de versão": [
     "version manifest",
@@ -3362,7 +3362,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "O projeto procura oferecer navegação compreensível, legível e compatível com teclado e diferentes tamanhos de tela. A acessibilidade é um processo contínuo. Ainda não foi realizada auditoria integral de conformidade com as Diretrizes de Acessibilidade para Conteúdo Web (WCAG); por isso, não se declara certificação ou nível formal de conformidade.": [
     "The project aims to provide understandable, readable navigation compatible with keyboards and different screen sizes. Accessibility is an ongoing process. A full audit of conformance with the Web Content Accessibility Guidelines (WCAG) has not yet been performed; therefore no certification or formal conformance level is claimed.",
-    "O projeto procura oferecer navegação compreensível, legível e compatível com teclado e diferentes tamanhos de tela. A acessibilidade é um processo contínuo. Ainda não foi realizada auditoria integral de conformidade com as Diretrizes de Acessibilidade para Conteúdo Web (WCAG); por isso, não se declara certificação ou nível formal de conformidade."
+    "O projeto procura oferecer navegação compreensível, legível e compatível com teclado e diferentes dimensões de ecrã. A acessibilidade é um processo contínuo. Ainda não foi realizada auditoria integral de conformidade com as Diretrizes de Acessibilidade para Conteúdo Web (WCAG); por isso, não se declara certificação ou nível formal de conformidade."
   ],
   "Se encontrar uma barreira de acesso, informe a página, o recurso e a dificuldade pelo e-mail do projeto. A descrição do dispositivo ou tecnologia assistiva é opcional; não é necessário informar diagnóstico ou condição de saúde.": [
     "If you encounter an access barrier, email the project with the page, feature and difficulty. Describing your device or assistive technology is optional; you do not need to disclose a diagnosis or health condition.",
@@ -3370,7 +3370,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "7. Responsabilidade editorial e contato": [
     "7. Editorial responsibility and contact",
-    "7. Responsabilidade editorial e contato"
+    "7. Responsabilidade editorial e contacto"
   ],
   "Responsável pelo portal:": [
     "Portal manager:",
@@ -3434,7 +3434,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Esta autorização limitada explicita as condições da disponibilização pública dos escores. Não é uma licença aberta geral de redistribuição, nem uma licença sobre as bases originais de terceiros.": [
     "This limited authorization sets out the conditions of public score availability. It is neither a general open redistribution license nor a license for third-party original datasets.",
-    "Esta autorização limitada explicita as condições da disponibilização pública dos escores. Não é uma licença aberta geral de redistribuição, nem uma licença sobre as bases originais de terceiros."
+    "Esta autorização limitada explicita as condições da disponibilização pública dos valores. Não é uma licença aberta geral de redistribuição, nem uma licença sobre as bases originais de terceiros."
   ],
   "1. Uso autorizado": [
     "1. Authorized use",
@@ -3442,7 +3442,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Na medida dos direitos de que o autor dispõe, é permitido, sem pagamento e de forma não exclusiva, consultar, baixar e manter cópia dos resultados agregados disponibilizados pelo portal para análise, ensino, pesquisa e elaboração de diagnósticos. É possível citar resultados e apresentar conclusões de análises próprias, com identificação da fonte, versão e eventuais transformações efetuadas. A autorização não implica garantia de titularidade sobre materiais de terceiros.": [
     "To the extent of the author's rights, users may, free of charge and on a nonexclusive basis, consult, download and retain a copy of the aggregate results made available by the portal for analysis, teaching, research and diagnostic work. Results may be cited and conclusions from independent analyses presented, identifying the source, version and any transformations performed. This authorization does not guarantee ownership of third-party materials.",
-    "Na medida dos direitos de que o autor dispõe, é permitido, sem pagamento e de forma não exclusiva, consultar, baixar e manter cópia dos resultados agregados disponibilizados pelo portal para análise, ensino, pesquisa e elaboração de diagnósticos. É possível citar resultados e apresentar conclusões de análises próprias, com identificação da fonte, versão e eventuais transformações efetuadas. A autorização não implica garantia de titularidade sobre materiais de terceiros."
+    "Na medida dos direitos de que o autor dispõe, é permitido, sem pagamento e de forma não exclusiva, consultar, descarregar e manter cópia dos resultados agregados disponibilizados pelo portal para análise, ensino, investigação e elaboração de diagnósticos. É possível citar resultados e apresentar conclusões de análises próprias, com identificação da fonte, versão e eventuais transformações efetuadas. A autorização não implica garantia de titularidade sobre materiais de terceiros."
   ],
   "2. Atribuição e integridade científica": [
     "2. Attribution and scientific integrity",
@@ -3450,7 +3450,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Ao utilizar os resultados, identifique Lucas Luft, IVEEM Paraná, a versão consultada, o endereço do portal e a data de acesso. Credite também as fontes originais pertinentes e diferencie escores oficiais da versão de divulgação de quaisquer cálculos ou modificações próprios. Atribuição não implica aprovação ou endosso pela UEPG, orientadora ou banca.": [
     "When using results, identify Lucas Luft, IVEEM Paraná, the version consulted, portal address and access date. Also credit relevant original sources and distinguish official release scores from any independent calculations or modifications. Attribution does not imply approval or endorsement by UEPG, the supervisor or examination committee.",
-    "Ao utilizar os resultados, identifique Lucas Luft, IVEEM Paraná, a versão consultada, o endereço do portal e a data de acesso. Credite também as fontes originais pertinentes e diferencie escores oficiais da versão de divulgação de quaisquer cálculos ou modificações próprios. Atribuição não implica aprovação ou endosso pela UEPG, orientadora ou banca."
+    "Ao utilizar os resultados, identifique Lucas Luft, IVEEM Paraná, a versão consultada, o endereço do portal e a data de acesso. Credite também as fontes originais pertinentes e diferencie valores oficiais da versão de divulgação de quaisquer cálculos ou modificações próprios. Atribuição não implica aprovação ou endosso pela UEPG, orientadora ou banca."
   ],
   "Referência sugerida: LUFT, Lucas.": [
     "Suggested reference: LUFT, Lucas.",
@@ -3470,7 +3470,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   "Esta autorização não concede licença geral de redistribuição integral da base, sublicenciamento, exploração comercial de direitos autorais sobre a compilação ou de uso do código-fonte, marca, logotipo, monografia integral ou arquivos de origem. Para usos que dependam de autorização adicional do titular, consulte o autor. Nada nestes termos restringe direitos que a legislação ou licenças de terceiros já assegurem ao usuário, inclusive sobre fatos, dados não protegidos e citações legalmente admitidas.": [
     "This authorization does not grant a general license for full redistribution of the dataset, sublicensing, commercial exploitation of copyright in the compilation or use of source code, brand, logo, complete thesis or source files. For uses requiring additional authorization from a rights holder, consult the author. Nothing in these terms restricts rights already granted to users by law or third-party licenses, including rights concerning facts, unprotected data and legally permitted quotations.",
-    "Esta autorização não concede licença geral de redistribuição integral da base, sublicenciamento, exploração comercial de direitos autorais sobre a compilação ou de uso do código-fonte, marca, logotipo, monografia integral ou arquivos de origem. Para usos que dependam de autorização adicional do titular, consulte o autor. Nada nestes termos restringe direitos que a legislação ou licenças de terceiros já assegurem ao usuário, inclusive sobre fatos, dados não protegidos e citações legalmente admitidas."
+    "Esta autorização não concede licença geral de redistribuição integral da base, sublicenciamento, exploração comercial de direitos autorais sobre a compilação ou de uso do código-fonte, marca, logotipo, monografia integral ou ficheiros de origem. Para usos que dependam de autorização adicional do titular, consulte o autor. Nada nestes termos restringe direitos que a legislação ou licenças de terceiros já assegurem ao utilizador, inclusive sobre factos, dados não protegidos e citações legalmente admitidas."
   ],
   "A licença do BCB para a série SGS 1 é a": [
     "The BCB license for the SGS 1 series is",
@@ -3494,7 +3494,7 @@ window.IVEEM_NATIVE_I18N={
   ],
   ". Os escores não são probabilidades de crise, estimativas causais ou certificação da gestão municipal. Não há garantia de adequação a uma finalidade específica.": [
     ". Scores are not crisis probabilities, causal estimates or certification of municipal management. Fitness for a specific purpose is not guaranteed.",
-    ". Os escores não são probabilidades de crise, estimativas causais ou certificação da gestão municipal. Não há garantia de adequação a uma finalidade específica."
+    ". Os valores não são probabilidades de crise, estimativas causais ou certificação da gestão municipal. Não há garantia de adequação a uma finalidade específica."
   ],
   "Tesouro Nacional — FINBRA/SICONFI": [
     "National Treasury — FINBRA/SICONFI",
@@ -24616,6 +24616,306 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
 // all locales use the same keys. Only marked captures are translated recursively.
 (() => {
   const messages = {
+  "Escolher município": {
+    "en": "Choose a municipality",
+    "es": "Elegir municipio",
+    "fr": "Choisir une commune",
+    "zh": "选择市镇",
+    "hi": "नगरपालिका चुनें",
+    "ar": "اختيار البلدية",
+    "bn": "পৌরসভা বেছে নিন",
+    "id": "Pilih munisipalitas",
+    "ur": "بلدیہ منتخب کریں",
+    "pt-PT": "Escolher o município"
+  },
+  "Quero ter certeza de que vou consultar o município correto. 😊 Não identifiquei com segurança todos os termos da sua pergunta. Pode confirmar o nome do município ou reformular a pergunta? Não vou usar outro município no lugar.": {
+    "en": "I want to look up the right municipality. 😊 I could not identify all the terms in your question with confidence. Could you confirm the municipality’s name or rephrase the question? I won’t substitute another municipality.",
+    "es": "Quiero consultar el municipio correcto. 😊 No he identificado con seguridad todos los términos de su pregunta. ¿Puede confirmar el nombre del municipio o reformular la pregunta? No lo sustituiré por otro.",
+    "fr": "Je veux consulter la bonne commune. 😊 Je n’ai pas pu identifier avec certitude tous les termes de votre question. Pouvez-vous confirmer le nom de la commune ou reformuler la question ? Je ne la remplacerai pas par une autre.",
+    "zh": "我想确保查询的是正确的市镇。😊 我无法准确识别您问题中的所有词语。请确认市镇名称或换个说法。我不会用其他市镇代替。",
+    "hi": "मैं सही नगरपालिका के ही आँकड़े देखना चाहती हूँ। 😊 मैं आपके प्रश्न के सभी शब्दों को निश्चित रूप से पहचान नहीं पाई। क्या आप नगरपालिका के नाम की पुष्टि कर सकते हैं या प्रश्न को दूसरे तरीके से पूछ सकते हैं? मैं उसकी जगह दूसरी नगरपालिका नहीं चुनूँगी।",
+    "ar": "أريد التأكد من البحث عن البلدية الصحيحة. 😊 لم أتمكن من تحديد كل عبارات سؤالك بدقة. هل يمكنك تأكيد اسم البلدية أو إعادة صياغة السؤال؟ لن أستبدل بها بلدية أخرى.",
+    "bn": "আমি সঠিক পৌরসভার তথ্য দেখতে চাই। 😊 আপনার প্রশ্নের সব শব্দ নিশ্চিতভাবে শনাক্ত করতে পারিনি। পৌরসভার নাম নিশ্চিত করবেন বা প্রশ্নটি অন্যভাবে লিখবেন? এর বদলে অন্য পৌরসভা নেব না।",
+    "id": "Saya ingin memastikan bahwa data yang dicari berasal dari munisipalitas yang tepat. 😊 Saya tidak yakin memahami semua istilah dalam pertanyaan Anda. Bisakah Anda memastikan nama munisipalitas atau mengubah pertanyaan? Saya tidak akan menggantinya dengan munisipalitas lain.",
+    "ur": "میں درست بلدیہ کا ڈیٹا دیکھنا چاہتی ہوں۔ 😊 میں آپ کے سوال کی تمام اصطلاحات یقین سے نہیں پہچان سکی۔ کیا آپ بلدیہ کے نام کی تصدیق یا سوال دوسرے الفاظ میں لکھ سکتے ہیں؟ میں اس کی جگہ دوسری بلدیہ استعمال نہیں کروں گی۔",
+    "pt-PT": "Quero ter a certeza de que consulto o município correto. 😊 Não consegui identificar com segurança todos os termos da sua pergunta. Pode confirmar o nome do município ou reformular a pergunta? Não vou substituí-lo por outro município."
+  },
+  "Fonte: base pública do IVEEM. Escores não são probabilidades de crise.": {
+    "en": "Source: IVEEM public dataset. Scores are not probabilities of a crisis.",
+    "es": "Fuente: base de datos pública del IVEEM. Las puntuaciones no son probabilidades de crisis.",
+    "fr": "Source : base de données publique de l’IVEEM. Les scores ne sont pas des probabilités de crise.",
+    "zh": "来源：IVEEM 公开数据。得分不代表发生危机的概率。",
+    "hi": "स्रोत: IVEEM का सार्वजनिक डेटा। स्कोर संकट की संभावना नहीं बताते।",
+    "ar": "المصدر: قاعدة بيانات IVEEM العامة. لا تعبّر الدرجات عن احتمالات حدوث أزمة.",
+    "bn": "উৎস: IVEEM-এর প্রকাশ্য তথ্যভান্ডার। স্কোর সংকটের সম্ভাবনা নির্দেশ করে না।",
+    "id": "Sumber: basis data publik IVEEM. Skor bukan probabilitas terjadinya krisis.",
+    "ur": "ماخذ: IVEEM کا عوامی ڈیٹا۔ اسکور بحران کے امکانات نہیں بتاتے۔",
+    "pt-PT": "Fonte: base de dados pública do IVEEM. As pontuações não representam probabilidades de crise."
+  },
+  "A comparação entre pontas não demonstra tendência contínua nem causalidade.": {
+    "en": "Comparing the start and end years does not establish a continuous trend or causality.",
+    "es": "Comparar los años inicial y final no demuestra una tendencia continua ni causalidad.",
+    "fr": "Comparer les années initiale et finale ne démontre ni tendance continue ni causalité.",
+    "zh": "仅比较起始年和结束年不能证明存在持续趋势或因果关系。",
+    "hi": "पहले और अंतिम वर्ष की तुलना से निरंतर रुझान या कारण-संबंध सिद्ध नहीं होता।",
+    "ar": "لا تثبت المقارنة بين سنتي البداية والنهاية وجود اتجاه مستمر أو علاقة سببية.",
+    "bn": "প্রথম ও শেষ বছরের তুলনা থেকে ধারাবাহিক প্রবণতা বা কার্যকারণ প্রমাণিত হয় না।",
+    "id": "Perbandingan tahun awal dan akhir tidak membuktikan tren yang berkelanjutan atau hubungan sebab akibat.",
+    "ur": "پہلے اور آخری سال کا موازنہ کسی مسلسل رجحان یا سببی تعلق کو ثابت نہیں کرتا۔",
+    "pt-PT": "A comparação entre os anos inicial e final não demonstra uma tendência contínua nem causalidade."
+  },
+  "A média municipal não ponderada não é um IVEEM calculado a partir dos insumos estaduais agregados.": {
+    "en": "The unweighted municipal mean is not an IVEEM score calculated from aggregated state inputs.",
+    "es": "La media municipal no ponderada no es un IVEEM calculado a partir de datos estatales agregados.",
+    "fr": "La moyenne non pondérée des communes n’est pas un IVEEM calculé à partir de données agrégées à l’échelle de l’État.",
+    "zh": "市镇得分的未加权平均值不是用全州汇总数据计算的 IVEEM。",
+    "hi": "नगरपालिकाओं का अभारित औसत राज्य के समेकित आँकड़ों से निकाला गया IVEEM नहीं है।",
+    "ar": "المتوسط غير المرجّح للبلديات ليس درجة IVEEM محسوبة من مدخلات مجمّعة على مستوى الولاية.",
+    "bn": "পৌরসভাগুলোর অভারিত গড় রাজ্যের সমষ্টিগত উপাত্ত থেকে গণনা করা IVEEM নয়।",
+    "id": "Rata-rata munisipalitas tanpa pembobotan bukan skor IVEEM yang dihitung dari data masukan agregat negara bagian.",
+    "ur": "بلدیات کا بغیر وزن دیا گیا اوسط ریاست کے مجموعی اعداد و شمار سے حساب کردہ IVEEM نہیں ہے۔",
+    "pt-PT": "A média não ponderada dos municípios não é um IVEEM calculado a partir de dados agregados do estado."
+  },
+  "Redução da vulnerabilidade medida.": {
+    "en": "Measured vulnerability decreased.",
+    "es": "Disminuyó la vulnerabilidad medida.",
+    "fr": "La vulnérabilité mesurée a diminué.",
+    "zh": "测得的脆弱性下降。",
+    "hi": "मापी गई संवेदनशीलता घटी।",
+    "ar": "انخفضت الهشاشة المقاسة.",
+    "bn": "পরিমাপ করা দুর্বলতা কমেছে।",
+    "id": "Kerentanan terukur menurun.",
+    "ur": "ناپی گئی کمزوری میں کمی ہوئی۔",
+    "pt-PT": "A vulnerabilidade medida diminuiu."
+  },
+  "Aumento da vulnerabilidade medida.": {
+    "en": "Measured vulnerability increased.",
+    "es": "Aumentó la vulnerabilidad medida.",
+    "fr": "La vulnérabilité mesurée a augmenté.",
+    "zh": "测得的脆弱性上升。",
+    "hi": "मापी गई संवेदनशीलता बढ़ी।",
+    "ar": "ارتفعت الهشاشة المقاسة.",
+    "bn": "পরিমাপ করা দুর্বলতা বেড়েছে।",
+    "id": "Kerentanan terukur meningkat.",
+    "ur": "ناپی گئی کمزوری میں اضافہ ہوا۔",
+    "pt-PT": "A vulnerabilidade medida aumentou."
+  },
+  "Consultar resultados no portal": {
+    "en": "View results on the portal",
+    "es": "Consultar resultados en el portal",
+    "fr": "Consulter les résultats sur le portail",
+    "zh": "在门户网站查看结果",
+    "hi": "पोर्टल पर परिणाम देखें",
+    "ar": "عرض النتائج على البوابة",
+    "bn": "পোর্টালে ফলাফল দেখুন",
+    "id": "Lihat hasil di portal",
+    "ur": "پورٹل پر نتائج دیکھیں",
+    "pt-PT": "Consultar os resultados no portal"
+  },
+  "Abrir comparador": {
+    "en": "Open comparison tool",
+    "es": "Abrir el comparador",
+    "fr": "Ouvrir le comparateur",
+    "zh": "打开比较工具",
+    "hi": "तुलना उपकरण खोलें",
+    "ar": "فتح أداة المقارنة",
+    "bn": "তুলনার টুল খুলুন",
+    "id": "Buka alat perbandingan",
+    "ur": "موازنے کا ٹول کھولیں",
+    "pt-PT": "Abrir o comparador"
+  },
+  "Possibilidades de ação no portal": {
+    "en": "Explore possible actions on the portal",
+    "es": "Ver posibles acciones en el portal",
+    "fr": "Consulter les pistes d’action sur le portail",
+    "zh": "在门户网站查看可行措施",
+    "hi": "पोर्टल पर संभावित कदम देखें",
+    "ar": "عرض الإجراءات الممكنة على البوابة",
+    "bn": "পোর্টালে সম্ভাব্য পদক্ষেপগুলো দেখুন",
+    "id": "Lihat opsi tindakan di portal",
+    "ur": "پورٹل پر ممکنہ اقدامات دیکھیں",
+    "pt-PT": "Possíveis medidas no portal"
+  },
+  "Atenção:": {
+    "en": "Caution:",
+    "es": "Atención:",
+    "fr": "Attention :",
+    "zh": "注意：",
+    "hi": "ध्यान दें:",
+    "ar": "تنبيه:",
+    "bn": "সতর্কতা:",
+    "id": "Perhatian:",
+    "ur": "توجہ دیں:",
+    "pt-PT": "Atenção:"
+  },
+  "São possibilidades de investigação, não políticas com eficácia causal demonstrada neste município. Confirme o diagnóstico atual.": {
+    "en": "These are options to investigate. Their causal effectiveness as policies has not been demonstrated in this municipality. Verify the current assessment.",
+    "es": "Son posibilidades de investigación, no políticas de eficacia causal demostrada en este municipio. Confirme el diagnóstico actual.",
+    "fr": "Il s’agit de pistes à étudier. L’efficacité causale de ces politiques n’est pas démontrée dans cette commune. Vérifiez le diagnostic actuel.",
+    "zh": "这些是可研究的方向，尚未证明相应政策在该市镇具有因果效应。请核实当前的评估。",
+    "hi": "ये जाँच के संभावित विषय हैं। इस नगरपालिका में नीतियों के रूप में इनकी कारणात्मक प्रभावशीलता सिद्ध नहीं हुई है। वर्तमान आकलन की पुष्टि करें।",
+    "ar": "هذه خيارات للبحث وليست سياسات ثبت أثرها السببي في هذه البلدية. تحقّق من التشخيص الحالي.",
+    "bn": "এগুলো অনুসন্ধানের সম্ভাব্য দিক। এই পৌরসভায় নীতি হিসেবে এগুলোর কার্যকারণভিত্তিক কার্যকারিতা প্রমাণিত হয়নি। বর্তমান মূল্যায়ন যাচাই করুন।",
+    "id": "Ini adalah opsi untuk diteliti, bukan kebijakan yang efektivitas kausalnya terbukti di munisipalitas ini. Periksa penilaian terkini.",
+    "ur": "یہ تحقیق کے ممکنہ پہلو ہیں۔ اس بلدیہ میں بطور پالیسی ان کی سببی افادیت ثابت نہیں ہوئی۔ موجودہ جائزے کی تصدیق کریں۔",
+    "pt-PT": "São possibilidades de investigação, não políticas com eficácia causal demonstrada neste município. Confirme o diagnóstico atual."
+  },
+  "Examine os quatro subíndices para orientar possibilidades de atuação.": {
+    "en": "Examine the four subindices to identify possible actions.",
+    "es": "Examine los cuatro subíndices para identificar posibles acciones.",
+    "fr": "Examinez les quatre sous-indices pour identifier les actions possibles.",
+    "zh": "请查看四个分指数以确定可采取的措施。",
+    "hi": "संभावित कदमों के लिए चारों उपसूचकांकों की जाँच करें।",
+    "ar": "افحص المؤشرات الفرعية الأربعة لتحديد الإجراءات الممكنة.",
+    "bn": "সম্ভাব্য পদক্ষেপ চিহ্নিত করতে চারটি উপসূচক দেখুন।",
+    "id": "Periksa keempat subindeks untuk mengidentifikasi opsi tindakan.",
+    "ur": "ممکنہ اقدامات کی نشاندہی کے لیے چاروں ذیلی اشاریوں کا جائزہ لیں۔",
+    "pt-PT": "Analise os quatro subíndices para identificar possíveis medidas."
+  },
+  "dados insuficientes; investigue a cobertura.": {
+    "en": "insufficient data. Check coverage.",
+    "es": "datos insuficientes. Compruebe la cobertura.",
+    "fr": "données insuffisantes. Vérifiez la couverture.",
+    "zh": "数据不足，请检查覆盖情况。",
+    "hi": "डेटा अपर्याप्त है। कवरेज की जाँच करें।",
+    "ar": "البيانات غير كافية. تحقّق من التغطية.",
+    "bn": "তথ্য অপর্যাপ্ত। আওতা যাচাই করুন।",
+    "id": "data tidak mencukupi. Periksa cakupan.",
+    "ur": "ڈیٹا ناکافی ہے۔ احاطے کی جانچ کریں۔",
+    "pt-PT": "dados insuficientes. Verifique a cobertura."
+  },
+  "Escolha um ano entre 2006 e 2023.": {
+    "en": "Choose a year from 2006 to 2023.",
+    "es": "Elija un año entre 2006 y 2023.",
+    "fr": "Choisissez une année entre 2006 et 2023.",
+    "zh": "请选择2006年至2023年之间的年份。",
+    "hi": "2006 से 2023 के बीच कोई वर्ष चुनें।",
+    "ar": "اختر سنة من 2006 إلى 2023.",
+    "bn": "2006 থেকে 2023 সালের মধ্যে একটি বছর বেছে নিন।",
+    "id": "Pilih tahun antara 2006 dan 2023.",
+    "ur": "2006 سے 2023 کے درمیان سال منتخب کریں۔",
+    "pt-PT": "Escolha um ano entre 2006 e 2023."
+  },
+  "Para comparar dois municípios, informe um único ano de referência.": {
+    "en": "To compare two municipalities, enter a single reference year.",
+    "es": "Para comparar dos municipios, indique un único año de referencia.",
+    "fr": "Pour comparer deux communes, saisissez une seule année de référence.",
+    "zh": "比较两个市镇时，请输入一个参考年份。",
+    "hi": "दो नगरपालिकाओं की तुलना के लिए केवल एक संदर्भ वर्ष दर्ज करें।",
+    "ar": "لمقارنة بلديتين، أدخل سنة مرجعية واحدة.",
+    "bn": "দুটি পৌরসভার তুলনার জন্য একটি মাত্র বছর লিখুন।",
+    "id": "Untuk membandingkan dua munisipalitas, masukkan satu tahun acuan.",
+    "ur": "دو بلدیات کے موازنے کے لیے صرف ایک سال درج کریں۔",
+    "pt-PT": "Para comparar dois municípios, indique um único ano de referência."
+  },
+  "Paraná (média municipal)": {
+    "en": "Paraná (municipal mean)",
+    "es": "Paraná (media municipal)",
+    "fr": "Paraná (moyenne des communes)",
+    "zh": "巴拉那州（市镇平均值）",
+    "hi": "पराना (नगरपालिका औसत)",
+    "ar": "بارانا (متوسط البلديات)",
+    "bn": "পরানা (পৌর গড়)",
+    "id": "Paraná (rata-rata munisipalitas)",
+    "ur": "پارانا (بلدیاتی اوسط)",
+    "pt-PT": "Paraná (média dos municípios)"
+  },
+  "Explore o Índice de Vulnerabilidade Econômica Estrutural Municipal (IVEEM): 399 municípios do Paraná, de 2006 a 2023. Pesquisa de Lucas Luft na UEPG.": {
+    "en": "Explore the Municipal Structural Economic Vulnerability Index (IVEEM) for 399 municipalities in Paraná from 2006 to 2023. Research by Lucas Luft at UEPG.",
+    "es": "Explore el Índice de Vulnerabilidad Económica Estructural Municipal (IVEEM) de los 399 municipios de Paraná entre 2006 y 2023. Investigación de Lucas Luft en la UEPG.",
+    "fr": "Découvrez l’Indice de vulnérabilité économique structurelle municipale (IVEEM) pour les 399 communes du Paraná de 2006 à 2023. Recherche de Lucas Luft à l’UEPG.",
+    "zh": "探索巴拉那州399个市镇2006年至2023年的市镇结构性经济脆弱性指数（IVEEM）。这项研究由 Lucas Luft 在 UEPG 开展。",
+    "hi": "2006 से 2023 तक पराना की 399 नगरपालिकाओं के लिए नगरपालिका संरचनात्मक आर्थिक संवेदनशीलता सूचकांक (IVEEM) देखें। UEPG में Lucas Luft का शोध।",
+    "ar": "استكشف مؤشر الهشاشة الاقتصادية الهيكلية للبلديات (IVEEM) في 399 بلدية في بارانا من 2006 إلى 2023. بحث أجراه Lucas Luft في UEPG.",
+    "bn": "পরানার 399টি পৌরসভার 2006 থেকে 2023 সাল পর্যন্ত পৌর কাঠামোগত অর্থনৈতিক দুর্বলতা সূচক (IVEEM) দেখুন। UEPG-তে Lucas Luft-এর গবেষণা।",
+    "id": "Jelajahi Indeks Kerentanan Ekonomi Struktural Kota (IVEEM) untuk 399 munisipalitas di Paraná dari 2006 hingga 2023. Penelitian Lucas Luft di UEPG.",
+    "ur": "پارانا کی 399 بلدیات کے لیے 2006 سے 2023 تک کا بلدیاتی ساختی معاشی کمزوری کا اشاریہ (IVEEM) دیکھیں۔ UEPG میں Lucas Luft کی تحقیق۔",
+    "pt-PT": "Explore o Índice de Vulnerabilidade Económica Estrutural Municipal (IVEEM) nos 399 municípios do Paraná, de 2006 a 2023. Investigação de Lucas Luft na UEPG."
+  },
+  "Consulte os escores do IVEEM para os 399 municípios do Paraná e o panorama estadual de 2006 a 2023.": {
+    "en": "View IVEEM scores for all 399 municipalities in Paraná and the statewide overview from 2006 to 2023.",
+    "es": "Consulte las puntuaciones del IVEEM de los 399 municipios de Paraná y el panorama estatal de 2006 a 2023.",
+    "fr": "Consultez les scores de l’IVEEM des 399 communes du Paraná et la vue d’ensemble de l’État de 2006 à 2023.",
+    "zh": "查看2006年至2023年巴拉那州399个市镇的 IVEEM 得分及全州概况。",
+    "hi": "पराना की सभी 399 नगरपालिकाओं के IVEEM स्कोर और 2006 से 2023 तक राज्य का समग्र विवरण देखें।",
+    "ar": "اطّلع على درجات IVEEM لجميع بلديات بارانا البالغ عددها 399 وعلى نظرة عامة للولاية من 2006 إلى 2023.",
+    "bn": "পরানার 399টি পৌরসভার IVEEM স্কোর এবং 2006 থেকে 2023 সাল পর্যন্ত রাজ্যের সার্বিক চিত্র দেখুন।",
+    "id": "Lihat skor IVEEM untuk 399 munisipalitas di Paraná dan gambaran seluruh negara bagian dari 2006 hingga 2023.",
+    "ur": "پارانا کی تمام 399 بلدیات کے IVEEM اسکور اور 2006 سے 2023 تک ریاست کا مجموعی جائزہ دیکھیں۔",
+    "pt-PT": "Consulte as pontuações do IVEEM dos 399 municípios do Paraná e o panorama do estado entre 2006 e 2023."
+  },
+  "Perguntas e respostas sobre o IVEEM, economia e desenvolvimento regional.": {
+    "en": "Questions and answers about IVEEM, economics and regional development.",
+    "es": "Preguntas y respuestas sobre el IVEEM, la economía y el desarrollo regional.",
+    "fr": "Questions et réponses sur l’IVEEM, l’économie et le développement régional.",
+    "zh": "关于 IVEEM、经济和区域发展的问答。",
+    "hi": "IVEEM, अर्थव्यवस्था और क्षेत्रीय विकास पर सवाल और जवाब।",
+    "ar": "أسئلة وأجوبة حول IVEEM والاقتصاد والتنمية الإقليمية.",
+    "bn": "IVEEM, অর্থনীতি ও আঞ্চলিক উন্নয়ন নিয়ে প্রশ্নোত্তর।",
+    "id": "Tanya jawab tentang IVEEM, ekonomi, dan pembangunan daerah.",
+    "ur": "IVEEM، معیشت اور علاقائی ترقی سے متعلق سوالات اور جوابات۔",
+    "pt-PT": "Perguntas e respostas sobre o IVEEM, a economia e o desenvolvimento regional."
+  },
+  "Origem acadêmica, autoria, orientação e propósito do IVEEM Paraná.": {
+    "en": "The academic origins, authorship, supervision and purpose of IVEEM Paraná.",
+    "es": "Origen académico, autoría, dirección de la investigación y objetivo del IVEEM Paraná.",
+    "fr": "Origines universitaires, auteur, direction de recherche et objectif de l’IVEEM Paraná.",
+    "zh": "IVEEM Paraná 的学术背景、作者、研究指导及目标。",
+    "hi": "IVEEM Paraná की शैक्षणिक पृष्ठभूमि, लेखक, शोध निर्देशन और उद्देश्य।",
+    "ar": "الخلفية الأكاديمية لمشروع IVEEM Paraná ومؤلفه والإشراف عليه وأهدافه.",
+    "bn": "IVEEM Paraná-এর একাডেমিক পটভূমি, লেখক, গবেষণা তত্ত্বাবধান ও উদ্দেশ্য।",
+    "id": "Latar belakang akademis, penulis, pembimbing, dan tujuan IVEEM Paraná.",
+    "ur": "IVEEM Paraná کا تعلیمی پس منظر، مصنف، تحقیقی نگرانی اور مقصد۔",
+    "pt-PT": "Origem académica, autoria, orientação e objetivo do IVEEM Paraná."
+  },
+  "Canais oficiais de contato e divulgação do IVEEM.": {
+    "en": "Official IVEEM contact and outreach channels.",
+    "es": "Canales oficiales de contacto y divulgación del IVEEM.",
+    "fr": "Canaux officiels de contact et de diffusion de l’IVEEM.",
+    "zh": "IVEEM 官方联系渠道和信息发布平台。",
+    "hi": "IVEEM से संपर्क करने और उसकी जानकारी प्राप्त करने के आधिकारिक माध्यम।",
+    "ar": "قنوات التواصل والنشر الرسمية لمشروع IVEEM.",
+    "bn": "IVEEM-এর সঙ্গে যোগাযোগ ও তথ্য প্রচারের আনুষ্ঠানিক মাধ্যম।",
+    "id": "Saluran resmi untuk menghubungi IVEEM dan memperoleh informasi.",
+    "ur": "IVEEM سے رابطے اور معلومات کی اشاعت کے سرکاری ذرائع۔",
+    "pt-PT": "Canais oficiais de contacto e divulgação do IVEEM."
+  },
+  "Privacidade, gratuidade e segurança no portal IVEEM.": {
+    "en": "Privacy, free access and security on the IVEEM portal.",
+    "es": "Privacidad, acceso gratuito y seguridad en el portal del IVEEM.",
+    "fr": "Confidentialité, gratuité et sécurité sur le portail IVEEM.",
+    "zh": "IVEEM 门户网站的隐私、免费使用和安全说明。",
+    "hi": "IVEEM पोर्टल पर गोपनीयता, निःशुल्क पहुँच और सुरक्षा।",
+    "ar": "الخصوصية والوصول المجاني والأمان في بوابة IVEEM.",
+    "bn": "IVEEM পোর্টালে গোপনীয়তা, বিনামূল্যে প্রবেশাধিকার ও নিরাপত্তা।",
+    "id": "Privasi, akses gratis, dan keamanan di portal IVEEM.",
+    "ur": "IVEEM پورٹل پر رازداری، مفت رسائی اور تحفظ۔",
+    "pt-PT": "Privacidade, acesso gratuito e segurança no portal IVEEM."
+  },
+  "Termos de uso, privacidade, licenciamento, integridade científica, correções, acessibilidade e responsabilidade editorial do IVEEM.": {
+    "en": "IVEEM terms of use, privacy, licensing, scientific integrity, corrections, accessibility and editorial responsibility.",
+    "es": "Condiciones de uso, privacidad, licencias, integridad científica, correcciones, accesibilidad y responsabilidad editorial del IVEEM.",
+    "fr": "Conditions d’utilisation, confidentialité, licences, intégrité scientifique, corrections, accessibilité et responsabilité éditoriale de l’IVEEM.",
+    "zh": "IVEEM 的使用条款、隐私、许可、科研诚信、更正、无障碍访问及编辑责任。",
+    "hi": "IVEEM के उपयोग की शर्तें, गोपनीयता, लाइसेंस, वैज्ञानिक सत्यनिष्ठा, सुधार, सुगम्यता और संपादकीय ज़िम्मेदारी।",
+    "ar": "شروط استخدام IVEEM والخصوصية والترخيص والنزاهة العلمية والتصحيحات وإمكانية الوصول والمسؤولية التحريرية.",
+    "bn": "IVEEM ব্যবহারের শর্তাবলি, গোপনীয়তা, লাইসেন্স, বৈজ্ঞানিক সততা, সংশোধন, অভিগম্যতা ও সম্পাদকীয় দায়িত্ব।",
+    "id": "Ketentuan penggunaan IVEEM, privasi, lisensi, integritas ilmiah, koreksi, aksesibilitas, dan tanggung jawab editorial.",
+    "ur": "IVEEM کے استعمال کی شرائط، رازداری، لائسنس، سائنسی دیانت، تصحیحات، رسائی اور ادارتی ذمہ داری۔",
+    "pt-PT": "Termos de utilização, privacidade, licenciamento, integridade científica, correções, acessibilidade e responsabilidade editorial do IVEEM."
+  },
+  "Condições de acesso, análise, citação e uso dos escores agregados do IVEEM Paraná, versão 1.0.": {
+    "en": "Conditions for accessing, analyzing, citing and using the aggregate scores of IVEEM Paraná, version 1.0.",
+    "es": "Condiciones de acceso, análisis, cita y uso de las puntuaciones agregadas del IVEEM Paraná, versión 1.0.",
+    "fr": "Conditions d’accès, d’analyse, de citation et d’utilisation des scores agrégés de l’IVEEM Paraná, version 1.0.",
+    "zh": "IVEEM Paraná 1.0 版综合得分的访问、分析、引用及使用条件。",
+    "hi": "IVEEM Paraná के संस्करण 1.0 के समेकित स्कोर तक पहुँच, विश्लेषण, उद्धरण और उपयोग की शर्तें।",
+    "ar": "شروط الوصول إلى الدرجات المجمعة لمؤشر IVEEM Paraná وتحليلها والاستشهاد بها واستخدامها، الإصدار 1.0.",
+    "bn": "IVEEM Paraná সংস্করণ 1.0-এর সমন্বিত স্কোর প্রাপ্তি, বিশ্লেষণ, উদ্ধৃতি ও ব্যবহারের শর্তাবলি।",
+    "id": "Ketentuan untuk mengakses, menganalisis, mengutip, dan menggunakan skor agregat IVEEM Paraná versi 1.0.",
+    "ur": "IVEEM Paraná کے نسخے 1.0 کے مجموعی اسکور تک رسائی، تجزیے، حوالہ دینے اور استعمال کی شرائط۔",
+    "pt-PT": "Condições de acesso, análise, citação e utilização das pontuações agregadas do IVEEM Paraná, versão 1.0."
+  },
   "Os avisos seguintes descrevem limitações conhecidas da pesquisa.": {
     "en": "The following notices describe known limitations of the study.",
     "es": "Los siguientes avisos describen las limitaciones conocidas del estudio.",
@@ -24758,7 +25058,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "গবেষণায় উন্নত হিসেবে চিহ্নিত 22টি বিভাগের বাইরে যোগ্য আনুষ্ঠানিক কর্মসংস্থানের অংশ মাপে।",
     "id": "Mengukur porsi pekerjaan formal yang memenuhi syarat di luar 22 divisi yang digolongkan canggih dalam studi.",
     "ur": "مطالعے کے مطابق ترقی یافتہ 22 شعبوں سے باہر اہل رسمی روزگار کا حصہ ناپتا ہے۔",
-    "pt-PT": "Mede a proporção do emprego formal elegível fora das 22 divisões classificadas como sofisticadas pela pesquisa."
+    "pt-PT": "Mede a proporção do emprego formal elegível fora das 22 divisões classificadas como sofisticadas pela investigação."
   },
   "Combina a intensidade de exportações em relação ao VAF e a participação do emprego em divisões externamente expostas, ambos normalizados no painel completo.": {
     "en": "Combines export intensity relative to VAF and the employment share in externally exposed divisions, both normalized across the full panel.",
@@ -24794,7 +25094,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "গবেষণায় রাজস্বের গঠনের কারণে পার্থক্য হয়। হস্তান্তর আর্থিক স্থিতি আনতে পারে। FF সরাসরি ঋণ, দেউলিয়াত্ব বা ব্যবস্থাপনার মান মাপে না।",
     "id": "Selisih timbul dari komposisi pendapatan yang diteliti. Transfer dapat menstabilkan keuangan. FF tidak langsung mengukur utang, insolvensi atau mutu pengelolaan.",
     "ur": "فرق زیر مطالعہ آمدنی کی ساخت سے ہے۔ منتقلیاں مالی استحکام لا سکتی ہیں۔ FF قرض، دیوالیہ پن یا انتظامی معیار کی براہ راست پیمائش نہیں۔",
-    "pt-PT": "A diferença decorre da composição das receitas consideradas na pesquisa. Transferências podem estabilizar as finanças; FF não é indicador direto de dívida, insolvência ou qualidade da gestão."
+    "pt-PT": "A diferença decorre da composição das receitas consideradas na investigação. Transferências podem estabilizar as finanças; FF não é indicador direto de dívida, insolvência ou qualidade da gestão."
   },
   "A diferença reflete a composição setorial do emprego e a taxonomia adotada. Não mede diretamente inovação, produtividade, escolaridade ou complexidade econômica (ECI).": {
     "en": "The difference reflects the sectoral composition of employment and the adopted taxonomy. It does not directly measure innovation, productivity, education or economic complexity (ECI).",
@@ -25574,7 +25874,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "ফাইল নেই বা অখণ্ডতা যাচাই ব্যর্থ। কোনো মান দেখানো হবে না।",
     "id": "Berkas tidak tersedia atau verifikasi integritas gagal. Nilai tidak ditampilkan.",
     "ur": "فائل دستیاب نہیں یا سالمیت کی جانچ ناکام۔ قدریں نہیں دکھائی جائیں گی۔",
-    "pt-PT": "Arquivo de resultados não disponibilizado ou falha de integridade. Nenhum valor será exibido."
+    "pt-PT": "Ficheiro de resultados não disponibilizado ou falha de integridade. Nenhum valor será exibido."
   },
   "Não foi possível verificar os resultados. Nenhum escore será exibido. Tente novamente.": {
     "en": "Could not verify the results. No scores will be shown. Try again.",
@@ -25730,7 +26030,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "2018 সালে রাজস্বের হিসাব শ্রেণিবিন্যাস বদলেছে।",
     "id": "Klasifikasi akuntansi pendapatan berubah pada 2018.",
     "ur": "2018 میں آمدنی کی حسابی درجہ بندی بدلی۔",
-    "pt-PT": "Em 2018 houve mudança na classificação contábil das receitas."
+    "pt-PT": "Em 2018 houve mudança na classificação contabilística das receitas."
   },
   "Variações não devem ser interpretadas automaticamente como mudanças econômicas reais.": {
     "en": "Changes need not reflect real economic shifts.",
@@ -25958,7 +26258,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "FINBRA-এর মূল মান প্রত্যাখ্যাত। স্বতন্ত্র হিসাব যাচাই বাকি।",
     "id": "Nilai asli FINBRA ditolak. Menunggu konfirmasi akuntansi independen.",
     "ur": "FINBRA کی اصل قدر مسترد۔ آزاد حسابی تصدیق باقی ہے۔",
-    "pt-PT": "FINBRA: valor original rejeitado; confirmação contábil independente pendente."
+    "pt-PT": "FINBRA: valor original rejeitado; confirmação contabilística independente pendente."
   },
   "FF interpolada; não constitui observação direta.": {
     "en": "FF was interpolated, not directly observed.",
@@ -25994,7 +26294,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "মধ্যক সমন্বয়সহ RREO দিয়ে FF পূরণ। হিসাবের সমতুল্যতা প্রমাণিত নয়।",
     "id": "FF diisi dari RREO dengan penyesuaian median. Kesetaraan akuntansi belum terbukti.",
     "ur": "FF کو RREO سے وسطانیے کی درستی کے ساتھ بھرا۔ حسابی مساوات ثابت نہیں۔",
-    "pt-PT": "FF preenchida via RREO com ajuste de mediana; equivalência contábil não demonstrada."
+    "pt-PT": "FF preenchida via RREO com ajuste de mediana; equivalência contabilística não demonstrada."
   },
   "Conciliação fiscal: residual documental permanece pendente.": {
     "en": "Fiscal reconciliation still requires supporting documentation.",
@@ -26054,7 +26354,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "বিস্তারিত প্যাকেজে 2006–2014 সালের RC/RT খাত নেই।",
     "id": "Paket terperinci tidak memuat pos RC/RT untuk 2006–2014.",
     "ur": "تفصیلی پیکیج میں 2006–2014 کی RC/RT مدات نہیں۔",
-    "pt-PT": "Para 2006–2014, rubricas contábeis RC/RT não estão disponibilizadas no pacote de detalhamento."
+    "pt-PT": "Para 2006–2014, rubricas contabilísticas RC/RT não estão disponibilizadas no pacote de detalhamento."
   },
   "2006–2014: rubricas RC/RT não estão disponíveis no pacote de detalhamento.": {
     "en": "The detailed package lacks RC/RT accounting items for 2006–2014.",
@@ -26138,7 +26438,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "2018 সালে রাজস্ব শ্রেণিবিন্যাস বদলেছে। আর্থিক পার্থক্য সতর্কভাবে পড়ুন।",
     "id": "Klasifikasi pendapatan berubah pada 2018. Tafsirkan selisih fiskal dengan hati-hati.",
     "ur": "2018 میں آمدنی کی درجہ بندی بدلی۔ مالی فرق احتیاط سے دیکھیں۔",
-    "pt-PT": "2018: mudança de classificação contábil das receitas; interprete as diferenças fiscais com cautela."
+    "pt-PT": "2018: mudança de classificação contabilística das receitas; interprete as diferenças fiscais com cautela."
   },
   "A fragilidade fiscal e o IVEEM incluem tratamentos e ressalvas documentais municipais; consulte a proveniência da versão publicada.": {
     "en": "Fiscal fragility and IVEEM include municipal adjustments and documentary caveats. Check the published version’s provenance.",
@@ -26726,7 +27026,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "Augusta Pelinski Raiher-এর তত্ত্বাবধানে UEPG-তে Lucas Luft-এর অর্থনীতির গবেষণাপত্র। এটি পৌরসভা বা UEPG-এর সরকারি নথি নয়। ফিল্টার নির্বিশেষে চার মাত্রা ও আনুষ্ঠানিক IVEEM রয়েছে।",
     "id": "Penelitian Lucas Luft untuk skripsi Ekonomi di UEPG, dibimbing Augusta Pelinski Raiher. Ini bukan dokumen resmi pemerintah kota atau UEPG. Keempat dimensi dan IVEEM resmi disertakan terlepas dari filter tampilan.",
     "ur": "UEPG میں Lucas Luft کا معاشیات کا مقالہ، نگران Augusta Pelinski Raiher۔ یہ بلدیہ یا UEPG کی سرکاری دستاویز نہیں۔ فلٹر سے قطع نظر چاروں جہتیں اور سرکاری IVEEM شامل ہیں۔",
-    "pt-PT": "Pesquisa de Lucas Luft, desenvolvida na monografia de Ciências Econômicas da UEPG, sob orientação de Augusta Pelinski Raiher. Não é documento oficial da prefeitura ou da UEPG. Inclui as quatro dimensões e o IVEEM oficial, independentemente dos filtros visuais."
+    "pt-PT": "Investigação de Lucas Luft, desenvolvida na monografia de Ciências Económicas da UEPG, sob orientação de Augusta Pelinski Raiher. Não é documento oficial da prefeitura ou da UEPG. Inclui as quatro dimensões e o IVEEM oficial, independentemente dos filtros visuais."
   },
   "1. Metodologia e escopo": {
     "en": "1. Method and scope",
@@ -27026,7 +27326,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "বেশি স্কোর গবেষণায় উন্নত হিসেবে চিহ্নিত কাজে যোগ্য আনুষ্ঠানিক চাকরির কম অংশ দেখায়।",
     "id": "Skor tinggi menunjukkan lebih kecilnya porsi pekerjaan formal yang memenuhi syarat dalam kegiatan yang dinilai canggih oleh studi.",
     "ur": "بڑا اسکور مطالعے میں ترقی یافتہ قرار دی گئی سرگرمیوں میں اہل رسمی روزگار کا کم حصہ دکھاتا ہے۔",
-    "pt-PT": "Mede a baixa participação dos vínculos formais elegíveis nas atividades classificadas como sofisticadas na pesquisa. Valor maior indica menor participação dessas atividades."
+    "pt-PT": "Mede a baixa participação dos vínculos formais elegíveis nas atividades classificadas como sofisticadas na investigação. Valor maior indica menor participação dessas atividades."
   },
   "Combina intensidade exportadora e exposição setorial normalizadas. Escore maior indica maior exposição medida; não significa que exportar seja ruim.": {
     "en": "Combines normalized export intensity and sectoral exposure. A high score indicates greater measured exposure. It does not imply that exporting is harmful.",
@@ -27134,7 +27434,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "গবেষণায় উন্নত হিসেবে চিহ্নিত কাজে যোগ্য চাকরির অংশ। BSOF = 1 − SOF।",
     "id": "Porsi pekerjaan yang memenuhi syarat di kegiatan yang dianggap canggih oleh studi. BSOF = 1 − SOF.",
     "ur": "مطالعے میں ترقی یافتہ سرگرمیوں میں اہل ملازمتوں کا حصہ۔ BSOF = 1 − SOF۔",
-    "pt-PT": "Participação dos vínculos elegíveis nas atividades classificadas como sofisticadas na pesquisa. BSOF = 1 − SOF."
+    "pt-PT": "Participação dos vínculos elegíveis nas atividades classificadas como sofisticadas na investigação. BSOF = 1 − SOF."
   },
   "Valor Adicionado Fiscal": {
     "en": "Fiscal value added",
@@ -27206,7 +27506,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "নির্বাচিত বিভাগে যোগ্য চাকরির অংশভিত্তিক বাহ্যিক উন্মুক্ততার উপাদান।",
     "id": "Komponen paparan eksternal berdasarkan porsi pekerjaan yang memenuhi syarat di divisi terpilih.",
     "ur": "منتخب شعبوں میں اہل ملازمتوں کے حصے پر مبنی بیرونی اثرپذیری کا جز۔",
-    "pt-PT": "Componente da exposição externa baseado na participação do emprego elegível em divisões selecionadas pela pesquisa."
+    "pt-PT": "Componente da exposição externa baseado na participação do emprego elegível em divisões selecionadas pela investigação."
   },
   "Produto Interno Bruto": {
     "en": "Gross domestic product (GDP)",
@@ -27374,7 +27674,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "সরকারি প্রতিষ্ঠানের হিসাব ও আর্থিক তথ্যের জাতীয় কোষাগার ব্যবস্থা।",
     "id": "Sistem Perbendaharaan Nasional untuk data akuntansi dan fiskal badan publik.",
     "ur": "سرکاری اداروں کے حسابی و مالی اعداد کا قومی خزانے کا نظام۔",
-    "pt-PT": "Sistema do Tesouro Nacional para informações contábeis e fiscais de entes públicos."
+    "pt-PT": "Sistema do Tesouro Nacional para informações contabilísticas e fiscais de entes públicos."
   },
   "Finanças do Brasil": {
     "en": "Brazil’s finances",
@@ -27398,7 +27698,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "বিভিন্ন স্তরের সরকারের হিসাব ও আর্থিক তথ্যভান্ডার।",
     "id": "Basis data akuntansi dan fiskal berbagai tingkat pemerintahan.",
     "ur": "حکومتی سطحوں کا حسابی و مالی ڈیٹا بیس۔",
-    "pt-PT": "Base de informações contábeis e fiscais dos entes federativos."
+    "pt-PT": "Base de informações contabilísticas e fiscais dos entes federativos."
   },
   "Relatório Resumido da Execução Orçamentária": {
     "en": "Summary budget execution report",
@@ -27446,7 +27746,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "Siconfi-তে পাওয়া বার্ষিক হিসাব তথ্য।",
     "id": "Data akuntansi tahunan melalui Siconfi.",
     "ur": "Siconfi پر دستیاب سالانہ حسابات۔",
-    "pt-PT": "Conjunto de informações contábeis anuais disponibilizadas pelo Siconfi."
+    "pt-PT": "Conjunto de informações contabilísticas anuais disponibilizadas pelo Siconfi."
   },
   "Secretaria do Tesouro Nacional": {
     "en": "National Treasury Secretariat",
@@ -27506,7 +27806,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "গবেষণায় ব্যবহৃত বিনিময় হার ধারার উৎস।",
     "id": "Sumber seri kurs dalam studi.",
     "ur": "تحقیق میں شرح مبادلہ کے سلسلے کا ماخذ۔",
-    "pt-PT": "Fonte da série de câmbio empregada na pesquisa."
+    "pt-PT": "Fonte da série de câmbio empregada na investigação."
   },
   "Economic Complexity Index (Índice de Complexidade Econômica)": {
     "en": "Economic Complexity Index",
@@ -27518,7 +27818,7 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "bn": "অর্থনৈতিক জটিলতা সূচক",
     "id": "Indeks Kompleksitas Ekonomi",
     "ur": "معاشی پیچیدگی کا اشاریہ",
-    "pt-PT": "Economic Complexity Index (Índice de Complexidade Econômica)"
+    "pt-PT": "Economic Complexity Index (Índice de Complexidade Económica)"
   },
   "Indicador associado à diversidade e à ubiquidade das atividades ou produtos. Não é equivalente à BSOF.": {
     "en": "Relates to the diversity and ubiquity of activities or products. It differs from BSOF.",
@@ -27598,6 +27898,38 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     window.IVEEM_NATIVE_EXTRA[source] = extra;
   }
   const patterns = [
+  [
+    "^média de (\\d+) municípios com escore disponível$",
+    [],
+    {
+      "en": "mean of {1} municipalities with available scores",
+      "es": "media de {1} municipios con puntuación disponible",
+      "fr": "moyenne des {1} communes ayant un score disponible",
+      "zh": "有得分的{1}个市镇的平均值",
+      "hi": "उपलब्ध स्कोर वाली {1} नगरपालिकाओं का औसत",
+      "ar": "متوسط {1} بلدية تتوفر لها درجات",
+      "bn": "স্কোর পাওয়া গেছে এমন {1}টি পৌরসভার গড়",
+      "id": "rata-rata {1} munisipalitas dengan skor tersedia",
+      "ur": "دستیاب اسکور والی {1} بلدیات کا اوسط",
+      "pt-PT": "média de {1} municípios com pontuação disponível"
+    }
+  ],
+  [
+    "^diferença (.+?) menos (.+?): (.+)$",
+    [],
+    {
+      "en": "difference of {1} minus {2}: {3}",
+      "es": "diferencia de {1} menos {2}: {3}",
+      "fr": "différence ({1} − {2}) : {3}",
+      "zh": "差值（{1}减{2}）：{3}",
+      "hi": "अंतर ({1} घटा {2}): {3}",
+      "ar": "الفرق ({1} ناقص {2}): {3}",
+      "bn": "পার্থক্য ({1} বিয়োগ {2}): {3}",
+      "id": "selisih {1} dikurangi {2}: {3}",
+      "ur": "فرق ({1} منفی {2}): {3}",
+      "pt-PT": "diferença ({1} − {2}): {3}"
+    }
+  ],
   [
     "^(.+?) · Escolha o ano inicial e final\\.$",
     [],

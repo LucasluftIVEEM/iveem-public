@@ -737,8 +737,8 @@ function initAssistant(){
   // Never substitute the currently selected municipality for an unidentified place.
   const explicitContext=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado|meu municipio|minha cidade)\b/.test(q);
   if(!pr&&!explicitContext&&explicitYears.length&&mentioned.length<2){
-   const geographicRest=remaining.replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(?:iveem|cp|ff|bsof|dext|hhi|vulnerabilidade|concentracao|produtiva|fragilidade|fiscal|baixa|sofisticacao|setorial|exposicao|externa|autonomia|tributaria|qual|quais|como|esta|sao|foi|os|as|o|a|de|da|do|dos|das|em|entre|e|ate|no|na|nos|nas|municipio|municipios|cidade|cidades|consulta|dados|resultados|escores|indicadores|indices|indice|valor|valores|economicos|economica|economico|mostre|ver|consultar|quero|saber|me|diga|dizer|pode|por|favor|compare|comparar|comparacao|melhorou|piorou|evolucao|variacao|mudou|melhorar|sugestoes|politicas|publicas|possiveis|melhorias|ano|anos|periodo|durante|versus|vs|para|com|que|quanto|qualquer|tem|teve|ser|e|historico|serie|todo|inteiro|completa)\b/g," ").trim();
-   if(geographicRest&&(!mentioned.length||/\b(compare|comparar|comparacao|versus|vs)\b/.test(q)))return result("Quero ter certeza de que vou consultar o município correto. 😊 Não identifiquei com segurança todos os termos da sua pergunta. Pode confirmar o nome do município ou reformular a pergunta? Não vou usar outro município no lugar.",[["Escolher município","#resultados"]]);
+   const geographicRest=remaining.replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(?:iveem|cp|ff|bsof|dext|hhi|vulnerabilidade|concentracao|produtiva|fragilidade|fiscal|baixa|sofisticacao|setorial|exposicao|externa|autonomia|tributaria|qual|quais|como|esta|sao|foi|os|as|o|a|de|da|do|dos|das|em|entre|e|ate|no|na|nos|nas|municipio|municipios|cidade|cidades|consulta|dados|resultados|escore|escores|pontuacao|pontuacoes|ibge|pr|parana|sem|indicadores|indices|indice|valor|valores|economicos|economica|economico|mostre|ver|consultar|quero|saber|me|diga|dizer|pode|por|favor|compare|comparar|comparacao|melhorou|piorou|evolucao|variacao|mudou|melhorar|sugestoes|politicas|publicas|possiveis|melhorias|ano|anos|periodo|durante|versus|vs|para|com|que|quanto|qualquer|tem|teve|ser|e|historico|serie|todo|inteiro|completa)\b/g," ").trim();
+   if(geographicRest&&(!mentioned.length||(asked.length&&!policy&&!trend)||/\b(compare|comparar|comparacao|versus|vs)\b/.test(q)))return result("Quero ter certeza de que vou consultar o município correto. 😊 Não identifiquei com segurança todos os termos da sua pergunta. Pode confirmar o nome do município ou reformular a pergunta? Não vou usar outro município no lugar.",[["Escolher município","#resultados"]]);
   }
   const hasTerritory=mentioned.length||pr||context;
   if(!hasTerritory)return found?result(found.answer,[["Perguntas e respostas","#perguntas"]]):unknown();
@@ -752,31 +752,70 @@ function initAssistant(){
   if(a>b)return result("Parece que os anos ficaram invertidos. O ano inicial não pode ser maior que o ano final. Pode me informar o período novamente?");
   if(targets.length===2&&a!==b)return result("Para comparar dois municípios, informe um único ano de referência.",[["Comparador","#comparador"]]);
   const residue=remaining.replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(parana|estado|inteiro|todo|periodo|serie|completa|como|esta|qual|quais|sao|foi|os|as|o|a|de|da|do|em|entre|e|ate|no|na|municipio|cidade|consulta|selecionada|selecionado|minha|dados|resultados|escores|indicadores|indices|indice|valor|valores|economicos|economica|economico|mostre|ver|consultar|quero|saber)\b/g," ").trim();if(!asked.length&&!policy&&!trend&&residue)return unknown();
+  return scoreAnswer(targets,asked,a,b,policy,trend);
+ }
+ // Reuse the same data, precision, coverage notes and comparisons in every
+ // language. Translate the individual statements before inserting proper names.
+ function scoreAnswer(targets,asked,a,b,policy=false,trend=false){
+  const tr=localize,source=!window.IVEEM_LANGUAGE||window.IVEEM_LANGUAGE.locale==="pt-BR";
+  const usePR=!targets[0].code;
   const keys=asked.length?asked:["iveem","cp","ff","bsof","dext"];
   const lines=[],warnings=new Set();
   const value=(t,k,y)=>t.code?get(t.code,y)?.[k]:prAnnual(k,y).mean;
+  const points=n=>source?fmt(n)+" ponto.":tr(fmt(n)+" ponto do índice.");
   for(const t of targets){
-   lines.push(t.name+" · "+(a===b?a:a+"–"+b));
+   lines.push((t.code?t.name:tr(t.name))+" · "+(a===b?a:a+"–"+b));
    if(policy){
     const klist=asked.length?asked.filter(k=>k!=="iveem"):["cp","ff","bsof","dext"];
-    if(!klist.length){lines.push("Examine os quatro subíndices para orientar possibilidades de atuação.");}
-    for(const k of klist){const d=policyOptions[k],v=value(t,k,b);if(!Number.isFinite(v)){lines.push(focusDescriptions[k].title+": dados insuficientes; investigue a cobertura.");continue;}lines.push(focusDescriptions[k].title+" ("+fmt(v)+"): "+d.actions.join(" ")+" Cuidado: "+d.caution);}
-    lines.push("São possibilidades de investigação, não políticas com eficácia causal demonstrada neste município. Confirme o diagnóstico atual.");
+    if(!klist.length)lines.push(tr("Examine os quatro subíndices para orientar possibilidades de atuação."));
+    for(const k of klist){
+     const d=policyOptions[k],v=value(t,k,b),title=tr(focusDescriptions[k].title);
+     if(!Number.isFinite(v)){lines.push(title+": "+tr("dados insuficientes; investigue a cobertura."));continue;}
+     lines.push(title+" ("+fmt(v)+"): "+d.actions.map(tr).join(" ")+" "+tr("Cuidado: "+d.caution));
+    }
+    lines.push(tr("São possibilidades de investigação, não políticas com eficácia causal demonstrada neste município. Confirme o diagnóstico atual."));
    }else for(const k of keys){
     const d=focusDescriptions[k],x=value(t,k,a),y=value(t,k,b);
-    if(a===b){lines.push(d.title+": "+(Number.isFinite(y)?fmt(y)+(t.code?". "+d.reading(y):" (média de "+prAnnual(k,b).n+" municípios com escore disponível)."):"indisponível; ausência não é zero."));}
-    else {const vals=years.filter(n=>n>=a&&n<=b).map(n=>value(t,k,n)).filter(Number.isFinite);const direction=changeDirection(x,y);lines.push(d.title+": "+fmt(x)+" → "+fmt(y)+(direction==="unknown"?". Comparação indisponível.":". Diferença: "+fmt(y-x)+" ponto. "+({improved:"Redução da vulnerabilidade medida.",worsened:"Aumento da vulnerabilidade medida.",equal:"Sem mudança.",tiny:"Diferença inferior a 0,0001 ponto."}[direction]))+(vals.length?" Média dos anos disponíveis: "+fmt(vals.reduce((u,v)=>u+v,0)/vals.length)+" ("+vals.length+"/"+(b-a+1)+" anos).":""));}
+    const title=tr(d.title)+": ";
+    if(a===b){
+     if(!Number.isFinite(y)){
+      lines.push(title+(source?"indisponível; ausência não é zero.":tr("indisponível")+". "+tr("Ausência não é zero.")));
+     }else{
+      const context=t.code?". "+tr(d.reading(y)):" ("+tr("média de "+prAnnual(k,b).n+" municípios com escore disponível")+").";
+      lines.push(title+fmt(y)+context);
+     }
+    }else{
+     const vals=years.filter(n=>n>=a&&n<=b).map(n=>value(t,k,n)).filter(Number.isFinite);
+     const direction=changeDirection(x,y);
+     let line=title+fmt(x)+" → "+fmt(y)+". ";
+     if(direction==="unknown")line+=tr("Comparação indisponível")+".";
+     else{
+      const change={improved:tr("Redução da vulnerabilidade medida."),worsened:tr("Aumento da vulnerabilidade medida."),
+       equal:tr("Sem mudança")+".",tiny:source?"Diferença inferior a 0,0001 ponto.":tr("Diferença inferior a 0,0001")+"."};
+      line+=(source?"Diferença: "+points(y-x):tr("Diferença entre os extremos: "+fmt(y-x)+" ponto do índice."))+" "+change[direction];
+     }
+     if(vals.length){
+      const count=source?vals.length+"/"+(b-a+1)+" anos":tr(vals.length+" de "+(b-a+1)+" anos com escore disponível.").replace(/[.。।۔]$/u,"");
+      line+=" "+tr("Média dos anos disponíveis")+": "+fmt(vals.reduce((u,v)=>u+v,0)/vals.length)+" ("+count+").";
+     }
+     lines.push(line);
+    }
    }
-   for(const note of (t.code?notices(t.code,a,b,keys):prAlerts(a,b,keys)))warnings.add(note);
+   for(const note of (t.code?notices(t.code,a,b,keys):prAlerts(a,b,keys)))warnings.add(tr(note));
   }
-  if(targets.length===2&&!policy){for(const k of keys){const x=value(targets[0],k,a),y=value(targets[1],k,a);lines.push(focusDescriptions[k].title+" — diferença "+targets[1].name+" menos "+targets[0].name+": "+(Number.isFinite(x)&&Number.isFinite(y)?fmt(y-x)+" ponto.":"indisponível."));}}
-  if(usePR)lines.push("A média municipal não ponderada não é um IVEEM calculado a partir dos insumos estaduais agregados.");
-  if(a!==b)lines.push("A comparação entre pontas não demonstra tendência contínua nem causalidade.");
-  if(a===b&&trend)lines.push("Um único ano não permite avaliar melhora ou piora temporal.");
-  if(warnings.size)lines.push("Atenção: "+[...warnings].join(" "));
-  lines.push("Fonte: base pública do IVEEM. Escores não são probabilidades de crise.");
+  if(targets.length===2&&!policy)for(const k of keys){
+   const x=value(targets[0],k,a),y=value(targets[1],k,a);
+   const delta=Number.isFinite(x)&&Number.isFinite(y)?points(y-x):tr("indisponível")+".";
+   lines.push(tr(focusDescriptions[k].title)+" — "+tr("diferença "+targets[1].name+" menos "+targets[0].name+": "+delta));
+  }
+  if(usePR)lines.push(tr("A média municipal não ponderada não é um IVEEM calculado a partir dos insumos estaduais agregados."));
+  if(a!==b)lines.push(tr("A comparação entre pontas não demonstra tendência contínua nem causalidade."));
+  if(a===b&&trend)lines.push(source?"Um único ano não permite avaliar melhora ou piora temporal.":tr("Um único ano não permite avaliar evolução."));
+  if(warnings.size)lines.push(tr("Atenção:")+" "+[...warnings].join(" "));
+  lines.push(tr("Fonte: base pública do IVEEM. Escores não são probabilidades de crise."));
   const href=targets.length===2?"#comparador":"?"+(usePR?"escopo=parana":"municipio="+targets[0].code)+"&inicio="+a+"&fim="+b+(policy?"#policy-suggestions":"#resultados");
-  return result(lines.join("\n\n"),[[policy?"Possibilidades de ação no portal":targets.length===2?"Abrir comparador":"Consultar resultados no portal",href],["Metodologia","#metodologia"]]);
+  const label=policy?"Possibilidades de ação no portal":targets.length===2?"Abrir comparador":"Consultar resultados no portal";
+  return {localized:true,...result(lines.join("\n\n"),[[tr(label),href],[tr("Metodologia"),"#metodologia"]])};
  }
  function clarifyOrAnswer(raw,depth=0){
   // Reconhecer perguntas biográficas antes da correção de nomes de municípios.
@@ -808,6 +847,67 @@ function initAssistant(){
   for(const r of [...repertoire,...defense]){const rec=m.record(r.id,locale);if(rec)rows.push({id:r.id,...rec,phrases:[rec.q,r.q,...r.aliases,...r.aliases.map(tr)],href:r.href||"#metodologia"});else{const q=tr(r.q),a=tr(r.a);if(q===r.q||a===r.a)continue;const ob=r.objection?tr(r.objection):"";rows.push({id:r.id,q,a,objection:ob===r.objection?"":ob,phrases:[q,r.q,...r.aliases,...r.aliases.map(tr)],href:r.href||"#metodologia"});}}
   return rows;
  }
+ // Offline score questions require an explicit territory and year. Reject
+ // unrecognised words so an unknown place cannot become the selected city.
+ const queryWords={
+  pt:"qual foi e o a os as de da do dos das em no na para entre ate compare comparar pontuacao pontuacoes valor valores escore escores municipio municipios",
+  en:"what was is are were the in of for from to between and score scores compare show me municipality municipalities",
+  es:"cual fue es el la de del para en entre a y puntuacion puntuaciones municipio municipios comparar compara",
+  fr:"quel quelle est etait le la l de du d en pour entre a et score scores commune communes comparer comparez",
+  id:"berapa nilai skor di tahun pada untuk dari hingga dan antara bandingkan munisipalitas",
+  hi:"का की के में और से तक स्कोर क्या था है वर्ष तुलना करें",
+  ar:"ما هي هو كان كانت درجة درجات في عام سنة لعام بين من إلى و مقارنة قارن",
+  ur:"کا کے کی میں اور سے تک اسکور کیا تھا ہے سال موازنہ کریں",
+  bn:"এর ও এবং থেকে পর্যন্ত স্কোর কত ছিল সালে সালের তুলনা করুন",
+  zh:"年 的 在 得分 是 多少 查询 比较 和 与 到 至"
+ };
+ function localScoreQuery(raw,locale){
+  if(raw.length>300)return null;
+  const lang=locale.split("-")[0];
+  // Use the same Latin spelling as the IBGE catalogue. Keep other scripts:
+  // the Portuguese keyword normalizer alone would silently discard them.
+  const normalizeQuery=s=>s.normalize("NFKC").toLowerCase().replace(/\p{Script=Latin}+/gu,norm)
+   .replace(/[٠-٩۰-۹०-९০-৯]/gu,d=>{
+    const code=d.codePointAt(0);
+    return String(code-[0x660,0x6f0,0x966,0x9e6].find(zero=>code>=zero&&code<zero+10));
+   })
+   .replace(/\p{Script=Han}+/gu,m=>" "+m+" ").replace(/[\p{P}\s–−]+/gu," ").trim();
+  let text=normalizeQuery(raw);
+  if(!/(?:^| )(?:19|20)\d\d(?: |$)/.test(text))return null;
+  const targets=[];
+  text=" "+text+" ";
+  for(const n of names){
+   const match=[" "+n.n+" "," "+n.code+" "].find(v=>text.includes(v));
+   if(!match)continue;
+   targets.push({...n,index:text.indexOf(match)});
+   text=text.replace(match," ".repeat(match.length));
+  }
+  targets.sort((a,b)=>a.index-b.index);
+  if(!targets.length&&text.includes(" parana ")){
+   targets.push({code:null,name:"Paraná (média municipal)"});
+   text=text.replace(" parana "," ");
+  }
+  if(!targets.length||targets.length>2)return null;
+  // Accept the same translated labels that appear in the indicator legend.
+  for(const [key,title] of Object.entries(chartTermNames)){
+   const label=normalizeQuery(localize(title));
+   text=lang==="zh"?text.replace(label," "+key+" "):text.replace(" "+label+" "," "+key+" ");
+  }
+  const words=new Set((queryWords[lang]||"").split(" "));
+  const asked=new Set(),dates=[];
+  for(const token of text.trim().split(/\s+/u)){
+   if(/^(?:19|20)\d\d$/.test(token))dates.push(Number(token));
+   else if(Object.hasOwn(focusDescriptions,token))asked.add(token);
+   else if(!words.has(token)&&token!=="vs"&&token!=="ibge"&&!(lang==="zh"&&/^(?:年|的|在|得分|是|多少|查询|比较|和|与|到|至)+$/u.test(token)))return null;
+  }
+  if(!dates.length||dates.length>2)return null;
+  const a=dates[0],b=dates.at(-1);
+  if(dates.some(y=>!years.includes(y)))return result(localize("Escolha um ano entre 2006 e 2023."));
+  if(a>b)return result(localize("O ano inicial não pode ser maior que o ano final."));
+  if(targets.length>1&&a!==b)return result(localize("Para comparar dois municípios, informe um único ano de referência."));
+  if(!state.released||state.mode!=="public")return result(localize("Resultados científicos indisponíveis neste ambiente."));
+  return scoreAnswer(targets,[...asked],a,b);
+ }
  function tryLocal(raw,display=raw){
   const locale=window.IVEEM_LANGUAGE?.locale,m=window.IVEEM_MARIE_MATCHER;if(!locale||locale==="pt-BR"||!m)return false;const c=m.copy(locale);if(!c)return false;
   const q=m.norm(raw,locale),eq=terms=>terms.some(t=>m.norm(t,locale)===q);
@@ -818,11 +918,13 @@ function initAssistant(){
   if(eq(c.debate)&&localDebate){const e=localDebate;begin();localChoices.clear();message("bot",e.objection||c.caution,[[c.docs,e.href]]);return true;}
   const hit=m.match(raw,localEntries(locale),locale);
   if(hit.kind==="exact"){begin();reply(hit.entry);return true;}
+  const scores=localScoreQuery(raw,locale);
+  if(scores){begin();localChoices.clear();localDebate=null;message("bot",scores.message,scores.links);return true;}
   if(hit.kind==="suggest"){begin();localChoices=new Map(hit.entries.map(e=>["__marie_local_"+e.id,e]));message("bot",c.suggest,[],hit.entries.map(e=>[e.q,"__marie_local_"+e.id]));return true;}
   localChoices.clear();localDebate=null;return false;
  }
  function send(text,display=text){const raw=String(text).trim().slice(0,300);if(!raw)return;if(tryLocal(raw,String(display).trim().slice(0,300)))return;finishTyping();for(const b of log.querySelectorAll(".assistant-choices button"))b.disabled=true;message("user",String(display).trim().slice(0,300));input.value="";let out;try{out=resolveInput(raw);if(out.reopen)pendingClarification=out.reopen;}catch(e){pendingClarification=null;out=unknown();}const language=window.IVEEM_LANGUAGE;
- if(!language||language.locale==="pt-BR"||language.locale==="pt-PT"){message("bot",out.message,out.links,out.choices);return;}
+ if(out.localized||!language||language.locale==="pt-BR"||language.locale==="pt-PT"){message("bot",out.message,out.links,out.choices);return;}
  const ticket=++languageTicket,locale=language.locale,copy=window.IVEEM_MARIE_MATCHER?.copy(locale);
  const fallbackText="Ainda não consigo interpretar todas as perguntas neste idioma. Escolha uma das perguntas frequentes disponíveis na sua língua ou escreva em português. Nenhuma pergunta é enviada a um serviço externo.";
  const tr=s=>language.translateText(s,locale);
