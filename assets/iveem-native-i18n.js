@@ -21882,3 +21882,437 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "7. ادارتی ذمہ داری اور رابطہ"
   }
 });
+
+// Data provenance navigation and labels.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "(emprego formal),": {
+    "es": "(empleo formal),",
+    "fr": "(emploi formel),",
+    "zh": "（正式就业），",
+    "hi": "(औपचारिक रोजगार),",
+    "ar": "(العمالة الرسمية)،",
+    "bn": "(আনুষ্ঠানিক কর্মসংস্থান),",
+    "id": "(pekerjaan formal),",
+    "ur": "(رسمی روزگار)،"
+  },
+  "(CNAE e território),": {
+    "es": "(CNAE y territorio),",
+    "fr": "(CNAE et territoire),",
+    "zh": "（CNAE与地域），",
+    "hi": "(CNAE और क्षेत्र),",
+    "ar": "(CNAE والإقليم)،",
+    "bn": "(CNAE ও অঞ্চল),",
+    "id": "(CNAE dan wilayah),",
+    "ur": "(CNAE اور علاقہ)،"
+  },
+  "(finanças municipais),": {
+    "es": "(finanzas municipales),",
+    "fr": "(finances municipales),",
+    "zh": "（市镇财政），",
+    "hi": "(नगरपालिका वित्त),",
+    "ar": "(المالية البلدية)،",
+    "bn": "(পৌর অর্থব্যবস্থা),",
+    "id": "(keuangan munisipal),",
+    "ur": "(بلدیاتی مالیات)،"
+  },
+  "(exportações),": {
+    "es": "(exportaciones),",
+    "fr": "(exportations),",
+    "zh": "（出口），",
+    "hi": "(निर्यात),",
+    "ar": "(الصادرات)،",
+    "bn": "(রপ্তানি),",
+    "id": "(ekspor),",
+    "ur": "(برآمدات)،"
+  },
+  "Banco Central": {
+    "es": "Banco Central",
+    "fr": "Banque centrale",
+    "zh": "中央银行",
+    "hi": "केंद्रीय बैंक",
+    "ar": "البنك المركزي",
+    "bn": "কেন্দ্রীয় ব্যাংক",
+    "id": "Bank Sentral",
+    "ur": "مرکزی بینک"
+  },
+  "(câmbio) e": {
+    "es": "(tipo de cambio) y",
+    "fr": "(taux de change) et",
+    "zh": "（汇率）及",
+    "hi": "(विनिमय दर) और",
+    "ar": "(سعر الصرف) و",
+    "bn": "(বিনিময় হার) ও",
+    "id": "(kurs) dan",
+    "ur": "(شرح مبادلہ) اور"
+  },
+  "(Valor Adicionado Fiscal). Os metadados específicos das séries, versões e termos acompanharão a liberação.": {
+    "es": "(Valor Añadido Fiscal). Los metadatos específicos de las series, versiones y condiciones acompañarán su publicación.",
+    "fr": "(Valeur ajoutée fiscale). Les métadonnées propres aux séries, versions et conditions accompagneront leur publication.",
+    "zh": "（财政增加值）。发布时将附上各序列、版本及条款的具体元数据。",
+    "hi": "(राजकोषीय मूल्य वर्धित)। श्रृंखलाओं, संस्करणों और शर्तों के विशिष्ट मेटाडेटा प्रकाशन के साथ होंगे।",
+    "ar": "(القيمة المضافة المالية). سترافق الإصدار البيانات الوصفية الخاصة بالسلاسل والنسخ والشروط.",
+    "bn": "(রাজস্ব মূল্য সংযোজন)। ধারা, সংস্করণ ও শর্তের নির্দিষ্ট মেটাডেটা প্রকাশের সঙ্গে থাকবে।",
+    "id": "(Nilai Tambah Fiskal). Metadata khusus seri, versi dan ketentuan akan menyertai penerbitan.",
+    "ur": "(مالیاتی قدر افزوده)۔ سلسلوں، ورژنز اور شرائط کا مخصوص میٹا ڈیٹا اشاعت کے ساتھ ہوگا۔"
+  },
+  "RAIS / MTE — emprego formal, CP, BSOF e ESE": {
+    "es": "RAIS / MTE — empleo formal, CP, BSOF y ESE",
+    "fr": "RAIS / MTE — emploi formel, CP, BSOF et ESE",
+    "zh": "RAIS / MTE — 正式就业、CP、BSOF及ESE",
+    "hi": "RAIS / MTE — औपचारिक रोजगार, CP, BSOF और ESE",
+    "ar": "RAIS / MTE — العمالة الرسمية، CP وBSOF وESE",
+    "bn": "RAIS / MTE — আনুষ্ঠানিক কর্মসংস্থান, CP, BSOF ও ESE",
+    "id": "RAIS / MTE — pekerjaan formal, CP, BSOF dan ESE",
+    "ur": "RAIS / MTE — رسمی روزگار، CP، BSOF اور ESE"
+  },
+  "Microdados não identificados": {
+    "es": "Microdatos no identificados",
+    "fr": "Microdonnées non identifiées",
+    "zh": "非实名微观数据",
+    "hi": "गैर-पहचान वाले सूक्ष्म डेटा",
+    "ar": "البيانات الجزئية غير المحددة للهوية",
+    "bn": "পরিচয়বিহীন মাইক্রোডেটা",
+    "id": "Mikrodata tanpa identitas",
+    "ur": "غیر شناختی مائیکرو ڈیٹا"
+  },
+  "Comunicado de correção CNAE da RAIS 2022": {
+    "es": "Comunicado de corrección CNAE de RAIS 2022",
+    "fr": "Communiqué de correction CNAE de RAIS 2022",
+    "zh": "RAIS 2022的CNAE更正公告",
+    "hi": "RAIS 2022 के CNAE सुधार की सूचना",
+    "ar": "إعلان تصحيح CNAE في RAIS 2022",
+    "bn": "RAIS 2022-এর CNAE সংশোধনের বিজ্ঞপ্তি",
+    "id": "Pengumuman koreksi CNAE RAIS 2022",
+    "ur": "RAIS 2022 کی CNAE اصلاح کا اعلان"
+  },
+  "Transição para eSocial": {
+    "es": "Transición a eSocial",
+    "fr": "Transition vers eSocial",
+    "zh": "向eSocial过渡",
+    "hi": "eSocial में संक्रमण",
+    "ar": "الانتقال إلى eSocial",
+    "bn": "eSocial-এ রূপান্তর",
+    "id": "Transisi ke eSocial",
+    "ur": "eSocial کی طرف منتقلی"
+  },
+  "Documentação da API oficial": {
+    "es": "Documentación de la API oficial",
+    "fr": "Documentation de l’API officielle",
+    "zh": "官方API文档",
+    "hi": "आधिकारिक API दस्तावेज़",
+    "ar": "وثائق API الرسمية",
+    "bn": "আনুষ্ঠানিক API নথি",
+    "id": "Dokumentasi API resmi",
+    "ur": "باضابطہ API کی دستاویزات"
+  },
+  "Dados abertos do SICONFI": {
+    "es": "Datos abiertos de SICONFI",
+    "fr": "Données ouvertes de SICONFI",
+    "zh": "SICONFI开放数据",
+    "hi": "SICONFI का खुला डेटा",
+    "ar": "البيانات المفتوحة لـ SICONFI",
+    "bn": "SICONFI-এর উন্মুক্ত উপাত্ত",
+    "id": "Data terbuka SICONFI",
+    "ur": "SICONFI کا کھلا ڈیٹا"
+  },
+  "Comex Stat / MDIC — exportações FOB": {
+    "es": "Comex Stat / MDIC — exportaciones FOB",
+    "fr": "Comex Stat / MDIC — exportations FOB",
+    "zh": "Comex Stat / MDIC — FOB出口",
+    "hi": "Comex Stat / MDIC — FOB निर्यात",
+    "ar": "Comex Stat / MDIC — صادرات FOB",
+    "bn": "Comex Stat / MDIC — FOB রপ্তানি",
+    "id": "Comex Stat / MDIC — ekspor FOB",
+    "ur": "Comex Stat / MDIC — FOB برآمدات"
+  },
+  "Arquivos de dados abertos": {
+    "es": "Archivos de datos abiertos",
+    "fr": "Fichiers de données ouvertes",
+    "zh": "开放数据文件",
+    "hi": "खुले डेटा की फाइलें",
+    "ar": "ملفات البيانات المفتوحة",
+    "bn": "উন্মুক্ত উপাত্তের ফাইল",
+    "id": "Berkas data terbuka",
+    "ur": "کھلے ڈیٹا کی فائلیں"
+  },
+  "Metodologia e perguntas frequentes": {
+    "es": "Metodología y preguntas frecuentes",
+    "fr": "Méthodologie et questions fréquentes",
+    "zh": "方法与常见问题",
+    "hi": "पद्धति और सामान्य प्रश्न",
+    "ar": "المنهجية والأسئلة الشائعة",
+    "bn": "পদ্ধতি ও সচরাচর প্রশ্ন",
+    "id": "Metodologi dan pertanyaan umum",
+    "ur": "طریقہ کار اور عام سوالات"
+  },
+  "Banco Central — câmbio (R$/US$)": {
+    "es": "Banco Central — tipo de cambio (R$/US$)",
+    "fr": "Banque centrale — taux de change (R$/US$)",
+    "zh": "中央银行 — 汇率（R$/US$）",
+    "hi": "केंद्रीय बैंक — विनिमय दर (R$/US$)",
+    "ar": "البنك المركزي — سعر الصرف (R$/US$)",
+    "bn": "কেন্দ্রীয় ব্যাংক — বিনিময় হার (R$/US$)",
+    "id": "Bank Sentral — kurs (R$/US$)",
+    "ur": "مرکزی بینک — شرح مبادلہ (R$/US$)"
+  },
+  "SGS 1 — dólar americano, venda, diário": {
+    "es": "SGS 1 — dólar estadounidense, venta, diario",
+    "fr": "SGS 1 — dollar américain, vente, quotidien",
+    "zh": "SGS 1 — 美元卖出价，日度",
+    "hi": "SGS 1 — अमेरिकी डॉलर, बिक्री दर, दैनिक",
+    "ar": "SGS 1 — الدولار الأمريكي، سعر البيع، يومي",
+    "bn": "SGS 1 — মার্কিন ডলার, বিক্রয় হার, দৈনিক",
+    "id": "SGS 1 — dolar AS, kurs jual, harian",
+    "ur": "SGS 1 — امریکی ڈالر، فروخت کی شرح، روزانہ"
+  },
+  ". Série SGS 1, fonte Banco Central do Brasil,": {
+    "es": ". Serie SGS 1, fuente Banco Central de Brasil,",
+    "fr": ". Série SGS 1, source Banque centrale du Brésil,",
+    "zh": "。SGS 1序列，来源巴西中央银行，",
+    "hi": "। SGS 1 श्रृंखला, स्रोत ब्राज़ील का केंद्रीय बैंक,",
+    "ar": ". سلسلة SGS 1، المصدر البنك المركزي البرازيلي،",
+    "bn": "। SGS 1 ধারা, সূত্র ব্রাজিলের কেন্দ্রীয় ব্যাংক,",
+    "id": ". Seri SGS 1, sumber Bank Sentral Brasil,",
+    "ur": "۔ SGS 1 سلسلہ، ماخذ برازیل کا مرکزی بینک،"
+  },
+  "Resultados e parâmetros da reconsulta": {
+    "es": "Resultados y parámetros de la nueva consulta",
+    "fr": "Résultats et paramètres de la nouvelle consultation",
+    "zh": "重新查询的结果与参数",
+    "hi": "पुनः परामर्श के परिणाम और पैरामीटर",
+    "ar": "نتائج ومعلمات إعادة الاستعلام",
+    "bn": "পুনরায় অনুসন্ধানের ফল ও পরামিতি",
+    "id": "Hasil dan parameter konsultasi ulang",
+    "ur": "دوبارہ استفسار کے نتائج اور پیرامیٹرز"
+  },
+  "Base de Dados do Estado": {
+    "es": "Base de Datos del Estado",
+    "fr": "Base de données de l’État",
+    "zh": "州数据库",
+    "hi": "राज्य डेटाबेस",
+    "ar": "قاعدة بيانات الولاية",
+    "bn": "রাজ্যের উপাত্তভান্ডার",
+    "id": "Basis Data Negara Bagian",
+    "ur": "ریاست کا ڈیٹابیس"
+  },
+  "Portal de Dados Abertos do Paraná": {
+    "es": "Portal de Datos Abiertos de Paraná",
+    "fr": "Portail des données ouvertes du Paraná",
+    "zh": "Paraná开放数据门户",
+    "hi": "Paraná खुला डेटा पोर्टल",
+    "ar": "بوابة البيانات المفتوحة في Paraná",
+    "bn": "Paraná-র উন্মুক্ত উপাত্ত পোর্টাল",
+    "id": "Portal Data Terbuka Paraná",
+    "ur": "Paraná کا کھلے ڈیٹا کا پورٹل"
+  },
+  "(livre utilização dos dados do portal com atribuição).": {
+    "es": "(libre uso de los datos del portal con atribución).",
+    "fr": "(libre utilisation des données du portail avec attribution).",
+    "zh": "（注明来源即可自由使用门户数据）。",
+    "hi": "(पोर्टल के डेटा का श्रेय सहित मुक्त उपयोग)।",
+    "ar": "(الاستخدام الحر لبيانات البوابة مع نسبها إلى مصدرها).",
+    "bn": "(সূত্রের স্বীকৃতি দিয়ে পোর্টালের উপাত্তের মুক্ত ব্যবহার)।",
+    "id": "(penggunaan bebas data portal dengan atribusi).",
+    "ur": "(ماخذ کے اعتراف کے ساتھ پورٹل کے ڈیٹا کا آزادانہ استعمال)۔"
+  },
+  "Consulta oficial do IPM/VAF": {
+    "es": "Consulta oficial del IPM/VAF",
+    "fr": "Consultation officielle de l’IPM/VAF",
+    "zh": "IPM/VAF官方查询",
+    "hi": "IPM/VAF का आधिकारिक परामर्श",
+    "ar": "الاستعلام الرسمي عن IPM/VAF",
+    "bn": "IPM/VAF-এর আনুষ্ঠানিক অনুসন্ধান",
+    "id": "Konsultasi resmi IPM/VAF",
+    "ur": "IPM/VAF کا باضابطہ استفسار"
+  },
+  "IBGE — classificação e território": {
+    "es": "IBGE — clasificación y territorio",
+    "fr": "IBGE — classification et territoire",
+    "zh": "IBGE — 分类与地域",
+    "hi": "IBGE — वर्गीकरण और क्षेत्र",
+    "ar": "IBGE — التصنيف والإقليم",
+    "bn": "IBGE — শ্রেণিবিন্যাস ও অঞ্চল",
+    "id": "IBGE — klasifikasi dan wilayah",
+    "ur": "IBGE — درجہ بندی اور علاقہ"
+  },
+  "Malha municipal Paraná 2022": {
+    "es": "Malla municipal de Paraná 2022",
+    "fr": "Maillage municipal du Paraná 2022",
+    "zh": "Paraná 2022市镇边界数据",
+    "hi": "Paraná 2022 नगरपालिका सीमा डेटा",
+    "ar": "خريطة حدود بلديات Paraná لعام 2022",
+    "bn": "Paraná 2022 পৌর সীমানা উপাত্ত",
+    "id": "Data batas munisipal Paraná 2022",
+    "ur": "Paraná 2022 بلدیاتی حدود کا ڈیٹا"
+  },
+  "Relatório de execução": {
+    "es": "Informe de ejecución",
+    "fr": "Rapport d’exécution",
+    "zh": "执行报告",
+    "hi": "निष्पादन रिपोर्ट",
+    "ar": "تقرير التنفيذ",
+    "bn": "কার্যসম্পাদন প্রতিবেদন",
+    "id": "Laporan pelaksanaan",
+    "ur": "عمل درآمد کی رپورٹ"
+  },
+  ". Isso não é uma declaração de conformidade integral WCAG.": {
+    "es": ". Esto no es una declaración de conformidad integral con WCAG.",
+    "fr": ". Il ne s’agit pas d’une déclaration de conformité intégrale aux WCAG.",
+    "zh": "。这不是完全符合WCAG的声明。",
+    "hi": "। यह WCAG के पूर्ण अनुपालन की घोषणा नहीं है।",
+    "ar": ". ليس هذا إعلاناً عن الامتثال الكامل لـ WCAG.",
+    "bn": "। এটি WCAG-এর পূর্ণ সম্মতির ঘোষণা নয়।",
+    "id": ". Ini bukan pernyataan kepatuhan penuh terhadap WCAG.",
+    "ur": "۔ یہ WCAG کی مکمل مطابقت کا اعلان نہیں۔"
+  },
+  "Licença de acesso e uso dos resultados agregados (v1.0)": {
+    "es": "Licencia de acceso y uso de los resultados agregados (v1.0)",
+    "fr": "Licence d’accès et d’utilisation des résultats agrégés (v1.0)",
+    "zh": "汇总结果访问与使用许可（v1.0）",
+    "hi": "समेकित परिणामों की पहुँच और उपयोग का लाइसेंस (v1.0)",
+    "ar": "ترخيص الوصول إلى النتائج المجمعة واستخدامها (v1.0)",
+    "bn": "সমন্বিত ফলের প্রবেশাধিকার ও ব্যবহারের লাইসেন্স (v1.0)",
+    "id": "Lisensi akses dan penggunaan hasil agregat (v1.0)",
+    "ur": "مجموعی نتائج تک رسائی اور استعمال کا لائسنس (v1.0)"
+  },
+  "Repositório público do IVEEM no GitHub": {
+    "es": "Repositorio público de IVEEM en GitHub",
+    "fr": "Dépôt public IVEEM sur GitHub",
+    "zh": "GitHub上的IVEEM公开仓库",
+    "hi": "GitHub पर IVEEM का सार्वजनिक रिपॉजिटरी",
+    "ar": "مستودع IVEEM العام على GitHub",
+    "bn": "GitHub-এ IVEEM-এর প্রকাশ্য রিপোজিটরি",
+    "id": "Repositori publik IVEEM di GitHub",
+    "ur": "GitHub پر IVEEM کی عوامی ریپوزٹری"
+  },
+  "Dicionário, proveniência, condições de uso e limitações da versão": {
+    "es": "Diccionario, procedencia, condiciones de uso y limitaciones de la versión",
+    "fr": "Dictionnaire, provenance, conditions d’utilisation et limites de la version",
+    "zh": "数据字典、来源、使用条件与版本局限",
+    "hi": "शब्दकोश, स्रोत, उपयोग की शर्तें और संस्करण की सीमाएँ",
+    "ar": "القاموس ومنشأ البيانات وشروط الاستخدام وقيود النسخة",
+    "bn": "অভিধান, উৎস, ব্যবহারের শর্ত ও সংস্করণের সীমাবদ্ধতা",
+    "id": "Kamus, asal-usul, ketentuan penggunaan dan keterbatasan versi",
+    "ur": "لغت، ماخذ، استعمال کی شرائط اور ورژن کی حدود"
+  },
+  "Manifesto de integridade": {
+    "es": "Manifiesto de integridad",
+    "fr": "Manifeste d’intégrité",
+    "zh": "完整性清单",
+    "hi": "अखंडता घोषणापत्र",
+    "ar": "بيان السلامة",
+    "bn": "অখণ্ডতার ম্যানিফেস্ট",
+    "id": "Manifes integritas",
+    "ur": "سالمیت کا مینی فیسٹ"
+  },
+  "Escopo da divulgação": {
+    "es": "Alcance de la publicación",
+    "fr": "Périmètre de diffusion",
+    "zh": "发布范围",
+    "hi": "प्रकाशन का दायरा",
+    "ar": "نطاق النشر",
+    "bn": "প্রকাশের পরিধি",
+    "id": "Cakupan publikasi",
+    "ur": "اشاعت کا دائرہ"
+  },
+  "Consultando o manifesto de publicação.": {
+    "es": "Consultando el manifiesto de publicación.",
+    "fr": "Consultation du manifeste de publication.",
+    "zh": "正在查询发布清单。",
+    "hi": "प्रकाशन घोषणापत्र देखा जा रहा है।",
+    "ar": "جارٍ الاطلاع على بيان النشر.",
+    "bn": "প্রকাশের ম্যানিফেস্ট দেখা হচ্ছে।",
+    "id": "Memeriksa manifes publikasi.",
+    "ur": "اشاعتی مینی فیسٹ دیکھا جا رہا ہے۔"
+  },
+  "Baixar escores municipais (JSON)": {
+    "es": "Descargar puntuaciones municipales (JSON)",
+    "fr": "Télécharger les scores municipaux (JSON)",
+    "zh": "下载市镇得分（JSON）",
+    "hi": "नगरपालिका स्कोर डाउनलोड करें (JSON)",
+    "ar": "تنزيل درجات البلديات (JSON)",
+    "bn": "পৌর স্কোর ডাউনলোড (JSON)",
+    "id": "Unduh skor munisipal (JSON)",
+    "ur": "بلدیاتی اسکور ڈاؤن لوڈ کریں (JSON)"
+  },
+  "Compromisso científico": {
+    "es": "Compromiso científico",
+    "fr": "Engagement scientifique",
+    "zh": "科研承诺",
+    "hi": "वैज्ञानिक प्रतिबद्धता",
+    "ar": "الالتزام العلمي",
+    "bn": "বৈজ্ঞানিক অঙ্গীকার",
+    "id": "Komitmen ilmiah",
+    "ur": "سائنسی عزم"
+  },
+  "Cobertura documentada:": {
+    "es": "Cobertura documentada:",
+    "fr": "Couverture documentée :",
+    "zh": "记录的覆盖范围：",
+    "hi": "प्रलेखित कवरेज:",
+    "ar": "التغطية الموثقة:",
+    "bn": "নথিভুক্ত আওতা:",
+    "id": "Cakupan terdokumentasi:",
+    "ur": "دستاویزی کوریج:"
+  },
+  "1. Ausências de 2008": {
+    "es": "1. Ausencias de 2008",
+    "fr": "1. Données manquantes de 2008",
+    "zh": "1. 2008年缺失值",
+    "hi": "1. 2008 की अनुपलब्धताएँ",
+    "ar": "1. القيم المفقودة في 2008",
+    "bn": "1. 2008-এর অনুপস্থিত উপাত্ত",
+    "id": "1. Data hilang tahun 2008",
+    "ur": "1. 2008 کی گم شدہ اقدار"
+  },
+  "2. Quebra da RAIS/eSocial": {
+    "es": "2. Ruptura de RAIS/eSocial",
+    "fr": "2. Rupture de RAIS/eSocial",
+    "zh": "2. RAIS/eSocial统计断点",
+    "hi": "2. RAIS/eSocial श्रृंखला विच्छेद",
+    "ar": "2. انقطاع RAIS/eSocial",
+    "bn": "2. RAIS/eSocial ধারাবাহিকতা বিচ্ছেদ",
+    "id": "2. Putus seri RAIS/eSocial",
+    "ur": "2. RAIS/eSocial سلسلے کا انقطاع"
+  },
+  "3. Pendências fiscais específicas": {
+    "es": "3. Cuestiones fiscales específicas pendientes",
+    "fr": "3. Questions budgétaires spécifiques en suspens",
+    "zh": "3. 待解决的具体财政问题",
+    "hi": "3. विशिष्ट लंबित राजकोषीय मुद्दे",
+    "ar": "3. مسائل مالية محددة معلقة",
+    "bn": "3. নির্দিষ্ট অমীমাংসিত রাজস্ব বিষয়",
+    "id": "3. Persoalan fiskal spesifik yang tertunda",
+    "ur": "3. مخصوص زیر التوا مالیاتی معاملات"
+  },
+  "4. Proveniência e direitos de uso": {
+    "es": "4. Procedencia y derechos de uso",
+    "fr": "4. Provenance et droits d’utilisation",
+    "zh": "4. 来源与使用权",
+    "hi": "4. स्रोत और उपयोग अधिकार",
+    "ar": "4. المنشأ وحقوق الاستخدام",
+    "bn": "4. উৎস ও ব্যবহারের অধিকার",
+    "id": "4. Asal-usul dan hak penggunaan",
+    "ur": "4. ماخذ اور استعمال کے حقوق"
+  },
+  "5. Validade e compensabilidade": {
+    "es": "5. Validez y compensabilidad",
+    "fr": "5. Validité et compensabilité",
+    "zh": "5. 效度与可补偿性",
+    "hi": "5. वैधता और प्रतिपूरकता",
+    "ar": "5. الصدق وقابلية التعويض",
+    "bn": "5. বৈধতা ও ক্ষতিপূরণযোগ্যতা",
+    "id": "5. Validitas dan kompensabilitas",
+    "ur": "5. صداقت اور تلافی پذیری"
+  },
+  "6. Limites de cobertura": {
+    "es": "6. Límites de cobertura",
+    "fr": "6. Limites de couverture",
+    "zh": "6. 覆盖范围局限",
+    "hi": "6. कवरेज की सीमाएँ",
+    "ar": "6. حدود التغطية",
+    "bn": "6. আওতার সীমাবদ্ধতা",
+    "id": "6. Batas cakupan",
+    "ur": "6. کوریج کی حدود"
+  }
+});
