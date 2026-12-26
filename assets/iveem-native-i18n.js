@@ -13254,3 +13254,863 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "کیا IVEEM محض چھوٹی بلدیات کا گرتا رجحان یا اتار چڑھاؤ ناپ رہا ہے؟"
   }
 });
+
+// Localized repertoire aliases M001–M030.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "o iveem é confiável?": [
+    "is IVEEM reliable?",
+    "o IVEEM é fiável?"
+  ],
+  "posso confiar no iveem?": [
+    "can I trust IVEEM?",
+    "posso confiar no IVEEM?"
+  ],
+  "qual a credibilidade do iveem?": [
+    "how credible is IVEEM?",
+    "qual é a credibilidade do IVEEM?"
+  ],
+  "o iveem é científico?": [
+    "is IVEEM scientific?",
+    "o IVEEM é científico?"
+  ],
+  "é uma pesquisa científica?": [
+    "is it scientific research?",
+    "é uma investigação científica?"
+  ],
+  "foi publicado em revista?": [
+    "was it published in a journal?",
+    "foi publicado numa revista?"
+  ],
+  "tem artigo científico publicado?": [
+    "is there a published scientific paper?",
+    "há um artigo científico publicado?"
+  ],
+  "o iveem é oficial da uepg?": [
+    "is IVEEM official at UEPG?",
+    "o IVEEM é oficial da UEPG?"
+  ],
+  "a universidade garante o iveem?": [
+    "does the university guarantee IVEEM?",
+    "a universidade garante o IVEEM?"
+  ],
+  "tem certificação científica?": [
+    "does it have scientific certification?",
+    "tem certificação científica?"
+  ],
+  "o índice tem selo de qualidade?": [
+    "does the index have a quality seal?",
+    "o índice tem selo de qualidade?"
+  ],
+  "e se o índice estiver errado?": [
+    "what if the index is wrong?",
+    "e se o índice estiver errado?"
+  ],
+  "o iveem é infalível?": [
+    "is IVEEM infallible?",
+    "o IVEEM é infalível?"
+  ],
+  "encontrei um erro no índice": [
+    "I found an error in the index",
+    "encontrei um erro no índice"
+  ],
+  "onde aviso sobre uma inconsistência?": [
+    "where do I report an inconsistency?",
+    "onde comunico uma inconsistência?"
+  ],
+  "por que mostrar os pontos fracos do iveem?": [
+    "why show IVEEM's weaknesses?",
+    "porque mostrar os pontos fracos do IVEEM?"
+  ],
+  "por que admitir falhas?": [
+    "why admit flaws?",
+    "porque admitir falhas?"
+  ],
+  "os dados foram escolhidos para dar certo?": [
+    "were data selected to obtain favorable results?",
+    "os dados foram escolhidos para dar certo?"
+  ],
+  "o autor inventou os resultados?": [
+    "did the author fabricate the results?",
+    "o autor inventou os resultados?"
+  ],
+  "o iveem pode ser enviesado?": [
+    "could IVEEM be biased?",
+    "o IVEEM pode ser enviesado?"
+  ],
+  "as escolhas do índice são neutras?": [
+    "are the index choices neutral?",
+    "as escolhas do índice são neutras?"
+  ],
+  "o que invalidaria o índice?": [
+    "what would invalidate the index?",
+    "o que invalidaria o índice?"
+  ],
+  "como testar se o iveem está errado?": [
+    "how to test whether IVEEM is wrong?",
+    "como testar se o IVEEM está errado?"
+  ],
+  "o iveem é superior?": [
+    "is IVEEM superior?",
+    "o IVEEM é superior?"
+  ],
+  "por que não usar outro indicador?": [
+    "why not use another indicator?",
+    "porque não utilizar outro indicador?"
+  ],
+  "o iveem confirmou tudo?": [
+    "did IVEEM confirm everything?",
+    "o IVEEM confirmou tudo?"
+  ],
+  "a hipótese sempre funcionou?": [
+    "did the hypothesis always hold?",
+    "a hipótese funcionou sempre?"
+  ],
+  "indexação garante rigor científico?": [
+    "does indexing guarantee scientific rigor?",
+    "a indexação garante rigor científico?"
+  ],
+  "o google certificou o iveem?": [
+    "did Google certify IVEEM?",
+    "o Google certificou o IVEEM?"
+  ],
+  "um iveem de meio é 50 por cento?": [
+    "is an IVEEM of one half 50 percent?",
+    "um IVEEM de meio é 50 por cento?"
+  ],
+  "iveem de 0.5 significa 50% de risco?": [
+    "does IVEEM of 0.5 mean 50% risk?",
+    "IVEEM de 0,5 significa 50% de risco?"
+  ],
+  "se o índice for zero não há risco?": [
+    "if the index is zero is there no risk?",
+    "se o índice for zero não há risco?"
+  ],
+  "uma cidade com iveem zero é invulnerável?": [
+    "is a city with zero IVEEM invulnerable?",
+    "uma cidade com IVEEM zero é invulnerável?"
+  ],
+  "o índice máximo significa colapso?": [
+    "does the maximum index mean collapse?",
+    "o índice máximo significa colapso?"
+  ],
+  "iveem 1 é crise certa?": [
+    "does IVEEM 1 mean a certain crisis?",
+    "IVEEM 1 é crise certa?"
+  ],
+  "iveem menor significa melhora real?": [
+    "does lower IVEEM mean real improvement?",
+    "IVEEM mais baixo significa melhoria real?"
+  ],
+  "se o índice caiu a economia melhorou?": [
+    "if the index fell did the economy improve?",
+    "se o índice desceu a economia melhorou?"
+  ],
+  "iveem maior significa economia pior?": [
+    "does higher IVEEM mean a worse economy?",
+    "IVEEM mais alto significa pior economia?"
+  ],
+  "o índice subiu é uma crise?": [
+    "the index rose is it a crisis?",
+    "o índice subiu, é uma crise?"
+  ],
+  "dois municípios com o mesmo iveem têm a mesma economia?": [
+    "do two municipalities with the same IVEEM have the same economy?",
+    "dois municípios com o mesmo IVEEM têm a mesma economia?"
+  ],
+  "o mesmo escore significa a mesma estrutura?": [
+    "does the same score mean the same structure?",
+    "a mesma pontuação significa a mesma estrutura?"
+  ],
+  "como uma dimensão compensa outra?": [
+    "how does one dimension offset another?",
+    "como compensa uma dimensão outra?"
+  ],
+  "o índice permite compensação?": [
+    "does the index allow compensation?",
+    "o índice permite compensação?"
+  ],
+  "pesos iguais são os melhores?": [
+    "are equal weights best?",
+    "pesos iguais são os melhores?"
+  ],
+  "25 por cento em cada dimensão é objetivo?": [
+    "is 25 percent in each dimension objective?",
+    "25 por cento em cada dimensão é objectivo?"
+  ],
+  "por que somar as dimensões e dividir por quatro?": [
+    "why add dimensions and divide by four?",
+    "porque somar as dimensões e dividir por quatro?"
+  ],
+  "por que não média geométrica?": [
+    "why not a geometric mean?",
+    "porque não a média geométrica?"
+  ],
+  "faça um exemplo de cálculo do índice": [
+    "give an example of calculating the index",
+    "faça um exemplo de cálculo do índice"
+  ],
+  "me mostre uma conta do iveem": [
+    "show me an IVEEM calculation",
+    "mostre-me um cálculo do IVEEM"
+  ],
+  "tirar uma dimensão muda o iveem?": [
+    "does removing a dimension change IVEEM?",
+    "retirar uma dimensão altera o IVEEM?"
+  ],
+  "mudar o período recalcula os pesos?": [
+    "does changing the period recalculate weights?",
+    "alterar o período recalcula os pesos?"
+  ],
+  "como funciona a normalização min max?": [
+    "how does min-max normalization work?",
+    "como funciona a normalização min-max?"
+  ],
+  "por que normalizar variáveis?": [
+    "why normalize variables?",
+    "porque normalizar variáveis?"
+  ],
+  "o iveem faz previsão prospectiva?": [
+    "does IVEEM make forward-looking predictions?",
+    "o IVEEM faz previsão prospectiva?"
+  ],
+  "o iveem antecipa a próxima crise?": [
+    "does IVEEM anticipate the next crisis?",
+    "o IVEEM antecipa a próxima crise?"
+  ],
+  "qual o corte de iveem alto?": [
+    "what is the cutoff for high IVEEM?",
+    "qual é o limiar de IVEEM elevado?"
+  ],
+  "existe limite crítico de iveem?": [
+    "is there a critical IVEEM threshold?",
+    "existe um limite crítico de IVEEM?"
+  ],
+  "qual a relevância de uma diferença pequena?": [
+    "what is the relevance of a small difference?",
+    "qual é a relevância de uma diferença pequena?"
+  ],
+  "um ponto de iveem é muito?": [
+    "is one IVEEM point a lot?",
+    "um ponto de IVEEM é muito?"
+  ],
+  "quais setores entram na cp?": [
+    "which sectors are included in CP?",
+    "que sectores entram na CP?"
+  ],
+  "qual a unidade da concentração produtiva?": [
+    "what is the unit of productive concentration?",
+    "qual é a unidade da concentração produtiva?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "o iveem é confiável?": {
+    "es": "¿es fiable IVEEM?",
+    "fr": "l’IVEEM est-il fiable ?",
+    "zh": "IVEEM可靠吗？",
+    "hi": "क्या IVEEM विश्वसनीय है?",
+    "ar": "هل IVEEM موثوق؟",
+    "bn": "IVEEM কি নির্ভরযোগ্য?",
+    "id": "apakah IVEEM dapat dipercaya?",
+    "ur": "کیا IVEEM قابل اعتماد ہے؟"
+  },
+  "posso confiar no iveem?": {
+    "es": "¿puedo confiar en IVEEM?",
+    "fr": "puis-je faire confiance à l’IVEEM ?",
+    "zh": "我可以信任IVEEM吗？",
+    "hi": "क्या मैं IVEEM पर भरोसा कर सकता हूँ?",
+    "ar": "هل يمكنني الوثوق بـ IVEEM؟",
+    "bn": "আমি কি IVEEM-কে বিশ্বাস করতে পারি?",
+    "id": "bisakah saya mempercayai IVEEM?",
+    "ur": "کیا میں IVEEM پر بھروسا کر سکتا ہوں؟"
+  },
+  "qual a credibilidade do iveem?": {
+    "es": "¿qué credibilidad tiene IVEEM?",
+    "fr": "quelle est la crédibilité de l’IVEEM ?",
+    "zh": "IVEEM的可信度如何？",
+    "hi": "IVEEM की विश्वसनीयता क्या है?",
+    "ar": "ما مدى مصداقية IVEEM؟",
+    "bn": "IVEEM-এর বিশ্বাসযোগ্যতা কতটা?",
+    "id": "seberapa kredibel IVEEM?",
+    "ur": "IVEEM کی ساکھ کتنی ہے؟"
+  },
+  "o iveem é científico?": {
+    "es": "¿es científico IVEEM?",
+    "fr": "l’IVEEM est-il scientifique ?",
+    "zh": "IVEEM是科学的吗？",
+    "hi": "क्या IVEEM वैज्ञानिक है?",
+    "ar": "هل IVEEM علمي؟",
+    "bn": "IVEEM কি বৈজ্ঞানিক?",
+    "id": "apakah IVEEM ilmiah?",
+    "ur": "کیا IVEEM سائنسی ہے؟"
+  },
+  "é uma pesquisa científica?": {
+    "es": "¿es una investigación científica?",
+    "fr": "est-ce une recherche scientifique ?",
+    "zh": "这是科学研究吗？",
+    "hi": "क्या यह वैज्ञानिक शोध है?",
+    "ar": "هل هو بحث علمي؟",
+    "bn": "এটি কি বৈজ্ঞানিক গবেষণা?",
+    "id": "apakah ini penelitian ilmiah?",
+    "ur": "کیا یہ سائنسی تحقیق ہے؟"
+  },
+  "foi publicado em revista?": {
+    "es": "¿se publicó en una revista?",
+    "fr": "a-t-il été publié dans une revue ?",
+    "zh": "是否已在期刊发表？",
+    "hi": "क्या यह पत्रिका में प्रकाशित हुआ?",
+    "ar": "هل نُشر في مجلة علمية؟",
+    "bn": "এটি কি জার্নালে প্রকাশিত হয়েছে?",
+    "id": "apakah diterbitkan di jurnal?",
+    "ur": "کیا یہ جرنل میں شائع ہوا؟"
+  },
+  "tem artigo científico publicado?": {
+    "es": "¿hay un artículo científico publicado?",
+    "fr": "y a-t-il un article scientifique publié ?",
+    "zh": "有已发表的科学论文吗？",
+    "hi": "क्या प्रकाशित वैज्ञानिक लेख है?",
+    "ar": "هل توجد مقالة علمية منشورة؟",
+    "bn": "প্রকাশিত বৈজ্ঞানিক নিবন্ধ আছে কি?",
+    "id": "apakah ada artikel ilmiah terbit?",
+    "ur": "کیا شائع شدہ سائنسی مقالہ ہے؟"
+  },
+  "o iveem é oficial da uepg?": {
+    "es": "¿es IVEEM oficial de UEPG?",
+    "fr": "l’IVEEM est-il officiel à l’UEPG ?",
+    "zh": "IVEEM是UEPG官方指数吗？",
+    "hi": "क्या IVEEM UEPG का आधिकारिक सूचकांक है?",
+    "ar": "هل IVEEM رسمي لدى UEPG؟",
+    "bn": "IVEEM কি UEPG-এর আনুষ্ঠানিক সূচক?",
+    "id": "apakah IVEEM resmi dari UEPG?",
+    "ur": "کیا IVEEM، UEPG کا سرکاری اشاریہ ہے؟"
+  },
+  "a universidade garante o iveem?": {
+    "es": "¿la universidad garantiza IVEEM?",
+    "fr": "l’université garantit-elle l’IVEEM ?",
+    "zh": "大学为IVEEM担保吗？",
+    "hi": "क्या विश्वविद्यालय IVEEM की गारंटी देता है?",
+    "ar": "هل تضمن الجامعة IVEEM؟",
+    "bn": "বিশ্ববিদ্যালয় কি IVEEM-এর নিশ্চয়তা দেয়?",
+    "id": "apakah universitas menjamin IVEEM?",
+    "ur": "کیا یونیورسٹی IVEEM کی ضمانت دیتی ہے؟"
+  },
+  "tem certificação científica?": {
+    "es": "¿tiene certificación científica?",
+    "fr": "a-t-il une certification scientifique ?",
+    "zh": "有科学认证吗？",
+    "hi": "क्या वैज्ञानिक प्रमाणन है?",
+    "ar": "هل لديه اعتماد علمي؟",
+    "bn": "বৈজ্ঞানিক সনদ আছে কি?",
+    "id": "apakah memiliki sertifikasi ilmiah?",
+    "ur": "کیا سائنسی تصدیق ہے؟"
+  },
+  "o índice tem selo de qualidade?": {
+    "es": "¿tiene el índice un sello de calidad?",
+    "fr": "l’indice a-t-il un label de qualité ?",
+    "zh": "指数有质量认证标志吗？",
+    "hi": "क्या सूचकांक के पास गुणवत्ता चिह्न है?",
+    "ar": "هل للمؤشر ختم جودة؟",
+    "bn": "সূচকের মানের সিল আছে কি?",
+    "id": "apakah indeks memiliki tanda mutu?",
+    "ur": "کیا اشاریے پر معیار کی مہر ہے؟"
+  },
+  "e se o índice estiver errado?": {
+    "es": "¿y si el índice está equivocado?",
+    "fr": "et si l’indice est erroné ?",
+    "zh": "如果指数有误怎么办？",
+    "hi": "यदि सूचकांक गलत हो तो?",
+    "ar": "ماذا لو كان المؤشر خاطئاً؟",
+    "bn": "সূচক ভুল হলে কী হবে?",
+    "id": "bagaimana jika indeks salah?",
+    "ur": "اگر اشاریہ غلط ہو تو؟"
+  },
+  "o iveem é infalível?": {
+    "es": "¿es infalible IVEEM?",
+    "fr": "l’IVEEM est-il infaillible ?",
+    "zh": "IVEEM绝不会出错吗？",
+    "hi": "क्या IVEEM अचूक है?",
+    "ar": "هل IVEEM معصوم من الخطأ؟",
+    "bn": "IVEEM কি নির্ভুলতার নিশ্চয়তা দেয়?",
+    "id": "apakah IVEEM tidak mungkin salah?",
+    "ur": "کیا IVEEM کبھی غلط نہیں ہوتا؟"
+  },
+  "encontrei um erro no índice": {
+    "es": "encontré un error en el índice",
+    "fr": "j’ai trouvé une erreur dans l’indice",
+    "zh": "我发现指数有错误",
+    "hi": "मुझे सूचकांक में त्रुटि मिली",
+    "ar": "وجدت خطأ في المؤشر",
+    "bn": "সূচকে একটি ভুল পেয়েছি",
+    "id": "saya menemukan kesalahan dalam indeks",
+    "ur": "مجھے اشاریے میں غلطی ملی"
+  },
+  "onde aviso sobre uma inconsistência?": {
+    "es": "¿dónde aviso de una inconsistencia?",
+    "fr": "où signaler une incohérence ?",
+    "zh": "在哪里报告不一致？",
+    "hi": "असंगति कहाँ बताऊँ?",
+    "ar": "أين أبلغ عن تناقض؟",
+    "bn": "অসংগতি কোথায় জানাব?",
+    "id": "di mana melaporkan inkonsistensi?",
+    "ur": "عدم مطابقت کہاں رپورٹ کروں؟"
+  },
+  "por que mostrar os pontos fracos do iveem?": {
+    "es": "¿por qué mostrar los puntos débiles de IVEEM?",
+    "fr": "pourquoi montrer les faiblesses de l’IVEEM ?",
+    "zh": "为什么展示IVEEM的弱点？",
+    "hi": "IVEEM की कमजोरियाँ क्यों दिखाएँ?",
+    "ar": "لماذا نعرض نقاط ضعف IVEEM؟",
+    "bn": "IVEEM-এর দুর্বলতা কেন দেখানো হয়?",
+    "id": "mengapa menunjukkan kelemahan IVEEM?",
+    "ur": "IVEEM کی کمزوریاں کیوں دکھائیں؟"
+  },
+  "por que admitir falhas?": {
+    "es": "¿por qué admitir fallos?",
+    "fr": "pourquoi reconnaître les défauts ?",
+    "zh": "为什么承认缺陷？",
+    "hi": "कमियाँ क्यों स्वीकारें?",
+    "ar": "لماذا نعترف بالعيوب؟",
+    "bn": "ত্রুটি কেন স্বীকার করা হয়?",
+    "id": "mengapa mengakui kekurangan?",
+    "ur": "خامیاں کیوں تسلیم کریں؟"
+  },
+  "os dados foram escolhidos para dar certo?": {
+    "es": "¿se eligieron los datos para obtener resultados favorables?",
+    "fr": "les données ont-elles été choisies pour obtenir des résultats favorables ?",
+    "zh": "数据是为了得到有利结果而挑选的吗？",
+    "hi": "क्या अनुकूल परिणाम पाने के लिए डेटा चुने गए?",
+    "ar": "هل اختيرت البيانات للحصول على نتائج مواتية؟",
+    "bn": "অনুকূল ফল পেতে কি উপাত্ত বাছা হয়েছিল?",
+    "id": "apakah data dipilih agar hasilnya mendukung?",
+    "ur": "کیا موافق نتائج کے لیے ڈیٹا چنا گیا؟"
+  },
+  "o autor inventou os resultados?": {
+    "es": "¿inventó el autor los resultados?",
+    "fr": "l’auteur a-t-il inventé les résultats ?",
+    "zh": "作者捏造了结果吗？",
+    "hi": "क्या लेखक ने परिणाम गढ़े?",
+    "ar": "هل اختلق المؤلف النتائج؟",
+    "bn": "লেখক কি ফল বানিয়েছেন?",
+    "id": "apakah penulis mengarang hasil?",
+    "ur": "کیا مصنف نے نتائج گھڑے؟"
+  },
+  "o iveem pode ser enviesado?": {
+    "es": "¿puede IVEEM estar sesgado?",
+    "fr": "l’IVEEM peut-il être biaisé ?",
+    "zh": "IVEEM可能存在偏差吗？",
+    "hi": "क्या IVEEM पक्षपाती हो सकता है?",
+    "ar": "هل يمكن أن يكون IVEEM متحيزاً؟",
+    "bn": "IVEEM কি পক্ষপাতদুষ্ট হতে পারে?",
+    "id": "apakah IVEEM dapat bias?",
+    "ur": "کیا IVEEM متعصب ہو سکتا ہے؟"
+  },
+  "as escolhas do índice são neutras?": {
+    "es": "¿son neutrales las decisiones del índice?",
+    "fr": "les choix de l’indice sont-ils neutres ?",
+    "zh": "指数的选择是中立的吗？",
+    "hi": "क्या सूचकांक के चयन तटस्थ हैं?",
+    "ar": "هل اختيارات المؤشر محايدة؟",
+    "bn": "সূচকের নির্বাচন কি নিরপেক্ষ?",
+    "id": "apakah pilihan indeks netral?",
+    "ur": "کیا اشاریے کے انتخاب غیر جانب دار ہیں؟"
+  },
+  "o que invalidaria o índice?": {
+    "es": "¿qué invalidaría el índice?",
+    "fr": "qu’est-ce qui invaliderait l’indice ?",
+    "zh": "什么会使指数失效？",
+    "hi": "सूचकांक को क्या अमान्य करेगा?",
+    "ar": "ما الذي قد يبطل المؤشر؟",
+    "bn": "কী সূচককে অবৈধ প্রমাণ করবে?",
+    "id": "apa yang akan membatalkan validitas indeks?",
+    "ur": "اشاریے کو کیا باطل کرے گا؟"
+  },
+  "como testar se o iveem está errado?": {
+    "es": "¿cómo comprobar si IVEEM está equivocado?",
+    "fr": "comment vérifier si l’IVEEM est erroné ?",
+    "zh": "如何检验IVEEM是否有误？",
+    "hi": "IVEEM गलत है या नहीं कैसे जाँचें?",
+    "ar": "كيف نختبر ما إذا كان IVEEM خاطئاً؟",
+    "bn": "IVEEM ভুল কি না কীভাবে পরীক্ষা করব?",
+    "id": "bagaimana menguji apakah IVEEM salah?",
+    "ur": "IVEEM غلط ہے یا نہیں کیسے جانچیں؟"
+  },
+  "o iveem é superior?": {
+    "es": "¿es superior IVEEM?",
+    "fr": "l’IVEEM est-il supérieur ?",
+    "zh": "IVEEM更优越吗？",
+    "hi": "क्या IVEEM श्रेष्ठ है?",
+    "ar": "هل IVEEM متفوق؟",
+    "bn": "IVEEM কি শ্রেষ্ঠ?",
+    "id": "apakah IVEEM lebih unggul?",
+    "ur": "کیا IVEEM برتر ہے؟"
+  },
+  "por que não usar outro indicador?": {
+    "es": "¿por qué no usar otro indicador?",
+    "fr": "pourquoi ne pas utiliser un autre indicateur ?",
+    "zh": "为何不使用其他指标？",
+    "hi": "दूसरा संकेतक क्यों न उपयोग करें?",
+    "ar": "لماذا لا نستخدم مؤشراً آخر؟",
+    "bn": "অন্য সূচক কেন ব্যবহার নয়?",
+    "id": "mengapa tidak menggunakan indikator lain?",
+    "ur": "کوئی اور اشاریہ کیوں نہ استعمال کریں؟"
+  },
+  "o iveem confirmou tudo?": {
+    "es": "¿confirmó IVEEM todo?",
+    "fr": "l’IVEEM a-t-il tout confirmé ?",
+    "zh": "IVEEM证实了一切吗？",
+    "hi": "क्या IVEEM ने सब कुछ पुष्ट किया?",
+    "ar": "هل أكد IVEEM كل شيء؟",
+    "bn": "IVEEM কি সব নিশ্চিত করেছে?",
+    "id": "apakah IVEEM mengonfirmasi semuanya?",
+    "ur": "کیا IVEEM نے سب کچھ ثابت کیا؟"
+  },
+  "a hipótese sempre funcionou?": {
+    "es": "¿se cumplió siempre la hipótesis?",
+    "fr": "l’hypothèse s’est-elle toujours vérifiée ?",
+    "zh": "假设总是成立吗？",
+    "hi": "क्या परिकल्पना हमेशा सही रही?",
+    "ar": "هل تحققت الفرضية دائماً؟",
+    "bn": "অনুমান কি সবসময় মিলেছে?",
+    "id": "apakah hipotesis selalu berlaku?",
+    "ur": "کیا مفروضہ ہمیشہ درست رہا؟"
+  },
+  "indexação garante rigor científico?": {
+    "es": "¿la indexación garantiza rigor científico?",
+    "fr": "l’indexation garantit-elle la rigueur scientifique ?",
+    "zh": "被索引能保证科学严谨性吗？",
+    "hi": "क्या अनुक्रमण वैज्ञानिक कठोरता की गारंटी है?",
+    "ar": "هل تضمن الفهرسة الصرامة العلمية؟",
+    "bn": "ইনডেক্সিং কি বৈজ্ঞানিক কঠোরতা নিশ্চিত করে?",
+    "id": "apakah pengindeksan menjamin ketelitian ilmiah?",
+    "ur": "کیا انڈیکسنگ سائنسی سختی کی ضمانت ہے؟"
+  },
+  "o google certificou o iveem?": {
+    "es": "¿certificó Google IVEEM?",
+    "fr": "Google a-t-il certifié l’IVEEM ?",
+    "zh": "Google认证了IVEEM吗？",
+    "hi": "क्या Google ने IVEEM को प्रमाणित किया?",
+    "ar": "هل اعتمد Google مؤشر IVEEM؟",
+    "bn": "Google কি IVEEM-কে সনদ দিয়েছে?",
+    "id": "apakah Google menyertifikasi IVEEM?",
+    "ur": "کیا Google نے IVEEM کی تصدیق کی؟"
+  },
+  "um iveem de meio é 50 por cento?": {
+    "es": "¿un IVEEM de un medio es 50 por ciento?",
+    "fr": "un IVEEM de moitié correspond-il à 50 pour cent ?",
+    "zh": "IVEEM为一半就是50%吗？",
+    "hi": "क्या आधा IVEEM 50 प्रतिशत है?",
+    "ar": "هل IVEEM بنصف يساوي 50 بالمئة؟",
+    "bn": "অর্ধেক IVEEM কি 50 শতাংশ?",
+    "id": "apakah IVEEM setengah berarti 50 persen?",
+    "ur": "کیا نصف IVEEM کا مطلب 50 فیصد ہے؟"
+  },
+  "iveem de 0.5 significa 50% de risco?": {
+    "es": "¿IVEEM de 0,5 significa 50% de riesgo?",
+    "fr": "un IVEEM de 0,5 signifie-t-il 50 % de risque ?",
+    "zh": "IVEEM为0.5意味着50%风险吗？",
+    "hi": "क्या IVEEM 0.5 का अर्थ 50% जोखिम है?",
+    "ar": "هل IVEEM بقيمة 0.5 يعني خطراً بنسبة 50%؟",
+    "bn": "IVEEM 0.5 মানে কি 50% ঝুঁকি?",
+    "id": "apakah IVEEM 0,5 berarti risiko 50%?",
+    "ur": "کیا IVEEM 0.5 کا مطلب 50% خطرہ ہے؟"
+  },
+  "se o índice for zero não há risco?": {
+    "es": "¿si el índice es cero no hay riesgo?",
+    "fr": "si l’indice est nul, n’y a-t-il aucun risque ?",
+    "zh": "指数为零就没有风险吗？",
+    "hi": "सूचकांक शून्य हो तो जोखिम नहीं है?",
+    "ar": "إذا كان المؤشر صفراً فهل ينعدم الخطر؟",
+    "bn": "সূচক শূন্য হলে কি ঝুঁকি নেই?",
+    "id": "jika indeks nol apakah tidak ada risiko?",
+    "ur": "اگر اشاریہ صفر ہو تو کیا خطرہ نہیں؟"
+  },
+  "uma cidade com iveem zero é invulnerável?": {
+    "es": "¿una ciudad con IVEEM cero es invulnerable?",
+    "fr": "une ville avec un IVEEM nul est-elle invulnérable ?",
+    "zh": "IVEEM为零的城市不受冲击吗？",
+    "hi": "क्या शून्य IVEEM वाला नगर अभेद्य है?",
+    "ar": "هل المدينة ذات IVEEM صفري منيعة؟",
+    "bn": "শূন্য IVEEM-যুক্ত শহর কি অভেদ্য?",
+    "id": "apakah kota dengan IVEEM nol kebal?",
+    "ur": "کیا صفر IVEEM والا شہر ناقابل نقصان ہے؟"
+  },
+  "o índice máximo significa colapso?": {
+    "es": "¿el índice máximo significa colapso?",
+    "fr": "l’indice maximal signifie-t-il un effondrement ?",
+    "zh": "指数最大值意味着崩溃吗？",
+    "hi": "क्या अधिकतम सूचकांक पतन का अर्थ है?",
+    "ar": "هل القيمة القصوى للمؤشر تعني الانهيار؟",
+    "bn": "সূচকের সর্বোচ্চ মান কি পতন বোঝায়?",
+    "id": "apakah indeks maksimum berarti keruntuhan?",
+    "ur": "کیا زیادہ سے زیادہ اشاریہ انہدام کا مطلب ہے؟"
+  },
+  "iveem 1 é crise certa?": {
+    "es": "¿IVEEM 1 significa crisis segura?",
+    "fr": "un IVEEM de 1 signifie-t-il une crise certaine ?",
+    "zh": "IVEEM为1就一定发生危机吗？",
+    "hi": "क्या IVEEM 1 निश्चित संकट है?",
+    "ar": "هل IVEEM بقيمة 1 يعني أزمة مؤكدة؟",
+    "bn": "IVEEM 1 কি নিশ্চিত সংকট?",
+    "id": "apakah IVEEM 1 berarti krisis pasti?",
+    "ur": "کیا IVEEM 1 یقینی بحران ہے؟"
+  },
+  "iveem menor significa melhora real?": {
+    "es": "¿un IVEEM menor significa mejora real?",
+    "fr": "un IVEEM plus faible signifie-t-il une amélioration réelle ?",
+    "zh": "IVEEM下降意味着实际改善吗？",
+    "hi": "क्या कम IVEEM वास्तविक सुधार है?",
+    "ar": "هل انخفاض IVEEM يعني تحسناً حقيقياً؟",
+    "bn": "কম IVEEM কি বাস্তব উন্নতি বোঝায়?",
+    "id": "apakah IVEEM lebih rendah berarti perbaikan nyata?",
+    "ur": "کیا کم IVEEM حقیقی بہتری ہے؟"
+  },
+  "se o índice caiu a economia melhorou?": {
+    "es": "¿si cayó el índice mejoró la economía?",
+    "fr": "si l’indice a baissé, l’économie s’est-elle améliorée ?",
+    "zh": "指数下降是否意味着经济改善？",
+    "hi": "सूचकांक गिरा तो क्या अर्थव्यवस्था सुधरी?",
+    "ar": "إذا انخفض المؤشر فهل تحسن الاقتصاد؟",
+    "bn": "সূচক কমলে কি অর্থনীতির উন্নতি হয়েছে?",
+    "id": "jika indeks turun apakah ekonomi membaik?",
+    "ur": "اگر اشاریہ گرا تو کیا معیشت بہتر ہوئی؟"
+  },
+  "iveem maior significa economia pior?": {
+    "es": "¿un IVEEM mayor significa peor economía?",
+    "fr": "un IVEEM plus élevé signifie-t-il une économie moins bonne ?",
+    "zh": "IVEEM升高意味着经济更差吗？",
+    "hi": "क्या अधिक IVEEM खराब अर्थव्यवस्था दर्शाता है?",
+    "ar": "هل ارتفاع IVEEM يعني اقتصاداً أسوأ؟",
+    "bn": "বেশি IVEEM কি খারাপ অর্থনীতি বোঝায়?",
+    "id": "apakah IVEEM lebih tinggi berarti ekonomi lebih buruk?",
+    "ur": "کیا زیادہ IVEEM خراب معیشت ہے؟"
+  },
+  "o índice subiu é uma crise?": {
+    "es": "¿subió el índice, es una crisis?",
+    "fr": "l’indice a augmenté, est-ce une crise ?",
+    "zh": "指数上升就是危机吗？",
+    "hi": "सूचकांक बढ़ा, क्या संकट है?",
+    "ar": "ارتفع المؤشر فهل هذه أزمة؟",
+    "bn": "সূচক বেড়েছে, এটি কি সংকট?",
+    "id": "indeks naik apakah ini krisis?",
+    "ur": "اشاریہ بڑھا، کیا بحران ہے؟"
+  },
+  "dois municípios com o mesmo iveem têm a mesma economia?": {
+    "es": "¿dos municipios con el mismo IVEEM tienen la misma economía?",
+    "fr": "deux communes ayant le même IVEEM ont-elles la même économie ?",
+    "zh": "IVEEM相同的两个市镇经济一样吗？",
+    "hi": "समान IVEEM वाली दो नगरपालिकाओं की अर्थव्यवस्था समान है?",
+    "ar": "هل لبلديتين لهما IVEEM نفسه الاقتصاد نفسه؟",
+    "bn": "একই IVEEM-যুক্ত দুই পৌরসভার অর্থনীতি কি একই?",
+    "id": "apakah dua munisipalitas dengan IVEEM sama memiliki ekonomi sama?",
+    "ur": "کیا یکساں IVEEM والی دو بلدیات کی معیشت ایک جیسی ہے؟"
+  },
+  "o mesmo escore significa a mesma estrutura?": {
+    "es": "¿la misma puntuación significa la misma estructura?",
+    "fr": "le même score signifie-t-il la même structure ?",
+    "zh": "相同得分意味着相同结构吗？",
+    "hi": "क्या समान स्कोर का अर्थ समान संरचना है?",
+    "ar": "هل الدرجة نفسها تعني الهيكل نفسه؟",
+    "bn": "একই স্কোর কি একই কাঠামো বোঝায়?",
+    "id": "apakah skor sama berarti struktur sama?",
+    "ur": "کیا ایک ہی اسکور کا مطلب ایک ہی ساخت ہے؟"
+  },
+  "como uma dimensão compensa outra?": {
+    "es": "¿cómo compensa una dimensión a otra?",
+    "fr": "comment une dimension compense-t-elle une autre ?",
+    "zh": "一个维度如何抵消另一个维度？",
+    "hi": "एक आयाम दूसरे की भरपाई कैसे करता है?",
+    "ar": "كيف يعوض بعدٌ بعداً آخر؟",
+    "bn": "এক মাত্রা অন্যটির ক্ষতিপূরণ কীভাবে করে?",
+    "id": "bagaimana satu dimensi mengimbangi lainnya?",
+    "ur": "ایک بُعد دوسرے کی تلافی کیسے کرتا ہے؟"
+  },
+  "o índice permite compensação?": {
+    "es": "¿permite el índice compensación?",
+    "fr": "l’indice permet-il une compensation ?",
+    "zh": "指数允许补偿吗？",
+    "hi": "क्या सूचकांक भरपाई की अनुमति देता है?",
+    "ar": "هل يسمح المؤشر بالتعويض؟",
+    "bn": "সূচকে কি ক্ষতিপূরণ সম্ভব?",
+    "id": "apakah indeks memungkinkan kompensasi?",
+    "ur": "کیا اشاریہ تلافی کی اجازت دیتا ہے؟"
+  },
+  "pesos iguais são os melhores?": {
+    "es": "¿son mejores los pesos iguales?",
+    "fr": "les poids égaux sont-ils les meilleurs ?",
+    "zh": "等权重最好吗？",
+    "hi": "क्या समान भार सर्वोत्तम हैं?",
+    "ar": "هل الأوزان المتساوية هي الأفضل؟",
+    "bn": "সমান ওজন কি সেরা?",
+    "id": "apakah bobot sama yang terbaik?",
+    "ur": "کیا برابر وزن بہترین ہیں؟"
+  },
+  "25 por cento em cada dimensão é objetivo?": {
+    "es": "¿es objetivo el 25 por ciento en cada dimensión?",
+    "fr": "25 pour cent pour chaque dimension est-il objectif ?",
+    "zh": "每个维度25%是客观的吗？",
+    "hi": "क्या हर आयाम में 25 प्रतिशत वस्तुनिष्ठ है?",
+    "ar": "هل تخصيص 25 بالمئة لكل بعد موضوعي؟",
+    "bn": "প্রতি মাত্রায় 25 শতাংশ কি বস্তুনিষ্ঠ?",
+    "id": "apakah 25 persen per dimensi objektif?",
+    "ur": "کیا ہر بُعد میں 25 فیصد معروضی ہے؟"
+  },
+  "por que somar as dimensões e dividir por quatro?": {
+    "es": "¿por qué sumar las dimensiones y dividir por cuatro?",
+    "fr": "pourquoi additionner les dimensions et diviser par quatre ?",
+    "zh": "为何将维度相加再除以四？",
+    "hi": "आयाम जोड़कर चार से क्यों बाँटें?",
+    "ar": "لماذا نجمع الأبعاد ونقسم على أربعة؟",
+    "bn": "মাত্রাগুলি যোগ করে চার দিয়ে ভাগ কেন?",
+    "id": "mengapa menjumlahkan dimensi dan membagi empat?",
+    "ur": "ابعاد جمع کرکے چار سے تقسیم کیوں کریں؟"
+  },
+  "por que não média geométrica?": {
+    "es": "¿por qué no la media geométrica?",
+    "fr": "pourquoi pas la moyenne géométrique ?",
+    "zh": "为何不用几何平均？",
+    "hi": "ज्यामितीय माध्य क्यों नहीं?",
+    "ar": "لماذا لا نستخدم المتوسط الهندسي؟",
+    "bn": "জ্যামিতিক গড় কেন নয়?",
+    "id": "mengapa bukan rata-rata geometrik?",
+    "ur": "ہندسی اوسط کیوں نہیں؟"
+  },
+  "faça um exemplo de cálculo do índice": {
+    "es": "haga un ejemplo de cálculo del índice",
+    "fr": "donnez un exemple de calcul de l’indice",
+    "zh": "举一个指数计算的例子",
+    "hi": "सूचकांक गणना का उदाहरण दें",
+    "ar": "قدم مثالاً لحساب المؤشر",
+    "bn": "সূচক গণনার উদাহরণ দিন",
+    "id": "berikan contoh penghitungan indeks",
+    "ur": "اشاریے کے حساب کی مثال دیں"
+  },
+  "me mostre uma conta do iveem": {
+    "es": "muéstreme un cálculo de IVEEM",
+    "fr": "montrez-moi un calcul de l’IVEEM",
+    "zh": "展示IVEEM计算过程",
+    "hi": "IVEEM की गणना दिखाएँ",
+    "ar": "أرني حساباً لـ IVEEM",
+    "bn": "IVEEM-এর হিসাব দেখান",
+    "id": "tunjukkan perhitungan IVEEM",
+    "ur": "IVEEM کا حساب دکھائیں"
+  },
+  "tirar uma dimensão muda o iveem?": {
+    "es": "¿quitar una dimensión cambia IVEEM?",
+    "fr": "retirer une dimension modifie-t-il l’IVEEM ?",
+    "zh": "移除一个维度会改变IVEEM吗？",
+    "hi": "क्या एक आयाम हटाने से IVEEM बदलता है?",
+    "ar": "هل حذف بعد يغير IVEEM؟",
+    "bn": "এক মাত্রা বাদ দিলে কি IVEEM বদলায়?",
+    "id": "apakah menghapus dimensi mengubah IVEEM?",
+    "ur": "کیا ایک بُعد نکالنے سے IVEEM بدلتا ہے؟"
+  },
+  "mudar o período recalcula os pesos?": {
+    "es": "¿cambiar el periodo recalcula los pesos?",
+    "fr": "changer la période recalcule-t-il les poids ?",
+    "zh": "更改期间会重新计算权重吗？",
+    "hi": "अवधि बदलने से भार फिर गणित होते हैं?",
+    "ar": "هل تغيير الفترة يعيد حساب الأوزان؟",
+    "bn": "সময় বদলালে কি ওজন পুনর্গণনা হয়?",
+    "id": "apakah mengganti periode menghitung ulang bobot?",
+    "ur": "کیا مدت بدلنے سے وزن دوبارہ حساب ہوتے ہیں؟"
+  },
+  "como funciona a normalização min max?": {
+    "es": "¿cómo funciona la normalización min-max?",
+    "fr": "comment fonctionne la normalisation min-max ?",
+    "zh": "最小最大标准化如何运作？",
+    "hi": "min-max सामान्यीकरण कैसे काम करता है?",
+    "ar": "كيف يعمل التطبيع min-max؟",
+    "bn": "min-max স্বাভাবিকীকরণ কীভাবে কাজ করে?",
+    "id": "bagaimana cara kerja normalisasi min-max?",
+    "ur": "min-max نارملائزیشن کیسے کام کرتی ہے؟"
+  },
+  "por que normalizar variáveis?": {
+    "es": "¿por qué normalizar variables?",
+    "fr": "pourquoi normaliser les variables ?",
+    "zh": "为何标准化变量？",
+    "hi": "चरों को सामान्यीकृत क्यों करें?",
+    "ar": "لماذا نطبع المتغيرات؟",
+    "bn": "চলক স্বাভাবিকীকরণ কেন?",
+    "id": "mengapa menormalisasi variabel?",
+    "ur": "متغیرات نارملائز کیوں کریں؟"
+  },
+  "o iveem faz previsão prospectiva?": {
+    "es": "¿hace IVEEM predicciones prospectivas?",
+    "fr": "l’IVEEM fait-il des prévisions prospectives ?",
+    "zh": "IVEEM进行前瞻预测吗？",
+    "hi": "क्या IVEEM भविष्य का पूर्वानुमान देता है?",
+    "ar": "هل يقدم IVEEM تنبؤات مستقبلية؟",
+    "bn": "IVEEM কি ভবিষ্যৎ পূর্বাভাস দেয়?",
+    "id": "apakah IVEEM membuat prediksi prospektif?",
+    "ur": "کیا IVEEM مستقبل کی پیش گوئی کرتا ہے؟"
+  },
+  "o iveem antecipa a próxima crise?": {
+    "es": "¿anticipa IVEEM la próxima crisis?",
+    "fr": "l’IVEEM anticipe-t-il la prochaine crise ?",
+    "zh": "IVEEM能预见下一次危机吗？",
+    "hi": "क्या IVEEM अगले संकट का पूर्वानुमान करता है?",
+    "ar": "هل يتوقع IVEEM الأزمة القادمة؟",
+    "bn": "IVEEM কি পরের সংকট আগে জানায়?",
+    "id": "apakah IVEEM mengantisipasi krisis berikutnya?",
+    "ur": "کیا IVEEM اگلے بحران کی پیش گوئی کرتا ہے؟"
+  },
+  "qual o corte de iveem alto?": {
+    "es": "¿cuál es el umbral de IVEEM alto?",
+    "fr": "quel est le seuil d’un IVEEM élevé ?",
+    "zh": "IVEEM高值阈值是多少？",
+    "hi": "उच्च IVEEM की सीमा क्या है?",
+    "ar": "ما عتبة IVEEM المرتفع؟",
+    "bn": "উচ্চ IVEEM-এর সীমা কী?",
+    "id": "berapa ambang IVEEM tinggi?",
+    "ur": "زیادہ IVEEM کی حد کیا ہے؟"
+  },
+  "existe limite crítico de iveem?": {
+    "es": "¿existe un umbral crítico de IVEEM?",
+    "fr": "existe-t-il un seuil critique d’IVEEM ?",
+    "zh": "IVEEM有临界阈值吗？",
+    "hi": "क्या IVEEM की कोई निर्णायक सीमा है?",
+    "ar": "هل يوجد حد حرج لـ IVEEM؟",
+    "bn": "IVEEM-এর কি সংকটজনক সীমা আছে?",
+    "id": "apakah ada ambang kritis IVEEM?",
+    "ur": "کیا IVEEM کی کوئی نازک حد ہے؟"
+  },
+  "qual a relevância de uma diferença pequena?": {
+    "es": "¿qué relevancia tiene una diferencia pequeña?",
+    "fr": "quelle est la pertinence d’un petit écart ?",
+    "zh": "小差异有什么意义？",
+    "hi": "छोटे अंतर का महत्व क्या है?",
+    "ar": "ما أهمية فرق صغير؟",
+    "bn": "ছোট পার্থক্যের গুরুত্ব কী?",
+    "id": "apa relevansi selisih kecil?",
+    "ur": "چھوٹے فرق کی اہمیت کیا ہے؟"
+  },
+  "um ponto de iveem é muito?": {
+    "es": "¿un punto de IVEEM es mucho?",
+    "fr": "un point d’IVEEM est-il beaucoup ?",
+    "zh": "IVEEM一个点算多吗？",
+    "hi": "क्या IVEEM का एक अंक बहुत है?",
+    "ar": "هل نقطة واحدة من IVEEM كثيرة؟",
+    "bn": "IVEEM-এর এক পয়েন্ট কি অনেক?",
+    "id": "apakah satu poin IVEEM besar?",
+    "ur": "کیا IVEEM کا ایک پوائنٹ بہت ہے؟"
+  },
+  "quais setores entram na cp?": {
+    "es": "¿qué sectores entran en CP?",
+    "fr": "quels secteurs entrent dans CP ?",
+    "zh": "哪些行业纳入CP？",
+    "hi": "CP में कौन से क्षेत्र हैं?",
+    "ar": "ما القطاعات الداخلة في CP؟",
+    "bn": "CP-তে কোন খাত আছে?",
+    "id": "sektor apa yang masuk CP?",
+    "ur": "CP میں کون سے شعبے شامل ہیں؟"
+  },
+  "qual a unidade da concentração produtiva?": {
+    "es": "¿cuál es la unidad de concentración productiva?",
+    "fr": "quelle est l’unité de concentration productive ?",
+    "zh": "生产集中度的单位是什么？",
+    "hi": "उत्पादन संकेंद्रण की इकाई क्या है?",
+    "ar": "ما وحدة التركز الإنتاجي؟",
+    "bn": "উৎপাদন কেন্দ্রীভবনের একক কী?",
+    "id": "apa satuan konsentrasi produksi?",
+    "ur": "پیداواری ارتکاز کی اکائی کیا ہے؟"
+  }
+});
