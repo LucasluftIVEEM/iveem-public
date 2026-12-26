@@ -17728,3 +17728,681 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "دریافت کو پیش گوئی بنانے سے کیسے بچیں؟"
   }
 });
+
+// Localized repertoire aliases M139–M150.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "dado declarado incorretamente afeta regressão?": [
+    "does incorrectly reported data affect regression?",
+    "um dado declarado incorrectamente afecta a regressão?"
+  ],
+  "proxy imprecisa pode enviesar estimativas?": [
+    "can an imprecise proxy bias estimates?",
+    "uma proxy imprecisa pode enviesar estimativas?"
+  ],
+  "registro administrativo contém erro?": [
+    "can administrative records contain errors?",
+    "um registo administrativo contém erros?"
+  ],
+  "como distinguir erro de medida e ausência de dado?": [
+    "how to distinguish measurement error from missing data?",
+    "como distinguir erro de medição e ausência de dados?"
+  ],
+  "um resultado significativo pode ser pequeno demais?": [
+    "can a significant result be too small?",
+    "um resultado significativo pode ser demasiado pequeno?"
+  ],
+  "p valor baixo garante efeito importante?": [
+    "does a low p-value guarantee an important effect?",
+    "um valor-p baixo garante um efeito importante?"
+  ],
+  "diferença estatística versus importância econômica": [
+    "statistical difference versus economic importance",
+    "diferença estatística versus importância económica"
+  ],
+  "amostra grande pode tornar efeito trivial significativo?": [
+    "can a large sample make a trivial effect significant?",
+    "uma amostra grande pode tornar significativo um efeito trivial?"
+  ],
+  "distinguir municípios que sofreram contração é prever crises?": [
+    "is distinguishing municipalities that contracted the same as predicting crises?",
+    "distinguir municípios que sofreram contracção é prever crises?"
+  ],
+  "discriminação e calibração são iguais?": [
+    "are discrimination and calibration the same?",
+    "discriminação e calibração são iguais?"
+  ],
+  "ordenar riscos significa conhecer probabilidades?": [
+    "does ranking risks mean knowing probabilities?",
+    "ordenar riscos significa conhecer probabilidades?"
+  ],
+  "um índice pode discriminar sem estimar risco absoluto?": [
+    "can an index discriminate without estimating absolute risk?",
+    "um índice pode discriminar sem estimar o risco absoluto?"
+  ],
+  "choques regionais tornam observações dependentes?": [
+    "do regional shocks make observations dependent?",
+    "os choques regionais tornam as observações dependentes?"
+  ],
+  "erros correlacionados espacialmente afetam inferência?": [
+    "do spatially correlated errors affect inference?",
+    "erros espacialmente correlacionados afectam a inferência?"
+  ],
+  "municípios próximos compartilham choques?": [
+    "do nearby municipalities share shocks?",
+    "municípios próximos partilham choques?"
+  ],
+  "como a interdependência regional afeta o tamanho amostral efetivo?": [
+    "how does regional interdependence affect effective sample size?",
+    "como afecta a interdependência regional a dimensão efectiva da amostra?"
+  ],
+  "qual o papel de um desfecho placebo?": [
+    "what is the role of a placebo outcome?",
+    "qual é o papel de um resultado placebo?"
+  ],
+  "como usar um período sem tratamento para testar hipóteses?": [
+    "how to use an untreated period to test hypotheses?",
+    "como utilizar um período sem tratamento para testar hipóteses?"
+  ],
+  "teste de falsificação garante causalidade?": [
+    "does a falsification test guarantee causality?",
+    "um teste de falsificação garante causalidade?"
+  ],
+  "como um controle negativo ajuda na identificação?": [
+    "how does a negative control help identification?",
+    "como ajuda um controlo negativo na identificação?"
+  ],
+  "setores parecidos ajudam na transferência de conhecimento?": [
+    "do similar sectors help knowledge transfer?",
+    "sectores semelhantes ajudam na transferência de conhecimento?"
+  ],
+  "diversificação relacionada e não relacionada": [
+    "related and unrelated diversification",
+    "diversificação relacionada e não relacionada"
+  ],
+  "o que significa related variety na economia regional?": [
+    "what does related variety mean in regional economics?",
+    "o que significa related variety na economia regional?"
+  ],
+  "atividades complementares tornam adaptação mais fácil?": [
+    "do complementary activities make adaptation easier?",
+    "actividades complementares facilitam a adaptação?"
+  ],
+  "por que empresas se concentram numa região?": [
+    "why do firms concentrate in a region?",
+    "porque se concentram empresas numa região?"
+  ],
+  "proximidade entre firmas pode aumentar produtividade?": [
+    "can proximity between firms increase productivity?",
+    "a proximidade entre empresas pode aumentar a produtividade?"
+  ],
+  "vantagens de um polo produtivo especializado": [
+    "advantages of a specialized production cluster",
+    "vantagens de um pólo produtivo especializado"
+  ],
+  "mercado de trabalho compartilhado entre empresas": [
+    "shared labor market among firms",
+    "mercado de trabalho partilhado entre empresas"
+  ],
+  "uma empresa dominante aparece no hhi setorial?": [
+    "does a dominant firm appear in sectoral HHI?",
+    "uma empresa dominante aparece no HHI sectorial?"
+  ],
+  "duas cidades com mesmo setor podem ter estruturas empresariais distintas?": [
+    "can two cities in the same sector have different business structures?",
+    "duas cidades com o mesmo sector podem ter estruturas empresariais distintas?"
+  ],
+  "risco de dependência de um empregador único": [
+    "risk of dependence on a single employer",
+    "risco de dependência de um único empregador"
+  ],
+  "concentração por firma é igual a concentração por cnae?": [
+    "is firm concentration the same as CNAE concentration?",
+    "a concentração por empresa é igual à concentração por CNAE?"
+  ],
+  "fornecedores locais podem transmitir choques?": [
+    "can local suppliers transmit shocks?",
+    "os fornecedores locais podem transmitir choques?"
+  ],
+  "efeitos indiretos de uma indústria na cidade": [
+    "indirect effects of an industry on a city",
+    "efeitos indirectos de uma indústria na cidade"
+  ],
+  "cadeia produtiva e fragilidade municipal": [
+    "production chain and municipal fragility",
+    "cadeia produtiva e fragilidade municipal"
+  ],
+  "compras entre setores ajudam a interpretar vulnerabilidade?": [
+    "do purchases between sectors help interpret vulnerability?",
+    "as compras entre sectores ajudam a interpretar a vulnerabilidade?"
+  ],
+  "transferências amortecem choques locais?": [
+    "do transfers cushion local shocks?",
+    "as transferências amortecem choques locais?"
+  ],
+  "receitas intergovernamentais podem proteger uma prefeitura?": [
+    "can intergovernmental revenues protect a municipal government?",
+    "as receitas intergovernamentais podem proteger uma autarquia?"
+  ],
+  "fpm pode reduzir volatilidade fiscal?": [
+    "can FPM reduce fiscal volatility?",
+    "o FPM pode reduzir a volatilidade fiscal?"
+  ],
+  "dependência fiscal significa risco de perda imediata de receita?": [
+    "does fiscal dependence mean risk of immediate revenue loss?",
+    "a dependência fiscal significa risco de perda imediata de receita?"
+  ],
+  "arrecadar pouco prova falta de esforço da prefeitura?": [
+    "does low tax collection prove lack of municipal effort?",
+    "arrecadar pouco prova falta de esforço da autarquia?"
+  ],
+  "potencial de arrecadação é igual à receita observada?": [
+    "is revenue collection potential equal to observed revenue?",
+    "o potencial de cobrança é igual à receita observada?"
+  ],
+  "base tributária pequena limita autonomia?": [
+    "does a small tax base limit autonomy?",
+    "uma base tributária pequena limita a autonomia?"
+  ],
+  "como separar capacidade de arrecadar de esforço fiscal?": [
+    "how to separate revenue capacity from fiscal effort?",
+    "como separar a capacidade de cobrança do esforço fiscal?"
+  ],
+  "escore fiscal informa caixa disponível?": [
+    "does the fiscal score indicate available cash?",
+    "a pontuação fiscal indica a tesouraria disponível?"
+  ],
+  "ff indica dívida de curto prazo?": [
+    "does FF indicate short-term debt?",
+    "a FF indica dívida de curto prazo?"
+  ],
+  "vulnerabilidade estrutural e solvência são iguais?": [
+    "are structural vulnerability and solvency the same?",
+    "vulnerabilidade estrutural e solvência são iguais?"
+  ],
+  "posso inferir capacidade de pagar servidores pela ff?": [
+    "can I infer ability to pay public employees from FF?",
+    "posso inferir a capacidade de pagar funcionários públicos pela FF?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "dado declarado incorretamente afeta regressão?": {
+    "es": "¿un dato declarado incorrectamente afecta la regresión?",
+    "fr": "une donnée déclarée incorrectement affecte-t-elle la régression ?",
+    "zh": "错误申报数据会影响回归吗？",
+    "hi": "क्या गलत दर्ज डेटा प्रतिगमन को प्रभावित करता है?",
+    "ar": "هل تؤثر البيانات المصرح بها خطأً في الانحدار؟",
+    "bn": "ভুল ঘোষিত উপাত্ত কি রিগ্রেশনকে প্রভাবিত করে?",
+    "id": "apakah data yang dilaporkan keliru memengaruhi regresi?",
+    "ur": "کیا غلط درج ڈیٹا ریگریشن کو متاثر کرتا ہے؟"
+  },
+  "proxy imprecisa pode enviesar estimativas?": {
+    "es": "¿una proxy imprecisa puede sesgar estimaciones?",
+    "fr": "un indicateur indirect imprécis peut-il biaiser les estimations ?",
+    "zh": "不精确的代理变量可能使估计有偏吗？",
+    "hi": "क्या अस्पष्ट प्रॉक्सी अनुमानों में पक्षपात ला सकती है?",
+    "ar": "هل يمكن لمؤشر بديل غير دقيق أن يحيز التقديرات؟",
+    "bn": "অপরিশুদ্ধ প্রক্সি কি অনুমানকে পক্ষপাতদুষ্ট করতে পারে?",
+    "id": "apakah proksi tidak presisi dapat membiaskan estimasi?",
+    "ur": "کیا غیر دقیق متبادل پیمانہ تخمینوں میں تعصب لا سکتا ہے؟"
+  },
+  "registro administrativo contém erro?": {
+    "es": "¿un registro administrativo contiene errores?",
+    "fr": "un registre administratif contient-il des erreurs ?",
+    "zh": "行政记录可能存在错误吗？",
+    "hi": "क्या प्रशासनिक अभिलेख में त्रुटि हो सकती है?",
+    "ar": "هل قد يحتوي السجل الإداري على أخطاء؟",
+    "bn": "প্রশাসনিক রেকর্ডে কি ভুল থাকে?",
+    "id": "apakah catatan administratif mengandung kesalahan?",
+    "ur": "کیا انتظامی ریکارڈ میں غلطی ہوتی ہے؟"
+  },
+  "como distinguir erro de medida e ausência de dado?": {
+    "es": "¿cómo distinguir error de medición y ausencia de datos?",
+    "fr": "comment distinguer erreur de mesure et donnée manquante ?",
+    "zh": "如何区分测量误差与数据缺失？",
+    "hi": "मापन त्रुटि और अनुपलब्ध डेटा में अंतर कैसे करें?",
+    "ar": "كيف نميز خطأ القياس عن غياب البيانات؟",
+    "bn": "পরিমাপের ত্রুটি ও অনুপস্থিত উপাত্ত কীভাবে আলাদা করব?",
+    "id": "bagaimana membedakan kesalahan pengukuran dan data hilang?",
+    "ur": "پیمائش کی غلطی اور ڈیٹا کی عدم موجودگی میں فرق کیسے کریں؟"
+  },
+  "um resultado significativo pode ser pequeno demais?": {
+    "es": "¿un resultado significativo puede ser demasiado pequeño?",
+    "fr": "un résultat significatif peut-il être trop faible ?",
+    "zh": "显著结果可能过小吗？",
+    "hi": "क्या सार्थक परिणाम बहुत छोटा हो सकता है?",
+    "ar": "هل قد تكون النتيجة الدالة صغيرة جداً؟",
+    "bn": "তাৎপর্যপূর্ণ ফল কি খুব ছোট হতে পারে?",
+    "id": "apakah hasil signifikan bisa terlalu kecil?",
+    "ur": "کیا معنی خیز نتیجہ بہت چھوٹا ہو سکتا ہے؟"
+  },
+  "p valor baixo garante efeito importante?": {
+    "es": "¿un valor p bajo garantiza un efecto importante?",
+    "fr": "une faible valeur p garantit-elle un effet important ?",
+    "zh": "低p值保证效应重要吗？",
+    "hi": "क्या छोटा p-मूल्य महत्वपूर्ण प्रभाव सुनिश्चित करता है?",
+    "ar": "هل تضمن قيمة p منخفضة أثراً مهماً؟",
+    "bn": "কম p-মান কি গুরুত্বপূর্ণ প্রভাব নিশ্চিত করে?",
+    "id": "apakah nilai p rendah menjamin efek penting?",
+    "ur": "کیا کم p قدر اہم اثر کی ضمانت ہے؟"
+  },
+  "diferença estatística versus importância econômica": {
+    "es": "diferencia estadística frente a importancia económica",
+    "fr": "différence statistique et importance économique",
+    "zh": "统计差异与经济重要性",
+    "hi": "सांख्यिकीय अंतर बनाम आर्थिक महत्व",
+    "ar": "الفرق الإحصائي مقابل الأهمية الاقتصادية",
+    "bn": "পরিসংখ্যানগত পার্থক্য বনাম অর্থনৈতিক গুরুত্ব",
+    "id": "perbedaan statistik versus kepentingan ekonomi",
+    "ur": "شماریاتی فرق بمقابلہ معاشی اہمیت"
+  },
+  "amostra grande pode tornar efeito trivial significativo?": {
+    "es": "¿una muestra grande puede hacer significativo un efecto trivial?",
+    "fr": "un grand échantillon peut-il rendre significatif un effet négligeable ?",
+    "zh": "大样本可能使微小效应显著吗？",
+    "hi": "क्या बड़ा नमूना मामूली प्रभाव को सार्थक बना सकता है?",
+    "ar": "هل تجعل عينة كبيرة أثراً ضئيلاً دالاً إحصائياً؟",
+    "bn": "বড় নমুনা কি তুচ্ছ প্রভাবকে তাৎপর্যপূর্ণ করতে পারে?",
+    "id": "apakah sampel besar dapat membuat efek sepele signifikan?",
+    "ur": "کیا بڑا نمونہ معمولی اثر کو معنی خیز بنا سکتا ہے؟"
+  },
+  "distinguir municípios que sofreram contração é prever crises?": {
+    "es": "¿distinguir municipios que sufrieron contracción es prever crisis?",
+    "fr": "distinguer les communes ayant subi une contraction revient-il à prévoir les crises ?",
+    "zh": "区分经历收缩的市镇等于预测危机吗？",
+    "hi": "क्या संकुचन झेलने वाली नगरपालिकाओं को अलग करना संकट की भविष्यवाणी है?",
+    "ar": "هل تمييز البلديات التي شهدت انكماشاً يعني التنبؤ بالأزمات؟",
+    "bn": "সংকুচিত পৌরসভা শনাক্ত করা কি সংকট পূর্বাভাস?",
+    "id": "apakah membedakan munisipalitas yang mengalami kontraksi sama dengan memprediksi krisis?",
+    "ur": "کیا سکڑاؤ والی بلدیات کی شناخت بحران کی پیش گوئی ہے؟"
+  },
+  "discriminação e calibração são iguais?": {
+    "es": "¿discriminación y calibración son iguales?",
+    "fr": "discrimination et calibration sont-elles identiques ?",
+    "zh": "区分能力与校准相同吗？",
+    "hi": "क्या भेदकारी क्षमता और अंशांकन समान हैं?",
+    "ar": "هل التمييز والمعايرة متماثلان؟",
+    "bn": "পার্থক্য নির্ণয় ও ক্যালিব্রেশন কি একই?",
+    "id": "apakah diskriminasi dan kalibrasi sama?",
+    "ur": "کیا امتیازی صلاحیت اور کیلیبریشن ایک ہیں؟"
+  },
+  "ordenar riscos significa conhecer probabilidades?": {
+    "es": "¿ordenar riesgos significa conocer probabilidades?",
+    "fr": "classer les risques signifie-t-il connaître les probabilités ?",
+    "zh": "风险排序意味着知道概率吗？",
+    "hi": "क्या जोखिम क्रमबद्ध करने से संभावनाएँ ज्ञात होती हैं?",
+    "ar": "هل ترتيب المخاطر يعني معرفة الاحتمالات؟",
+    "bn": "ঝুঁকি ক্রমানুসারে সাজানো কি সম্ভাবনা জানা?",
+    "id": "apakah mengurutkan risiko berarti mengetahui probabilitas?",
+    "ur": "کیا خطرات کی ترتیب کا مطلب احتمالات جاننا ہے؟"
+  },
+  "um índice pode discriminar sem estimar risco absoluto?": {
+    "es": "¿un índice puede discriminar sin estimar el riesgo absoluto?",
+    "fr": "un indice peut-il discriminer sans estimer le risque absolu ?",
+    "zh": "指数能在不估计绝对风险时区分结果吗？",
+    "hi": "क्या सूचकांक निरपेक्ष जोखिम आँके बिना भेद कर सकता है?",
+    "ar": "هل يمكن لمؤشر أن يميز دون تقدير الخطر المطلق؟",
+    "bn": "সূচক কি পরম ঝুঁকি অনুমান ছাড়া পার্থক্য করতে পারে?",
+    "id": "bisakah indeks membedakan tanpa mengestimasi risiko absolut?",
+    "ur": "کیا اشاریہ مطلق خطرہ تخمینہ کیے بغیر امتیاز کر سکتا ہے؟"
+  },
+  "choques regionais tornam observações dependentes?": {
+    "es": "¿los choques regionales vuelven dependientes las observaciones?",
+    "fr": "les chocs régionaux rendent-ils les observations dépendantes ?",
+    "zh": "区域冲击会使观测值相互依赖吗？",
+    "hi": "क्या क्षेत्रीय आघात प्रेक्षणों को निर्भर बनाते हैं?",
+    "ar": "هل تجعل الصدمات الإقليمية المشاهدات مترابطة؟",
+    "bn": "আঞ্চলিক অভিঘাত কি পর্যবেক্ষণকে নির্ভরশীল করে?",
+    "id": "apakah guncangan regional membuat observasi saling bergantung?",
+    "ur": "کیا علاقائی جھٹکے مشاہدات کو منحصر بناتے ہیں؟"
+  },
+  "erros correlacionados espacialmente afetam inferência?": {
+    "es": "¿los errores correlacionados espacialmente afectan la inferencia?",
+    "fr": "les erreurs spatialement corrélées affectent-elles l’inférence ?",
+    "zh": "空间相关误差影响推断吗？",
+    "hi": "क्या स्थानिक रूप से सहसंबद्ध त्रुटियाँ अनुमान प्रभावित करती हैं?",
+    "ar": "هل تؤثر الأخطاء المترابطة مكانياً في الاستدلال؟",
+    "bn": "স্থানিকভাবে সহসম্পর্কিত ত্রুটি কি অনুমিতি প্রভাবিত করে?",
+    "id": "apakah galat berkorelasi spasial memengaruhi inferensi?",
+    "ur": "کیا مکانی طور پر مربوط خطائیں استنباط کو متاثر کرتی ہیں؟"
+  },
+  "municípios próximos compartilham choques?": {
+    "es": "¿los municipios cercanos comparten choques?",
+    "fr": "les communes proches partagent-elles des chocs ?",
+    "zh": "邻近市镇会受到共同冲击吗？",
+    "hi": "क्या पास की नगरपालिकाएँ साझा आघात झेलती हैं?",
+    "ar": "هل تشترك البلديات القريبة في الصدمات؟",
+    "bn": "কাছের পৌরসভা কি একই অভিঘাত পায়?",
+    "id": "apakah munisipalitas berdekatan mengalami guncangan bersama?",
+    "ur": "کیا قریبی بلدیات مشترکہ جھٹکے سہتی ہیں؟"
+  },
+  "como a interdependência regional afeta o tamanho amostral efetivo?": {
+    "es": "¿cómo afecta la interdependencia regional al tamaño muestral efectivo?",
+    "fr": "comment l’interdépendance régionale affecte-t-elle la taille effective de l’échantillon ?",
+    "zh": "区域相互依赖如何影响有效样本量？",
+    "hi": "क्षेत्रीय परस्पर निर्भरता प्रभावी नमूना आकार को कैसे प्रभावित करती है?",
+    "ar": "كيف يؤثر الترابط الإقليمي في حجم العينة الفعال؟",
+    "bn": "আঞ্চলিক পারস্পরিক নির্ভরতা কার্যকর নমুনা আকারকে কীভাবে প্রভাবিত করে?",
+    "id": "bagaimana saling ketergantungan regional memengaruhi ukuran sampel efektif?",
+    "ur": "علاقائی باہمی انحصار مؤثر نمونے کے حجم کو کیسے متاثر کرتا ہے؟"
+  },
+  "qual o papel de um desfecho placebo?": {
+    "es": "¿cuál es el papel de un resultado placebo?",
+    "fr": "quel est le rôle d’un résultat placebo ?",
+    "zh": "安慰剂结果变量的作用是什么？",
+    "hi": "प्लेसिबो परिणाम की भूमिका क्या है?",
+    "ar": "ما دور النتيجة الوهمية؟",
+    "bn": "প্লাসিবো ফলের ভূমিকা কী?",
+    "id": "apa peran luaran plasebo?",
+    "ur": "پلیسبو نتیجے کا کردار کیا ہے؟"
+  },
+  "como usar um período sem tratamento para testar hipóteses?": {
+    "es": "¿cómo usar un periodo sin tratamiento para probar hipótesis?",
+    "fr": "comment utiliser une période sans traitement pour tester des hypothèses ?",
+    "zh": "如何使用无处理时期检验假设？",
+    "hi": "परिकल्पनाएँ जाँचने के लिए बिना उपचार की अवधि कैसे उपयोग करें?",
+    "ar": "كيف نستخدم فترة دون معالجة لاختبار الفرضيات؟",
+    "bn": "হস্তক্ষেপহীন সময় দিয়ে অনুমান কীভাবে পরীক্ষা করব?",
+    "id": "bagaimana memakai periode tanpa perlakuan untuk menguji hipotesis?",
+    "ur": "مفروضے جانچنے کے لیے بغیر مداخلت کی مدت کیسے استعمال کریں؟"
+  },
+  "teste de falsificação garante causalidade?": {
+    "es": "¿una prueba de falsificación garantiza causalidad?",
+    "fr": "un test de falsification garantit-il la causalité ?",
+    "zh": "证伪检验能保证因果关系吗？",
+    "hi": "क्या खंडन परीक्षण कारणता सुनिश्चित करता है?",
+    "ar": "هل يضمن اختبار التفنيد السببية؟",
+    "bn": "খণ্ডন পরীক্ষা কি কার্যকারণ নিশ্চিত করে?",
+    "id": "apakah uji falsifikasi menjamin kausalitas?",
+    "ur": "کیا تردیدی جانچ سببیت کی ضمانت ہے؟"
+  },
+  "como um controle negativo ajuda na identificação?": {
+    "es": "¿cómo ayuda un control negativo en la identificación?",
+    "fr": "comment un contrôle négatif aide-t-il à l’identification ?",
+    "zh": "阴性对照如何帮助识别？",
+    "hi": "नकारात्मक नियंत्रण पहचान में कैसे मदद करता है?",
+    "ar": "كيف يساعد الضابط السلبي في التحديد؟",
+    "bn": "ঋণাত্মক নিয়ন্ত্রণ শনাক্তকরণে কীভাবে সাহায্য করে?",
+    "id": "bagaimana kontrol negatif membantu identifikasi?",
+    "ur": "منفی کنٹرول شناخت میں کیسے مدد کرتا ہے؟"
+  },
+  "setores parecidos ajudam na transferência de conhecimento?": {
+    "es": "¿sectores similares ayudan a transferir conocimiento?",
+    "fr": "des secteurs similaires facilitent-ils le transfert de connaissances ?",
+    "zh": "相似行业有助于知识转移吗？",
+    "hi": "क्या समान क्षेत्र ज्ञान हस्तांतरण में मदद करते हैं?",
+    "ar": "هل تساعد القطاعات المتشابهة في نقل المعرفة؟",
+    "bn": "অনুরূপ খাত কি জ্ঞান হস্তান্তরে সাহায্য করে?",
+    "id": "apakah sektor serupa membantu transfer pengetahuan?",
+    "ur": "کیا مشابہ شعبے علم کی منتقلی میں مدد کرتے ہیں؟"
+  },
+  "diversificação relacionada e não relacionada": {
+    "es": "diversificación relacionada y no relacionada",
+    "fr": "diversification liée et non liée",
+    "zh": "相关与非相关多元化",
+    "hi": "संबंधित और असंबंधित विविधीकरण",
+    "ar": "التنويع المرتبط وغير المرتبط",
+    "bn": "সম্পর্কিত ও অসম্পর্কিত বৈচিত্র্যায়ন",
+    "id": "diversifikasi terkait dan tidak terkait",
+    "ur": "متعلقہ اور غیر متعلقہ تنوع"
+  },
+  "o que significa related variety na economia regional?": {
+    "es": "¿qué significa related variety en economía regional?",
+    "fr": "que signifie related variety en économie régionale ?",
+    "zh": "区域经济学中的相关多样性是什么意思？",
+    "hi": "क्षेत्रीय अर्थशास्त्र में related variety का क्या अर्थ है?",
+    "ar": "ماذا يعني التنوع المرتبط في الاقتصاد الإقليمي؟",
+    "bn": "আঞ্চলিক অর্থনীতিতে related variety-এর অর্থ কী?",
+    "id": "apa arti related variety dalam ekonomi regional?",
+    "ur": "علاقائی معاشیات میں related variety کا کیا مطلب ہے؟"
+  },
+  "atividades complementares tornam adaptação mais fácil?": {
+    "es": "¿actividades complementarias facilitan la adaptación?",
+    "fr": "des activités complémentaires facilitent-elles l’adaptation ?",
+    "zh": "互补活动使适应更容易吗？",
+    "hi": "क्या पूरक गतिविधियाँ अनुकूलन आसान बनाती हैं?",
+    "ar": "هل تسهل الأنشطة المتكاملة التكيف؟",
+    "bn": "পরিপূরক কার্যক্রম কি অভিযোজন সহজ করে?",
+    "id": "apakah kegiatan pelengkap memudahkan adaptasi?",
+    "ur": "کیا تکمیلی سرگرمیاں موافقت آسان بناتی ہیں؟"
+  },
+  "por que empresas se concentram numa região?": {
+    "es": "¿por qué las empresas se concentran en una región?",
+    "fr": "pourquoi les entreprises se concentrent-elles dans une région ?",
+    "zh": "企业为何集中在一个地区？",
+    "hi": "कंपनियाँ एक क्षेत्र में क्यों केंद्रित होती हैं?",
+    "ar": "لماذا تتركز الشركات في منطقة واحدة؟",
+    "bn": "প্রতিষ্ঠানগুলি একটি অঞ্চলে কেন্দ্রীভূত হয় কেন?",
+    "id": "mengapa perusahaan terkonsentrasi di satu wilayah?",
+    "ur": "کمپنیاں ایک علاقے میں کیوں مرتکز ہوتی ہیں؟"
+  },
+  "proximidade entre firmas pode aumentar produtividade?": {
+    "es": "¿la proximidad entre empresas puede aumentar la productividad?",
+    "fr": "la proximité entre entreprises peut-elle accroître la productivité ?",
+    "zh": "企业接近能提高生产率吗？",
+    "hi": "क्या कंपनियों की निकटता उत्पादकता बढ़ा सकती है?",
+    "ar": "هل يمكن لقرب الشركات زيادة الإنتاجية؟",
+    "bn": "প্রতিষ্ঠানের নৈকট্য কি উৎপাদনশীলতা বাড়ায়?",
+    "id": "apakah kedekatan antarperusahaan dapat meningkatkan produktivitas?",
+    "ur": "کیا کمپنیوں کی قربت پیداواریت بڑھا سکتی ہے؟"
+  },
+  "vantagens de um polo produtivo especializado": {
+    "es": "ventajas de un polo productivo especializado",
+    "fr": "avantages d’un pôle productif spécialisé",
+    "zh": "专业化生产集群的优势",
+    "hi": "विशिष्ट उत्पादन समूह के लाभ",
+    "ar": "مزايا تجمع إنتاجي متخصص",
+    "bn": "বিশেষায়িত উৎপাদন কেন্দ্রের সুবিধা",
+    "id": "keuntungan klaster produksi terspesialisasi",
+    "ur": "تخصص یافتہ پیداواری مرکز کے فوائد"
+  },
+  "mercado de trabalho compartilhado entre empresas": {
+    "es": "mercado laboral compartido entre empresas",
+    "fr": "marché du travail partagé entre entreprises",
+    "zh": "企业共享劳动力市场",
+    "hi": "कंपनियों के बीच साझा श्रम बाजार",
+    "ar": "سوق عمل مشتركة بين الشركات",
+    "bn": "প্রতিষ্ঠানের মধ্যে যৌথ শ্রমবাজার",
+    "id": "pasar tenaga kerja bersama antarperusahaan",
+    "ur": "کمپنیوں کے درمیان مشترکہ محنت کی منڈی"
+  },
+  "uma empresa dominante aparece no hhi setorial?": {
+    "es": "¿una empresa dominante aparece en el HHI sectorial?",
+    "fr": "une entreprise dominante apparaît-elle dans le HHI sectoriel ?",
+    "zh": "主导企业会体现在行业HHI中吗？",
+    "hi": "क्या प्रमुख कंपनी क्षेत्रीय HHI में दिखाई देती है?",
+    "ar": "هل تظهر شركة مهيمنة في HHI القطاعي؟",
+    "bn": "প্রধান প্রতিষ্ঠান কি খাতভিত্তিক HHI-তে ধরা পড়ে?",
+    "id": "apakah perusahaan dominan terlihat dalam HHI sektoral?",
+    "ur": "کیا غالب کمپنی شعبہ وار HHI میں دکھائی دیتی ہے؟"
+  },
+  "duas cidades com mesmo setor podem ter estruturas empresariais distintas?": {
+    "es": "¿dos ciudades con el mismo sector pueden tener estructuras empresariales distintas?",
+    "fr": "deux villes ayant le même secteur peuvent-elles avoir des structures d’entreprises distinctes ?",
+    "zh": "同一行业的两个城市可能有不同企业结构吗？",
+    "hi": "क्या समान क्षेत्र वाले दो नगरों की व्यावसायिक संरचनाएँ अलग हो सकती हैं?",
+    "ar": "هل يمكن لمدينتين في القطاع نفسه أن تختلفا في هيكل الشركات؟",
+    "bn": "একই খাতের দুই শহরের প্রতিষ্ঠান কাঠামো কি ভিন্ন হতে পারে?",
+    "id": "bisakah dua kota dengan sektor sama memiliki struktur perusahaan berbeda?",
+    "ur": "کیا ایک ہی شعبے والے دو شہروں کے کاروباری ڈھانچے مختلف ہو سکتے ہیں؟"
+  },
+  "risco de dependência de um empregador único": {
+    "es": "riesgo de dependencia de un único empleador",
+    "fr": "risque de dépendance à un employeur unique",
+    "zh": "依赖单一雇主的风险",
+    "hi": "एक नियोक्ता पर निर्भरता का जोखिम",
+    "ar": "مخاطر الاعتماد على رب عمل واحد",
+    "bn": "এক নিয়োগকর্তার ওপর নির্ভরতার ঝুঁকি",
+    "id": "risiko ketergantungan pada satu pemberi kerja",
+    "ur": "ایک آجر پر انحصار کا خطرہ"
+  },
+  "concentração por firma é igual a concentração por cnae?": {
+    "es": "¿la concentración por empresa equivale a la concentración por CNAE?",
+    "fr": "la concentration par entreprise équivaut-elle à la concentration par CNAE ?",
+    "zh": "企业集中度等于CNAE行业集中度吗？",
+    "hi": "क्या कंपनी संकेंद्रण CNAE संकेंद्रण के समान है?",
+    "ar": "هل التركز حسب الشركة يساوي التركز حسب CNAE؟",
+    "bn": "প্রতিষ্ঠানভিত্তিক কেন্দ্রীভবন কি CNAE-ভিত্তিক কেন্দ্রীভবনের সমান?",
+    "id": "apakah konsentrasi perusahaan sama dengan konsentrasi CNAE?",
+    "ur": "کیا کمپنیوں کا ارتکاز CNAE ارتکاز کے برابر ہے؟"
+  },
+  "fornecedores locais podem transmitir choques?": {
+    "es": "¿proveedores locales pueden transmitir choques?",
+    "fr": "les fournisseurs locaux peuvent-ils transmettre des chocs ?",
+    "zh": "本地供应商能传导冲击吗？",
+    "hi": "क्या स्थानीय आपूर्तिकर्ता आघात संचारित कर सकते हैं?",
+    "ar": "هل يمكن للموردين المحليين نقل الصدمات؟",
+    "bn": "স্থানীয় সরবরাহকারীরা কি অভিঘাত সঞ্চার করতে পারে?",
+    "id": "bisakah pemasok lokal menyalurkan guncangan?",
+    "ur": "کیا مقامی سپلائرز جھٹکے منتقل کر سکتے ہیں؟"
+  },
+  "efeitos indiretos de uma indústria na cidade": {
+    "es": "efectos indirectos de una industria en la ciudad",
+    "fr": "effets indirects d’une industrie sur la ville",
+    "zh": "产业对城市的间接影响",
+    "hi": "नगर पर उद्योग के अप्रत्यक्ष प्रभाव",
+    "ar": "الآثار غير المباشرة لصناعة في المدينة",
+    "bn": "শহরে শিল্পের পরোক্ষ প্রভাব",
+    "id": "dampak tidak langsung industri pada kota",
+    "ur": "شہر پر صنعت کے بالواسطہ اثرات"
+  },
+  "cadeia produtiva e fragilidade municipal": {
+    "es": "cadena productiva y fragilidad municipal",
+    "fr": "chaîne productive et fragilité municipale",
+    "zh": "生产链与市镇脆弱性",
+    "hi": "उत्पादन शृंखला और नगरपालिका भेद्यता",
+    "ar": "سلسلة الإنتاج والهشاشة البلدية",
+    "bn": "উৎপাদন শৃঙ্খল ও পৌর ভঙ্গুরতা",
+    "id": "rantai produksi dan kerentanan munisipal",
+    "ur": "پیداواری زنجیر اور بلدیاتی کمزوری"
+  },
+  "compras entre setores ajudam a interpretar vulnerabilidade?": {
+    "es": "¿las compras entre sectores ayudan a interpretar la vulnerabilidad?",
+    "fr": "les achats entre secteurs aident-ils à interpréter la vulnérabilité ?",
+    "zh": "行业间采购有助于解读脆弱性吗？",
+    "hi": "क्या क्षेत्रों के बीच खरीद भेद्यता समझने में मदद करती है?",
+    "ar": "هل تساعد المشتريات بين القطاعات في تفسير الهشاشة؟",
+    "bn": "খাতগুলির মধ্যে ক্রয় কি ভঙ্গুরতা বুঝতে সাহায্য করে?",
+    "id": "apakah pembelian antarsektor membantu menafsirkan kerentanan?",
+    "ur": "کیا شعبوں کے درمیان خریداری کمزوری سمجھنے میں مدد کرتی ہے؟"
+  },
+  "transferências amortecem choques locais?": {
+    "es": "¿las transferencias amortiguan choques locales?",
+    "fr": "les transferts amortissent-ils les chocs locaux ?",
+    "zh": "转移支付能缓冲地方冲击吗？",
+    "hi": "क्या हस्तांतरण स्थानीय आघात कम करते हैं?",
+    "ar": "هل تخفف التحويلات الصدمات المحلية؟",
+    "bn": "স্থানান্তর কি স্থানীয় অভিঘাত প্রশমিত করে?",
+    "id": "apakah transfer meredam guncangan lokal?",
+    "ur": "کیا منتقلیاں مقامی جھٹکوں کو کم کرتی ہیں؟"
+  },
+  "receitas intergovernamentais podem proteger uma prefeitura?": {
+    "es": "¿los ingresos intergubernamentales pueden proteger a un gobierno municipal?",
+    "fr": "les recettes intergouvernementales peuvent-elles protéger une municipalité ?",
+    "zh": "政府间收入可以保护市政府吗？",
+    "hi": "क्या अंतर-सरकारी राजस्व नगरपालिका सरकार की रक्षा कर सकता है?",
+    "ar": "هل يمكن للإيرادات بين الحكومات حماية البلدية؟",
+    "bn": "আন্তঃসরকারি রাজস্ব কি পৌর সরকারকে সুরক্ষা দিতে পারে?",
+    "id": "bisakah pendapatan antarpemerintah melindungi pemerintah kota?",
+    "ur": "کیا بین الحکومتی آمدن بلدیاتی حکومت کو تحفظ دے سکتی ہے؟"
+  },
+  "fpm pode reduzir volatilidade fiscal?": {
+    "es": "¿FPM puede reducir la volatilidad fiscal?",
+    "fr": "le FPM peut-il réduire la volatilité budgétaire ?",
+    "zh": "FPM能降低财政波动吗？",
+    "hi": "क्या FPM राजकोषीय अस्थिरता घटा सकता है?",
+    "ar": "هل يمكن لـ FPM تقليل التقلب المالي؟",
+    "bn": "FPM কি রাজস্ব অস্থিরতা কমাতে পারে?",
+    "id": "bisakah FPM mengurangi volatilitas fiskal?",
+    "ur": "کیا FPM مالیاتی اتار چڑھاؤ کم کر سکتا ہے؟"
+  },
+  "dependência fiscal significa risco de perda imediata de receita?": {
+    "es": "¿la dependencia fiscal significa riesgo de pérdida inmediata de ingresos?",
+    "fr": "la dépendance budgétaire signifie-t-elle un risque de perte immédiate de recettes ?",
+    "zh": "财政依赖意味着立即损失收入的风险吗？",
+    "hi": "क्या राजकोषीय निर्भरता तत्काल राजस्व हानि का जोखिम है?",
+    "ar": "هل يعني الاعتماد المالي خطر فقدان الإيرادات فوراً؟",
+    "bn": "রাজস্ব নির্ভরতা কি অবিলম্বে রাজস্ব ক্ষতির ঝুঁকি বোঝায়?",
+    "id": "apakah ketergantungan fiskal berarti risiko kehilangan pendapatan segera?",
+    "ur": "کیا مالیاتی انحصار کا مطلب فوری آمدن کھونے کا خطرہ ہے؟"
+  },
+  "arrecadar pouco prova falta de esforço da prefeitura?": {
+    "es": "¿recaudar poco prueba falta de esfuerzo municipal?",
+    "fr": "de faibles recettes prouvent-elles un manque d’effort municipal ?",
+    "zh": "征收额低能证明市政府缺乏努力吗？",
+    "hi": "क्या कम कर संग्रह नगरपालिका के प्रयास की कमी साबित करता है?",
+    "ar": "هل يثبت انخفاض التحصيل ضعف جهد البلدية؟",
+    "bn": "কম কর আদায় কি পৌরসভার প্রচেষ্টার অভাব প্রমাণ করে?",
+    "id": "apakah penerimaan pajak rendah membuktikan kurangnya upaya pemerintah kota?",
+    "ur": "کیا کم ٹیکس وصولی بلدیہ کی کوشش کی کمی ثابت کرتی ہے؟"
+  },
+  "potencial de arrecadação é igual à receita observada?": {
+    "es": "¿el potencial de recaudación equivale a los ingresos observados?",
+    "fr": "le potentiel de recettes équivaut-il aux recettes observées ?",
+    "zh": "收入征收潜力等于实际收入吗？",
+    "hi": "क्या राजस्व संग्रह क्षमता प्रेक्षित राजस्व के बराबर है?",
+    "ar": "هل إمكانات التحصيل تساوي الإيرادات المرصودة؟",
+    "bn": "আদায়ের সম্ভাবনা কি পর্যবেক্ষিত রাজস্বের সমান?",
+    "id": "apakah potensi penerimaan sama dengan pendapatan teramati?",
+    "ur": "کیا وصولی کی صلاحیت مشاہدہ شدہ آمدن کے برابر ہے؟"
+  },
+  "base tributária pequena limita autonomia?": {
+    "es": "¿una base tributaria pequeña limita la autonomía?",
+    "fr": "une petite assiette fiscale limite-t-elle l’autonomie ?",
+    "zh": "小税基限制自主权吗？",
+    "hi": "क्या छोटा कर आधार स्वायत्तता सीमित करता है?",
+    "ar": "هل تحد القاعدة الضريبية الصغيرة من الاستقلال؟",
+    "bn": "ছোট করভিত্তি কি স্বায়ত্তশাসন সীমিত করে?",
+    "id": "apakah basis pajak kecil membatasi otonomi?",
+    "ur": "کیا چھوٹی ٹیکس بنیاد خودمختاری محدود کرتی ہے؟"
+  },
+  "como separar capacidade de arrecadar de esforço fiscal?": {
+    "es": "¿cómo separar capacidad de recaudación de esfuerzo fiscal?",
+    "fr": "comment distinguer capacité de recettes et effort fiscal ?",
+    "zh": "如何区分征收能力与财政努力？",
+    "hi": "राजस्व क्षमता को राजकोषीय प्रयास से कैसे अलग करें?",
+    "ar": "كيف نفصل قدرة التحصيل عن الجهد المالي؟",
+    "bn": "আদায়ের সক্ষমতা ও রাজস্ব প্রচেষ্টা কীভাবে আলাদা করব?",
+    "id": "bagaimana membedakan kapasitas penerimaan dan upaya fiskal?",
+    "ur": "وصولی کی صلاحیت اور مالیاتی کوشش کیسے الگ کریں؟"
+  },
+  "escore fiscal informa caixa disponível?": {
+    "es": "¿la puntuación fiscal indica caja disponible?",
+    "fr": "le score budgétaire indique-t-il la trésorerie disponible ?",
+    "zh": "财政得分表明可用现金吗？",
+    "hi": "क्या राजकोषीय स्कोर उपलब्ध नकदी बताता है?",
+    "ar": "هل تشير الدرجة المالية إلى النقد المتاح؟",
+    "bn": "রাজস্ব স্কোর কি উপলব্ধ নগদ জানায়?",
+    "id": "apakah skor fiskal menunjukkan kas tersedia?",
+    "ur": "کیا مالیاتی اسکور دستیاب نقدی بتاتا ہے؟"
+  },
+  "ff indica dívida de curto prazo?": {
+    "es": "¿FF indica deuda a corto plazo?",
+    "fr": "FF indique-t-elle la dette à court terme ?",
+    "zh": "FF反映短期债务吗？",
+    "hi": "क्या FF अल्पकालिक ऋण बताता है?",
+    "ar": "هل يشير FF إلى الدين قصير الأجل؟",
+    "bn": "FF কি স্বল্পমেয়াদি ঋণ নির্দেশ করে?",
+    "id": "apakah FF menunjukkan utang jangka pendek?",
+    "ur": "کیا FF قلیل مدتی قرض بتاتا ہے؟"
+  },
+  "vulnerabilidade estrutural e solvência são iguais?": {
+    "es": "¿vulnerabilidad estructural y solvencia son iguales?",
+    "fr": "vulnérabilité structurelle et solvabilité sont-elles identiques ?",
+    "zh": "结构性脆弱性与偿付能力相同吗？",
+    "hi": "क्या संरचनात्मक भेद्यता और शोधन क्षमता समान हैं?",
+    "ar": "هل الهشاشة الهيكلية والملاءة المالية متماثلتان؟",
+    "bn": "কাঠামোগত ভঙ্গুরতা ও পরিশোধক্ষমতা কি একই?",
+    "id": "apakah kerentanan struktural dan solvabilitas sama?",
+    "ur": "کیا ساختی کمزوری اور ادائیگی کی صلاحیت ایک ہیں؟"
+  },
+  "posso inferir capacidade de pagar servidores pela ff?": {
+    "es": "¿puedo inferir la capacidad de pagar empleados públicos mediante FF?",
+    "fr": "puis-je déduire de FF la capacité à payer les agents publics ?",
+    "zh": "能从FF推断支付公职人员薪资的能力吗？",
+    "hi": "क्या FF से सरकारी कर्मचारियों को भुगतान की क्षमता अनुमानित कर सकता हूँ?",
+    "ar": "هل يمكن استنتاج القدرة على دفع أجور الموظفين العموميين من FF؟",
+    "bn": "FF থেকে সরকারি কর্মীদের বেতন দেওয়ার ক্ষমতা অনুমান করতে পারি কি?",
+    "id": "bisakah menyimpulkan kemampuan membayar pegawai publik dari FF?",
+    "ur": "کیا FF سے سرکاری ملازمین کو تنخواہ دینے کی صلاحیت اخذ کر سکتا ہوں؟"
+  }
+});
