@@ -12198,3 +12198,1059 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "Saquarema کی فی کس GDP"
   }
 });
+
+// Localized defense aliases B21–B50.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "luiziana e choque climatico": [
+    "Luiziana and climate shock",
+    "Luiziana e choque climático"
+  ],
+  "agropecuaria luiziana": [
+    "agriculture and livestock in Luiziana",
+    "agropecuária de Luiziana"
+  ],
+  "medida direta ou aproximada": [
+    "direct or proxy measure",
+    "medida directa ou aproximada"
+  ],
+  "iveem mede diretamente vulnerabilidade": [
+    "does IVEEM directly measure vulnerability",
+    "IVEEM mede directamente a vulnerabilidade"
+  ],
+  "transicao rais esocial": [
+    "RAIS eSocial transition",
+    "transição RAIS eSocial"
+  ],
+  "quebra da rais": [
+    "RAIS series break",
+    "ruptura da RAIS"
+  ],
+  "mudanca rais esocial": [
+    "RAIS eSocial change",
+    "alteração RAIS eSocial"
+  ],
+  "ruptura contabil de 2018": [
+    "2018 accounting break",
+    "ruptura contabilística de 2018"
+  ],
+  "queda do indice e ruptura fiscal": [
+    "index decline and fiscal break",
+    "queda do índice e ruptura fiscal"
+  ],
+  "por que usar rais": [
+    "why use RAIS",
+    "porque utilizar a RAIS"
+  ],
+  "rais e informalidade": [
+    "RAIS and informality",
+    "RAIS e informalidade"
+  ],
+  "bsof e eci": [
+    "BSOF and ECI",
+    "BSOF e ECI"
+  ],
+  "bsof e complexidade economica": [
+    "BSOF and economic complexity",
+    "BSOF e complexidade económica"
+  ],
+  "por que nao usar eci": [
+    "why not use ECI",
+    "porque não utilizar o ECI"
+  ],
+  "por que nao usar indice de complexidade economica": [
+    "why not use the economic complexity index",
+    "porque não utilizar o índice de complexidade económica"
+  ],
+  "transferencias e ma gestao": [
+    "transfers and poor management",
+    "transferências e má gestão"
+  ],
+  "dependencia de transferencias e ma gestao": [
+    "transfer dependence and poor management",
+    "dependência de transferências e má gestão"
+  ],
+  "dimensao institucional": [
+    "institutional dimension",
+    "dimensão institucional"
+  ],
+  "por que nao incluir instituicoes": [
+    "why not include institutions",
+    "porque não incluir instituições"
+  ],
+  "p hacking": [
+    "p hacking",
+    "p hacking"
+  ],
+  "p-hacking": [
+    "p-hacking",
+    "p-hacking"
+  ],
+  "logit depois do resultado nulo": [
+    "logit after the null result",
+    "logit após o resultado nulo"
+  ],
+  "queda do hhi sem melhora": [
+    "HHI decline without improvement",
+    "queda do HHI sem melhoria"
+  ],
+  "hhi cai por perda de empregos": [
+    "HHI falls due to job losses",
+    "HHI desce por perda de empregos"
+  ],
+  "confiabilidade do ranking": [
+    "ranking reliability",
+    "fiabilidade da classificação"
+  ],
+  "incerteza do ranking": [
+    "ranking uncertainty",
+    "incerteza da classificação"
+  ],
+  "sensibilidade das posicoes": [
+    "sensitivity of ranks",
+    "sensibilidade das posições"
+  ],
+  "emprego nao e pib": [
+    "employment is not GDP",
+    "emprego não é PIB"
+  ],
+  "concentracao do pib e emprego": [
+    "GDP and employment concentration",
+    "concentração do PIB e do emprego"
+  ],
+  "porte municipal": [
+    "municipality size",
+    "dimensão do município"
+  ],
+  "tamanho do municipio influencia": [
+    "does municipality size matter",
+    "a dimensão do município influencia"
+  ],
+  "validade externa": [
+    "external validity",
+    "validade externa"
+  ],
+  "generalizacao dos resultados": [
+    "generalization of results",
+    "generalização dos resultados"
+  ],
+  "outros estados": [
+    "other states",
+    "outros estados"
+  ],
+  "justificativa da cp": [
+    "justification for CP",
+    "justificação da CP"
+  ],
+  "por que incluir cp": [
+    "why include CP",
+    "porque incluir a CP"
+  ],
+  "autonomia tributaria e transferencias": [
+    "tax autonomy and transfers",
+    "autonomia tributária e transferências"
+  ],
+  "transferencias estaveis": [
+    "stable transfers",
+    "transferências estáveis"
+  ],
+  "por que incluir ff": [
+    "why include FF",
+    "porque incluir a FF"
+  ],
+  "justificativa da ff": [
+    "justification for FF",
+    "justificação da FF"
+  ],
+  "hhi e covariancia": [
+    "HHI and covariance",
+    "HHI e covariância"
+  ],
+  "hhi e choques conjuntos": [
+    "HHI and joint shocks",
+    "HHI e choques conjuntos"
+  ],
+  "hhi ignora covariancia dos choques": [
+    "HHI ignores shock covariance",
+    "HHI ignora a covariância dos choques"
+  ],
+  "limites administrativos": [
+    "administrative boundaries",
+    "limites administrativos"
+  ],
+  "deslocamento de trabalhadores": [
+    "worker commuting",
+    "deslocação de trabalhadores"
+  ],
+  "pca e pesos iguais": [
+    "PCA and equal weights",
+    "PCA e pesos iguais"
+  ],
+  "ponderacao por pca": [
+    "PCA weighting",
+    "ponderação por PCA"
+  ],
+  "entropia de shannon e pca": [
+    "Shannon entropy and PCA",
+    "entropia de Shannon e PCA"
+  ],
+  "Por que a especificação principal não é PCA?": [
+    "Why is PCA not the main specification?",
+    "Porque não é PCA a especificação principal?"
+  ],
+  "pearson e spearman": [
+    "Pearson and Spearman",
+    "Pearson e Spearman"
+  ],
+  "diferenca pearson spearman": [
+    "difference between Pearson and Spearman",
+    "diferença entre Pearson e Spearman"
+  ],
+  "peso igual e influencia diferente": [
+    "equal weights and different influence",
+    "peso igual e influência diferente"
+  ],
+  "contribuicao para a variancia": [
+    "contribution to variance",
+    "contribuição para a variância"
+  ],
+  "pesos iguais mas contribuicoes diferentes": [
+    "equal weights but different contributions",
+    "pesos iguais mas contribuições diferentes"
+  ],
+  "Se os quatro componentes recebem peso de 25%, por que CP e DEXT parecem influenciar mais o IVEEM? Os pesos são realmente iguais?": [
+    "If the four components receive 25% weight each, why do CP and DEXT seem to influence IVEEM more? Are the weights really equal?",
+    "Se os quatro componentes recebem peso de 25%, porque parecem a CP e a DEXT influenciar mais o IVEEM? Os pesos são realmente iguais?"
+  ],
+  "validacao com a mesma rais": [
+    "validation using the same RAIS",
+    "validação com a mesma RAIS"
+  ],
+  "dados compartilhados na validacao": [
+    "shared data in validation",
+    "dados partilhados na validação"
+  ],
+  "normalizacao com informacao futura": [
+    "normalization using future information",
+    "normalização com informação futura"
+  ],
+  "look ahead bias": [
+    "look-ahead bias",
+    "viés de antecipação"
+  ],
+  "min max anos futuros": [
+    "min-max future years",
+    "min-max anos futuros"
+  ],
+  "limiares de 5 e 10": [
+    "thresholds of 5 and 10",
+    "limiares de 5 e 10"
+  ],
+  "por que 5% e 10%": [
+    "why 5% and 10%",
+    "porquê 5% e 10%"
+  ],
+  "cortes de 5 e 10": [
+    "cutoffs of 5 and 10",
+    "cortes de 5 e 10"
+  ],
+  "qualquer contracao robusta": [
+    "any contraction robust",
+    "qualquer contracção robusta"
+  ],
+  "robustez do limiar zero": [
+    "robustness of the zero threshold",
+    "robustez do limiar zero"
+  ],
+  "O limiar de qualquer contração é realmente robusto?": [
+    "Is the any-contraction threshold really robust?",
+    "O limiar de qualquer contracção é realmente robusto?"
+  ],
+  "validacao loso": [
+    "LOSO validation",
+    "validação LOSO"
+  ],
+  "leave one shock out": [
+    "leave one shock out",
+    "leave one shock out"
+  ],
+  "loso fora da amostra": [
+    "LOSO out of sample",
+    "LOSO fora da amostra"
+  ],
+  "Como funciona o leave-one-shock-out?": [
+    "How does leave-one-shock-out work?",
+    "Como funciona o leave-one-shock-out?"
+  ],
+  "placebo 2017 2019": [
+    "placebo 2017 2019",
+    "placebo 2017 2019"
+  ],
+  "placebo tambem da sinal": [
+    "placebo also shows a signal",
+    "placebo também dá sinal"
+  ],
+  "tendencia previa de queda": [
+    "pre-existing downward trend",
+    "tendência prévia de queda"
+  ],
+  "volatilidade municipios pequenos": [
+    "volatility in small municipalities",
+    "volatilidade dos pequenos municípios"
+  ],
+  "O IVEEM pode estar apenas captando tendência de queda ou volatilidade de municípios pequenos?": [
+    "Could IVEEM merely capture a downward trend or volatility in small municipalities?",
+    "Pode o IVEEM estar apenas a captar uma tendência de queda ou volatilidade de pequenos municípios?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "luiziana e choque climatico": {
+    "es": "Luiziana y choque climático",
+    "fr": "Luiziana et choc climatique",
+    "zh": "Luiziana与气候冲击",
+    "hi": "Luiziana और जलवायु आघात",
+    "ar": "Luiziana والصدمة المناخية",
+    "bn": "Luiziana ও জলবায়ু অভিঘাত",
+    "id": "Luiziana dan guncangan iklim",
+    "ur": "Luiziana اور موسمی جھٹکا"
+  },
+  "agropecuaria luiziana": {
+    "es": "agropecuaria de Luiziana",
+    "fr": "agriculture et élevage à Luiziana",
+    "zh": "Luiziana农牧业",
+    "hi": "Luiziana में कृषि और पशुपालन",
+    "ar": "الزراعة والثروة الحيوانية في Luiziana",
+    "bn": "Luiziana-র কৃষি ও পশুপালন",
+    "id": "pertanian dan peternakan Luiziana",
+    "ur": "Luiziana میں زراعت اور مویشی"
+  },
+  "medida direta ou aproximada": {
+    "es": "medida directa o aproximada",
+    "fr": "mesure directe ou indirecte",
+    "zh": "直接或代理度量",
+    "hi": "प्रत्यक्ष या परोक्ष माप",
+    "ar": "مقياس مباشر أو تقريبي",
+    "bn": "প্রত্যক্ষ বা পরোক্ষ পরিমাপ",
+    "id": "ukuran langsung atau proksi",
+    "ur": "براہ راست یا بالواسطہ پیمانہ"
+  },
+  "iveem mede diretamente vulnerabilidade": {
+    "es": "IVEEM mide directamente la vulnerabilidad",
+    "fr": "l’IVEEM mesure-t-il directement la vulnérabilité",
+    "zh": "IVEEM直接衡量脆弱性吗",
+    "hi": "क्या IVEEM सीधे भेद्यता मापता है",
+    "ar": "هل يقيس IVEEM الهشاشة مباشرة",
+    "bn": "IVEEM কি সরাসরি ভঙ্গুরতা মাপে",
+    "id": "apakah IVEEM mengukur kerentanan langsung",
+    "ur": "کیا IVEEM براہ راست کمزوری ناپتا ہے"
+  },
+  "transicao rais esocial": {
+    "es": "transición RAIS eSocial",
+    "fr": "transition RAIS eSocial",
+    "zh": "RAIS eSocial转换",
+    "hi": "RAIS eSocial संक्रमण",
+    "ar": "انتقال RAIS eSocial",
+    "bn": "RAIS eSocial রূপান্তর",
+    "id": "transisi RAIS eSocial",
+    "ur": "RAIS eSocial منتقلی"
+  },
+  "quebra da rais": {
+    "es": "ruptura de RAIS",
+    "fr": "rupture de série RAIS",
+    "zh": "RAIS序列断点",
+    "hi": "RAIS श्रृंखला विच्छेद",
+    "ar": "انقطاع سلسلة RAIS",
+    "bn": "RAIS ধারাবাহিকতা বিচ্ছেদ",
+    "id": "putus seri RAIS",
+    "ur": "RAIS سلسلے کا انقطاع"
+  },
+  "mudanca rais esocial": {
+    "es": "cambio RAIS eSocial",
+    "fr": "changement RAIS eSocial",
+    "zh": "RAIS eSocial变化",
+    "hi": "RAIS eSocial बदलाव",
+    "ar": "تغير RAIS eSocial",
+    "bn": "RAIS eSocial পরিবর্তন",
+    "id": "perubahan RAIS eSocial",
+    "ur": "RAIS eSocial تبدیلی"
+  },
+  "ruptura contabil de 2018": {
+    "es": "ruptura contable de 2018",
+    "fr": "rupture comptable de 2018",
+    "zh": "2018年会计断点",
+    "hi": "2018 का लेखांकन विच्छेद",
+    "ar": "الانقطاع المحاسبي لعام 2018",
+    "bn": "2018 সালের হিসাবরক্ষণ বিচ্ছেদ",
+    "id": "putus seri akuntansi 2018",
+    "ur": "2018 کا حسابی انقطاع"
+  },
+  "queda do indice e ruptura fiscal": {
+    "es": "caída del índice y ruptura fiscal",
+    "fr": "baisse de l’indice et rupture budgétaire",
+    "zh": "指数下降与财政断点",
+    "hi": "सूचकांक की गिरावट और राजकोषीय विच्छेद",
+    "ar": "انخفاض المؤشر والانقطاع المالي",
+    "bn": "সূচকের পতন ও রাজস্ব বিচ্ছেদ",
+    "id": "penurunan indeks dan putus seri fiskal",
+    "ur": "اشاریے میں کمی اور مالیاتی انقطاع"
+  },
+  "por que usar rais": {
+    "es": "por qué usar RAIS",
+    "fr": "pourquoi utiliser RAIS",
+    "zh": "为何使用RAIS",
+    "hi": "RAIS क्यों उपयोग करें",
+    "ar": "لماذا استخدام RAIS",
+    "bn": "RAIS কেন ব্যবহার",
+    "id": "mengapa memakai RAIS",
+    "ur": "RAIS کیوں استعمال کریں"
+  },
+  "rais e informalidade": {
+    "es": "RAIS e informalidad",
+    "fr": "RAIS et informalité",
+    "zh": "RAIS与非正规就业",
+    "hi": "RAIS और अनौपचारिकता",
+    "ar": "RAIS والقطاع غير الرسمي",
+    "bn": "RAIS ও অনানুষ্ঠানিকতা",
+    "id": "RAIS dan informalitas",
+    "ur": "RAIS اور غیر رسمی معیشت"
+  },
+  "bsof e eci": {
+    "es": "BSOF y ECI",
+    "fr": "BSOF et ECI",
+    "zh": "BSOF与ECI",
+    "hi": "BSOF और ECI",
+    "ar": "BSOF وECI",
+    "bn": "BSOF ও ECI",
+    "id": "BSOF dan ECI",
+    "ur": "BSOF اور ECI"
+  },
+  "bsof e complexidade economica": {
+    "es": "BSOF y complejidad económica",
+    "fr": "BSOF et complexité économique",
+    "zh": "BSOF与经济复杂度",
+    "hi": "BSOF और आर्थिक जटिलता",
+    "ar": "BSOF والتعقيد الاقتصادي",
+    "bn": "BSOF ও অর্থনৈতিক জটিলতা",
+    "id": "BSOF dan kompleksitas ekonomi",
+    "ur": "BSOF اور معاشی پیچیدگی"
+  },
+  "por que nao usar eci": {
+    "es": "por qué no usar ECI",
+    "fr": "pourquoi ne pas utiliser ECI",
+    "zh": "为何不使用ECI",
+    "hi": "ECI क्यों नहीं उपयोग करें",
+    "ar": "لماذا لا نستخدم ECI",
+    "bn": "ECI কেন ব্যবহার নয়",
+    "id": "mengapa tidak memakai ECI",
+    "ur": "ECI کیوں نہ استعمال کریں"
+  },
+  "por que nao usar indice de complexidade economica": {
+    "es": "por qué no usar el índice de complejidad económica",
+    "fr": "pourquoi ne pas utiliser l’indice de complexité économique",
+    "zh": "为何不使用经济复杂度指数",
+    "hi": "आर्थिक जटिलता सूचकांक क्यों नहीं",
+    "ar": "لماذا لا نستخدم مؤشر التعقيد الاقتصادي",
+    "bn": "অর্থনৈতিক জটিলতা সূচক কেন নয়",
+    "id": "mengapa tidak memakai indeks kompleksitas ekonomi",
+    "ur": "معاشی پیچیدگی کا اشاریہ کیوں نہیں"
+  },
+  "transferencias e ma gestao": {
+    "es": "transferencias y mala gestión",
+    "fr": "transferts et mauvaise gestion",
+    "zh": "转移支付与管理不善",
+    "hi": "हस्तांतरण और खराब प्रबंधन",
+    "ar": "التحويلات وسوء الإدارة",
+    "bn": "স্থানান্তর ও দুর্বল ব্যবস্থাপনা",
+    "id": "transfer dan pengelolaan buruk",
+    "ur": "منتقلیاں اور بدانتظامی"
+  },
+  "dependencia de transferencias e ma gestao": {
+    "es": "dependencia de transferencias y mala gestión",
+    "fr": "dépendance aux transferts et mauvaise gestion",
+    "zh": "转移支付依赖与管理不善",
+    "hi": "हस्तांतरण पर निर्भरता और खराब प्रबंधन",
+    "ar": "الاعتماد على التحويلات وسوء الإدارة",
+    "bn": "স্থানান্তর নির্ভরতা ও দুর্বল ব্যবস্থাপনা",
+    "id": "ketergantungan transfer dan pengelolaan buruk",
+    "ur": "منتقلیوں پر انحصار اور بدانتظامی"
+  },
+  "dimensao institucional": {
+    "es": "dimensión institucional",
+    "fr": "dimension institutionnelle",
+    "zh": "制度维度",
+    "hi": "संस्थागत आयाम",
+    "ar": "البعد المؤسسي",
+    "bn": "প্রাতিষ্ঠানিক মাত্রা",
+    "id": "dimensi kelembagaan",
+    "ur": "ادارہ جاتی بُعد"
+  },
+  "por que nao incluir instituicoes": {
+    "es": "por qué no incluir instituciones",
+    "fr": "pourquoi ne pas inclure les institutions",
+    "zh": "为何不纳入制度",
+    "hi": "संस्थाएँ क्यों नहीं शामिल करें",
+    "ar": "لماذا لا ندرج المؤسسات",
+    "bn": "প্রতিষ্ঠান কেন অন্তর্ভুক্ত নয়",
+    "id": "mengapa tidak memasukkan institusi",
+    "ur": "ادارے کیوں نہ شامل کریں"
+  },
+  "p hacking": {
+    "es": "p hacking",
+    "fr": "p hacking",
+    "zh": "p值操纵",
+    "hi": "p hacking",
+    "ar": "p hacking",
+    "bn": "p hacking",
+    "id": "p hacking",
+    "ur": "p hacking"
+  },
+  "p-hacking": {
+    "es": "p-hacking",
+    "fr": "p-hacking",
+    "zh": "p-hacking",
+    "hi": "p-hacking",
+    "ar": "p-hacking",
+    "bn": "p-hacking",
+    "id": "p-hacking",
+    "ur": "p-hacking"
+  },
+  "logit depois do resultado nulo": {
+    "es": "logit después del resultado nulo",
+    "fr": "logit après le résultat nul",
+    "zh": "零结果之后的logit",
+    "hi": "शून्य परिणाम के बाद logit",
+    "ar": "logit بعد النتيجة الصفرية",
+    "bn": "শূন্য ফলের পর logit",
+    "id": "logit setelah hasil nol",
+    "ur": "صفر نتیجے کے بعد logit"
+  },
+  "queda do hhi sem melhora": {
+    "es": "caída del HHI sin mejora",
+    "fr": "baisse du HHI sans amélioration",
+    "zh": "HHI下降但无改善",
+    "hi": "बिना सुधार HHI में गिरावट",
+    "ar": "انخفاض HHI دون تحسن",
+    "bn": "উন্নতি ছাড়া HHI পতন",
+    "id": "penurunan HHI tanpa perbaikan",
+    "ur": "بغیر بہتری HHI میں کمی"
+  },
+  "hhi cai por perda de empregos": {
+    "es": "HHI cae por pérdida de empleo",
+    "fr": "HHI baisse à cause des pertes d’emploi",
+    "zh": "HHI因就业损失而下降",
+    "hi": "रोजगार हानि से HHI गिरता है",
+    "ar": "ينخفض HHI بسبب فقدان الوظائف",
+    "bn": "চাকরি হারানোর কারণে HHI কমে",
+    "id": "HHI turun karena kehilangan pekerjaan",
+    "ur": "روزگار کے نقصان سے HHI گرتا ہے"
+  },
+  "confiabilidade do ranking": {
+    "es": "fiabilidad de la clasificación",
+    "fr": "fiabilité du classement",
+    "zh": "排名可靠性",
+    "hi": "रैंकिंग की विश्वसनीयता",
+    "ar": "موثوقية الترتيب",
+    "bn": "র‌্যাঙ্কিংয়ের নির্ভরযোগ্যতা",
+    "id": "keandalan peringkat",
+    "ur": "درجہ بندی کی معتبریت"
+  },
+  "incerteza do ranking": {
+    "es": "incertidumbre de la clasificación",
+    "fr": "incertitude du classement",
+    "zh": "排名不确定性",
+    "hi": "रैंकिंग की अनिश्चितता",
+    "ar": "عدم يقين الترتيب",
+    "bn": "র‌্যাঙ্কিংয়ের অনিশ্চয়তা",
+    "id": "ketidakpastian peringkat",
+    "ur": "درجہ بندی کی غیر یقینی"
+  },
+  "sensibilidade das posicoes": {
+    "es": "sensibilidad de las posiciones",
+    "fr": "sensibilité des positions",
+    "zh": "排名敏感性",
+    "hi": "स्थानों की संवेदनशीलता",
+    "ar": "حساسية المراتب",
+    "bn": "অবস্থানের সংবেদনশীলতা",
+    "id": "sensitivitas posisi",
+    "ur": "درجوں کی حساسیت"
+  },
+  "emprego nao e pib": {
+    "es": "empleo no es PIB",
+    "fr": "l’emploi n’est pas le PIB",
+    "zh": "就业不等于GDP",
+    "hi": "रोजगार GDP नहीं है",
+    "ar": "العمالة ليست الناتج المحلي الإجمالي",
+    "bn": "কর্মসংস্থান GDP নয়",
+    "id": "pekerjaan bukan PDB",
+    "ur": "روزگار GDP نہیں"
+  },
+  "concentracao do pib e emprego": {
+    "es": "concentración del PIB y del empleo",
+    "fr": "concentration du PIB et de l’emploi",
+    "zh": "GDP与就业集中度",
+    "hi": "GDP और रोजगार संकेंद्रण",
+    "ar": "تركز الناتج المحلي والعمالة",
+    "bn": "GDP ও কর্মসংস্থান কেন্দ্রীভবন",
+    "id": "konsentrasi PDB dan pekerjaan",
+    "ur": "GDP اور روزگار کا ارتکاز"
+  },
+  "porte municipal": {
+    "es": "tamaño municipal",
+    "fr": "taille de la commune",
+    "zh": "市镇规模",
+    "hi": "नगरपालिका का आकार",
+    "ar": "حجم البلدية",
+    "bn": "পৌরসভার আকার",
+    "id": "ukuran munisipalitas",
+    "ur": "بلدیہ کا حجم"
+  },
+  "tamanho do municipio influencia": {
+    "es": "influye el tamaño municipal",
+    "fr": "la taille de la commune influence-t-elle",
+    "zh": "市镇规模有影响吗",
+    "hi": "क्या नगरपालिका का आकार प्रभाव डालता है",
+    "ar": "هل يؤثر حجم البلدية",
+    "bn": "পৌরসভার আকার কি প্রভাব ফেলে",
+    "id": "apakah ukuran munisipalitas berpengaruh",
+    "ur": "کیا بلدیہ کا حجم اثر انداز ہوتا ہے"
+  },
+  "validade externa": {
+    "es": "validez externa",
+    "fr": "validité externe",
+    "zh": "外部效度",
+    "hi": "बाहरी वैधता",
+    "ar": "الصدق الخارجي",
+    "bn": "বাহ্যিক বৈধতা",
+    "id": "validitas eksternal",
+    "ur": "بیرونی صداقت"
+  },
+  "generalizacao dos resultados": {
+    "es": "generalización de resultados",
+    "fr": "généralisation des résultats",
+    "zh": "结果推广",
+    "hi": "परिणामों का सामान्यीकरण",
+    "ar": "تعميم النتائج",
+    "bn": "ফলের সাধারণীকরণ",
+    "id": "generalisasi hasil",
+    "ur": "نتائج کو عام کرنا"
+  },
+  "outros estados": {
+    "es": "otros estados",
+    "fr": "autres États",
+    "zh": "其他州",
+    "hi": "अन्य राज्य",
+    "ar": "ولايات أخرى",
+    "bn": "অন্যান্য রাজ্য",
+    "id": "negara bagian lain",
+    "ur": "دوسری ریاستیں"
+  },
+  "justificativa da cp": {
+    "es": "justificación de CP",
+    "fr": "justification de CP",
+    "zh": "CP的依据",
+    "hi": "CP का औचित्य",
+    "ar": "مبرر CP",
+    "bn": "CP-এর যৌক্তিকতা",
+    "id": "alasan CP",
+    "ur": "CP کا جواز"
+  },
+  "por que incluir cp": {
+    "es": "por qué incluir CP",
+    "fr": "pourquoi inclure CP",
+    "zh": "为何纳入CP",
+    "hi": "CP क्यों शामिल करें",
+    "ar": "لماذا إدراج CP",
+    "bn": "CP কেন অন্তর্ভুক্ত",
+    "id": "mengapa memasukkan CP",
+    "ur": "CP کیوں شامل کریں"
+  },
+  "autonomia tributaria e transferencias": {
+    "es": "autonomía tributaria y transferencias",
+    "fr": "autonomie fiscale et transferts",
+    "zh": "税收自主权与转移支付",
+    "hi": "कर स्वायत्तता और हस्तांतरण",
+    "ar": "الاستقلال الضريبي والتحويلات",
+    "bn": "কর স্বায়ত্তশাসন ও স্থানান্তর",
+    "id": "otonomi pajak dan transfer",
+    "ur": "ٹیکس خودمختاری اور منتقلیاں"
+  },
+  "transferencias estaveis": {
+    "es": "transferencias estables",
+    "fr": "transferts stables",
+    "zh": "稳定转移支付",
+    "hi": "स्थिर हस्तांतरण",
+    "ar": "تحويلات مستقرة",
+    "bn": "স্থিতিশীল স্থানান্তর",
+    "id": "transfer stabil",
+    "ur": "مستحکم منتقلیاں"
+  },
+  "por que incluir ff": {
+    "es": "por qué incluir FF",
+    "fr": "pourquoi inclure FF",
+    "zh": "为何纳入FF",
+    "hi": "FF क्यों शामिल करें",
+    "ar": "لماذا إدراج FF",
+    "bn": "FF কেন অন্তর্ভুক্ত",
+    "id": "mengapa memasukkan FF",
+    "ur": "FF کیوں شامل کریں"
+  },
+  "justificativa da ff": {
+    "es": "justificación de FF",
+    "fr": "justification de FF",
+    "zh": "FF的依据",
+    "hi": "FF का औचित्य",
+    "ar": "مبرر FF",
+    "bn": "FF-এর যৌক্তিকতা",
+    "id": "alasan FF",
+    "ur": "FF کا جواز"
+  },
+  "hhi e covariancia": {
+    "es": "HHI y covarianza",
+    "fr": "HHI et covariance",
+    "zh": "HHI与协方差",
+    "hi": "HHI और सहप्रसरण",
+    "ar": "HHI والتغاير",
+    "bn": "HHI ও সহভেদাঙ্ক",
+    "id": "HHI dan kovarians",
+    "ur": "HHI اور مشترکہ تغیر"
+  },
+  "hhi e choques conjuntos": {
+    "es": "HHI y choques conjuntos",
+    "fr": "HHI et chocs conjoints",
+    "zh": "HHI与共同冲击",
+    "hi": "HHI और संयुक्त आघात",
+    "ar": "HHI والصدمات المشتركة",
+    "bn": "HHI ও যৌথ অভিঘাত",
+    "id": "HHI dan guncangan bersama",
+    "ur": "HHI اور مشترکہ جھٹکے"
+  },
+  "hhi ignora covariancia dos choques": {
+    "es": "HHI ignora la covarianza de los choques",
+    "fr": "HHI ignore la covariance des chocs",
+    "zh": "HHI忽略冲击协方差",
+    "hi": "HHI आघातों के सहप्रसरण को अनदेखा करता है",
+    "ar": "يتجاهل HHI تغاير الصدمات",
+    "bn": "HHI অভিঘাতের সহভেদাঙ্ক উপেক্ষা করে",
+    "id": "HHI mengabaikan kovarians guncangan",
+    "ur": "HHI جھٹکوں کے مشترکہ تغیر کو نظرانداز کرتا ہے"
+  },
+  "limites administrativos": {
+    "es": "límites administrativos",
+    "fr": "limites administratives",
+    "zh": "行政边界",
+    "hi": "प्रशासनिक सीमाएँ",
+    "ar": "الحدود الإدارية",
+    "bn": "প্রশাসনিক সীমানা",
+    "id": "batas administratif",
+    "ur": "انتظامی حدود"
+  },
+  "deslocamento de trabalhadores": {
+    "es": "desplazamiento de trabajadores",
+    "fr": "déplacements des travailleurs",
+    "zh": "劳动者通勤",
+    "hi": "श्रमिकों का आवागमन",
+    "ar": "تنقل العمال",
+    "bn": "শ্রমিকদের যাতায়াত",
+    "id": "mobilitas pekerja",
+    "ur": "کارکنوں کی آمدورفت"
+  },
+  "pca e pesos iguais": {
+    "es": "PCA y pesos iguales",
+    "fr": "PCA et poids égaux",
+    "zh": "PCA与等权重",
+    "hi": "PCA और समान भार",
+    "ar": "PCA والأوزان المتساوية",
+    "bn": "PCA ও সমান ওজন",
+    "id": "PCA dan bobot sama",
+    "ur": "PCA اور برابر وزن"
+  },
+  "ponderacao por pca": {
+    "es": "ponderación por PCA",
+    "fr": "pondération par PCA",
+    "zh": "PCA赋权",
+    "hi": "PCA भार निर्धारण",
+    "ar": "الترجيح بواسطة PCA",
+    "bn": "PCA দিয়ে ওজন নির্ধারণ",
+    "id": "pembobotan PCA",
+    "ur": "PCA کے ذریعے وزن"
+  },
+  "entropia de shannon e pca": {
+    "es": "entropía de Shannon y PCA",
+    "fr": "entropie de Shannon et PCA",
+    "zh": "Shannon熵与PCA",
+    "hi": "Shannon एंट्रॉपी और PCA",
+    "ar": "إنتروبيا Shannon وPCA",
+    "bn": "Shannon এনট্রপি ও PCA",
+    "id": "entropi Shannon dan PCA",
+    "ur": "Shannon انٹروپی اور PCA"
+  },
+  "Por que a especificação principal não é PCA?": {
+    "es": "¿Por qué PCA no es la especificación principal?",
+    "fr": "Pourquoi PCA n’est-elle pas la spécification principale ?",
+    "zh": "为何PCA不是主要设定？",
+    "hi": "PCA मुख्य विनिर्देश क्यों नहीं है?",
+    "ar": "لماذا ليست PCA المواصفة الرئيسية؟",
+    "bn": "PCA প্রধান নির্দিষ্টকরণ নয় কেন?",
+    "id": "Mengapa PCA bukan spesifikasi utama?",
+    "ur": "PCA بنیادی تخصیص کیوں نہیں؟"
+  },
+  "pearson e spearman": {
+    "es": "Pearson y Spearman",
+    "fr": "Pearson et Spearman",
+    "zh": "Pearson与Spearman",
+    "hi": "Pearson और Spearman",
+    "ar": "Pearson وSpearman",
+    "bn": "Pearson ও Spearman",
+    "id": "Pearson dan Spearman",
+    "ur": "Pearson اور Spearman"
+  },
+  "diferenca pearson spearman": {
+    "es": "diferencia entre Pearson y Spearman",
+    "fr": "différence entre Pearson et Spearman",
+    "zh": "Pearson与Spearman的区别",
+    "hi": "Pearson और Spearman में अंतर",
+    "ar": "الفرق بين Pearson وSpearman",
+    "bn": "Pearson ও Spearman-এর পার্থক্য",
+    "id": "perbedaan Pearson dan Spearman",
+    "ur": "Pearson اور Spearman کا فرق"
+  },
+  "peso igual e influencia diferente": {
+    "es": "peso igual e influencia diferente",
+    "fr": "poids égaux et influence différente",
+    "zh": "相同权重与不同影响",
+    "hi": "समान भार और अलग प्रभाव",
+    "ar": "أوزان متساوية وتأثير مختلف",
+    "bn": "সমান ওজন ও ভিন্ন প্রভাব",
+    "id": "bobot sama dan pengaruh berbeda",
+    "ur": "برابر وزن اور مختلف اثر"
+  },
+  "contribuicao para a variancia": {
+    "es": "contribución a la varianza",
+    "fr": "contribution à la variance",
+    "zh": "对方差的贡献",
+    "hi": "प्रसरण में योगदान",
+    "ar": "المساهمة في التباين",
+    "bn": "ভেদাঙ্কে অবদান",
+    "id": "kontribusi terhadap varians",
+    "ur": "واریئنس میں حصہ"
+  },
+  "pesos iguais mas contribuicoes diferentes": {
+    "es": "pesos iguales pero contribuciones diferentes",
+    "fr": "poids égaux mais contributions différentes",
+    "zh": "权重相同但贡献不同",
+    "hi": "समान भार लेकिन अलग योगदान",
+    "ar": "أوزان متساوية لكن مساهمات مختلفة",
+    "bn": "সমান ওজন কিন্তু ভিন্ন অবদান",
+    "id": "bobot sama tetapi kontribusi berbeda",
+    "ur": "برابر وزن مگر مختلف حصے"
+  },
+  "Se os quatro componentes recebem peso de 25%, por que CP e DEXT parecem influenciar mais o IVEEM? Os pesos são realmente iguais?": {
+    "es": "Si los cuatro componentes reciben un peso de 25%, ¿por qué CP y DEXT parecen influir más en IVEEM? ¿Son realmente iguales los pesos?",
+    "fr": "Si les quatre composantes reçoivent chacune un poids de 25 %, pourquoi CP et DEXT semblent-elles influencer davantage l’IVEEM ? Les poids sont-ils vraiment égaux ?",
+    "zh": "如果四个组成部分各占25%权重，为何CP和DEXT似乎对IVEEM影响更大？权重真的相等吗？",
+    "hi": "यदि चार घटकों का भार 25% है तो CP और DEXT का IVEEM पर अधिक प्रभाव क्यों दिखता है? क्या भार वास्तव में समान हैं?",
+    "ar": "إذا كان وزن كل مكون من الأربعة 25% فلماذا يبدو تأثير CP وDEXT في IVEEM أكبر؟ هل الأوزان متساوية فعلاً؟",
+    "bn": "চার উপাদানের ওজন 25% হলে CP ও DEXT কেন IVEEM-কে বেশি প্রভাবিত করে মনে হয়? ওজন কি সত্যিই সমান?",
+    "id": "Jika keempat komponen berbobot 25%, mengapa CP dan DEXT tampak lebih memengaruhi IVEEM? Apakah bobot benar-benar sama?",
+    "ur": "اگر چار اجزا کا وزن 25% ہے تو CP اور DEXT کا IVEEM پر زیادہ اثر کیوں دکھائی دیتا ہے؟ کیا وزن واقعی برابر ہیں؟"
+  },
+  "validacao com a mesma rais": {
+    "es": "validación con la misma RAIS",
+    "fr": "validation avec la même RAIS",
+    "zh": "使用同一RAIS进行验证",
+    "hi": "उसी RAIS से सत्यापन",
+    "ar": "التحقق باستخدام RAIS نفسها",
+    "bn": "একই RAIS দিয়ে যাচাই",
+    "id": "validasi dengan RAIS yang sama",
+    "ur": "اسی RAIS سے توثیق"
+  },
+  "dados compartilhados na validacao": {
+    "es": "datos compartidos en la validación",
+    "fr": "données partagées dans la validation",
+    "zh": "验证中的共享数据",
+    "hi": "सत्यापन में साझा डेटा",
+    "ar": "بيانات مشتركة في التحقق",
+    "bn": "যাচাইয়ে যৌথ উপাত্ত",
+    "id": "data bersama dalam validasi",
+    "ur": "توثیق میں مشترکہ ڈیٹا"
+  },
+  "normalizacao com informacao futura": {
+    "es": "normalización con información futura",
+    "fr": "normalisation avec information future",
+    "zh": "使用未来信息标准化",
+    "hi": "भविष्य की सूचना से सामान्यीकरण",
+    "ar": "التطبيع بمعلومات مستقبلية",
+    "bn": "ভবিষ্যৎ তথ্য দিয়ে স্বাভাবিকীকরণ",
+    "id": "normalisasi dengan informasi masa depan",
+    "ur": "مستقبل کی معلومات سے نارملائزیشن"
+  },
+  "look ahead bias": {
+    "es": "sesgo de anticipación",
+    "fr": "biais d’anticipation",
+    "zh": "前视偏差",
+    "hi": "भविष्य सूचना पक्षपात",
+    "ar": "تحيز استباق المعلومات",
+    "bn": "ভবিষ্যৎ তথ্যজনিত পক্ষপাত",
+    "id": "bias melihat ke depan",
+    "ur": "مستقبل کی معلومات کا تعصب"
+  },
+  "min max anos futuros": {
+    "es": "min-max años futuros",
+    "fr": "min-max années futures",
+    "zh": "未来年份的min-max",
+    "hi": "भविष्य के वर्ष min-max",
+    "ar": "min-max السنوات المستقبلية",
+    "bn": "min-max ভবিষ্যৎ বছর",
+    "id": "min-max tahun mendatang",
+    "ur": "min-max آئندہ سال"
+  },
+  "limiares de 5 e 10": {
+    "es": "umbrales de 5 y 10",
+    "fr": "seuils de 5 et 10",
+    "zh": "5和10的阈值",
+    "hi": "5 और 10 की सीमाएँ",
+    "ar": "عتبتا 5 و10",
+    "bn": "5 ও 10-এর সীমা",
+    "id": "ambang 5 dan 10",
+    "ur": "5 اور 10 کی حدیں"
+  },
+  "por que 5% e 10%": {
+    "es": "por qué 5% y 10%",
+    "fr": "pourquoi 5 % et 10 %",
+    "zh": "为何5%和10%",
+    "hi": "5% और 10% क्यों",
+    "ar": "لماذا 5% و10%",
+    "bn": "5% ও 10% কেন",
+    "id": "mengapa 5% dan 10%",
+    "ur": "5% اور 10% کیوں"
+  },
+  "cortes de 5 e 10": {
+    "es": "puntos de corte de 5 y 10",
+    "fr": "seuils de coupure de 5 et 10",
+    "zh": "5和10的截点",
+    "hi": "5 और 10 के कटऑफ",
+    "ar": "حدود القطع 5 و10",
+    "bn": "5 ও 10-এর কাটঅফ",
+    "id": "batas potong 5 dan 10",
+    "ur": "5 اور 10 کی کٹ آف حدیں"
+  },
+  "qualquer contracao robusta": {
+    "es": "cualquier contracción robusta",
+    "fr": "toute contraction robuste",
+    "zh": "任意收缩稳健吗",
+    "hi": "कोई भी संकुचन मजबूत है",
+    "ar": "متانة أي انكماش",
+    "bn": "যেকোনো সংকোচন দৃঢ় কি না",
+    "id": "kontraksi apa pun robust",
+    "ur": "کوئی بھی سکڑاؤ مضبوط ہے"
+  },
+  "robustez do limiar zero": {
+    "es": "robustez del umbral cero",
+    "fr": "robustesse du seuil zéro",
+    "zh": "零阈值稳健性",
+    "hi": "शून्य सीमा की मजबूती",
+    "ar": "متانة عتبة الصفر",
+    "bn": "শূন্য সীমার দৃঢ়তা",
+    "id": "ketahanan ambang nol",
+    "ur": "صفر حد کی مضبوطی"
+  },
+  "O limiar de qualquer contração é realmente robusto?": {
+    "es": "¿Es realmente robusto el umbral de cualquier contracción?",
+    "fr": "Le seuil de toute contraction est-il réellement robuste ?",
+    "zh": "任意收缩阈值真的稳健吗？",
+    "hi": "क्या किसी भी संकुचन की सीमा वास्तव में मजबूत है?",
+    "ar": "هل عتبة أي انكماش متينة فعلاً؟",
+    "bn": "যেকোনো সংকোচনের সীমা কি সত্যিই দৃঢ়?",
+    "id": "Apakah ambang kontraksi apa pun benar-benar robust?",
+    "ur": "کیا کسی بھی سکڑاؤ کی حد واقعی مضبوط ہے؟"
+  },
+  "validacao loso": {
+    "es": "validación LOSO",
+    "fr": "validation LOSO",
+    "zh": "LOSO验证",
+    "hi": "LOSO सत्यापन",
+    "ar": "التحقق بطريقة LOSO",
+    "bn": "LOSO যাচাই",
+    "id": "validasi LOSO",
+    "ur": "LOSO توثیق"
+  },
+  "leave one shock out": {
+    "es": "excluir un choque a la vez",
+    "fr": "laisser un choc de côté",
+    "zh": "逐一排除冲击",
+    "hi": "एक आघात छोड़ना",
+    "ar": "استبعاد صدمة واحدة",
+    "bn": "একটি অভিঘাত বাদ দেওয়া",
+    "id": "mengeluarkan satu guncangan",
+    "ur": "ایک جھٹکا خارج کرنا"
+  },
+  "loso fora da amostra": {
+    "es": "LOSO fuera de muestra",
+    "fr": "LOSO hors échantillon",
+    "zh": "LOSO样本外",
+    "hi": "LOSO नमूने से बाहर",
+    "ar": "LOSO خارج العينة",
+    "bn": "LOSO নমুনার বাইরে",
+    "id": "LOSO di luar sampel",
+    "ur": "LOSO نمونے سے باہر"
+  },
+  "Como funciona o leave-one-shock-out?": {
+    "es": "¿Cómo funciona leave-one-shock-out?",
+    "fr": "Comment fonctionne le leave-one-shock-out ?",
+    "zh": "逐一排除冲击法如何运作？",
+    "hi": "leave-one-shock-out कैसे काम करता है?",
+    "ar": "كيف يعمل أسلوب استبعاد صدمة واحدة؟",
+    "bn": "একটি অভিঘাত বাদ দেওয়ার পদ্ধতি কীভাবে কাজ করে?",
+    "id": "Bagaimana cara kerja leave-one-shock-out?",
+    "ur": "leave-one-shock-out کیسے کام کرتا ہے؟"
+  },
+  "placebo 2017 2019": {
+    "es": "placebo 2017 2019",
+    "fr": "placebo 2017 2019",
+    "zh": "2017 2019安慰剂检验",
+    "hi": "placebo 2017 2019",
+    "ar": "اختبار وهمي 2017 2019",
+    "bn": "প্লাসিবো 2017 2019",
+    "id": "placebo 2017 2019",
+    "ur": "placebo 2017 2019"
+  },
+  "placebo tambem da sinal": {
+    "es": "placebo también da señal",
+    "fr": "le placebo donne aussi un signal",
+    "zh": "安慰剂检验也显示信号",
+    "hi": "placebo भी संकेत देता है",
+    "ar": "الاختبار الوهمي يعطي إشارة أيضاً",
+    "bn": "প্লাসিবোতেও সংকেত আসে",
+    "id": "placebo juga memberi sinyal",
+    "ur": "placebo بھی اشارہ دیتا ہے"
+  },
+  "tendencia previa de queda": {
+    "es": "tendencia previa de caída",
+    "fr": "tendance baissière préalable",
+    "zh": "既有下降趋势",
+    "hi": "पहले से गिरावट की प्रवृत्ति",
+    "ar": "اتجاه هبوطي سابق",
+    "bn": "আগের নিম্নমুখী প্রবণতা",
+    "id": "tren penurunan sebelumnya",
+    "ur": "پہلے سے گرتا رجحان"
+  },
+  "volatilidade municipios pequenos": {
+    "es": "volatilidad de municipios pequeños",
+    "fr": "volatilité des petites communes",
+    "zh": "小市镇的波动性",
+    "hi": "छोटी नगरपालिकाओं की अस्थिरता",
+    "ar": "تقلب البلديات الصغيرة",
+    "bn": "ছোট পৌরসভার অস্থিরতা",
+    "id": "volatilitas munisipalitas kecil",
+    "ur": "چھوٹی بلدیات کا اتار چڑھاؤ"
+  },
+  "O IVEEM pode estar apenas captando tendência de queda ou volatilidade de municípios pequenos?": {
+    "es": "¿Podría IVEEM captar solo la tendencia de caída o la volatilidad de municipios pequeños?",
+    "fr": "L’IVEEM pourrait-il seulement capter une tendance baissière ou la volatilité des petites communes ?",
+    "zh": "IVEEM是否可能仅捕捉小市镇的下降趋势或波动性？",
+    "hi": "क्या IVEEM केवल छोटी नगरपालिकाओं की गिरावट या अस्थिरता माप रहा है?",
+    "ar": "هل يمكن أن يقيس IVEEM مجرد اتجاه هبوطي أو تقلب البلديات الصغيرة؟",
+    "bn": "IVEEM কি শুধু ছোট পৌরসভার নিম্নমুখী প্রবণতা বা অস্থিরতা ধরছে?",
+    "id": "Mungkinkah IVEEM hanya menangkap tren penurunan atau volatilitas munisipalitas kecil?",
+    "ur": "کیا IVEEM محض چھوٹی بلدیات کا گرتا رجحان یا اتار چڑھاؤ ناپ رہا ہے؟"
+  }
+});
