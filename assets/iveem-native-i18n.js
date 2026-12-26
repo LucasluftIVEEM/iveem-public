@@ -22856,3 +22856,127 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "TCU (2022)، ٹیکس انتظام بہتر بنانے کے 10 اقدامات"
   }
 });
+
+// Remaining static scientific caveats and source link descriptions.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "IBGE, Malha Municipal Digital do Paraná, edição 2022": {
+    "es": "IBGE, malla municipal digital de Paraná, edición 2022",
+    "fr": "IBGE, maillage municipal numérique du Paraná, édition 2022",
+    "zh": "IBGE，Paraná数字市镇边界，2022年版",
+    "hi": "IBGE, Paraná डिजिटल नगरपालिका सीमा, 2022 संस्करण",
+    "ar": "IBGE، الخريطة الرقمية لحدود بلديات Paraná، إصدار 2022",
+    "bn": "IBGE, Paraná-র ডিজিটাল পৌর সীমানা, 2022 সংস্করণ",
+    "id": "IBGE, data batas munisipal digital Paraná, edisi 2022",
+    "ur": "IBGE، Paraná کی ڈیجیٹل بلدیاتی حدود، 2022 ایڈیشن"
+  },
+  "Latin American Economic Outlook 2025, estratégias de transformação produtiva": {
+    "es": "Latin American Economic Outlook 2025, estrategias de transformación productiva",
+    "fr": "Latin American Economic Outlook 2025, stratégies de transformation productive",
+    "zh": "Latin American Economic Outlook 2025，生产转型战略",
+    "hi": "Latin American Economic Outlook 2025, उत्पादन रूपांतरण रणनीतियाँ",
+    "ar": "Latin American Economic Outlook 2025، استراتيجيات التحول الإنتاجي",
+    "bn": "Latin American Economic Outlook 2025, উৎপাদন রূপান্তরের কৌশল",
+    "id": "Latin American Economic Outlook 2025, strategi transformasi produktif",
+    "ur": "Latin American Economic Outlook 2025، پیداواری تبدیلی کی حکمت عملیاں"
+  },
+  "TCU (2022), 10 passos para aprimoramento da gestão tributária": {
+    "es": "TCU (2022), 10 pasos para mejorar la gestión tributaria",
+    "fr": "TCU (2022), 10 étapes pour améliorer la gestion fiscale",
+    "zh": "TCU（2022），改善税务管理的10个步骤",
+    "hi": "TCU (2022), कर प्रबंधन सुधारने के 10 कदम",
+    "ar": "TCU (2022)، 10 خطوات لتحسين الإدارة الضريبية",
+    "bn": "TCU (2022), কর ব্যবস্থাপনা উন্নয়নের 10টি পদক্ষেপ",
+    "id": "TCU (2022), 10 langkah memperbaiki pengelolaan pajak",
+    "ur": "TCU (2022)، ٹیکس انتظام بہتر بنانے کے 10 اقدامات"
+  },
+  "O portal passou em testes funcionais de Chromium desktop e mobile, incluindo o domínio público. A auditoria automatizada de acessibilidade em quatro estados locais e quatro em produção não detectou violações nas regras WCAG testadas. A revisão de atributos ARIA redundantes foi concluída; permanecem verificações manuais de contraste e demais critérios não automatizáveis.": {
+    "es": "El portal superó pruebas funcionales en Chromium de escritorio y móvil, incluido el dominio público. La auditoría automatizada de accesibilidad en cuatro estados locales y cuatro en producción no detectó infracciones de las reglas WCAG probadas. Se completó la revisión de atributos ARIA redundantes; siguen pendientes las comprobaciones manuales de contraste y otros criterios no automatizables.",
+    "fr": "Le portail a réussi les tests fonctionnels de Chromium sur ordinateur et mobile, y compris sur le domaine public. L’audit automatisé d’accessibilité dans quatre états locaux et quatre en production n’a détecté aucune violation des règles WCAG testées. La révision des attributs ARIA redondants est terminée ; restent les vérifications manuelles du contraste et d’autres critères non automatisables.",
+    "zh": "门户通过了Chromium桌面端和移动端功能测试，包括公共域名。对四种本地状态及四种生产状态的自动无障碍审计未发现所测试WCAG规则的违规。冗余ARIA属性已完成审查；对比度及其他无法自动化的标准仍需人工核查。",
+    "hi": "पोर्टल ने Chromium डेस्कटॉप और मोबाइल के कार्यात्मक परीक्षण पास किए, सार्वजनिक डोमेन सहित। चार स्थानीय और चार उत्पादन स्थितियों में स्वचालित सुगम्यता ऑडिट ने परीक्षित WCAG नियमों का उल्लंघन नहीं पाया। अनावश्यक ARIA विशेषताओं की समीक्षा पूरी हुई; कंट्रास्ट और अन्य गैर-स्वचालित मानदंडों की मैनुअल जाँच शेष है।",
+    "ar": "اجتازت البوابة الاختبارات الوظيفية على Chromium للحاسوب والهاتف، بما في ذلك النطاق العام. لم يرصد تدقيق إمكانية الوصول الآلي في أربع حالات محلية وأربع حالات إنتاجية مخالفات لقواعد WCAG المختبرة. اكتملت مراجعة سمات ARIA الزائدة؛ وتبقى الفحوص اليدوية للتباين والمعايير الأخرى غير القابلة للأتمتة.",
+    "bn": "পোর্টালটি Chromium ডেস্কটপ ও মোবাইলের কার্যকরী পরীক্ষায় উত্তীর্ণ হয়েছে, প্রকাশ্য ডোমেইনসহ। চারটি স্থানীয় ও চারটি উৎপাদন অবস্থায় স্বয়ংক্রিয় প্রবেশগম্যতা নিরীক্ষায় পরীক্ষিত WCAG নিয়মের লঙ্ঘন পাওয়া যায়নি। অতিরিক্ত ARIA অ্যাট্রিবিউটের পর্যালোচনা শেষ; কনট্রাস্ট ও অন্যান্য অস্বয়ংক্রিয় মানদণ্ডের হাতে যাচাই বাকি।",
+    "id": "Portal lulus uji fungsional Chromium desktop dan seluler, termasuk domain publik. Audit aksesibilitas otomatis pada empat keadaan lokal dan empat keadaan produksi tidak mendeteksi pelanggaran aturan WCAG yang diuji. Peninjauan atribut ARIA redundan selesai; pemeriksaan manual kontras dan kriteria lain yang tidak dapat diotomatisasi masih tersisa.",
+    "ur": "پورٹل Chromium ڈیسک ٹاپ اور موبائل کے فعلی ٹیسٹوں میں کامیاب ہوا، عوامی ڈومین سمیت۔ چار مقامی اور چار پروڈکشن حالتوں میں خودکار رسائی آڈٹ نے آزمودہ WCAG قواعد کی خلاف ورزی نہیں پائی۔ زائد ARIA خصوصیات کا جائزہ مکمل ہے؛ کنٹراسٹ اور دیگر ناقابل خودکاری معیار کی دستی جانچ باقی ہے۔"
+  },
+  "Referência sugerida em formato compatível com a ABNT. Ao copiar, a identificação técnica da base é incluída para permitir a rastreabilidade.": {
+    "es": "Referencia sugerida en formato compatible con ABNT. Al copiarla se incluye la identificación técnica de la base para facilitar la trazabilidad.",
+    "fr": "Référence suggérée dans un format compatible avec ABNT. Lors de la copie, l’identification technique de la base est incluse afin d’assurer la traçabilité.",
+    "zh": "建议采用兼容ABNT的参考文献格式。复制时包含数据集的技术标识，以便追溯。",
+    "hi": "ABNT के अनुकूल प्रारूप में सुझाया संदर्भ। कॉपी करने पर आधार का तकनीकी पहचानकर्ता शामिल होता है ताकि स्रोत का पता लगाया जा सके।",
+    "ar": "مرجع مقترح بتنسيق متوافق مع ABNT. عند النسخ يدرج المعرف الفني للقاعدة لإتاحة التتبع.",
+    "bn": "ABNT-সম্মত বিন্যাসে প্রস্তাবিত সূত্র। অনুলিপি করলে অনুসরণযোগ্যতার জন্য উপাত্তভান্ডারের প্রযুক্তিগত পরিচয় অন্তর্ভুক্ত হয়।",
+    "id": "Referensi yang disarankan dalam format yang kompatibel dengan ABNT. Saat disalin, identitas teknis basis disertakan agar dapat dilacak.",
+    "ur": "ABNT سے ہم آہنگ فارمیٹ میں مجوزہ حوالہ۔ نقل کرتے وقت سراغ پذیری کے لیے ڈیٹابیس کی تکنیکی شناخت شامل ہوتی ہے۔"
+  },
+  "Somente resultados analíticos agregados (CP, FF, BSOF, DEXT e IVEEM) e sinalizadores. Não são disponibilizados os dados de origem, vínculos por divisão CNAE ou receitas desagregadas. O risco residual de inferência e as condições específicas dos insumos históricos permanecem em avaliação. A validação prospectiva não foi realizada.": {
+    "es": "Solo resultados analíticos agregados (CP, FF, BSOF, DEXT e IVEEM) e indicadores. No se publican los datos de origen, relaciones laborales por división CNAE ni ingresos desagregados. El riesgo residual de inferencia y las condiciones específicas de los insumos históricos siguen en evaluación. No se realizó validación prospectiva.",
+    "fr": "Uniquement les résultats analytiques agrégés (CP, FF, BSOF, DEXT et IVEEM) et les indicateurs de qualité. Les données sources, liens d’emploi par division CNAE et recettes désagrégées ne sont pas diffusés. Le risque résiduel d’inférence et les conditions spécifiques des intrants historiques restent en cours d’évaluation. Aucune validation prospective n’a été réalisée.",
+    "zh": "仅提供汇总分析结果（CP、FF、BSOF、DEXT和IVEEM）及标记。不提供原始数据、按CNAE大类划分的就业关系或分项收入。残余推断风险与历史投入的具体条件仍在评估。尚未开展前瞻验证。",
+    "hi": "केवल समेकित विश्लेषणात्मक परिणाम (CP, FF, BSOF, DEXT और IVEEM) और संकेतक। मूल डेटा, CNAE प्रभागवार रोजगार संबंध या विभाजित राजस्व उपलब्ध नहीं हैं। शेष अनुमान जोखिम और ऐतिहासिक इनपुट की विशिष्ट शर्तें मूल्यांकनाधीन हैं। भावी सत्यापन नहीं किया गया।",
+    "ar": "النتائج التحليلية المجمعة فقط (CP وFF وBSOF وDEXT وIVEEM) والعلامات. لا تتاح البيانات الأصلية أو علاقات العمل حسب أقسام CNAE أو الإيرادات المفصلة. تظل مخاطر الاستدلال المتبقية والشروط الخاصة بالمدخلات التاريخية قيد التقييم. لم يجر تحقق استشرافي.",
+    "bn": "শুধু সমন্বিত বিশ্লেষণাত্মক ফল (CP, FF, BSOF, DEXT ও IVEEM) ও সংকেত। মূল উপাত্ত, CNAE বিভাগভিত্তিক কর্মসংস্থান সম্পর্ক বা বিভাজিত রাজস্ব দেওয়া হয় না। অবশিষ্ট অনুমানজনিত ঝুঁকি ও ঐতিহাসিক ইনপুটের নির্দিষ্ট শর্ত মূল্যায়নাধীন। ভবিষ্যৎমুখী যাচাই করা হয়নি।",
+    "id": "Hanya hasil analitis agregat (CP, FF, BSOF, DEXT dan IVEEM) dan penanda. Data sumber, hubungan kerja per divisi CNAE atau pendapatan terperinci tidak tersedia. Risiko inferensi residual dan ketentuan khusus input historis masih dievaluasi. Validasi prospektif belum dilakukan.",
+    "ur": "صرف مجموعی تجزیاتی نتائج (CP، FF، BSOF، DEXT اور IVEEM) اور نشانیاں۔ اصل ڈیٹا، CNAE ڈویژن وار ملازمتی تعلقات یا تفصیلی آمدن دستیاب نہیں۔ باقی استنباطی خطرہ اور تاریخی ان پٹس کی مخصوص شرائط زیر جائزہ ہیں۔ مستقبل پر مبنی توثیق نہیں کی گئی۔"
+  },
+  "Nenhum arquivo de auditoria interna ou base privada integra esta publicação. O mapa utiliza uma derivação da malha pública do IBGE hospedada junto ao portal, sem transmitir a seleção municipal ao órgão.": {
+    "es": "Ningún archivo de auditoría interna ni base privada forma parte de esta publicación. El mapa usa una derivación de la malla pública de IBGE alojada junto al portal, sin transmitir al organismo la selección municipal.",
+    "fr": "Aucun fichier d’audit interne ni base privée ne fait partie de cette publication. La carte utilise une dérivation du maillage public de l’IBGE hébergée avec le portail, sans transmettre à l’organisme la sélection de commune.",
+    "zh": "本次发布不含内部审计文件或私人数据库。地图使用与门户共同托管的IBGE公开边界数据衍生版本，不向该机构传输市镇选择。",
+    "hi": "इस प्रकाशन में कोई आंतरिक ऑडिट फाइल या निजी आधार नहीं है। मानचित्र पोर्टल के साथ होस्ट किए गए IBGE के सार्वजनिक सीमा डेटा का व्युत्पन्न उपयोग करता है, नगरपालिका चयन संस्था को नहीं भेजता।",
+    "ar": "لا يندرج أي ملف تدقيق داخلي أو قاعدة خاصة في هذا الإصدار. تستخدم الخريطة نسخة مشتقة من خريطة IBGE العامة مستضافة مع البوابة دون إرسال اختيار البلدية إلى الهيئة.",
+    "bn": "এই প্রকাশনায় কোনো অভ্যন্তরীণ নিরীক্ষা ফাইল বা ব্যক্তিগত উপাত্তভান্ডার নেই। মানচিত্র পোর্টালের সঙ্গে হোস্ট করা IBGE-র প্রকাশ্য সীমানা উপাত্তের একটি উদ্ভূত সংস্করণ ব্যবহার করে, পৌরসভা নির্বাচন সংস্থায় পাঠায় না।",
+    "id": "Tidak ada berkas audit internal atau basis privat dalam publikasi ini. Peta menggunakan turunan data batas publik IBGE yang dihosting bersama portal, tanpa mengirim pilihan munisipalitas ke lembaga tersebut.",
+    "ur": "اس اشاعت میں کوئی اندرونی آڈٹ فائل یا نجی ڈیٹابیس شامل نہیں۔ نقشہ پورٹل کے ساتھ ہوسٹ شدہ IBGE کی عوامی حدود کے ڈیٹا کا مشتق استعمال کرتا ہے، بلدیاتی انتخاب ادارے کو نہیں بھیجتا۔"
+  },
+  "A publicação inicial disponibiliza exclusivamente os escores agregados e indicadores de qualidade. A base foi recuperada de uma candidata web anteriormente confrontada com a R13, restaurando o valor de referência de Bela Vista do Paraíso/2014 documentado na auditoria G7. Não constitui homologação integral das fontes primárias, revisão por pares ou endosso institucional.": {
+    "es": "La publicación inicial ofrece exclusivamente las puntuaciones agregadas y los indicadores de calidad. La base se recuperó de una versión web candidata previamente contrastada con R13, restaurando el valor de referencia de Bela Vista do Paraíso/2014 documentado en la auditoría G7. No constituye validación integral de las fuentes primarias, revisión por pares ni respaldo institucional.",
+    "fr": "La publication initiale ne diffuse que les scores agrégés et les indicateurs de qualité. La base a été récupérée à partir d’une version web candidate précédemment comparée à R13, en rétablissant la valeur de référence de Bela Vista do Paraíso/2014 documentée dans l’audit G7. Elle ne constitue ni une homologation intégrale des sources primaires, ni une évaluation par les pairs, ni un aval institutionnel.",
+    "zh": "初次发布仅提供汇总得分及质量指标。数据集从此前与R13核对过的候选网页版本恢复，并恢复G7审计记录的Bela Vista do Paraíso/2014参考值。这不构成对原始来源的全面核准、同行评审或机构背书。",
+    "hi": "प्रारंभिक प्रकाशन केवल समेकित स्कोर और गुणवत्ता संकेतक उपलब्ध कराता है। आधार को पहले R13 से मिलाए गए एक उम्मीदवार वेब संस्करण से पुनर्प्राप्त किया गया, G7 ऑडिट में दर्ज Bela Vista do Paraíso/2014 संदर्भ मान बहाल करते हुए। यह प्राथमिक स्रोतों की पूर्ण स्वीकृति, सहकर्मी समीक्षा या संस्थागत समर्थन नहीं है।",
+    "ar": "يتيح الإصدار الأول الدرجات المجمعة ومؤشرات الجودة حصراً. استعيدت القاعدة من نسخة ويب مرشحة سبق مقارنتها بـ R13، مع استعادة القيمة المرجعية لـ Bela Vista do Paraíso/2014 الموثقة في تدقيق G7. لا يمثل ذلك اعتماداً كاملاً للمصادر الأولية أو مراجعة الأقران أو تأييداً مؤسسياً.",
+    "bn": "প্রাথমিক প্রকাশনায় কেবল সমন্বিত স্কোর ও মানের সূচক দেওয়া হয়। আগে R13-এর সঙ্গে মিলিয়ে দেখা একটি সম্ভাব্য ওয়েব সংস্করণ থেকে উপাত্ত পুনরুদ্ধার করা হয়েছে, G7 নিরীক্ষায় নথিভুক্ত Bela Vista do Paraíso/2014-এর রেফারেন্স মান পুনঃস্থাপন করে। এটি প্রাথমিক উৎসের পূর্ণ অনুমোদন, সহকর্মী পর্যালোচনা বা প্রাতিষ্ঠানিক সমর্থন নয়।",
+    "id": "Publikasi awal hanya menyediakan skor agregat dan indikator kualitas. Basis dipulihkan dari versi web kandidat yang sebelumnya dibandingkan dengan R13, dengan memulihkan nilai referensi Bela Vista do Paraíso/2014 yang tercatat dalam audit G7. Ini bukan pengesahan penuh sumber primer, tinjauan sejawat atau dukungan institusional.",
+    "ur": "ابتدائی اشاعت صرف مجموعی اسکور اور معیار کے اشاریے فراہم کرتی ہے۔ ڈیٹابیس پہلے R13 سے ملائے گئے ایک امیدوار ویب ورژن سے بحال ہوا، G7 آڈٹ میں درج Bela Vista do Paraíso/2014 کی حوالہ جاتی قدر کو بحال کرتے ہوئے۔ یہ بنیادی ذرائع کی مکمل منظوری، ہم مرتبہ جائزہ یا ادارہ جاتی توثیق نہیں۔"
+  },
+  "Atualização de transparência: 22 de dezembro de 2026. Síntese das auditorias internas de outubro e novembro; não é certificação externa nem nova reprodução das fontes primárias.": {
+    "es": "Actualización de transparencia: 22 de diciembre de 2026. Síntesis de las auditorías internas de octubre y noviembre; no es una certificación externa ni una nueva reproducción de las fuentes primarias.",
+    "fr": "Mise à jour de transparence : 22 décembre 2026. Synthèse des audits internes d’octobre et de novembre ; il ne s’agit ni d’une certification externe ni d’une nouvelle reproduction des sources primaires.",
+    "zh": "透明度更新：2026年12月22日。10月及11月内部审计的综述；不是外部认证，也不是对原始来源的重新复现。",
+    "hi": "पारदर्शिता अद्यतन: 22 दिसंबर 2026। अक्टूबर और नवंबर के आंतरिक ऑडिट का सार; बाहरी प्रमाणन या प्राथमिक स्रोतों का नया पुनरुत्पादन नहीं।",
+    "ar": "تحديث الشفافية: 22 ديسمبر 2026. ملخص التدقيقات الداخلية في أكتوبر ونوفمبر؛ ليس شهادة خارجية ولا إعادة إنتاج جديدة للمصادر الأولية.",
+    "bn": "স্বচ্ছতা হালনাগাদ: 22 ডিসেম্বর 2026। অক্টোবর ও নভেম্বরের অভ্যন্তরীণ নিরীক্ষার সারাংশ; বাহ্যিক সনদ বা প্রাথমিক উৎসের নতুন পুনরুৎপাদন নয়।",
+    "id": "Pembaruan transparansi: 22 Desember 2026. Ringkasan audit internal Oktober dan November; bukan sertifikasi eksternal atau reproduksi baru sumber primer.",
+    "ur": "شفافیت کی اپ ڈیٹ: 22 دسمبر 2026۔ اکتوبر اور نومبر کے اندرونی آڈٹ کا خلاصہ؛ بیرونی سرٹیفیکیشن یا بنیادی ذرائع کی نئی بازتولید نہیں۔"
+  },
+  "399 municípios × 18 anos = 7.182 município-anos; 7.179 índices calculáveis e três ausentes. A igualdade aritmética entre os produtos derivados foi conferida nas auditorias anteriores. Nesta publicação foram verificadas novamente as 7.182 chaves, os limites dos escores, as três ausências e a identidade aritmética nas 7.179 linhas completas.": {
+    "es": "399 municipios × 18 años = 7.182 municipio-años; 7.179 índices calculables y tres ausentes. La igualdad aritmética entre los productos derivados se comprobó en auditorías anteriores. En esta publicación se volvieron a verificar las 7.182 claves, los límites de las puntuaciones, las tres ausencias y la identidad aritmética en las 7.179 filas completas.",
+    "fr": "399 communes × 18 années = 7.182 commune-années ; 7.179 indices calculables et trois manquants. L’égalité arithmétique entre les produits dérivés a été vérifiée lors des audits précédents. Cette publication a revérifié les 7.182 clés, les bornes des scores, les trois absences et l’identité arithmétique dans les 7.179 lignes complètes.",
+    "zh": "399个市镇 × 18年 = 7.182个市镇-年；7.179个指数可计算，三个缺失。此前审计核查了衍生产物之间的算术一致性。本次发布再次核查7.182个键、得分范围、三个缺失值及7.179个完整行的算术一致性。",
+    "hi": "399 नगरपालिकाएँ × 18 वर्ष = 7.182 नगरपालिका-वर्ष; 7.179 गणनीय सूचकांक और तीन अनुपलब्ध। व्युत्पन्न उत्पादों के बीच अंकगणितीय समानता पूर्व ऑडिट में जाँची गई। इस प्रकाशन में 7.182 कुंजियाँ, स्कोर की सीमाएँ, तीन अनुपलब्धताएँ और 7.179 पूर्ण पंक्तियों में अंकगणितीय समानता पुनः जाँची गई।",
+    "ar": "399 بلدية × 18 سنة = 7.182 بلدية-سنة؛ 7.179 مؤشراً قابلاً للحساب وثلاثة مفقودة. تحققت التدقيقات السابقة من التساوي الحسابي بين المنتجات المشتقة. أعيد في هذا الإصدار التحقق من 7.182 مفتاحاً وحدود الدرجات والقيم الثلاث المفقودة والتطابق الحسابي في 7.179 صفاً كاملاً.",
+    "bn": "399টি পৌরসভা × 18 বছর = 7.182 পৌরসভা-বছর; 7.179টি গণনাযোগ্য সূচক ও তিনটি অনুপস্থিত। আগের নিরীক্ষায় উদ্ভূত পণ্যগুলির গাণিতিক সমতা পরীক্ষা করা হয়েছিল। এই প্রকাশনায় 7.182টি কী, স্কোরের সীমা, তিনটি অনুপস্থিতি এবং 7.179টি সম্পূর্ণ সারির গাণিতিক অভিন্নতা পুনরায় যাচাই করা হয়েছে।",
+    "id": "399 munisipalitas × 18 tahun = 7.182 munisipalitas-tahun; 7.179 indeks dapat dihitung dan tiga hilang. Kesetaraan aritmetika produk turunan diperiksa dalam audit sebelumnya. Pada publikasi ini, 7.182 kunci, batas skor, tiga data hilang dan identitas aritmetika dalam 7.179 baris lengkap diperiksa ulang.",
+    "ur": "399 بلدیات × 18 سال = 7.182 بلدیہ-سال؛ 7.179 قابل حساب اشاریے اور تین گم شدہ۔ سابقہ آڈٹ میں مشتق مصنوعات کی حسابی مساوات جانچی گئی۔ اس اشاعت میں 7.182 کلیدیں، اسکور کی حدود، تین گم شدہ اقدار اور 7.179 مکمل قطاروں کی حسابی یکسانیت دوبارہ جانچی گئی۔"
+  },
+  "Cinco rejeições de valores originais FINBRA permanecem sem confirmação contábil independente: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 e Pato Branco/2012. Três preenchimentos RREO ajustados por mediana (Curiúva/2015, Congonhinhas/2016 e Jataizinho/2016) não demonstram equivalência contábil de fontes. A divergência de Bela Vista do Paraíso/2014 não foi incorporada como correção à série de referência. Há também rastreabilidade pendente em outros confrontos fiscais.": {
+    "es": "Cinco rechazos de valores originales FINBRA siguen sin confirmación contable independiente: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 y Pato Branco/2012. Tres imputaciones RREO ajustadas por mediana (Curiúva/2015, Congonhinhas/2016 y Jataizinho/2016) no demuestran equivalencia contable de las fuentes. La discrepancia de Bela Vista do Paraíso/2014 no se incorporó como corrección a la serie de referencia. También hay trazabilidad pendiente en otros cotejos fiscales.",
+    "fr": "Cinq rejets de valeurs originales FINBRA restent sans confirmation comptable indépendante : Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 et Pato Branco/2012. Trois imputations RREO ajustées par la médiane (Curiúva/2015, Congonhinhas/2016 et Jataizinho/2016) ne démontrent pas l’équivalence comptable des sources. L’écart de Bela Vista do Paraíso/2014 n’a pas été intégré comme correction à la série de référence. La traçabilité reste également en suspens pour d’autres rapprochements budgétaires.",
+    "zh": "五项原始FINBRA数值的拒绝处理仍缺乏独立会计确认：Paranaguá/2007、Pinhais/2007、Inajá/2008、Colombo/2009及Pato Branco/2012。三项经中位数调整的RREO填补（Curiúva/2015、Congonhinhas/2016及Jataizinho/2016）不能证明来源的会计等价性。Bela Vista do Paraíso/2014的差异未作为纠正纳入参考序列。其他财政核对的可追溯性也有待确认。",
+    "hi": "मूल FINBRA मानों की पाँच अस्वीकृतियाँ स्वतंत्र लेखांकन पुष्टि के बिना हैं: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 और Pato Branco/2012। माध्यिका से समायोजित तीन RREO पूर्तियाँ (Curiúva/2015, Congonhinhas/2016 और Jataizinho/2016) स्रोतों की लेखांकन समानता सिद्ध नहीं करतीं। Bela Vista do Paraíso/2014 का अंतर संदर्भ श्रृंखला में सुधार के रूप में शामिल नहीं हुआ। अन्य राजकोषीय मिलानों की पता लगाने योग्य जानकारी भी लंबित है।",
+    "ar": "تبقى خمسة استبعادات لقيم FINBRA الأصلية بلا تأكيد محاسبي مستقل: Paranaguá/2007 وPinhais/2007 وInajá/2008 وColombo/2009 وPato Branco/2012. لا تثبت ثلاث عمليات ملء RREO معدلة بالوسيط (Curiúva/2015 وCongonhinhas/2016 وJataizinho/2016) التكافؤ المحاسبي للمصادر. لم يدمج اختلاف Bela Vista do Paraíso/2014 كتصحيح للسلسلة المرجعية. كما تبقى إمكانية التتبع في مطابقات مالية أخرى معلقة.",
+    "bn": "মূল FINBRA মানের পাঁচটি প্রত্যাখ্যান স্বাধীন হিসাবরক্ষণ নিশ্চিতকরণ ছাড়াই রয়েছে: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 ও Pato Branco/2012। মধ্যক দিয়ে সমন্বিত তিনটি RREO পূরণ (Curiúva/2015, Congonhinhas/2016 ও Jataizinho/2016) উৎসের হিসাবরক্ষণ সমতুল্যতা প্রমাণ করে না। Bela Vista do Paraíso/2014-এর অমিল রেফারেন্স ধারায় সংশোধন হিসেবে যোগ করা হয়নি। অন্যান্য রাজস্ব মিলের অনুসরণযোগ্যতাও অমীমাংসিত।",
+    "id": "Lima penolakan nilai asli FINBRA belum mendapat konfirmasi akuntansi independen: Paranaguá/2007, Pinhais/2007, Inajá/2008, Colombo/2009 dan Pato Branco/2012. Tiga pengisian RREO yang disesuaikan dengan median (Curiúva/2015, Congonhinhas/2016 dan Jataizinho/2016) tidak membuktikan kesetaraan akuntansi sumber. Perbedaan Bela Vista do Paraíso/2014 tidak dimasukkan sebagai koreksi seri referensi. Keterlacakan dalam pencocokan fiskal lain juga masih tertunda.",
+    "ur": "اصل FINBRA اقدار کے پانچ استرداد آزاد حسابی تصدیق کے بغیر ہیں: Paranaguá/2007، Pinhais/2007، Inajá/2008، Colombo/2009 اور Pato Branco/2012۔ میڈین سے ایڈجسٹ تین RREO تکمیلات (Curiúva/2015، Congonhinhas/2016 اور Jataizinho/2016) ذرائع کی حسابی مساوات ثابت نہیں کرتیں۔ Bela Vista do Paraíso/2014 کا اختلاف حوالہ جاتی سلسلے میں اصلاح کے طور پر شامل نہیں ہوا۔ دیگر مالیاتی موازنوں کی سراغ پذیری بھی زیر التوا ہے۔"
+  },
+  "Reprodução numérica não substitui autenticação de todas as versões primárias. A reconsulta do BCB confirmou as 18 médias anuais e contagens. A origem histórica de Comex e VAF e a identidade binária dos arquivos cambiais ainda requerem conferência. O detalhamento setorial permanece restrito até avaliação de direitos e pequenas células. O acesso público às fontes não equivale a autorização de redistribuição integral.": {
+    "es": "La reproducción numérica no sustituye la autenticación de todas las versiones primarias. La nueva consulta del BCB confirmó los 18 promedios anuales y recuentos. El origen histórico de Comex y VAF y la identidad binaria de los archivos cambiarios aún requieren comprobación. El detalle sectorial sigue restringido hasta evaluar los derechos y las celdas pequeñas. El acceso público a las fuentes no equivale a autorización de redistribución integral.",
+    "fr": "La reproduction numérique ne remplace pas l’authentification de toutes les versions primaires. La nouvelle consultation du BCB a confirmé les 18 moyennes annuelles et les effectifs. L’origine historique de Comex et VAF et l’identité binaire des fichiers de change restent à vérifier. Le détail sectoriel demeure restreint dans l’attente d’une évaluation des droits et des petites cellules. L’accès public aux sources ne vaut pas autorisation de redistribution intégrale.",
+    "zh": "数值复现不能替代对所有原始版本的真实性核验。再次查询BCB确认了18个年度平均值及计数。Comex和VAF的历史来源及汇率文件的二进制一致性仍需核查。行业明细在评估权利和小单元格前仍受限制。公开访问来源不等于获得全面再分发授权。",
+    "hi": "संख्यात्मक पुनरुत्पादन सभी प्राथमिक संस्करणों के प्रमाणीकरण का विकल्प नहीं है। BCB के पुनः परामर्श ने 18 वार्षिक औसत और गणनाएँ पुष्ट कीं। Comex और VAF के ऐतिहासिक स्रोत और विनिमय दर फाइलों की बाइनरी समानता की जाँच अभी आवश्यक है। अधिकारों और छोटे सेल के मूल्यांकन तक क्षेत्रीय विवरण प्रतिबंधित हैं। स्रोतों तक सार्वजनिक पहुँच पूर्ण पुनर्वितरण की अनुमति के बराबर नहीं।",
+    "ar": "لا تحل إعادة الإنتاج العددية محل توثيق جميع النسخ الأولية. أكد الاستعلام مجدداً من BCB المتوسطات السنوية الـ18 والأعداد. لا يزال منشأ Comex وVAF التاريخي والتطابق الثنائي لملفات الصرف بحاجة للتحقق. تظل التفاصيل القطاعية مقيدة حتى تقييم الحقوق والخلايا الصغيرة. لا يعادل الوصول العام إلى المصادر إذناً بإعادة توزيعها بالكامل.",
+    "bn": "সংখ্যাগত পুনরুৎপাদন সব প্রাথমিক সংস্করণের প্রামাণিকতা যাচাইয়ের বিকল্প নয়। BCB পুনরায় অনুসন্ধানে 18টি বার্ষিক গড় ও গণনা নিশ্চিত হয়েছে। Comex ও VAF-এর ঐতিহাসিক উৎস এবং বিনিময় হার ফাইলের বাইনারি অভিন্নতা এখনও পরীক্ষা প্রয়োজন। অধিকার ও ছোট সেল মূল্যায়ন পর্যন্ত খাতভিত্তিক বিস্তারিত সীমাবদ্ধ। উৎসে প্রকাশ্য প্রবেশ পূর্ণ পুনর্বিতরণের অনুমতি নয়।",
+    "id": "Reproduksi numerik tidak menggantikan autentikasi semua versi primer. Konsultasi ulang BCB mengonfirmasi 18 rata-rata tahunan dan jumlahnya. Asal historis Comex dan VAF serta identitas biner berkas kurs masih perlu diperiksa. Rincian sektoral tetap terbatas hingga penilaian hak dan sel kecil. Akses publik ke sumber tidak setara izin redistribusi penuh.",
+    "ur": "عددی بازتولید تمام بنیادی ورژنز کی توثیق کا متبادل نہیں۔ BCB سے دوبارہ استفسار نے 18 سالانہ اوسطوں اور گنتیوں کی تصدیق کی۔ Comex اور VAF کے تاریخی ماخذ اور شرح مبادلہ فائلوں کی بائنری یکسانیت کی جانچ باقی ہے۔ حقوق اور چھوٹے خانوں کے جائزے تک شعبہ وار تفصیل محدود ہے۔ ذرائع تک عوامی رسائی مکمل دوبارہ تقسیم کی اجازت نہیں۔"
+  }
+});
