@@ -19954,3 +19954,207 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "علاقائی حوالہ: IBGE، Paraná کے 2022 کے بلدیاتی حدود کے ڈیٹاسیٹ کی بلدیات کی فہرست (صرف نام اور کوڈ)۔ شائع شدہ پینل کی حوالہ مدت: 2006–2023، سائنسی تحفظات کے ساتھ۔"
   }
 });
+
+// Privacy and anti-fraud notices, part 1.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "O IVEEM é um projeto de divulgação científica. O acesso a todas as consultas, dados públicos, gráficos, relatórios e à assistente Marie é gratuito, sem cadastro, assinatura ou doação.": {
+    "es": "IVEEM es un proyecto de divulgación científica. El acceso a todas las consultas, datos públicos, gráficos, informes y a la asistente Marie es gratuito, sin registro, suscripción ni donación.",
+    "fr": "L’IVEEM est un projet de diffusion scientifique. L’accès à toutes les consultations, données publiques, graphiques, rapports et à l’assistante Marie est gratuit, sans inscription, abonnement ni don.",
+    "zh": "IVEEM是一个科学传播项目。所有查询、公开数据、图表、报告及Marie助手均可免费使用，无需注册、订阅或捐款。",
+    "hi": "IVEEM वैज्ञानिक ज्ञान प्रसार की परियोजना है। सभी परामर्श, सार्वजनिक डेटा, चार्ट, रिपोर्ट और सहायक Marie तक पहुँच नि:शुल्क है, बिना पंजीकरण, सदस्यता या दान के।",
+    "ar": "IVEEM مشروع لنشر المعرفة العلمية. الوصول إلى جميع الاستعلامات والبيانات العامة والرسوم والتقارير والمساعدة Marie مجاني دون تسجيل أو اشتراك أو تبرع.",
+    "bn": "IVEEM একটি বিজ্ঞান প্রচার প্রকল্প। সব অনুসন্ধান, প্রকাশ্য উপাত্ত, চার্ট, প্রতিবেদন ও Marie সহকারীর ব্যবহার বিনামূল্যে, নিবন্ধন, সাবস্ক্রিপশন বা অনুদান ছাড়াই।",
+    "id": "IVEEM adalah proyek diseminasi ilmiah. Akses ke seluruh konsultasi, data publik, grafik, laporan dan asisten Marie gratis, tanpa pendaftaran, langganan atau donasi.",
+    "ur": "IVEEM سائنسی آگاہی کا منصوبہ ہے۔ تمام استفسارات، عوامی ڈیٹا، چارٹس، رپورٹس اور معاون Marie تک رسائی مفت ہے، بغیر رجسٹریشن، رکنیت یا عطیے کے۔"
+  },
+  "Para utilizar o portal, não é necessário informar nome, CPF, telefone, e-mail, senha, dados bancários ou cartão. O projeto não solicita transferências, Pix ou contribuições financeiras. Desconfie de qualquer pessoa que peça esses dados ou valores em nome do IVEEM. Não envie informações pessoais à assistente.": {
+    "es": "Para utilizar el portal no es necesario facilitar nombre, CPF, teléfono, correo electrónico, contraseña, datos bancarios ni tarjeta. El proyecto no solicita transferencias, Pix ni contribuciones financieras. Desconfíe de quien pida esos datos o dinero en nombre de IVEEM. No envíe información personal a la asistente.",
+    "fr": "Pour utiliser le portail, il n’est pas nécessaire de fournir votre nom, CPF, téléphone, courriel, mot de passe, coordonnées bancaires ou carte. Le projet ne sollicite ni virements, ni Pix, ni contributions financières. Méfiez-vous de toute personne demandant ces données ou de l’argent au nom de l’IVEEM. N’envoyez pas d’informations personnelles à l’assistante.",
+    "zh": "使用门户无需提供姓名、CPF、电话、电子邮件、密码、银行信息或银行卡。项目不要求转账、Pix付款或资金捐助。请警惕以IVEEM名义索取此类信息或金钱的人。不要向助手发送个人信息。",
+    "hi": "पोर्टल उपयोग करने के लिए नाम, CPF, फोन, ईमेल, पासवर्ड, बैंक विवरण या कार्ड देना आवश्यक नहीं है। परियोजना हस्तांतरण, Pix या वित्तीय योगदान नहीं माँगती। IVEEM के नाम पर ये विवरण या धन माँगने वाले से सावधान रहें। सहायक को निजी जानकारी न भेजें।",
+    "ar": "لا يلزم تقديم الاسم أو CPF أو الهاتف أو البريد الإلكتروني أو كلمة المرور أو البيانات المصرفية أو البطاقة لاستخدام البوابة. لا يطلب المشروع تحويلات أو Pix أو مساهمات مالية. احذر من أي شخص يطلب هذه البيانات أو الأموال باسم IVEEM. لا ترسل معلومات شخصية إلى المساعدة.",
+    "bn": "পোর্টাল ব্যবহারে নাম, CPF, ফোন, ইমেইল, পাসওয়ার্ড, ব্যাংক তথ্য বা কার্ড দিতে হয় না। প্রকল্প অর্থ স্থানান্তর, Pix বা আর্থিক অনুদান চায় না। IVEEM-এর নামে এসব তথ্য বা টাকা চাইলে সতর্ক থাকুন। সহকারীকে ব্যক্তিগত তথ্য পাঠাবেন না।",
+    "id": "Untuk menggunakan portal, tidak perlu memberikan nama, CPF, telepon, email, kata sandi, data bank atau kartu. Proyek tidak meminta transfer, Pix atau kontribusi keuangan. Waspadai siapa pun yang meminta data atau uang tersebut atas nama IVEEM. Jangan kirim informasi pribadi kepada asisten.",
+    "ur": "پورٹل استعمال کرنے کے لیے نام، CPF، فون، ای میل، پاس ورڈ، بینک تفصیلات یا کارڈ دینا ضروری نہیں۔ منصوبہ ٹرانسفر، Pix یا مالی تعاون نہیں مانگتا۔ IVEEM کے نام پر یہ معلومات یا رقم مانگنے والے سے محتاط رہیں۔ معاون کو ذاتی معلومات نہ بھیجیں۔"
+  },
+  "Atenção: proteja-se contra golpes e falsas arrecadações": {
+    "es": "Atención: protéjase de estafas y colectas falsas",
+    "fr": "Attention : protégez-vous des escroqueries et des fausses collectes",
+    "zh": "注意：防范诈骗与虚假募款",
+    "hi": "सावधान: धोखाधड़ी और झूठे चंदे से बचें",
+    "ar": "تنبيه: احمِ نفسك من الاحتيال وحملات التبرع المزيفة",
+    "bn": "সতর্কতা: প্রতারণা ও ভুয়া তহবিল সংগ্রহ থেকে নিজেকে রক্ষা করুন",
+    "id": "Perhatian: lindungi diri dari penipuan dan penggalangan dana palsu",
+    "ur": "توجہ: دھوکا دہی اور جعلی چندہ مہمات سے بچیں"
+  },
+  "O IVEEM não possui campanha de arrecadação, vaquinha ou chave Pix destinada a receber doações para o projeto. Não faça pagamentos em nome do IVEEM.": {
+    "es": "IVEEM no tiene campaña de recaudación, colecta ni clave Pix destinada a recibir donaciones para el proyecto. No realice pagos en nombre de IVEEM.",
+    "fr": "L’IVEEM n’a ni campagne de collecte, ni cagnotte, ni clé Pix destinée aux dons au projet. N’effectuez aucun paiement au nom de l’IVEEM.",
+    "zh": "IVEEM没有募款活动、众筹或用于接收项目捐款的Pix密钥。请勿以IVEEM名义付款。",
+    "hi": "IVEEM की कोई धनसंग्रह मुहिम, सामूहिक चंदा या परियोजना के दान के लिए Pix कुंजी नहीं है। IVEEM के नाम पर भुगतान न करें।",
+    "ar": "لا توجد لدى IVEEM حملة لجمع الأموال أو تمويل جماعي أو مفتاح Pix لتلقي التبرعات للمشروع. لا تدفع باسم IVEEM.",
+    "bn": "IVEEM-এর কোনো তহবিল সংগ্রহ অভিযান, যৌথ অনুদান ব্যবস্থা বা প্রকল্পের অনুদান গ্রহণের Pix কী নেই। IVEEM-এর নামে অর্থ পরিশোধ করবেন না।",
+    "id": "IVEEM tidak memiliki kampanye penggalangan dana, urun dana atau kunci Pix untuk menerima donasi proyek. Jangan melakukan pembayaran atas nama IVEEM.",
+    "ur": "IVEEM کی کوئی چندہ مہم، اجتماعی فنڈنگ یا منصوبے کے عطیات وصول کرنے کی Pix کلید نہیں ہے۔ IVEEM کے نام پر ادائیگی نہ کریں۔"
+  },
+  "Se algum dia houver uma iniciativa de arrecadação, ela será anunciada previamente neste portal e pelos canais oficiais do projeto, com finalidade, justificativa e destinação dos recursos claramente informadas. Essa possibilidade não altera a gratuidade do acesso. Não confie em cobranças, pedidos de Pix ou transferências divulgados por terceiros, mesmo que utilizem nosso nome, logotipo ou imagens do autor.": {
+    "es": "Si algún día hay una iniciativa de recaudación, se anunciará previamente en este portal y por los canales oficiales del proyecto, indicando claramente su finalidad, justificación y destino de los recursos. Esta posibilidad no modifica la gratuidad del acceso. No confíe en cobros, solicitudes de Pix o transferencias difundidos por terceros, aunque usen nuestro nombre, logotipo o imágenes del autor.",
+    "fr": "Si une initiative de collecte est lancée un jour, elle sera annoncée à l’avance sur ce portail et les canaux officiels du projet, avec indication claire de son objectif, de sa justification et de l’affectation des fonds. Cette possibilité ne change pas la gratuité de l’accès. Ne faites pas confiance aux demandes de paiement, de Pix ou de virement diffusées par des tiers, même s’ils utilisent notre nom, notre logo ou des images de l’auteur.",
+    "zh": "若将来开展募款活动，将提前在本门户及项目官方渠道公布，并明确说明目的、理由及资金用途。这种可能性不改变免费访问原则。不要相信第三方发布的收费、Pix付款或转账请求，即使其使用我们的名称、标志或作者照片。",
+    "hi": "यदि कभी धनसंग्रह की पहल होगी, तो इसकी घोषणा पहले इस पोर्टल और परियोजना के आधिकारिक माध्यमों पर होगी, जिसमें उद्देश्य, औचित्य और संसाधनों का उपयोग स्पष्ट होगा। इससे मुफ्त पहुँच नहीं बदलती। तीसरे पक्ष की वसूली, Pix या हस्तांतरण की माँग पर भरोसा न करें, भले ही वे हमारे नाम, लोगो या लेखक की तस्वीरों का उपयोग करें।",
+    "ar": "إذا أطلقت مبادرة لجمع الأموال يوماً ما، فسيعلن عنها مسبقاً في هذه البوابة وعبر قنوات المشروع الرسمية، مع بيان الغرض والمبررات وأوجه تخصيص الموارد بوضوح. لا تغير هذه الإمكانية مجانية الوصول. لا تثق بطلبات الدفع أو Pix أو التحويلات التي ينشرها أطراف ثالثة حتى إن استخدموا اسمنا أو شعارنا أو صور المؤلف.",
+    "bn": "ভবিষ্যতে কোনো তহবিল সংগ্রহ উদ্যোগ হলে আগে এই পোর্টাল ও প্রকল্পের আনুষ্ঠানিক মাধ্যমে উদ্দেশ্য, যুক্তি ও অর্থের ব্যবহার স্পষ্ট করে ঘোষণা করা হবে। এই সম্ভাবনা বিনামূল্যে প্রবেশাধিকার বদলায় না। তৃতীয় পক্ষের অর্থ দাবি, Pix বা স্থানান্তরের অনুরোধে বিশ্বাস করবেন না, এমনকি তারা আমাদের নাম, লোগো বা লেখকের ছবি ব্যবহার করলেও।",
+    "id": "Jika suatu hari ada inisiatif penggalangan dana, hal itu akan diumumkan terlebih dahulu di portal ini dan saluran resmi proyek, dengan tujuan, alasan dan penggunaan dana yang jelas. Kemungkinan ini tidak mengubah akses gratis. Jangan percaya tagihan, permintaan Pix atau transfer dari pihak ketiga, sekalipun menggunakan nama, logo atau gambar penulis kami.",
+    "ur": "اگر کبھی چندہ جمع کرنے کی کوئی مہم ہوگی تو پہلے اس پورٹل اور منصوبے کے باضابطہ ذرائع پر مقصد، جواز اور وسائل کا استعمال واضح کرکے اعلان کیا جائے گا۔ یہ امکان مفت رسائی نہیں بدلتا۔ تیسرے فریق کی ادائیگی، Pix یا ٹرانسفر کی درخواستوں پر بھروسا نہ کریں، خواہ وہ ہمارا نام، لوگو یا مصنف کی تصاویر استعمال کریں۔"
+  },
+  "Se receber uma mensagem suspeita": {
+    "es": "Si recibe un mensaje sospechoso",
+    "fr": "Si vous recevez un message suspect",
+    "zh": "如果收到可疑消息",
+    "hi": "यदि संदिग्ध संदेश मिले",
+    "ar": "إذا تلقيت رسالة مشبوهة",
+    "bn": "সন্দেহজনক বার্তা পেলে",
+    "id": "Jika menerima pesan mencurigakan",
+    "ur": "اگر مشکوک پیغام ملے"
+  },
+  "Na dúvida, não pague, não transfira dinheiro e não clique em links ou QR Codes recebidos.": {
+    "es": "En caso de duda, no pague, no transfiera dinero ni haga clic en enlaces o códigos QR recibidos.",
+    "fr": "En cas de doute, ne payez pas, ne transférez pas d’argent et ne cliquez pas sur les liens ou codes QR reçus.",
+    "zh": "如有疑问，请勿付款、转账或点击收到的链接及二维码。",
+    "hi": "संदेह होने पर भुगतान न करें, धन हस्तांतरित न करें और प्राप्त लिंक या QR कोड न खोलें।",
+    "ar": "عند الشك، لا تدفع ولا تحول أموالاً ولا تنقر على الروابط أو رموز QR الواردة.",
+    "bn": "সন্দেহ হলে অর্থ দেবেন না, টাকা স্থানান্তর করবেন না এবং প্রাপ্ত লিংক বা QR কোডে ক্লিক করবেন না।",
+    "id": "Jika ragu, jangan membayar, mentransfer uang atau mengeklik tautan maupun kode QR yang diterima.",
+    "ur": "شک کی صورت میں ادائیگی یا رقم منتقل نہ کریں اور موصولہ لنکس یا QR کوڈ نہ کھولیں۔"
+  },
+  "Não forneça senhas, códigos de segurança, documentos ou dados bancários.": {
+    "es": "No facilite contraseñas, códigos de seguridad, documentos ni datos bancarios.",
+    "fr": "Ne fournissez ni mots de passe, ni codes de sécurité, ni documents, ni coordonnées bancaires.",
+    "zh": "不要提供密码、安全验证码、证件或银行信息。",
+    "hi": "पासवर्ड, सुरक्षा कोड, दस्तावेज या बैंक विवरण न दें।",
+    "ar": "لا تقدم كلمات مرور أو رموز أمان أو وثائق أو بيانات مصرفية.",
+    "bn": "পাসওয়ার্ড, নিরাপত্তা কোড, নথি বা ব্যাংক তথ্য দেবেন না।",
+    "id": "Jangan berikan kata sandi, kode keamanan, dokumen atau data bank.",
+    "ur": "پاس ورڈ، سکیورٹی کوڈ، دستاویزات یا بینک تفصیلات نہ دیں۔"
+  },
+  "Confira as informações diretamente em iveem.com.br, sem utilizar os links da mensagem suspeita.": {
+    "es": "Compruebe la información directamente en iveem.com.br, sin usar los enlaces del mensaje sospechoso.",
+    "fr": "Vérifiez les informations directement sur iveem.com.br, sans utiliser les liens du message suspect.",
+    "zh": "直接访问iveem.com.br核实信息，不要使用可疑消息中的链接。",
+    "hi": "संदिग्ध संदेश के लिंक का उपयोग किए बिना iveem.com.br पर सीधे जानकारी जाँचें।",
+    "ar": "تحقق من المعلومات مباشرة على iveem.com.br دون استخدام روابط الرسالة المشبوهة.",
+    "bn": "সন্দেহজনক বার্তার লিংক ব্যবহার না করে সরাসরি iveem.com.br-এ তথ্য যাচাই করুন।",
+    "id": "Periksa informasi langsung di iveem.com.br tanpa memakai tautan pesan mencurigakan.",
+    "ur": "مشکوک پیغام کے لنکس استعمال کیے بغیر براہ راست iveem.com.br پر معلومات چیک کریں۔"
+  },
+  "Peça ajuda a uma pessoa de confiança que tenha familiaridade com serviços digitais e bancários, independentemente da idade.": {
+    "es": "Pida ayuda a una persona de confianza familiarizada con los servicios digitales y bancarios, independientemente de su edad.",
+    "fr": "Demandez de l’aide à une personne de confiance connaissant les services numériques et bancaires, quel que soit son âge.",
+    "zh": "无论年龄，请向熟悉数字及银行服务的可信人士求助。",
+    "hi": "आयु की परवाह किए बिना डिजिटल और बैंकिंग सेवाओं से परिचित किसी विश्वसनीय व्यक्ति से मदद लें।",
+    "ar": "اطلب المساعدة من شخص موثوق ملم بالخدمات الرقمية والمصرفية بغض النظر عن العمر.",
+    "bn": "বয়স নির্বিশেষে ডিজিটাল ও ব্যাংকিং সেবায় পরিচিত বিশ্বস্ত ব্যক্তির সাহায্য নিন।",
+    "id": "Mintalah bantuan orang tepercaya yang memahami layanan digital dan perbankan, tanpa memandang usia.",
+    "ur": "عمر سے قطع نظر ڈیجیٹل اور بینکاری خدمات سے واقف قابل اعتماد شخص سے مدد لیں۔"
+  },
+  "Se já fez um pagamento suspeito:": {
+    "es": "Si ya realizó un pago sospechoso:",
+    "fr": "Si vous avez déjà effectué un paiement suspect :",
+    "zh": "如果已经进行了可疑付款：",
+    "hi": "यदि संदिग्ध भुगतान पहले ही कर चुके हैं:",
+    "ar": "إذا أجريت بالفعل دفعة مشبوهة:",
+    "bn": "ইতিমধ্যে সন্দেহজনক অর্থ পরিশোধ করলে:",
+    "id": "Jika sudah melakukan pembayaran mencurigakan:",
+    "ur": "اگر مشکوک ادائیگی پہلے ہی کر چکے ہیں:"
+  },
+  "entre imediatamente em contato com seu banco pelos canais oficiais. Em caso de suspeita de fraude via Pix, solicite a análise pelo Mecanismo Especial de Devolução (MED). Preserve as evidências e registre um boletim de ocorrência. A devolução não é garantida. Não espere uma resposta do projeto para procurar seu banco ou a polícia.": {
+    "es": "póngase inmediatamente en contacto con su banco por los canales oficiales. Si sospecha fraude mediante Pix, solicite un análisis por el Mecanismo Especial de Devolución (MED). Conserve las pruebas y presente una denuncia policial. La devolución no está garantizada. No espere una respuesta del proyecto para acudir al banco o a la policía.",
+    "fr": "contactez immédiatement votre banque par ses canaux officiels. En cas de suspicion de fraude via Pix, demandez un examen au titre du Mécanisme spécial de remboursement (MED). Conservez les preuves et déposez une plainte auprès de la police. Le remboursement n’est pas garanti. N’attendez pas la réponse du projet pour contacter la banque ou la police.",
+    "zh": "立即通过官方渠道联系银行。如怀疑Pix诈骗，请申请通过特别退款机制（MED）审查。保留证据并向警方报案。不保证退款。不要等待项目答复后才联系银行或警方。",
+    "hi": "अपने बैंक से आधिकारिक माध्यमों से तुरंत संपर्क करें। Pix धोखाधड़ी का संदेह हो तो विशेष वापसी तंत्र (MED) के तहत समीक्षा माँगें। साक्ष्य सुरक्षित रखें और पुलिस रिपोर्ट दर्ज करें। धनवापसी सुनिश्चित नहीं है। बैंक या पुलिस से संपर्क करने के लिए परियोजना के उत्तर की प्रतीक्षा न करें।",
+    "ar": "اتصل فوراً بمصرفك عبر قنواته الرسمية. عند الاشتباه في احتيال عبر Pix، اطلب المراجعة بموجب آلية الاسترداد الخاصة (MED). احتفظ بالأدلة وسجل بلاغاً لدى الشرطة. الاسترداد غير مضمون. لا تنتظر رد المشروع للتواصل مع المصرف أو الشرطة.",
+    "bn": "অবিলম্বে আনুষ্ঠানিক মাধ্যমে ব্যাংকের সঙ্গে যোগাযোগ করুন। Pix জালিয়াতির সন্দেহ হলে বিশেষ ফেরত ব্যবস্থা (MED)-এর অধীনে পর্যালোচনা চান। প্রমাণ সংরক্ষণ করুন ও পুলিশে অভিযোগ করুন। অর্থ ফেরত নিশ্চিত নয়। ব্যাংক বা পুলিশের কাছে যেতে প্রকল্পের উত্তরের অপেক্ষা করবেন না।",
+    "id": "segera hubungi bank melalui saluran resminya. Jika diduga terjadi penipuan melalui Pix, minta pemeriksaan lewat Mekanisme Pengembalian Khusus (MED). Simpan bukti dan buat laporan polisi. Pengembalian tidak dijamin. Jangan menunggu jawaban proyek untuk menghubungi bank atau polisi.",
+    "ur": "فوراً اپنے بینک کے باضابطہ ذرائع سے رابطہ کریں۔ Pix فراڈ کا شبہ ہو تو خصوصی واپسی کے طریقہ کار (MED) کے تحت جائزہ طلب کریں۔ شواہد محفوظ کریں اور پولیس رپورٹ درج کریں۔ رقم کی واپسی یقینی نہیں۔ بینک یا پولیس سے رابطے کے لیے منصوبے کے جواب کا انتظار نہ کریں۔"
+  },
+  "Para golpes no Paraná, consulte o serviço gratuito da Polícia Civil do Paraná (PCPR) para registrar boletim de ocorrência de estelionato pela internet. Se o caso não atender aos requisitos do serviço, procure uma delegacia. Em outros estados, consulte a Polícia Civil competente. Informe seus dados pessoais apenas no serviço policial oficial, não ao IVEEM.": {
+    "es": "Para estafas en Paraná, consulte el servicio gratuito de la Policía Civil de Paraná (PCPR) para denunciar fraude por internet. Si el caso no cumple los requisitos del servicio, acuda a una comisaría. En otros estados, consulte a la Policía Civil competente. Facilite sus datos personales únicamente al servicio policial oficial, no a IVEEM.",
+    "fr": "Pour les escroqueries au Paraná, consultez le service gratuit de la Police civile du Paraná (PCPR) permettant de signaler une fraude en ligne. Si le cas ne remplit pas les conditions, rendez-vous dans un commissariat. Dans les autres États, consultez la police civile compétente. Ne communiquez vos données personnelles qu’au service de police officiel, pas à l’IVEEM.",
+    "zh": "若在Paraná遇到诈骗，请使用Paraná民警部门（PCPR）的免费在线诈骗报案服务。若案件不符合该服务要求，请前往警察局。在其他州，请联系有管辖权的民警部门。仅向官方警务服务提供个人数据，不要向IVEEM提供。",
+    "hi": "Paraná में धोखाधड़ी के लिए Paraná की सिविल पुलिस (PCPR) की मुफ्त ऑनलाइन धोखाधड़ी रिपोर्ट सेवा देखें। यदि मामला सेवा की शर्तें पूरी नहीं करता, पुलिस थाने जाएँ। अन्य राज्यों में संबंधित सिविल पुलिस से संपर्क करें। निजी डेटा केवल आधिकारिक पुलिस सेवा को दें, IVEEM को नहीं।",
+    "ar": "في حالات الاحتيال في Paraná، راجع الخدمة المجانية للشرطة المدنية في Paraná (PCPR) لتسجيل بلاغ احتيال عبر الإنترنت. إذا لم تستوف الحالة شروط الخدمة فتوجه إلى مركز الشرطة. في الولايات الأخرى راجع الشرطة المدنية المختصة. قدم بياناتك الشخصية فقط للخدمة الشرطية الرسمية وليس لـ IVEEM.",
+    "bn": "Paraná-তে প্রতারণার জন্য Paraná সিভিল পুলিশ (PCPR)-এর বিনামূল্যের অনলাইন প্রতারণা অভিযোগ সেবা দেখুন। ঘটনা সেবার শর্ত পূরণ না করলে থানায় যান। অন্য রাজ্যে সংশ্লিষ্ট সিভিল পুলিশের সঙ্গে যোগাযোগ করুন। ব্যক্তিগত তথ্য শুধু আনুষ্ঠানিক পুলিশ সেবাকে দিন, IVEEM-কে নয়।",
+    "id": "Untuk penipuan di Paraná, gunakan layanan gratis Polisi Sipil Paraná (PCPR) untuk membuat laporan penipuan daring. Jika kasus tidak memenuhi persyaratan layanan, datangi kantor polisi. Di negara bagian lain, hubungi Polisi Sipil yang berwenang. Berikan data pribadi hanya pada layanan polisi resmi, bukan kepada IVEEM.",
+    "ur": "Paraná میں دھوکا دہی کے لیے Paraná کی سول پولیس (PCPR) کی مفت آن لائن فراڈ رپورٹ سروس دیکھیں۔ اگر معاملہ سروس کی شرائط پر پورا نہ اترے تو تھانے جائیں۔ دیگر ریاستوں میں متعلقہ سول پولیس سے رابطہ کریں۔ ذاتی معلومات صرف باضابطہ پولیس سروس کو دیں، IVEEM کو نہیں۔"
+  },
+  "Registrar boletim de ocorrência de estelionato — Polícia Civil do Paraná (nova aba)": {
+    "es": "Denunciar fraude — Policía Civil de Paraná (nueva pestaña)",
+    "fr": "Déclarer une escroquerie — Police civile du Paraná (nouvel onglet)",
+    "zh": "诈骗报案 — Paraná民警部门（新标签页）",
+    "hi": "धोखाधड़ी रिपोर्ट दर्ज करें — Paraná सिविल पुलिस (नया टैब)",
+    "ar": "تسجيل بلاغ احتيال — الشرطة المدنية في Paraná (علامة تبويب جديدة)",
+    "bn": "প্রতারণার অভিযোগ করুন — Paraná সিভিল পুলিশ (নতুন ট্যাব)",
+    "id": "Buat laporan penipuan — Polisi Sipil Paraná (tab baru)",
+    "ur": "فراڈ رپورٹ درج کریں — Paraná سول پولیس (نیا ٹیب)"
+  },
+  "Proteja seu CPF ou CNPJ em caso de vazamento de dados": {
+    "es": "Proteja su CPF o CNPJ en caso de filtración de datos",
+    "fr": "Protégez votre CPF ou CNPJ en cas de fuite de données",
+    "zh": "数据泄露时保护您的CPF或CNPJ",
+    "hi": "डेटा लीक होने पर अपना CPF या CNPJ सुरक्षित करें",
+    "ar": "احمِ CPF أو CNPJ في حال تسرب البيانات",
+    "bn": "তথ্য ফাঁস হলে আপনার CPF বা CNPJ সুরক্ষিত করুন",
+    "id": "Lindungi CPF atau CNPJ Anda jika terjadi kebocoran data",
+    "ur": "ڈیٹا لیک کی صورت میں اپنا CPF یا CNPJ محفوظ کریں"
+  },
+  "serviço gratuito do Banco Central para impedir a abertura de novas contas e a inclusão como titular ou representante em contas abrangidas pelo serviço enquanto a proteção estiver ativa. Pode ser utilizado preventivamente, mesmo sem suspeita de vazamento. Acesse o serviço oficial com sua conta gov.br de nível prata ou ouro e verificação em duas etapas; ative a proteção no Meu BC. Quando precisar abrir uma conta, poderá desativá-la e reativá-la depois.": {
+    "es": "servicio gratuito del Banco Central para impedir la apertura de nuevas cuentas y la inclusión como titular o representante en las cuentas cubiertas mientras la protección esté activa. Puede utilizarse preventivamente, incluso sin sospecha de filtración. Acceda al servicio oficial con su cuenta gov.br de nivel plata u oro y verificación en dos pasos; active la protección en Meu BC. Cuando necesite abrir una cuenta, podrá desactivarla y reactivarla después.",
+    "fr": "service gratuit de la Banque centrale empêchant l’ouverture de nouveaux comptes et l’ajout comme titulaire ou représentant dans les comptes couverts tant que la protection est active. Il peut être utilisé à titre préventif, même sans suspicion de fuite. Accédez au service officiel avec votre compte gov.br de niveau argent ou or et la vérification en deux étapes ; activez la protection dans Meu BC. Si vous devez ouvrir un compte, vous pourrez la désactiver puis la réactiver.",
+    "zh": "巴西中央银行的免费服务，在保护启用期间，阻止开立新账户及在服务覆盖账户中被加入为账户持有人或代表。即使没有怀疑数据泄露，也可预防性使用。使用银级或金级gov.br账户及双重验证访问官方服务，在Meu BC启用保护。需要开户时可停用，之后重新启用。",
+    "hi": "केंद्रीय बैंक की मुफ्त सेवा, जो सुरक्षा सक्रिय रहने पर नए खाते खोलने और सेवा के दायरे वाले खातों में धारक या प्रतिनिधि के रूप में जोड़ने से रोकती है। लीक का संदेह न होने पर भी रोकथाम के लिए उपयोग कर सकते हैं। रजत या स्वर्ण स्तर के gov.br खाते और दो-चरण सत्यापन से आधिकारिक सेवा खोलें; Meu BC में सुरक्षा सक्रिय करें। खाता खोलने की आवश्यकता पर निष्क्रिय कर फिर सक्रिय कर सकते हैं।",
+    "ar": "خدمة مجانية من البنك المركزي لمنع فتح حسابات جديدة وإدراجك كصاحب حساب أو ممثل في الحسابات المشمولة ما دامت الحماية نشطة. يمكن استخدامها وقائياً حتى دون اشتباه في تسرب. ادخل الخدمة الرسمية بحساب gov.br من المستوى الفضي أو الذهبي والتحقق بخطوتين، وفعّل الحماية في Meu BC. عند الحاجة إلى فتح حساب، يمكنك إيقافها وإعادة تفعيلها لاحقاً.",
+    "bn": "কেন্দ্রীয় ব্যাংকের বিনামূল্যের সেবা, সুরক্ষা সক্রিয় থাকা অবস্থায় নতুন হিসাব খোলা ও সেবার আওতাভুক্ত হিসাবে মালিক বা প্রতিনিধি হিসেবে যুক্ত হওয়া প্রতিরোধ করে। তথ্য ফাঁসের সন্দেহ না থাকলেও প্রতিরোধমূলক ব্যবহার করা যায়। রুপালি বা সোনালি স্তরের gov.br অ্যাকাউন্ট ও দুই ধাপের যাচাই দিয়ে আনুষ্ঠানিক সেবা খুলুন; Meu BC-তে সুরক্ষা চালু করুন। হিসাব খোলার প্রয়োজন হলে বন্ধ করে পরে পুনরায় চালু করতে পারবেন।",
+    "id": "layanan gratis Bank Sentral untuk mencegah pembukaan rekening baru dan pencantuman sebagai pemilik atau perwakilan pada rekening yang dicakup selama perlindungan aktif. Dapat digunakan secara preventif meski tanpa dugaan kebocoran. Akses layanan resmi dengan akun gov.br tingkat perak atau emas dan verifikasi dua langkah; aktifkan perlindungan di Meu BC. Jika perlu membuka rekening, nonaktifkan dan aktifkan kembali setelahnya.",
+    "ur": "مرکزی بینک کی مفت سروس جو تحفظ فعال رہنے کے دوران نئے اکاؤنٹس کھولنے اور متعلقہ اکاؤنٹس میں بطور مالک یا نمائندہ شامل ہونے سے روکتی ہے۔ لیک کا شبہ نہ ہو تب بھی احتیاطاً استعمال ہو سکتی ہے۔ سلور یا گولڈ سطح کے gov.br اکاؤنٹ اور دو مرحلوں کی تصدیق سے باضابطہ سروس کھولیں؛ Meu BC میں تحفظ فعال کریں۔ اکاؤنٹ کھولنا ہو تو اسے غیر فعال کرکے بعد میں دوبارہ فعال کر سکتے ہیں۔"
+  },
+  "Essa proteção não apaga dados vazados, não encerra contas existentes e não impede todos os tipos de fraude. Para verificar se existem relacionamentos bancários que você não reconhece, consulte também o relatório de Contas e Relacionamentos (CCS) do Registrato e procure a instituição responsável se encontrar irregularidades.": {
+    "es": "Esta protección no borra datos filtrados, no cierra cuentas existentes ni impide todos los tipos de fraude. Para comprobar si existen relaciones bancarias que no reconoce, consulte también el informe de Cuentas y Relaciones (CCS) de Registrato y contacte a la institución responsable si encuentra irregularidades.",
+    "fr": "Cette protection n’efface pas les données divulguées, ne ferme pas les comptes existants et n’empêche pas tous les types de fraude. Pour vérifier l’existence de relations bancaires que vous ne reconnaissez pas, consultez aussi le rapport Comptes et relations (CCS) de Registrato et contactez l’établissement responsable en cas d’irrégularité.",
+    "zh": "此保护不会删除泄露的数据、关闭现有账户或阻止所有类型的诈骗。要检查是否存在不认识的银行关系，请同时查阅Registrato的账户与关系报告（CCS），若发现异常，请联系负责机构。",
+    "hi": "यह सुरक्षा लीक हुआ डेटा नहीं मिटाती, मौजूदा खाते बंद नहीं करती और सभी प्रकार की धोखाधड़ी नहीं रोकती। अपरिचित बैंकिंग संबंध जाँचने के लिए Registrato की खाते और संबंध रिपोर्ट (CCS) भी देखें और अनियमितता मिलने पर संबंधित संस्था से संपर्क करें।",
+    "ar": "لا تمحو هذه الحماية البيانات المسربة ولا تغلق الحسابات القائمة ولا تمنع جميع أنواع الاحتيال. للتحقق من وجود علاقات مصرفية لا تعرفها، راجع أيضاً تقرير الحسابات والعلاقات (CCS) في Registrato واتصل بالمؤسسة المسؤولة إن وجدت مخالفات.",
+    "bn": "এই সুরক্ষা ফাঁস হওয়া তথ্য মুছে দেয় না, বিদ্যমান হিসাব বন্ধ করে না এবং সব ধরনের প্রতারণা ঠেকায় না। অপরিচিত ব্যাংকিং সম্পর্ক আছে কি না দেখতে Registrato-র হিসাব ও সম্পর্ক প্রতিবেদন (CCS) দেখুন এবং অনিয়ম পেলে দায়ী প্রতিষ্ঠানের সঙ্গে যোগাযোগ করুন।",
+    "id": "Perlindungan ini tidak menghapus data bocor, tidak menutup rekening yang sudah ada dan tidak mencegah semua jenis penipuan. Untuk memeriksa hubungan perbankan yang tidak dikenali, lihat juga laporan Rekening dan Hubungan (CCS) Registrato dan hubungi lembaga terkait jika menemukan kejanggalan.",
+    "ur": "یہ تحفظ لیک شدہ ڈیٹا نہیں مٹاتا، موجودہ اکاؤنٹس بند نہیں کرتا اور ہر قسم کے فراڈ کو نہیں روکتا۔ غیر مانوس بینکاری تعلقات کی جانچ کے لیے Registrato کی اکاؤنٹس اور تعلقات رپورٹ (CCS) بھی دیکھیں اور بے ضابطگی ملنے پر متعلقہ ادارے سے رابطہ کریں۔"
+  },
+  "Acessar BC PROTEGE+ — serviço oficial gratuito (nova aba)": {
+    "es": "Acceder a BC PROTEGE+ — servicio oficial gratuito (nueva pestaña)",
+    "fr": "Accéder à BC PROTEGE+ — service officiel gratuit (nouvel onglet)",
+    "zh": "访问BC PROTEGE+ — 免费官方服务（新标签页）",
+    "hi": "BC PROTEGE+ खोलें — मुफ्त आधिकारिक सेवा (नया टैब)",
+    "ar": "الوصول إلى BC PROTEGE+ — خدمة رسمية مجانية (علامة تبويب جديدة)",
+    "bn": "BC PROTEGE+ খুলুন — বিনামূল্যের আনুষ্ঠানিক সেবা (নতুন ট্যাব)",
+    "id": "Akses BC PROTEGE+ — layanan resmi gratis (tab baru)",
+    "ur": "BC PROTEGE+ کھولیں — مفت باضابطہ سروس (نیا ٹیب)"
+  },
+  "Consultar contas e relacionamentos — Registrato (nova aba)": {
+    "es": "Consultar cuentas y relaciones — Registrato (nueva pestaña)",
+    "fr": "Consulter les comptes et relations — Registrato (nouvel onglet)",
+    "zh": "查询账户及关系 — Registrato（新标签页）",
+    "hi": "खाते और संबंध देखें — Registrato (नया टैब)",
+    "ar": "الاطلاع على الحسابات والعلاقات — Registrato (علامة تبويب جديدة)",
+    "bn": "হিসাব ও সম্পর্ক দেখুন — Registrato (নতুন ট্যাব)",
+    "id": "Periksa rekening dan hubungan — Registrato (tab baru)",
+    "ur": "اکاؤنٹس اور تعلقات دیکھیں — Registrato (نیا ٹیب)"
+  },
+  "Nunca pague para ativar a proteção e nunca informe suas credenciais gov.br ao IVEEM ou a terceiros. Se houver movimentação suspeita ou fraude em andamento, contate imediatamente seu banco pelos canais oficiais.": {
+    "es": "Nunca pague para activar la protección ni facilite sus credenciales gov.br a IVEEM o a terceros. Si hay movimientos sospechosos o fraude en curso, contacte inmediatamente con su banco por los canales oficiales.",
+    "fr": "Ne payez jamais pour activer la protection et ne communiquez jamais vos identifiants gov.br à l’IVEEM ni à des tiers. En cas de mouvement suspect ou de fraude en cours, contactez immédiatement votre banque par ses canaux officiels.",
+    "zh": "启用保护无需付费，切勿向IVEEM或第三方提供gov.br登录凭据。如发现可疑交易或正在发生的诈骗，请立即通过官方渠道联系银行。",
+    "hi": "सुरक्षा सक्रिय करने के लिए कभी भुगतान न करें और gov.br क्रेडेंशियल IVEEM या तीसरे पक्ष को कभी न दें। संदिग्ध लेनदेन या चल रही धोखाधड़ी पर बैंक के आधिकारिक माध्यमों से तुरंत संपर्क करें।",
+    "ar": "لا تدفع مطلقاً لتفعيل الحماية ولا تقدم بيانات دخول gov.br إلى IVEEM أو أطراف ثالثة. إذا وجدت حركة مشبوهة أو احتيالاً جارياً فاتصل فوراً بمصرفك عبر قنواته الرسمية.",
+    "bn": "সুরক্ষা চালু করতে কখনো অর্থ দেবেন না এবং gov.br লগইন তথ্য IVEEM বা তৃতীয় পক্ষকে দেবেন না। সন্দেহজনক লেনদেন বা চলমান প্রতারণা থাকলে অবিলম্বে ব্যাংকের আনুষ্ঠানিক মাধ্যমে যোগাযোগ করুন।",
+    "id": "Jangan pernah membayar untuk mengaktifkan perlindungan atau memberikan kredensial gov.br kepada IVEEM maupun pihak ketiga. Jika ada transaksi mencurigakan atau penipuan berlangsung, segera hubungi bank melalui saluran resmi.",
+    "ur": "تحفظ فعال کرنے کے لیے کبھی ادائیگی نہ کریں اور gov.br کی اسناد IVEEM یا تیسرے فریق کو نہ دیں۔ مشکوک لین دین یا جاری فراڈ کی صورت میں فوراً بینک کے باضابطہ ذرائع سے رابطہ کریں۔"
+  }
+});
