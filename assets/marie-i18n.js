@@ -11904,3 +11904,526 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "B61": {
+    "pt-PT": {
+      "q": "O que poderia refutar a nossa interpretação do IVEEM como indicador de vulnerabilidade, sem simplesmente a redefinir?",
+      "a": "Se novas análises independentes mostrarem repetidamente que o IVEEM não se relaciona com resultados económicos adversos relevantes, isso enfraquece a nossa interpretação. Um índice calcula sempre a fórmula escolhida; o desafio científico é demonstrar que esta representa algo importante no mundo real.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 61"
+    },
+    "en-US": {
+      "q": "What could refute our interpretation of IVEEM as a vulnerability indicator without merely redefining it?",
+      "a": "If new independent analyses repeatedly show that IVEEM is unrelated to relevant adverse economic outcomes, that weakens our interpretation. An index always computes its chosen formula; the scientific challenge is to show that this formula represents something important in the real world.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 61"
+    },
+    "es": {
+      "q": "¿Qué podría refutar nuestra interpretación del IVEEM como indicador de vulnerabilidad sin simplemente redefinirla?",
+      "a": "Si nuevos análisis independientes muestran repetidamente que IVEEM no se relaciona con resultados económicos adversos relevantes, eso debilita nuestra interpretación. Un índice siempre calcula la fórmula elegida; el reto científico es demostrar que representa algo importante en el mundo real.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 61"
+    },
+    "fr": {
+      "q": "Qu’est-ce qui pourrait réfuter notre interprétation de l’IVEEM comme indicateur de vulnérabilité sans simplement la redéfinir ?",
+      "a": "Si de nouvelles analyses indépendantes montrent à plusieurs reprises que l’IVEEM n’est pas associé à des résultats économiques défavorables pertinents, notre interprétation s’en trouve affaiblie. Un indice calcule toujours la formule choisie ; le défi scientifique est de montrer qu’elle représente quelque chose d’important dans le monde réel.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 61"
+    },
+    "zh": {
+      "q": "什么证据能反驳IVEEM作为脆弱性指标的解释，而非仅重新定义它？",
+      "a": "如果新的独立分析反复发现IVEEM与相关的不利经济结果无关，这会削弱我们的解释。指数总是按选定公式计算；科学挑战是证明该公式代表现实世界中的重要事物。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题61"
+    },
+    "hi": {
+      "q": "IVEEM की भेद्यता संकेतक वाली व्याख्या को केवल पुनर्परिभाषित करने के बजाय कौन सा साक्ष्य खंडित कर सकता है?",
+      "a": "यदि नए स्वतंत्र विश्लेषण बार-बार दिखाएँ कि IVEEM प्रासंगिक प्रतिकूल आर्थिक परिणामों से संबंधित नहीं है, तो हमारी व्याख्या कमजोर होगी। सूचकांक चुने हुए सूत्र की गणना करता है; वैज्ञानिक चुनौती यह दिखाना है कि सूत्र वास्तविक दुनिया में किसी महत्वपूर्ण बात को दर्शाता है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 61"
+    },
+    "ar": {
+      "q": "ما الذي قد يدحض تفسيرنا لـ IVEEM كمؤشر للهشاشة دون مجرد إعادة تعريفه؟",
+      "a": "إذا أظهرت تحليلات مستقلة جديدة مراراً أن IVEEM لا يرتبط بنتائج اقتصادية سلبية ذات صلة، فإن ذلك يضعف تفسيرنا. يحسب المؤشر الصيغة المختارة دائماً؛ والتحدي العلمي هو إثبات أنها تمثل شيئاً مهماً في الواقع.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 61"
+    },
+    "bn": {
+      "q": "শুধু পুনঃসংজ্ঞায়িত না করে কোন প্রমাণ IVEEM-কে ভঙ্গুরতার সূচক হিসেবে আমাদের ব্যাখ্যা খণ্ডন করতে পারে?",
+      "a": "নতুন স্বাধীন বিশ্লেষণে বারবার দেখা গেলে যে IVEEM প্রাসঙ্গিক প্রতিকূল অর্থনৈতিক ফলের সঙ্গে সম্পর্কিত নয়, আমাদের ব্যাখ্যা দুর্বল হবে। সূচক নির্বাচিত সূত্র গণনা করে; বৈজ্ঞানিক চ্যালেঞ্জ হলো সূত্রটি বাস্তবে গুরুত্বপূর্ণ কিছু উপস্থাপন করে তা দেখানো।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 61"
+    },
+    "id": {
+      "q": "Apa yang dapat membantah penafsiran IVEEM sebagai indikator kerentanan tanpa sekadar mendefinisikannya ulang?",
+      "a": "Jika analisis independen baru berulang kali menunjukkan IVEEM tidak terkait dengan hasil ekonomi buruk yang relevan, penafsiran kami melemah. Indeks selalu menghitung rumus yang dipilih; tantangan ilmiah adalah menunjukkan bahwa rumus itu mewakili sesuatu yang penting di dunia nyata.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 61"
+    },
+    "ur": {
+      "q": "محض نئی تعریف دینے کے بجائے IVEEM کو کمزوری کا اشاریہ سمجھنے کی ہماری تشریح کو کیا رد کر سکتا ہے؟",
+      "a": "اگر نئے آزاد تجزیے بار بار دکھائیں کہ IVEEM متعلقہ منفی معاشی نتائج سے وابستہ نہیں، تو ہماری تشریح کمزور ہوگی۔ اشاریہ منتخب فارمولے کا حساب کرتا ہے؛ سائنسی چیلنج دکھانا ہے کہ فارمولا حقیقی دنیا میں کسی اہم چیز کی نمائندگی کرتا ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 61"
+    }
+  },
+  "B62": {
+    "pt-PT": {
+      "q": "Se o objectivo é o bem-estar humano, bastam o emprego formal e os índices sectoriais para avaliar a melhor política pública?",
+      "a": "Não. O bem-estar envolve também saúde, educação, rendimento, desigualdade, informalidade e outros factores. O IVEEM não mede todos estes aspectos nem estima os efeitos das políticas públicas. Pode complementar uma avaliação, mas não substituí-la.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 62"
+    },
+    "en-US": {
+      "q": "If the objective is human well-being, are formal employment and sectoral indices sufficient to assess the best public policy?",
+      "a": "No. Well-being also involves health, education, income, inequality, informality and many other factors. IVEEM does not measure all these aspects or estimate public policy effects. It can complement an evaluation but cannot replace it.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 62"
+    },
+    "es": {
+      "q": "Si el objetivo es el bienestar humano, ¿bastan el empleo formal y los índices sectoriales para evaluar la mejor política pública?",
+      "a": "No. El bienestar también incluye salud, educación, ingresos, desigualdad, informalidad y otros factores. IVEEM no mide todos esos aspectos ni estima los efectos de las políticas públicas. Puede complementar una evaluación, pero no sustituirla.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 62"
+    },
+    "fr": {
+      "q": "Si l’objectif est le bien-être humain, l’emploi formel et les indices sectoriels suffisent-ils pour évaluer la meilleure politique publique ?",
+      "a": "Non. Le bien-être comprend aussi la santé, l’éducation, le revenu, les inégalités, l’informalité et bien d’autres facteurs. L’IVEEM ne mesure pas tous ces aspects et n’estime pas les effets des politiques publiques. Il peut compléter une évaluation, pas la remplacer.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 62"
+    },
+    "zh": {
+      "q": "如果目标是人类福祉，正式就业和行业指标足以评估最佳公共政策吗？",
+      "a": "不足以。福祉还涉及健康、教育、收入、不平等、非正规就业等许多因素。IVEEM并不衡量所有这些方面，也不估计公共政策效果。它可以补充评估，但不能取代评估。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题62"
+    },
+    "hi": {
+      "q": "यदि लक्ष्य मानव कल्याण है तो क्या औपचारिक रोजगार और क्षेत्रीय सूचकांक सर्वोत्तम सार्वजनिक नीति के आकलन के लिए पर्याप्त हैं?",
+      "a": "नहीं। कल्याण में स्वास्थ्य, शिक्षा, आय, असमानता, अनौपचारिकता और कई अन्य कारक भी हैं। IVEEM इन सभी पहलुओं को नहीं मापता और सार्वजनिक नीतियों के प्रभावों का अनुमान नहीं लगाता। यह मूल्यांकन का पूरक हो सकता है, विकल्प नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 62"
+    },
+    "ar": {
+      "q": "إذا كان الهدف رفاه الإنسان، فهل تكفي العمالة الرسمية والمؤشرات القطاعية لتقييم أفضل سياسة عامة؟",
+      "a": "لا. يشمل الرفاه أيضاً الصحة والتعليم والدخل وعدم المساواة والقطاع غير الرسمي وعوامل أخرى كثيرة. لا يقيس IVEEM كل هذه الجوانب ولا يقدر آثار السياسات العامة. يمكنه استكمال التقييم لا استبداله.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 62"
+    },
+    "bn": {
+      "q": "মানবকল্যাণ লক্ষ্য হলে আনুষ্ঠানিক কর্মসংস্থান ও খাতভিত্তিক সূচক কি সেরা জননীতি মূল্যায়নের জন্য যথেষ্ট?",
+      "a": "না। কল্যাণে স্বাস্থ্য, শিক্ষা, আয়, বৈষম্য, অনানুষ্ঠানিকতা ও আরও অনেক বিষয় রয়েছে। IVEEM এসব সব মাপে না বা জননীতির প্রভাব অনুমান করে না। এটি মূল্যায়নের পরিপূরক হতে পারে, বিকল্প নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 62"
+    },
+    "id": {
+      "q": "Jika tujuannya kesejahteraan manusia, apakah pekerjaan formal dan indeks sektoral cukup untuk menilai kebijakan publik terbaik?",
+      "a": "Tidak. Kesejahteraan juga mencakup kesehatan, pendidikan, pendapatan, ketimpangan, informalitas dan banyak faktor lain. IVEEM tidak mengukur semua aspek ini atau mengestimasi dampak kebijakan publik. Ia dapat melengkapi evaluasi, bukan menggantikannya.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 62"
+    },
+    "ur": {
+      "q": "اگر مقصد انسانی فلاح ہے تو کیا رسمی روزگار اور شعبہ وار اشاریے بہترین عوامی پالیسی کے جائزے کے لیے کافی ہیں؟",
+      "a": "نہیں۔ فلاح میں صحت، تعلیم، آمدنی، عدم مساوات، غیر رسمی معیشت اور بہت سے دیگر عوامل بھی شامل ہیں۔ IVEEM ان سب کو نہیں ناپتا اور عوامی پالیسیوں کے اثرات کا تخمینہ نہیں لگاتا۔ یہ جائزے کی تکمیل کر سکتا ہے، اس کی جگہ نہیں لے سکتا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 62"
+    }
+  },
+  "B63": {
+    "pt-PT": {
+      "q": "A normalização min-max da IEXP não fica dominada por valores extremos, como Paranaguá?",
+      "a": "Sim. Valores muito elevados de alguns municípios podem comprimir as diferenças entre a maioria dos restantes após a normalização. Isto reduz o peso efectivo da intensidade exportadora na variação do índice. Testámos alternativas e reconhecemos esta limitação.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 63"
+    },
+    "en-US": {
+      "q": "Isn't IEXP's min-max normalization dominated by extreme values such as Paranaguá?",
+      "a": "Yes. Very high values in some municipalities can compress differences among most others after normalization. This reduces the effective weight of export intensity in index variation. We tested alternatives and acknowledge this limitation.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 63"
+    },
+    "es": {
+      "q": "¿No está dominada la normalización min-max de IEXP por valores extremos como Paranaguá?",
+      "a": "Sí. Valores muy altos de algunos municipios pueden comprimir las diferencias entre la mayoría de los demás tras la normalización. Esto reduce el peso efectivo de la intensidad exportadora en la variación del índice. Probamos alternativas y reconocemos esta limitación.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 63"
+    },
+    "fr": {
+      "q": "La normalisation min-max de l’IEXP n’est-elle pas dominée par des valeurs extrêmes comme Paranaguá ?",
+      "a": "Oui. Des valeurs très élevées dans certaines communes peuvent comprimer les écarts entre la plupart des autres après normalisation. Cela réduit le poids effectif de l’intensité des exportations dans la variation de l’indice. Nous avons testé des alternatives et reconnaissons cette limite.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 63"
+    },
+    "zh": {
+      "q": "IEXP的最小-最大标准化是否受到Paranaguá等极端值支配？",
+      "a": "是的。某些市镇的极高值可能在标准化后压缩大多数其他市镇之间的差异。这会降低出口强度对指数变动的实际权重。我们检验了替代方法并承认这一局限。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题63"
+    },
+    "hi": {
+      "q": "क्या IEXP का min-max सामान्यीकरण Paranaguá जैसे चरम मानों से प्रभावित नहीं होता?",
+      "a": "हाँ। कुछ नगरपालिकाओं के बहुत ऊँचे मान सामान्यीकरण के बाद अधिकांश अन्य के बीच अंतर को संकुचित कर सकते हैं। इससे सूचकांक के परिवर्तन में निर्यात तीव्रता का प्रभावी भार घटता है। हमने विकल्प परखे और इस सीमा को स्वीकार किया।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 63"
+    },
+    "ar": {
+      "q": "ألا تهيمن القيم المتطرفة مثل Paranaguá على تطبيع IEXP بطريقة min-max؟",
+      "a": "نعم. قد تضغط القيم المرتفعة جداً في بعض البلديات الفروق بين معظم البلديات الأخرى بعد التطبيع. وهذا يقلل الوزن الفعلي لكثافة التصدير في تباين المؤشر. اختبرنا بدائل ونقر بهذا القيد.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 63"
+    },
+    "bn": {
+      "q": "Paranaguá-র মতো চরম মান কি IEXP-এর min-max স্বাভাবিকীকরণকে প্রাধান্য দিয়ে নিয়ন্ত্রণ করে না?",
+      "a": "হ্যাঁ। কয়েকটি পৌরসভার অত্যন্ত উচ্চ মান স্বাভাবিকীকরণের পরে অধিকাংশ অন্য পৌরসভার পার্থক্য সংকুচিত করতে পারে। এতে সূচকের পরিবর্তনে রপ্তানি তীব্রতার কার্যকর ওজন কমে। বিকল্প পরীক্ষা করেছি এবং এই সীমাবদ্ধতা স্বীকার করি।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 63"
+    },
+    "id": {
+      "q": "Bukankah normalisasi min-max IEXP didominasi nilai ekstrem seperti Paranaguá?",
+      "a": "Ya. Nilai sangat tinggi pada beberapa munisipalitas dapat memampatkan perbedaan di antara sebagian besar munisipalitas lain setelah normalisasi. Ini mengurangi bobot efektif intensitas ekspor dalam variasi indeks. Kami menguji alternatif dan mengakui keterbatasan ini.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 63"
+    },
+    "ur": {
+      "q": "کیا IEXP کی min-max نارملائزیشن پر Paranaguá جیسی انتہائی اقدار غالب نہیں آتیں؟",
+      "a": "ہاں۔ بعض بلدیات کی بہت بلند اقدار نارملائزیشن کے بعد زیادہ تر دیگر بلدیات کے فرق کو سکیڑ سکتی ہیں۔ اس سے اشاریے کی تبدیلی میں برآمدی شدت کا مؤثر وزن کم ہوتا ہے۔ ہم نے متبادل طریقے آزمائے اور اس حد کو تسلیم کرتے ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 63"
+    }
+  },
+  "B64": {
+    "pt-PT": {
+      "q": "Se a IEXP contribui pouco empiricamente, porque a manter?",
+      "a": "Mede as exportações efectivamente registadas em relação à base produtiva, enquanto a ESE mede a presença de empregos em sectores ligados ao mercado externo. São informações diferentes. A pequena contribuição para a variação do IVEEM é uma limitação, não uma prova de inutilidade.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 64"
+    },
+    "en-US": {
+      "q": "If IEXP contributes little empirically, why retain it?",
+      "a": "It measures actual recorded exports relative to the productive base, while ESE measures employment presence in sectors linked to external markets. These are different pieces of information. Its small contribution to IVEEM variation is a limitation, not proof of uselessness.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 64"
+    },
+    "es": {
+      "q": "Si IEXP contribuye poco empíricamente, ¿por qué mantenerla?",
+      "a": "Mide las exportaciones efectivamente registradas respecto a la base productiva, mientras ESE mide la presencia de empleo en sectores vinculados al mercado exterior. Son informaciones diferentes. Su pequeña contribución a la variación del IVEEM es una limitación, no prueba de inutilidad.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 64"
+    },
+    "fr": {
+      "q": "Si l’IEXP contribue peu empiriquement, pourquoi la conserver ?",
+      "a": "Elle mesure les exportations effectivement enregistrées par rapport à la base productive, tandis que l’ESE mesure la présence d’emplois dans les secteurs liés aux marchés extérieurs. Ce sont des informations différentes. Sa faible contribution à la variation de l’IVEEM est une limite, pas une preuve d’inutilité.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 64"
+    },
+    "zh": {
+      "q": "如果IEXP的实证贡献较小，为何保留它？",
+      "a": "它衡量相对于生产基础的实际登记出口，而ESE衡量与外部市场相关行业的就业存在。二者信息不同。对IVEEM变动的贡献较小是一项局限，并非无用的证明。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题64"
+    },
+    "hi": {
+      "q": "यदि IEXP का अनुभवजन्य योगदान छोटा है तो इसे क्यों रखें?",
+      "a": "यह उत्पादन आधार के सापेक्ष दर्ज वास्तविक निर्यात मापता है, जबकि ESE बाहरी बाजारों से जुड़े क्षेत्रों में रोजगार की मौजूदगी मापता है। दोनों अलग सूचनाएँ हैं। IVEEM की भिन्नता में छोटा योगदान एक सीमा है, अनुपयोगिता का प्रमाण नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 64"
+    },
+    "ar": {
+      "q": "إذا كانت مساهمة IEXP التجريبية محدودة فلماذا نحتفظ بها؟",
+      "a": "تقيس الصادرات المسجلة فعلياً نسبة إلى القاعدة الإنتاجية، بينما يقيس ESE وجود العمالة في القطاعات المرتبطة بالأسواق الخارجية. إنهما معلومتان مختلفتان. مساهمتها الصغيرة في تغير IVEEM قيد، وليست دليلاً على عدم فائدتها.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 64"
+    },
+    "bn": {
+      "q": "IEXP-এর বাস্তব অবদান কম হলে কেন তা রাখা হবে?",
+      "a": "এটি উৎপাদনভিত্তির তুলনায় বাস্তবে নথিভুক্ত রপ্তানি মাপে, আর ESE বাহ্যিক বাজার-সংশ্লিষ্ট খাতে কর্মসংস্থানের উপস্থিতি মাপে। এগুলি ভিন্ন তথ্য। IVEEM-এর পরিবর্তনে ক্ষুদ্র অবদান একটি সীমাবদ্ধতা, অকেজো হওয়ার প্রমাণ নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 64"
+    },
+    "id": {
+      "q": "Jika kontribusi empiris IEXP kecil, mengapa mempertahankannya?",
+      "a": "IEXP mengukur ekspor yang tercatat relatif terhadap basis produksi, sementara ESE mengukur keberadaan pekerjaan di sektor terkait pasar eksternal. Keduanya memberi informasi berbeda. Kontribusinya yang kecil terhadap variasi IVEEM adalah keterbatasan, bukan bukti ketidakbergunaan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 64"
+    },
+    "ur": {
+      "q": "اگر IEXP کا تجرباتی حصہ کم ہے تو اسے کیوں برقرار رکھا جائے؟",
+      "a": "یہ پیداواری بنیاد کے مقابلے میں واقعی درج شدہ برآمدات ناپتا ہے، جبکہ ESE بیرونی منڈی سے جڑے شعبوں میں روزگار کی موجودگی ناپتا ہے۔ دونوں الگ معلومات ہیں۔ IVEEM کی تبدیلی میں اس کا کم حصہ ایک حد ہے، بے فائدہ ہونے کا ثبوت نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 64"
+    }
+  },
+  "B65": {
+    "pt-PT": {
+      "q": "Porque excluir a divisão 84 da CNAE?",
+      "a": "A divisão 84 da CNAE abrange administração pública, defesa e segurança social. A exclusão do universo elegível da CP procura evitar que a concentração nesses vínculos domine a medida da composição sectorial. Não significa excluir todo o emprego público nem que o sector público seja economicamente irrelevante.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 65"
+    },
+    "en-US": {
+      "q": "Why exclude CNAE division 84?",
+      "a": "CNAE division 84 covers public administration, defense and social security. Excluding it from CP's eligible universe seeks to prevent concentration in these jobs from dominating the sectoral composition measure. This does not exclude all public employment or imply that the public sector is economically irrelevant.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 65"
+    },
+    "es": {
+      "q": "¿Por qué excluir la división 84 de la CNAE?",
+      "a": "La división 84 de la CNAE comprende administración pública, defensa y seguridad social. Excluirla del universo elegible de CP busca evitar que la concentración en esos empleos domine la medida de composición sectorial. No significa excluir todo empleo público ni que el sector público sea económicamente irrelevante.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 65"
+    },
+    "fr": {
+      "q": "Pourquoi exclure la division 84 de la CNAE ?",
+      "a": "La division 84 de la CNAE couvre l’administration publique, la défense et la sécurité sociale. Son exclusion du champ admissible de CP vise à éviter que la concentration de ces emplois domine la mesure de la composition sectorielle. Cela ne signifie ni exclure tout emploi public ni que le secteur public est économiquement sans importance.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 65"
+    },
+    "zh": {
+      "q": "为何排除CNAE第84类？",
+      "a": "CNAE第84类涵盖公共行政、国防和社会保障。将其排除在CP的适用范围之外，是为了避免此类就业集中度支配行业构成指标。这不意味着排除所有公共就业或认为公共部门在经济上无关紧要。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题65"
+    },
+    "hi": {
+      "q": "CNAE का प्रभाग 84 क्यों बाहर रखा गया?",
+      "a": "CNAE प्रभाग 84 लोक प्रशासन, रक्षा और सामाजिक सुरक्षा को समेटता है। CP के पात्र दायरे से इसे हटाने का उद्देश्य इन रोजगारों का संकेंद्रण क्षेत्रीय संरचना माप पर हावी होने से रोकना है। इसका अर्थ सभी सार्वजनिक रोजगार हटाना या सार्वजनिक क्षेत्र को आर्थिक रूप से अप्रासंगिक मानना नहीं है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 65"
+    },
+    "ar": {
+      "q": "لماذا استبعاد القسم 84 من CNAE؟",
+      "a": "يشمل القسم 84 من CNAE الإدارة العامة والدفاع والضمان الاجتماعي. يستهدف استبعاده من النطاق المؤهل لـ CP منع تركّز هذه الوظائف من الهيمنة على مقياس التركيب القطاعي. ولا يعني استبعاد جميع الوظائف العامة أو عدم أهمية القطاع العام اقتصادياً.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 65"
+    },
+    "bn": {
+      "q": "CNAE বিভাগ 84 কেন বাদ দেওয়া হয়েছে?",
+      "a": "CNAE বিভাগ 84-তে জনপ্রশাসন, প্রতিরক্ষা ও সামাজিক নিরাপত্তা অন্তর্ভুক্ত। CP-এর যোগ্য পরিধি থেকে এটি বাদ দেওয়ার উদ্দেশ্য এসব কর্মসংস্থানের কেন্দ্রীভবন যাতে খাতভিত্তিক গঠনের পরিমাপকে প্রাধান্য দিয়ে নিয়ন্ত্রণ না করে। এর অর্থ সব সরকারি কর্মসংস্থান বাদ দেওয়া বা সরকারি খাত অর্থনৈতিকভাবে অপ্রাসঙ্গিক নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 65"
+    },
+    "id": {
+      "q": "Mengapa mengecualikan divisi 84 CNAE?",
+      "a": "Divisi 84 CNAE mencakup administrasi publik, pertahanan dan jaminan sosial. Pengecualiannya dari cakupan CP bertujuan mencegah konsentrasi pekerjaan tersebut mendominasi ukuran komposisi sektoral. Ini tidak berarti semua pekerjaan publik dikeluarkan atau sektor publik tidak relevan secara ekonomi.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 65"
+    },
+    "ur": {
+      "q": "CNAE کی ڈویژن 84 کیوں خارج کی گئی؟",
+      "a": "CNAE کی ڈویژن 84 عوامی انتظامیہ، دفاع اور سماجی تحفظ پر مشتمل ہے۔ CP کے اہل دائرے سے اسے خارج کرنے کا مقصد ان ملازمتوں کے ارتکاز کو شعبہ وار ساخت کے پیمانے پر غالب ہونے سے روکنا ہے۔ اس کا مطلب تمام سرکاری روزگار خارج کرنا یا سرکاری شعبے کو معاشی طور پر غیر متعلق سمجھنا نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 65"
+    }
+  },
+  "B66": {
+    "pt-PT": {
+      "q": "Porque incluir a divisão 52 como sector exposto ao exterior?",
+      "a": "A divisão 52 inclui armazenagem e actividades auxiliares dos transportes, que podem estar ligadas às cadeias exportadoras. Nem todas as actividades desse grupo dependem do comércio externo; por isso, fizemos um teste retirando a divisão e o índice praticamente não mudou.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 66"
+    },
+    "en-US": {
+      "q": "Why include division 52 as an externally exposed sector?",
+      "a": "Division 52 includes warehousing and transport support activities, which can be linked to export supply chains. Not all activities in this group depend on foreign trade; we therefore tested removing the division, and the index barely changed.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 66"
+    },
+    "es": {
+      "q": "¿Por qué incluir la división 52 como sector expuesto al exterior?",
+      "a": "La división 52 incluye almacenamiento y actividades auxiliares del transporte, que pueden vincularse con cadenas exportadoras. No todas dependen del comercio exterior; por ello probamos excluir la división y el índice apenas cambió.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 66"
+    },
+    "fr": {
+      "q": "Pourquoi inclure la division 52 parmi les secteurs exposés à l’extérieur ?",
+      "a": "La division 52 comprend l’entreposage et les activités auxiliaires des transports, qui peuvent être liées aux chaînes d’exportation. Toutes ces activités ne dépendent pas du commerce extérieur ; nous avons donc testé le retrait de la division et l’indice a très peu changé.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 66"
+    },
+    "zh": {
+      "q": "为何将第52类纳入对外暴露行业？",
+      "a": "第52类包括仓储和运输辅助活动，可能与出口供应链相关。并非该类所有活动都依赖对外贸易，因此我们进行了剔除该类的检验，指数几乎未变。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题66"
+    },
+    "hi": {
+      "q": "प्रभाग 52 को बाहरी जोखिम-संपर्क वाले क्षेत्र के रूप में क्यों शामिल करें?",
+      "a": "प्रभाग 52 में भंडारण और परिवहन सहायक गतिविधियाँ हैं, जो निर्यात शृंखलाओं से जुड़ी हो सकती हैं। इस समूह की सभी गतिविधियाँ विदेशी व्यापार पर निर्भर नहीं हैं; इसलिए हमने प्रभाग को हटाकर परीक्षण किया और सूचकांक लगभग नहीं बदला।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 66"
+    },
+    "ar": {
+      "q": "لماذا إدراج القسم 52 ضمن القطاعات المعرضة للخارج؟",
+      "a": "يشمل القسم 52 التخزين والأنشطة المساندة للنقل التي قد ترتبط بسلاسل التصدير. ليست كل أنشطة هذه المجموعة معتمدة على التجارة الخارجية؛ لذا اختبرنا استبعاد القسم ولم يتغير المؤشر إلا قليلاً جداً.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 66"
+    },
+    "bn": {
+      "q": "বিভাগ 52-কে বাহ্যিকভাবে উন্মুক্ত খাত হিসেবে কেন অন্তর্ভুক্ত করা হয়েছে?",
+      "a": "বিভাগ 52-তে গুদামজাতকরণ ও পরিবহন সহায়ক কার্যক্রম রয়েছে, যা রপ্তানি সরবরাহ শৃঙ্খলের সঙ্গে যুক্ত হতে পারে। সব কার্যক্রম বৈদেশিক বাণিজ্যনির্ভর নয়; তাই বিভাগটি বাদ দিয়ে পরীক্ষা করেছি, সূচক প্রায় অপরিবর্তিত ছিল।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 66"
+    },
+    "id": {
+      "q": "Mengapa memasukkan divisi 52 sebagai sektor terpapar eksternal?",
+      "a": "Divisi 52 meliputi pergudangan dan kegiatan penunjang transportasi yang dapat terkait dengan rantai ekspor. Tidak semua aktivitas kelompok ini bergantung pada perdagangan luar negeri; kami menguji penghapusan divisi tersebut dan indeks nyaris tidak berubah.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 66"
+    },
+    "ur": {
+      "q": "ڈویژن 52 کو بیرونی خطرات سے معرض شعبہ کیوں سمجھا گیا؟",
+      "a": "ڈویژن 52 میں گودام داری اور نقل و حمل کی معاون سرگرمیاں شامل ہیں جو برآمدی زنجیروں سے منسلک ہو سکتی ہیں۔ اس گروہ کی تمام سرگرمیاں بیرونی تجارت پر منحصر نہیں؛ لہذا ہم نے ڈویژن نکال کر جانچ کی اور اشاریہ تقریباً نہیں بدلا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 66"
+    }
+  },
+  "B67": {
+    "pt-PT": {
+      "q": "As contagens do LISA dependem da semente?",
+      "a": "Sim. O LISA utiliza sorteios computacionais para verificar padrões espaciais e os números exactos podem variar ligeiramente com outra sequência de sorteios. Fixar a semente permite reproduzir os resultados apresentados. Não significa que o padrão espacial dependa apenas da semente.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 67"
+    },
+    "en-US": {
+      "q": "Do LISA counts depend on the random seed?",
+      "a": "Yes. LISA uses computational random draws to check spatial patterns, and exact counts can vary slightly with another sequence of draws. Fixing the seed allows the reported results to be reproduced. This does not mean the spatial pattern depends only on the seed.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 67"
+    },
+    "es": {
+      "q": "¿Dependen los recuentos de LISA de la semilla aleatoria?",
+      "a": "Sí. LISA emplea sorteos computacionales para examinar patrones espaciales y los recuentos exactos pueden variar ligeramente con otra secuencia. Fijar la semilla permite reproducir los resultados presentados. No significa que el patrón espacial dependa solo de la semilla.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 67"
+    },
+    "fr": {
+      "q": "Les décomptes du LISA dépendent-ils de la graine aléatoire ?",
+      "a": "Oui. Le LISA utilise des tirages informatiques pour examiner les configurations spatiales et les décomptes exacts peuvent légèrement varier avec une autre séquence. Fixer la graine permet de reproduire les résultats présentés. Cela ne signifie pas que la configuration spatiale dépend uniquement de la graine.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 67"
+    },
+    "zh": {
+      "q": "LISA的计数是否取决于随机种子？",
+      "a": "是的。LISA使用计算机随机抽样检验空间模式，不同的抽样序列可能使精确计数略有变化。固定随机种子可以复现报告结果。这不意味着空间模式仅取决于种子。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题67"
+    },
+    "hi": {
+      "q": "क्या LISA की गणनाएँ यादृच्छिक सीड पर निर्भर हैं?",
+      "a": "हाँ। LISA स्थानिक प्रतिरूपों की जाँच के लिए संगणकीय यादृच्छिक आहरण करता है और अलग क्रम से सटीक गिनती थोड़ी बदल सकती है। सीड तय करने से प्रस्तुत परिणाम पुनरुत्पादित होते हैं। इसका अर्थ यह नहीं कि स्थानिक प्रतिरूप केवल सीड पर निर्भर है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 67"
+    },
+    "ar": {
+      "q": "هل تعتمد أعداد LISA على البذرة العشوائية؟",
+      "a": "نعم. يستخدم LISA سحوبات حاسوبية عشوائية لفحص الأنماط المكانية، وقد تختلف الأعداد الدقيقة قليلاً مع تسلسل سحوبات آخر. يتيح تثبيت البذرة إعادة إنتاج النتائج المعروضة. ولا يعني ذلك أن النمط المكاني يعتمد على البذرة وحدها.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 67"
+    },
+    "bn": {
+      "q": "LISA-এর গণনা কি র‌্যান্ডম সিডের ওপর নির্ভর করে?",
+      "a": "হ্যাঁ। স্থানিক বিন্যাস যাচাইয়ে LISA কম্পিউটারভিত্তিক দৈব নমুনা ব্যবহার করে; অন্য ক্রমে সঠিক সংখ্যা কিছুটা বদলাতে পারে। সিড স্থির করলে প্রকাশিত ফল পুনরুৎপাদন করা যায়। এর অর্থ স্থানিক বিন্যাস শুধু সিডনির্ভর নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 67"
+    },
+    "id": {
+      "q": "Apakah jumlah LISA bergantung pada seed acak?",
+      "a": "Ya. LISA menggunakan pengundian komputasional untuk memeriksa pola spasial, dan jumlah tepatnya dapat sedikit berbeda dengan urutan undian lain. Menetapkan seed memungkinkan reproduksi hasil. Ini tidak berarti pola spasial hanya bergantung pada seed.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 67"
+    },
+    "ur": {
+      "q": "کیا LISA کی تعدادیں بے ترتیب سیڈ پر منحصر ہیں؟",
+      "a": "ہاں۔ LISA مکانی نمونوں کی جانچ کے لیے کمپیوٹر کے بے ترتیب قرعے استعمال کرتا ہے، اور دوسری ترتیب سے عین تعداد تھوڑی بدل سکتی ہے۔ سیڈ مقرر کرنے سے پیش کردہ نتائج دوبارہ پیدا کیے جا سکتے ہیں۔ اس کا مطلب نہیں کہ مکانی نمونہ صرف سیڈ پر منحصر ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 67"
+    }
+  },
+  "B68": {
+    "pt-PT": {
+      "q": "Se o Moran Global da variação é praticamente zero, como pode haver clusters locais?",
+      "a": "O Moran Global resume o padrão espacial do conjunto do estado, enquanto o LISA procura padrões em áreas específicas. É possível não existir um padrão geral forte e, ainda assim, haver alguns agrupamentos locais.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 68"
+    },
+    "en-US": {
+      "q": "If Global Moran's I for changes is almost zero, how can local clusters exist?",
+      "a": "Global Moran's I summarizes the spatial pattern of the entire state, while LISA looks for patterns in particular areas. A strong overall pattern may be absent even when some local clusters exist.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 68"
+    },
+    "es": {
+      "q": "Si el Moran global de la variación es casi cero, ¿cómo puede haber conglomerados locales?",
+      "a": "El Moran global resume el patrón espacial de todo el estado, mientras LISA busca patrones en áreas específicas. Puede no haber un patrón general fuerte y aun así existir agrupamientos locales.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 68"
+    },
+    "fr": {
+      "q": "Si le Moran global des variations est presque nul, comment des regroupements locaux peuvent-ils exister ?",
+      "a": "Le Moran global résume la configuration spatiale de l’ensemble de l’État, tandis que le LISA recherche des configurations dans des zones particulières. Une forte configuration générale peut être absente malgré l’existence de regroupements locaux.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 68"
+    },
+    "zh": {
+      "q": "如果变化量的全局Moran指数几乎为零，怎么还会存在局部聚类？",
+      "a": "全局Moran指数概括整个州的空间模式，而LISA寻找特定区域的模式。即使总体模式不强，也可能存在一些局部聚类。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题68"
+    },
+    "hi": {
+      "q": "यदि परिवर्तन का वैश्विक Moran I लगभग शून्य है तो स्थानीय क्लस्टर कैसे हो सकते हैं?",
+      "a": "वैश्विक Moran I पूरे राज्य के स्थानिक प्रतिरूप को संक्षेपित करता है, जबकि LISA विशिष्ट क्षेत्रों में प्रतिरूप खोजता है। मजबूत समग्र प्रतिरूप न होने पर भी कुछ स्थानीय समूह हो सकते हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 68"
+    },
+    "ar": {
+      "q": "إذا كان Moran العالمي للتغير قريباً من الصفر فكيف توجد تجمعات محلية؟",
+      "a": "يلخص Moran العالمي النمط المكاني للولاية بأكملها، بينما يبحث LISA عن أنماط في مناطق محددة. قد يغيب نمط عام قوي مع وجود بعض التجمعات المحلية.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 68"
+    },
+    "bn": {
+      "q": "পরিবর্তনের Global Moran প্রায় শূন্য হলে স্থানীয় গুচ্ছ কীভাবে থাকতে পারে?",
+      "a": "Global Moran পুরো রাজ্যের স্থানিক বিন্যাস সংক্ষেপ করে, আর LISA নির্দিষ্ট এলাকায় বিন্যাস খোঁজে। শক্তিশালী সামগ্রিক বিন্যাস না থাকলেও কিছু স্থানীয় গুচ্ছ থাকতে পারে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 68"
+    },
+    "id": {
+      "q": "Jika Moran Global untuk perubahan hampir nol, bagaimana klaster lokal dapat ada?",
+      "a": "Moran Global merangkum pola spasial seluruh negara bagian, sedangkan LISA mencari pola di wilayah tertentu. Pola umum yang kuat dapat tidak ada meskipun beberapa klaster lokal ada.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 68"
+    },
+    "ur": {
+      "q": "اگر تبدیلی کا Global Moran تقریباً صفر ہے تو مقامی کلسٹر کیسے ہو سکتے ہیں؟",
+      "a": "Global Moran پوری ریاست کے مکانی نمونے کا خلاصہ کرتا ہے، جبکہ LISA مخصوص علاقوں میں نمونے تلاش کرتا ہے۔ مضبوط مجموعی نمونہ نہ ہونے کے باوجود کچھ مقامی گروہ موجود ہو سکتے ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 68"
+    }
+  },
+  "B69": {
+    "pt-PT": {
+      "q": "Como se construiria um índice municipal de risco-retorno, diferente do IVEEM?",
+      "a": "Seria necessário medir os benefícios económicos esperados, os riscos de perdas e como os diferentes sectores variam em conjunto. Teríamos também de considerar os custos da diversificação da economia. É outra investigação, com um objectivo diferente do IVEEM.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 69"
+    },
+    "en-US": {
+      "q": "How would a municipal risk-return index different from IVEEM be constructed?",
+      "a": "It would require measuring expected economic benefits, risks of losses and how different sectors vary together. We would also need to consider the costs of diversifying the economy. This is a separate research project with a different objective from IVEEM.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 69"
+    },
+    "es": {
+      "q": "¿Cómo se construiría un índice municipal de riesgo-rendimiento distinto del IVEEM?",
+      "a": "Habría que medir los beneficios económicos esperados, los riesgos de pérdidas y cómo varían conjuntamente los distintos sectores. También habría que considerar los costes de diversificar la economía. Es otra investigación con un objetivo distinto del IVEEM.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 69"
+    },
+    "fr": {
+      "q": "Comment construire un indice municipal risque-rendement différent de l’IVEEM ?",
+      "a": "Il faudrait mesurer les bénéfices économiques attendus, les risques de pertes et la façon dont les différents secteurs varient conjointement. Il faudrait aussi tenir compte des coûts de diversification de l’économie. C’est une autre recherche, avec un objectif différent de l’IVEEM.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 69"
+    },
+    "zh": {
+      "q": "如何构建不同于IVEEM的市镇风险-收益指数？",
+      "a": "需要衡量预期经济收益、损失风险以及不同行业如何共同变动，还应考虑经济多元化的成本。这是另一项研究，目标不同于IVEEM。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题69"
+    },
+    "hi": {
+      "q": "IVEEM से अलग नगरपालिका जोखिम-प्रतिफल सूचकांक कैसे बनाया जाएगा?",
+      "a": "अपेक्षित आर्थिक लाभ, नुकसान के जोखिम और विभिन्न क्षेत्रों का संयुक्त परिवर्तन मापना होगा। अर्थव्यवस्था के विविधीकरण की लागत भी देखनी होगी। यह IVEEM से अलग उद्देश्य वाला अन्य शोध है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 69"
+    },
+    "ar": {
+      "q": "كيف يمكن بناء مؤشر بلدي للمخاطر والعائد يختلف عن IVEEM؟",
+      "a": "يتطلب قياس المنافع الاقتصادية المتوقعة ومخاطر الخسائر وكيف تتغير القطاعات المختلفة معاً. وينبغي أيضاً مراعاة تكاليف تنويع الاقتصاد. إنه بحث آخر بهدف مختلف عن IVEEM.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 69"
+    },
+    "bn": {
+      "q": "IVEEM থেকে ভিন্ন পৌরসভাভিত্তিক ঝুঁকি-রিটার্ন সূচক কীভাবে তৈরি হবে?",
+      "a": "প্রত্যাশিত অর্থনৈতিক সুবিধা, ক্ষতির ঝুঁকি এবং বিভিন্ন খাতের যৌথ পরিবর্তন মাপতে হবে। অর্থনীতির বৈচিত্র্যায়নের খরচও বিবেচনা করতে হবে। এটি IVEEM থেকে ভিন্ন লক্ষ্য নিয়ে আলাদা গবেষণা।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 69"
+    },
+    "id": {
+      "q": "Bagaimana membangun indeks risiko-imbal hasil munisipal yang berbeda dari IVEEM?",
+      "a": "Perlu mengukur manfaat ekonomi yang diharapkan, risiko kerugian, dan bagaimana berbagai sektor bergerak bersama. Biaya diversifikasi ekonomi juga perlu dipertimbangkan. Ini penelitian lain dengan tujuan berbeda dari IVEEM.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 69"
+    },
+    "ur": {
+      "q": "IVEEM سے مختلف بلدیاتی خطرہ و منافع کا اشاریہ کیسے بنایا جائے گا؟",
+      "a": "متوقع معاشی فوائد، نقصان کے خطرات اور مختلف شعبوں کی مشترکہ تبدیلی ناپنا ضروری ہوگا۔ معیشت میں تنوع لانے کے اخراجات بھی مدنظر رکھنے ہوں گے۔ یہ IVEEM سے مختلف مقصد کی ایک الگ تحقیق ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 69"
+    }
+  },
+  "B70": {
+    "pt-PT": {
+      "q": "O IVEEM é um índice de risco-retorno, com retorno esperado, variância e custos de diversificação?",
+      "a": "Não. O IVEEM reúne fragilidades estruturais seleccionadas. Não estima o retorno esperado, o risco probabilístico nem a melhor combinação de actividades económicas. A comparação com uma carteira de investimentos é uma analogia, não a fórmula do índice.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 70"
+    },
+    "en-US": {
+      "q": "Is IVEEM a risk-return index with expected return, variance and diversification costs?",
+      "a": "No. IVEEM combines selected structural weaknesses. It does not estimate expected return, probabilistic risk or the best combination of economic activities. The comparison with an investment portfolio is an analogy, not the index formula.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 70"
+    },
+    "es": {
+      "q": "¿Es IVEEM un índice de riesgo-rendimiento con rendimiento esperado, varianza y costes de diversificación?",
+      "a": "No. IVEEM reúne fragilidades estructurales seleccionadas. No estima el rendimiento esperado, el riesgo probabilístico ni la mejor combinación de actividades económicas. La comparación con una cartera de inversión es una analogía, no la fórmula del índice.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 70"
+    },
+    "fr": {
+      "q": "L’IVEEM est-il un indice risque-rendement incluant rendement attendu, variance et coûts de diversification ?",
+      "a": "Non. L’IVEEM regroupe des fragilités structurelles sélectionnées. Il n’estime ni le rendement attendu, ni le risque probabiliste, ni la meilleure combinaison d’activités économiques. La comparaison avec un portefeuille d’investissement est une analogie, pas la formule de l’indice.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 70"
+    },
+    "zh": {
+      "q": "IVEEM是否是包含预期收益、方差和多元化成本的风险-收益指数？",
+      "a": "不是。IVEEM汇集选定的结构性弱点，并不估计预期收益、概率性风险或经济活动的最优组合。与投资组合的比较只是类比，并非指数公式。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题70"
+    },
+    "hi": {
+      "q": "क्या IVEEM अपेक्षित प्रतिफल, प्रसरण और विविधीकरण लागत वाला जोखिम-प्रतिफल सूचकांक है?",
+      "a": "नहीं। IVEEM चयनित संरचनात्मक कमजोरियाँ जोड़ता है। यह अपेक्षित प्रतिफल, प्रायिक जोखिम या आर्थिक गतिविधियों का सर्वोत्तम संयोजन नहीं आँकता। निवेश पोर्टफोलियो से तुलना एक उपमा है, सूचकांक का सूत्र नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 70"
+    },
+    "ar": {
+      "q": "هل IVEEM مؤشر للمخاطر والعائد يشمل العائد المتوقع والتباين وتكاليف التنويع؟",
+      "a": "لا. يجمع IVEEM نقاط ضعف هيكلية مختارة. لا يقدر العائد المتوقع أو المخاطر الاحتمالية أو أفضل مزيج من الأنشطة الاقتصادية. المقارنة بمحفظة استثمارية تشبيه وليست صيغة المؤشر.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 70"
+    },
+    "bn": {
+      "q": "IVEEM কি প্রত্যাশিত রিটার্ন, ভেদাঙ্ক ও বৈচিত্র্যায়নের খরচসহ ঝুঁকি-রিটার্ন সূচক?",
+      "a": "না। IVEEM নির্বাচিত কাঠামোগত দুর্বলতা একত্র করে। এটি প্রত্যাশিত রিটার্ন, সম্ভাব্যতাভিত্তিক ঝুঁকি বা অর্থনৈতিক কার্যক্রমের সর্বোত্তম সমন্বয় অনুমান করে না। বিনিয়োগ পোর্টফোলিওর সঙ্গে তুলনা একটি উপমা, সূচকের সূত্র নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 70"
+    },
+    "id": {
+      "q": "Apakah IVEEM indeks risiko-imbal hasil dengan imbal hasil harapan, varians dan biaya diversifikasi?",
+      "a": "Tidak. IVEEM menggabungkan kelemahan struktural terpilih. Ia tidak mengestimasi imbal hasil harapan, risiko probabilistik, atau kombinasi kegiatan ekonomi terbaik. Perbandingan dengan portofolio investasi adalah analogi, bukan rumus indeks.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 70"
+    },
+    "ur": {
+      "q": "کیا IVEEM متوقع منافع، واریئنس اور تنوع کے اخراجات والا خطرہ و منافع کا اشاریہ ہے؟",
+      "a": "نہیں۔ IVEEM منتخب ساختی کمزوریاں جمع کرتا ہے۔ یہ متوقع منافع، احتمالی خطرہ یا معاشی سرگرمیوں کے بہترین امتزاج کا تخمینہ نہیں لگاتا۔ سرمایہ کاری پورٹ فولیو سے موازنہ ایک تمثیل ہے، اشاریے کا فارمولا نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 70"
+    }
+  }
+});
