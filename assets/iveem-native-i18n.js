@@ -21190,3 +21190,217 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "7. ادارتی ذمہ داری اور رابطہ"
   }
 });
+
+// Institutional credits, editorial bulletin and contact translations.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "Aberto a cidadãos, estudantes, pesquisadores, empresas, prefeituras e demais instituições para dúvidas, sugestões, correções, parcerias e colaborações. O autor, Lucas Luft, responderá às mensagens assim que possível.": {
+    "es": "Abierto a ciudadanos, estudiantes, investigadores, empresas, gobiernos municipales y otras instituciones para dudas, sugerencias, correcciones, alianzas y colaboraciones. El autor, Lucas Luft, responderá a los mensajes en cuanto sea posible.",
+    "fr": "Ouvert aux citoyens, étudiants, chercheurs, entreprises, municipalités et autres institutions pour les questions, suggestions, corrections, partenariats et collaborations. L’auteur, Lucas Luft, répondra aux messages dès que possible.",
+    "zh": "面向公民、学生、研究人员、企业、市政府及其他机构，接受咨询、建议、纠正意见与合作请求。作者Lucas Luft将尽可能及时回复。",
+    "hi": "नागरिकों, विद्यार्थियों, शोधकर्ताओं, कंपनियों, नगरपालिका सरकारों और अन्य संस्थाओं के प्रश्न, सुझाव, सुधार और सहयोग के लिए खुला है। लेखक Lucas Luft यथासंभव शीघ्र संदेशों का उत्तर देंगे।",
+    "ar": "متاح للمواطنين والطلاب والباحثين والشركات والبلديات والمؤسسات الأخرى للاستفسارات والاقتراحات والتصحيحات والشراكات والتعاون. سيرد المؤلف Lucas Luft على الرسائل في أقرب وقت ممكن.",
+    "bn": "নাগরিক, শিক্ষার্থী, গবেষক, প্রতিষ্ঠান, পৌর সরকার ও অন্যান্য সংস্থার প্রশ্ন, পরামর্শ, সংশোধন ও সহযোগিতার জন্য উন্মুক্ত। লেখক Lucas Luft যত শীঘ্র সম্ভব বার্তার উত্তর দেবেন।",
+    "id": "Terbuka bagi warga, mahasiswa, peneliti, perusahaan, pemerintah munisipal dan lembaga lain untuk pertanyaan, saran, koreksi, kemitraan dan kolaborasi. Penulis, Lucas Luft, akan membalas pesan sesegera mungkin.",
+    "ur": "شہریوں، طلبہ، محققین، کمپنیوں، بلدیاتی حکومتوں اور دیگر اداروں کے سوالات، تجاویز، اصلاحات اور تعاون کے لیے کھلا ہے۔ مصنف Lucas Luft جلد از جلد پیغامات کا جواب دیں گے۔"
+  },
+  "Trabalho de Conclusão de Curso de Ciências Econômicas, Departamento de Economia, Setor de Ciências Sociais Aplicadas, Universidade Estadual de Ponta Grossa (UEPG). Ponta Grossa, 2026.": {
+    "es": "Trabajo de fin de grado en Ciencias Económicas, Departamento de Economía, Sector de Ciencias Sociales Aplicadas, Universidad Estatal de Ponta Grossa (UEPG). Ponta Grossa, 2026.",
+    "fr": "Mémoire de fin d’études en sciences économiques, département d’économie, secteur des sciences sociales appliquées, université d’État de Ponta Grossa (UEPG). Ponta Grossa, 2026.",
+    "zh": "经济学本科毕业论文，经济学系，应用社会科学部，蓬塔格罗萨州立大学（UEPG）。Ponta Grossa，2026年。",
+    "hi": "अर्थशास्त्र स्नातक शोध-प्रबंध, अर्थशास्त्र विभाग, अनुप्रयुक्त सामाजिक विज्ञान प्रभाग, Ponta Grossa राज्य विश्वविद्यालय (UEPG)। Ponta Grossa, 2026।",
+    "ar": "بحث تخرج في العلوم الاقتصادية، قسم الاقتصاد، قطاع العلوم الاجتماعية التطبيقية، جامعة Ponta Grossa الحكومية (UEPG). Ponta Grossa، 2026.",
+    "bn": "অর্থনীতিতে স্নাতক সমাপনী গবেষণাপত্র, অর্থনীতি বিভাগ, ফলিত সামাজিক বিজ্ঞান শাখা, Ponta Grossa রাজ্য বিশ্ববিদ্যালয় (UEPG)। Ponta Grossa, 2026।",
+    "id": "Skripsi sarjana Ilmu Ekonomi, Departemen Ekonomi, Sektor Ilmu Sosial Terapan, Universitas Negeri Ponta Grossa (UEPG). Ponta Grossa, 2026.",
+    "ur": "معاشیات کا انڈرگریجویٹ تحقیقی مقالہ، شعبہ معاشیات، شعبۂ اطلاقی سماجی علوم، ریاستی یونیورسٹی Ponta Grossa (UEPG)۔ Ponta Grossa، 2026۔"
+  },
+  "Profa. Dra. Augusta Pelinski Raiher.": {
+    "es": "Prof. Dra. Augusta Pelinski Raiher.",
+    "fr": "Pr Augusta Pelinski Raiher, docteure.",
+    "zh": "Augusta Pelinski Raiher教授、博士。",
+    "hi": "प्रो. डॉ. Augusta Pelinski Raiher।",
+    "ar": "الأستاذة الدكتورة Augusta Pelinski Raiher.",
+    "bn": "অধ্যাপক ড. Augusta Pelinski Raiher।",
+    "id": "Prof. Dr. Augusta Pelinski Raiher.",
+    "ur": "پروفیسر ڈاکٹر Augusta Pelinski Raiher۔"
+  },
+  "Profa. Dra. Augusta Pelinski Raiher (orientadora)": {
+    "es": "Prof. Dra. Augusta Pelinski Raiher (directora del trabajo)",
+    "fr": "Pr Augusta Pelinski Raiher (directrice du mémoire)",
+    "zh": "Augusta Pelinski Raiher教授、博士（导师）",
+    "hi": "प्रो. डॉ. Augusta Pelinski Raiher (पर्यवेक्षक)",
+    "ar": "الأستاذة الدكتورة Augusta Pelinski Raiher (المشرفة)",
+    "bn": "অধ্যাপক ড. Augusta Pelinski Raiher (তত্ত্বাবধায়ক)",
+    "id": "Prof. Dr. Augusta Pelinski Raiher (pembimbing)",
+    "ur": "پروفیسر ڈاکٹر Augusta Pelinski Raiher (نگران)"
+  },
+  "Prof. Me. William Sales de Melo": {
+    "es": "Prof. William Sales de Melo (máster)",
+    "fr": "William Sales de Melo, enseignant titulaire d’un master",
+    "zh": "William Sales de Melo教师（硕士）",
+    "hi": "प्रो. William Sales de Melo (मास्टर डिग्री)",
+    "ar": "الأستاذ William Sales de Melo (ماجستير)",
+    "bn": "অধ্যাপক William Sales de Melo (স্নাতকোত্তর)",
+    "id": "William Sales de Melo, dosen bergelar magister",
+    "ur": "استاد William Sales de Melo (ماسٹرز)"
+  },
+  "Prof. Dr. Alysson Luiz Stege": {
+    "es": "Prof. Dr. Alysson Luiz Stege",
+    "fr": "Pr Alysson Luiz Stege, docteur",
+    "zh": "Alysson Luiz Stege教授、博士",
+    "hi": "प्रो. डॉ. Alysson Luiz Stege",
+    "ar": "الأستاذ الدكتور Alysson Luiz Stege",
+    "bn": "অধ্যাপক ড. Alysson Luiz Stege",
+    "id": "Prof. Dr. Alysson Luiz Stege",
+    "ur": "پروفیسر ڈاکٹر Alysson Luiz Stege"
+  },
+  "Defesa: 12 de novembro de 2026. Agradecemos à orientadora, aos integrantes da banca e à UEPG pelas contribuições à formação acadêmica e à avaliação do trabalho.": {
+    "es": "Defensa: 12 de noviembre de 2026. Agradecemos a la directora, a los integrantes del tribunal y a la UEPG sus contribuciones a la formación académica y a la evaluación del trabajo.",
+    "fr": "Soutenance : 12 novembre 2026. Nous remercions la directrice, les membres du jury et l’UEPG pour leurs contributions à la formation universitaire et à l’évaluation du mémoire.",
+    "zh": "答辩：2026年11月12日。感谢导师、答辩委员会成员和UEPG对学术培养及论文评审的贡献。",
+    "hi": "प्रतिरक्षा: 12 नवंबर 2026। शैक्षणिक प्रशिक्षण और शोध-प्रबंध के मूल्यांकन में योगदान के लिए पर्यवेक्षक, समिति के सदस्यों और UEPG का आभार।",
+    "ar": "المناقشة: 12 نوفمبر 2026. نشكر المشرفة وأعضاء اللجنة وUEPG على مساهماتهم في التكوين الأكاديمي وتقييم البحث.",
+    "bn": "প্রতিরক্ষা: 12 নভেম্বর 2026। একাডেমিক প্রশিক্ষণ ও গবেষণাপত্র মূল্যায়নে অবদানের জন্য তত্ত্বাবধায়ক, কমিটির সদস্য এবং UEPG-কে ধন্যবাদ।",
+    "id": "Ujian skripsi: 12 November 2026. Terima kasih kepada pembimbing, anggota penguji dan UEPG atas kontribusi pada pendidikan akademik dan penilaian karya.",
+    "ur": "دفاع: 12 نومبر 2026۔ تعلیمی تربیت اور مقالے کی جانچ میں تعاون پر نگران، ممتحن کمیٹی اور UEPG کا شکریہ۔"
+  },
+  "O portal é uma iniciativa autoral de divulgação científica desenvolvida posteriormente à monografia. Não constitui um site oficial da UEPG; os créditos acadêmicos não implicam responsabilidade dos docentes pelo desenvolvimento ou pelas atualizações do portal.": {
+    "es": "El portal es una iniciativa de divulgación científica del autor, desarrollada después del trabajo de fin de grado. No constituye un sitio oficial de la UEPG; los créditos académicos no implican responsabilidad del profesorado por el desarrollo o las actualizaciones del portal.",
+    "fr": "Le portail est une initiative personnelle de diffusion scientifique développée après le mémoire. Il ne constitue pas un site officiel de l’UEPG ; les crédits universitaires n’impliquent pas la responsabilité des enseignants pour son développement ou ses mises à jour.",
+    "zh": "该门户是作者在毕业论文之后开发的科学传播项目，并非UEPG官方网站。学术致谢不意味着教师对门户的开发或更新负责。",
+    "hi": "पोर्टल शोध-प्रबंध के बाद विकसित लेखक की विज्ञान प्रसार पहल है। यह UEPG की आधिकारिक वेबसाइट नहीं है; शैक्षणिक श्रेय से शिक्षकों पर पोर्टल के विकास या अद्यतन की जिम्मेदारी नहीं आती।",
+    "ar": "البوابة مبادرة للمؤلف لنشر المعرفة العلمية طُورت بعد بحث التخرج. ليست موقعاً رسمياً لـ UEPG؛ ولا تعني الإشادات الأكاديمية مسؤولية المدرسين عن تطوير البوابة أو تحديثاتها.",
+    "bn": "পোর্টালটি গবেষণাপত্রের পরে তৈরি লেখকের বিজ্ঞান প্রচারের উদ্যোগ। এটি UEPG-এর আনুষ্ঠানিক ওয়েবসাইট নয়; একাডেমিক স্বীকৃতি পোর্টাল উন্নয়ন বা হালনাগাদের জন্য শিক্ষকদের দায় বোঝায় না।",
+    "id": "Portal merupakan inisiatif diseminasi ilmiah penulis yang dikembangkan setelah skripsi. Ini bukan situs resmi UEPG; kredit akademik tidak berarti dosen bertanggung jawab atas pengembangan atau pembaruan portal.",
+    "ur": "پورٹل مقالے کے بعد تیار کردہ مصنف کی علمی اشاعت کی ذاتی کاوش ہے۔ یہ UEPG کی سرکاری ویب سائٹ نہیں؛ تعلیمی اعتراف اساتذہ کو پورٹل کی تیاری یا اپ ڈیٹس کا ذمہ دار نہیں بناتا۔"
+  },
+  "As principais notícias econômicas da semana, explicadas de forma acessível e relacionadas à vulnerabilidade econômica estrutural dos municípios do Paraná.": {
+    "es": "Las principales noticias económicas de la semana, explicadas de forma accesible y relacionadas con la vulnerabilidad económica estructural de los municipios de Paraná.",
+    "fr": "Les principales actualités économiques de la semaine, expliquées de manière accessible et mises en relation avec la vulnérabilité économique structurelle des communes du Paraná.",
+    "zh": "以通俗易懂的方式解释每周主要经济新闻，并联系Paraná市镇的结构性经济脆弱性。",
+    "hi": "सप्ताह की प्रमुख आर्थिक खबरें, सरल भाषा में और Paraná की नगरपालिकाओं की संरचनात्मक आर्थिक भेद्यता से जोड़कर समझाई गई हैं।",
+    "ar": "أهم الأخبار الاقتصادية الأسبوعية بشرح ميسر وربطها بالهشاشة الاقتصادية الهيكلية لبلديات Paraná.",
+    "bn": "সপ্তাহের প্রধান অর্থনৈতিক সংবাদ সহজভাবে ব্যাখ্যা করে Paraná-র পৌরসভার কাঠামোগত অর্থনৈতিক ভঙ্গুরতার সঙ্গে যুক্ত করা হয়।",
+    "id": "Berita ekonomi utama mingguan dijelaskan secara mudah dipahami dan dikaitkan dengan kerentanan ekonomi struktural munisipalitas Paraná.",
+    "ur": "ہفتے کی اہم معاشی خبریں آسان انداز میں بیان کرکے Paraná کی بلدیات کی ساختی معاشی کمزوری سے جوڑی جاتی ہیں۔"
+  },
+  "O boletim é gratuito e aberto a todos, com análises, ilustrações, mapas e gráficos quando pertinentes.": {
+    "es": "El boletín es gratuito y abierto a todos, con análisis, ilustraciones, mapas y gráficos cuando proceda.",
+    "fr": "Le bulletin est gratuit et ouvert à tous, avec des analyses, illustrations, cartes et graphiques lorsque pertinents.",
+    "zh": "简报免费向所有人开放，并在适当时提供分析、插图、地图及图表。",
+    "hi": "बुलेटिन निःशुल्क और सभी के लिए खुला है; उपयुक्त होने पर विश्लेषण, चित्र, मानचित्र और चार्ट शामिल हैं।",
+    "ar": "النشرة مجانية ومتاحة للجميع، مع تحليلات ورسوم وخرائط ومخططات عند الاقتضاء.",
+    "bn": "বুলেটিন বিনামূল্যে সবার জন্য উন্মুক্ত; প্রাসঙ্গিক হলে বিশ্লেষণ, চিত্র, মানচিত্র ও চার্ট থাকে।",
+    "id": "Buletin gratis dan terbuka untuk semua, dengan analisis, ilustrasi, peta dan grafik bila relevan.",
+    "ur": "بلیٹن مفت اور سب کے لیے کھلا ہے، موزوں ہونے پر تجزیے، تصاویر، نقشے اور چارٹ شامل ہیں۔"
+  },
+  "As edições serão organizadas por número e data, com links permanentes para leitura e compartilhamento.": {
+    "es": "Las ediciones se organizarán por número y fecha, con enlaces permanentes para su lectura y difusión.",
+    "fr": "Les éditions seront organisées par numéro et date, avec des liens permanents pour la lecture et le partage.",
+    "zh": "各期将按编号及日期组织，提供永久链接供阅读和分享。",
+    "hi": "संस्करण संख्या और तारीख के अनुसार व्यवस्थित होंगे, पढ़ने और साझा करने के लिए स्थायी लिंक के साथ।",
+    "ar": "ستنظم الإصدارات حسب الرقم والتاريخ مع روابط دائمة للقراءة والمشاركة.",
+    "bn": "সংস্করণগুলি নম্বর ও তারিখ অনুযায়ী সাজানো হবে, পড়া ও শেয়ারের জন্য স্থায়ী লিংকসহ।",
+    "id": "Edisi akan disusun menurut nomor dan tanggal, dengan tautan permanen untuk dibaca dan dibagikan.",
+    "ur": "شمارے نمبر اور تاریخ کے مطابق ترتیب دیے جائیں گے، پڑھنے اور شیئر کرنے کے لیے مستقل روابط کے ساتھ۔"
+  },
+  "O boletim conecta acontecimentos nacionais, regionais e internacionais às quatro dimensões do IVEEM, distinguindo fatos observados de mecanismos econômicos possíveis.": {
+    "es": "El boletín conecta los acontecimientos nacionales, regionales e internacionales con las cuatro dimensiones de IVEEM, distinguiendo hechos observados de mecanismos económicos posibles.",
+    "fr": "Le bulletin relie les événements nationaux, régionaux et internationaux aux quatre dimensions de l’IVEEM, en distinguant les faits observés des mécanismes économiques possibles.",
+    "zh": "简报将国内、地区及国际事件与IVEEM四个维度相联系，区分观察到的事实与可能的经济机制。",
+    "hi": "बुलेटिन राष्ट्रीय, क्षेत्रीय और अंतरराष्ट्रीय घटनाओं को IVEEM के चार आयामों से जोड़ता है तथा देखे गए तथ्यों और संभावित आर्थिक तंत्रों में अंतर करता है।",
+    "ar": "تربط النشرة الأحداث الوطنية والإقليمية والدولية بأبعاد IVEEM الأربعة، وتميز الوقائع المرصودة عن الآليات الاقتصادية المحتملة.",
+    "bn": "বুলেটিন জাতীয়, আঞ্চলিক ও আন্তর্জাতিক ঘটনাকে IVEEM-এর চার মাত্রার সঙ্গে যুক্ত করে এবং পর্যবেক্ষিত তথ্য ও সম্ভাব্য অর্থনৈতিক প্রক্রিয়া আলাদা করে।",
+    "id": "Buletin mengaitkan peristiwa nasional, regional dan internasional dengan empat dimensi IVEEM, membedakan fakta teramati dari mekanisme ekonomi yang mungkin.",
+    "ur": "بلیٹن قومی، علاقائی اور بین الاقوامی واقعات کو IVEEM کے چار ابعاد سے جوڑتا ہے اور مشاہدہ شدہ حقائق اور ممکنہ معاشی طریقۂ اثر میں فرق کرتا ہے۔"
+  },
+  "Até dez acontecimentos relevantes, selecionados por pertinência econômica e interesse público, com apoio do Google Trends e fontes verificáveis.": {
+    "es": "Hasta diez acontecimientos relevantes, seleccionados por pertinencia económica e interés público, con apoyo de Google Trends y fuentes verificables.",
+    "fr": "Jusqu’à dix événements pertinents, sélectionnés selon leur intérêt économique et public, à l’aide de Google Trends et de sources vérifiables.",
+    "zh": "最多十项重要事件，依据经济相关性和公共关注度选取，并借助Google Trends及可核实来源。",
+    "hi": "आर्थिक प्रासंगिकता और सार्वजनिक रुचि के आधार पर चुनी गई दस तक प्रमुख घटनाएँ, Google Trends और सत्यापन योग्य स्रोतों की सहायता से।",
+    "ar": "ما يصل إلى عشرة أحداث مهمة تُختار وفق الصلة الاقتصادية والاهتمام العام، بدعم من Google Trends ومصادر قابلة للتحقق.",
+    "bn": "অর্থনৈতিক প্রাসঙ্গিকতা ও জনস্বার্থের ভিত্তিতে বাছাই করা সর্বোচ্চ দশটি ঘটনা, Google Trends ও যাচাইযোগ্য সূত্রের সহায়তায়।",
+    "id": "Hingga sepuluh peristiwa relevan, dipilih berdasarkan relevansi ekonomi dan kepentingan publik, dengan bantuan Google Trends dan sumber terverifikasi.",
+    "ur": "معاشی مناسبت اور عوامی دلچسپی کی بنیاد پر منتخب زیادہ سے زیادہ دس اہم واقعات، Google Trends اور قابل تصدیق ذرائع کی مدد سے۔"
+  },
+  "Concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa: entenda por quais canais os acontecimentos podem afetar a economia local.": {
+    "es": "Concentración productiva, fragilidad fiscal, baja sofisticación sectorial y exposición externa: comprenda por qué canales los acontecimientos pueden afectar a la economía local.",
+    "fr": "Concentration productive, fragilité budgétaire, faible sophistication sectorielle et exposition externe : comprenez par quels canaux les événements peuvent affecter l’économie locale.",
+    "zh": "生产集中度、财政脆弱性、行业低复杂程度与对外暴露度：了解事件可能通过哪些渠道影响地方经济。",
+    "hi": "उत्पादन संकेंद्रण, राजकोषीय भेद्यता, कम क्षेत्रीय परिष्करण और बाहरी जोखिम-संपर्क: समझें कि घटनाएँ किन माध्यमों से स्थानीय अर्थव्यवस्था प्रभावित कर सकती हैं।",
+    "ar": "التركز الإنتاجي والهشاشة المالية وانخفاض التطور القطاعي والتعرض الخارجي: افهم القنوات التي قد تؤثر الأحداث عبرها في الاقتصاد المحلي.",
+    "bn": "উৎপাদন কেন্দ্রীভবন, রাজস্ব ভঙ্গুরতা, খাতের কম পরিশীলন ও বাহ্যিক উন্মুক্ততা: কোন পথে ঘটনাগুলি স্থানীয় অর্থনীতিকে প্রভাবিত করতে পারে তা বুঝুন।",
+    "id": "Konsentrasi produksi, kerentanan fiskal, rendahnya kecanggihan sektoral dan paparan eksternal: pahami saluran yang memungkinkan peristiwa memengaruhi ekonomi lokal.",
+    "ur": "پیداواری ارتکاز، مالیاتی کمزوری، کم شعبہ وار نفاست اور بیرونی معرضیت: سمجھیں کہ واقعات کن ذرائع سے مقامی معیشت کو متاثر کر سکتے ہیں۔"
+  },
+  "Acompanhamento do último Relatório Focus disponível no fechamento editorial, com identificação da data. As expectativas de mercado não são previsões garantidas.": {
+    "es": "Seguimiento del último Informe Focus disponible al cierre editorial, con indicación de la fecha. Las expectativas del mercado no son previsiones garantizadas.",
+    "fr": "Suivi du dernier rapport Focus disponible à la clôture éditoriale, avec indication de la date. Les anticipations du marché ne sont pas des prévisions garanties.",
+    "zh": "跟踪编辑截稿时可用的最新Focus报告，并注明日期。市场预期并非有保证的预测。",
+    "hi": "संपादकीय समापन पर उपलब्ध नवीनतम Focus रिपोर्ट की निगरानी, तारीख सहित। बाजार अपेक्षाएँ सुनिश्चित पूर्वानुमान नहीं हैं।",
+    "ar": "متابعة أحدث تقرير Focus متاح عند الإغلاق التحريري، مع ذكر التاريخ. توقعات السوق ليست تنبؤات مضمونة.",
+    "bn": "সম্পাদনা শেষের সময় উপলব্ধ সর্বশেষ Focus প্রতিবেদন তারিখসহ অনুসরণ করা হয়। বাজারের প্রত্যাশা নিশ্চিত পূর্বাভাস নয়।",
+    "id": "Pemantauan Laporan Focus terbaru yang tersedia pada penutupan editorial, dengan tanggal. Ekspektasi pasar bukan prediksi yang terjamin.",
+    "ur": "ادارتی اختتام پر دستیاب تازہ ترین Focus رپورٹ کی تاریخ سمیت نگرانی۔ مارکیٹ کی توقعات یقینی پیش گوئیاں نہیں ہیں۔"
+  },
+  "o boletim interpreta a conjuntura, mas não recalcula automaticamente o índice nem comprova efeitos causais. A base original abrange 399 municípios do Paraná, de 2006 a 2023. Cada edição indicará suas fontes e limitações. Consulte a": {
+    "es": "el boletín interpreta la coyuntura, pero no recalcula automáticamente el índice ni demuestra efectos causales. La base original abarca 399 municipios de Paraná, de 2006 a 2023. Cada edición indicará sus fuentes y limitaciones. Consulte la",
+    "fr": "le bulletin interprète la conjoncture, mais ne recalcule pas automatiquement l’indice et ne démontre pas d’effets causaux. La base d’origine couvre 399 communes du Paraná, de 2006 à 2023. Chaque édition précisera ses sources et limites. Consultez la",
+    "zh": "简报解读经济形势，但不会自动重新计算指数，也不证明因果效应。原始数据涵盖2006至2023年Paraná的399个市镇。每期将注明来源和局限。请参阅",
+    "hi": "बुलेटिन आर्थिक परिस्थिति की व्याख्या करता है, पर सूचकांक स्वतः पुनर्गणित नहीं करता या कारणात्मक प्रभाव सिद्ध नहीं करता। मूल डेटा 2006 से 2023 तक Paraná की 399 नगरपालिकाओं को शामिल करता है। हर संस्करण अपने स्रोत और सीमाएँ बताएगा। देखें",
+    "ar": "تفسر النشرة الوضع الاقتصادي، لكنها لا تعيد حساب المؤشر تلقائياً ولا تثبت الآثار السببية. تغطي القاعدة الأصلية 399 بلدية في Paraná من 2006 إلى 2023. سيحدد كل إصدار مصادره وقيوده. راجع",
+    "bn": "বুলেটিন অর্থনৈতিক পরিস্থিতি ব্যাখ্যা করে, কিন্তু সূচক স্বয়ংক্রিয়ভাবে পুনর্গণনা করে না বা কার্যকারণ প্রভাব প্রমাণ করে না। মূল উপাত্ত 2006 থেকে 2023 পর্যন্ত Paraná-র 399টি পৌরসভা অন্তর্ভুক্ত করে। প্রতিটি সংস্করণ উৎস ও সীমাবদ্ধতা জানাবে। দেখুন",
+    "id": "buletin menafsirkan kondisi ekonomi, tetapi tidak menghitung ulang indeks secara otomatis atau membuktikan dampak kausal. Basis asli mencakup 399 munisipalitas Paraná, dari 2006 hingga 2023. Setiap edisi akan menyebutkan sumber dan keterbatasannya. Lihat",
+    "ur": "بلیٹن معاشی صورتحال کی تشریح کرتا ہے مگر اشاریہ خودکار طور پر دوبارہ نہیں بناتا اور سببی اثرات ثابت نہیں کرتا۔ اصل ڈیٹا 2006 سے 2023 تک Paraná کی 399 بلدیات کا احاطہ کرتا ہے۔ ہر شمارہ اپنے ذرائع اور حدود بتائے گا۔ دیکھیں"
+  },
+  "Versão 1.0 · 22 de dezembro de 2026": {
+    "es": "Versión 1.0 · 22 de diciembre de 2026",
+    "fr": "Version 1.0 · 22 décembre 2026",
+    "zh": "版本1.0 · 2026年12月22日",
+    "hi": "संस्करण 1.0 · 22 दिसंबर 2026",
+    "ar": "الإصدار 1.0 · 22 ديسمبر 2026",
+    "bn": "সংস্করণ 1.0 · 22 ডিসেম্বর 2026",
+    "id": "Versi 1.0 · 22 Desember 2026",
+    "ur": "ورژن 1.0 · 22 دسمبر 2026"
+  },
+  "Versão 1.0 · 23 de dezembro de 2026": {
+    "es": "Versión 1.0 · 23 de diciembre de 2026",
+    "fr": "Version 1.0 · 23 décembre 2026",
+    "zh": "版本1.0 · 2026年12月23日",
+    "hi": "संस्करण 1.0 · 23 दिसंबर 2026",
+    "ar": "الإصدار 1.0 · 23 ديسمبر 2026",
+    "bn": "সংস্করণ 1.0 · 23 ডিসেম্বর 2026",
+    "id": "Versi 1.0 · 23 Desember 2026",
+    "ur": "ورژن 1.0 · 23 دسمبر 2026"
+  },
+  "Currículo Lattes de Profa. Dra. Augusta Pelinski Raiher (orientadora) (nova aba)": {
+    "es": "Currículum Lattes de la Dra. Augusta Pelinski Raiher (directora) (nueva pestaña)",
+    "fr": "CV Lattes de la Pr Augusta Pelinski Raiher (directrice) (nouvel onglet)",
+    "zh": "Augusta Pelinski Raiher教授、博士（导师）的Lattes履历（新标签页）",
+    "hi": "प्रो. डॉ. Augusta Pelinski Raiher (पर्यवेक्षक) का Lattes सीवी (नया टैब)",
+    "ar": "السيرة الذاتية Lattes للأستاذة الدكتورة Augusta Pelinski Raiher (المشرفة) (تبويب جديد)",
+    "bn": "অধ্যাপক ড. Augusta Pelinski Raiher (তত্ত্বাবধায়ক)-এর Lattes জীবনবৃত্তান্ত (নতুন ট্যাব)",
+    "id": "CV Lattes Prof. Dr. Augusta Pelinski Raiher (pembimbing) (tab baru)",
+    "ur": "پروفیسر ڈاکٹر Augusta Pelinski Raiher (نگران) کا Lattes سی وی (نیا ٹیب)"
+  },
+  "Currículo Lattes de Prof. Me. William Sales de Melo (nova aba)": {
+    "es": "Currículum Lattes del Prof. William Sales de Melo (máster) (nueva pestaña)",
+    "fr": "CV Lattes de William Sales de Melo (master) (nouvel onglet)",
+    "zh": "William Sales de Melo教师（硕士）的Lattes履历（新标签页）",
+    "hi": "प्रो. William Sales de Melo (मास्टर डिग्री) का Lattes सीवी (नया टैब)",
+    "ar": "السيرة الذاتية Lattes للأستاذ William Sales de Melo (ماجستير) (تبويب جديد)",
+    "bn": "অধ্যাপক William Sales de Melo (স্নাতকোত্তর)-এর Lattes জীবনবৃত্তান্ত (নতুন ট্যাব)",
+    "id": "CV Lattes William Sales de Melo (magister) (tab baru)",
+    "ur": "استاد William Sales de Melo (ماسٹرز) کا Lattes سی وی (نیا ٹیب)"
+  },
+  "Currículo Lattes de Prof. Dr. Alysson Luiz Stege (nova aba)": {
+    "es": "Currículum Lattes del Prof. Dr. Alysson Luiz Stege (nueva pestaña)",
+    "fr": "CV Lattes du Pr Alysson Luiz Stege (nouvel onglet)",
+    "zh": "Alysson Luiz Stege教授、博士的Lattes履历（新标签页）",
+    "hi": "प्रो. डॉ. Alysson Luiz Stege का Lattes सीवी (नया टैब)",
+    "ar": "السيرة الذاتية Lattes للأستاذ الدكتور Alysson Luiz Stege (تبويب جديد)",
+    "bn": "অধ্যাপক ড. Alysson Luiz Stege-এর Lattes জীবনবৃত্তান্ত (নতুন ট্যাব)",
+    "id": "CV Lattes Prof. Dr. Alysson Luiz Stege (tab baru)",
+    "ur": "پروفیسر ڈاکٹر Alysson Luiz Stege کا Lattes سی وی (نیا ٹیب)"
+  }
+});
