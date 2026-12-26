@@ -20158,3 +20158,177 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "تحفظ فعال کرنے کے لیے کبھی ادائیگی نہ کریں اور gov.br کی اسناد IVEEM یا تیسرے فریق کو نہ دیں۔ مشکوک لین دین یا جاری فراڈ کی صورت میں فوراً بینک کے باضابطہ ذرائع سے رابطہ کریں۔"
   }
 });
+
+// Remaining privacy text.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "Em caso de dúvidas sobre mensagens que utilizem o nome do IVEEM, entre em contato com Lucas Luft, bacharel em Ciências Econômicas pela Universidade Estadual de Ponta Grossa (UEPG), pelo": {
+    "es": "Si tiene dudas sobre mensajes que utilicen el nombre de IVEEM, contacte con Lucas Luft, graduado en Ciencias Económicas por la Universidade Estadual de Ponta Grossa (UEPG), mediante el",
+    "fr": "En cas de doute concernant des messages utilisant le nom de l’IVEEM, contactez Lucas Luft, diplômé en sciences économiques de l’Universidade Estadual de Ponta Grossa (UEPG), par le",
+    "zh": "如对使用IVEEM名称的消息有疑问，请联系巴西蓬塔格罗萨州立大学（UEPG）经济学学士Lucas Luft，使用以下",
+    "hi": "IVEEM के नाम वाले संदेशों के बारे में संदेह हो तो Universidade Estadual de Ponta Grossa (UEPG) से अर्थशास्त्र में स्नातक Lucas Luft से संपर्क करें, इस माध्यम से",
+    "ar": "إذا كانت لديك شكوك بشأن رسائل تستخدم اسم IVEEM، فتواصل مع Lucas Luft، الحاصل على بكالوريوس العلوم الاقتصادية من Universidade Estadual de Ponta Grossa (UEPG)، عبر",
+    "bn": "IVEEM-এর নাম ব্যবহার করা বার্তা সম্পর্কে সন্দেহ হলে Universidade Estadual de Ponta Grossa (UEPG) থেকে অর্থনীতিতে স্নাতক Lucas Luft-এর সঙ্গে যোগাযোগ করুন এই মাধ্যমে",
+    "id": "Jika ragu mengenai pesan yang menggunakan nama IVEEM, hubungi Lucas Luft, sarjana Ilmu Ekonomi dari Universidade Estadual de Ponta Grossa (UEPG), melalui",
+    "ur": "IVEEM کے نام سے آنے والے پیغامات پر شک ہو تو Universidade Estadual de Ponta Grossa (UEPG) سے معاشیات میں بیچلر ڈگری رکھنے والے Lucas Luft سے رابطہ کریں بذریعہ"
+  },
+  "e-mail do projeto": {
+    "es": "correo electrónico del proyecto",
+    "fr": "courriel du projet",
+    "zh": "项目电子邮件",
+    "hi": "परियोजना ईमेल",
+    "ar": "البريد الإلكتروني للمشروع",
+    "bn": "প্রকল্পের ইমেইল",
+    "id": "email proyek",
+    "ur": "منصوبے کی ای میل"
+  },
+  "ou pelo": {
+    "es": "o mediante el",
+    "fr": "ou par le",
+    "zh": "或通过",
+    "hi": "या इस माध्यम से",
+    "ar": "أو عبر",
+    "bn": "অথবা এই মাধ্যমে",
+    "id": "atau melalui",
+    "ur": "یا بذریعہ"
+  },
+  "perfil pessoal no Instagram (@lucas.luft_, nova aba)": {
+    "es": "perfil personal de Instagram (@lucas.luft_, nueva pestaña)",
+    "fr": "profil personnel sur Instagram (@lucas.luft_, nouvel onglet)",
+    "zh": "Instagram个人主页（@lucas.luft_，新标签页）",
+    "hi": "Instagram निजी प्रोफाइल (@lucas.luft_, नया टैब)",
+    "ar": "الملف الشخصي على Instagram (@lucas.luft_، علامة تبويب جديدة)",
+    "bn": "Instagram ব্যক্তিগত প্রোফাইল (@lucas.luft_, নতুন ট্যাব)",
+    "id": "profil pribadi Instagram (@lucas.luft_, tab baru)",
+    "ur": "Instagram ذاتی پروفائل (@lucas.luft_، نیا ٹیب)"
+  },
+  ". O autor oferece orientação educativa geral, sem cobrança, e pode indicar os canais competentes. Isso não substitui atendimento bancário, policial ou jurídico especializado. Não envie dados sensíveis ou comprovantes com informações pessoais ao projeto.": {
+    "es": ". El autor ofrece orientación educativa general gratuita y puede indicar los canales competentes. Esto no sustituye la atención bancaria, policial o jurídica especializada. No envíe datos sensibles ni comprobantes con información personal al proyecto.",
+    "fr": ". L’auteur propose gratuitement des informations éducatives générales et peut indiquer les services compétents. Cela ne remplace pas l’assistance bancaire, policière ou juridique spécialisée. N’envoyez pas de données sensibles ni de justificatifs contenant des informations personnelles au projet.",
+    "zh": "。作者免费提供一般性教育指导，并可介绍主管渠道。这不能替代银行、警方或专业法律服务。请勿向项目发送敏感数据或含个人信息的凭证。",
+    "hi": "। लेखक मुफ्त सामान्य शैक्षिक मार्गदर्शन देते हैं और सक्षम माध्यम बता सकते हैं। यह विशेषज्ञ बैंकिंग, पुलिस या कानूनी सहायता का विकल्प नहीं है। परियोजना को संवेदनशील डेटा या निजी जानकारी वाले प्रमाण न भेजें।",
+    "ar": ". يقدم المؤلف إرشاداً تعليمياً عاماً مجاناً ويمكنه الإشارة إلى الجهات المختصة. لا يغني ذلك عن المساعدة المصرفية أو الشرطية أو القانونية المتخصصة. لا ترسل للمشروع بيانات حساسة أو مستندات إثبات تتضمن معلومات شخصية.",
+    "bn": "। লেখক বিনামূল্যে সাধারণ শিক্ষামূলক নির্দেশনা দেন এবং সংশ্লিষ্ট সেবার ঠিকানা জানাতে পারেন। এটি বিশেষায়িত ব্যাংকিং, পুলিশ বা আইনি সহায়তার বিকল্প নয়। প্রকল্পে সংবেদনশীল তথ্য বা ব্যক্তিগত তথ্যযুক্ত প্রমাণ পাঠাবেন না।",
+    "id": ". Penulis memberikan panduan edukatif umum secara gratis dan dapat menunjukkan saluran yang berwenang. Ini bukan pengganti layanan perbankan, kepolisian atau hukum profesional. Jangan kirim data sensitif atau bukti yang memuat informasi pribadi kepada proyek.",
+    "ur": "۔ مصنف مفت عمومی تعلیمی رہنمائی فراہم کرتے ہیں اور متعلقہ ذرائع بتا سکتے ہیں۔ یہ بینکاری، پولیس یا تخصصی قانونی مدد کا متبادل نہیں۔ منصوبے کو حساس ڈیٹا یا ذاتی معلومات والے ثبوت نہ بھیجیں۔"
+  },
+  "Orientações oficiais:": {
+    "es": "Orientaciones oficiales:",
+    "fr": "Recommandations officielles :",
+    "zh": "官方指导：",
+    "hi": "आधिकारिक दिशानिर्देश:",
+    "ar": "الإرشادات الرسمية:",
+    "bn": "আনুষ্ঠানিক নির্দেশনা:",
+    "id": "Panduan resmi:",
+    "ur": "باضابطہ ہدایات:"
+  },
+  "Banco Central do Brasil — golpes e fraudes (nova aba)": {
+    "es": "Banco Central de Brasil — estafas y fraudes (nueva pestaña)",
+    "fr": "Banque centrale du Brésil — escroqueries et fraudes (nouvel onglet)",
+    "zh": "巴西中央银行 — 诈骗与欺诈（新标签页）",
+    "hi": "ब्राज़ील का केंद्रीय बैंक — धोखाधड़ी (नया टैब)",
+    "ar": "البنك المركزي البرازيلي — الاحتيال (علامة تبويب جديدة)",
+    "bn": "ব্রাজিলের কেন্দ্রীয় ব্যাংক — প্রতারণা ও জালিয়াতি (নতুন ট্যাব)",
+    "id": "Bank Sentral Brasil — penipuan dan kecurangan (tab baru)",
+    "ur": "برازیل کا مرکزی بینک — دھوکا دہی اور فراڈ (نیا ٹیب)"
+  },
+  "Ministério da Justiça e Segurança Pública — falso Pix (nova aba)": {
+    "es": "Ministerio de Justicia y Seguridad Pública — Pix falso (nueva pestaña)",
+    "fr": "Ministère de la Justice et de la Sécurité publique — faux Pix (nouvel onglet)",
+    "zh": "司法与公共安全部 — 虚假Pix（新标签页）",
+    "hi": "न्याय और सार्वजनिक सुरक्षा मंत्रालय — नकली Pix (नया टैब)",
+    "ar": "وزارة العدل والأمن العام — Pix المزيف (علامة تبويب جديدة)",
+    "bn": "বিচার ও জননিরাপত্তা মন্ত্রণালয় — ভুয়া Pix (নতুন ট্যাব)",
+    "id": "Kementerian Kehakiman dan Keamanan Publik — Pix palsu (tab baru)",
+    "ur": "وزارت انصاف و عوامی تحفظ — جعلی Pix (نیا ٹیب)"
+  },
+  "Os filtros, cálculos, gráficos, relatórios e perguntas à Marie são processados no navegador. A conversa não é enviada a um serviço de inteligência artificial ou armazenada pelo portal; é descartada ao limpar a conversa ou sair da página. A preferência de tema é guardada localmente no navegador. A preferência de idioma também é guardada localmente; a tradução no dispositivo não envia textos ao IVEEM nem a um serviço externo. A tradução externa é opcional e tem política própria; pode não preservar gráficos ou outros recursos interativos. A versão científica de referência é a portuguesa. O portal não utiliza ferramentas próprias de publicidade, rastreamento comportamental ou cadastro de visitantes.": {
+    "es": "Los filtros, cálculos, gráficos, informes y preguntas a Marie se procesan en el navegador. La conversación no se envía a un servicio de inteligencia artificial ni se almacena en el portal; se descarta al borrarla o salir de la página. Las preferencias de tema e idioma se guardan localmente en el navegador. La traducción en el dispositivo no envía textos a IVEEM ni a un servicio externo. La traducción externa es opcional y tiene su propia política; puede no conservar gráficos u otras funciones interactivas. La versión científica de referencia está en portugués. El portal no utiliza herramientas propias de publicidad, seguimiento conductual ni registro de visitantes.",
+    "fr": "Les filtres, calculs, graphiques, rapports et questions à Marie sont traités dans le navigateur. La conversation n’est ni envoyée à un service d’intelligence artificielle ni stockée par le portail ; elle est supprimée lors de son effacement ou de la fermeture de la page. Les préférences de thème et de langue sont enregistrées localement dans le navigateur. La traduction sur l’appareil n’envoie aucun texte à l’IVEEM ni à un service externe. La traduction externe est facultative et a sa propre politique ; elle peut ne pas préserver les graphiques ou autres fonctions interactives. La version scientifique de référence est en portugais. Le portail n’utilise pas ses propres outils de publicité, de suivi comportemental ni d’inscription des visiteurs.",
+    "zh": "筛选、计算、图表、报告及向Marie提出的问题均在浏览器中处理。对话不会发送给人工智能服务，也不会由门户存储；清除对话或离开页面时即被丢弃。主题和语言偏好均保存在浏览器本地。设备端翻译不会向IVEEM或外部服务发送文本。外部翻译是可选的，适用其自身政策，可能无法保留图表或其他交互功能。科学参考版本为葡萄牙语。门户不使用自有广告、行为追踪或访客注册工具。",
+    "hi": "फ़िल्टर, गणना, चार्ट, रिपोर्ट और Marie से प्रश्न ब्राउज़र में संसाधित होते हैं। बातचीत किसी AI सेवा को नहीं भेजी जाती और पोर्टल द्वारा संग्रहीत नहीं होती; बातचीत साफ करने या पृष्ठ छोड़ने पर हट जाती है। थीम और भाषा की पसंद ब्राउज़र में स्थानीय रूप से रखी जाती हैं। डिवाइस पर अनुवाद IVEEM या बाहरी सेवा को पाठ नहीं भेजता। बाहरी अनुवाद वैकल्पिक है और उसकी अपनी नीति है; चार्ट या अन्य इंटरैक्टिव सुविधाएँ सुरक्षित न रहें। वैज्ञानिक संदर्भ संस्करण पुर्तगाली है। पोर्टल अपने विज्ञापन, व्यवहार ट्रैकिंग या आगंतुक पंजीकरण उपकरणों का उपयोग नहीं करता।",
+    "ar": "تُعالج المرشحات والحسابات والرسوم والتقارير والأسئلة إلى Marie في المتصفح. لا تُرسل المحادثة إلى خدمة ذكاء اصطناعي ولا تخزنها البوابة؛ بل تُحذف عند مسحها أو مغادرة الصفحة. تحفظ تفضيلات المظهر واللغة محلياً في المتصفح. لا ترسل الترجمة على الجهاز النصوص إلى IVEEM أو خدمة خارجية. الترجمة الخارجية اختيارية ولها سياسة خاصة؛ وقد لا تحافظ على الرسوم أو الميزات التفاعلية الأخرى. النسخة العلمية المرجعية بالبرتغالية. لا تستخدم البوابة أدواتها الخاصة للإعلان أو تتبع السلوك أو تسجيل الزوار.",
+    "bn": "ফিল্টার, হিসাব, চার্ট, প্রতিবেদন ও Marie-কে করা প্রশ্ন ব্রাউজারে প্রক্রিয়াকৃত হয়। কথোপকথন কোনো AI সেবায় পাঠানো বা পোর্টালে সংরক্ষণ করা হয় না; কথোপকথন মুছলে বা পাতা ছাড়লে তা বাদ যায়। থিম ও ভাষার পছন্দ ব্রাউজারে স্থানীয়ভাবে রাখা হয়। ডিভাইসের অনুবাদ IVEEM বা বাইরের সেবায় লেখা পাঠায় না। বাহ্যিক অনুবাদ ঐচ্ছিক এবং তার নিজস্ব নীতি রয়েছে; চার্ট বা অন্যান্য ইন্টারঅ্যাকটিভ সুবিধা অক্ষুণ্ণ নাও থাকতে পারে। বৈজ্ঞানিক রেফারেন্স সংস্করণ পর্তুগিজ। পোর্টাল নিজস্ব বিজ্ঞাপন, আচরণ ট্র্যাকিং বা দর্শক নিবন্ধনের সরঞ্জাম ব্যবহার করে না।",
+    "id": "Filter, perhitungan, grafik, laporan dan pertanyaan kepada Marie diproses di peramban. Percakapan tidak dikirim ke layanan kecerdasan buatan maupun disimpan portal; percakapan dibuang ketika dihapus atau halaman ditinggalkan. Preferensi tema dan bahasa disimpan secara lokal di peramban. Terjemahan di perangkat tidak mengirim teks ke IVEEM atau layanan eksternal. Terjemahan eksternal bersifat opsional dan memiliki kebijakan sendiri; grafik atau fitur interaktif lain mungkin tidak dipertahankan. Versi ilmiah rujukan berbahasa Portugis. Portal tidak menggunakan alat iklan, pelacakan perilaku atau pendaftaran pengunjung miliknya sendiri.",
+    "ur": "فلٹرز، حسابات، چارٹس، رپورٹس اور Marie سے سوالات براؤزر میں پراسیس ہوتے ہیں۔ گفتگو کسی مصنوعی ذہانت کی سروس کو نہیں بھیجی جاتی اور نہ پورٹل ذخیرہ کرتا ہے؛ گفتگو صاف کرنے یا صفحہ چھوڑنے پر ختم ہو جاتی ہے۔ تھیم اور زبان کی ترجیحات براؤزر میں مقامی طور پر محفوظ ہوتی ہیں۔ ڈیوائس پر ترجمہ IVEEM یا بیرونی سروس کو متن نہیں بھیجتا۔ بیرونی ترجمہ اختیاری ہے اور اس کی اپنی پالیسی ہے؛ چارٹس یا دیگر انٹرایکٹو سہولیات برقرار نہ رہ سکیں۔ سائنسی حوالہ جاتی ورژن پرتگالی ہے۔ پورٹل اپنے اشتہاری، رویے کی نگرانی یا وزیٹر رجسٹریشن کے ٹولز استعمال نہیں کرتا۔"
+  },
+  "O site é hospedado no GitHub Pages, que informa registrar endereços IP para segurança. Links para serviços externos seguem as políticas dos respectivos fornecedores. Consulte a": {
+    "es": "El sitio está alojado en GitHub Pages, que informa registrar direcciones IP por seguridad. Los enlaces a servicios externos siguen las políticas de sus respectivos proveedores. Consulte la",
+    "fr": "Le site est hébergé sur GitHub Pages, qui indique enregistrer les adresses IP à des fins de sécurité. Les liens vers des services externes suivent les politiques de leurs fournisseurs respectifs. Consultez la",
+    "zh": "网站托管于GitHub Pages，其说明出于安全目的记录IP地址。外部服务链接遵循各提供商的政策。请参阅",
+    "hi": "साइट GitHub Pages पर होस्ट है, जो सुरक्षा के लिए IP पते दर्ज करने की सूचना देता है। बाहरी सेवाओं के लिंक संबंधित प्रदाताओं की नीतियों का पालन करते हैं। देखें",
+    "ar": "يستضيف GitHub Pages الموقع ويذكر أنه يسجل عناوين IP للأمن. تتبع روابط الخدمات الخارجية سياسات مقدميها. راجع",
+    "bn": "সাইট GitHub Pages-এ হোস্ট করা, যা নিরাপত্তার জন্য IP ঠিকানা রেকর্ড করার কথা জানায়। বাহ্যিক সেবার লিংক সংশ্লিষ্ট প্রদানকারীর নীতি অনুসরণ করে। দেখুন",
+    "id": "Situs dihosting di GitHub Pages, yang menyatakan mencatat alamat IP demi keamanan. Tautan layanan eksternal mengikuti kebijakan penyedia masing-masing. Lihat",
+    "ur": "سائٹ GitHub Pages پر ہوسٹ ہے، جو سکیورٹی کے لیے IP پتے ریکارڈ کرنے کی اطلاع دیتا ہے۔ بیرونی خدمات کے لنکس متعلقہ فراہم کنندگان کی پالیسیوں کے مطابق ہیں۔ دیکھیں"
+  },
+  "documentação da hospedagem": {
+    "es": "documentación del alojamiento",
+    "fr": "documentation de l’hébergement",
+    "zh": "托管文档",
+    "hi": "होस्टिंग दस्तावेज",
+    "ar": "وثائق الاستضافة",
+    "bn": "হোস্টিং ডকুমেন্টেশন",
+    "id": "dokumentasi hosting",
+    "ur": "ہوسٹنگ دستاویزات"
+  },
+  "política de privacidade do GitHub": {
+    "es": "política de privacidad de GitHub",
+    "fr": "politique de confidentialité de GitHub",
+    "zh": "GitHub隐私政策",
+    "hi": "GitHub गोपनीयता नीति",
+    "ar": "سياسة خصوصية GitHub",
+    "bn": "GitHub গোপনীয়তা নীতি",
+    "id": "kebijakan privasi GitHub",
+    "ur": "GitHub رازداری پالیسی"
+  },
+  ". O link de compartilhamento pode conter município, período e filtros escolhidos, não sua identidade; compartilhe apenas se desejar.": {
+    "es": ". El enlace para compartir puede contener municipio, periodo y filtros elegidos, no su identidad; compártalo solo si lo desea.",
+    "fr": ". Le lien de partage peut contenir la commune, la période et les filtres choisis, pas votre identité ; partagez-le uniquement si vous le souhaitez.",
+    "zh": "。分享链接可能包含所选市镇、期间及筛选条件，而非您的身份；仅在您愿意时分享。",
+    "hi": "। साझा करने वाले लिंक में चुनी नगरपालिका, अवधि और फ़िल्टर हो सकते हैं, आपकी पहचान नहीं; केवल चाहें तो साझा करें।",
+    "ar": ". قد يتضمن رابط المشاركة البلدية والفترة والمرشحات المختارة، لا هويتك؛ شاركه فقط إن أردت.",
+    "bn": "। শেয়ার লিংকে নির্বাচিত পৌরসভা, সময়কাল ও ফিল্টার থাকতে পারে, আপনার পরিচয় নয়; ইচ্ছা হলেই শেয়ার করুন।",
+    "id": ". Tautan berbagi dapat memuat munisipalitas, periode dan filter pilihan, bukan identitas Anda; bagikan hanya jika menghendakinya.",
+    "ur": "۔ شیئر لنک میں منتخب بلدیہ، مدت اور فلٹرز ہو سکتے ہیں، آپ کی شناخت نہیں؛ صرف اپنی مرضی سے شیئر کریں۔"
+  },
+  "Se você optar por escrever ao e-mail do projeto, o endereço do remetente e o conteúdo enviado serão recebidos pelo serviço de e-mail e pelo autor para responder à mensagem. Envie somente informações necessárias, sem documentos ou dados sensíveis. Para dúvidas sobre privacidade ou pedidos relativos aos dados enviados voluntariamente, escreva a": {
+    "es": "Si decide escribir al correo del proyecto, el servicio de correo y el autor recibirán la dirección del remitente y el contenido enviado para responder al mensaje. Envíe únicamente la información necesaria, sin documentos ni datos sensibles. Para dudas de privacidad o solicitudes relativas a los datos enviados voluntariamente, escriba a",
+    "fr": "Si vous choisissez d’écrire au projet, l’adresse de l’expéditeur et le contenu envoyé seront reçus par le service de messagerie et l’auteur afin de répondre. N’envoyez que les informations nécessaires, sans documents ni données sensibles. Pour les questions de confidentialité ou demandes concernant les données transmises volontairement, écrivez à",
+    "zh": "如果您选择向项目发送电子邮件，邮件服务及作者将接收发件人地址与发送内容，以便回复。请仅发送必要信息，不要发送证件或敏感数据。关于隐私问题或自愿发送的数据相关请求，请写信至",
+    "hi": "यदि परियोजना को ईमेल लिखते हैं, तो उत्तर देने के लिए प्रेषक का पता और भेजी सामग्री ईमेल सेवा तथा लेखक को प्राप्त होगी। केवल आवश्यक जानकारी भेजें, दस्तावेज या संवेदनशील डेटा नहीं। गोपनीयता या स्वेच्छा से भेजे डेटा संबंधी अनुरोध के लिए लिखें",
+    "ar": "إذا اخترت مراسلة المشروع بالبريد الإلكتروني، فسيتلقى مزود البريد والمؤلف عنوان المرسل والمحتوى المرسل للرد على الرسالة. أرسل المعلومات الضرورية فقط دون وثائق أو بيانات حساسة. لاستفسارات الخصوصية أو الطلبات المتعلقة بالبيانات المرسلة طوعاً، راسل",
+    "bn": "প্রকল্পে ইমেইল করলে উত্তর দেওয়ার জন্য প্রেরকের ঠিকানা ও পাঠানো বিষয়বস্তু ইমেইল সেবা এবং লেখক পাবেন। শুধু প্রয়োজনীয় তথ্য পাঠান, নথি বা সংবেদনশীল তথ্য নয়। গোপনীয়তা বা স্বেচ্ছায় পাঠানো তথ্যসংক্রান্ত অনুরোধের জন্য লিখুন",
+    "id": "Jika memilih mengirim email ke proyek, alamat pengirim dan isi pesan akan diterima oleh layanan email dan penulis untuk memberikan jawaban. Kirim informasi yang diperlukan saja, tanpa dokumen atau data sensitif. Untuk pertanyaan privasi atau permintaan terkait data yang dikirim sukarela, tulis ke",
+    "ur": "اگر منصوبے کو ای میل لکھنے کا انتخاب کریں تو جواب دینے کے لیے بھیجنے والے کا پتہ اور بھیجا گیا مواد ای میل سروس اور مصنف وصول کریں گے۔ صرف ضروری معلومات بھیجیں، دستاویزات یا حساس ڈیٹا نہیں۔ رازداری یا رضاکارانہ بھیجے گئے ڈیٹا سے متعلق درخواست کے لیے لکھیں"
+  },
+  "Se quiser apoiar o IVEEM, compartilhe o site com outras pessoas ou envie sugestões, críticas construtivas, correções e comentários por e-mail. Lucas Luft está aberto ao diálogo e à melhoria contínua do projeto. Nenhuma contribuição financeira é solicitada.": {
+    "es": "Si desea apoyar a IVEEM, comparta el sitio con otras personas o envíe sugerencias, críticas constructivas, correcciones y comentarios por correo electrónico. Lucas Luft está abierto al diálogo y a la mejora continua del proyecto. No se solicita ninguna contribución financiera.",
+    "fr": "Si vous souhaitez soutenir l’IVEEM, partagez le site avec d’autres personnes ou envoyez par courriel des suggestions, critiques constructives, corrections et commentaires. Lucas Luft est ouvert au dialogue et à l’amélioration continue du projet. Aucune contribution financière n’est sollicitée.",
+    "zh": "若希望支持IVEEM，请向他人分享网站，或通过电子邮件发送建议、建设性批评、更正与评论。Lucas Luft欢迎对话并持续改进项目。项目不要求任何资金捐助。",
+    "hi": "IVEEM का समर्थन करना चाहें तो साइट साझा करें या ईमेल से सुझाव, रचनात्मक आलोचना, सुधार और टिप्पणियाँ भेजें। Lucas Luft संवाद और परियोजना के निरंतर सुधार के लिए खुले हैं। कोई वित्तीय योगदान नहीं माँगा जाता।",
+    "ar": "إذا أردت دعم IVEEM، شارك الموقع مع الآخرين أو أرسل الاقتراحات والنقد البناء والتصحيحات والتعليقات بالبريد الإلكتروني. Lucas Luft منفتح على الحوار والتحسين المستمر للمشروع. لا تُطلب أي مساهمة مالية.",
+    "bn": "IVEEM-কে সমর্থন করতে চাইলে অন্যদের সঙ্গে সাইট শেয়ার করুন অথবা ইমেইলে পরামর্শ, গঠনমূলক সমালোচনা, সংশোধন ও মন্তব্য পাঠান। Lucas Luft সংলাপ ও প্রকল্পের ক্রমাগত উন্নয়নের জন্য প্রস্তুত। কোনো আর্থিক অনুদান চাওয়া হয় না।",
+    "id": "Jika ingin mendukung IVEEM, bagikan situs atau kirim saran, kritik konstruktif, koreksi dan komentar melalui email. Lucas Luft terbuka terhadap dialog dan perbaikan berkelanjutan proyek. Tidak ada kontribusi keuangan yang diminta.",
+    "ur": "IVEEM کی حمایت کرنا چاہیں تو سائٹ دوسروں سے شیئر کریں یا ای میل پر تجاویز، تعمیری تنقید، اصلاحات اور تبصرے بھیجیں۔ Lucas Luft مکالمے اور منصوبے کی مسلسل بہتری کے لیے تیار ہیں۔ کوئی مالی تعاون نہیں مانگا جاتا۔"
+  },
+  "Política publicada em 23 de dezembro de 2026. Esta descrição se refere ao funcionamento atual do portal; não é uma certificação jurídica. Consulte também as": {
+    "es": "Política publicada el 23 de diciembre de 2026. Esta descripción se refiere al funcionamiento actual del portal; no es una certificación jurídica. Consulte también la",
+    "fr": "Politique publiée le 23 décembre 2026. Cette description concerne le fonctionnement actuel du portail ; elle ne constitue pas une certification juridique. Consultez aussi les",
+    "zh": "政策发布于2026年12月23日。本说明涉及门户当前运行方式，不构成法律认证。另请参阅",
+    "hi": "नीति 23 दिसंबर 2026 को प्रकाशित। यह विवरण पोर्टल के वर्तमान संचालन से संबंधित है; कानूनी प्रमाणन नहीं है। यह भी देखें",
+    "ar": "نشرت السياسة في 23 ديسمبر 2026. يتعلق هذا الوصف بالتشغيل الحالي للبوابة؛ وليس شهادة قانونية. راجع أيضاً",
+    "bn": "নীতি প্রকাশিত 23 ডিসেম্বর 2026। এই বিবরণ পোর্টালের বর্তমান কার্যক্রম সম্পর্কে; আইনি সনদ নয়। আরও দেখুন",
+    "id": "Kebijakan diterbitkan 23 Desember 2026. Uraian ini berkaitan dengan pengoperasian portal saat ini; bukan sertifikasi hukum. Lihat juga",
+    "ur": "پالیسی 23 دسمبر 2026 کو شائع ہوئی۔ یہ تفصیل پورٹل کے موجودہ عمل سے متعلق ہے؛ قانونی تصدیق نہیں۔ یہ بھی دیکھیں"
+  },
+  "informações legais e os direitos relativos a dados pessoais": {
+    "es": "información legal y derechos relativos a datos personales",
+    "fr": "informations légales et droits relatifs aux données personnelles",
+    "zh": "法律信息及个人数据相关权利",
+    "hi": "कानूनी जानकारी और व्यक्तिगत डेटा संबंधी अधिकार",
+    "ar": "المعلومات القانونية والحقوق المتعلقة بالبيانات الشخصية",
+    "bn": "আইনি তথ্য ও ব্যক্তিগত উপাত্তসংক্রান্ত অধিকার",
+    "id": "informasi hukum dan hak terkait data pribadi",
+    "ur": "قانونی معلومات اور ذاتی ڈیٹا سے متعلق حقوق"
+  }
+});
