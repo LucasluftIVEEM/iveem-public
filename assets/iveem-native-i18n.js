@@ -14114,3 +14114,849 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "پیداواری ارتکاز کی اکائی کیا ہے؟"
   }
 });
+
+// Localized repertoire aliases M031–M060.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "exemplo de cálculo do hhi": [
+    "HHI calculation example",
+    "exemplo de cálculo do HHI"
+  ],
+  "como se calcula a concentração do iveem?": [
+    "how is IVEEM concentration calculated?",
+    "como se calcula a concentração do IVEEM?"
+  ],
+  "por que elevar as participações ao quadrado?": [
+    "why square the shares?",
+    "porque elevar as participações ao quadrado?"
+  ],
+  "qual a lógica matemática do hhi?": [
+    "what is the mathematical logic of HHI?",
+    "qual é a lógica matemática do HHI?"
+  ],
+  "quantidade de empresas significa diversificação?": [
+    "does the number of firms mean diversification?",
+    "o número de empresas significa diversificação?"
+  ],
+  "empresas do mesmo setor reduzem concentração?": [
+    "do firms in the same sector reduce concentration?",
+    "empresas do mesmo sector reduzem a concentração?"
+  ],
+  "agricultura significa concentração?": [
+    "does agriculture mean concentration?",
+    "a agricultura significa concentração?"
+  ],
+  "um município rural é necessariamente vulnerável?": [
+    "is a rural municipality necessarily vulnerable?",
+    "um município rural é necessariamente vulnerável?"
+  ],
+  "a rais inclui todo o trabalho?": [
+    "does RAIS include all work?",
+    "a RAIS inclui todo o trabalho?"
+  ],
+  "o índice mede trabalhadores informais?": [
+    "does the index measure informal workers?",
+    "o índice mede trabalhadores informais?"
+  ],
+  "um trabalhador com dois empregos conta duas vezes?": [
+    "is a worker with two jobs counted twice?",
+    "um trabalhador com dois empregos é contado duas vezes?"
+  ],
+  "o que é estoque de vínculos?": [
+    "what is the stock of employment relationships?",
+    "o que é o stock de vínculos laborais?"
+  ],
+  "ser especializado pode ser bom?": [
+    "can specialization be beneficial?",
+    "ser especializado pode ser benéfico?"
+  ],
+  "um setor dominante sempre é ruim?": [
+    "is a dominant sector always bad?",
+    "um sector dominante é sempre mau?"
+  ],
+  "o emprego público entra na cp?": [
+    "is public employment included in CP?",
+    "o emprego público entra na CP?"
+  ],
+  "divisão 84 da cnae entra no índice?": [
+    "is CNAE division 84 included in the index?",
+    "a divisão 84 da CNAE entra no índice?"
+  ],
+  "o que são divisões cnae?": [
+    "what are CNAE divisions?",
+    "o que são as divisões CNAE?"
+  ],
+  "por que usar divisões econômicas?": [
+    "why use economic divisions?",
+    "porque utilizar divisões económicas?"
+  ],
+  "exemplo de fragilidade fiscal": [
+    "fiscal fragility example",
+    "exemplo de fragilidade fiscal"
+  ],
+  "qual a fórmula da ff?": [
+    "what is the FF formula?",
+    "qual é a fórmula da FF?"
+  ],
+  "ff alta é percentual de transferências?": [
+    "is high FF a percentage of transfers?",
+    "FF elevada é percentagem de transferências?"
+  ],
+  "fragilidade fiscal mede repasses?": [
+    "does fiscal fragility measure transfers?",
+    "a fragilidade fiscal mede transferências?"
+  ],
+  "ff mede falência?": [
+    "does FF measure bankruptcy?",
+    "a FF mede falência?"
+  ],
+  "fragilidade fiscal mede insolvência?": [
+    "does fiscal fragility measure insolvency?",
+    "a fragilidade fiscal mede insolvência?"
+  ],
+  "subir tributos melhora o iveem?": [
+    "does raising taxes improve IVEEM?",
+    "aumentar os tributos melhora o IVEEM?"
+  ],
+  "mais impostos são a solução fiscal?": [
+    "are more taxes the fiscal solution?",
+    "mais impostos são a solução fiscal?"
+  ],
+  "mais fpm aumenta a ff?": [
+    "does more FPM increase FF?",
+    "mais FPM aumenta a FF?"
+  ],
+  "transferências maiores pioram o índice?": [
+    "do larger transfers worsen the index?",
+    "transferências maiores pioram o índice?"
+  ],
+  "fragilidade fiscal prova má gestão?": [
+    "does fiscal fragility prove poor management?",
+    "a fragilidade fiscal prova má gestão?"
+  ],
+  "o prefeito é culpado pela ff alta?": [
+    "is the mayor responsible for high FF?",
+    "o presidente da câmara é culpado pela FF elevada?"
+  ],
+  "a fragilidade fiscal mede gastos?": [
+    "does fiscal fragility measure expenditure?",
+    "a fragilidade fiscal mede despesas?"
+  ],
+  "o gasto público entra na ff?": [
+    "is public expenditure included in FF?",
+    "a despesa pública entra na FF?"
+  ],
+  "o que é a ruptura contábil de 2018?": [
+    "what is the 2018 accounting break?",
+    "o que é a ruptura contabilística de 2018?"
+  ],
+  "posso comparar ff antes e depois de 2018?": [
+    "can I compare FF before and after 2018?",
+    "posso comparar a FF antes e depois de 2018?"
+  ],
+  "quais receitas entram na autonomia tributária?": [
+    "which revenues enter tax autonomy?",
+    "que receitas entram na autonomia tributária?"
+  ],
+  "o que é rt na fórmula?": [
+    "what is RT in the formula?",
+    "o que é RT na fórmula?"
+  ],
+  "receita prevista entra na ff?": [
+    "is forecast revenue included in FF?",
+    "a receita prevista entra na FF?"
+  ],
+  "orçamento previsto é igual à arrecadação?": [
+    "is budgeted revenue equal to actual collection?",
+    "a receita orçamentada é igual à cobrança efectiva?"
+  ],
+  "qual a fórmula da bsof?": [
+    "what is the BSOF formula?",
+    "qual é a fórmula da BSOF?"
+  ],
+  "exemplo de baixa sofisticação setorial": [
+    "low sectoral sophistication example",
+    "exemplo de baixa sofisticação sectorial"
+  ],
+  "sofisticação mede inteligência?": [
+    "does sophistication measure intelligence?",
+    "a sofisticação mede inteligência?"
+  ],
+  "bsof mede capacidade das pessoas?": [
+    "does BSOF measure people's capabilities?",
+    "a BSOF mede capacidades das pessoas?"
+  ],
+  "bsof mede educação?": [
+    "does BSOF measure education?",
+    "a BSOF mede educação?"
+  ],
+  "o índice usa diplomas dos trabalhadores?": [
+    "does the index use workers' qualifications?",
+    "o índice utiliza diplomas dos trabalhadores?"
+  ],
+  "agricultura de precisão reduz bsof?": [
+    "does precision agriculture reduce BSOF?",
+    "a agricultura de precisão reduz a BSOF?"
+  ],
+  "bsof mede tecnologia dentro da empresa?": [
+    "does BSOF measure technology within firms?",
+    "a BSOF mede tecnologia dentro da empresa?"
+  ],
+  "bsof é eci?": [
+    "is BSOF ECI?",
+    "a BSOF é o ECI?"
+  ],
+  "sofisticação setorial é complexidade econômica?": [
+    "is sectoral sophistication economic complexity?",
+    "a sofisticação sectorial é complexidade económica?"
+  ],
+  "a lista bsof é fixa?": [
+    "is the BSOF list fixed?",
+    "a lista BSOF é fixa?"
+  ],
+  "os setores sofisticados mudam no painel?": [
+    "do sophisticated sectors change in the panel?",
+    "os sectores sofisticados mudam no painel?"
+  ],
+  "sofisticação é só indústria?": [
+    "is sophistication only industry?",
+    "a sofisticação é apenas indústria?"
+  ],
+  "setor de serviços entra na bsof?": [
+    "is the service sector included in BSOF?",
+    "o sector dos serviços entra na BSOF?"
+  ],
+  "o índice conta patentes?": [
+    "does the index count patents?",
+    "o índice conta patentes?"
+  ],
+  "a bsof mede pesquisa e desenvolvimento?": [
+    "does BSOF measure research and development?",
+    "a BSOF mede investigação e desenvolvimento?"
+  ],
+  "como calcular exposição externa?": [
+    "how to calculate external exposure?",
+    "como calcular a exposição externa?"
+  ],
+  "como o dext é calculado?": [
+    "how is DEXT calculated?",
+    "como é calculada a DEXT?"
+  ],
+  "dext usa pib?": [
+    "does DEXT use GDP?",
+    "a DEXT utiliza o PIB?"
+  ],
+  "qual o denominador da intensidade de exportação?": [
+    "what is the denominator of export intensity?",
+    "qual é o denominador da intensidade de exportação?"
+  ],
+  "exportações podem superar o vaf?": [
+    "can exports exceed VAF?",
+    "as exportações podem superar o VAF?"
+  ],
+  "intensidade de exportação acima de 100% é erro?": [
+    "is export intensity above 100% an error?",
+    "a intensidade de exportação acima de 100% é um erro?"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "exemplo de cálculo do hhi": {
+    "es": "ejemplo de cálculo del HHI",
+    "fr": "exemple de calcul du HHI",
+    "zh": "HHI计算示例",
+    "hi": "HHI गणना उदाहरण",
+    "ar": "مثال لحساب HHI",
+    "bn": "HHI গণনার উদাহরণ",
+    "id": "contoh perhitungan HHI",
+    "ur": "HHI کے حساب کی مثال"
+  },
+  "como se calcula a concentração do iveem?": {
+    "es": "¿cómo se calcula la concentración del IVEEM?",
+    "fr": "comment calcule-t-on la concentration de l’IVEEM ?",
+    "zh": "如何计算IVEEM集中度？",
+    "hi": "IVEEM का संकेंद्रण कैसे गणना होता है?",
+    "ar": "كيف يحسب التركز في IVEEM؟",
+    "bn": "IVEEM-এর কেন্দ্রীভবন কীভাবে গণনা হয়?",
+    "id": "bagaimana konsentrasi IVEEM dihitung?",
+    "ur": "IVEEM کا ارتکاز کیسے حساب ہوتا ہے؟"
+  },
+  "por que elevar as participações ao quadrado?": {
+    "es": "¿por qué elevar las participaciones al cuadrado?",
+    "fr": "pourquoi élever les parts au carré ?",
+    "zh": "为何对份额平方？",
+    "hi": "हिस्सों का वर्ग क्यों करें?",
+    "ar": "لماذا نربع الحصص؟",
+    "bn": "অংশগুলির বর্গ কেন?",
+    "id": "mengapa menguadratkan pangsa?",
+    "ur": "حصوں کا مربع کیوں کریں؟"
+  },
+  "qual a lógica matemática do hhi?": {
+    "es": "¿cuál es la lógica matemática del HHI?",
+    "fr": "quelle est la logique mathématique du HHI ?",
+    "zh": "HHI的数学逻辑是什么？",
+    "hi": "HHI का गणितीय तर्क क्या है?",
+    "ar": "ما المنطق الرياضي لـ HHI؟",
+    "bn": "HHI-এর গাণিতিক যুক্তি কী?",
+    "id": "apa logika matematis HHI?",
+    "ur": "HHI کی ریاضیاتی منطق کیا ہے؟"
+  },
+  "quantidade de empresas significa diversificação?": {
+    "es": "¿el número de empresas significa diversificación?",
+    "fr": "le nombre d’entreprises signifie-t-il diversification ?",
+    "zh": "企业数量意味着多元化吗？",
+    "hi": "क्या कंपनियों की संख्या विविधीकरण है?",
+    "ar": "هل يعني عدد الشركات التنويع؟",
+    "bn": "প্রতিষ্ঠানের সংখ্যা কি বৈচিত্র্যায়ন বোঝায়?",
+    "id": "apakah jumlah perusahaan berarti diversifikasi?",
+    "ur": "کیا کمپنیوں کی تعداد کا مطلب تنوع ہے؟"
+  },
+  "empresas do mesmo setor reduzem concentração?": {
+    "es": "¿empresas del mismo sector reducen la concentración?",
+    "fr": "les entreprises du même secteur réduisent-elles la concentration ?",
+    "zh": "同行业企业能降低集中度吗？",
+    "hi": "क्या एक ही क्षेत्र की कंपनियाँ संकेंद्रण घटाती हैं?",
+    "ar": "هل تقلل شركات القطاع نفسه التركز؟",
+    "bn": "একই খাতের প্রতিষ্ঠান কি কেন্দ্রীভবন কমায়?",
+    "id": "apakah perusahaan satu sektor mengurangi konsentrasi?",
+    "ur": "کیا ایک ہی شعبے کی کمپنیاں ارتکاز کم کرتی ہیں؟"
+  },
+  "agricultura significa concentração?": {
+    "es": "¿la agricultura significa concentración?",
+    "fr": "l’agriculture implique-t-elle une concentration ?",
+    "zh": "农业意味着集中吗？",
+    "hi": "क्या कृषि संकेंद्रण दर्शाती है?",
+    "ar": "هل تعني الزراعة التركز؟",
+    "bn": "কৃষি কি কেন্দ্রীভবন বোঝায়?",
+    "id": "apakah pertanian berarti konsentrasi?",
+    "ur": "کیا زراعت کا مطلب ارتکاز ہے؟"
+  },
+  "um município rural é necessariamente vulnerável?": {
+    "es": "¿un municipio rural es necesariamente vulnerable?",
+    "fr": "une commune rurale est-elle nécessairement vulnérable ?",
+    "zh": "农村市镇必然脆弱吗？",
+    "hi": "क्या ग्रामीण नगरपालिका अनिवार्य रूप से भेद्य है?",
+    "ar": "هل البلدية الريفية هشة بالضرورة؟",
+    "bn": "গ্রামীণ পৌরসভা কি অবশ্যই ভঙ্গুর?",
+    "id": "apakah munisipalitas pedesaan pasti rentan?",
+    "ur": "کیا دیہی بلدیہ لازماً کمزور ہے؟"
+  },
+  "a rais inclui todo o trabalho?": {
+    "es": "¿RAIS incluye todo el trabajo?",
+    "fr": "RAIS couvre-t-elle tout le travail ?",
+    "zh": "RAIS包括所有劳动吗？",
+    "hi": "क्या RAIS सभी काम शामिल करता है?",
+    "ar": "هل تشمل RAIS كل العمل؟",
+    "bn": "RAIS কি সব কাজ অন্তর্ভুক্ত করে?",
+    "id": "apakah RAIS mencakup seluruh pekerjaan?",
+    "ur": "کیا RAIS تمام کام شامل کرتی ہے؟"
+  },
+  "o índice mede trabalhadores informais?": {
+    "es": "¿el índice mide trabajadores informales?",
+    "fr": "l’indice mesure-t-il les travailleurs informels ?",
+    "zh": "指数衡量非正规劳动者吗？",
+    "hi": "क्या सूचकांक अनौपचारिक श्रमिकों को मापता है?",
+    "ar": "هل يقيس المؤشر العمال غير الرسميين؟",
+    "bn": "সূচক কি অনানুষ্ঠানিক কর্মী মাপে?",
+    "id": "apakah indeks mengukur pekerja informal?",
+    "ur": "کیا اشاریہ غیر رسمی کارکن ناپتا ہے؟"
+  },
+  "um trabalhador com dois empregos conta duas vezes?": {
+    "es": "¿un trabajador con dos empleos se cuenta dos veces?",
+    "fr": "un travailleur ayant deux emplois est-il compté deux fois ?",
+    "zh": "有两份工作的劳动者被计数两次吗？",
+    "hi": "क्या दो नौकरियों वाला श्रमिक दो बार गिना जाता है?",
+    "ar": "هل يُحسب العامل ذو وظيفتين مرتين؟",
+    "bn": "দুই চাকরির কর্মী কি দুবার গণনা হয়?",
+    "id": "apakah pekerja dengan dua pekerjaan dihitung dua kali?",
+    "ur": "کیا دو ملازمتوں والا کارکن دو مرتبہ شمار ہوتا ہے؟"
+  },
+  "o que é estoque de vínculos?": {
+    "es": "¿qué es el stock de relaciones laborales?",
+    "fr": "qu’est-ce que le stock de liens d’emploi ?",
+    "zh": "就业关系存量是什么？",
+    "hi": "रोजगार संबंधों का स्टॉक क्या है?",
+    "ar": "ما رصيد علاقات العمل؟",
+    "bn": "কর্মসংস্থান সম্পর্কের মজুত কী?",
+    "id": "apa itu stok hubungan kerja?",
+    "ur": "ملازمتی تعلقات کا ذخیرہ کیا ہے؟"
+  },
+  "ser especializado pode ser bom?": {
+    "es": "¿puede ser beneficioso especializarse?",
+    "fr": "la spécialisation peut-elle être bénéfique ?",
+    "zh": "专业化可能有益吗？",
+    "hi": "क्या विशिष्टीकरण लाभकारी हो सकता है?",
+    "ar": "هل يمكن أن يكون التخصص مفيداً؟",
+    "bn": "বিশেষায়ন কি উপকারী হতে পারে?",
+    "id": "apakah spesialisasi bisa bermanfaat?",
+    "ur": "کیا تخصص فائدہ مند ہو سکتا ہے؟"
+  },
+  "um setor dominante sempre é ruim?": {
+    "es": "¿un sector dominante siempre es malo?",
+    "fr": "un secteur dominant est-il toujours mauvais ?",
+    "zh": "主导行业总是不利吗？",
+    "hi": "क्या प्रमुख क्षेत्र हमेशा खराब है?",
+    "ar": "هل القطاع المهيمن سيئ دائماً؟",
+    "bn": "প্রধান খাত কি সবসময় খারাপ?",
+    "id": "apakah sektor dominan selalu buruk?",
+    "ur": "کیا غالب شعبہ ہمیشہ برا ہے؟"
+  },
+  "o emprego público entra na cp?": {
+    "es": "¿el empleo público entra en CP?",
+    "fr": "l’emploi public entre-t-il dans CP ?",
+    "zh": "公共就业纳入CP吗？",
+    "hi": "क्या सार्वजनिक रोजगार CP में है?",
+    "ar": "هل يدخل العمل العام في CP؟",
+    "bn": "সরকারি কর্মসংস্থান কি CP-তে আছে?",
+    "id": "apakah pekerjaan publik masuk CP?",
+    "ur": "کیا سرکاری روزگار CP میں شامل ہے؟"
+  },
+  "divisão 84 da cnae entra no índice?": {
+    "es": "¿la división 84 de CNAE entra en el índice?",
+    "fr": "la division 84 de la CNAE entre-t-elle dans l’indice ?",
+    "zh": "CNAE第84类纳入指数吗？",
+    "hi": "क्या CNAE प्रभाग 84 सूचकांक में है?",
+    "ar": "هل يدخل القسم 84 من CNAE في المؤشر؟",
+    "bn": "CNAE বিভাগ 84 কি সূচকে আছে?",
+    "id": "apakah divisi 84 CNAE masuk indeks?",
+    "ur": "کیا CNAE ڈویژن 84 اشاریے میں شامل ہے؟"
+  },
+  "o que são divisões cnae?": {
+    "es": "¿qué son las divisiones CNAE?",
+    "fr": "que sont les divisions CNAE ?",
+    "zh": "什么是CNAE行业大类？",
+    "hi": "CNAE प्रभाग क्या हैं?",
+    "ar": "ما أقسام CNAE؟",
+    "bn": "CNAE বিভাগ কী?",
+    "id": "apa itu divisi CNAE?",
+    "ur": "CNAE کی ڈویژن کیا ہیں؟"
+  },
+  "por que usar divisões econômicas?": {
+    "es": "¿por qué usar divisiones económicas?",
+    "fr": "pourquoi utiliser des divisions économiques ?",
+    "zh": "为何使用经济活动大类？",
+    "hi": "आर्थिक प्रभाग क्यों उपयोग करें?",
+    "ar": "لماذا استخدام أقسام الأنشطة الاقتصادية؟",
+    "bn": "অর্থনৈতিক বিভাগ কেন ব্যবহার হয়?",
+    "id": "mengapa memakai divisi ekonomi?",
+    "ur": "معاشی شعبوں کی تقسیم کیوں استعمال کریں؟"
+  },
+  "exemplo de fragilidade fiscal": {
+    "es": "ejemplo de fragilidad fiscal",
+    "fr": "exemple de fragilité budgétaire",
+    "zh": "财政脆弱性示例",
+    "hi": "राजकोषीय भेद्यता उदाहरण",
+    "ar": "مثال للهشاشة المالية",
+    "bn": "রাজস্ব ভঙ্গুরতার উদাহরণ",
+    "id": "contoh kerentanan fiskal",
+    "ur": "مالیاتی کمزوری کی مثال"
+  },
+  "qual a fórmula da ff?": {
+    "es": "¿cuál es la fórmula de FF?",
+    "fr": "quelle est la formule de FF ?",
+    "zh": "FF公式是什么？",
+    "hi": "FF का सूत्र क्या है?",
+    "ar": "ما صيغة FF؟",
+    "bn": "FF-এর সূত্র কী?",
+    "id": "apa rumus FF?",
+    "ur": "FF کا فارمولا کیا ہے؟"
+  },
+  "ff alta é percentual de transferências?": {
+    "es": "¿FF alta es porcentaje de transferencias?",
+    "fr": "une FF élevée est-elle un pourcentage de transferts ?",
+    "zh": "高FF表示转移支付百分比吗？",
+    "hi": "क्या उच्च FF हस्तांतरण का प्रतिशत है?",
+    "ar": "هل FF المرتفعة نسبة التحويلات؟",
+    "bn": "উচ্চ FF কি স্থানান্তরের শতাংশ?",
+    "id": "apakah FF tinggi persentase transfer?",
+    "ur": "کیا زیادہ FF منتقلیوں کا فیصد ہے؟"
+  },
+  "fragilidade fiscal mede repasses?": {
+    "es": "¿la fragilidad fiscal mide transferencias?",
+    "fr": "la fragilité budgétaire mesure-t-elle les transferts ?",
+    "zh": "财政脆弱性衡量拨款吗？",
+    "hi": "क्या राजकोषीय भेद्यता हस्तांतरण मापती है?",
+    "ar": "هل تقيس الهشاشة المالية التحويلات؟",
+    "bn": "রাজস্ব ভঙ্গুরতা কি স্থানান্তর মাপে?",
+    "id": "apakah kerentanan fiskal mengukur transfer?",
+    "ur": "کیا مالیاتی کمزوری منتقلیاں ناپتی ہے؟"
+  },
+  "ff mede falência?": {
+    "es": "¿FF mide quiebra?",
+    "fr": "FF mesure-t-elle la faillite ?",
+    "zh": "FF衡量破产吗？",
+    "hi": "क्या FF दिवालियापन मापता है?",
+    "ar": "هل يقيس FF الإفلاس؟",
+    "bn": "FF কি দেউলিয়া হওয়া মাপে?",
+    "id": "apakah FF mengukur kebangkrutan?",
+    "ur": "کیا FF دیوالیہ پن ناپتا ہے؟"
+  },
+  "fragilidade fiscal mede insolvência?": {
+    "es": "¿la fragilidad fiscal mide insolvencia?",
+    "fr": "la fragilité budgétaire mesure-t-elle l’insolvabilité ?",
+    "zh": "财政脆弱性衡量资不抵债吗？",
+    "hi": "क्या राजकोषीय भेद्यता दिवालियापन की स्थिति मापती है?",
+    "ar": "هل تقيس الهشاشة المالية الإعسار؟",
+    "bn": "রাজস্ব ভঙ্গুরতা কি দায় পরিশোধে অক্ষমতা মাপে?",
+    "id": "apakah kerentanan fiskal mengukur insolvensi?",
+    "ur": "کیا مالیاتی کمزوری عدم ادائیگی کی حالت ناپتی ہے؟"
+  },
+  "subir tributos melhora o iveem?": {
+    "es": "¿subir impuestos mejora IVEEM?",
+    "fr": "augmenter les impôts améliore-t-il l’IVEEM ?",
+    "zh": "提高税收会改善IVEEM吗？",
+    "hi": "क्या कर बढ़ाने से IVEEM सुधरता है?",
+    "ar": "هل رفع الضرائب يحسن IVEEM؟",
+    "bn": "কর বাড়ালে কি IVEEM উন্নত হয়?",
+    "id": "apakah menaikkan pajak memperbaiki IVEEM?",
+    "ur": "کیا ٹیکس بڑھانے سے IVEEM بہتر ہوتا ہے؟"
+  },
+  "mais impostos são a solução fiscal?": {
+    "es": "¿más impuestos son la solución fiscal?",
+    "fr": "davantage d’impôts sont-ils la solution budgétaire ?",
+    "zh": "更多税收是财政解决方案吗？",
+    "hi": "क्या अधिक कर राजकोषीय समाधान हैं?",
+    "ar": "هل المزيد من الضرائب هو الحل المالي؟",
+    "bn": "বেশি কর কি রাজস্ব সমস্যার সমাধান?",
+    "id": "apakah lebih banyak pajak solusi fiskal?",
+    "ur": "کیا زیادہ ٹیکس مالیاتی حل ہیں؟"
+  },
+  "mais fpm aumenta a ff?": {
+    "es": "¿más FPM aumenta FF?",
+    "fr": "plus de FPM augmente-t-il FF ?",
+    "zh": "更多FPM会提高FF吗？",
+    "hi": "क्या अधिक FPM से FF बढ़ता है?",
+    "ar": "هل زيادة FPM ترفع FF؟",
+    "bn": "বেশি FPM কি FF বাড়ায়?",
+    "id": "apakah FPM lebih banyak meningkatkan FF?",
+    "ur": "کیا زیادہ FPM سے FF بڑھتا ہے؟"
+  },
+  "transferências maiores pioram o índice?": {
+    "es": "¿mayores transferencias empeoran el índice?",
+    "fr": "des transferts plus importants détériorent-ils l’indice ?",
+    "zh": "更多转移支付使指数恶化吗？",
+    "hi": "क्या अधिक हस्तांतरण सूचकांक बिगाड़ते हैं?",
+    "ar": "هل تؤدي التحويلات الأكبر إلى تدهور المؤشر؟",
+    "bn": "বেশি স্থানান্তর কি সূচক খারাপ করে?",
+    "id": "apakah transfer lebih besar memperburuk indeks?",
+    "ur": "کیا بڑی منتقلیاں اشاریہ خراب کرتی ہیں؟"
+  },
+  "fragilidade fiscal prova má gestão?": {
+    "es": "¿la fragilidad fiscal prueba mala gestión?",
+    "fr": "la fragilité budgétaire prouve-t-elle une mauvaise gestion ?",
+    "zh": "财政脆弱性能证明管理不善吗？",
+    "hi": "क्या राजकोषीय भेद्यता खराब प्रबंधन सिद्ध करती है?",
+    "ar": "هل تثبت الهشاشة المالية سوء الإدارة؟",
+    "bn": "রাজস্ব ভঙ্গুরতা কি দুর্বল ব্যবস্থাপনা প্রমাণ করে?",
+    "id": "apakah kerentanan fiskal membuktikan pengelolaan buruk?",
+    "ur": "کیا مالیاتی کمزوری بدانتظامی ثابت کرتی ہے؟"
+  },
+  "o prefeito é culpado pela ff alta?": {
+    "es": "¿el alcalde es culpable de FF alta?",
+    "fr": "le maire est-il responsable d’une FF élevée ?",
+    "zh": "市长应为高FF负责吗？",
+    "hi": "क्या उच्च FF के लिए महापौर दोषी है?",
+    "ar": "هل رئيس البلدية مسؤول عن ارتفاع FF؟",
+    "bn": "উচ্চ FF-এর জন্য মেয়র কি দায়ী?",
+    "id": "apakah wali kota bersalah atas FF tinggi?",
+    "ur": "کیا زیادہ FF کا ذمہ دار میئر ہے؟"
+  },
+  "a fragilidade fiscal mede gastos?": {
+    "es": "¿la fragilidad fiscal mide gastos?",
+    "fr": "la fragilité budgétaire mesure-t-elle les dépenses ?",
+    "zh": "财政脆弱性衡量支出吗？",
+    "hi": "क्या राजकोषीय भेद्यता व्यय मापती है?",
+    "ar": "هل تقيس الهشاشة المالية النفقات؟",
+    "bn": "রাজস্ব ভঙ্গুরতা কি ব্যয় মাপে?",
+    "id": "apakah kerentanan fiskal mengukur pengeluaran?",
+    "ur": "کیا مالیاتی کمزوری اخراجات ناپتی ہے؟"
+  },
+  "o gasto público entra na ff?": {
+    "es": "¿el gasto público entra en FF?",
+    "fr": "les dépenses publiques entrent-elles dans FF ?",
+    "zh": "公共支出纳入FF吗？",
+    "hi": "क्या सार्वजनिक व्यय FF में शामिल है?",
+    "ar": "هل تدخل النفقات العامة في FF؟",
+    "bn": "সরকারি ব্যয় কি FF-তে আছে?",
+    "id": "apakah belanja publik masuk FF?",
+    "ur": "کیا عوامی اخراجات FF میں شامل ہیں؟"
+  },
+  "o que é a ruptura contábil de 2018?": {
+    "es": "¿qué es la ruptura contable de 2018?",
+    "fr": "qu’est-ce que la rupture comptable de 2018 ?",
+    "zh": "2018年会计断点是什么？",
+    "hi": "2018 का लेखांकन विच्छेद क्या है?",
+    "ar": "ما الانقطاع المحاسبي لعام 2018؟",
+    "bn": "2018 সালের হিসাবরক্ষণ বিচ্ছেদ কী?",
+    "id": "apa itu putus seri akuntansi 2018?",
+    "ur": "2018 کا حسابی انقطاع کیا ہے؟"
+  },
+  "posso comparar ff antes e depois de 2018?": {
+    "es": "¿puedo comparar FF antes y después de 2018?",
+    "fr": "puis-je comparer FF avant et après 2018 ?",
+    "zh": "可以比较2018年前后的FF吗？",
+    "hi": "क्या 2018 से पहले और बाद की FF तुलना कर सकता हूँ?",
+    "ar": "هل يمكن مقارنة FF قبل 2018 وبعده؟",
+    "bn": "2018-এর আগে ও পরে FF তুলনা করা যায় কি?",
+    "id": "bisakah membandingkan FF sebelum dan sesudah 2018?",
+    "ur": "کیا 2018 سے پہلے اور بعد کی FF کا موازنہ کر سکتا ہوں؟"
+  },
+  "quais receitas entram na autonomia tributária?": {
+    "es": "¿qué ingresos entran en la autonomía tributaria?",
+    "fr": "quelles recettes entrent dans l’autonomie fiscale ?",
+    "zh": "哪些收入纳入税收自主权？",
+    "hi": "कर स्वायत्तता में कौन से राजस्व हैं?",
+    "ar": "ما الإيرادات الداخلة في الاستقلال الضريبي؟",
+    "bn": "কর স্বায়ত্তশাসনে কোন রাজস্ব অন্তর্ভুক্ত?",
+    "id": "pendapatan apa yang masuk otonomi pajak?",
+    "ur": "ٹیکس خودمختاری میں کون سی آمدن شامل ہے؟"
+  },
+  "o que é rt na fórmula?": {
+    "es": "¿qué es RT en la fórmula?",
+    "fr": "qu’est-ce que RT dans la formule ?",
+    "zh": "公式中的RT是什么？",
+    "hi": "सूत्र में RT क्या है?",
+    "ar": "ما RT في الصيغة؟",
+    "bn": "সূত্রে RT কী?",
+    "id": "apa itu RT dalam rumus?",
+    "ur": "فارمولے میں RT کیا ہے؟"
+  },
+  "receita prevista entra na ff?": {
+    "es": "¿los ingresos previstos entran en FF?",
+    "fr": "les recettes prévues entrent-elles dans FF ?",
+    "zh": "预计收入纳入FF吗？",
+    "hi": "क्या अनुमानित राजस्व FF में है?",
+    "ar": "هل تدخل الإيرادات المتوقعة في FF؟",
+    "bn": "প্রত্যাশিত রাজস্ব কি FF-তে আছে?",
+    "id": "apakah perkiraan pendapatan masuk FF?",
+    "ur": "کیا متوقع آمدن FF میں شامل ہے؟"
+  },
+  "orçamento previsto é igual à arrecadação?": {
+    "es": "¿el presupuesto previsto equivale a la recaudación efectiva?",
+    "fr": "les recettes budgétées sont-elles égales aux recettes perçues ?",
+    "zh": "预算收入等于实际征收额吗？",
+    "hi": "क्या बजटित राजस्व वास्तविक संग्रह के बराबर है?",
+    "ar": "هل الإيرادات المقدرة في الموازنة تساوي التحصيل الفعلي؟",
+    "bn": "বাজেটকৃত রাজস্ব কি প্রকৃত আদায়ের সমান?",
+    "id": "apakah pendapatan anggaran sama dengan penerimaan aktual?",
+    "ur": "کیا بجٹ شدہ آمدن حقیقی وصولی کے برابر ہے؟"
+  },
+  "qual a fórmula da bsof?": {
+    "es": "¿cuál es la fórmula de BSOF?",
+    "fr": "quelle est la formule de BSOF ?",
+    "zh": "BSOF公式是什么？",
+    "hi": "BSOF का सूत्र क्या है?",
+    "ar": "ما صيغة BSOF؟",
+    "bn": "BSOF-এর সূত্র কী?",
+    "id": "apa rumus BSOF?",
+    "ur": "BSOF کا فارمولا کیا ہے؟"
+  },
+  "exemplo de baixa sofisticação setorial": {
+    "es": "ejemplo de baja sofisticación sectorial",
+    "fr": "exemple de faible sophistication sectorielle",
+    "zh": "低行业复杂程度示例",
+    "hi": "कम क्षेत्रीय परिष्करण उदाहरण",
+    "ar": "مثال لانخفاض التطور القطاعي",
+    "bn": "খাতের কম পরিশীলনের উদাহরণ",
+    "id": "contoh rendahnya kecanggihan sektoral",
+    "ur": "کم شعبہ وار نفاست کی مثال"
+  },
+  "sofisticação mede inteligência?": {
+    "es": "¿la sofisticación mide inteligencia?",
+    "fr": "la sophistication mesure-t-elle l’intelligence ?",
+    "zh": "复杂程度衡量智力吗？",
+    "hi": "क्या परिष्करण बुद्धिमत्ता मापता है?",
+    "ar": "هل يقيس التطور الذكاء؟",
+    "bn": "পরিশীলন কি বুদ্ধিমত্তা মাপে?",
+    "id": "apakah kecanggihan mengukur kecerdasan?",
+    "ur": "کیا نفاست ذہانت ناپتی ہے؟"
+  },
+  "bsof mede capacidade das pessoas?": {
+    "es": "¿BSOF mide capacidades de las personas?",
+    "fr": "BSOF mesure-t-elle les capacités des personnes ?",
+    "zh": "BSOF衡量个人能力吗？",
+    "hi": "क्या BSOF लोगों की क्षमताएँ मापता है?",
+    "ar": "هل يقيس BSOF قدرات الأشخاص؟",
+    "bn": "BSOF কি মানুষের সক্ষমতা মাপে?",
+    "id": "apakah BSOF mengukur kemampuan orang?",
+    "ur": "کیا BSOF لوگوں کی صلاحیتیں ناپتا ہے؟"
+  },
+  "bsof mede educação?": {
+    "es": "¿BSOF mide educación?",
+    "fr": "BSOF mesure-t-elle l’éducation ?",
+    "zh": "BSOF衡量教育吗？",
+    "hi": "क्या BSOF शिक्षा मापता है?",
+    "ar": "هل يقيس BSOF التعليم؟",
+    "bn": "BSOF কি শিক্ষা মাপে?",
+    "id": "apakah BSOF mengukur pendidikan?",
+    "ur": "کیا BSOF تعلیم ناپتا ہے؟"
+  },
+  "o índice usa diplomas dos trabalhadores?": {
+    "es": "¿el índice usa títulos de los trabajadores?",
+    "fr": "l’indice utilise-t-il les diplômes des travailleurs ?",
+    "zh": "指数使用劳动者学历吗？",
+    "hi": "क्या सूचकांक श्रमिकों की डिग्री उपयोग करता है?",
+    "ar": "هل يستخدم المؤشر شهادات العمال؟",
+    "bn": "সূচক কি কর্মীদের ডিগ্রি ব্যবহার করে?",
+    "id": "apakah indeks menggunakan ijazah pekerja?",
+    "ur": "کیا اشاریہ کارکنوں کی اسناد استعمال کرتا ہے؟"
+  },
+  "agricultura de precisão reduz bsof?": {
+    "es": "¿la agricultura de precisión reduce BSOF?",
+    "fr": "l’agriculture de précision réduit-elle BSOF ?",
+    "zh": "精准农业能降低BSOF吗？",
+    "hi": "क्या सटीक कृषि BSOF घटाती है?",
+    "ar": "هل تخفض الزراعة الدقيقة BSOF؟",
+    "bn": "নির্ভুল কৃষি কি BSOF কমায়?",
+    "id": "apakah pertanian presisi mengurangi BSOF?",
+    "ur": "کیا درستگی والی زراعت BSOF کم کرتی ہے؟"
+  },
+  "bsof mede tecnologia dentro da empresa?": {
+    "es": "¿BSOF mide tecnología dentro de la empresa?",
+    "fr": "BSOF mesure-t-elle la technologie au sein de l’entreprise ?",
+    "zh": "BSOF衡量企业内部技术吗？",
+    "hi": "क्या BSOF कंपनी के भीतर तकनीक मापता है?",
+    "ar": "هل يقيس BSOF التكنولوجيا داخل الشركة؟",
+    "bn": "BSOF কি প্রতিষ্ঠানের অভ্যন্তরীণ প্রযুক্তি মাপে?",
+    "id": "apakah BSOF mengukur teknologi dalam perusahaan?",
+    "ur": "کیا BSOF کمپنی کے اندر ٹیکنالوجی ناپتا ہے؟"
+  },
+  "bsof é eci?": {
+    "es": "¿BSOF es ECI?",
+    "fr": "BSOF est-elle l’ECI ?",
+    "zh": "BSOF就是ECI吗？",
+    "hi": "क्या BSOF, ECI है?",
+    "ar": "هل BSOF هو ECI؟",
+    "bn": "BSOF কি ECI?",
+    "id": "apakah BSOF adalah ECI?",
+    "ur": "کیا BSOF، ECI ہے؟"
+  },
+  "sofisticação setorial é complexidade econômica?": {
+    "es": "¿sofisticación sectorial es complejidad económica?",
+    "fr": "la sophistication sectorielle est-elle la complexité économique ?",
+    "zh": "行业复杂程度等于经济复杂度吗？",
+    "hi": "क्या क्षेत्रीय परिष्करण आर्थिक जटिलता है?",
+    "ar": "هل التطور القطاعي هو التعقيد الاقتصادي؟",
+    "bn": "খাতের পরিশীলন কি অর্থনৈতিক জটিলতা?",
+    "id": "apakah kecanggihan sektoral adalah kompleksitas ekonomi?",
+    "ur": "کیا شعبہ وار نفاست معاشی پیچیدگی ہے؟"
+  },
+  "a lista bsof é fixa?": {
+    "es": "¿la lista BSOF es fija?",
+    "fr": "la liste BSOF est-elle fixe ?",
+    "zh": "BSOF清单固定吗？",
+    "hi": "क्या BSOF सूची स्थिर है?",
+    "ar": "هل قائمة BSOF ثابتة؟",
+    "bn": "BSOF তালিকা কি স্থির?",
+    "id": "apakah daftar BSOF tetap?",
+    "ur": "کیا BSOF فہرست مستقل ہے؟"
+  },
+  "os setores sofisticados mudam no painel?": {
+    "es": "¿cambian los sectores sofisticados en el panel?",
+    "fr": "les secteurs sophistiqués changent-ils dans le panel ?",
+    "zh": "面板中高复杂度行业会变化吗？",
+    "hi": "क्या पैनल में परिष्कृत क्षेत्र बदलते हैं?",
+    "ar": "هل تتغير القطاعات المتطورة في اللوحة؟",
+    "bn": "প্যানেলে পরিশীলিত খাত কি বদলায়?",
+    "id": "apakah sektor canggih berubah dalam panel?",
+    "ur": "کیا پینل میں نفیس شعبے بدلتے ہیں؟"
+  },
+  "sofisticação é só indústria?": {
+    "es": "¿la sofisticación es solo industria?",
+    "fr": "la sophistication concerne-t-elle seulement l’industrie ?",
+    "zh": "复杂程度只涉及工业吗？",
+    "hi": "क्या परिष्करण केवल उद्योग है?",
+    "ar": "هل التطور يقتصر على الصناعة؟",
+    "bn": "পরিশীলন কি শুধু শিল্প?",
+    "id": "apakah kecanggihan hanya industri?",
+    "ur": "کیا نفاست صرف صنعت ہے؟"
+  },
+  "setor de serviços entra na bsof?": {
+    "es": "¿el sector de servicios entra en BSOF?",
+    "fr": "le secteur des services entre-t-il dans BSOF ?",
+    "zh": "服务业纳入BSOF吗？",
+    "hi": "क्या सेवा क्षेत्र BSOF में है?",
+    "ar": "هل يدخل قطاع الخدمات في BSOF؟",
+    "bn": "সেবা খাত কি BSOF-তে আছে?",
+    "id": "apakah sektor jasa masuk BSOF?",
+    "ur": "کیا خدمات کا شعبہ BSOF میں شامل ہے؟"
+  },
+  "o índice conta patentes?": {
+    "es": "¿el índice cuenta patentes?",
+    "fr": "l’indice compte-t-il les brevets ?",
+    "zh": "指数统计专利吗？",
+    "hi": "क्या सूचकांक पेटेंट गिनता है?",
+    "ar": "هل يحصي المؤشر براءات الاختراع؟",
+    "bn": "সূচক কি পেটেন্ট গোনে?",
+    "id": "apakah indeks menghitung paten?",
+    "ur": "کیا اشاریہ پیٹنٹ شمار کرتا ہے؟"
+  },
+  "a bsof mede pesquisa e desenvolvimento?": {
+    "es": "¿BSOF mide investigación y desarrollo?",
+    "fr": "BSOF mesure-t-elle la recherche et développement ?",
+    "zh": "BSOF衡量研发吗？",
+    "hi": "क्या BSOF अनुसंधान और विकास मापता है?",
+    "ar": "هل يقيس BSOF البحث والتطوير؟",
+    "bn": "BSOF কি গবেষণা ও উন্নয়ন মাপে?",
+    "id": "apakah BSOF mengukur penelitian dan pengembangan?",
+    "ur": "کیا BSOF تحقیق اور ترقی ناپتا ہے؟"
+  },
+  "como calcular exposição externa?": {
+    "es": "¿cómo calcular la exposición externa?",
+    "fr": "comment calculer l’exposition externe ?",
+    "zh": "如何计算对外暴露度？",
+    "hi": "बाहरी जोखिम-संपर्क की गणना कैसे करें?",
+    "ar": "كيف نحسب التعرض الخارجي؟",
+    "bn": "বাহ্যিক উন্মুক্ততা কীভাবে গণনা হবে?",
+    "id": "bagaimana menghitung paparan eksternal?",
+    "ur": "بیرونی معرضیت کیسے حساب کریں؟"
+  },
+  "como o dext é calculado?": {
+    "es": "¿cómo se calcula DEXT?",
+    "fr": "comment DEXT est-il calculé ?",
+    "zh": "DEXT如何计算？",
+    "hi": "DEXT की गणना कैसे होती है?",
+    "ar": "كيف يحسب DEXT؟",
+    "bn": "DEXT কীভাবে গণনা হয়?",
+    "id": "bagaimana DEXT dihitung?",
+    "ur": "DEXT کیسے حساب ہوتا ہے؟"
+  },
+  "dext usa pib?": {
+    "es": "¿DEXT usa PIB?",
+    "fr": "DEXT utilise-t-il le PIB ?",
+    "zh": "DEXT使用GDP吗？",
+    "hi": "क्या DEXT GDP उपयोग करता है?",
+    "ar": "هل يستخدم DEXT الناتج المحلي الإجمالي؟",
+    "bn": "DEXT কি GDP ব্যবহার করে?",
+    "id": "apakah DEXT menggunakan PDB?",
+    "ur": "کیا DEXT، GDP استعمال کرتا ہے؟"
+  },
+  "qual o denominador da intensidade de exportação?": {
+    "es": "¿cuál es el denominador de la intensidad exportadora?",
+    "fr": "quel est le dénominateur de l’intensité des exportations ?",
+    "zh": "出口强度的分母是什么？",
+    "hi": "निर्यात तीव्रता का हर क्या है?",
+    "ar": "ما مقام كثافة التصدير؟",
+    "bn": "রপ্তানি তীব্রতার হর কী?",
+    "id": "apa penyebut intensitas ekspor?",
+    "ur": "برآمدی شدت کا مخرج کیا ہے؟"
+  },
+  "exportações podem superar o vaf?": {
+    "es": "¿las exportaciones pueden superar el VAF?",
+    "fr": "les exportations peuvent-elles dépasser le VAF ?",
+    "zh": "出口额能超过VAF吗？",
+    "hi": "क्या निर्यात VAF से अधिक हो सकता है?",
+    "ar": "هل يمكن أن تتجاوز الصادرات VAF؟",
+    "bn": "রপ্তানি কি VAF ছাড়াতে পারে?",
+    "id": "bisakah ekspor melebihi VAF?",
+    "ur": "کیا برآمدات VAF سے تجاوز کر سکتی ہیں؟"
+  },
+  "intensidade de exportação acima de 100% é erro?": {
+    "es": "¿la intensidad exportadora superior a 100% es un error?",
+    "fr": "une intensité d’exportation supérieure à 100 % est-elle une erreur ?",
+    "zh": "出口强度超过100%是错误吗？",
+    "hi": "क्या 100% से अधिक निर्यात तीव्रता त्रुटि है?",
+    "ar": "هل كثافة التصدير فوق 100% خطأ؟",
+    "bn": "রপ্তানি তীব্রতা 100%-এর বেশি কি ভুল?",
+    "id": "apakah intensitas ekspor di atas 100% kesalahan?",
+    "ur": "کیا 100% سے زائد برآمدی شدت غلطی ہے؟"
+  }
+});
