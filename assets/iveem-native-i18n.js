@@ -22980,3 +22980,485 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "عددی بازتولید تمام بنیادی ورژنز کی توثیق کا متبادل نہیں۔ BCB سے دوبارہ استفسار نے 18 سالانہ اوسطوں اور گنتیوں کی تصدیق کی۔ Comex اور VAF کے تاریخی ماخذ اور شرح مبادلہ فائلوں کی بائنری یکسانیت کی جانچ باقی ہے۔ حقوق اور چھوٹے خانوں کے جائزے تک شعبہ وار تفصیل محدود ہے۔ ذرائع تک عوامی رسائی مکمل دوبارہ تقسیم کی اجازت نہیں۔"
   }
 });
+
+// Runtime interpretation phrases and dimension-specific caveats.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "maior concentração do emprego formal": [
+    "greater concentration of formal employment",
+    "maior concentração do emprego formal"
+  ],
+  "maior concentração do emprego formal.": [
+    "greater concentration of formal employment.",
+    "maior concentração do emprego formal."
+  ],
+  "menor concentração do emprego formal": [
+    "lower concentration of formal employment",
+    "menor concentração do emprego formal"
+  ],
+  "menor concentração do emprego formal.": [
+    "lower concentration of formal employment.",
+    "menor concentração do emprego formal."
+  ],
+  "menor autonomia tributária relativa": [
+    "lower relative tax autonomy",
+    "menor autonomia tributária relativa"
+  ],
+  "menor autonomia tributária relativa.": [
+    "lower relative tax autonomy.",
+    "menor autonomia tributária relativa."
+  ],
+  "maior autonomia tributária relativa": [
+    "greater relative tax autonomy",
+    "maior autonomia tributária relativa"
+  ],
+  "maior autonomia tributária relativa.": [
+    "greater relative tax autonomy.",
+    "maior autonomia tributária relativa."
+  ],
+  "menor participação nas divisões classificadas como sofisticadas": [
+    "lower share in divisions classified as sophisticated",
+    "menor participação nas divisões classificadas como sofisticadas"
+  ],
+  "menor participação nas divisões classificadas como sofisticadas.": [
+    "lower share in divisions classified as sophisticated.",
+    "menor participação nas divisões classificadas como sofisticadas."
+  ],
+  "maior participação nas divisões classificadas como sofisticadas": [
+    "greater share in divisions classified as sophisticated",
+    "maior participação nas divisões classificadas como sofisticadas"
+  ],
+  "maior participação nas divisões classificadas como sofisticadas.": [
+    "greater share in divisions classified as sophisticated.",
+    "maior participação nas divisões classificadas como sofisticadas."
+  ],
+  "maior exposição externa medida": [
+    "greater measured external exposure",
+    "maior exposição externa medida"
+  ],
+  "maior exposição externa medida.": [
+    "greater measured external exposure.",
+    "maior exposição externa medida."
+  ],
+  "menor exposição externa medida": [
+    "lower measured external exposure",
+    "menor exposição externa medida"
+  ],
+  "menor exposição externa medida.": [
+    "lower measured external exposure.",
+    "menor exposição externa medida."
+  ],
+  "maior vulnerabilidade estrutural medida": [
+    "greater measured structural vulnerability",
+    "maior vulnerabilidade estrutural medida"
+  ],
+  "maior vulnerabilidade estrutural medida.": [
+    "greater measured structural vulnerability.",
+    "maior vulnerabilidade estrutural medida."
+  ],
+  "menor vulnerabilidade estrutural medida": [
+    "lower measured structural vulnerability",
+    "menor vulnerabilidade estrutural medida"
+  ],
+  "menor vulnerabilidade estrutural medida.": [
+    "lower measured structural vulnerability.",
+    "menor vulnerabilidade estrutural medida."
+  ],
+  "O escore é igual nas duas pontas.": [
+    "The score is equal at both endpoints.",
+    "A pontuação é igual nos dois extremos."
+  ],
+  "A diferença é inferior a 0,0001 ponto.": [
+    "The difference is less than 0.0001 index points.",
+    "A diferença é inferior a 0,0001 ponto."
+  ],
+  "As médias são iguais nas pontas.": [
+    "The means are equal at both endpoints.",
+    "As médias são iguais nos extremos."
+  ],
+  "Isso não demonstra mudança contínua ou causalidade.": [
+    "This does not demonstrate continuous change or causality.",
+    "Isto não demonstra mudança contínua ou causalidade."
+  ],
+  "Quanto maior, mais concentrados os vínculos formais em poucas atividades.": [
+    "Higher scores indicate that formal employment relationships are more concentrated in a few activities.",
+    "Quanto maior a pontuação, mais concentrados os vínculos laborais formais em poucas actividades."
+  ],
+  "Quanto maior, menor a autonomia tributária relativa medida.": [
+    "Higher scores indicate lower measured relative tax autonomy.",
+    "Quanto maior a pontuação, menor a autonomia tributária relativa medida."
+  ],
+  "Quanto maior, menor a participação nas atividades classificadas como sofisticadas.": [
+    "Higher scores indicate a lower share in activities classified as sophisticated.",
+    "Quanto maior a pontuação, menor a participação nas actividades classificadas como sofisticadas."
+  ],
+  "Quanto maior, maior a exposição externa medida.": [
+    "Higher scores indicate greater measured external exposure.",
+    "Quanto maior a pontuação, maior a exposição externa medida."
+  ],
+  "Quanto maior, maior a vulnerabilidade estrutural medida pelo índice.": [
+    "Higher scores indicate greater structural vulnerability as measured by the index.",
+    "Quanto maior a pontuação, maior a vulnerabilidade estrutural medida pelo índice."
+  ],
+  "Especialização pode gerar produtividade; a CP não identifica os setores dominantes nem mede o PIB.": [
+    "Specialization can generate productivity gains; CP does not identify dominant sectors or measure GDP.",
+    "A especialização pode gerar ganhos de produtividade; a CP não identifica os sectores dominantes nem mede o PIB."
+  ],
+  "O restante não equivale necessariamente a transferências. FF não mede insolvência ou eficiência administrativa.": [
+    "The remainder is not necessarily equivalent to transfers. FF does not measure insolvency or administrative efficiency.",
+    "O restante não equivale necessariamente a transferências. A FF não mede insolvência ou eficiência administrativa."
+  ],
+  "É uma proxy setorial fixa, não uma avaliação da qualificação dos trabalhadores, inovação ou produtividade das empresas.": [
+    "It is a fixed sectoral proxy, not an assessment of workers' qualifications, firm innovation or productivity.",
+    "É uma proxy sectorial fixa, não uma avaliação das qualificações dos trabalhadores, da inovação ou da produtividade das empresas."
+  ],
+  "Exportar também pode gerar renda e diversificação; a DEXT não prevê perdas de uma crise. O VAF não é PIB.": [
+    "Exporting can also generate income and diversification; DEXT does not predict crisis losses. VAF is not GDP.",
+    "Exportar também pode gerar rendimento e diversificação; a DEXT não prevê perdas numa crise. O VAF não é PIB."
+  ],
+  "Não é probabilidade de crise, medida de pobreza, ranking de qualidade de governo ou classificação de uma economia como boa ou ruim.": [
+    "It is not a crisis probability, poverty measure, government quality ranking, or classification of an economy as good or bad.",
+    "Não é uma probabilidade de crise, medida de pobreza, classificação da qualidade do governo ou classificação de uma economia como boa ou má."
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "maior concentração do emprego formal": {
+    "es": "mayor concentración del empleo formal",
+    "fr": "plus forte concentration de l’emploi formel",
+    "zh": "正式就业集中度较高",
+    "hi": "औपचारिक रोजगार का अधिक संकेंद्रण",
+    "ar": "تركز أكبر للعمالة الرسمية",
+    "bn": "আনুষ্ঠানিক কর্মসংস্থানের বেশি কেন্দ্রীভবন",
+    "id": "konsentrasi pekerjaan formal lebih tinggi",
+    "ur": "رسمی روزگار کا زیادہ ارتکاز"
+  },
+  "maior concentração do emprego formal.": {
+    "es": "mayor concentración del empleo formal.",
+    "fr": "plus forte concentration de l’emploi formel.",
+    "zh": "正式就业集中度较高。",
+    "hi": "औपचारिक रोजगार का अधिक संकेंद्रण।",
+    "ar": "تركز أكبر للعمالة الرسمية.",
+    "bn": "আনুষ্ঠানিক কর্মসংস্থানের বেশি কেন্দ্রীভবন।",
+    "id": "konsentrasi pekerjaan formal lebih tinggi.",
+    "ur": "رسمی روزگار کا زیادہ ارتکاز۔"
+  },
+  "menor concentração do emprego formal": {
+    "es": "menor concentración del empleo formal",
+    "fr": "plus faible concentration de l’emploi formel",
+    "zh": "正式就业集中度较低",
+    "hi": "औपचारिक रोजगार का कम संकेंद्रण",
+    "ar": "تركز أقل للعمالة الرسمية",
+    "bn": "আনুষ্ঠানিক কর্মসংস্থানের কম কেন্দ্রীভবন",
+    "id": "konsentrasi pekerjaan formal lebih rendah",
+    "ur": "رسمی روزگار کا کم ارتکاز"
+  },
+  "menor concentração do emprego formal.": {
+    "es": "menor concentración del empleo formal.",
+    "fr": "plus faible concentration de l’emploi formel.",
+    "zh": "正式就业集中度较低。",
+    "hi": "औपचारिक रोजगार का कम संकेंद्रण।",
+    "ar": "تركز أقل للعمالة الرسمية.",
+    "bn": "আনুষ্ঠানিক কর্মসংস্থানের কম কেন্দ্রীভবন।",
+    "id": "konsentrasi pekerjaan formal lebih rendah.",
+    "ur": "رسمی روزگار کا کم ارتکاز۔"
+  },
+  "menor autonomia tributária relativa": {
+    "es": "menor autonomía tributaria relativa",
+    "fr": "plus faible autonomie fiscale relative",
+    "zh": "相对税收自主权较低",
+    "hi": "कम सापेक्ष कर स्वायत्तता",
+    "ar": "استقلال ضريبي نسبي أقل",
+    "bn": "কম আপেক্ষিক কর স্বায়ত্তশাসন",
+    "id": "otonomi pajak relatif lebih rendah",
+    "ur": "کم نسبتی ٹیکس خودمختاری"
+  },
+  "menor autonomia tributária relativa.": {
+    "es": "menor autonomía tributaria relativa.",
+    "fr": "plus faible autonomie fiscale relative.",
+    "zh": "相对税收自主权较低。",
+    "hi": "कम सापेक्ष कर स्वायत्तता।",
+    "ar": "استقلال ضريبي نسبي أقل.",
+    "bn": "কম আপেক্ষিক কর স্বায়ত্তশাসন।",
+    "id": "otonomi pajak relatif lebih rendah.",
+    "ur": "کم نسبتی ٹیکس خودمختاری۔"
+  },
+  "maior autonomia tributária relativa": {
+    "es": "mayor autonomía tributaria relativa",
+    "fr": "plus grande autonomie fiscale relative",
+    "zh": "相对税收自主权较高",
+    "hi": "अधिक सापेक्ष कर स्वायत्तता",
+    "ar": "استقلال ضريبي نسبي أكبر",
+    "bn": "বেশি আপেক্ষিক কর স্বায়ত্তশাসন",
+    "id": "otonomi pajak relatif lebih tinggi",
+    "ur": "زیادہ نسبتی ٹیکس خودمختاری"
+  },
+  "maior autonomia tributária relativa.": {
+    "es": "mayor autonomía tributaria relativa.",
+    "fr": "plus grande autonomie fiscale relative.",
+    "zh": "相对税收自主权较高。",
+    "hi": "अधिक सापेक्ष कर स्वायत्तता।",
+    "ar": "استقلال ضريبي نسبي أكبر.",
+    "bn": "বেশি আপেক্ষিক কর স্বায়ত্তশাসন।",
+    "id": "otonomi pajak relatif lebih tinggi.",
+    "ur": "زیادہ نسبتی ٹیکس خودمختاری۔"
+  },
+  "menor participação nas divisões classificadas como sofisticadas": {
+    "es": "menor participación en las divisiones clasificadas como sofisticadas",
+    "fr": "plus faible part dans les divisions classées comme sophistiquées",
+    "zh": "被归类为高复杂程度行业的占比较低",
+    "hi": "परिष्कृत वर्गीकृत प्रभागों में कम हिस्सा",
+    "ar": "حصة أقل في الأقسام المصنفة متطورة",
+    "bn": "পরিশীলিত হিসেবে শ্রেণিবদ্ধ বিভাগের কম অংশ",
+    "id": "pangsa lebih rendah pada divisi yang diklasifikasikan canggih",
+    "ur": "نفیس قرار دی گئی ڈویژنوں میں کم حصہ"
+  },
+  "menor participação nas divisões classificadas como sofisticadas.": {
+    "es": "menor participación en las divisiones clasificadas como sofisticadas.",
+    "fr": "plus faible part dans les divisions classées comme sophistiquées.",
+    "zh": "被归类为高复杂程度行业的占比较低。",
+    "hi": "परिष्कृत वर्गीकृत प्रभागों में कम हिस्सा।",
+    "ar": "حصة أقل في الأقسام المصنفة متطورة.",
+    "bn": "পরিশীলিত হিসেবে শ্রেণিবদ্ধ বিভাগের কম অংশ।",
+    "id": "pangsa lebih rendah pada divisi yang diklasifikasikan canggih.",
+    "ur": "نفیس قرار دی گئی ڈویژنوں میں کم حصہ۔"
+  },
+  "maior participação nas divisões classificadas como sofisticadas": {
+    "es": "mayor participación en las divisiones clasificadas como sofisticadas",
+    "fr": "plus grande part dans les divisions classées comme sophistiquées",
+    "zh": "被归类为高复杂程度行业的占比较高",
+    "hi": "परिष्कृत वर्गीकृत प्रभागों में अधिक हिस्सा",
+    "ar": "حصة أكبر في الأقسام المصنفة متطورة",
+    "bn": "পরিশীলিত হিসেবে শ্রেণিবদ্ধ বিভাগের বেশি অংশ",
+    "id": "pangsa lebih tinggi pada divisi yang diklasifikasikan canggih",
+    "ur": "نفیس قرار دی گئی ڈویژنوں میں زیادہ حصہ"
+  },
+  "maior participação nas divisões classificadas como sofisticadas.": {
+    "es": "mayor participación en las divisiones clasificadas como sofisticadas.",
+    "fr": "plus grande part dans les divisions classées comme sophistiquées.",
+    "zh": "被归类为高复杂程度行业的占比较高。",
+    "hi": "परिष्कृत वर्गीकृत प्रभागों में अधिक हिस्सा।",
+    "ar": "حصة أكبر في الأقسام المصنفة متطورة.",
+    "bn": "পরিশীলিত হিসেবে শ্রেণিবদ্ধ বিভাগের বেশি অংশ।",
+    "id": "pangsa lebih tinggi pada divisi yang diklasifikasikan canggih.",
+    "ur": "نفیس قرار دی گئی ڈویژنوں میں زیادہ حصہ۔"
+  },
+  "maior exposição externa medida": {
+    "es": "mayor exposición externa medida",
+    "fr": "plus forte exposition externe mesurée",
+    "zh": "测得的对外暴露度较高",
+    "hi": "अधिक मापा गया बाहरी जोखिम-संपर्क",
+    "ar": "تعرض خارجي مقاس أكبر",
+    "bn": "পরিমাপিত বাহ্যিক উন্মুক্ততা বেশি",
+    "id": "paparan eksternal terukur lebih tinggi",
+    "ur": "زیادہ پیمائش شدہ بیرونی معرضیت"
+  },
+  "maior exposição externa medida.": {
+    "es": "mayor exposición externa medida.",
+    "fr": "plus forte exposition externe mesurée.",
+    "zh": "测得的对外暴露度较高。",
+    "hi": "अधिक मापा गया बाहरी जोखिम-संपर्क।",
+    "ar": "تعرض خارجي مقاس أكبر.",
+    "bn": "পরিমাপিত বাহ্যিক উন্মুক্ততা বেশি।",
+    "id": "paparan eksternal terukur lebih tinggi.",
+    "ur": "زیادہ پیمائش شدہ بیرونی معرضیت۔"
+  },
+  "menor exposição externa medida": {
+    "es": "menor exposición externa medida",
+    "fr": "plus faible exposition externe mesurée",
+    "zh": "测得的对外暴露度较低",
+    "hi": "कम मापा गया बाहरी जोखिम-संपर्क",
+    "ar": "تعرض خارجي مقاس أقل",
+    "bn": "পরিমাপিত বাহ্যিক উন্মুক্ততা কম",
+    "id": "paparan eksternal terukur lebih rendah",
+    "ur": "کم پیمائش شدہ بیرونی معرضیت"
+  },
+  "menor exposição externa medida.": {
+    "es": "menor exposición externa medida.",
+    "fr": "plus faible exposition externe mesurée.",
+    "zh": "测得的对外暴露度较低。",
+    "hi": "कम मापा गया बाहरी जोखिम-संपर्क।",
+    "ar": "تعرض خارجي مقاس أقل.",
+    "bn": "পরিমাপিত বাহ্যিক উন্মুক্ততা কম।",
+    "id": "paparan eksternal terukur lebih rendah.",
+    "ur": "کم پیمائش شدہ بیرونی معرضیت۔"
+  },
+  "maior vulnerabilidade estrutural medida": {
+    "es": "mayor vulnerabilidad estructural medida",
+    "fr": "plus grande vulnérabilité structurelle mesurée",
+    "zh": "测得的结构性脆弱性较高",
+    "hi": "अधिक मापी गई संरचनात्मक भेद्यता",
+    "ar": "هشاشة هيكلية مقاسة أكبر",
+    "bn": "পরিমাপিত কাঠামোগত ভঙ্গুরতা বেশি",
+    "id": "kerentanan struktural terukur lebih tinggi",
+    "ur": "زیادہ پیمائش شدہ ساختی کمزوری"
+  },
+  "maior vulnerabilidade estrutural medida.": {
+    "es": "mayor vulnerabilidad estructural medida.",
+    "fr": "plus grande vulnérabilité structurelle mesurée.",
+    "zh": "测得的结构性脆弱性较高。",
+    "hi": "अधिक मापी गई संरचनात्मक भेद्यता।",
+    "ar": "هشاشة هيكلية مقاسة أكبر.",
+    "bn": "পরিমাপিত কাঠামোগত ভঙ্গুরতা বেশি।",
+    "id": "kerentanan struktural terukur lebih tinggi.",
+    "ur": "زیادہ پیمائش شدہ ساختی کمزوری۔"
+  },
+  "menor vulnerabilidade estrutural medida": {
+    "es": "menor vulnerabilidad estructural medida",
+    "fr": "plus faible vulnérabilité structurelle mesurée",
+    "zh": "测得的结构性脆弱性较低",
+    "hi": "कम मापी गई संरचनात्मक भेद्यता",
+    "ar": "هشاشة هيكلية مقاسة أقل",
+    "bn": "পরিমাপিত কাঠামোগত ভঙ্গুরতা কম",
+    "id": "kerentanan struktural terukur lebih rendah",
+    "ur": "کم پیمائش شدہ ساختی کمزوری"
+  },
+  "menor vulnerabilidade estrutural medida.": {
+    "es": "menor vulnerabilidad estructural medida.",
+    "fr": "plus faible vulnérabilité structurelle mesurée.",
+    "zh": "测得的结构性脆弱性较低。",
+    "hi": "कम मापी गई संरचनात्मक भेद्यता।",
+    "ar": "هشاشة هيكلية مقاسة أقل.",
+    "bn": "পরিমাপিত কাঠামোগত ভঙ্গুরতা কম।",
+    "id": "kerentanan struktural terukur lebih rendah.",
+    "ur": "کم پیمائش شدہ ساختی کمزوری۔"
+  },
+  "O escore é igual nas duas pontas.": {
+    "es": "La puntuación es igual en ambos extremos.",
+    "fr": "Le score est identique aux deux bornes.",
+    "zh": "起止得分相同。",
+    "hi": "दोनों सिरों पर स्कोर समान है।",
+    "ar": "الدرجة متساوية عند الطرفين.",
+    "bn": "দুই প্রান্তে স্কোর সমান।",
+    "id": "Skor sama pada kedua titik akhir.",
+    "ur": "دونوں سروں پر اسکور برابر ہے۔"
+  },
+  "A diferença é inferior a 0,0001 ponto.": {
+    "es": "La diferencia es inferior a 0,0001 puntos.",
+    "fr": "L’écart est inférieur à 0,0001 point.",
+    "zh": "差异小于0.0001指数点。",
+    "hi": "अंतर 0.0001 सूचकांक अंक से कम है।",
+    "ar": "الفرق أقل من 0.0001 نقطة.",
+    "bn": "পার্থক্য 0.0001 সূচক পয়েন্টের কম।",
+    "id": "Selisih kurang dari 0,0001 poin indeks.",
+    "ur": "فرق 0.0001 اشاریہ پوائنٹ سے کم ہے।"
+  },
+  "As médias são iguais nas pontas.": {
+    "es": "Las medias son iguales en ambos extremos.",
+    "fr": "Les moyennes sont égales aux deux bornes.",
+    "zh": "起止平均值相同。",
+    "hi": "दोनों सिरों पर औसत समान हैं।",
+    "ar": "المتوسطات متساوية عند الطرفين.",
+    "bn": "দুই প্রান্তে গড় সমান।",
+    "id": "Rata-rata sama pada kedua titik akhir.",
+    "ur": "دونوں سروں پر اوسط برابر ہیں。"
+  },
+  "Isso não demonstra mudança contínua ou causalidade.": {
+    "es": "Esto no demuestra un cambio continuo ni causalidad.",
+    "fr": "Cela ne démontre ni un changement continu ni une causalité.",
+    "zh": "这不能证明持续变化或因果关系。",
+    "hi": "यह सतत बदलाव या कारणता सिद्ध नहीं करता।",
+    "ar": "لا يثبت ذلك تغيراً مستمراً أو سببية.",
+    "bn": "এটি অবিচ্ছিন্ন পরিবর্তন বা কার্যকারণ প্রমাণ করে না।",
+    "id": "Ini tidak membuktikan perubahan kontinu atau kausalitas.",
+    "ur": "یہ مسلسل تبدیلی یا سببیت ثابت نہیں کرتا۔"
+  },
+  "Quanto maior, mais concentrados os vínculos formais em poucas atividades.": {
+    "es": "Cuanto mayor sea la puntuación, más se concentran las relaciones laborales formales en pocas actividades.",
+    "fr": "Plus le score est élevé, plus les liens d’emploi formels sont concentrés dans quelques activités.",
+    "zh": "得分越高，正式就业关系越集中于少数活动。",
+    "hi": "स्कोर जितना अधिक, औपचारिक रोजगार संबंध उतनी ही कम गतिविधियों में केंद्रित।",
+    "ar": "كلما ارتفعت الدرجة زاد تركز علاقات العمل الرسمية في أنشطة قليلة.",
+    "bn": "স্কোর যত বেশি, আনুষ্ঠানিক কর্মসংস্থান সম্পর্ক তত কম কার্যক্রমে কেন্দ্রীভূত।",
+    "id": "Semakin tinggi skor, semakin terkonsentrasi hubungan kerja formal pada sedikit kegiatan.",
+    "ur": "اسکور جتنا زیادہ، رسمی ملازمتی تعلقات اتنے ہی کم سرگرمیوں میں مرتکز۔"
+  },
+  "Quanto maior, menor a autonomia tributária relativa medida.": {
+    "es": "Cuanto mayor sea la puntuación, menor será la autonomía tributaria relativa medida.",
+    "fr": "Plus le score est élevé, plus l’autonomie fiscale relative mesurée est faible.",
+    "zh": "得分越高，测得的相对税收自主权越低。",
+    "hi": "स्कोर जितना अधिक, मापी गई सापेक्ष कर स्वायत्तता उतनी कम।",
+    "ar": "كلما ارتفعت الدرجة انخفض الاستقلال الضريبي النسبي المقاس.",
+    "bn": "স্কোর যত বেশি, পরিমাপিত আপেক্ষিক কর স্বায়ত্তশাসন তত কম।",
+    "id": "Semakin tinggi skor, semakin rendah otonomi pajak relatif terukur.",
+    "ur": "اسکور جتنا زیادہ، پیمائش شدہ نسبتی ٹیکس خودمختاری اتنی کم۔"
+  },
+  "Quanto maior, menor a participação nas atividades classificadas como sofisticadas.": {
+    "es": "Cuanto mayor sea la puntuación, menor será la participación en actividades clasificadas como sofisticadas.",
+    "fr": "Plus le score est élevé, plus la part dans les activités classées comme sophistiquées est faible.",
+    "zh": "得分越高，被归类为高复杂程度活动的占比越低。",
+    "hi": "स्कोर जितना अधिक, परिष्कृत वर्गीकृत गतिविधियों का हिस्सा उतना कम।",
+    "ar": "كلما ارتفعت الدرجة انخفضت الحصة في الأنشطة المصنفة متطورة.",
+    "bn": "স্কোর যত বেশি, পরিশীলিত হিসেবে শ্রেণিবদ্ধ কার্যক্রমের অংশ তত কম।",
+    "id": "Semakin tinggi skor, semakin rendah pangsa kegiatan yang diklasifikasikan canggih.",
+    "ur": "اسکور جتنا زیادہ، نفیس قرار دی گئی سرگرمیوں کا حصہ اتنا کم۔"
+  },
+  "Quanto maior, maior a exposição externa medida.": {
+    "es": "Cuanto mayor sea la puntuación, mayor será la exposición externa medida.",
+    "fr": "Plus le score est élevé, plus l’exposition externe mesurée est forte.",
+    "zh": "得分越高，测得的对外暴露度越高。",
+    "hi": "स्कोर जितना अधिक, मापा गया बाहरी जोखिम-संपर्क उतना अधिक।",
+    "ar": "كلما ارتفعت الدرجة زاد التعرض الخارجي المقاس.",
+    "bn": "স্কোর যত বেশি, পরিমাপিত বাহ্যিক উন্মুক্ততা তত বেশি।",
+    "id": "Semakin tinggi skor, semakin tinggi paparan eksternal terukur.",
+    "ur": "اسکور جتنا زیادہ، پیمائش شدہ بیرونی معرضیت اتنی زیادہ۔"
+  },
+  "Quanto maior, maior a vulnerabilidade estrutural medida pelo índice.": {
+    "es": "Cuanto mayor sea la puntuación, mayor será la vulnerabilidad estructural medida por el índice.",
+    "fr": "Plus le score est élevé, plus la vulnérabilité structurelle mesurée par l’indice est forte.",
+    "zh": "得分越高，指数测得的结构性脆弱性越高。",
+    "hi": "स्कोर जितना अधिक, सूचकांक द्वारा मापी गई संरचनात्मक भेद्यता उतनी अधिक।",
+    "ar": "كلما ارتفعت الدرجة زادت الهشاشة الهيكلية التي يقيسها المؤشر.",
+    "bn": "স্কোর যত বেশি, সূচকে পরিমাপিত কাঠামোগত ভঙ্গুরতা তত বেশি।",
+    "id": "Semakin tinggi skor, semakin tinggi kerentanan struktural yang diukur indeks.",
+    "ur": "اسکور جتنا زیادہ، اشاریے سے پیمائش شدہ ساختی کمزوری اتنی زیادہ۔"
+  },
+  "Especialização pode gerar produtividade; a CP não identifica os setores dominantes nem mede o PIB.": {
+    "es": "La especialización puede generar productividad; CP no identifica los sectores dominantes ni mide el PIB.",
+    "fr": "La spécialisation peut générer des gains de productivité ; CP n’identifie pas les secteurs dominants et ne mesure pas le PIB.",
+    "zh": "专业化可能带来生产率收益；CP不识别主导行业，也不衡量GDP。",
+    "hi": "विशिष्टीकरण उत्पादकता बढ़ा सकता है; CP प्रमुख क्षेत्रों की पहचान या GDP का मापन नहीं करता।",
+    "ar": "قد يولد التخصص مكاسب إنتاجية؛ ولا يحدد CP القطاعات المهيمنة أو يقيس الناتج المحلي الإجمالي.",
+    "bn": "বিশেষায়ন উৎপাদনশীলতা বাড়াতে পারে; CP প্রধান খাত শনাক্ত করে না বা GDP মাপে না।",
+    "id": "Spesialisasi dapat meningkatkan produktivitas; CP tidak mengidentifikasi sektor dominan atau mengukur PDB.",
+    "ur": "تخصص پیداواریت بڑھا سکتا ہے؛ CP غالب شعبوں کی شناخت یا GDP کی پیمائش نہیں کرتا۔"
+  },
+  "O restante não equivale necessariamente a transferências. FF não mede insolvência ou eficiência administrativa.": {
+    "es": "El resto no equivale necesariamente a transferencias. FF no mide insolvencia ni eficiencia administrativa.",
+    "fr": "Le reste ne correspond pas nécessairement à des transferts. FF ne mesure ni l’insolvabilité ni l’efficacité administrative.",
+    "zh": "其余部分不一定等于转移支付。FF不衡量无偿付能力或行政效率。",
+    "hi": "शेष अनिवार्य रूप से हस्तांतरण के बराबर नहीं है। FF दिवालियापन की स्थिति या प्रशासनिक दक्षता नहीं मापता।",
+    "ar": "لا يعادل الباقي بالضرورة التحويلات. لا يقيس FF الإعسار أو الكفاءة الإدارية.",
+    "bn": "অবশিষ্ট অংশ অগত্যা স্থানান্তরের সমান নয়। FF দায় পরিশোধে অক্ষমতা বা প্রশাসনিক দক্ষতা মাপে না।",
+    "id": "Sisanya tidak selalu setara dengan transfer. FF tidak mengukur insolvensi atau efisiensi administrasi.",
+    "ur": "باقی حصہ لازماً منتقلیوں کے برابر نہیں۔ FF عدم ادائیگی کی حالت یا انتظامی کارکردگی نہیں ناپتا۔"
+  },
+  "É uma proxy setorial fixa, não uma avaliação da qualificação dos trabalhadores, inovação ou produtividade das empresas.": {
+    "es": "Es una proxy sectorial fija, no una evaluación de la cualificación de los trabajadores, la innovación o la productividad de las empresas.",
+    "fr": "Il s’agit d’un indicateur indirect sectoriel fixe, non d’une évaluation des qualifications des travailleurs, de l’innovation ou de la productivité des entreprises.",
+    "zh": "这是固定的行业代理指标，并非对劳动者资质、企业创新或生产率的评估。",
+    "hi": "यह स्थिर क्षेत्रीय प्रॉक्सी है, श्रमिक योग्यता, कंपनी नवाचार या उत्पादकता का आकलन नहीं।",
+    "ar": "هو مؤشر قطاعي بديل ثابت، وليس تقييماً لمؤهلات العمال أو ابتكار الشركات أو إنتاجيتها.",
+    "bn": "এটি একটি স্থির খাতভিত্তিক প্রক্সি, কর্মীদের যোগ্যতা, প্রতিষ্ঠানের উদ্ভাবন বা উৎপাদনশীলতার মূল্যায়ন নয়।",
+    "id": "Ini proksi sektoral tetap, bukan penilaian kualifikasi pekerja, inovasi atau produktivitas perusahaan.",
+    "ur": "یہ مقرر شعبہ وار بالواسطہ پیمانہ ہے، کارکنوں کی اہلیت، کمپنیوں کی اختراع یا پیداواریت کا جائزہ نہیں۔"
+  },
+  "Exportar também pode gerar renda e diversificação; a DEXT não prevê perdas de uma crise. O VAF não é PIB.": {
+    "es": "Exportar también puede generar ingresos y diversificación; DEXT no predice pérdidas de una crisis. VAF no es PIB.",
+    "fr": "Exporter peut aussi générer des revenus et de la diversification ; DEXT ne prévoit pas les pertes d’une crise. Le VAF n’est pas le PIB.",
+    "zh": "出口也可能创造收入和多元化；DEXT不预测危机损失。VAF不是GDP。",
+    "hi": "निर्यात आय और विविधीकरण भी ला सकता है; DEXT संकट की हानि का पूर्वानुमान नहीं करता। VAF, GDP नहीं है।",
+    "ar": "قد يولد التصدير أيضاً الدخل والتنويع؛ ولا يتنبأ DEXT بخسائر الأزمات. VAF ليس الناتج المحلي الإجمالي.",
+    "bn": "রপ্তানি আয় ও বৈচিত্র্যায়নও তৈরি করতে পারে; DEXT সংকটের ক্ষতির পূর্বাভাস দেয় না। VAF, GDP নয়।",
+    "id": "Ekspor juga dapat menghasilkan pendapatan dan diversifikasi; DEXT tidak memprediksi kerugian krisis. VAF bukan PDB.",
+    "ur": "برآمدات آمدن اور تنوع بھی پیدا کر سکتی ہیں؛ DEXT بحران کے نقصانات کی پیش گوئی نہیں کرتا۔ VAF، GDP نہیں۔"
+  },
+  "Não é probabilidade de crise, medida de pobreza, ranking de qualidade de governo ou classificação de uma economia como boa ou ruim.": {
+    "es": "No es una probabilidad de crisis, una medida de pobreza, una clasificación de calidad gubernamental ni una clasificación de la economía como buena o mala.",
+    "fr": "Ce n’est ni une probabilité de crise, ni une mesure de pauvreté, ni un classement de la qualité du gouvernement, ni une classification d’une économie comme bonne ou mauvaise.",
+    "zh": "它不是危机概率、贫困度量、政府质量排名，也不是对经济好坏的分类。",
+    "hi": "यह संकट की संभावना, गरीबी का माप, सरकार की गुणवत्ता की रैंकिंग या अर्थव्यवस्था को अच्छी या खराब बताने वाला वर्गीकरण नहीं है।",
+    "ar": "ليس احتمال أزمة أو مقياس فقر أو ترتيباً لجودة الحكومة أو تصنيفاً للاقتصاد بأنه جيد أو سيئ.",
+    "bn": "এটি সংকটের সম্ভাবনা, দারিদ্র্যের পরিমাপ, সরকারের মানের র‌্যাঙ্কিং বা অর্থনীতিকে ভালো-মন্দ হিসেবে শ্রেণিবিন্যাস নয়।",
+    "id": "Ini bukan probabilitas krisis, ukuran kemiskinan, peringkat kualitas pemerintahan, atau klasifikasi ekonomi sebagai baik atau buruk.",
+    "ur": "یہ بحران کا احتمال، غربت کا پیمانہ، حکومت کے معیار کی درجہ بندی یا معیشت کو اچھی یا بری قرار دینے کی درجہ بندی نہیں۔"
+  }
+});
