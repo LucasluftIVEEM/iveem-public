@@ -22594,3 +22594,107 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "اسکور بدلنے والی اصلاحات سے قابل شناخت نیا ورژن بننا چاہیے، R13 اور مقالے کی تاریخ محفوظ رہے۔ گم شدہ اقدار، انٹرپولیشن، پروسیسنگ اور دستاویزی حدود پینل اور ڈاؤن لوڈز میں الگ ظاہر ہوں گی۔"
   }
 });
+
+// Data page: provenance and source audit paragraphs.
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e arquivos internos permanecem fora da distribuição.": {
+    "es": "El panel IVEEM Paraná reúne 7.182 registros de los 399 municipios entre 2006 y 2023, de los cuales 7.179 tienen puntuaciones completas. Facilitamos el panel agregado de puntuaciones municipales, el diccionario, la versión y los controles de integridad. Los microdatos, los recuentos sectoriales pequeños, las partidas brutas y los archivos internos quedan fuera de la distribución.",
+    "fr": "Le tableau IVEEM Paraná rassemble 7 182 enregistrements des 399 communes entre 2006 et 2023, dont 7 179 comportent des scores complets. Nous mettons à disposition les scores municipaux agrégés, le dictionnaire, la version et les contrôles d’intégrité. Les microdonnées, les faibles effectifs sectoriels, les rubriques brutes et les fichiers internes restent exclus de la diffusion.",
+    "zh": "IVEEM Paraná面板汇集399个市镇在2006至2023年间的7182条记录，其中7179条得分完整。我们提供汇总的市镇得分面板、数据字典、版本及完整性检查。微观数据、小规模行业计数、原始会计科目及内部文件不予分发。",
+    "hi": "IVEEM Paraná पैनल में 2006 से 2023 तक 399 नगरपालिकाओं के 7,182 रिकॉर्ड हैं, जिनमें 7,179 के स्कोर पूर्ण हैं। हम समेकित नगरपालिका स्कोर पैनल, शब्दकोश, संस्करण और अखंडता नियंत्रण उपलब्ध कराते हैं। सूक्ष्म डेटा, छोटे क्षेत्रीय गणना-मान, कच्चे लेखा मद और आंतरिक फाइलें वितरण से बाहर हैं।",
+    "ar": "تجمع لوحة IVEEM Paraná عدد 7,182 سجلاً للبلديات الـ399 بين 2006 و2023، منها 7,179 بدرجات كاملة. نتيح لوحة الدرجات البلدية المجمعة والقاموس والنسخة وضوابط السلامة. تبقى البيانات الجزئية والأعداد القطاعية الصغيرة والبنود الخام والملفات الداخلية خارج التوزيع.",
+    "bn": "IVEEM Paraná প্যানেলে 2006 থেকে 2023 পর্যন্ত 399 পৌরসভার 7,182টি রেকর্ড রয়েছে, যার 7,179টিতে সম্পূর্ণ স্কোর আছে। সমন্বিত পৌর স্কোর প্যানেল, উপাত্ত অভিধান, সংস্করণ ও অখণ্ডতা পরীক্ষা দেওয়া হয়। মাইক্রোডেটা, খাতের ক্ষুদ্র গণনা, কাঁচা হিসাবের খাত ও অভ্যন্তরীণ ফাইল বিতরণের বাইরে।",
+    "id": "Panel IVEEM Paraná memuat 7.182 catatan dari 399 munisipalitas antara 2006 dan 2023, dengan 7.179 skor lengkap. Kami menyediakan panel agregat skor munisipal, kamus data, versi dan kontrol integritas. Mikrodata, jumlah sektoral kecil, pos mentah dan berkas internal tidak didistribusikan.",
+    "ur": "IVEEM Paraná پینل میں 2006 سے 2023 تک 399 بلدیات کے 7,182 ریکارڈ ہیں، جن میں 7,179 کے اسکور مکمل ہیں۔ ہم مجموعی بلدیاتی اسکور پینل، ڈیٹا لغت، ورژن اور سالمیت کے کنٹرول مہیا کرتے ہیں۔ مائیکرو ڈیٹا، شعبہ وار چھوٹی گنتیاں، خام حسابی مدات اور داخلی فائلیں تقسیم سے باہر ہیں۔"
+  },
+  "O índice agregado combina quatro dimensões com pesos iguais na especificação de referência. Os filtros de período não recalcularão pesos ou normalização.": {
+    "es": "El índice agregado combina cuatro dimensiones con pesos iguales en la especificación de referencia. Los filtros de periodo no recalculan pesos ni normalización.",
+    "fr": "L’indice agrégé combine quatre dimensions à poids égaux dans la spécification de référence. Les filtres de période ne recalculent ni les poids ni la normalisation.",
+    "zh": "综合指数在参考设定中等权组合四个维度。期间筛选不会重新计算权重或标准化。",
+    "hi": "समेकित सूचकांक संदर्भ विनिर्देश में चार आयामों को समान भार से जोड़ता है। अवधि फ़िल्टर भार या सामान्यीकरण की पुनर्गणना नहीं करेंगे।",
+    "ar": "يجمع المؤشر المجمع أربعة أبعاد بأوزان متساوية في المواصفة المرجعية. لا تعيد مرشحات الفترة حساب الأوزان أو التطبيع.",
+    "bn": "সমন্বিত সূচক রেফারেন্স নির্দিষ্টকরণে চার মাত্রা সমান ওজনে যুক্ত করে। সময়ের ফিল্টার ওজন বা স্বাভাবিকীকরণ পুনর্গণনা করবে না।",
+    "id": "Indeks agregat menggabungkan empat dimensi berbobot sama dalam spesifikasi referensi. Filter periode tidak menghitung ulang bobot atau normalisasi.",
+    "ur": "مجموعی اشاریہ حوالہ جاتی تخصیص میں چار ابعاد برابر وزن سے ملاتا ہے۔ مدت کے فلٹر وزن یا نارملائزیشن دوبارہ حساب نہیں کریں گے۔"
+  },
+  ". Auditoria anterior registra identidade binária dos 18 arquivos anuais com o FTP oficial nas datas verificadas. Isso não elimina rupturas de comparabilidade.": {
+    "es": ". La auditoría anterior registra identidad binaria de los 18 archivos anuales con el FTP oficial en las fechas verificadas. Esto no elimina rupturas de comparabilidad.",
+    "fr": ". L’audit précédent établit l’identité binaire des 18 fichiers annuels avec le FTP officiel aux dates vérifiées. Cela n’élimine pas les ruptures de comparabilité.",
+    "zh": "。先前审计记录了18个年度文件与官方FTP在核实日期的二进制一致性。这并不消除可比性断点。",
+    "hi": "। पहले का ऑडिट सत्यापित तिथियों पर आधिकारिक FTP से 18 वार्षिक फाइलों की बाइनरी समानता दर्ज करता है। इससे तुलनीयता के विच्छेद समाप्त नहीं होते।",
+    "ar": ". يوثق تدقيق سابق التطابق الثنائي للملفات السنوية الـ18 مع FTP الرسمي في التواريخ المتحقق منها. لا يزيل ذلك انقطاعات قابلية المقارنة.",
+    "bn": "। আগের নিরীক্ষায় যাচাই করা তারিখে 18টি বার্ষিক ফাইলের সঙ্গে আনুষ্ঠানিক FTP-র বাইনারি অভিন্নতা নথিভুক্ত। এতে তুলনীয়তার বিচ্ছেদ দূর হয় না।",
+    "id": ". Audit sebelumnya mencatat identitas biner 18 berkas tahunan dengan FTP resmi pada tanggal yang diverifikasi. Hal ini tidak menghapus putusnya keterbandingan.",
+    "ur": "۔ سابقہ آڈٹ تصدیق شدہ تاریخوں پر 18 سالانہ فائلوں کی باضابطہ FTP سے بائنری یکسانیت درج کرتا ہے۔ اس سے تقابل کے انقطاع ختم نہیں ہوتے۔"
+  },
+  ". Demonstrativos fiscais requerem conciliação de classificação, perímetro e versões. Auditorias anteriores registram autenticação dos sete arquivos FINBRA de 2006–2012; a autenticação não prova a correção de cada rubrica.": {
+    "es": ". Los estados fiscales requieren conciliar clasificación, perímetro y versiones. Las auditorías anteriores registran la autenticación de los siete archivos FINBRA de 2006–2012; la autenticación no demuestra la corrección de cada partida.",
+    "fr": ". Les états budgétaires exigent un rapprochement des classifications, périmètres et versions. Les audits précédents documentent l’authentification des sept fichiers FINBRA de 2006–2012 ; cette authentification ne prouve pas l’exactitude de chaque rubrique.",
+    "zh": "。财政报表需要对分类、范围及版本进行核对。先前审计记录了2006–2012年七个FINBRA文件的真实性核实；这并不证明每个科目均正确。",
+    "hi": "। राजकोषीय विवरणों के लिए वर्गीकरण, दायरे और संस्करणों का मिलान आवश्यक है। पिछले ऑडिट में 2006–2012 की सात FINBRA फाइलों का प्रमाणीकरण दर्ज है; इससे हर लेखा मद की शुद्धता सिद्ध नहीं होती।",
+    "ar": ". تتطلب الكشوف المالية مطابقة التصنيف والنطاق والنسخ. توثق التدقيقات السابقة توثيق ملفات FINBRA السبعة للفترة 2006–2012؛ ولا يثبت التوثيق صحة كل بند.",
+    "bn": "। রাজস্ব বিবরণীতে শ্রেণিবিন্যাস, পরিধি ও সংস্করণের মিল দরকার। আগের নিরীক্ষায় 2006–2012-এর সাতটি FINBRA ফাইলের প্রামাণিকতা যাচাই নথিভুক্ত; এতে প্রতিটি হিসাবের খাতের শুদ্ধতা প্রমাণ হয় না।",
+    "id": ". Laporan fiskal memerlukan rekonsiliasi klasifikasi, cakupan dan versi. Audit sebelumnya mencatat autentikasi tujuh berkas FINBRA 2006–2012; autentikasi tidak membuktikan ketepatan setiap pos.",
+    "ur": "۔ مالیاتی گوشواروں کے لیے درجہ بندی، دائرے اور ورژنز کی مطابقت ضروری ہے۔ سابقہ آڈٹس 2006–2012 کی سات FINBRA فائلوں کی تصدیق درج کرتے ہیں؛ اس سے ہر حسابی مد کی درستی ثابت نہیں ہوتی۔"
+  },
+  ". O recorte municipal representa o domicílio fiscal do declarante. Em 22/12/2026, os 18 downloads anuais oficiais não puderam ser autenticados por falha de validação TLS, inclusive na tentativa pelo domínio governamental legado; nenhum certificado foi ignorado. A reprodução com os arquivos arquivados já foi registrada pela auditoria A07.": {
+    "es": ". El recorte municipal representa el domicilio fiscal del declarante. El 22/12/2026 no se pudieron autenticar las 18 descargas anuales oficiales por un fallo de validación TLS, incluso al intentar usar el antiguo dominio gubernamental; no se ignoró ningún certificado. La reproducción con los archivos archivados ya fue documentada por la auditoría A07.",
+    "fr": ". Le découpage municipal représente le domicile fiscal du déclarant. Le 22/12/2026, les 18 téléchargements annuels officiels n’ont pu être authentifiés en raison d’un échec de validation TLS, y compris via l’ancien domaine gouvernemental ; aucun certificat n’a été ignoré. La reproduction à partir des fichiers archivés a déjà été documentée par l’audit A07.",
+    "zh": "。市镇划分代表申报者的税务住所。2026年12月22日，因TLS验证失败，18个官方年度下载文件无法核实真实性，包括尝试使用旧政府域名时；没有忽略任何证书。利用存档文件的复现已由A07审计记录。",
+    "hi": "। नगरपालिका विभाजन घोषणाकर्ता के कर निवास को दर्शाता है। 22/12/2026 को TLS सत्यापन विफलता के कारण 18 आधिकारिक वार्षिक डाउनलोड प्रमाणित नहीं हो सके, पुराने सरकारी डोमेन से प्रयास में भी; किसी प्रमाणपत्र को अनदेखा नहीं किया गया। संग्रहीत फाइलों से पुनरुत्पादन पहले ही A07 ऑडिट में दर्ज है।",
+    "ar": ". يمثل التقسيم البلدي الموطن الضريبي للمصرح. في 22/12/2026 تعذر توثيق التنزيلات السنوية الرسمية الـ18 بسبب فشل التحقق من TLS، بما في ذلك المحاولة عبر النطاق الحكومي القديم؛ لم تُتجاهل أي شهادة. وثق التدقيق A07 سابقاً إعادة الإنتاج باستخدام الملفات المؤرشفة.",
+    "bn": "। পৌর বিভাজন ঘোষণাকারীর কর নিবাস বোঝায়। 22/12/2026-এ TLS যাচাই ব্যর্থ হওয়ায় 18টি আনুষ্ঠানিক বার্ষিক ডাউনলোডের প্রামাণিকতা যাচাই করা যায়নি, পুরোনো সরকারি ডোমেইন দিয়েও চেষ্টা করা হয়; কোনো সার্টিফিকেট উপেক্ষা করা হয়নি। সংরক্ষিত ফাইল দিয়ে পুনরুৎপাদন A07 নিরীক্ষায় আগেই নথিভুক্ত।",
+    "id": ". Cakupan munisipal mewakili domisili fiskal pelapor. Pada 22/12/2026, 18 unduhan tahunan resmi tidak dapat diautentikasi akibat kegagalan validasi TLS, termasuk percobaan melalui domain pemerintah lama; tidak ada sertifikat yang diabaikan. Reproduksi dengan berkas arsip telah dicatat dalam audit A07.",
+    "ur": "۔ بلدیاتی تقسیم اعلان کنندہ کی ٹیکس رہائش ظاہر کرتی ہے۔ 22/12/2026 کو TLS تصدیق ناکام ہونے کے باعث 18 باضابطہ سالانہ ڈاؤن لوڈز کی تصدیق ممکن نہ ہوئی، پرانے حکومتی ڈومین کی کوشش میں بھی؛ کوئی سرٹیفکیٹ نظر انداز نہیں کیا گیا۔ محفوظ فائلوں سے بازتولید پہلے ہی A07 آڈٹ میں درج ہے۔"
+  },
+  ". Reconsulta oficial de 22/12/2026: 18 de 18 médias anuais e contagens coincidem com a matriz A15 (4.517 cotações diárias; diferença máxima inferior a 5 × 10⁻¹³ R$/US$).": {
+    "es": ". Nueva consulta oficial del 22/12/2026: 18 de 18 medias anuales y recuentos coinciden con la matriz A15 (4.517 cotizaciones diarias; diferencia máxima inferior a 5 × 10⁻¹³ R$/US$).",
+    "fr": ". Nouvelle consultation officielle du 22/12/2026 : 18 moyennes annuelles et décomptes sur 18 concordent avec la matrice A15 (4 517 cotations quotidiennes ; écart maximal inférieur à 5 × 10⁻¹³ R$/US$).",
+    "zh": "。2026年12月22日官方重新查询：18个年度平均值及计数全部与A15矩阵一致（4517个每日报价；最大差异小于5 × 10⁻¹³ R$/US$）。",
+    "hi": "। 22/12/2026 की आधिकारिक पुनः जाँच: 18 में से 18 वार्षिक औसत और गणनाएँ A15 मैट्रिक्स से मेल खाती हैं (4,517 दैनिक दरें; अधिकतम अंतर 5 × 10⁻¹³ R$/US$ से कम)।",
+    "ar": ". إعادة الاستعلام الرسمية في 22/12/2026: تطابق 18 من 18 متوسطاً سنوياً وعدداً مع مصفوفة A15 (4,517 سعراً يومياً؛ الفرق الأقصى أقل من 5 × 10⁻¹³ R$/US$).",
+    "bn": "। 22/12/2026-এর আনুষ্ঠানিক পুনঃঅনুসন্ধান: 18টির মধ্যে 18টি বার্ষিক গড় ও গণনা A15 ম্যাট্রিক্সের সঙ্গে মেলে (4,517 দৈনিক দর; সর্বাধিক পার্থক্য 5 × 10⁻¹³ R$/US$-এর কম)।",
+    "id": ". Pemeriksaan resmi ulang 22/12/2026: 18 dari 18 rata-rata tahunan dan jumlah cocok dengan matriks A15 (4.517 kurs harian; selisih maksimum kurang dari 5 × 10⁻¹³ R$/US$).",
+    "ur": "۔ 22/12/2026 کی باضابطہ دوبارہ جانچ: 18 میں سے 18 سالانہ اوسط اور گنتیاں A15 میٹرکس سے ملتی ہیں (4,517 یومیہ نرخ؛ زیادہ سے زیادہ فرق 5 × 10⁻¹³ R$/US$ سے کم)۔"
+  },
+  ". A concordância das médias não prova identidade binária dos CSV históricos.": {
+    "es": ". La concordancia de las medias no prueba la identidad binaria de los CSV históricos.",
+    "fr": ". La concordance des moyennes ne prouve pas l’identité binaire des CSV historiques.",
+    "zh": "。平均值一致并不能证明历史CSV文件的二进制一致性。",
+    "hi": "। औसत का मेल ऐतिहासिक CSV की बाइनरी समानता सिद्ध नहीं करता।",
+    "ar": ". لا يثبت تطابق المتوسطات التطابق الثنائي لملفات CSV التاريخية.",
+    "bn": "। গড়ের মিল ঐতিহাসিক CSV ফাইলের বাইনারি অভিন্নতা প্রমাণ করে না।",
+    "id": ". Kesesuaian rata-rata tidak membuktikan identitas biner CSV historis.",
+    "ur": "۔ اوسط کا میل تاریخی CSV فائلوں کی بائنری یکسانیت ثابت نہیں کرتا۔"
+  },
+  ". Reauditoria de 22/12/2026: os 18 HTML arquivados coincidem por SHA-256 com a matriz A15; cada tabela fiscal contém 399 municípios, totalizando 7.182 registros e o cabeçalho do ano-base correto. Os 18 HTML também contêm elementos ocultos de extensão do navegador fora da tabela fiscal; essas capturas não são respostas brutas do servidor. Não são republicadas. A confirmação da edição na SEFA e as condições de redistribuição permanecem abertas.": {
+    "es": ". Nueva auditoría del 22/12/2026: los 18 HTML archivados coinciden por SHA-256 con la matriz A15; cada tabla fiscal contiene 399 municipios, con un total de 7.182 registros y el encabezado correcto del año base. Los 18 HTML contienen también elementos ocultos de una extensión del navegador fuera de la tabla fiscal; estas capturas no son respuestas brutas del servidor. No se republican. Sigue pendiente confirmar la edición en SEFA y las condiciones de redistribución.",
+    "fr": ". Nouvel audit du 22/12/2026 : les 18 HTML archivés concordent par SHA-256 avec la matrice A15 ; chaque tableau fiscal contient 399 communes, soit 7 182 enregistrements au total, avec l’en-tête correct de l’année de référence. Les 18 HTML contiennent aussi des éléments masqués d’une extension de navigateur hors du tableau fiscal ; ces captures ne sont pas les réponses brutes du serveur. Elles ne sont pas republiées. La confirmation de l’édition auprès de SEFA et les conditions de redistribution restent ouvertes.",
+    "zh": "。2026年12月22日重新审计：18个存档HTML的SHA-256与A15矩阵一致；每个财政表包含399个市镇，共7182条记录，基准年份标题正确。18个HTML在财政表之外还含有浏览器扩展的隐藏元素；这些捕获文件不是服务器原始响应，不予重新发布。仍需确认SEFA的版本及再分发条件。",
+    "hi": "। 22/12/2026 का पुनः ऑडिट: 18 संग्रहीत HTML का SHA-256 A15 मैट्रिक्स से मेल खाता है; प्रत्येक राजकोषीय तालिका में 399 नगरपालिकाएँ हैं, कुल 7,182 रिकॉर्ड और सही आधार-वर्ष शीर्षक। 18 HTML में राजकोषीय तालिका के बाहर ब्राउज़र एक्सटेंशन के छिपे तत्व भी हैं; ये कैप्चर सर्वर के कच्चे उत्तर नहीं हैं। इन्हें पुनः प्रकाशित नहीं किया जाता। SEFA में संस्करण की पुष्टि और पुनर्वितरण की शर्तें अभी लंबित हैं।",
+    "ar": ". إعادة تدقيق 22/12/2026: تتطابق ملفات HTML المؤرشفة الـ18 وفق SHA-256 مع مصفوفة A15؛ يتضمن كل جدول مالي 399 بلدية بإجمالي 7,182 سجلاً وعنوان سنة الأساس الصحيح. تحتوي ملفات HTML الـ18 أيضاً على عناصر مخفية لإضافة متصفح خارج الجدول المالي؛ هذه اللقطات ليست استجابات الخادم الخام. لا يعاد نشرها. لا يزال تأكيد النسخة لدى SEFA وشروط إعادة التوزيع معلقين.",
+    "bn": "। 22/12/2026-এর পুনর্নিরীক্ষা: 18টি সংরক্ষিত HTML-এর SHA-256 A15 ম্যাট্রিক্সের সঙ্গে মেলে; প্রতিটি রাজস্ব সারণিতে 399 পৌরসভা, মোট 7,182 রেকর্ড ও সঠিক ভিত্তিবর্ষের শিরোনাম। 18টি HTML-এ রাজস্ব সারণির বাইরে ব্রাউজার এক্সটেনশনের লুকানো উপাদানও আছে; এই ক্যাপচারগুলি সার্ভারের কাঁচা উত্তর নয়। পুনঃপ্রকাশ করা হয় না। SEFA-তে সংস্করণ নিশ্চিতকরণ ও পুনর্বণ্টনের শর্ত এখনও অমীমাংসিত।",
+    "id": ". Audit ulang 22/12/2026: 18 HTML arsip cocok melalui SHA-256 dengan matriks A15; setiap tabel fiskal berisi 399 munisipalitas, total 7.182 catatan dan judul tahun dasar yang benar. Ke-18 HTML juga memuat elemen tersembunyi ekstensi peramban di luar tabel fiskal; tangkapan ini bukan respons mentah server. Tidak dipublikasikan ulang. Konfirmasi edisi di SEFA dan ketentuan redistribusi masih terbuka.",
+    "ur": "۔ 22/12/2026 کا دوبارہ آڈٹ: 18 محفوظ HTML فائلوں کا SHA-256، A15 میٹرکس سے ملتا ہے؛ ہر مالیاتی جدول میں 399 بلدیات ہیں، کل 7,182 ریکارڈ اور درست بنیادی سال کی سرخی۔ 18 HTML میں مالیاتی جدول سے باہر براؤزر ایکسٹینشن کے مخفی عناصر بھی ہیں؛ یہ کیپچرز سرور کے خام جوابات نہیں۔ انہیں دوبارہ شائع نہیں کیا جاتا۔ SEFA میں ایڈیشن کی تصدیق اور دوبارہ تقسیم کی شرائط ابھی باقی ہیں۔"
+  },
+  ". A malha é referência cartográfica fixa, não uma série de limites históricos.": {
+    "es": ". La malla es una referencia cartográfica fija, no una serie de límites históricos.",
+    "fr": ". Le maillage est une référence cartographique fixe, non une série de limites historiques.",
+    "zh": "。边界数据是固定制图参考，而非历史边界序列。",
+    "hi": "। सीमा संरचना स्थिर मानचित्रण संदर्भ है, ऐतिहासिक सीमाओं की श्रृंखला नहीं।",
+    "ar": ". الخريطة مرجع خرائطي ثابت وليست سلسلة حدود تاريخية.",
+    "bn": "। সীমানা কাঠামো স্থির মানচিত্রগত রেফারেন্স, ঐতিহাসিক সীমানার ধারা নয়।",
+    "id": ". Jaringan batas merupakan referensi kartografi tetap, bukan seri batas historis.",
+    "ur": "۔ حدود کا ڈیٹاسیٹ مقرر نقشہ جاتی حوالہ ہے، تاریخی حدود کا سلسلہ نہیں۔"
+  },
+  "Links oficiais de referência consultados em 22/12/2026. A disponibilidade pública das fontes não implica licença automática para redistribuir todos os arquivos derivados. A edição e o hash de cada insumo devem acompanhar o pacote de replicação quando liberado.": {
+    "es": "Enlaces oficiales de referencia consultados el 22/12/2026. La disponibilidad pública de las fuentes no implica una licencia automática para redistribuir todos los archivos derivados. La edición y el hash de cada insumo deben acompañar al paquete de replicación cuando se publique.",
+    "fr": "Liens officiels de référence consultés le 22/12/2026. La disponibilité publique des sources n’implique pas une licence automatique de redistribution de tous les fichiers dérivés. L’édition et le hash de chaque donnée d’entrée doivent accompagner le dossier de réplication lors de sa publication.",
+    "zh": "官方参考链接查阅日期为2026年12月22日。来源公开可用并不意味着自动获得所有衍生文件的再分发许可。复现包发布时应附上每项输入数据的版本及哈希值。",
+    "hi": "आधिकारिक संदर्भ लिंक 22/12/2026 को देखे गए। स्रोतों की सार्वजनिक उपलब्धता सभी व्युत्पन्न फाइलों के पुनर्वितरण का स्वतः लाइसेंस नहीं है। प्रतिकृति पैकेज जारी होने पर हर इनपुट का संस्करण और हैश साथ होना चाहिए।",
+    "ar": "تم الاطلاع على الروابط الرسمية المرجعية في 22/12/2026. لا تعني الإتاحة العامة للمصادر ترخيصاً تلقائياً لإعادة توزيع جميع الملفات المشتقة. يجب أن ترافق نسخة كل مدخل وقيمة التجزئة الخاصة به حزمة التكرار عند نشرها.",
+    "bn": "আনুষ্ঠানিক রেফারেন্স লিংক 22/12/2026-এ দেখা হয়েছে। সূত্র প্রকাশ্যে পাওয়া মানে সব উদ্ভূত ফাইল পুনর্বণ্টনের স্বয়ংক্রিয় লাইসেন্স নয়। পুনরুৎপাদন প্যাকেজ প্রকাশিত হলে প্রতিটি ইনপুটের সংস্করণ ও হ্যাশ সঙ্গে থাকতে হবে।",
+    "id": "Tautan referensi resmi diakses pada 22/12/2026. Ketersediaan sumber secara publik tidak berarti lisensi otomatis untuk mendistribusikan semua berkas turunan. Edisi dan hash setiap input harus menyertai paket replikasi saat dirilis.",
+    "ur": "باضابطہ حوالہ جاتی لنکس 22/12/2026 کو دیکھے گئے۔ ذرائع کی عوامی دستیابی تمام اخذ شدہ فائلوں کی دوبارہ تقسیم کا خودکار لائسنس نہیں۔ بازتولید پیکج جاری ہو تو ہر ان پٹ کا ایڈیشن اور ہیش ساتھ ہونا چاہیے۔"
+  }
+});
