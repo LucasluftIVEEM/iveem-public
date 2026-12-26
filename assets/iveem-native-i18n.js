@@ -24102,3 +24102,205 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     "ur": "پارانا کا حوالہ ({1}): دستیاب اسکور والی {3} بلدیات کا میڈین {2} ہے۔ مکمل دستیاب درستگی کے مطابق بلدیہ کا اسکور میڈین سے کم ہے۔ یہ تقابل توضیحی ہے، حفاظتی حد نہیں۔"
   }
 });
+
+// Policy card guidance for productive concentration and fiscal fragility.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "Diversificar a economia sem perder suas especializações": [
+    "Diversify the economy without losing its specializations",
+    "Diversificar a economia sem perder as suas especializações"
+  ],
+  "Mapear os setores e cadeias locais, suas dependências e oportunidades de fornecedores e serviços complementares.": [
+    "Map local sectors and supply chains, their dependencies, and opportunities for suppliers and complementary services.",
+    "Mapear os setores e as cadeias locais, as suas dependências e oportunidades para fornecedores e serviços complementares."
+  ],
+  "Apoiar pequenos negócios e novas atividades compatíveis com as competências locais, avaliando infraestrutura e demanda.": [
+    "Support small businesses and new activities compatible with local capabilities, assessing infrastructure and demand.",
+    "Apoiar pequenas empresas e novas atividades compatíveis com as competências locais, avaliando as infraestruturas e a procura."
+  ],
+  "Verificar vínculos por divisão CNAE, concentração empresarial, salários e demanda regional.": [
+    "Examine employment relationships by CNAE division, business concentration, wages, and regional demand.",
+    "Verificar os vínculos laborais por divisão CNAE, a concentração empresarial, os salários e a procura regional."
+  ],
+  "Acompanhar CP, diversidade do emprego formal, novos negócios, empregos e renda.": [
+    "Monitor CP, diversity of formal employment, new businesses, jobs, and income.",
+    "Acompanhar a CP, a diversidade do emprego formal, as novas empresas, o emprego e o rendimento."
+  ],
+  "Desenvolvimento econômico municipal, associações empresariais e parceiros regionais.": [
+    "Municipal economic development authorities, business associations, and regional partners.",
+    "Serviços municipais de desenvolvimento económico, associações empresariais e parceiros regionais."
+  ],
+  "Não enfraquecer atividades produtivas bem-sucedidas apenas para reduzir a concentração.": [
+    "Do not weaken successful productive activities merely to reduce concentration.",
+    "Não enfraquecer atividades produtivas bem-sucedidas apenas para reduzir a concentração."
+  ],
+  "Fortalecer a autonomia financeira com justiça tributária": [
+    "Strengthen financial autonomy with tax fairness",
+    "Reforçar a autonomia financeira com justiça fiscal"
+  ],
+  "Revisar cadastros e processos tributários, melhorar atendimento, transparência e conformidade, sem pressupor aumento de alíquotas.": [
+    "Review tax registers and procedures, improve service, transparency and compliance, without assuming higher tax rates.",
+    "Rever os registos e processos fiscais, melhorar o atendimento, a transparência e o cumprimento das obrigações, sem pressupor o aumento das taxas."
+  ],
+  "Examinar a composição das receitas, a previsibilidade das transferências e alternativas de expansão sustentável da base tributária.": [
+    "Examine revenue composition, the predictability of transfers, and options for sustainably expanding the tax base.",
+    "Examinar a composição das receitas, a previsibilidade das transferências e as alternativas de expansão sustentável da base tributária."
+  ],
+  "Conferir receitas correntes e tributárias no Siconfi e nos demonstrativos municipais, capacidade arrecadatória e regras vigentes.": [
+    "Check current and tax revenues in Siconfi and municipal statements, revenue-raising capacity, and applicable rules.",
+    "Verificar as receitas correntes e tributárias no Siconfi e nas demonstrações financeiras municipais, a capacidade de cobrança e as regras em vigor."
+  ],
+  "Acompanhar RT/RC, arrecadação própria real, custos administrativos, equidade e qualidade dos serviços.": [
+    "Monitor RT/RC, real own-source revenue, administrative costs, equity, and service quality.",
+    "Acompanhar RT/RC, a receita própria real, os custos administrativos, a equidade e a qualidade dos serviços."
+  ],
+  "Secretaria municipal de Fazenda, controle interno e Legislativo, conforme suas competências.": [
+    "Municipal finance department, internal control, and legislature, within their respective responsibilities.",
+    "Serviços municipais de finanças, controlo interno e órgão legislativo, de acordo com as respetivas competências."
+  ],
+  "Transferências são legítimas; não cortar serviços ou rejeitar receitas para melhorar artificialmente a razão.": [
+    "Transfers are legitimate; do not cut services or reject revenue to artificially improve the ratio.",
+    "As transferências são legítimas; não reduzir serviços nem rejeitar receitas para melhorar artificialmente o rácio."
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "Diversificar a economia sem perder suas especializações": {
+    "es": "Diversificar la economía sin perder sus especializaciones",
+    "fr": "Diversifier l’économie sans perdre ses spécialisations",
+    "zh": "在保留专业化优势的同时实现经济多元化",
+    "hi": "विशेषीकरण खोए बिना अर्थव्यवस्था में विविधता लाएँ",
+    "ar": "تنويع الاقتصاد دون فقدان تخصصاته",
+    "bn": "বিশেষায়ন বজায় রেখে অর্থনীতির বৈচিত্র্য বাড়ানো",
+    "id": "Mendiversifikasi ekonomi tanpa kehilangan spesialisasinya",
+    "ur": "خصوصی مہارتیں برقرار رکھتے ہوئے معیشت میں تنوع پیدا کرنا"
+  },
+  "Mapear os setores e cadeias locais, suas dependências e oportunidades de fornecedores e serviços complementares.": {
+    "es": "Identificar los sectores y cadenas locales, sus dependencias y oportunidades para proveedores y servicios complementarios.",
+    "fr": "Cartographier les secteurs et chaînes de valeur locaux, leurs dépendances et les possibilités pour les fournisseurs et services complémentaires.",
+    "zh": "梳理本地产业和供应链、其依赖关系，以及供应商和配套服务的机会。",
+    "hi": "स्थानीय क्षेत्रों और आपूर्ति शृंखलाओं, उनकी निर्भरताओं तथा आपूर्तिकर्ताओं और पूरक सेवाओं के अवसरों का मानचित्रण करें।",
+    "ar": "رسم خريطة للقطاعات والسلاسل المحلية واعتمادها المتبادل وفرص الموردين والخدمات التكميلية.",
+    "bn": "স্থানীয় খাত ও সরবরাহশৃঙ্খল, তাদের নির্ভরতা এবং সরবরাহকারী ও পরিপূরক সেবার সুযোগ চিহ্নিত করা।",
+    "id": "Memetakan sektor dan rantai pasok lokal, ketergantungannya, serta peluang pemasok dan layanan pelengkap.",
+    "ur": "مقامی شعبوں اور سپلائی چینز، ان کے انحصار اور سپلائرز و تکمیلی خدمات کے مواقع کی نشاندہی کرنا۔"
+  },
+  "Apoiar pequenos negócios e novas atividades compatíveis com as competências locais, avaliando infraestrutura e demanda.": {
+    "es": "Apoyar a las pequeñas empresas y nuevas actividades compatibles con las capacidades locales, evaluando infraestructura y demanda.",
+    "fr": "Soutenir les petites entreprises et les nouvelles activités compatibles avec les compétences locales, en évaluant les infrastructures et la demande.",
+    "zh": "评估基础设施和需求，支持与当地能力相匹配的小企业和新经济活动。",
+    "hi": "बुनियादी ढाँचे और माँग का आकलन करते हुए स्थानीय क्षमताओं के अनुरूप छोटे व्यवसायों और नई गतिविधियों का समर्थन करें।",
+    "ar": "دعم المشروعات الصغيرة والأنشطة الجديدة المتوافقة مع القدرات المحلية، مع تقييم البنية التحتية والطلب.",
+    "bn": "অবকাঠামো ও চাহিদা মূল্যায়ন করে স্থানীয় দক্ষতার সঙ্গে সামঞ্জস্যপূর্ণ ক্ষুদ্র ব্যবসা ও নতুন কার্যক্রমকে সহায়তা করা।",
+    "id": "Mendukung usaha kecil dan kegiatan baru yang sesuai dengan kemampuan lokal, dengan menilai infrastruktur dan permintaan.",
+    "ur": "بنیادی ڈھانچے اور طلب کا جائزہ لیتے ہوئے مقامی صلاحیتوں سے ہم آہنگ چھوٹے کاروباروں اور نئی سرگرمیوں کی معاونت کرنا۔"
+  },
+  "Verificar vínculos por divisão CNAE, concentração empresarial, salários e demanda regional.": {
+    "es": "Examinar las relaciones laborales por división CNAE, la concentración empresarial, los salarios y la demanda regional.",
+    "fr": "Examiner les liens d’emploi par division CNAE, la concentration des entreprises, les salaires et la demande régionale.",
+    "zh": "核查各 CNAE 大类的就业关系、企业集中度、工资和区域需求。",
+    "hi": "CNAE प्रभाग के अनुसार रोजगार संबंधों, व्यावसायिक संकेंद्रण, वेतन और क्षेत्रीय माँग की जाँच करें।",
+    "ar": "فحص علاقات العمل حسب أقسام CNAE، وتركز الشركات والأجور والطلب الإقليمي.",
+    "bn": "CNAE বিভাগ অনুযায়ী কর্মসংস্থান সম্পর্ক, ব্যবসায়িক কেন্দ্রীভবন, মজুরি ও আঞ্চলিক চাহিদা যাচাই করা।",
+    "id": "Memeriksa hubungan kerja menurut divisi CNAE, konsentrasi perusahaan, upah, dan permintaan regional.",
+    "ur": "CNAE ڈویژن کے لحاظ سے ملازمتوں کے روابط، کاروباری ارتکاز، اجرتوں اور علاقائی طلب کا جائزہ لینا۔"
+  },
+  "Acompanhar CP, diversidade do emprego formal, novos negócios, empregos e renda.": {
+    "es": "Monitorear CP, la diversidad del empleo formal, las nuevas empresas, los empleos y los ingresos.",
+    "fr": "Suivre la CP, la diversité de l’emploi formel, les nouvelles entreprises, les emplois et les revenus.",
+    "zh": "跟踪 CP、正式就业多样性、新企业、就业岗位和收入。",
+    "hi": "CP, औपचारिक रोजगार की विविधता, नए व्यवसायों, नौकरियों और आय की निगरानी करें।",
+    "ar": "متابعة CP وتنوع العمالة الرسمية والمشروعات الجديدة والوظائف والدخل.",
+    "bn": "CP, আনুষ্ঠানিক কর্মসংস্থানের বৈচিত্র্য, নতুন ব্যবসা, চাকরি ও আয় পর্যবেক্ষণ করা।",
+    "id": "Memantau CP, keragaman pekerjaan formal, usaha baru, lapangan kerja, dan pendapatan.",
+    "ur": "CP، رسمی روزگار کے تنوع، نئے کاروبار، ملازمتوں اور آمدنی کی نگرانی کرنا۔"
+  },
+  "Desenvolvimento econômico municipal, associações empresariais e parceiros regionais.": {
+    "es": "Autoridades municipales de desarrollo económico, asociaciones empresariales y socios regionales.",
+    "fr": "Services municipaux de développement économique, associations d’entreprises et partenaires régionaux.",
+    "zh": "市镇经济发展部门、商业协会和区域合作伙伴。",
+    "hi": "नगरपालिका आर्थिक विकास प्राधिकरण, व्यापार संघ और क्षेत्रीय साझेदार।",
+    "ar": "هيئات التنمية الاقتصادية البلدية وجمعيات الأعمال والشركاء الإقليميون.",
+    "bn": "পৌর অর্থনৈতিক উন্নয়ন কর্তৃপক্ষ, ব্যবসায়ী সমিতি ও আঞ্চলিক অংশীদার।",
+    "id": "Otoritas pembangunan ekonomi munisipal, asosiasi bisnis, dan mitra regional.",
+    "ur": "بلدیاتی اقتصادی ترقی کے ادارے، کاروباری انجمنیں اور علاقائی شراکت دار۔"
+  },
+  "Não enfraquecer atividades produtivas bem-sucedidas apenas para reduzir a concentração.": {
+    "es": "No debilitar actividades productivas exitosas únicamente para reducir la concentración.",
+    "fr": "Ne pas affaiblir des activités productives performantes dans le seul but de réduire la concentration.",
+    "zh": "不要仅为降低集中度而削弱成功的生产活动。",
+    "hi": "केवल संकेंद्रण कम करने के लिए सफल उत्पादक गतिविधियों को कमजोर न करें।",
+    "ar": "عدم إضعاف الأنشطة الإنتاجية الناجحة لمجرد خفض التركز.",
+    "bn": "শুধু কেন্দ্রীভবন কমানোর জন্য সফল উৎপাদনমূলক কার্যক্রমকে দুর্বল করা উচিত নয়।",
+    "id": "Jangan melemahkan kegiatan produktif yang berhasil hanya untuk mengurangi konsentrasi.",
+    "ur": "محض ارتکاز کم کرنے کے لیے کامیاب پیداواری سرگرمیوں کو کمزور نہ کریں۔"
+  },
+  "Fortalecer a autonomia financeira com justiça tributária": {
+    "es": "Fortalecer la autonomía financiera con justicia tributaria",
+    "fr": "Renforcer l’autonomie financière dans le respect de l’équité fiscale",
+    "zh": "以税收公平为基础加强财政自主权",
+    "hi": "कर न्याय के साथ वित्तीय स्वायत्तता मजबूत करें",
+    "ar": "تعزيز الاستقلال المالي مع العدالة الضريبية",
+    "bn": "কর ন্যায্যতার সঙ্গে আর্থিক স্বায়ত্তশাসন শক্তিশালী করা",
+    "id": "Memperkuat otonomi keuangan dengan keadilan pajak",
+    "ur": "محصولاتی انصاف کے ساتھ مالی خودمختاری کو مضبوط کرنا"
+  },
+  "Revisar cadastros e processos tributários, melhorar atendimento, transparência e conformidade, sem pressupor aumento de alíquotas.": {
+    "es": "Revisar los registros y procesos tributarios, mejorar la atención, la transparencia y el cumplimiento, sin presuponer un aumento de las tasas impositivas.",
+    "fr": "Réexaminer les registres et procédures fiscaux, améliorer le service, la transparence et la conformité, sans présupposer une hausse des taux d’imposition.",
+    "zh": "审查税务登记和流程，改善服务、透明度和合规性，不预设提高税率。",
+    "hi": "कर पंजीकरण और प्रक्रियाओं की समीक्षा करें, सेवा, पारदर्शिता और अनुपालन सुधारें, बिना कर दर बढ़ाने की धारणा के।",
+    "ar": "مراجعة السجلات والإجراءات الضريبية وتحسين الخدمة والشفافية والامتثال، دون افتراض رفع معدلات الضرائب.",
+    "bn": "কর নিবন্ধন ও প্রক্রিয়া পর্যালোচনা করা, সেবা, স্বচ্ছতা ও পরিপালন উন্নত করা, করহার বাড়ানোর পূর্বধারণা ছাড়াই।",
+    "id": "Meninjau daftar dan prosedur perpajakan, meningkatkan pelayanan, transparansi dan kepatuhan, tanpa mengasumsikan kenaikan tarif pajak.",
+    "ur": "محصولاتی رجسٹروں اور طریقہ کار کا جائزہ لینا، خدمات، شفافیت اور تعمیل کو بہتر بنانا، ٹیکس کی شرح میں اضافے کو مفروضہ بنائے بغیر۔"
+  },
+  "Examinar a composição das receitas, a previsibilidade das transferências e alternativas de expansão sustentável da base tributária.": {
+    "es": "Examinar la composición de los ingresos, la previsibilidad de las transferencias y las alternativas de ampliación sostenible de la base tributaria.",
+    "fr": "Examiner la composition des recettes, la prévisibilité des transferts et les possibilités d’élargissement durable de l’assiette fiscale.",
+    "zh": "分析收入构成、转移支付的可预测性以及可持续扩大税基的方案。",
+    "hi": "राजस्व की संरचना, हस्तांतरण की पूर्वानुमेयता और कर आधार के सतत विस्तार के विकल्पों की जाँच करें।",
+    "ar": "دراسة تركيبة الإيرادات وإمكانية التنبؤ بالتحويلات وخيارات توسيع القاعدة الضريبية بصورة مستدامة.",
+    "bn": "রাজস্বের গঠন, হস্তান্তরের পূর্বানুমানযোগ্যতা এবং করভিত্তি টেকসইভাবে সম্প্রসারণের বিকল্প পরীক্ষা করা।",
+    "id": "Mengkaji komposisi penerimaan, keterprediksian transfer, dan alternatif perluasan basis pajak secara berkelanjutan.",
+    "ur": "آمدنی کی ترکیب، منتقلیوں کی پیش گوئی کی صلاحیت اور ٹیکس کی بنیاد میں پائیدار توسیع کے متبادل کا جائزہ لینا۔"
+  },
+  "Conferir receitas correntes e tributárias no Siconfi e nos demonstrativos municipais, capacidade arrecadatória e regras vigentes.": {
+    "es": "Comprobar los ingresos corrientes y tributarios en Siconfi y los estados municipales, la capacidad recaudatoria y las normas vigentes.",
+    "fr": "Vérifier les recettes courantes et fiscales dans Siconfi et les états municipaux, la capacité de recouvrement et les règles en vigueur.",
+    "zh": "核查 Siconfi 和市镇财务报表中的经常性收入和税收收入、征收能力及现行规则。",
+    "hi": "Siconfi और नगरपालिका वित्तीय विवरणों में चालू तथा कर राजस्व, राजस्व जुटाने की क्षमता और लागू नियमों की जाँच करें।",
+    "ar": "التحقق من الإيرادات الجارية والضريبية في Siconfi والبيانات المالية البلدية والقدرة على التحصيل والقواعد السارية.",
+    "bn": "Siconfi ও পৌর আর্থিক বিবরণীতে চলতি ও কর রাজস্ব, রাজস্ব সংগ্রহের সক্ষমতা এবং প্রযোজ্য বিধি যাচাই করা।",
+    "id": "Memeriksa penerimaan berjalan dan pajak di Siconfi serta laporan keuangan munisipal, kapasitas pemungutan, dan aturan berlaku.",
+    "ur": "Siconfi اور بلدیاتی مالی گوشواروں میں جاری اور ٹیکس آمدنی، وصولی کی صلاحیت اور نافذ قواعد کی جانچ کرنا۔"
+  },
+  "Acompanhar RT/RC, arrecadação própria real, custos administrativos, equidade e qualidade dos serviços.": {
+    "es": "Monitorear RT/RC, los ingresos propios reales, los costos administrativos, la equidad y la calidad de los servicios.",
+    "fr": "Suivre RT/RC, les recettes propres en termes réels, les coûts administratifs, l’équité et la qualité des services.",
+    "zh": "跟踪 RT/RC、实际自有收入、行政成本、公平性和服务质量。",
+    "hi": "RT/RC, वास्तविक स्वयं के स्रोतों से राजस्व, प्रशासनिक लागत, समानता और सेवा गुणवत्ता की निगरानी करें।",
+    "ar": "متابعة RT/RC والإيرادات الذاتية الحقيقية والتكاليف الإدارية والإنصاف وجودة الخدمات.",
+    "bn": "RT/RC, প্রকৃত নিজস্ব রাজস্ব, প্রশাসনিক ব্যয়, ন্যায্যতা ও সেবার মান পর্যবেক্ষণ করা।",
+    "id": "Memantau RT/RC, penerimaan sendiri riil, biaya administrasi, keadilan, dan kualitas layanan.",
+    "ur": "RT/RC، حقیقی ذاتی ذرائع آمدنی، انتظامی اخراجات، انصاف اور خدمات کے معیار کی نگرانی کرنا۔"
+  },
+  "Secretaria municipal de Fazenda, controle interno e Legislativo, conforme suas competências.": {
+    "es": "Secretaría municipal de Hacienda, control interno y órgano legislativo, conforme a sus competencias.",
+    "fr": "Service municipal des finances, contrôle interne et organe législatif, selon leurs compétences respectives.",
+    "zh": "市镇财政部门、内部控制机构和立法机关，各按其职责参与。",
+    "hi": "नगरपालिका वित्त विभाग, आंतरिक नियंत्रण और विधायिका, अपनी-अपनी जिम्मेदारियों के अनुसार।",
+    "ar": "إدارة المالية البلدية والرقابة الداخلية والسلطة التشريعية، كل حسب اختصاصاته.",
+    "bn": "পৌর অর্থ বিভাগ, অভ্যন্তরীণ নিয়ন্ত্রণ ও আইনসভা, নিজ নিজ দায়িত্ব অনুযায়ী।",
+    "id": "Dinas keuangan munisipal, pengawasan internal, dan legislatif, sesuai kewenangan masing-masing.",
+    "ur": "بلدیاتی محکمہ خزانہ، داخلی نگرانی اور مقننہ، اپنی متعلقہ ذمہ داریوں کے مطابق۔"
+  },
+  "Transferências são legítimas; não cortar serviços ou rejeitar receitas para melhorar artificialmente a razão.": {
+    "es": "Las transferencias son legítimas; no recortar servicios ni rechazar ingresos para mejorar artificialmente la razón.",
+    "fr": "Les transferts sont légitimes ; ne pas réduire les services ni refuser des recettes pour améliorer artificiellement le ratio.",
+    "zh": "转移支付具有正当性；不要为了人为改善比率而削减服务或拒绝收入。",
+    "hi": "हस्तांतरण वैध हैं; अनुपात को कृत्रिम रूप से सुधारने के लिए सेवाएँ न काटें या राजस्व अस्वीकार न करें।",
+    "ar": "التحويلات مشروعة؛ لا تخفض الخدمات أو ترفض الإيرادات لتحسين النسبة بصورة مصطنعة.",
+    "bn": "হস্তান্তর বৈধ; কৃত্রিমভাবে অনুপাত উন্নত করার জন্য সেবা কমানো বা রাজস্ব প্রত্যাখ্যান করা উচিত নয়।",
+    "id": "Transfer adalah sah; jangan mengurangi layanan atau menolak penerimaan untuk memperbaiki rasio secara artifisial.",
+    "ur": "منتقلیاں جائز ہیں؛ تناسب کو مصنوعی طور پر بہتر بنانے کے لیے خدمات کم نہ کریں یا آمدنی مسترد نہ کریں۔"
+  }
+});
