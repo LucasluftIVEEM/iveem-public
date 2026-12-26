@@ -10065,3 +10065,710 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "ur": "منتخب سلسلے کی حدود"
   }
 });
+
+
+// Reviewed localized query aliases from defense questions B51–B70.
+Object.assign(window.IVEEM_NATIVE_I18N,{
+  "exportar pode proteger": [
+    "exporting can protect",
+    "exportar pode proteger"
+  ],
+  "exportacao e resiliencia": [
+    "exports and resilience",
+    "exportação e resiliência"
+  ],
+  "limites da sofisticacao setorial": [
+    "limits of sectoral sophistication",
+    "limites da sofisticação sectorial"
+  ],
+  "bsof mede inovacao": [
+    "does BSOF measure innovation",
+    "BSOF mede inovação"
+  ],
+  "por que incluir dext": [
+    "why include DEXT",
+    "porque incluir DEXT"
+  ],
+  "justificativa da dext": [
+    "justification for DEXT",
+    "justificação da DEXT"
+  ],
+  "por que manter quatro dimensoes se cp": [
+    "why keep four dimensions if CP",
+    "porque manter quatro dimensões se CP"
+  ],
+  "cp explica validacao externa": [
+    "CP explains external validation",
+    "CP explica validação externa"
+  ],
+  "matriz queen": [
+    "Queen matrix",
+    "matriz Queen"
+  ],
+  "vizinhanca queen": [
+    "Queen neighborhood",
+    "vizinhança Queen"
+  ],
+  "interpolacoes fiscais": [
+    "fiscal interpolations",
+    "interpolações fiscais"
+  ],
+  "20 interpolacoes fiscais": [
+    "20 fiscal interpolations",
+    "20 interpolações fiscais"
+  ],
+  "As 20 interpolações fiscais podem determinar os resultados?": [
+    "Can the 20 fiscal interpolations determine the results?",
+    "Podem as 20 interpolações fiscais determinar os resultados?"
+  ],
+  "guaratuba 2023 sem iveem": [
+    "Guaratuba 2023 without IVEEM",
+    "Guaratuba 2023 sem IVEEM"
+  ],
+  "dado ausente guaratuba": [
+    "missing data Guaratuba",
+    "dado em falta Guaratuba"
+  ],
+  "Por que Guaratuba não tem IVEEM em 2023?": [
+    "Why does Guaratuba not have IVEEM in 2023?",
+    "Porque não tem Guaratuba IVEEM em 2023?"
+  ],
+  "dependencia espacial e inferencia": [
+    "spatial dependence and inference",
+    "dependência espacial e inferência"
+  ],
+  "erros padrao agrupados": [
+    "clustered standard errors",
+    "erros-padrão agrupados"
+  ],
+  "wild cluster bootstrap": [
+    "wild cluster bootstrap",
+    "wild cluster bootstrap"
+  ],
+  "odds ratio": [
+    "odds ratio",
+    "odds ratio"
+  ],
+  "razao de chances": [
+    "ratio of odds",
+    "rácio de chances"
+  ],
+  "interpretar odds ratio": [
+    "interpret odds ratio",
+    "interpretar odds ratio"
+  ],
+  "Por que interpretar a razão de chances para um aumento de 0,1 ponto no IVEEM se 0,1 é grande em relação à dispersão efetivamente observada?": [
+    "Why interpret the odds ratio for a 0.1-point increase in IVEEM if 0.1 is large relative to the actual observed dispersion?",
+    "Porque interpretar o rácio de chances para um aumento de 0,1 ponto no IVEEM se 0,1 é elevado face à dispersão efectivamente observada?"
+  ],
+  "selecao de especificacoes": [
+    "specification selection",
+    "selecção de especificações"
+  ],
+  "logits posteriores": [
+    "later logit models",
+    "modelos logit posteriores"
+  ],
+  "refutar o iveem": [
+    "refute IVEEM",
+    "refutar o IVEEM"
+  ],
+  "o que falsificaria o indice": [
+    "what would falsify the index",
+    "o que falsificaria o índice"
+  ],
+  "limites bem estar": [
+    "well-being limitations",
+    "limites do bem-estar"
+  ],
+  "iveem mede bem estar": [
+    "does IVEEM measure well-being",
+    "IVEEM mede bem-estar"
+  ],
+  "iexp valores extremos": [
+    "IEXP extreme values",
+    "IEXP valores extremos"
+  ],
+  "min max paranagua": [
+    "min-max Paranaguá",
+    "min-max Paranaguá"
+  ],
+  "winsorizacao iexp": [
+    "IEXP winsorization",
+    "winsorização IEXP"
+  ],
+  "A normalização min-max da intensidade exportadora não fica dominada por valores extremos, como Paranaguá?": [
+    "Isn't min-max normalization of export intensity dominated by extreme values such as Paranaguá?",
+    "A normalização min-max da intensidade exportadora não fica dominada por valores extremos, como Paranaguá?"
+  ],
+  "por que manter iexp": [
+    "why retain IEXP",
+    "porque manter IEXP"
+  ],
+  "iexp contribui pouco": [
+    "IEXP contributes little",
+    "IEXP contribui pouco"
+  ],
+  "Se a IEXP contribui pouco empiricamente para o índice, por que mantê-la?": [
+    "If IEXP contributes little empirically to the index, why retain it?",
+    "Se a IEXP contribui pouco empiricamente para o índice, porque a manter?"
+  ],
+  "excluir divisao 84": [
+    "exclude division 84",
+    "excluir divisão 84"
+  ],
+  "cnae 84": [
+    "CNAE 84",
+    "CNAE 84"
+  ],
+  "incluir divisao 52": [
+    "include division 52",
+    "incluir divisão 52"
+  ],
+  "cnae 52": [
+    "CNAE 52",
+    "CNAE 52"
+  ],
+  "transporte e armazenagem": [
+    "transport and warehousing",
+    "transporte e armazenagem"
+  ],
+  "semente lisa": [
+    "LISA seed",
+    "semente LISA"
+  ],
+  "lisa sementes": [
+    "LISA random seeds",
+    "LISA sementes"
+  ],
+  "As contagens de municípios significativos no LISA dependem da semente das permutações?": [
+    "Do counts of significant municipalities in LISA depend on the permutation seed?",
+    "Dependem as contagens de municípios significativos no LISA da semente das permutações?"
+  ],
+  "moran global e lisa": [
+    "Global Moran and LISA",
+    "Moran Global e LISA"
+  ],
+  "clusters locais com moran global zero": [
+    "local clusters with zero Global Moran",
+    "clusters locais com Moran Global zero"
+  ],
+  "como construir indice risco retorno": [
+    "how to construct a risk-return index",
+    "como construir índice risco-retorno"
+  ],
+  "indice municipal risco retorno": [
+    "municipal risk-return index",
+    "índice municipal risco-retorno"
+  ],
+  "iveem e carteira de investimentos": [
+    "IVEEM and investment portfolio",
+    "IVEEM e carteira de investimentos"
+  ],
+  "iveem e indice de risco retorno": [
+    "IVEEM and risk-return index",
+    "IVEEM e índice de risco-retorno"
+  ]
+});
+Object.assign(window.IVEEM_NATIVE_EXTRA,{
+  "exportar pode proteger": {
+    "es": "exportar puede proteger",
+    "fr": "exporter peut protéger",
+    "zh": "出口可以提供保护",
+    "hi": "निर्यात सुरक्षा दे सकता है",
+    "ar": "التصدير قد يحمي",
+    "bn": "রপ্তানি সুরক্ষা দিতে পারে",
+    "id": "ekspor dapat melindungi",
+    "ur": "برآمدات تحفظ دے سکتی ہیں"
+  },
+  "exportacao e resiliencia": {
+    "es": "exportación y resiliencia",
+    "fr": "exportations et résilience",
+    "zh": "出口与韧性",
+    "hi": "निर्यात और आर्थिक लचीलापन",
+    "ar": "التصدير والصمود",
+    "bn": "রপ্তানি ও অভিঘাত সহনক্ষমতা",
+    "id": "ekspor dan ketahanan",
+    "ur": "برآمدات اور معاشی لچک"
+  },
+  "limites da sofisticacao setorial": {
+    "es": "límites de la sofisticación sectorial",
+    "fr": "limites de la sophistication sectorielle",
+    "zh": "行业复杂程度的局限",
+    "hi": "क्षेत्रीय परिष्करण की सीमाएँ",
+    "ar": "حدود التطور القطاعي",
+    "bn": "খাতের পরিশীলনের সীমাবদ্ধতা",
+    "id": "batas kecanggihan sektoral",
+    "ur": "شعبہ وار نفاست کی حدود"
+  },
+  "bsof mede inovacao": {
+    "es": "BSOF mide innovación",
+    "fr": "BSOF mesure-t-il l’innovation",
+    "zh": "BSOF衡量创新吗",
+    "hi": "क्या BSOF नवाचार मापता है",
+    "ar": "هل يقيس BSOF الابتكار",
+    "bn": "BSOF কি উদ্ভাবন মাপে",
+    "id": "apakah BSOF mengukur inovasi",
+    "ur": "کیا BSOF اختراع ناپتا ہے"
+  },
+  "por que incluir dext": {
+    "es": "por qué incluir DEXT",
+    "fr": "pourquoi inclure DEXT",
+    "zh": "为何纳入DEXT",
+    "hi": "DEXT क्यों शामिल करें",
+    "ar": "لماذا إدراج DEXT",
+    "bn": "DEXT কেন অন্তর্ভুক্ত",
+    "id": "mengapa memasukkan DEXT",
+    "ur": "DEXT کیوں شامل کریں"
+  },
+  "justificativa da dext": {
+    "es": "justificación de DEXT",
+    "fr": "justification du DEXT",
+    "zh": "DEXT的依据",
+    "hi": "DEXT का औचित्य",
+    "ar": "مبرر DEXT",
+    "bn": "DEXT-এর যৌক্তিকতা",
+    "id": "alasan DEXT",
+    "ur": "DEXT کا جواز"
+  },
+  "por que manter quatro dimensoes se cp": {
+    "es": "por qué mantener cuatro dimensiones si CP",
+    "fr": "pourquoi conserver quatre dimensions si CP",
+    "zh": "既有CP为何保留四个维度",
+    "hi": "CP होने पर चार आयाम क्यों रखें",
+    "ar": "لماذا الإبقاء على أربعة أبعاد مع CP",
+    "bn": "CP থাকলে চার মাত্রা কেন রাখা",
+    "id": "mengapa mempertahankan empat dimensi jika CP",
+    "ur": "CP کے ہوتے چار ابعاد کیوں رکھیں"
+  },
+  "cp explica validacao externa": {
+    "es": "CP explica validación externa",
+    "fr": "CP explique la validation externe",
+    "zh": "CP解释外部验证",
+    "hi": "CP बाहरी सत्यापन समझाता है",
+    "ar": "CP يفسر التحقق الخارجي",
+    "bn": "CP বাহ্যিক যাচাই ব্যাখ্যা করে",
+    "id": "CP menjelaskan validasi eksternal",
+    "ur": "CP بیرونی توثیق واضح کرتا ہے"
+  },
+  "matriz queen": {
+    "es": "matriz Queen",
+    "fr": "matrice Queen",
+    "zh": "Queen矩阵",
+    "hi": "Queen मैट्रिक्स",
+    "ar": "مصفوفة Queen",
+    "bn": "Queen ম্যাট্রিক্স",
+    "id": "matriks Queen",
+    "ur": "Queen میٹرکس"
+  },
+  "vizinhanca queen": {
+    "es": "vecindad Queen",
+    "fr": "voisinage Queen",
+    "zh": "Queen邻接",
+    "hi": "Queen पड़ोस",
+    "ar": "جوار Queen",
+    "bn": "Queen প্রতিবেশ",
+    "id": "ketetanggaan Queen",
+    "ur": "Queen ہمسائیگی"
+  },
+  "interpolacoes fiscais": {
+    "es": "interpolaciones fiscales",
+    "fr": "interpolations budgétaires",
+    "zh": "财政数据插值",
+    "hi": "राजकोषीय अंतर्वेशन",
+    "ar": "استيفاء البيانات المالية",
+    "bn": "রাজস্ব উপাত্তের ইন্টারপোলেশন",
+    "id": "interpolasi fiskal",
+    "ur": "مالیاتی انٹرپولیشن"
+  },
+  "20 interpolacoes fiscais": {
+    "es": "20 interpolaciones fiscales",
+    "fr": "20 interpolations budgétaires",
+    "zh": "20次财政数据插值",
+    "hi": "20 राजकोषीय अंतर्वेशन",
+    "ar": "20 عملية استيفاء مالي",
+    "bn": "20টি রাজস্ব ইন্টারপোলেশন",
+    "id": "20 interpolasi fiskal",
+    "ur": "20 مالیاتی انٹرپولیشن"
+  },
+  "As 20 interpolações fiscais podem determinar os resultados?": {
+    "es": "¿Pueden las 20 interpolaciones fiscales determinar los resultados?",
+    "fr": "Les 20 interpolations budgétaires peuvent-elles déterminer les résultats ?",
+    "zh": "20次财政数据插值能决定结果吗？",
+    "hi": "क्या 20 राजकोषीय अंतर्वेशन परिणाम तय कर सकते हैं?",
+    "ar": "هل يمكن لعمليات الاستيفاء المالي الـ20 تحديد النتائج؟",
+    "bn": "20টি রাজস্ব ইন্টারপোলেশন কি ফল নির্ধারণ করতে পারে?",
+    "id": "Dapatkah 20 interpolasi fiskal menentukan hasil?",
+    "ur": "کیا 20 مالیاتی انٹرپولیشن نتائج کا تعین کر سکتی ہیں؟"
+  },
+  "guaratuba 2023 sem iveem": {
+    "es": "Guaratuba 2023 sin IVEEM",
+    "fr": "Guaratuba 2023 sans IVEEM",
+    "zh": "Guaratuba 2023年没有IVEEM",
+    "hi": "Guaratuba 2023 में IVEEM नहीं",
+    "ar": "Guaratuba 2023 بدون IVEEM",
+    "bn": "Guaratuba 2023-এ IVEEM নেই",
+    "id": "Guaratuba 2023 tanpa IVEEM",
+    "ur": "Guaratuba 2023 میں IVEEM نہیں"
+  },
+  "dado ausente guaratuba": {
+    "es": "dato ausente Guaratuba",
+    "fr": "données manquantes Guaratuba",
+    "zh": "Guaratuba缺失数据",
+    "hi": "Guaratuba अनुपलब्ध डेटा",
+    "ar": "بيانات مفقودة Guaratuba",
+    "bn": "Guaratuba অনুপস্থিত উপাত্ত",
+    "id": "data hilang Guaratuba",
+    "ur": "Guaratuba گم شدہ ڈیٹا"
+  },
+  "Por que Guaratuba não tem IVEEM em 2023?": {
+    "es": "¿Por qué Guaratuba no tiene IVEEM en 2023?",
+    "fr": "Pourquoi Guaratuba n’a-t-elle pas d’IVEEM en 2023 ?",
+    "zh": "为什么Guaratuba在2023年没有IVEEM？",
+    "hi": "Guaratuba का 2023 में IVEEM क्यों नहीं है?",
+    "ar": "لماذا لا يوجد IVEEM في Guaratuba في 2023؟",
+    "bn": "2023 সালে Guaratuba-র IVEEM নেই কেন?",
+    "id": "Mengapa Guaratuba tidak memiliki IVEEM pada 2023?",
+    "ur": "Guaratuba کا 2023 میں IVEEM کیوں نہیں ہے؟"
+  },
+  "dependencia espacial e inferencia": {
+    "es": "dependencia espacial e inferencia",
+    "fr": "dépendance spatiale et inférence",
+    "zh": "空间依赖与推断",
+    "hi": "स्थानिक निर्भरता और अनुमान",
+    "ar": "الاعتماد المكاني والاستدلال",
+    "bn": "স্থানিক নির্ভরতা ও অনুমিতি",
+    "id": "dependensi spasial dan inferensi",
+    "ur": "مکانی انحصار اور استنباط"
+  },
+  "erros padrao agrupados": {
+    "es": "errores estándar agrupados",
+    "fr": "erreurs-types groupées",
+    "zh": "聚类标准误",
+    "hi": "समूहित मानक त्रुटियाँ",
+    "ar": "الأخطاء المعيارية العنقودية",
+    "bn": "গুচ্ছভিত্তিক মানক ত্রুটি",
+    "id": "galat baku berkelompok",
+    "ur": "گروہی معیاری خطائیں"
+  },
+  "wild cluster bootstrap": {
+    "es": "bootstrap wild por conglomerados",
+    "fr": "bootstrap wild par grappes",
+    "zh": "野生聚类bootstrap",
+    "hi": "वाइल्ड क्लस्टर bootstrap",
+    "ar": "bootstrap العنقودي الجامح",
+    "bn": "ওয়াইল্ড ক্লাস্টার bootstrap",
+    "id": "wild cluster bootstrap",
+    "ur": "وائلڈ کلسٹر bootstrap"
+  },
+  "odds ratio": {
+    "es": "odds ratio",
+    "fr": "odds ratio",
+    "zh": "优势比",
+    "hi": "ऑड्स अनुपात",
+    "ar": "نسبة الأرجحية",
+    "bn": "অডস অনুপাত",
+    "id": "odds ratio",
+    "ur": "اوڈز ریشو"
+  },
+  "razao de chances": {
+    "es": "razón de momios",
+    "fr": "rapport de cotes",
+    "zh": "优势之比",
+    "hi": "संभावना की ऑड्स का अनुपात",
+    "ar": "نسبة الأرجحيات",
+    "bn": "অডসের অনুপাত",
+    "id": "rasio peluang",
+    "ur": "امکانات کے اوڈز کا تناسب"
+  },
+  "interpretar odds ratio": {
+    "es": "interpretar odds ratio",
+    "fr": "interpréter l’odds ratio",
+    "zh": "解释优势比",
+    "hi": "ऑड्स अनुपात की व्याख्या",
+    "ar": "تفسير نسبة الأرجحية",
+    "bn": "অডস অনুপাত ব্যাখ্যা",
+    "id": "menafsirkan odds ratio",
+    "ur": "اوڈز ریشو کی تشریح"
+  },
+  "Por que interpretar a razão de chances para um aumento de 0,1 ponto no IVEEM se 0,1 é grande em relação à dispersão efetivamente observada?": {
+    "es": "¿Por qué interpretar la razón de momios para un aumento de 0,1 puntos en IVEEM si 0,1 es grande respecto a la dispersión efectivamente observada?",
+    "fr": "Pourquoi interpréter le rapport de cotes pour une hausse de 0,1 point de l’IVEEM si 0,1 est élevé par rapport à la dispersion effectivement observée ?",
+    "zh": "若0.1相对于实际观察到的离散程度较大，为何解释IVEEM增加0.1点的优势比？",
+    "hi": "वास्तव में देखे गए बिखराव की तुलना में 0.1 बड़ा है तो IVEEM में 0.1 अंक की वृद्धि के लिए ऑड्स अनुपात की व्याख्या क्यों?",
+    "ar": "لماذا تفسير نسبة الأرجحية لزيادة 0.1 نقطة في IVEEM إذا كانت 0.1 كبيرة قياساً بالتشتت المرصود فعلياً؟",
+    "bn": "বাস্তবে পর্যবেক্ষিত বিচ্ছুরণের তুলনায় 0.1 বড় হলে IVEEM-এর 0.1 পয়েন্ট বৃদ্ধির অডস অনুপাত ব্যাখ্যা কেন?",
+    "id": "Mengapa menafsirkan odds ratio untuk kenaikan 0,1 poin IVEEM jika 0,1 besar dibandingkan dispersi yang benar-benar teramati?",
+    "ur": "حقیقتاً مشاہدہ شدہ پھیلاؤ کے لحاظ سے 0.1 بڑا ہے تو IVEEM میں 0.1 پوائنٹ اضافے کے اوڈز ریشو کی تشریح کیوں؟"
+  },
+  "selecao de especificacoes": {
+    "es": "selección de especificaciones",
+    "fr": "sélection des spécifications",
+    "zh": "模型设定筛选",
+    "hi": "विनिर्देश चयन",
+    "ar": "انتقاء المواصفات",
+    "bn": "মডেল নির্দিষ্টকরণ বাছাই",
+    "id": "pemilihan spesifikasi",
+    "ur": "مواصفات کا انتخاب"
+  },
+  "logits posteriores": {
+    "es": "logits posteriores",
+    "fr": "modèles logit ultérieurs",
+    "zh": "后续logit模型",
+    "hi": "बाद के logit मॉडल",
+    "ar": "نماذج logit اللاحقة",
+    "bn": "পরবর্তী logit মডেল",
+    "id": "model logit berikutnya",
+    "ur": "بعد کے logit ماڈل"
+  },
+  "refutar o iveem": {
+    "es": "refutar el IVEEM",
+    "fr": "réfuter l’IVEEM",
+    "zh": "反驳IVEEM",
+    "hi": "IVEEM का खंडन",
+    "ar": "دحض IVEEM",
+    "bn": "IVEEM খণ্ডন",
+    "id": "membantah IVEEM",
+    "ur": "IVEEM کی تردید"
+  },
+  "o que falsificaria o indice": {
+    "es": "qué falsaría el índice",
+    "fr": "qu’est-ce qui falsifierait l’indice",
+    "zh": "什么能证伪该指数",
+    "hi": "सूचकांक को क्या गलत सिद्ध करेगा",
+    "ar": "ما الذي قد يفند المؤشر",
+    "bn": "কী সূচকটি খণ্ডন করবে",
+    "id": "apa yang dapat memfalsifikasi indeks",
+    "ur": "اشاریے کو کیا غلط ثابت کرے گا"
+  },
+  "limites bem estar": {
+    "es": "límites del bienestar",
+    "fr": "limites concernant le bien-être",
+    "zh": "福祉衡量的局限",
+    "hi": "कल्याण की सीमाएँ",
+    "ar": "حدود قياس الرفاه",
+    "bn": "কল্যাণের সীমাবদ্ধতা",
+    "id": "batas kesejahteraan",
+    "ur": "فلاح کی پیمائش کی حدود"
+  },
+  "iveem mede bem estar": {
+    "es": "IVEEM mide bienestar",
+    "fr": "l’IVEEM mesure-t-il le bien-être",
+    "zh": "IVEEM衡量福祉吗",
+    "hi": "क्या IVEEM कल्याण मापता है",
+    "ar": "هل يقيس IVEEM الرفاه",
+    "bn": "IVEEM কি কল্যাণ মাপে",
+    "id": "apakah IVEEM mengukur kesejahteraan",
+    "ur": "کیا IVEEM فلاح ناپتا ہے"
+  },
+  "iexp valores extremos": {
+    "es": "IEXP valores extremos",
+    "fr": "valeurs extrêmes IEXP",
+    "zh": "IEXP极端值",
+    "hi": "IEXP चरम मान",
+    "ar": "قيم IEXP المتطرفة",
+    "bn": "IEXP চরম মান",
+    "id": "nilai ekstrem IEXP",
+    "ur": "IEXP انتہائی اقدار"
+  },
+  "min max paranagua": {
+    "es": "min-max Paranaguá",
+    "fr": "min-max Paranaguá",
+    "zh": "Paranaguá最小最大标准化",
+    "hi": "min-max Paranaguá",
+    "ar": "min-max Paranaguá",
+    "bn": "min-max Paranaguá",
+    "id": "min-max Paranaguá",
+    "ur": "min-max Paranaguá"
+  },
+  "winsorizacao iexp": {
+    "es": "winsorización IEXP",
+    "fr": "winsorisation IEXP",
+    "zh": "IEXP缩尾处理",
+    "hi": "IEXP विंसरीकरण",
+    "ar": "تقليص قيم IEXP المتطرفة بطريقة وينسور",
+    "bn": "IEXP উইনসরাইজেশন",
+    "id": "winsorisasi IEXP",
+    "ur": "IEXP ونسرائزیشن"
+  },
+  "A normalização min-max da intensidade exportadora não fica dominada por valores extremos, como Paranaguá?": {
+    "es": "¿No está dominada la normalización min-max de la intensidad exportadora por valores extremos como Paranaguá?",
+    "fr": "La normalisation min-max de l’intensité des exportations n’est-elle pas dominée par des valeurs extrêmes comme Paranaguá ?",
+    "zh": "出口强度的最小-最大标准化是否受到Paranaguá等极端值支配？",
+    "hi": "क्या निर्यात तीव्रता का min-max सामान्यीकरण Paranaguá जैसे चरम मानों से प्रभावित नहीं होता?",
+    "ar": "ألا تهيمن القيم المتطرفة مثل Paranaguá على تطبيع كثافة التصدير بطريقة min-max؟",
+    "bn": "Paranaguá-র মতো চরম মান কি রপ্তানি তীব্রতার min-max স্বাভাবিকীকরণকে নিয়ন্ত্রণ করে না?",
+    "id": "Bukankah normalisasi min-max intensitas ekspor didominasi nilai ekstrem seperti Paranaguá?",
+    "ur": "کیا برآمدی شدت کی min-max نارملائزیشن پر Paranaguá جیسی انتہائی اقدار غالب نہیں آتیں؟"
+  },
+  "por que manter iexp": {
+    "es": "por qué mantener IEXP",
+    "fr": "pourquoi conserver IEXP",
+    "zh": "为何保留IEXP",
+    "hi": "IEXP क्यों रखें",
+    "ar": "لماذا الاحتفاظ بـ IEXP",
+    "bn": "IEXP কেন রাখা",
+    "id": "mengapa mempertahankan IEXP",
+    "ur": "IEXP کیوں برقرار رکھیں"
+  },
+  "iexp contribui pouco": {
+    "es": "IEXP contribuye poco",
+    "fr": "IEXP contribue peu",
+    "zh": "IEXP贡献较小",
+    "hi": "IEXP का योगदान कम है",
+    "ar": "مساهمة IEXP محدودة",
+    "bn": "IEXP-এর অবদান কম",
+    "id": "kontribusi IEXP kecil",
+    "ur": "IEXP کا حصہ کم ہے"
+  },
+  "Se a IEXP contribui pouco empiricamente para o índice, por que mantê-la?": {
+    "es": "Si IEXP contribuye poco empíricamente al índice, ¿por qué mantenerla?",
+    "fr": "Si l’IEXP contribue peu empiriquement à l’indice, pourquoi la conserver ?",
+    "zh": "如果IEXP对指数的实证贡献较小，为何保留它？",
+    "hi": "यदि IEXP का सूचकांक में अनुभवजन्य योगदान छोटा है तो इसे क्यों रखें?",
+    "ar": "إذا كانت مساهمة IEXP التجريبية في المؤشر محدودة فلماذا نحتفظ بها؟",
+    "bn": "সূচকে IEXP-এর বাস্তব অবদান কম হলে কেন তা রাখা হবে?",
+    "id": "Jika kontribusi empiris IEXP pada indeks kecil, mengapa mempertahankannya?",
+    "ur": "اگر اشاریے میں IEXP کا تجرباتی حصہ کم ہے تو اسے کیوں برقرار رکھا جائے؟"
+  },
+  "excluir divisao 84": {
+    "es": "excluir división 84",
+    "fr": "exclure la division 84",
+    "zh": "排除第84类",
+    "hi": "प्रभाग 84 हटाना",
+    "ar": "استبعاد القسم 84",
+    "bn": "বিভাগ 84 বাদ",
+    "id": "mengecualikan divisi 84",
+    "ur": "ڈویژن 84 خارج کرنا"
+  },
+  "cnae 84": {
+    "es": "CNAE 84",
+    "fr": "CNAE 84",
+    "zh": "CNAE 84",
+    "hi": "CNAE 84",
+    "ar": "CNAE 84",
+    "bn": "CNAE 84",
+    "id": "CNAE 84",
+    "ur": "CNAE 84"
+  },
+  "incluir divisao 52": {
+    "es": "incluir división 52",
+    "fr": "inclure la division 52",
+    "zh": "纳入第52类",
+    "hi": "प्रभाग 52 शामिल करना",
+    "ar": "إدراج القسم 52",
+    "bn": "বিভাগ 52 অন্তর্ভুক্ত",
+    "id": "memasukkan divisi 52",
+    "ur": "ڈویژن 52 شامل کرنا"
+  },
+  "cnae 52": {
+    "es": "CNAE 52",
+    "fr": "CNAE 52",
+    "zh": "CNAE 52",
+    "hi": "CNAE 52",
+    "ar": "CNAE 52",
+    "bn": "CNAE 52",
+    "id": "CNAE 52",
+    "ur": "CNAE 52"
+  },
+  "transporte e armazenagem": {
+    "es": "transporte y almacenamiento",
+    "fr": "transport et entreposage",
+    "zh": "运输与仓储",
+    "hi": "परिवहन और भंडारण",
+    "ar": "النقل والتخزين",
+    "bn": "পরিবহন ও গুদামজাতকরণ",
+    "id": "transportasi dan pergudangan",
+    "ur": "نقل و حمل اور گودام داری"
+  },
+  "semente lisa": {
+    "es": "semilla LISA",
+    "fr": "graine LISA",
+    "zh": "LISA随机种子",
+    "hi": "LISA सीड",
+    "ar": "بذرة LISA",
+    "bn": "LISA সিড",
+    "id": "seed LISA",
+    "ur": "LISA سیڈ"
+  },
+  "lisa sementes": {
+    "es": "LISA semillas",
+    "fr": "LISA graines aléatoires",
+    "zh": "LISA随机种子设置",
+    "hi": "LISA यादृच्छिक सीड",
+    "ar": "بذور LISA العشوائية",
+    "bn": "LISA র‌্যান্ডম সিড",
+    "id": "seed acak LISA",
+    "ur": "LISA کے بے ترتیب سیڈ"
+  },
+  "As contagens de municípios significativos no LISA dependem da semente das permutações?": {
+    "es": "¿Dependen los recuentos de municipios significativos en LISA de la semilla de las permutaciones?",
+    "fr": "Les décomptes de communes significatives dans le LISA dépendent-ils de la graine des permutations ?",
+    "zh": "LISA中显著市镇的计数是否取决于置换随机种子？",
+    "hi": "क्या LISA में सार्थक नगरपालिकाओं की गिनती क्रमपरिवर्तन सीड पर निर्भर है?",
+    "ar": "هل يعتمد عدد البلديات الدالة إحصائياً في LISA على بذرة التبديلات؟",
+    "bn": "LISA-তে তাৎপর্যপূর্ণ পৌরসভার সংখ্যা কি পারমিউটেশনের সিডনির্ভর?",
+    "id": "Apakah jumlah munisipalitas signifikan pada LISA bergantung pada seed permutasi?",
+    "ur": "کیا LISA میں معنی خیز بلدیات کی تعداد ترتیب بدلنے کے سیڈ پر منحصر ہے؟"
+  },
+  "moran global e lisa": {
+    "es": "Moran global y LISA",
+    "fr": "Moran global et LISA",
+    "zh": "全局Moran与LISA",
+    "hi": "वैश्विक Moran और LISA",
+    "ar": "Moran العالمي وLISA",
+    "bn": "Global Moran ও LISA",
+    "id": "Moran Global dan LISA",
+    "ur": "Global Moran اور LISA"
+  },
+  "clusters locais com moran global zero": {
+    "es": "conglomerados locales con Moran global cero",
+    "fr": "regroupements locaux avec Moran global nul",
+    "zh": "全局Moran为零时的局部聚类",
+    "hi": "शून्य वैश्विक Moran के साथ स्थानीय क्लस्टर",
+    "ar": "تجمعات محلية مع Moran عالمي صفري",
+    "bn": "Global Moran শূন্য হলে স্থানীয় গুচ্ছ",
+    "id": "klaster lokal dengan Moran Global nol",
+    "ur": "صفر Global Moran کے ساتھ مقامی کلسٹر"
+  },
+  "como construir indice risco retorno": {
+    "es": "cómo construir un índice riesgo-rendimiento",
+    "fr": "comment construire un indice risque-rendement",
+    "zh": "如何构建风险收益指数",
+    "hi": "जोखिम-प्रतिफल सूचकांक कैसे बनाएँ",
+    "ar": "كيفية بناء مؤشر المخاطر والعائد",
+    "bn": "ঝুঁকি-রিটার্ন সূচক কীভাবে তৈরি",
+    "id": "cara membangun indeks risiko-imbal hasil",
+    "ur": "خطرہ و منافع کا اشاریہ کیسے بنائیں"
+  },
+  "indice municipal risco retorno": {
+    "es": "índice municipal riesgo-rendimiento",
+    "fr": "indice municipal risque-rendement",
+    "zh": "市镇风险收益指数",
+    "hi": "नगरपालिका जोखिम-प्रतिफल सूचकांक",
+    "ar": "مؤشر بلدي للمخاطر والعائد",
+    "bn": "পৌরসভাভিত্তিক ঝুঁকি-রিটার্ন সূচক",
+    "id": "indeks risiko-imbal hasil munisipal",
+    "ur": "بلدیاتی خطرہ و منافع کا اشاریہ"
+  },
+  "iveem e carteira de investimentos": {
+    "es": "IVEEM y cartera de inversiones",
+    "fr": "IVEEM et portefeuille d’investissement",
+    "zh": "IVEEM与投资组合",
+    "hi": "IVEEM और निवेश पोर्टफोलियो",
+    "ar": "IVEEM والمحفظة الاستثمارية",
+    "bn": "IVEEM ও বিনিয়োগ পোর্টফোলিও",
+    "id": "IVEEM dan portofolio investasi",
+    "ur": "IVEEM اور سرمایہ کاری پورٹ فولیو"
+  },
+  "iveem e indice de risco retorno": {
+    "es": "IVEEM e índice de riesgo-rendimiento",
+    "fr": "IVEEM et indice risque-rendement",
+    "zh": "IVEEM与风险收益指数",
+    "hi": "IVEEM और जोखिम-प्रतिफल सूचकांक",
+    "ar": "IVEEM ومؤشر المخاطر والعائد",
+    "bn": "IVEEM ও ঝুঁকি-রিটার্ন সূচক",
+    "id": "IVEEM dan indeks risiko-imbal hasil",
+    "ur": "IVEEM اور خطرہ و منافع کا اشاریہ"
+  }
+});
