@@ -12427,3 +12427,682 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
     }
   }
 });
+
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "B71": {
+    "pt-PT": {
+      "q": "O IVEEM nasceu da observação de um fenómeno ou de uma ideia que procurámos confirmar?",
+      "a": "O trabalho foi desenvolvido como proposta de medida, apoiada em ideias económicas e depois confrontada com dados. Não é correcto dizer que as quatro dimensões surgiram automaticamente de um teste estatístico. A cronologia detalhada do surgimento da ideia não está totalmente documentada.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 71"
+    },
+    "en-US": {
+      "q": "Did IVEEM arise from observing a phenomenon or from an idea we sought to confirm?",
+      "a": "The work was developed as a proposed measure, grounded in economic ideas and subsequently confronted with data. The four dimensions did not emerge automatically from a statistical test. The detailed chronology of the idea's emergence is not fully documented.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 71"
+    },
+    "es": {
+      "q": "¿Nació el IVEEM de observar un fenómeno o de una idea que buscamos confirmar?",
+      "a": "El trabajo se desarrolló como propuesta de medida, apoyada en ideas económicas y luego confrontada con datos. Las cuatro dimensiones no surgieron automáticamente de una prueba estadística. La cronología detallada del origen de la idea no está plenamente documentada.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 71"
+    },
+    "fr": {
+      "q": "L’IVEEM est-il né de l’observation d’un phénomène ou d’une idée que nous cherchions à confirmer ?",
+      "a": "Le travail a été développé comme proposition de mesure, fondée sur des idées économiques puis confrontée aux données. Les quatre dimensions ne sont pas issues automatiquement d’un test statistique. La chronologie détaillée de l’émergence de l’idée n’est pas entièrement documentée.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 71"
+    },
+    "zh": {
+      "q": "IVEEM源于对现象的观察，还是源于我们试图证实的想法？",
+      "a": "该研究提出一个以经济学思想为基础、随后用数据检验的度量方案。四个维度并非由统计检验自动生成。关于构想形成的详细时间线尚未得到完整记录。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题71"
+    },
+    "hi": {
+      "q": "क्या IVEEM किसी घटना के अवलोकन से बना या किसी विचार से जिसे हम पुष्ट करना चाहते थे?",
+      "a": "यह कार्य आर्थिक विचारों पर आधारित मापन प्रस्ताव था, जिसे बाद में डेटा से परखा गया। चार आयाम किसी सांख्यिकीय परीक्षण से स्वतः नहीं निकले। विचार के उद्भव का विस्तृत कालक्रम पूरी तरह दस्तावेजीकृत नहीं है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 71"
+    },
+    "ar": {
+      "q": "هل نشأ IVEEM من ملاحظة ظاهرة أم من فكرة سعينا لتأكيدها؟",
+      "a": "طُوّر العمل بوصفه مقياساً مقترحاً يستند إلى أفكار اقتصادية ثم قورن بالبيانات. لم تنشأ الأبعاد الأربعة تلقائياً من اختبار إحصائي. والتسلسل الزمني المفصل لنشوء الفكرة غير موثق بالكامل.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 71"
+    },
+    "bn": {
+      "q": "IVEEM কি কোনো ঘটনা পর্যবেক্ষণ থেকে, নাকি নিশ্চিত করতে চাওয়া ধারণা থেকে এসেছে?",
+      "a": "কাজটি অর্থনৈতিক ধারণাভিত্তিক পরিমাপের প্রস্তাব হিসেবে তৈরি হয়, পরে উপাত্ত দিয়ে পরীক্ষা করা হয়। চার মাত্রা কোনো পরিসংখ্যানগত পরীক্ষা থেকে স্বয়ংক্রিয়ভাবে আসেনি। ধারণার উদ্ভবের বিস্তারিত কালক্রম পুরোপুরি নথিভুক্ত নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 71"
+    },
+    "id": {
+      "q": "Apakah IVEEM berasal dari pengamatan fenomena atau gagasan yang ingin kami konfirmasi?",
+      "a": "Penelitian dikembangkan sebagai usulan pengukuran berdasarkan gagasan ekonomi, kemudian diperhadapkan pada data. Keempat dimensi tidak muncul otomatis dari uji statistik. Kronologi rinci kemunculan gagasan belum sepenuhnya terdokumentasi.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 71"
+    },
+    "ur": {
+      "q": "کیا IVEEM کسی مظہر کے مشاہدے سے پیدا ہوا یا ایسے خیال سے جسے ہم تصدیق کرنا چاہتے تھے؟",
+      "a": "یہ تحقیق معاشی تصورات پر مبنی ایک مجوزہ پیمانے کے طور پر تیار ہوئی، جسے بعد میں ڈیٹا سے پرکھا گیا۔ چار ابعاد کسی شماریاتی جانچ سے خود بخود نہیں نکلے۔ خیال کے ظہور کی تفصیلی زمانی ترتیب مکمل طور پر دستاویزی نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 71"
+    }
+  },
+  "B72": {
+    "pt-PT": {
+      "q": "A fundamentação teórica posterior à formulação inicial pode ser uma racionalização ex post para validar uma intuição?",
+      "a": "Sim, há esse risco se procurarmos argumentos apenas depois de escolher uma ideia. É necessário mostrar as escolhas, reconhecer resultados contrários e indicar quais testes vieram depois. Uma intuição inicial não é um problema; ocultar evidências que a contradizem seria.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 72"
+    },
+    "en-US": {
+      "q": "Could theoretical grounding developed after the initial formulation be ex post rationalization of an intuition?",
+      "a": "Yes, that risk exists when arguments are sought only after choosing an idea. We must disclose the choices, acknowledge contrary results and identify which tests came later. An initial intuition is not a problem; concealing contradictory evidence is.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 72"
+    },
+    "es": {
+      "q": "¿Puede la fundamentación teórica posterior a la formulación inicial ser una racionalización ex post de una intuición?",
+      "a": "Sí, existe ese riesgo cuando se buscan argumentos solo después de elegir una idea. Debemos mostrar las decisiones, reconocer resultados contrarios e indicar qué pruebas se añadieron después. Una intuición inicial no es un problema; ocultar evidencia contradictoria sí lo es.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 72"
+    },
+    "fr": {
+      "q": "Un fondement théorique élaboré après la formulation initiale peut-il constituer une rationalisation ex post d’une intuition ?",
+      "a": "Oui, ce risque existe si l’on cherche des arguments seulement après avoir choisi une idée. Il faut exposer les choix, reconnaître les résultats contraires et préciser quels tests sont venus ensuite. Une intuition initiale n’est pas un problème ; dissimuler les preuves contraires en est un.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 72"
+    },
+    "zh": {
+      "q": "初步构想之后补充理论依据，是否可能是为验证直觉而进行的事后合理化？",
+      "a": "是的，如果先选定想法再寻找论据，就存在这种风险。必须公开选择、承认相反结果，并说明哪些检验是后来增加的。最初有直觉不是问题；隐瞒反面证据才是问题。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题72"
+    },
+    "hi": {
+      "q": "क्या प्रारंभिक सूत्रीकरण के बाद सैद्धांतिक आधार बनाना अंतर्ज्ञान का पश्चात् औचित्यीकरण हो सकता है?",
+      "a": "हाँ, यदि विचार चुनने के बाद ही तर्क खोजे जाएँ तो यह जोखिम है। विकल्प स्पष्ट करने, विरोधी परिणाम स्वीकारने और बाद में हुए परीक्षण बताने चाहिए। प्रारंभिक अंतर्ज्ञान समस्या नहीं; विरोधी साक्ष्य छिपाना समस्या है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 72"
+    },
+    "ar": {
+      "q": "هل يمكن أن يكون التأصيل النظري اللاحق للصياغة الأولية تبريراً بأثر رجعي لحدس؟",
+      "a": "نعم، يوجد هذا الخطر إذا بحثنا عن الحجج بعد اختيار الفكرة فقط. يجب إظهار الاختيارات والإقرار بالنتائج المخالفة وتحديد الاختبارات اللاحقة. الحدس الأولي ليس مشكلة؛ إخفاء الأدلة المناقضة هو المشكلة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 72"
+    },
+    "bn": {
+      "q": "প্রাথমিক ধারণার পরে তাত্ত্বিক ভিত্তি তৈরি কি অন্তর্দৃষ্টির পশ্চাৎ যৌক্তিকীকরণ হতে পারে?",
+      "a": "হ্যাঁ, ধারণা বেছে নেওয়ার পরেই শুধু যুক্তি খুঁজলে এ ঝুঁকি আছে। সিদ্ধান্ত প্রকাশ, বিপরীত ফল স্বীকার ও কোন পরীক্ষা পরে হয়েছে তা জানাতে হবে। প্রাথমিক অন্তর্দৃষ্টি সমস্যা নয়; বিরোধী প্রমাণ গোপন করা সমস্যা।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 72"
+    },
+    "id": {
+      "q": "Bisakah landasan teori yang dibangun setelah perumusan awal menjadi rasionalisasi ex post atas intuisi?",
+      "a": "Ya, risikonya ada jika argumen dicari hanya setelah memilih gagasan. Pilihan harus diungkapkan, hasil yang berlawanan diakui, dan pengujian tambahan disebutkan. Intuisi awal bukan masalah; menyembunyikan bukti yang bertentangan adalah masalah.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 72"
+    },
+    "ur": {
+      "q": "کیا ابتدائی تشکیل کے بعد نظریاتی بنیاد بنانا وجدان کو بعد از وقوع جائز قرار دینا ہو سکتا ہے؟",
+      "a": "ہاں، اگر خیال منتخب کرنے کے بعد ہی دلائل تلاش کیے جائیں تو یہ خطرہ ہے۔ انتخاب ظاہر کریں، مخالف نتائج تسلیم کریں اور بعد کے تجربات واضح کریں۔ ابتدائی وجدان مسئلہ نہیں؛ متضاد شواہد چھپانا مسئلہ ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 72"
+    }
+  },
+  "B73": {
+    "pt-PT": {
+      "q": "O IVEEM capta a capacidade do município de reinventar a sua base económica quando surge uma nova tecnologia?",
+      "a": "Não directamente. O índice mede características da estrutura económica em cada ano, mas não acompanha capacidades de adaptação, criação de novos sectores ou mudanças tecnológicas das empresas. Essas capacidades integram a discussão sobre resiliência e poderiam ser estudadas no futuro.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 73"
+    },
+    "en-US": {
+      "q": "Does IVEEM capture a municipality's ability to reinvent its economic base when a new technology emerges?",
+      "a": "Not directly. The index measures economic structure in each year but does not track adaptive skills, creation of new sectors or firms' technological changes. These capabilities belong to the resilience discussion and could be studied in future research.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 73"
+    },
+    "es": {
+      "q": "¿Capta IVEEM la capacidad municipal de reinventar su base económica cuando surge una tecnología nueva?",
+      "a": "No directamente. El índice mide características de la estructura económica en cada año, pero no sigue las capacidades de adaptación, la creación de nuevos sectores ni los cambios tecnológicos de las empresas. Estas capacidades forman parte del debate sobre resiliencia y podrían estudiarse en el futuro.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 73"
+    },
+    "fr": {
+      "q": "L’IVEEM saisit-il la capacité d’une commune à réinventer sa base économique lorsqu’une nouvelle technologie apparaît ?",
+      "a": "Pas directement. L’indice mesure les caractéristiques de la structure économique chaque année, mais ne suit ni les capacités d’adaptation, ni la création de nouveaux secteurs, ni les changements technologiques des entreprises. Ces capacités relèvent de la résilience et pourraient faire l’objet de recherches futures.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 73"
+    },
+    "zh": {
+      "q": "IVEEM能衡量市镇在新技术出现时重塑经济基础的能力吗？",
+      "a": "不能直接衡量。指数衡量各年的经济结构特征，但不追踪适应技能、新行业的创建或企业技术变化。这些能力属于韧性研究范畴，可在未来研究中考察。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题73"
+    },
+    "hi": {
+      "q": "नई तकनीक आने पर क्या IVEEM नगरपालिका की आर्थिक आधार को नया रूप देने की क्षमता मापता है?",
+      "a": "सीधे नहीं। सूचकांक हर वर्ष आर्थिक संरचना की विशेषताएँ मापता है, लेकिन अनुकूलन कौशल, नए क्षेत्र बनाने या कंपनियों के तकनीकी बदलावों का अनुसरण नहीं करता। ये क्षमताएँ आर्थिक लचीलेपन की चर्चा का हिस्सा हैं और भविष्य में अध्ययन हो सकता है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 73"
+    },
+    "ar": {
+      "q": "هل يقيس IVEEM قدرة البلدية على إعادة تشكيل قاعدتها الاقتصادية عند ظهور تكنولوجيا جديدة؟",
+      "a": "ليس مباشرة. يقيس المؤشر خصائص الهيكل الاقتصادي كل عام لكنه لا يتابع مهارات التكيف أو نشوء قطاعات جديدة أو التغيرات التكنولوجية للشركات. تندرج هذه القدرات ضمن نقاش الصمود ويمكن دراستها مستقبلاً.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 73"
+    },
+    "bn": {
+      "q": "নতুন প্রযুক্তি এলে পৌরসভার অর্থনৈতিক ভিত্তি পুনর্গঠনের ক্ষমতা কি IVEEM ধরে?",
+      "a": "সরাসরি নয়। সূচক প্রতি বছরের অর্থনৈতিক কাঠামো মাপে, কিন্তু অভিযোজন দক্ষতা, নতুন খাত সৃষ্টি বা প্রতিষ্ঠানের প্রযুক্তিগত পরিবর্তন অনুসরণ করে না। এসব ক্ষমতা অভিঘাত সহনক্ষমতার আলোচনার অংশ এবং ভবিষ্যতে গবেষণা করা যেতে পারে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 73"
+    },
+    "id": {
+      "q": "Apakah IVEEM menangkap kemampuan munisipalitas membentuk kembali basis ekonominya ketika teknologi baru muncul?",
+      "a": "Tidak secara langsung. Indeks mengukur karakteristik struktur ekonomi setiap tahun, tetapi tidak melacak kemampuan adaptasi, penciptaan sektor baru atau perubahan teknologi perusahaan. Kemampuan ini bagian dari kajian ketahanan dan dapat diteliti kelak.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 73"
+    },
+    "ur": {
+      "q": "کیا نئی ٹیکنالوجی آنے پر IVEEM بلدیہ کی معاشی بنیاد ازسرنو بنانے کی صلاحیت ناپتا ہے؟",
+      "a": "براہ راست نہیں۔ اشاریہ ہر سال معاشی ڈھانچے کی خصوصیات ناپتا ہے مگر موافقت کی مہارت، نئے شعبوں کی تخلیق یا کمپنیوں کی تکنیکی تبدیلیوں کا سراغ نہیں رکھتا۔ یہ صلاحیتیں معاشی لچک کی بحث کا حصہ ہیں اور مستقبل میں تحقیق ہو سکتی ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 73"
+    }
+  },
+  "B74": {
+    "pt-PT": {
+      "q": "Diversificar é sempre a melhor protecção contra a inovação disruptiva ou devemos distinguir tipos de diversidade?",
+      "a": "Devemos distinguir. Sectores próximos podem trocar conhecimentos e favorecer a inovação; sectores muito diferentes podem reduzir a dependência de um mesmo choque. Nenhuma estratégia garante protecção total e cada uma tem custos e benefícios.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 74"
+    },
+    "en-US": {
+      "q": "Is diversification always the best protection against disruptive innovation, or should we distinguish types of diversity?",
+      "a": "We should distinguish them. Related sectors can exchange knowledge and foster innovation; very different sectors can reduce dependence on a common shock. Neither strategy guarantees full protection, and each has costs and benefits.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 74"
+    },
+    "es": {
+      "q": "¿Diversificar es siempre la mejor protección ante la innovación disruptiva o debemos distinguir tipos de diversidad?",
+      "a": "Debemos distinguirlos. Sectores relacionados pueden intercambiar conocimientos y favorecer la innovación; sectores muy diferentes pueden reducir la dependencia de una misma perturbación. Ninguna estrategia garantiza protección total y cada una tiene costes y beneficios.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 74"
+    },
+    "fr": {
+      "q": "La diversification est-elle toujours la meilleure protection contre l’innovation de rupture, ou faut-il distinguer les types de diversité ?",
+      "a": "Il faut les distinguer. Des secteurs proches peuvent échanger des connaissances et favoriser l’innovation ; des secteurs très différents peuvent réduire la dépendance à un même choc. Aucune stratégie ne garantit une protection totale ; chacune comporte des coûts et des bénéfices.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 74"
+    },
+    "zh": {
+      "q": "多元化总是抵御颠覆性创新的最佳保护吗，还是应区分多元化类型？",
+      "a": "应加以区分。相关行业可以交流知识、促进创新；差异很大的行业可以减少对同一冲击的共同依赖。两种策略均不能保证完全保护，并各有成本与收益。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题74"
+    },
+    "hi": {
+      "q": "क्या विविधीकरण हमेशा विघटनकारी नवाचार से सर्वोत्तम सुरक्षा है या विविधता के प्रकार अलग करें?",
+      "a": "प्रकारों में अंतर करना चाहिए। संबंधित क्षेत्र ज्ञान साझा कर नवाचार बढ़ा सकते हैं; बहुत अलग क्षेत्र साझा आघात पर निर्भरता घटा सकते हैं। कोई रणनीति पूर्ण सुरक्षा की गारंटी नहीं देती और हर एक की लागत व लाभ हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 74"
+    },
+    "ar": {
+      "q": "هل التنويع دائماً أفضل حماية من الابتكار المزعزع أم ينبغي التمييز بين أنواعه؟",
+      "a": "ينبغي التمييز. يمكن للقطاعات المترابطة تبادل المعرفة وتعزيز الابتكار، وللقطاعات المختلفة جداً تقليل الاعتماد على صدمة مشتركة. لا تضمن أي استراتيجية حماية كاملة ولكل منها تكاليف ومنافع.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 74"
+    },
+    "bn": {
+      "q": "বৈচিত্র্যায়ন কি সবসময় বিঘ্নকারী উদ্ভাবনের বিরুদ্ধে সেরা সুরক্ষা, নাকি বৈচিত্র্যের ধরন আলাদা করা উচিত?",
+      "a": "আলাদা করা উচিত। সংশ্লিষ্ট খাত জ্ঞান বিনিময় করে উদ্ভাবন বাড়াতে পারে; খুব ভিন্ন খাত একই অভিঘাতের ওপর নির্ভরতা কমাতে পারে। কোনো কৌশলই পূর্ণ সুরক্ষা নিশ্চিত করে না এবং প্রত্যেকটির খরচ ও সুবিধা আছে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 74"
+    },
+    "id": {
+      "q": "Apakah diversifikasi selalu perlindungan terbaik terhadap inovasi disruptif atau perlu membedakan jenis keragaman?",
+      "a": "Perlu dibedakan. Sektor terkait dapat bertukar pengetahuan dan mendorong inovasi; sektor yang sangat berbeda dapat mengurangi ketergantungan pada guncangan yang sama. Tidak ada strategi yang menjamin perlindungan total; masing-masing memiliki biaya dan manfaat.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 74"
+    },
+    "ur": {
+      "q": "کیا تنوع ہمیشہ خلل انگیز اختراع سے بہترین تحفظ ہے یا تنوع کی اقسام میں فرق کرنا چاہیے؟",
+      "a": "فرق کرنا چاہیے۔ متعلقہ شعبے علم کا تبادلہ کرکے اختراع بڑھا سکتے ہیں؛ بہت مختلف شعبے ایک مشترکہ جھٹکے پر انحصار کم کر سکتے ہیں۔ کوئی حکمت عملی مکمل تحفظ کی ضمانت نہیں دیتی، اور ہر ایک کے اخراجات اور فوائد ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 74"
+    }
+  },
+  "B75": {
+    "pt-PT": {
+      "q": "Porque pode um choque tecnológico tornar um município muito especializado vulnerável, mesmo que hoje seja eficiente?",
+      "a": "Uma nova tecnologia pode reduzir a procura do principal produto da cidade ou tornar equipamentos e conhecimentos menos úteis. O município pode ser produtivo hoje e enfrentar dificuldades amanhã se depender excessivamente desse sector. O IVEEM identifica parte dessa exposição, mas não mede directamente o choque tecnológico.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 75"
+    },
+    "en-US": {
+      "q": "Why can a technological shock make a highly specialized municipality vulnerable even if it is efficient today?",
+      "a": "A new technology can reduce demand for the city's main product or make equipment and knowledge less useful. A municipality can be productive today and face difficulties tomorrow if it depends excessively on that sector. IVEEM identifies part of this exposure but does not directly measure the technological shock.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 75"
+    },
+    "es": {
+      "q": "¿Por qué una perturbación tecnológica puede volver vulnerable a un municipio muy especializado aunque hoy sea eficiente?",
+      "a": "Una tecnología nueva puede reducir la demanda del producto principal de la ciudad o volver menos útiles equipos y conocimientos. El municipio puede ser productivo hoy y afrontar dificultades mañana si depende demasiado de ese sector. IVEEM identifica parte de esa exposición, pero no mide directamente la perturbación tecnológica.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 75"
+    },
+    "fr": {
+      "q": "Pourquoi un choc technologique peut-il rendre une commune très spécialisée vulnérable même si elle est efficace aujourd’hui ?",
+      "a": "Une nouvelle technologie peut réduire la demande du produit principal de la ville ou rendre équipements et connaissances moins utiles. Une commune productive aujourd’hui peut éprouver des difficultés demain si elle dépend excessivement de ce secteur. L’IVEEM identifie une partie de cette exposition, mais ne mesure pas directement le choc technologique.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 75"
+    },
+    "zh": {
+      "q": "为什么技术冲击会让当前高效的高度专业化市镇变得脆弱？",
+      "a": "新技术可能降低对城市主要产品的需求，或使设备和知识不再那么有用。如果过度依赖该行业，市镇今天可能生产率高，明天却面临困难。IVEEM识别部分暴露程度，但不直接衡量技术冲击。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题75"
+    },
+    "hi": {
+      "q": "तकनीकी आघात आज दक्ष अत्यधिक विशिष्ट नगरपालिका को भेद्य क्यों बना सकता है?",
+      "a": "नई तकनीक नगर के मुख्य उत्पाद की मांग घटा सकती है या उपकरणों और ज्ञान की उपयोगिता कम कर सकती है। किसी क्षेत्र पर अत्यधिक निर्भर नगरपालिका आज उत्पादक और कल कठिनाई में हो सकती है। IVEEM इस जोखिम-संपर्क का कुछ हिस्सा पहचानता है, तकनीकी आघात को सीधे नहीं मापता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 75"
+    },
+    "ar": {
+      "q": "لماذا قد تجعل صدمة تكنولوجية بلدية عالية التخصص هشة رغم كفاءتها اليوم؟",
+      "a": "قد تقلل تكنولوجيا جديدة الطلب على المنتج الرئيسي للمدينة أو تقلل فائدة المعدات والمعرفة. قد تكون البلدية منتجة اليوم وتواجه صعوبات غداً إذا اعتمدت بإفراط على ذلك القطاع. يحدد IVEEM جزءاً من هذا التعرض لكنه لا يقيس الصدمة التكنولوجية مباشرة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 75"
+    },
+    "bn": {
+      "q": "আজ দক্ষ হলেও প্রযুক্তিগত অভিঘাত কেন অত্যন্ত বিশেষায়িত পৌরসভাকে ভঙ্গুর করতে পারে?",
+      "a": "নতুন প্রযুক্তি শহরের প্রধান পণ্যের চাহিদা কমাতে বা যন্ত্রপাতি ও জ্ঞানের কার্যকারিতা কমাতে পারে। খাতটির ওপর অতিরিক্ত নির্ভর হলে পৌরসভা আজ উৎপাদনশীল অথচ কাল সমস্যায় পড়তে পারে। IVEEM এই উন্মুক্ততার কিছু অংশ ধরে, প্রযুক্তিগত অভিঘাত সরাসরি মাপে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 75"
+    },
+    "id": {
+      "q": "Mengapa guncangan teknologi dapat membuat munisipalitas sangat terspesialisasi rentan meskipun efisien saat ini?",
+      "a": "Teknologi baru dapat mengurangi permintaan produk utama kota atau membuat peralatan dan pengetahuan kurang berguna. Munisipalitas bisa produktif hari ini namun kesulitan besok jika terlalu bergantung pada sektor itu. IVEEM menangkap sebagian paparan ini, tetapi tidak langsung mengukur guncangan teknologi.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 75"
+    },
+    "ur": {
+      "q": "آج مؤثر انتہائی تخصص یافتہ بلدیہ کو تکنیکی جھٹکا کیوں کمزور بنا سکتا ہے؟",
+      "a": "نئی ٹیکنالوجی شہر کی اہم مصنوعات کی طلب گھٹا سکتی ہے یا آلات اور علم کی افادیت کم کر سکتی ہے۔ کسی شعبے پر حد سے زیادہ انحصار والی بلدیہ آج پیداواری اور کل مشکلات میں ہو سکتی ہے۔ IVEEM اس معرضیت کے کچھ حصے کی نشان دہی کرتا ہے مگر تکنیکی جھٹکا براہ راست نہیں ناپتا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 75"
+    }
+  },
+  "B76": {
+    "pt-PT": {
+      "q": "É garantido que ocorrerá um choque externo em todas as economias quando o horizonte tende para o infinito?",
+      "a": "Não se pode garantir sem hipóteses adicionais. Ao longo do tempo podem ocorrer muitos choques, mas nenhuma regra obriga todas as economias a sofrer uma crise específica ou um colapso. O IVEEM não calcula a frequência desses acontecimentos.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 76"
+    },
+    "en-US": {
+      "q": "Is an external shock guaranteed to occur in every economy as the time horizon tends to infinity?",
+      "a": "Not without additional assumptions. Many shocks may occur over time, but no rule requires every economy to experience a particular crisis or collapse. IVEEM does not calculate the frequency of such events.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 76"
+    },
+    "es": {
+      "q": "¿Está garantizado que toda economía sufrirá una perturbación externa cuando el horizonte tiende a infinito?",
+      "a": "No sin supuestos adicionales. Con el tiempo pueden ocurrir muchas perturbaciones, pero ninguna regla obliga a toda economía a sufrir una crisis específica o un colapso. IVEEM no calcula la frecuencia de esos acontecimientos.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 76"
+    },
+    "fr": {
+      "q": "Un choc externe est-il garanti dans chaque économie lorsque l’horizon tend vers l’infini ?",
+      "a": "Pas sans hypothèses supplémentaires. De nombreux chocs peuvent survenir au fil du temps, mais aucune règle n’impose à chaque économie une crise particulière ou un effondrement. L’IVEEM ne calcule pas la fréquence de ces événements.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 76"
+    },
+    "zh": {
+      "q": "当时间跨度趋于无限时，每个经济体都必然遭遇外部冲击吗？",
+      "a": "没有额外假设就不能保证。随着时间推移可能出现许多冲击，但不存在要求每个经济体经历特定危机或崩溃的规则。IVEEM不计算这些事件的发生频率。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题76"
+    },
+    "hi": {
+      "q": "समय-क्षितिज अनंत होने पर क्या हर अर्थव्यवस्था में बाहरी आघात की गारंटी है?",
+      "a": "अतिरिक्त मान्यताओं के बिना नहीं। समय के साथ कई आघात हो सकते हैं, लेकिन कोई नियम हर अर्थव्यवस्था को विशेष संकट या पतन झेलने को बाध्य नहीं करता। IVEEM इन घटनाओं की आवृत्ति नहीं गणता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 76"
+    },
+    "ar": {
+      "q": "هل وقوع صدمة خارجية مضمون في كل اقتصاد عندما يمتد الأفق الزمني إلى اللانهاية؟",
+      "a": "ليس دون افتراضات إضافية. قد تقع صدمات كثيرة مع مرور الوقت، لكن لا توجد قاعدة تلزم كل اقتصاد بأزمة محددة أو انهيار. لا يحسب IVEEM تواتر هذه الأحداث.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 76"
+    },
+    "bn": {
+      "q": "সময়সীমা অসীমের দিকে গেলে কি সব অর্থনীতিতে বাহ্যিক অভিঘাত নিশ্চিত?",
+      "a": "অতিরিক্ত অনুমান ছাড়া নয়। সময়ের সঙ্গে অনেক অভিঘাত ঘটতে পারে, কিন্তু সব অর্থনীতিকে নির্দিষ্ট সংকট বা পতনে বাধ্য করার কোনো নিয়ম নেই। IVEEM এসব ঘটনার ঘনত্ব গণনা করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 76"
+    },
+    "id": {
+      "q": "Apakah guncangan eksternal pasti terjadi pada setiap ekonomi ketika horizon waktu menuju tak terhingga?",
+      "a": "Tidak tanpa asumsi tambahan. Banyak guncangan mungkin terjadi seiring waktu, tetapi tidak ada aturan yang mengharuskan setiap ekonomi mengalami krisis tertentu atau keruntuhan. IVEEM tidak menghitung frekuensi kejadian tersebut.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 76"
+    },
+    "ur": {
+      "q": "کیا وقت کا افق لامحدود ہونے پر ہر معیشت میں بیرونی جھٹکا یقینی ہے؟",
+      "a": "اضافی مفروضوں کے بغیر نہیں۔ وقت کے ساتھ بہت سے جھٹکے آ سکتے ہیں مگر کوئی قاعدہ ہر معیشت کو مخصوص بحران یا انہدام کا پابند نہیں کرتا۔ IVEEM ان واقعات کی تعدد کا حساب نہیں کرتا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 76"
+    }
+  },
+  "B77": {
+    "pt-PT": {
+      "q": "Fordlândia prova causalmente que a especialização provoca o colapso de cidades?",
+      "a": "Não. O caso envolve problemas agrícolas, decisões empresariais e condições históricas específicas. Ilustra dificuldades de adaptação, mas não prova que a especialização, por si só, tenha causado o fracasso do projecto.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 77"
+    },
+    "en-US": {
+      "q": "Does Fordlândia causally prove that specialization leads to urban collapse?",
+      "a": "No. The case involves agricultural problems, business decisions and specific historical conditions. It illustrates adaptive difficulties but does not prove specialization alone caused the project's failure.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 77"
+    },
+    "es": {
+      "q": "¿Demuestra Fordlândia causalmente que la especialización provoca el colapso de ciudades?",
+      "a": "No. El caso incluye problemas agrícolas, decisiones empresariales y condiciones históricas específicas. Ilustra dificultades de adaptación, pero no demuestra que la especialización por sí sola causara el fracaso del proyecto.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 77"
+    },
+    "fr": {
+      "q": "Fordlândia prouve-t-elle causalement que la spécialisation provoque l’effondrement des villes ?",
+      "a": "Non. Ce cas implique des problèmes agricoles, des décisions d’entreprise et des conditions historiques spécifiques. Il illustre des difficultés d’adaptation, mais ne prouve pas que la spécialisation seule ait causé l’échec du projet.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 77"
+    },
+    "zh": {
+      "q": "Fordlândia能因果性地证明专业化导致城市崩溃吗？",
+      "a": "不能。该案例涉及农业问题、企业决策和特定历史条件。它说明适应困难，但不能证明仅凭专业化就导致了项目失败。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题77"
+    },
+    "hi": {
+      "q": "क्या Fordlândia कारणात्मक रूप से सिद्ध करता है कि विशिष्टीकरण नगरों के पतन का कारण है?",
+      "a": "नहीं। मामले में कृषि समस्याएँ, व्यावसायिक निर्णय और विशिष्ट ऐतिहासिक परिस्थितियाँ थीं। यह अनुकूलन की कठिनाइयाँ दर्शाता है, लेकिन यह सिद्ध नहीं करता कि केवल विशिष्टीकरण परियोजना की विफलता का कारण था।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 77"
+    },
+    "ar": {
+      "q": "هل تثبت Fordlândia سببياً أن التخصص يؤدي إلى انهيار المدن؟",
+      "a": "لا. تشمل الحالة مشكلات زراعية وقرارات شركات وظروفاً تاريخية محددة. توضح صعوبات التكيف لكنها لا تثبت أن التخصص وحده تسبب في فشل المشروع.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 77"
+    },
+    "bn": {
+      "q": "Fordlândia কি কার্যকারণগতভাবে প্রমাণ করে যে বিশেষায়ন শহরের পতন ঘটায়?",
+      "a": "না। ঘটনায় কৃষি সমস্যা, ব্যবসায়িক সিদ্ধান্ত ও নির্দিষ্ট ঐতিহাসিক পরিস্থিতি জড়িত। এটি অভিযোজনের সমস্যা দেখায়, কিন্তু শুধু বিশেষায়নই প্রকল্পের ব্যর্থতার কারণ ছিল তা প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 77"
+    },
+    "id": {
+      "q": "Apakah Fordlândia membuktikan secara kausal bahwa spesialisasi menyebabkan keruntuhan kota?",
+      "a": "Tidak. Kasus ini melibatkan masalah pertanian, keputusan bisnis dan kondisi historis tertentu. Ini menggambarkan kesulitan adaptasi, tetapi tidak membuktikan bahwa spesialisasi saja menyebabkan kegagalan proyek.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 77"
+    },
+    "ur": {
+      "q": "کیا Fordlândia سببی طور پر ثابت کرتا ہے کہ تخصص شہروں کے انہدام کا سبب ہے؟",
+      "a": "نہیں۔ اس مثال میں زرعی مسائل، کاروباری فیصلے اور مخصوص تاریخی حالات شامل ہیں۔ یہ موافقت کی مشکلات دکھاتی ہے مگر ثابت نہیں کرتی کہ محض تخصص نے منصوبے کی ناکامی پیدا کی۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 77"
+    }
+  },
+  "B78": {
+    "pt-PT": {
+      "q": "Uma hipótese formulada primeiro e fundamentada depois é anticientífica? A analogia com a constante cosmológica de Einstein é válida?",
+      "a": "Não é anticientífico começar com uma hipótese ou intuição. Importa confrontá-la com a teoria e com testes que possam contrariá-la. A analogia com Einstein ilustra o surgimento de ideias, mas não prova que a construção do IVEEM esteja correcta.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 78"
+    },
+    "en-US": {
+      "q": "Is formulating a hypothesis first and grounding it later unscientific? Is the analogy with Einstein's cosmological constant valid?",
+      "a": "Beginning with a hypothesis or intuition is not unscientific. What matters is confronting it with theory and tests that can contradict it. Einstein's analogy can illustrate how ideas emerge, but cannot prove IVEEM's construction is correct.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 78"
+    },
+    "es": {
+      "q": "¿Es anticientífico formular primero una hipótesis y fundamentarla después? ¿Es válida la analogía con la constante cosmológica de Einstein?",
+      "a": "No es anticientífico partir de una hipótesis o intuición. Importa contrastarla con la teoría y con pruebas capaces de contradecirla. La analogía con Einstein puede ilustrar el origen de ideas, pero no demuestra que la construcción del IVEEM sea correcta.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 78"
+    },
+    "fr": {
+      "q": "Formuler une hypothèse avant de la fonder est-il antiscientifique ? L’analogie avec la constante cosmologique d’Einstein est-elle valable ?",
+      "a": "Commencer par une hypothèse ou une intuition n’est pas antiscientifique. Il importe de la confronter à la théorie et à des tests susceptibles de la contredire. L’analogie avec Einstein peut illustrer l’émergence des idées, mais ne prouve pas que la construction de l’IVEEM soit correcte.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 78"
+    },
+    "zh": {
+      "q": "先提出假设再补充依据是否不科学？与爱因斯坦宇宙学常数的类比是否成立？",
+      "a": "从假设或直觉开始并不反科学。关键是用理论和可能反驳它的检验来检验它。爱因斯坦的类比可说明想法如何产生，但不能证明IVEEM构建正确。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题78"
+    },
+    "hi": {
+      "q": "क्या पहले परिकल्पना बनाना और बाद में उसका आधार विकसित करना अवैज्ञानिक है? क्या Einstein के ब्रह्मांडीय स्थिरांक की उपमा मान्य है?",
+      "a": "परिकल्पना या अंतर्ज्ञान से शुरू करना अवैज्ञानिक नहीं। उसे सिद्धांत और ऐसे परीक्षणों से परखना महत्वपूर्ण है जो उसे गलत साबित कर सकते हैं। Einstein की उपमा विचारों का उद्भव दिखा सकती है, पर IVEEM की संरचना सही होने का प्रमाण नहीं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 78"
+    },
+    "ar": {
+      "q": "هل صياغة فرضية أولاً وتأصيلها لاحقاً أمر غير علمي؟ وهل التشبيه بثابت Einstein الكوني صالح؟",
+      "a": "البدء بفرضية أو حدس ليس غير علمي. المهم مواجهتها بالنظرية وباختبارات يمكن أن تناقضها. قد يوضح التشبيه بأينشتاين نشوء الأفكار لكنه لا يثبت صحة بناء IVEEM.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 78"
+    },
+    "bn": {
+      "q": "আগে অনুমান করে পরে ভিত্তি তৈরি কি অবৈজ্ঞানিক? Einstein-এর মহাজাগতিক ধ্রুবকের উপমা কি বৈধ?",
+      "a": "অনুমান বা অন্তর্দৃষ্টি দিয়ে শুরু করা অবৈজ্ঞানিক নয়। তত্ত্ব ও তা খণ্ডন করতে পারে এমন পরীক্ষা দিয়ে যাচাই গুরুত্বপূর্ণ। Einstein-এর উপমা ধারণার উদ্ভব বোঝাতে পারে, কিন্তু IVEEM নির্মাণ সঠিক প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 78"
+    },
+    "id": {
+      "q": "Apakah merumuskan hipotesis dahulu lalu membangun landasannya tidak ilmiah? Apakah analogi konstanta kosmologis Einstein sah?",
+      "a": "Memulai dengan hipotesis atau intuisi bukan tidak ilmiah. Yang penting menghadapkannya pada teori dan pengujian yang dapat membantahnya. Analogi Einstein dapat menggambarkan munculnya gagasan, tetapi tidak membuktikan konstruksi IVEEM benar.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 78"
+    },
+    "ur": {
+      "q": "کیا پہلے مفروضہ بنانا اور پھر بنیاد قائم کرنا غیر سائنسی ہے؟ کیا Einstein کے کونیاتی مستقل کی تمثیل درست ہے؟",
+      "a": "مفروضے یا وجدان سے آغاز غیر سائنسی نہیں۔ اہم بات اسے نظریے اور ایسے تجربات سے پرکھنا ہے جو اس کی تردید کر سکیں۔ Einstein کی تمثیل خیالات کی پیدائش واضح کر سکتی ہے مگر IVEEM کی تشکیل درست ہونے کا ثبوت نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 78"
+    }
+  },
+  "B79": {
+    "pt-PT": {
+      "q": "A falência da Kodak prova que as empresas especializadas falham porque não inovam?",
+      "a": "Não. A Kodak chegou a desenvolver tecnologia digital, mas enfrentou dificuldades para adaptar o seu negócio à mudança do mercado. O caso ilustra dificuldades de transformação, sem demonstrar que a especialização, isoladamente, causou o resultado.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 79"
+    },
+    "en-US": {
+      "q": "Does Kodak's bankruptcy prove that specialized firms fail because they do not innovate?",
+      "a": "No. Kodak did develop digital technology but struggled to adapt its business to market changes. The case illustrates transformation difficulties but does not show that specialization alone caused the outcome.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 79"
+    },
+    "es": {
+      "q": "¿Demuestra la quiebra de Kodak que las empresas especializadas fracasan porque no innovan?",
+      "a": "No. Kodak llegó a desarrollar tecnología digital, pero tuvo dificultades para adaptar su negocio al cambio del mercado. El caso ilustra problemas de transformación, pero no demuestra que la especialización por sí sola causara el resultado.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 79"
+    },
+    "fr": {
+      "q": "La faillite de Kodak prouve-t-elle que les entreprises spécialisées échouent faute d’innovation ?",
+      "a": "Non. Kodak a développé des technologies numériques mais a eu du mal à adapter son activité aux évolutions du marché. Ce cas illustre des difficultés de transformation sans démontrer que la spécialisation seule a causé le résultat.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 79"
+    },
+    "zh": {
+      "q": "Kodak破产能证明专业化企业因不创新而失败吗？",
+      "a": "不能。Kodak曾开发数字技术，但在调整业务以适应市场变化时遇到困难。该案例说明转型困难，却不能证明专业化本身造成了结果。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题79"
+    },
+    "hi": {
+      "q": "क्या Kodak का दिवालियापन सिद्ध करता है कि विशिष्ट कंपनियाँ नवाचार न करने से विफल होती हैं?",
+      "a": "नहीं। Kodak ने डिजिटल तकनीक विकसित की थी, लेकिन बाजार परिवर्तन के अनुसार व्यवसाय ढालने में कठिनाई हुई। यह रूपांतरण की समस्याएँ दर्शाता है, पर केवल विशिष्टीकरण को परिणाम का कारण सिद्ध नहीं करता।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 79"
+    },
+    "ar": {
+      "q": "هل يثبت إفلاس Kodak أن الشركات المتخصصة تفشل لأنها لا تبتكر؟",
+      "a": "لا. طورت Kodak تكنولوجيا رقمية لكنها واجهت صعوبات في تكييف أعمالها مع تغير السوق. توضح الحالة صعوبات التحول ولا تثبت أن التخصص وحده سبب النتيجة.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 79"
+    },
+    "bn": {
+      "q": "Kodak-এর দেউলিয়া হওয়া কি প্রমাণ করে যে বিশেষায়িত প্রতিষ্ঠান উদ্ভাবন না করায় ব্যর্থ হয়?",
+      "a": "না। Kodak ডিজিটাল প্রযুক্তি তৈরি করেছিল, কিন্তু বাজার পরিবর্তনের সঙ্গে ব্যবসা মানিয়ে নিতে সমস্যায় পড়ে। এটি রূপান্তরের অসুবিধা দেখায়, কিন্তু শুধু বিশেষায়নই ফলের কারণ ছিল তা প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 79"
+    },
+    "id": {
+      "q": "Apakah kebangkrutan Kodak membuktikan perusahaan terspesialisasi gagal karena tidak berinovasi?",
+      "a": "Tidak. Kodak mengembangkan teknologi digital, tetapi kesulitan menyesuaikan bisnisnya dengan perubahan pasar. Kasus ini menggambarkan kesulitan transformasi, bukan membuktikan spesialisasi saja menyebabkan hasil tersebut.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 79"
+    },
+    "ur": {
+      "q": "کیا Kodak کا دیوالیہ پن ثابت کرتا ہے کہ تخصص یافتہ کمپنیاں اختراع نہ کرنے کی وجہ سے ناکام ہوتی ہیں؟",
+      "a": "نہیں۔ Kodak نے ڈیجیٹل ٹیکنالوجی تیار کی تھی مگر منڈی کی تبدیلی کے مطابق کاروبار ڈھالنے میں دشواری ہوئی۔ مثال تبدیلی کی مشکلات دکھاتی ہے، مگر ثابت نہیں کرتی کہ صرف تخصص نتیجے کا سبب تھا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 79"
+    }
+  },
+  "B80": {
+    "pt-PT": {
+      "q": "Podemos afirmar que civilizações históricas colapsaram por não inovarem ou por dependerem de um único sector?",
+      "a": "Não de forma geral. As mudanças históricas envolvem muitos factores, como ambiente, instituições, conflitos e economia. Estes casos podem sugerir hipóteses, mas não provam que a falta de diversificação cause colapsos.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 80"
+    },
+    "en-US": {
+      "q": "Can we claim historical civilizations collapsed because they did not innovate or depended on a single sector?",
+      "a": "Not in general. Historical changes involve many factors, including environment, institutions, conflicts and the economy. Such cases can suggest hypotheses but do not prove that lack of diversification causes collapse.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 80"
+    },
+    "es": {
+      "q": "¿Podemos afirmar que civilizaciones históricas colapsaron por no innovar o depender de un solo sector?",
+      "a": "No de manera general. Los cambios históricos incluyen numerosos factores, como ambiente, instituciones, conflictos y economía. Estos casos pueden sugerir hipótesis, pero no prueban que la falta de diversificación cause colapsos.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 80"
+    },
+    "fr": {
+      "q": "Peut-on affirmer que des civilisations historiques se sont effondrées faute d’innovation ou par dépendance à un seul secteur ?",
+      "a": "Pas en général. Les changements historiques impliquent de nombreux facteurs, notamment l’environnement, les institutions, les conflits et l’économie. Ces cas peuvent suggérer des hypothèses, mais ne prouvent pas que le manque de diversification provoque l’effondrement.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 80"
+    },
+    "zh": {
+      "q": "能否断言历史文明因不创新或依赖单一行业而崩溃？",
+      "a": "不能一概而论。历史变化涉及环境、制度、冲突、经济等许多因素。这些案例可启发假设，但不能证明缺乏多元化导致崩溃。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题80"
+    },
+    "hi": {
+      "q": "क्या कह सकते हैं कि ऐतिहासिक सभ्यताएँ नवाचार न करने या एक क्षेत्र पर निर्भर रहने से ढह गईं?",
+      "a": "सामान्य रूप से नहीं। ऐतिहासिक परिवर्तन में पर्यावरण, संस्थाएँ, संघर्ष और अर्थव्यवस्था सहित अनेक कारक होते हैं। ये मामले परिकल्पनाएँ सुझा सकते हैं, लेकिन विविधीकरण की कमी से पतन सिद्ध नहीं करते।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 80"
+    },
+    "ar": {
+      "q": "هل يمكن الجزم بأن حضارات تاريخية انهارت لعدم الابتكار أو الاعتماد على قطاع واحد؟",
+      "a": "ليس على نحو عام. تشمل التحولات التاريخية عوامل كثيرة كالبيئة والمؤسسات والصراعات والاقتصاد. يمكن لهذه الحالات اقتراح فرضيات لكنها لا تثبت أن غياب التنويع يسبب الانهيار.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 80"
+    },
+    "bn": {
+      "q": "ঐতিহাসিক সভ্যতাগুলি উদ্ভাবন না করায় বা এক খাতের ওপর নির্ভর করায় ধসে পড়েছে বলা যায় কি?",
+      "a": "সাধারণভাবে নয়। ঐতিহাসিক পরিবর্তনে পরিবেশ, প্রতিষ্ঠান, সংঘাত ও অর্থনীতিসহ বহু বিষয় রয়েছে। এসব ঘটনা অনুমান তৈরি করতে সাহায্য করে, কিন্তু বৈচিত্র্যায়নের অভাব ধস ঘটায় প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 80"
+    },
+    "id": {
+      "q": "Dapatkah kita menyatakan peradaban historis runtuh karena tidak berinovasi atau bergantung pada satu sektor?",
+      "a": "Tidak secara umum. Perubahan sejarah melibatkan banyak faktor, termasuk lingkungan, institusi, konflik dan ekonomi. Kasus demikian dapat menyarankan hipotesis, bukan membuktikan kurangnya diversifikasi menyebabkan keruntuhan.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 80"
+    },
+    "ur": {
+      "q": "کیا کہا جا سکتا ہے کہ تاریخی تہذیبیں اختراع نہ کرنے یا ایک شعبے پر انحصار کی وجہ سے منہدم ہوئیں؟",
+      "a": "عمومی طور پر نہیں۔ تاریخی تبدیلیوں میں ماحول، ادارے، تنازعات اور معیشت سمیت بہت سے عوامل شامل ہیں۔ یہ مثالیں مفروضے تجویز کر سکتی ہیں مگر ثابت نہیں کرتیں کہ تنوع کی کمی انہدام کا سبب ہے۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 80"
+    }
+  },
+  "B81": {
+    "pt-PT": {
+      "q": "Dez empresas famosas que entraram em crise provam que não diversificar causa falência municipal?",
+      "a": "Não. Estes exemplos foram escolhidos depois de surgirem os problemas e podem ter várias causas. Empresas e municípios funcionam de formas diferentes. Os casos ilustram mecanismos, mas não substituem os testes do IVEEM.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 81"
+    },
+    "en-US": {
+      "q": "Do ten famous companies that entered crisis prove that failure to diversify causes municipal bankruptcy?",
+      "a": "No. These examples were selected after their problems and can have multiple causes. Companies and municipalities also operate differently. Cases illustrate mechanisms but do not replace IVEEM's tests.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 81"
+    },
+    "es": {
+      "q": "¿Diez empresas famosas en crisis prueban que no diversificar causa quiebra municipal?",
+      "a": "No. Los ejemplos fueron seleccionados después de sus problemas y estos pueden tener múltiples causas. Empresas y municipios funcionan de manera distinta. Los casos ilustran mecanismos, pero no sustituyen las pruebas del IVEEM.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 81"
+    },
+    "fr": {
+      "q": "Dix entreprises célèbres entrées en crise prouvent-elles que l’absence de diversification cause la faillite municipale ?",
+      "a": "Non. Ces exemples ont été sélectionnés après leurs difficultés, qui peuvent avoir plusieurs causes. Les entreprises et les communes fonctionnent différemment. Ces cas illustrent des mécanismes, mais ne remplacent pas les tests de l’IVEEM.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 81"
+    },
+    "zh": {
+      "q": "十家陷入危机的知名企业能证明缺乏多元化导致市镇破产吗？",
+      "a": "不能。这些例子是在出现问题之后选取的，问题可能有多种原因。企业与市镇的运作方式也不同。这些案例可以说明机制，但不能替代IVEEM的检验。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题81"
+    },
+    "hi": {
+      "q": "क्या संकट में पड़ी दस प्रसिद्ध कंपनियाँ सिद्ध करती हैं कि विविधीकरण न करने से नगरपालिका दिवालिया होती है?",
+      "a": "नहीं। समस्याएँ होने के बाद ये उदाहरण चुने गए और समस्याओं के कई कारण हो सकते हैं। कंपनियाँ और नगरपालिकाएँ अलग तरह काम करती हैं। उदाहरण तंत्र समझाते हैं, लेकिन IVEEM के परीक्षणों का विकल्प नहीं हैं।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 81"
+    },
+    "ar": {
+      "q": "هل تثبت عشر شركات شهيرة تعرضت لأزمات أن عدم التنويع يؤدي إلى إفلاس البلديات؟",
+      "a": "لا. اختيرت هذه الأمثلة بعد مشكلاتها التي قد تكون متعددة الأسباب. وتعمل الشركات والبلديات بطرق مختلفة. توضح الحالات آليات محتملة لكنها لا تحل محل اختبارات IVEEM.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 81"
+    },
+    "bn": {
+      "q": "সংকটে পড়া দশটি বিখ্যাত প্রতিষ্ঠান কি প্রমাণ করে যে বৈচিত্র্যায়ন না করলে পৌরসভা দেউলিয়া হয়?",
+      "a": "না। সমস্যা দেখা দেওয়ার পরে উদাহরণগুলি বাছা হয়েছিল এবং সমস্যার বহু কারণ থাকতে পারে। প্রতিষ্ঠান ও পৌরসভার কাজের ধরনও আলাদা। ঘটনাগুলি কার্যপ্রক্রিয়া বোঝায়, কিন্তু IVEEM-এর পরীক্ষার বিকল্প নয়।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 81"
+    },
+    "id": {
+      "q": "Apakah sepuluh perusahaan terkenal yang mengalami krisis membuktikan tidak melakukan diversifikasi menyebabkan kebangkrutan munisipal?",
+      "a": "Tidak. Contoh tersebut dipilih setelah masalah muncul dan masalahnya dapat memiliki berbagai penyebab. Perusahaan dan munisipalitas juga beroperasi berbeda. Kasus menggambarkan mekanisme, tetapi tidak menggantikan pengujian IVEEM.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 81"
+    },
+    "ur": {
+      "q": "کیا بحران میں مبتلا دس مشہور کمپنیاں ثابت کرتی ہیں کہ تنوع نہ لانے سے بلدیاتی دیوالیہ پن ہوتا ہے؟",
+      "a": "نہیں۔ مثالیں مسائل پیدا ہونے کے بعد منتخب ہوئیں اور ان مسائل کے متعدد اسباب ہو سکتے ہیں۔ کمپنیاں اور بلدیات مختلف طریقے سے کام کرتی ہیں۔ مثالیں طریقۂ کار واضح کرتی ہیں مگر IVEEM کی جانچوں کا متبادل نہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 81"
+    }
+  },
+  "B82": {
+    "pt-PT": {
+      "q": "Diversificar é sempre racional, mesmo perdendo retorno? Uma carteira 100% em acções dura necessariamente menos?",
+      "a": "Não existe regra universal. Diversificar pode reduzir riscos, mas os resultados dependem dos activos ou sectores combinados. Uma carteira só de acções pode conter muitas empresas diferentes e continuar exposta aos riscos do mercado accionista. Municípios não são carteiras financeiras; a comparação tem limites.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 82"
+    },
+    "en-US": {
+      "q": "Is diversification always rational even at the expense of returns? Must a 100% equity portfolio last less time?",
+      "a": "There is no universal rule. Diversification can reduce risks, but outcomes depend on which assets or sectors are combined. An all-equity portfolio can hold many different companies and still face equity-market risks. Municipalities are not financial portfolios, so the comparison has limits.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 82"
+    },
+    "es": {
+      "q": "¿Diversificar siempre es racional aunque se pierda rendimiento? ¿Una cartera 100% en acciones dura necesariamente menos?",
+      "a": "No hay regla universal. Diversificar puede reducir riesgos, pero los resultados dependen de los activos o sectores combinados. Una cartera solo de acciones puede incluir muchas empresas y seguir expuesta al riesgo del mercado bursátil. Los municipios no son carteras financieras, por lo que la comparación tiene límites.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 82"
+    },
+    "fr": {
+      "q": "Diversifier est-il toujours rationnel, même au détriment du rendement ? Un portefeuille à 100% en actions dure-t-il nécessairement moins longtemps ?",
+      "a": "Il n’existe pas de règle universelle. La diversification peut réduire les risques, mais les résultats dépendent des actifs ou secteurs combinés. Un portefeuille exclusivement en actions peut détenir de nombreuses entreprises tout en restant exposé au risque boursier. Les communes ne sont pas des portefeuilles financiers ; la comparaison a ses limites.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 82"
+    },
+    "zh": {
+      "q": "即使牺牲收益，多元化也总是理性的吗？100%股票投资组合一定更短命吗？",
+      "a": "不存在普遍规则。多元化可能降低风险，但结果取决于组合了哪些资产或行业。全股票投资组合可持有许多不同公司，却仍暴露于股票市场风险。市镇并非金融投资组合，类比有局限。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题82"
+    },
+    "hi": {
+      "q": "प्रतिफल घटने पर भी क्या विविधीकरण हमेशा तर्कसंगत है? क्या 100% शेयर पोर्टफोलियो अनिवार्यतः कम टिकता है?",
+      "a": "कोई सार्वभौमिक नियम नहीं। विविधीकरण जोखिम घटा सकता है, लेकिन परिणाम इस पर निर्भर हैं कि कौन सी परिसंपत्तियाँ या क्षेत्र मिलाए गए। केवल शेयरों का पोर्टफोलियो कई कंपनियाँ रखकर भी शेयर बाजार जोखिम झेल सकता है। नगरपालिकाएँ वित्तीय पोर्टफोलियो नहीं हैं, इसलिए तुलना सीमित है।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 82"
+    },
+    "ar": {
+      "q": "هل التنويع عقلاني دائماً حتى مع خسارة العائد؟ وهل تدوم محفظة أسهم بنسبة 100% مدة أقصر بالضرورة؟",
+      "a": "لا توجد قاعدة عامة. قد يخفض التنويع المخاطر لكن النتائج تعتمد على الأصول أو القطاعات المجمعة. قد تضم محفظة الأسهم فقط شركات كثيرة وتظل معرضة لمخاطر سوق الأسهم. البلديات ليست محافظ مالية، لذا للتشبيه حدود.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 82"
+    },
+    "bn": {
+      "q": "রিটার্ন কমলেও কি বৈচিত্র্যায়ন সবসময় যুক্তিসংগত? 100% শেয়ারের পোর্টফোলিও কি অবশ্যই কম দিন টেকে?",
+      "a": "সর্বজনীন নিয়ম নেই। বৈচিত্র্যায়ন ঝুঁকি কমাতে পারে, কিন্তু ফল কোন সম্পদ বা খাত একত্র করা হয়েছে তার ওপর নির্ভর করে। শুধু শেয়ারের পোর্টফোলিও বহু কোম্পানি রেখেও শেয়ারবাজারের ঝুঁকিতে উন্মুক্ত থাকতে পারে। পৌরসভা আর্থিক পোর্টফোলিও নয়, তাই তুলনার সীমা আছে।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 82"
+    },
+    "id": {
+      "q": "Apakah diversifikasi selalu rasional walau mengorbankan imbal hasil? Apakah portofolio 100% saham pasti lebih singkat bertahan?",
+      "a": "Tidak ada aturan universal. Diversifikasi dapat mengurangi risiko, tetapi hasilnya bergantung pada aset atau sektor yang digabungkan. Portofolio seluruhnya saham dapat memuat banyak perusahaan dan tetap terpapar risiko pasar saham. Munisipalitas bukan portofolio finansial; analoginya terbatas.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 82"
+    },
+    "ur": {
+      "q": "کیا منافع کم ہونے پر بھی تنوع ہمیشہ عقلی ہے؟ کیا 100% حصص کا پورٹ فولیو لازماً کم عرصہ چلتا ہے؟",
+      "a": "کوئی عالمگیر قاعدہ نہیں۔ تنوع خطرہ کم کر سکتا ہے مگر نتائج منتخب اثاثوں یا شعبوں پر منحصر ہیں۔ صرف حصص والا پورٹ فولیو کئی کمپنیوں کے باوجود حصص کی منڈی کے خطرات سے معرض رہ سکتا ہے۔ بلدیات مالیاتی پورٹ فولیو نہیں ہیں، اس لیے موازنے کی حدود ہیں۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 82"
+    }
+  },
+  "B83": {
+    "pt-PT": {
+      "q": "Porque estudar também a Fujifilm e a Netflix, em vez de seleccionar apenas empresas que fracassaram?",
+      "a": "Observar apenas fracassos pode fazer parecer que a hipótese está sempre correcta. Fujifilm e Netflix são exemplos de empresas que alteraram actividades ou modelos de negócio. Comparar trajectórias diferentes ajuda a pensar em explicações alternativas, sem provar causalidade.",
+      "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 83"
+    },
+    "en-US": {
+      "q": "Why also study Fujifilm and Netflix instead of selecting only failed companies?",
+      "a": "Looking only at failures can make the hypothesis appear invariably correct. Fujifilm and Netflix are examples of companies that changed their activities or business models. Comparing different trajectories helps consider alternative explanations without proving causality.",
+      "source": "IVEEM thesis defense study guide (November 2026), question 83"
+    },
+    "es": {
+      "q": "¿Por qué estudiar también Fujifilm y Netflix en vez de seleccionar solo empresas fracasadas?",
+      "a": "Mirar únicamente fracasos puede hacer parecer que la hipótesis siempre es correcta. Fujifilm y Netflix son ejemplos de empresas que cambiaron sus actividades o modelos de negocio. Comparar trayectorias distintas ayuda a considerar explicaciones alternativas sin demostrar causalidad.",
+      "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 83"
+    },
+    "fr": {
+      "q": "Pourquoi étudier aussi Fujifilm et Netflix au lieu de ne sélectionner que des entreprises ayant échoué ?",
+      "a": "N’observer que les échecs peut donner l’impression que l’hypothèse est toujours juste. Fujifilm et Netflix illustrent des entreprises ayant modifié leurs activités ou modèles économiques. Comparer des trajectoires différentes aide à envisager d’autres explications sans démontrer la causalité.",
+      "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 83"
+    },
+    "zh": {
+      "q": "为什么还要研究Fujifilm和Netflix，而不是只挑选失败企业？",
+      "a": "只观察失败案例可能使假设看起来总是正确。Fujifilm和Netflix是改变业务活动或商业模式的企业案例。比较不同发展轨迹有助于考虑替代解释，但不能证明因果关系。",
+      "source": "IVEEM论文答辩学习指南（2026年11月），问题83"
+    },
+    "hi": {
+      "q": "केवल विफल कंपनियों के बजाय Fujifilm और Netflix का भी अध्ययन क्यों करें?",
+      "a": "सिर्फ विफलताएँ देखने से परिकल्पना हमेशा सही लग सकती है। Fujifilm और Netflix ने अपनी गतिविधियाँ या व्यवसाय मॉडल बदले। अलग प्रक्षेपपथों की तुलना वैकल्पिक व्याख्याओं पर सोचने में मदद करती है, कारणता सिद्ध नहीं करती।",
+      "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 83"
+    },
+    "ar": {
+      "q": "لماذا ندرس أيضاً Fujifilm وNetflix بدلاً من اختيار الشركات الفاشلة فقط؟",
+      "a": "قد تجعل دراسة حالات الفشل وحدها الفرضية تبدو صحيحة دائماً. تمثل Fujifilm وNetflix شركتين غيرتا أنشطتهما أو نماذج أعمالهما. تساعد مقارنة المسارات المختلفة على التفكير في تفسيرات بديلة دون إثبات السببية.",
+      "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 83"
+    },
+    "bn": {
+      "q": "শুধু ব্যর্থ প্রতিষ্ঠান না বেছে Fujifilm ও Netflix-ও কেন গবেষণা করা হবে?",
+      "a": "শুধু ব্যর্থতা দেখলে অনুমানটি সবসময় সঠিক মনে হতে পারে। Fujifilm ও Netflix নিজেদের কার্যক্রম বা ব্যবসায়িক মডেল বদলেছে। ভিন্ন গতিপথ তুলনা বিকল্প ব্যাখ্যা ভাবতে সাহায্য করে, কার্যকারণ প্রমাণ করে না।",
+      "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 83"
+    },
+    "id": {
+      "q": "Mengapa juga mempelajari Fujifilm dan Netflix alih-alih hanya memilih perusahaan yang gagal?",
+      "a": "Melihat kegagalan saja dapat membuat hipotesis seolah selalu benar. Fujifilm dan Netflix adalah contoh perusahaan yang mengubah kegiatan atau model bisnisnya. Membandingkan lintasan berbeda membantu mempertimbangkan penjelasan alternatif tanpa membuktikan kausalitas.",
+      "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 83"
+    },
+    "ur": {
+      "q": "صرف ناکام کمپنیوں کے بجائے Fujifilm اور Netflix کا بھی مطالعہ کیوں؟",
+      "a": "صرف ناکامیوں کو دیکھنے سے مفروضہ ہمیشہ درست معلوم ہو سکتا ہے۔ Fujifilm اور Netflix نے اپنی سرگرمیاں یا کاروباری ماڈل تبدیل کیے۔ مختلف سفر کا موازنہ متبادل تشریحات پر غور میں مدد دیتا ہے مگر سببیت ثابت نہیں کرتا۔",
+      "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 83"
+    }
+  }
+});
