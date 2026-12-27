@@ -1,7 +1,7 @@
-# IVEEM 0.3.1 em revisão
+# IVEEM 0.3.1 publicado
 
 **27 de dezembro de 2026**
-A referência permanece 2026.12.22-r13-recup.1. Esta revisão preserva a base e a escala do índice. A comparação de limiares no diagnóstico é um exercício de sensibilidade. A versão em revisão pode ser aberta no caderno portátil gerado com as instruções do [catálogo](README.md).
+A referência permanece 2026.12.22-r13-recup.1. Esta revisão preserva a base e a escala do índice. A comparação de limiares no diagnóstico é um exercício de sensibilidade. A versão publicada pode ser aberta no caderno portátil gerado com as instruções do [catálogo](README.md).
 
 ## Sete etapas
 

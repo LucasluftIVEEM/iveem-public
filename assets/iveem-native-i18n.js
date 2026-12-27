@@ -300,9 +300,9 @@ window.IVEEM_NATIVE_I18N={
     "Do not share personal data. Your questions are neither transmitted nor stored by the assistant. The conversation is automatically cleared when you leave the page. Greetings use only the device's local date and time, without accessing your location.",
     "Não partilhe dados pessoais. As suas perguntas não são enviadas nem armazenadas pela assistente. A conversa é apagada automaticamente ao sair da página. Os cumprimentos utilizam apenas a data e a hora locais do dispositivo, sem consultar a sua localização."
   ],
-  "Pesquisa econômica · Transparência científica · Portal v0.3": [
-    "Economic research · Scientific transparency · Portal v0.3",
-    "Investigação económica · Transparência científica · Portal v0.3"
+  "Pesquisa econômica · Transparência científica · Portal v0.3.1": [
+    "Economic research · Scientific transparency · Portal v0.3.1",
+    "Investigação económica · Transparência científica · Portal v0.3.1"
   ],
   "Instagram oficial ↗": [
     "Official Instagram ↗",
@@ -9626,15 +9626,15 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "id": "Jangan bagikan data pribadi. Asisten tidak mengirim atau menyimpan pertanyaan Anda. Percakapan otomatis dihapus saat meninggalkan halaman. Sapaan hanya menggunakan tanggal dan waktu lokal perangkat, tanpa memeriksa lokasi Anda.",
     "ur": "ذاتی ڈیٹا شیئر نہ کریں۔ معاون آپ کے سوالات نہ بھیجتی ہے نہ محفوظ کرتی ہے۔ صفحہ چھوڑنے پر گفتگو خودکار طور پر مٹ جاتی ہے۔ سلام صرف آلے کی مقامی تاریخ اور وقت استعمال کرتا ہے، آپ کا مقام معلوم نہیں کرتا۔"
   },
-  "Pesquisa econômica · Transparência científica · Portal v0.3": {
-    "es": "Investigación económica · Transparencia científica · Portal v0.3",
-    "fr": "Recherche économique · Transparence scientifique · Portail v0.3",
-    "zh": "经济研究 · 科学透明度 · 门户 v0.3",
-    "hi": "आर्थिक अनुसंधान · वैज्ञानिक पारदर्शिता · पोर्टल v0.3",
-    "ar": "بحث اقتصادي · شفافية علمية · بوابة v0.3",
-    "bn": "অর্থনৈতিক গবেষণা · বৈজ্ঞানিক স্বচ্ছতা · পোর্টাল v0.3",
-    "id": "Riset ekonomi · Transparansi ilmiah · Portal v0.3",
-    "ur": "معاشی تحقیق · سائنسی شفافیت · پورٹل v0.3"
+  "Pesquisa econômica · Transparência científica · Portal v0.3.1": {
+    "es": "Investigación económica · Transparencia científica · Portal v0.3.1",
+    "fr": "Recherche économique · Transparence scientifique · Portail v0.3.1",
+    "zh": "经济研究 · 科学透明度 · 门户 v0.3.1",
+    "hi": "आर्थिक अनुसंधान · वैज्ञानिक पारदर्शिता · पोर्टल v0.3.1",
+    "ar": "بحث اقتصادي · شفافية علمية · بوابة v0.3.1",
+    "bn": "অর্থনৈতিক গবেষণা · বৈজ্ঞানিক স্বচ্ছতা · পোর্টাল v0.3.1",
+    "id": "Riset ekonomi · Transparansi ilmiah · Portal v0.3.1",
+    "ur": "معاشی تحقیق · سائنسی شفافیت · پورٹل v0.3.1"
   },
   "Blog pessoal de Lucas Luft (abre em nova aba)": {
     "es": "Blog personal de Lucas Luft (se abre en otra pestaña)",

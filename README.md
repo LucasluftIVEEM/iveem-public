@@ -3,7 +3,7 @@
 Portal de divulgação da monografia de Ciências Econômicas de Lucas Luft na UEPG (2026), sob orientação da Profa. Dra. Augusta Pelinski Raiher. Não é um site institucional da universidade.
 
 - Domínio: https://iveem.com.br/
-- Versão do portal: **v0.3** (arquitetura multipágina, início introdutório e consulta municipal em `/consulta/`)
+- Versão do portal: **v0.3.1** (arquitetura multipágina, início introdutório e consulta municipal em `/consulta/`)
 - Versão da base científica: 2026.12.22-r13-recup.1
 - Escopo: 399 municípios, 2006–2023, 7.182 registros, 7.179 escores completos.
 - [Dicionário, proveniência e limitações](data/README.md)
@@ -14,7 +14,7 @@ Publicação descritiva autorizada pelo autor, com ressalvas explícitas. O paco
 
 Contato: iveem.lucasluft@gmail.com
 
-## [Revisão 0.3.1 de 27 de dezembro de 2026](analises/00-revisao.md)
+## [Edição 0.3.1 de 27 de dezembro de 2026](analises/00-revisao.md)
 
 - [Catálogo dos sete módulos, fontes e testes](analises/README.md)
 - [Portal de análises](https://iveem.com.br/analises/) e [diagnóstico fiscal](https://iveem.com.br/analises/#fiscal)

@@ -1,6 +1,6 @@
 # Estado de publicação da série de 22/12/2026
 
-## Portal 0.3.1 em revisão · 27/12/2026
+## Portal 0.3.1 · 27/12/2026
 
 [Escopo da revisão](analises/00-revisao.md). Foram atualizados o caderno multilíngue, a evidência da Marie e o diagnóstico fiscal. A série de escores e o boletim histórico foram preservados.
 

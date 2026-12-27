@@ -1,6 +1,6 @@
 # Catálogo de análises do IVEEM Paraná
 
-[Portal de análises](https://iveem.com.br/analises/) · [Revisão 0.3.1 de 27/12/2026](00-revisao.md) · Lucas Luft, UEPG, 2026.
+[Portal de análises](https://iveem.com.br/analises/) · [Edição 0.3.1 de 27/12/2026](00-revisao.md) · Lucas Luft, UEPG, 2026.
 
 A série [2026.12.22-r13-recup.1](../release.json) foi preservada. Os 399 municípios têm 7.182 registros em 18 anos, com 7.179 índices completos. As simulações usam a precisão disponível antes do truncamento dos escores.
 

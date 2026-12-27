@@ -24,9 +24,9 @@ html = get("").decode("utf-8")
 assert 'id="home-map"' in html and 'id="municipio"' not in html, "Início deve apresentar o portal sem o painel de consulta"
 consulta = get("consulta/").decode("utf-8")
 assert 'id="municipio"' in consulta and 'id="data-load-status"' in consulta, "Consulta publicada não contém o painel esperado"
-assert 'Portal v0.3' in html and 'Portal v0.3' in consulta
+assert 'Portal v0.3.1' in html and 'Portal v0.3.1' in consulta
 for path in ("metodologia/", "dados/", "comparador/", "boletim-semanal/", "perguntas/", "sobre/", "contato/", "privacidade/"):
-    assert 'Portal v0.3' in get(path).decode("utf-8")
+    assert 'Portal v0.3.1' in get(path).decode("utf-8")
 assert 'href="/analises/#fiscal"' in html and 'data-analise="fiscal"' in consulta
 assert 'id="ledger"' in get("analises/").decode("utf-8")
 assert get("data/receitas/manifesto.json") == (ROOT / "data/receitas/manifesto.json").read_bytes()
