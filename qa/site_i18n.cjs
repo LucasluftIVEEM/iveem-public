@@ -49,3 +49,26 @@ console.log("OK:",keys.size,"catalogue entries in all translated locale options.
 for(const l of locales)for(const [source,required] of fixtures){const actual=w.IVEEM_LANGUAGE.translateText(source,l);assert.ok(actual&&typeof actual==="string");if(l!=="pt-PT")assert.notEqual(actual,source,l+" "+source);for(const value of required)assert.ok(actual.includes(value),l+" "+actual+" missing "+value);}
 for(const [pattern,en,kind] of w.IVEEM_NATIVE_PATTERNS){const re=new RegExp(pattern,"u");assert.ok(re);if(kind==="heading")continue;const placeholder=s=>[...s.matchAll(/\{(\d+)\}/g)].map(x=>x[1]).sort().join(",");for(const l of locales.filter(l=>!l.startsWith("en-"))){const target=w.IVEEM_LOCALIZED_PATTERNS[pattern]?.[l];assert.ok(target,l+" missing "+pattern);assert.equal(placeholder(target),placeholder(en),l+" placeholder mismatch "+pattern);}}
 console.log("OK: native dynamic consultation fixtures and template placeholders in all 11 translated locale options.");
+
+// Regional review: exact scientific statements, not global PT spelling changes.
+const reviewedPortugal=[
+ ["Média dos escores anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é porcentagem de exportações.","Média das pontuações anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é uma percentagem de exportações."],
+ ["Selecione município e período para consultar os escores.","Selecione o município e o período para consultar as pontuações."],
+ ["Não é possível dizer se o IVEEM melhorou ou piorou: falta um dos escores.","Não é possível dizer se o IVEEM melhorou ou piorou: falta uma das pontuações."],
+ ["Falta escore no ano inicial ou final.","Falta a pontuação do ano inicial ou final."],
+ ["O painel contém escores agregados, não microdados nem rubricas brutas. Consulte o","O painel contém pontuações agregadas, não microdados nem rubricas brutas. Consulte o"]
+];
+for(const [source,expected] of reviewedPortugal){
+ assert.ok(w.IVEEM_NATIVE_I18N[source],source);
+ assert.equal(w.IVEEM_LANGUAGE.translateText(source,"pt-PT"),expected);
+ assert.equal(w.IVEEM_LANGUAGE.translateText(source,"pt-BR"),source);
+}
+// Synthetic catalogue entry in memory only: exercise the British adapter without
+// changing the scientific catalogue, published data or original Portuguese text.
+const regionalSource="Teste regional sintético";
+const us="Analyze labor, modeling, defense, neighbors and normalization. The data license permits analysis. The policy may license use. See https://example.org/labor/normalization and labor@example.org.";
+w.IVEEM_NATIVE_I18N[regionalSource]=[us,regionalSource];
+assert.equal(w.IVEEM_LANGUAGE.translateText(regionalSource,"en-US"),us);
+assert.equal(w.IVEEM_LANGUAGE.translateText(regionalSource,"en-GB"),"Analyse labour, modelling, defence, neighbours and normalisation. The data licence permits analysis. The policy may license use. See https://example.org/labor/normalization and labor@example.org.");
+delete w.IVEEM_NATIVE_I18N[regionalSource];
+console.log("OK: selected regional scientific phrases, British spelling and intact links.");
