@@ -1,0 +1,241 @@
+{
+  "serie": "2026.12.22-r13-recup.1",
+  "origem_rais": "agregados por município e divisão",
+  "tratamento_FF": {
+    "direta": 7044,
+    "interp": 15,
+    "doc": 1,
+    "tce": 31,
+    "outra": 1,
+    "rreo": 87,
+    "terra": 1,
+    "dca": 1,
+    "mira": 1
+  },
+  "sha256_tau": "b9b5ee945d14b49e82de80737475dfbfe950fb0eb55fcf24be96124e63cd528b",
+  "anos": [
+    {
+      "ano": 2006,
+      "sha256_rais": "db33d61f0fd03ff3055ab65afe5234947861152f8cd498514165a17202be7425",
+      "sha256_vaf": "e87465cab2f6753db4777eabd2b6914d76687ec787e9c0a3acfb4529fceecc23",
+      "sha256_comex": "fd1a85f5c5bb934c8b4c75315917d58b337d7a8a5dfe721f9d067e23b504af83",
+      "linhas_PR": 52225,
+      "cotacoes": 249,
+      "cambio": 2.1771072289156628,
+      "sha256_bcb": "25a396d665d64a486bc67e786c7b071e88d25a82fc347cacae052413a55b0a8b"
+    },
+    {
+      "ano": 2007,
+      "sha256_rais": "8afe4e3b1d1565e1ccc4f689c3ca3dd14de791be6f6445d7c376f6e415473d59",
+      "sha256_vaf": "c6a81bce3f447a8d3ac4b855b5f3416ad9595e35f601fb23b08264eb9e57d774",
+      "sha256_comex": "cfb3d975c74bbf9aaab35e3161f3d2b5d142c761e0773f59afa311a2b754b500",
+      "linhas_PR": 56638,
+      "cotacoes": 250,
+      "cambio": 1.9483076,
+      "sha256_bcb": "27735e9deb1ae59232c38f5cc24f15a55abfb2b3be3e82f78629a5706b255999"
+    },
+    {
+      "ano": 2008,
+      "sha256_rais": "d160b6b919896cd763b29cfe078e4c9c3a1fd17078cfd4be4294383e3db08474",
+      "sha256_vaf": "71c64616ff2b3903133fc5bf009252db0927574f80c658eebd1ee54d909011fd",
+      "sha256_comex": "a943472d865eab8155a5a313cb6877efd8968ce7aabd2644f1fbafa00b980236",
+      "linhas_PR": 56522,
+      "cotacoes": 254,
+      "cambio": 1.8374673228346456,
+      "sha256_bcb": "dbc9b2b12ec96e68e502140d66cdf7753cff096557b007828deec74da1a1a7ab"
+    },
+    {
+      "ano": 2009,
+      "sha256_rais": "ef28b0127e1b21a380b1a0f089ba80804a428437c65e597e0395f6d617d82681",
+      "sha256_vaf": "9156f879a1d02600e6ca99fcacf5d8e90b87522048ea28c64e262c2d3c801bda",
+      "sha256_comex": "145969f3a17680f856c23f023b7ac87e5ff538c3a5b9f437c6ffd63b1c9e953c",
+      "linhas_PR": 53393,
+      "cotacoes": 250,
+      "cambio": 1.9935492,
+      "sha256_bcb": "c9088c842f570c9a9908d0bbd504ced2e352fa43c33866fca65e02759570aa33"
+    },
+    {
+      "ano": 2010,
+      "sha256_rais": "4847903bb5816938ed50d56b7b3eea9628694ede217d827739f891c9ace40f5a",
+      "sha256_vaf": "27cc3acea365cde042e8f7dead4767eb76423a00ae14fcb5d3c688676f176f1c",
+      "sha256_comex": "db09b60f9bf139d91fa238ef85edb104b9693c4a26b79406679a8c7b43e3c9c0",
+      "linhas_PR": 57097,
+      "cotacoes": 251,
+      "cambio": 1.759307171314741,
+      "sha256_bcb": "091376117bd0cf6765c4d0454ed088b7d7e77605c0e9f1c4d353024569c619c2"
+    },
+    {
+      "ano": 2011,
+      "sha256_rais": "e319ff8d48464bca3715cc65213a210e1ea8dba981a1f7513e9297a1ba9a90aa",
+      "sha256_vaf": "c18578f060a570c7257acfb9547f63d7120ffc7550c44a55621024e0e35d6876",
+      "sha256_comex": "62a0c0f924d2f9f77076685a9e97dbbcb93794f6f5908deab384839f1fe83c4d",
+      "linhas_PR": 56959,
+      "cotacoes": 251,
+      "cambio": 1.6746342629482072,
+      "sha256_bcb": "a577e96e8e5003584359ba4e8e6a49055e70fbc6d01ff40fd905127c87df1292"
+    },
+    {
+      "ano": 2012,
+      "sha256_rais": "f8887a9691d2443e7e64f5c96b049caef870af860f304587478f053786989303",
+      "sha256_vaf": "ae37f7f779b58e05a8203621dc834ee8d0d3f77bcd4200a9e434b41a6baf14c3",
+      "sha256_comex": "c374f44023536aa05ac0ed2f301815096b865d5ef4dd5b048f9cb8bbf9de9dd8",
+      "linhas_PR": 56198,
+      "cotacoes": 251,
+      "cambio": 1.9549916334661355,
+      "sha256_bcb": "69c7cdcf9e5ebb59d6db986332c18ed236a68904b2bc6671b751969a3412c6b9"
+    },
+    {
+      "ano": 2013,
+      "sha256_rais": "a84304ce21e96046b4058f7a69836c75df9146beded3299a081295acb6a1ec0f",
+      "sha256_vaf": "adb9b0e2639acc547f6c87eeaf5f86b239d29590ada2ffa9aaa12bff8c444e33",
+      "sha256_comex": "8f15637577c621819ddda86493cea835f671deb4a09d8773d6cae760eda39a67",
+      "linhas_PR": 57420,
+      "cotacoes": 253,
+      "cambio": 2.160507509881423,
+      "sha256_bcb": "dce610136c5200fa6f94300f084fb558999befcebb78fc75067275ea72bbebcc"
+    },
+    {
+      "ano": 2014,
+      "sha256_rais": "c0ef154ec811f7a420293d36b62d75ae7e04981cf67bee6ca0ae9c59705967f9",
+      "sha256_vaf": "8c2aff9db5c6cd3688a057ce49b5d001dfaecbb70e2068d00a191c6eca8002b7",
+      "sha256_comex": "65c9e7383773d1e645d3109e58f89ae61762881f5eb997a046d746710293c731",
+      "linhas_PR": 58370,
+      "cotacoes": 253,
+      "cambio": 2.3547158102766796,
+      "sha256_bcb": "5b56a816c7a7f17dbc5d16591dd87b86c7e5cffc0d34cc07a3cb9932b4576b2e"
+    },
+    {
+      "ano": 2015,
+      "sha256_rais": "2e045355b75c8a72391b77b5bf3ac005650bae7950b98b691f9e5365857abc8a",
+      "sha256_vaf": "eb7a061ea8b543cad77dd141bc3d6186b078cdf3aad7debe720a4322bb45e5e5",
+      "sha256_comex": "b30d61c594e7011e17daab1ab7a85d3ce68f79f7d35b4ccfd286b5336eb0e6f3",
+      "linhas_PR": 59900,
+      "cotacoes": 250,
+      "cambio": 3.338696,
+      "sha256_bcb": "57f499d88f962f58eeb984fa0231db3f260cd04647ffb7cbd744292c8a3218ec"
+    },
+    {
+      "ano": 2016,
+      "sha256_rais": "50891b3c91f893b12b8654d7723e4c2662f3aaa83727d64eef421d9fbed953fc",
+      "sha256_vaf": "c105dcb0d1429144a884d94739fd4afd2c3448a6cd3a36b324d3cbc0900c805f",
+      "sha256_comex": "ab3205c2935ba326028649f69f32b0f5df1760a69b718b1c1ef43036c0408991",
+      "linhas_PR": 64789,
+      "cotacoes": 251,
+      "cambio": 3.483327091633466,
+      "sha256_bcb": "f9516a0be09bb9b860f43d1bfa2f17921c17d7e216871f2b47fe96811fc43693"
+    },
+    {
+      "ano": 2017,
+      "sha256_rais": "f2a07aa127fe2f697bf9e0cd95f921ea8f0f3604baed2846289414ed8d24393b",
+      "sha256_vaf": "4a54ee372c0d935c5ed421f32c0c4d2002d350a2c7c4eb442462dd7731f883bf",
+      "sha256_comex": "852428ab18b90176ae8c084267874ea21022e9784933c51d5b23b16e13bf2ca3",
+      "linhas_PR": 66119,
+      "cotacoes": 249,
+      "cambio": 3.1925453815261045,
+      "sha256_bcb": "9841c76d52b442c3aea2aa9a46753e2d72bfebff653b90b710a269a7a3e2101c"
+    },
+    {
+      "ano": 2018,
+      "sha256_rais": "e5c435d59c9b1f836c6fe46fa30732b61fd0d945762d0ab9b62be68d40ebf354",
+      "sha256_vaf": "e4548bd4fdfe29552d592733cb625094e1950fdc793e8cfbf7208fae982ca25d",
+      "sha256_comex": "65b3eaeb17f74e466258e50347bc308cf916a7b1076e81d3f71eb337c98dfdd9",
+      "linhas_PR": 69146,
+      "cotacoes": 250,
+      "cambio": 3.6557844,
+      "sha256_bcb": "99afa8387193c9fa88f7bf537045fb754bb083ee5e40753535e327ec517b850f"
+    },
+    {
+      "ano": 2019,
+      "sha256_rais": "1ba2e26cf011437cf939f7c26842dd149e4a993fdb166edf120c7e81758ac30e",
+      "sha256_vaf": "bbabb886dbd026ca9bce6b7a7f34ae1c0e82699bf35788e2536a94a258bf58b8",
+      "sha256_comex": "9bcbe49655224ed4318f858a1f12b2b653376e88711cbbf55169e654ffc4a95c",
+      "linhas_PR": 85749,
+      "cotacoes": 253,
+      "cambio": 3.9461185770750986,
+      "sha256_bcb": "3bb453067f6995c70d27850be1b04c4e6458457500a43e40931e42cd091fa609"
+    },
+    {
+      "ano": 2020,
+      "sha256_rais": "0c4627e09408aee9b3ac836e93e9caa7c24da14e3398f7cae8164a40a2410711",
+      "sha256_vaf": "f317e930628614db9f3e61eb9ca4f0d6f5c88c90e2c17337c9b5145d189c945f",
+      "sha256_comex": "03e9f20049b934a6fdd3a224e52088e8bdf3ce8e1640caa70a72771beee11d2f",
+      "linhas_PR": 86791,
+      "cotacoes": 251,
+      "cambio": 5.157772908366534,
+      "sha256_bcb": "8ae655214093cace877b6c031a9054771d116f42b288ea858e18991e31622101"
+    },
+    {
+      "ano": 2021,
+      "sha256_rais": "e08b752ecab1c5566f8c795bce1f2a9bfccbc7348e6ab78402588facf266b7b1",
+      "sha256_vaf": "0a2f4c075e10ebc0a74a8bbc9064ce1d93d2c32d85bf9e37a7f5f17263d6b2ac",
+      "sha256_comex": "cd2948840e42585b1ac0f8c0d2b69fe13a187a0202d32e5d592f7d85024f5e03",
+      "linhas_PR": 97508,
+      "cotacoes": 251,
+      "cambio": 5.395560557768924,
+      "sha256_bcb": "3504a59d2d830bf90b117369642d352bebbfa3327783ed12826322c7c9a19de0"
+    },
+    {
+      "ano": 2022,
+      "sha256_rais": "a69e950f0f47cf3e715e52f339c943f774f6207b3864dadb07efa916c1fcdc6a",
+      "sha256_vaf": "943080ac5d14bf9a12a6e7e2f3beb552d5fb5c1503b8c751bb88b2dcf273d316",
+      "sha256_comex": "251132c83074c5069cfec8e2c2375d328642aaf583a4125214682f66c4540af8",
+      "linhas_PR": 101105,
+      "cotacoes": 251,
+      "cambio": 5.165482470119522,
+      "sha256_bcb": "bc730dda26778ad8c0f0500ab8c13ecc9daded0db0e206717900ae3bd9dfdbe3"
+    },
+    {
+      "ano": 2023,
+      "sha256_rais": "76c18381c5e50b90752b52c4ed0e4248388f65ca9409ffca1e0f712e198bec65",
+      "sha256_vaf": "55c83de8c21ca7d68e72a0d8f8792dec23e3e8a952d202cdca2a16e8d25a9f03",
+      "sha256_comex": "be8b153fc1af15a1cac3f5987d3f3c52c22264e5c88f120a9a497f59679eef3d",
+      "linhas_PR": 101868,
+      "cotacoes": 249,
+      "cambio": 4.995348192771084,
+      "sha256_bcb": "45a23cb5fd3c5e1cef456c06a522c14329d74c04fd88e545fd7c4eac062ef96f"
+    }
+  ],
+  "extremos_ESE_IEXP": [
+    [
+      0.0,
+      0.96
+    ],
+    [
+      0.0,
+      5.117018685347509
+    ]
+  ],
+  "comparacoes": {
+    "CP": {
+      "n": 7179,
+      "ausentes": 3,
+      "maximo": 4.440892098500626e-16,
+      "fora": 0
+    },
+    "FF": {
+      "n": 7182,
+      "ausentes": 0,
+      "maximo": 3.3306690738754696e-16,
+      "fora": 0
+    },
+    "BSOF": {
+      "n": 7179,
+      "ausentes": 3,
+      "maximo": 4.440892098500626e-16,
+      "fora": 0
+    },
+    "DEXT": {
+      "n": 7179,
+      "ausentes": 3,
+      "maximo": 4.579669976578771e-16,
+      "fora": 0
+    },
+    "IVEEM": {
+      "n": 7179,
+      "ausentes": 3,
+      "maximo": 4.440892098500626e-16,
+      "fora": 0
+    }
+  },
+  "tolerancia": 1e-10
+}

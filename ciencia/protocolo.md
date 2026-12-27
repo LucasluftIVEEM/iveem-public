@@ -1,0 +1,8 @@
+# Plano de análise externa · 27 de dezembro de 2026
+
+Plano local escrito antes da extração dos desfechos. Não é pré-registro independente. Universo fixo de 399 municípios do Paraná, chaves IBGE de sete dígitos. Nenhuma interpolação de desfecho.
+
+1. Comparar o IVEEM inicial à perda proporcional em log do PIB municipal nominal do IBGE. Hipótese direcional de maior perda com maior vulnerabilidade. Janela principal 2019–20. Replicações 2015–16 e 2022–23, conforme disponibilidade. Spearman bilateral, intervalos percentis de 95% por reamostragem de regiões imediatas e ajuste de Holm na família de três testes. Reportar também sinal, resultados nulos e contrários. Examinar a mudança populacional intercensitária de 2010 a 2022 como desfecho secundário. Fontes externas à matriz, com possível sobreposição econômica e de insumos no PIB. Nenhum é padrão-ouro.
+2. Identificação. Comparar a mudança de crescimento em 2020 entre quintis extremos definidos em 2019. Examinar os dois anos anteriores e um contraste placebo. Agrupar por região imediata. Exposição observacional e choque disseminado impedem interpretar a diferença como efeito causal identificado.
+3. Previsão retrospectiva. Estimar ano a ano de 2016 a 2023 com treinamento estritamente anterior. Prever crescimento nominal de log do PIB, usando como referências média do treino e regressão com nível e crescimento anterior. Testar ganho incremental da composição com extremos até a origem e razões fiscais diretas. Comparar erro absoluto e quadrático na mesma amostra. Os dados são de edição revisada e não documentam o que estava disponível a cada data.
+4. Se dados ou definição exigirem mudança, registrar motivo, versão, cobertura e sensibilidade. Nenhuma dessas análises altera o IVEEM.
