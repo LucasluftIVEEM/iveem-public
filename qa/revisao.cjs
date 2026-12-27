@@ -29,7 +29,7 @@ for(let n=2006;n<=2023;n++){
 console.log("Robustez conferida em 18 anos e 72 cenários de exclusão.");
 for(let year=2006;year<=2023;year++){
  const refs=y(year).map(r=>r[3]).sort((a,b)=>a-b);
- for(const code of ["4106902","4109609","4116000","4127205","4118501"]){
+ for(const code of y(year).map(r=>r[0])){
   const r=city(code,year),f=M.fiscal(data,code,year);
   assert.equal(f.med,refs[199]);
   assert.equal(f.n,399);
@@ -43,12 +43,17 @@ console.log("FF, mediana, participação e variação conferidas.");
 const fixture=[["A",2023,0,0,0,0,0,[]],["C",2023,1,0,0,0,.25,[]],["B",2023,0,1,0,0,.25,[]],["D",2022,0,0,0,0,0,[]]];
 assert.deepEqual(M.neighbors(fixture,"A",2023).map(x=>[x.r[0],x.dist]),[["B",.5],["C",.5]]);
 assert.deepEqual(M.neighbors(data,"4118501",2008),[]);
-for(const yr of [2006,2008,2023]){
+let distances=0;
+for(let yr=2006;yr<=2023;yr++){
  const a=y(yr);
  for(const r of a.filter(M.complete)){
   const candidates=M.neighbors(a,r[0],yr);
   assert.equal(candidates.length,yr===2008?395:398);
+  assert.equal(new Set(candidates.map(t=>t.r[0])).size,candidates.length);
   for(const [i,t] of candidates.entries()){
+   distances++;
+   assert.equal(t.r[1],yr);
+   for(let k=0;k<4;k++)assert.equal(t.dif[k],t.r[k+2]-r[k+2]);
    assert.notEqual(t.r[0],r[0]);
    assert.ok(t.dist>=0&&t.dist<=1);
    if(i>0)assert.ok(t.dist>=candidates[i-1].dist);
@@ -56,7 +61,8 @@ for(const yr of [2006,2008,2023]){
   }
  }
 }
-console.log("Similaridade conferida em 2006, 2008 e 2023, inclusive empates e perfis ausentes.");
+assert.equal(distances,17*399*398+396*395);
+console.log("Similaridade conferida nos 18 anos, inclusive empates, perfis ausentes e",distances,"distâncias direcionais.");
 const issue=M.bulletin(data,2006,2023);
 assert.equal(issue.n,399);
 assert.deepEqual(issue.counts,[343,39,15,2]);
@@ -70,3 +76,26 @@ for(const p of issue.pairs){
  if(p.change[1]<0&&p.change[4]>0)assert.ok(p.change[0]+p.change[2]+p.change[3]>-p.change[1]);
 }
 console.log("Boletim conferido, incluindo os 39 casos de direções opostas.");
+
+global.window={};
+require("../analises/limiares.js");
+const {limiares,decisoes,n,alteracoes}=window.IVEEM_LIMIARES;
+assert.deepEqual(limiares,[.01,.02,.03,.04,.05]);
+assert.deepEqual(decisoes,[[202,4,47],[84,4,47],[49,4,47],[32,4,47],[26,4,47]]);
+const annualFiscal=data.filter(r=>r[1]>=2015);
+assert.equal(n,3591);
+assert.equal(n,annualFiscal.length);
+assert.equal(Object.keys(alteracoes).length,176);
+const changes=limiares.map(()=>0);
+for(const [code,year,,ff] of annualFiscal){
+ const scores=alteracoes[code+"/"+year]||limiares.map(()=>null);
+ assert.equal(scores.length,5);
+ assert.equal(scores[1],null);
+ scores.forEach((value,i)=>{
+   if(value===null)return;
+   assert.ok(Number.isFinite(value)&&value>=0&&value<=1&&Math.abs(ff-value)>1e-10);
+   changes[i]++;
+ });
+}
+assert.deepEqual(changes,[118,0,35,52,58]);
+console.log("Verificadas",n*5,"posições de cenário e 176 pares com variação fiscal.");

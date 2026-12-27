@@ -1,5 +1,9 @@
 # Estado de publicação da série de 22/12/2026
 
+## Portal 0.3.1 em revisão · 27/12/2026
+
+[Escopo da revisão](analises/00-revisao.md). Foram atualizados o caderno multilíngue, a evidência da Marie e o diagnóstico fiscal. A série de escores e o boletim histórico foram preservados.
+
 ## Portal 0.3 · 26/12/2026
 
 O [catálogo da edição](analises/README.md) lista as sete seções de análises, os verificadores e o boletim histórico. A divulgação das [receitas](data/receitas/) tem manifesto próprio. O arquivo de escores e o manifesto da série de 22/12 permanecem intactos. A Marie reconhece perguntas sobre os motivos da criação do IVEEM e o papel dos demais índices. As [notas de precisão](analises/05-contas.md) afetam somente 36 quadros de receitas.

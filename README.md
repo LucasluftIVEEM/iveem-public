@@ -14,7 +14,7 @@ Publicação descritiva autorizada pelo autor, com ressalvas explícitas. O paco
 
 Contato: iveem.lucasluft@gmail.com
 
-## Edição de 26 de dezembro de 2026
+## [Revisão 0.3.1 de 27 de dezembro de 2026](analises/00-revisao.md)
 
 - [Catálogo dos sete módulos, fontes e testes](analises/README.md)
 - [Portal de análises](https://iveem.com.br/analises/) e [diagnóstico fiscal](https://iveem.com.br/analises/#fiscal)

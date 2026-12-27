@@ -12,14 +12,15 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="../assets/iveem-language.css?v=5">
 <script defer src="../assets/iveem-native-i18n.js?v=37"></script>
-<script defer src="../assets/iveem-language.js?v=18"></script>
+<script defer src="idiomas.js?v=1"></script>
+<script defer src="../assets/iveem-language.js?v=19"></script>
 <link rel="stylesheet" href="painel.css">
 </head>
 <body>
 <a class="skip" href="#main">Ir para o conteúdo</a>
-<header><div class="wrap head"><a class="brand" href="/"><img alt="" src="../assets/parana-marca.svg" width="59" height="42"><div>IVEEM <span>Paraná</span><small>Pesquisa econômica municipal</small></div></a><div class="actions"><a class="button" href="/">Início</a><a class="button" id="consult-city" href="/consulta/">Consulta Municipal</a></div></div></header>
+<header><div class="wrap head"><a class="research-brand" href="/"><img alt="" src="../assets/parana-marca.svg" width="59" height="42"><div>IVEEM <span>Paraná</span><small>Pesquisa econômica municipal</small></div></a><div class="actions"><a class="button" href="/">Início</a><a class="button" id="consult-city" href="/consulta/">Consulta Municipal</a></div></div></header>
 <main class="wrap" id="main">
- <div class="hero"><div><p class="over">Caderno de pesquisa · 26 dez 2026</p><h1>Análises municipais</h1><p>Confira os cálculos e explore cenários com a série municipal de 2006 a 2023.</p></div>
+ <div class="hero"><div><p class="over">Caderno de pesquisa · 27 dez 2026</p><h1>Análises municipais</h1><p>Confira os cálculos e explore cenários com a série municipal de 2006 a 2023.</p></div>
  <div class="source"><span>Referência da análise</span><strong>2026.12.22-r13-recup.1</strong><span id="state" role="status">Verificando a base…</span></div></div>
  <noscript>Ative o JavaScript para usar este caderno.</noscript>
  <div id="app" hidden>
@@ -33,7 +34,7 @@
  <a href="#boletim"><b>07</b>Boletim</a>
  </nav>
  <div id="selection" class="row panel" hidden>
-  <label>Município<select id="city"></select></label>
+  <label>Município<select id="city" translate="no"></select></label>
   <label>Ano-base<select id="year"></select></label>
   <div class="id" id="municipio-info"></div>
  </div>
@@ -53,11 +54,12 @@
    <p><b>Terra Boa, 2021, e Miraselva, 2023.</b> A consulta bruta repete anomalias já documentadas. O recálculo com as receitas recuperadas reproduz os valores do estudo.</p>
    <p><b>RAIS, 2011.</b> O arquivo que faltava no pacote foi recuperado na pasta de processamento. O hash confere com o manifesto.</p></article>
    <article class="panel"><h3>Até onde foi a verificação</h3>
-   <p>Os 18 arquivos anuais de exportações e as 18 capturas do VAF reproduziram os totais municipais. O MDIC retornou erro 503 na nova consulta. A comparação com a edição disponível hoje continua aberta.</p>
+   <p>Os arquivos históricos de exportação e VAF reproduzem os totais municipais. A API oficial do Comex Stat também confirmou os valores exportados e os pesos líquidos nos 7.182 pares de município e ano.</p>
    <p>Foram usados os agregados setoriais da RAIS e os registros de tratamento fiscal. A coleta de microdados e a certificação de todas as contas de origem ficaram fora do teste.</p>
    <p class="hint">A conferência das contas encontrou diferenças de R$ 0,01 a R$ 0,46 em 36 quadros de 2006 a 2008. O diagnóstico fiscal identifica cada caso. Nenhum altera a FF nas quatro casas exibidas.</p></article>
   </div>
   <details><summary>Ver resultados da Tabela 15</summary><div id="logit"></div><p>Razões de chances para mais 0,10 ponto de IVEEM. Modelos logísticos com indicadores de episódio e, na última coluna, log do emprego inicial. São associações históricas. Estes coeficientes não estimam a probabilidade de crise de uma cidade.</p></details>
+  <p class="links"><a href="01-comex.json">Conferência anual do Comex Stat</a></p>
   <details><summary>Examinar as 54 verificações</summary><div id="checks"></div></details>
  </section>
  <section id="base" hidden>
@@ -65,22 +67,23 @@
   <p class="intro">Cada registro corresponde a um código IBGE e ano. Os escores vão de zero a um. Valores ausentes continuam vazios mesmo quando o peso da dimensão é zero.</p>
   <div class="metrics" id="counts"></div>
   <div class="cols"><article class="panel"><h3>Disponibilidade por ano</h3><div id="annual"></div></article>
-  <article class="panel"><h3>Marcas da série</h3><div id="flags"></div><p class="hint">As marcas podem coexistir. As 52 pendências de conferência têm FF disponível. Só três delas fazem parte das 88 decisões da R13. Uma linha sem marca pode ter recebido tratamento.</p></article></div>
+  <article class="panel"><h3>Marcas da série</h3><div id="flags"></div><p>As 58 respostas arquivadas do Siconfi foram confirmadas. Em 52 casos, falta informação para comparar integralmente a DCA com o RREO. As marcas podem coexistir.</p></article></div>
   <details><summary>Ler o dicionário dos campos</summary><div id="dictionary"></div></details>
   <details><summary>Conferir a integridade do arquivo</summary><p id="hash" class="mono"></p><p>O verificador da versão testou chave, cobertura, tipos, escala, média, ausências, cenário A06 e sinalizadores. As 15 alterações de teste em cópias na memória foram detectadas.</p></details>
  </section>
  <section id="marie" hidden>
   <p class="over">03 · Respostas da Marie</p><h2 tabindex="-1">O que a assistente pode afirmar?</h2>
   <p class="intro">A validação encontrou suporte parcial para associações históricas. Nenhum dos três testes simples de Spearman sobre a magnitude da perda de emprego atingiu significância de 5%.</p>
-  <div class="metrics"><div><span>Respostas catalogadas</span><strong>358</strong><small>100 introdutórias e 258 especializadas</small></div><div><span>Testes em navegador</span><strong>300</strong><small>25 por língua</small></div><div><span>Pares de textos</span><strong>3.938</strong><small>Algarismos conferidos</small></div><div><span>Redações revisadas</span><strong>5</strong><small>Aplicadas nas 12 línguas</small></div></div>
-  <div class="panel"><h3>Criação do IVEEM e cinco respostas revisadas</h3><label>Idioma da resposta<select id="answer-language"></select></label><form id="try-marie">
+  <div class="metrics"><div><span>Respostas catalogadas</span><strong>358</strong><small>100 introdutórias e 258 especializadas</small></div><div><span>Testes em navegador</span><strong>336</strong><small>28 por língua</small></div><div><span>Pares de textos</span><strong>3.938</strong><small>Algarismos conferidos</small></div><div><span>Redações revisadas</span><strong>8</strong><small>Aplicadas nas 12 línguas</small></div></div>
+  <div class="panel"><h3>Criação do IVEEM e oito respostas revisadas</h3><label>Idioma da resposta<select id="answer-language" translate="no"></select></label><form id="try-marie">
     <label for="question">Teste uma pergunta sobre o motivo da criação do IVEEM</label>
     <div class="actions"><input id="question" translate="no" maxlength="300" required placeholder="Por que o IVEEM foi feito?"><button type="submit">Perguntar à Marie</button></div>
     <div id="reply" translate="no" aria-live="polite"></div>
     <p class="sub">Este teste usa a regra de reconhecimento do portal para esse tema. A conversa completa está disponível na página de consulta municipal.</p>
    </form><div id="answers" translate="no"></div></div>
   <details><summary>Ver correlações por episódio</summary><div id="rho"></div><p>Testes bilaterais assintóticos, sem ajuste espacial. Os modelos binários são exercícios exploratórios complementares. Ausência de significância não demonstra ausência de relação.</p></details>
-  <p class="hint">Os testes de presença e de números não certificam as nuances das traduções. A triagem dos textos ainda requer conferência de algumas referências históricas, como os testes espaciais, de placebo e de reamostragem.</p>
+  <p class="hint">Cada resposta tem um registro das evidências de apoio. O relatório distingue os cálculos reproduzidos das afirmações históricas que ainda precisam de documentação de origem.</p>
+  <p class="links"><a href="03-tabela10.json">Recálculo dos intervalos da Tabela 10</a> <a href="https://github.com/LucasluftIVEEM/iveem-public/blob/main/analises/03-marie.md">Evidências das respostas da Marie</a></p>
   <button type="button" id="matrix">Baixar inventário das 358 respostas</button>
  </section>
  <section id="laboratorio" hidden>
@@ -102,12 +105,18 @@
   <h2 tabindex="-1">De onde vêm as receitas do município?</h2>
   <p class="intro">A fragilidade fiscal (FF) mede o complemento da participação tributária na receita corrente, com os ajustes da série. Compare as contas declaradas, os tratamentos e as transferências recebidas por cada município.</p>
   <div id="fiscal-summary" aria-live="polite"></div>
+  <details id="thresholds"><summary>Quanto o critério fiscal altera o resultado?</summary>
+   <p>O limiar mede a divergência tolerada entre a FF da DCA e a FF ajustada do RREO. A série usa 0,02. Mudar o limiar não basta para substituir um valor. A regra também verifica a escala das contas e a trajetória municipal.</p>
+   <div id="thresholds-output" aria-live="polite"></div>
+   <p class="sub">Diferenças em relação à série publicada, com peso fiscal de 25%. Os cenários usam a documentação disponível e não definem um limiar ideal.</p>
+   <button class="quiet" type="button" id="thresholds-csv">Baixar cenários fiscais em CSV</button>
+  </details>
   <article id="revenue" class="panel">
    <p class="over">Receitas municipais · valores nominais em reais</p>
    <h3 id="source-title">Contas do exercício</h3>
    <div id="source-status" role="status"></div>
    <div id="ledger" hidden>
-    <div id="reconciliation"></div>
+    <div id="reconciliation"></div><p class="links"><a href="05-siconfi.json">Conferência dos 52 registros fiscais</a></p>
     <div class="cols">
      <div><h3>De onde vem a receita corrente?</h3><div id="composition"></div></div>
      <div><h3>Tributos e repasses selecionados</h3><div id="breakdown"></div></div>
@@ -125,7 +134,7 @@
       <label>Pesquisar conta ou código<input type="search" id="account-search" placeholder="Ex. IPTU, ISS, FPM ou 1.7"></label>
       <label><input id="zero-check" type="checkbox"> Ocultar valores zero</label>
      </div>
-     <div id="account-count" role="status"></div><div id="account-table" translate="no"></div>
+     <div id="account-count" role="status"></div><p class="sub">As descrições das contas e colunas na tabela seguem o documento original em português.</p><div id="account-table"></div>
      <button id="export-accounts">Baixar contas filtradas em CSV</button>
     </details>
     <details><summary>Origem, cobertura e precisão</summary><div id="origin"></div></details>
@@ -149,7 +158,7 @@
   </div>
   <div id="peer-box" class="cols">
    <article class="panel"><h3>Compare as dimensões</h3>
-    <label>Município para comparação<select id="peer"></select></label>
+    <label>Município para comparação<select id="peer" translate="no"></select></label>
     <div id="bars"></div>
    </article>
    <article class="panel"><h3>O que explica a distância?</h3><div id="diffs"></div></article>
@@ -189,9 +198,10 @@
 </main>
 <footer class="wrap"><strong>IVEEM Paraná · Lucas Luft, UEPG, 2026</strong><p>Série de divulgação descritiva. A apresentação dos escores trunca quatro casas. Os cálculos usam a precisão disponível. Silhueta do Paraná derivada da malha IBGE de 2022.</p><p class="links"><a href="/dados/">Dados</a><a href="/metodologia/">Metodologia</a><a href="/boletim-semanal/">Boletim Semanal</a><a href="/licenca-dados-v1.html">Licença de uso</a><a href="https://github.com/LucasluftIVEEM/iveem-public/tree/main/analises">GitHub</a></p></footer>
 <script src="../assets/marie-repertorio.js"></script>
-<script src="../assets/marie-banca.js"></script>
-<script src="../assets/marie-i18n.js"></script>
+<script src="../assets/marie-banca.js?v=20261227-1"></script>
+<script src="../assets/marie-i18n.js?v=20261227-1"></script>
+<script src="limiares.js?v=20261227-1"></script>
 <script src="analise.js"></script>
-<script src="contas.js"></script>
-<script src="painel.js"></script>
+<script src="contas.js?v=20261227-1"></script>
+<script src="painel.js?v=20261227-1"></script>
 </body></html>

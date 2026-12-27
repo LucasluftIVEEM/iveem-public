@@ -1,11 +1,11 @@
 # 3 · Auditoria científica da Marie
 
-**Edição de 26/12/2026.** O [inventário](03-matriz.csv) reúne as 100 respostas introdutórias, as 164 complementares e as 94 adaptadas dos guias de defesa. Cada linha informa o alcance da conferência. Os [resultados](03-resultados.json) separam cobertura, testes de consulta e recálculos. O inventário não equivale a 358 pareceres científicos individuais.
+**Revisão de 27/12/2026.** O [inventário](03-matriz.csv) reúne as 100 respostas introdutórias, as 164 complementares e as 94 adaptadas dos guias de defesa. Cada linha informa o alcance da conferência. Os [resultados](03-resultados.json) separam cobertura, testes de consulta e recálculos. O inventário não equivale a 358 pareceres científicos individuais.
 
 ## Conferências executadas
 
 - As 100 respostas da seção de perguntas coincidem com o catálogo embutido. Foram verificados os destinos temáticos das 164 respostas complementares e a numeração das 94 referências de defesa. As formulações principais e as 645 alternativas foram testadas nas 11 opções traduzidas. As sequências de algarismos de 3.938 pares de respostas foram comparadas após normalização de escrita. Esse teste não identifica traduções com mudança de sentido, unidade, sinal ou separador decimal.
-- Foram exercitadas 19 consultas municipais e testes das cinco respostas revisadas e da nova resposta em cada uma das 12 línguas em Chromium. O português do Brasil reconhecia cidades por comprimento do nome e podia inverter a ordem de comparação pedida. A correção preserva a ordem da pergunta e calcula a segunda menos a primeira. Em 2023, Abatiá menos Curitiba resulta em +0,1474 e a inversa em −0,1474. Os 300 casos passaram, incluindo consulta por código, anos inválidos, ausências de 2008 e avisos de cobertura.
+- Foram exercitadas 19 consultas municipais e testes das oito respostas revisadas e da nova resposta em cada uma das 12 línguas em Chromium. O português do Brasil reconhecia cidades por comprimento do nome e podia inverter a ordem de comparação pedida. A correção preserva a ordem da pergunta e calcula a segunda menos a primeira. Em 2023, Abatiá menos Curitiba resulta em +0,1474 e a inversa em −0,1474. Os 336 casos passaram, incluindo consulta por código, anos inválidos, ausências de 2008 e avisos de cobertura.
 - Médias municipais de 0,5758 em 2006, 0,5429 em 2021 e 0,5393 em 2023, Guaratuba em 2023 com 0,4246, exemplos de média, CP, FF e BSOF, contagens e nomes das três ausências conferidos. O estudo cobre vínculos formais elegíveis. A exposição externa combina dois indicadores normalizados. Razões de chances não são probabilidades.
 - Para B07, B42 e A39, a correlação de Spearman do IVEEM inicial com a perda contínua em cada episódio produziu ρ de 0,0660, 0,0347 e −0,0188. Os valores p bilaterais assintóticos foram 0,1886, 0,4889 e 0,7085, respectivamente, com 399 municípios por episódio. São testes simples, sem ajuste espacial. Ausência de significância não demonstra ausência de relação. Os modelos exploratórios por limiar da etapa 1 respondem a outra pergunta.
 
@@ -23,10 +23,30 @@ A nova resposta M164 explica o objetivo documentado da pesquisa com um exemplo d
 | B44 | A validação compartilha a RAIS com o índice. A perda usa o emprego do ano inicial e do ano final. O estoque inicial também participa da construção dos componentes, o que permite erros de medição comuns. Outra fonte de resultado ajudaria a testar essa dependência. |
 | B66 | A divisão 52 inclui armazenagem e atividades auxiliares dos transportes. Ao retirá-la da exposição setorial e normalizar novamente essa medida, a mudança absoluta média no índice foi de cerca de 0,00056 ponto. Em um caso chegou a 0,0427. A estabilidade geral admite diferenças locais. |
 
-O exercício B66 usou os indicadores setoriais arquivados, manteve a intensidade exportadora e os demais componentes e examinou 7.179 pares. O ρ de Spearman entre as alternativas foi 0,9988. As cinco redações foram adaptadas nas outras 11 opções. Os testes automáticos de conteúdo e algarismos não substituem a revisão de sentido por falantes de cada língua.
+O exercício B66 usou os indicadores setoriais arquivados, manteve a intensidade exportadora e os demais componentes e examinou 7.179 pares. O ρ de Spearman entre as alternativas foi 0,9988. As cinco redações iniciais e as três atualizações abaixo foram adaptadas nas outras 11 opções. Os testes automáticos de conteúdo e algarismos não substituem a revisão de sentido por falantes de cada língua.
 
-## Limites e repetição
+## Revisão de 27 de dezembro
 
-O inventário assinala as questões de validação temporal, placebo, inferência por agrupamentos, componentes individuais, autocorrelação espacial, exclusão de imputações, limiar fiscal e reamostragem que exigem exame adicional dos procedimentos históricos. Outras respostas conceituais e históricas receberam triagem. A conferência não certifica todas as referências originais, as traduções ou perguntas inéditas.
+Conferimos os onze pontos assinalados para consulta à rotina histórica. A referência é a monografia de Lucas Luft sobre o IVEEM, UEPG, 2026. A revisão distingue a consulta aos documentos de uma reprodução independente. As respostas A40, A41 e B45 receberam nova redação.
 
-Executar `node qa/marie_numeros.cjs`, `node qa/marie_coverage.cjs --require-complete` e, com Playwright, Chromium e o servidor local na porta 8765, `python qa/marie_ciencia.py`. Os testes de Spearman e da divisão 52 usam `verificar_marie.py` do pacote restrito.
+| ID | Fonte | Alcance | Resultado |
+|---|---|---|---|
+| B45 | Monografia, Tabela 14 | Conferência documental | A normalização alternativa de intensidade exportadora e exposição setorial externa usa dados acumulados até 2007, 2013 e 2019, conforme o episódio. Corrigida a abrangência do teste. |
+| B47 | Monografia, Tabela 11 | Conferência documental | Para qualquer perda, os valores p agrupados por município, microrregião e região imediata foram 0,0353, 0,0710 e 0,0605. A conclusão a 5% depende do agrupamento. Os cortes de 5% e 10% foram mais estáveis. |
+| B49 | Monografia, Tabelas 15 e 16 | Conferência documental | Em 2017–2019 também aparecem associações. O controle pelo log do emprego inicial muda a interpretação. O índice não identifica exclusivamente períodos de crise. |
+| B54 | Monografia, Tabelas 12 e 13 e Apêndice F | Conferência documental | A AUC média foi maior com o IVEEM para qualquer perda e no corte de 5% e maior com CP no corte de 10%. Não há ganho geral de previsão demonstrado. |
+| B55 | Monografia, Tabela 3 | Conferência documental | A comparação de Queen, Rook e vizinhos mais próximos sustenta a associação positiva dos níveis em 2006 e 2023. Não se estende automaticamente à variação no período. |
+| B56 | Monografia, sensibilidade da FF e seção 4.5 | Recálculo de Spearman e conferência documental dos demais testes | Apenas duas interpolações em 2007 e uma em 2013 entram na amostra inicial dos episódios. Após a exclusão, os três testes continuaram sem significância a 5%. |
+| B58 | Monografia, Tabela 11 | Conferência documental | O estudo compara agrupamentos por 399 municípios, 39 microrregiões e 29 regiões imediatas. A dependência regional pode mudar as conclusões. |
+| B67 | Monografia, análise do Moran Local após a Tabela 3 | Conferência documental, sem repetir todas as permutações | LISA com 99.999 permutações condicionais e semente 20260813. A correção de Benjamini–Hochberg a 5% preservou 14 associações em cada ano extremo. |
+| B68 | Monografia, Tabela 3 e análise local | Conferência documental e conceitual | O Moran Global da variação resume o estado. O LISA testa vizinhanças específicas. Um resultado global fraco não exclui associações locais e estas exigem controle de testes múltiplos. |
+| A40 | Cenários A24 03B, regra R13-v2 | Recálculo de cinco cenários com os insumos documentados | Foram recalculadas 17.955 decisões condicionadas aos dados de referência. A série usa 0,02. A sensibilidade observada impede apresentar esse limiar como ótimo. |
+| A41 | Monografia, Tabela 10 e nota da tabela | Recálculo dos valores por episódio e limiar | Os nove valores de AUC e os 18 limites dos intervalos coincidem a quatro casas por truncamento. Usam-se mil reamostragens de municípios por combinação. |
+
+### Como repetir os recálculos
+
+A [Tabela 10](03-tabela10.json) contém as AUCs e os intervalos percentis por episódio e limiar. O [verificador](../qa/verificar_tabela10.py) usa a base mestra autorizada, com os municípios em ordem de código IBGE. A AUC é obtida pelas posições médias em caso de empate. Para cada limiar de perda, a semente é 20260813 mais o ano inicial e o limiar em pontos percentuais. São mil amostras com reposição de 399 municípios. Os percentis são 2,5 e 97,5. A verificação usa o gerador PCG64 do NumPy e interpolação linear dos quantis. A coincidência dos resultados não identifica por si só a implementação original. Este exercício difere da reestimação de modelos em 999 amostras de outra etapa da pesquisa.
+
+O mesmo arquivo informa os resultados sem FF interpolada. Os tamanhos são 397, 398 e 399. As correlações de Spearman são aproximadamente 0,0724, 0,0357 e −0,0188. Não foram repetidos os experimentos espaciais da monografia. A [nota fiscal](05-contas.md) detalha os cinco limiares.
+
+Executar `node qa/marie_numeros.cjs`, `node qa/marie_coverage.cjs --require-complete` e, com Playwright, Chromium e o servidor local na porta 8765, `python qa/marie_ciencia.py` e `python qa/marie_motivacao.py`. Os recálculos que requerem os arquivos do estudo ficam separados dos testes públicos de navegação. O inventário identifica os casos de triagem temática.

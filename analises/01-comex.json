@@ -1,0 +1,175 @@
+{
+  "fonte": "https://api-comexstat.mdic.gov.br/cities",
+  "fluxo": "export",
+  "uf": "Paraná",
+  "pares": 7182,
+  "campos": [
+    "vl_fob_usd",
+    "kg_liquido"
+  ],
+  "divergencias": 0,
+  "anos": [
+    {
+      "ano": 2006,
+      "municipios": 399,
+      "fob_usd": 10423310194,
+      "kg_liquido": 18816968166,
+      "sha256": "faeee4c68d04180c903fc6a74fe96eb49e5a5a905a96c333ec94f8b4862881e3",
+      "linhas_api": 185,
+      "sem_linha_api": 214
+    },
+    {
+      "ano": 2007,
+      "municipios": 399,
+      "fob_usd": 13124120113,
+      "kg_liquido": 21459808757,
+      "sha256": "f167eefcc1b3e5e412634dd7eb5e04b46d31afa86beb26f1a1c3f1b1f0c5aa83",
+      "linhas_api": 177,
+      "sem_linha_api": 222
+    },
+    {
+      "ano": 2008,
+      "municipios": 399,
+      "fob_usd": 16004082330,
+      "kg_liquido": 19259541426,
+      "sha256": "bb6963cd4625f53ae5f0e9918fa04451243a0d71016bb41a6d589c8a48c3a948",
+      "linhas_api": 176,
+      "sem_linha_api": 223
+    },
+    {
+      "ano": 2009,
+      "municipios": 399,
+      "fob_usd": 12534510175,
+      "kg_liquido": 19412689299,
+      "sha256": "a0551ca7ca4c994adc788f82990d50bf7ae048a24a3dd4049cc7c1f544c1a245",
+      "linhas_api": 175,
+      "sem_linha_api": 224
+    },
+    {
+      "ano": 2010,
+      "municipios": 399,
+      "fob_usd": 15769318620,
+      "kg_liquido": 22311291545,
+      "sha256": "10375aa10bc2bb71dc83c7f5ab48e95526d74bd961c59d40d1e6739efda9c2b7",
+      "linhas_api": 174,
+      "sem_linha_api": 225
+    },
+    {
+      "ano": 2011,
+      "municipios": 399,
+      "fob_usd": 19519787669,
+      "kg_liquido": 23229666476,
+      "sha256": "c73bf945079c275da6f2c27f09244df249dfe14bdaf7791c24ab83ef131ca3c8",
+      "linhas_api": 168,
+      "sem_linha_api": 231
+    },
+    {
+      "ano": 2012,
+      "municipios": 399,
+      "fob_usd": 19758509190,
+      "kg_liquido": 25883526328,
+      "sha256": "45b8fbc2cd6eff26ce0c2936a16934a2d346cb002713747c4d35420878bbf1db",
+      "linhas_api": 179,
+      "sem_linha_api": 220
+    },
+    {
+      "ano": 2013,
+      "municipios": 399,
+      "fob_usd": 19332373954,
+      "kg_liquido": 26235130450,
+      "sha256": "d4e71396ea531ce2e9e988bcfd4317daf0953af9c900a1dc679c158f2d282085",
+      "linhas_api": 194,
+      "sem_linha_api": 205
+    },
+    {
+      "ano": 2014,
+      "municipios": 399,
+      "fob_usd": 17724612867,
+      "kg_liquido": 25215359459,
+      "sha256": "aa5e92f602bb63193f81a66d0c9e70496d2aeda0477fada94dcdd29ff8af7a33",
+      "linhas_api": 192,
+      "sem_linha_api": 207
+    },
+    {
+      "ano": 2015,
+      "municipios": 399,
+      "fob_usd": 16413915420,
+      "kg_liquido": 29029258754,
+      "sha256": "697e5fc43a145fa2bdaecb2237d2a893bb616d1f247cfa93ee348dfb51b21480",
+      "linhas_api": 200,
+      "sem_linha_api": 199
+    },
+    {
+      "ano": 2016,
+      "municipios": 399,
+      "fob_usd": 16160050529,
+      "kg_liquido": 27415993306,
+      "sha256": "398a79389838c59ad4252704627980bfae06e3a995d8a51eb9aa257215a59a8d",
+      "linhas_api": 208,
+      "sem_linha_api": 191
+    },
+    {
+      "ano": 2017,
+      "municipios": 399,
+      "fob_usd": 19356418239,
+      "kg_liquido": 32343424547,
+      "sha256": "0562117523b8934b2c056f6d66a60a985fe66731a7d5dba677a05ad1b7323d8b",
+      "linhas_api": 207,
+      "sem_linha_api": 192
+    },
+    {
+      "ano": 2018,
+      "municipios": 399,
+      "fob_usd": 16749430927,
+      "kg_liquido": 25135522955,
+      "sha256": "2bd55fa85bc5f8b5ac25702f5067d5692cd6260418cd3c0ca14c718313f128bd",
+      "linhas_api": 194,
+      "sem_linha_api": 205
+    },
+    {
+      "ano": 2019,
+      "municipios": 399,
+      "fob_usd": 18196250551,
+      "kg_liquido": 33667345645,
+      "sha256": "7f042d55760fa4f906085fbcd7ed278f232e40b106e9a093c6d3f1e6e0856c8b",
+      "linhas_api": 216,
+      "sem_linha_api": 183
+    },
+    {
+      "ano": 2020,
+      "municipios": 399,
+      "fob_usd": 17663968503,
+      "kg_liquido": 35476865517,
+      "sha256": "d4181e313579f477a0efe0ea0de689a38feebc7f9115618b5a8df24f25e96e41",
+      "linhas_api": 225,
+      "sem_linha_api": 174
+    },
+    {
+      "ano": 2021,
+      "municipios": 399,
+      "fob_usd": 21176647686,
+      "kg_liquido": 32492699514,
+      "sha256": "c592c711f9235d397018adc19515bab213a51e269a7620ab2b2cf236c87f5542",
+      "linhas_api": 227,
+      "sem_linha_api": 172
+    },
+    {
+      "ano": 2022,
+      "municipios": 399,
+      "fob_usd": 26188357702,
+      "kg_liquido": 31634851107,
+      "sha256": "949e77184764f1ca3b6d306434b89bcf034a657fdf995b31735fcd0de4020548",
+      "linhas_api": 221,
+      "sem_linha_api": 178
+    },
+    {
+      "ano": 2023,
+      "municipios": 399,
+      "fob_usd": 28940801141,
+      "kg_liquido": 39903567189,
+      "sha256": "24dc2247cc4b37a2a9db3c895a10bfd7bea90915ce2ebc5007c114648e509938",
+      "linhas_api": 243,
+      "sem_linha_api": 156
+    }
+  ]
+}

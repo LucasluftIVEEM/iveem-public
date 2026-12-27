@@ -33,7 +33,8 @@ with sync_playwright() as pw:
   assert len(download("matrix"))==359
   for lang in ['ar','fr','pt-BR']:
    p.select_option('#answer-language',lang)
-   assert p.locator('#answers details').count()==6
+   assert p.locator('#answers details').count()==9
+   assert '20260813' in p.locator('#answers details').last.text_content()
    assert "IDHM" in p.locator("#answers details").first.inner_text()
   for phrase in ["Por que o iveem foi feito?", "Por que o autor viu a necessidade de fazer um novo índice? Já não tem outros índices?"]:
    p.locator("#question").fill(phrase)
@@ -73,6 +74,18 @@ with sync_playwright() as pw:
    p.locator("#ledger").wait_for(state="visible")
    check()
    return p.locator("#reconciliation").inner_text()
+  account("2018","4100103")
+  p.locator("#thresholds summary").click()
+  records=download("thresholds-csv")
+  assert len(records)==6 and records[1][1]=="4100103" and records[1][4]=="0,01"
+  assert records[2][6:]==["0","0"] and records[1][6]!="0"
+  for t in records[1:]:
+   diff=float(t[6].replace(",","."))
+   assert abs(float(t[7].replace(",","."))-diff/4)<1e-12
+  account("2014","4100103")
+  assert p.locator("#thresholds-csv").is_hidden()
+  assert "2015" in p.locator("#thresholds-output").inner_text()
+  p.locator("#thresholds summary").click()
   assert "oito grupos" in account("2006","4106902") and "0,46" in p.locator("#reconciliation").inner_text()
   assert "reconstruída" in account("2014","4102802")
   assert "72.799.126,77" in account("2014","4114807")

@@ -33,3 +33,32 @@ O teste somou os meios intervalos de arredondamento das parcelas e do total cuja
 Em Marialva (2014), o processamento histórico registrou RC recuperada de 72799126,76999998 reais. Na conversão monetária para centavos inteiros, o montante passa a R$ 72.799.126,77. A razão com RT de R$ 12.344.210,88 reproduz a FF da referência dentro da tolerância. Essa normalização aplica-se somente à receita recuperada, sem criar um quadro anual inexistente.
 
 As 91 diferenças entre a razão bruta e o estudo têm tratamento identificado. A falta de quadro e a ausência de uma rubrica são sinalizadas como limitações de cobertura. A conferência interna não autoriza substituir direitos e condições das fontes nem permite apresentar o quadro de pesquisa como certidão atual de contas.
+
+## Comparação com o Siconfi em 27 de dezembro de 2026
+
+O [controle dos 52 registros da A03](05-siconfi.json) identifica a lacuna de cada município e ano. Em 150 consultas, as 52 respostas da DCA e as seis do RREO com hash arquivado coincidiram com o histórico. Em 46 casos consultamos ainda o RREO comum e o simplificado, no encerramento do ano. Ambos vieram sem linhas. Uma resposta vazia indica falta de informação disponível naquela consulta. Não significa que a receita seja zero ou que haja irregularidade.
+
+| Lacuna no confronto | Registros |
+|---|---:|
+| RREO sem linhas nas duas consultas | 46 |
+| RREO sem receita tributária utilizável | 1 |
+| DCA sem o par de contas | 4 |
+| DCA sem receita tributária utilizável | 1 |
+
+Os 47 cálculos diretos conferem com as rubricas da DCA. Em três casos conferimos a receita corrente e a tributária no RREO e aplicamos o ajuste do estudo. Em dois, a FF foi reconstituída com os valores recuperados do TCE-PR. Conferir essa razão não significa certificar um documento original do TCE-PR. As diferenças de base contábil permanecem identificadas. O [verificador](../qa/verificar_siconfi.py) pode usar uma pasta externa de capturas ou consultar diretamente o Tesouro.
+
+## Sensibilidade do critério fiscal
+
+Nos arquivos A24 03B da regra R13-v2, 399 municípios têm nove exercícios de 2015 a 2023. Recalculamos a FF com as rubricas disponíveis da DCA e do RREO, a mediana das diferenças entre as fontes nos demais anos do município e a decisão nos cinco limiares. A regra exige ao menos três anos para a mediana. O ajuste aproxima o perímetro da DCA. O limiar é expresso em pontos de FF. Ultrapassá-lo só leva à troca quando os critérios de escala e trajetória permitem. A trajetória de referência, as razões de escala e a identificação das recuperações anteriores são as documentadas no estudo.
+
+| Limiar | Substituições | Preenchimentos | Total de decisões de mudança | FF distintas da série publicada |
+|---:|---:|---:|---:|---:|
+| 0,01 | 202 | 4 | 206 | 118 |
+| 0,02 | 84 | 4 | 88 | 0 |
+| 0,03 | 49 | 4 | 53 | 35 |
+| 0,04 | 32 | 4 | 36 | 52 |
+| 0,05 | 26 | 4 | 30 | 58 |
+
+Todas as 17.955 decisões conferiram. Os 47 casos sem comparação na rotina diferem das 52 lacunas de documentação do confronto entre fontes. O total de decisões compara cada cenário com as entradas do tratamento. A última coluna compara o resultado com a série a 0,02. Em 176 pares distintos ao menos um dos outros limiares altera a FF. Com os demais componentes fixos, o efeito em pontos de IVEEM é a variação da FF dividida por quatro. A tabela municipal usa esses pesos de referência mesmo quando o usuário modifica os pesos na simulação do laboratório.
+
+O [arquivo de diferenças](limiares.js) guarda apenas os escores que mudam em relação à referência na precisão adotada. A ausência de uma chave entre 2015 e 2023 indica o mesmo valor nos cinco cenários. Os outros anos estão fora do exercício. O [verificador da regra](../qa/verificar_limiares.py) recebe cinco CSV autorizados na ordem de 0,01 a 0,05. Repetir as decisões com os critérios documentados não comprova que 0,02 seja ideal e não resolve as lacunas das fontes. O exercício não altera a série pública.

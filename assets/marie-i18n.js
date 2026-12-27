@@ -11071,52 +11071,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "B45": {
     "pt-PT": {
       "q": "Porque usa o IVEEM de 2007 parâmetros min-max de anos futuros?",
-      "a": "A versão principal utiliza limites comuns a toda a série para comparar anos. Isso usa informação do período completo. Testámos também uma versão que utiliza apenas informação disponível até cada ano.",
+      "a": "A série principal usa limites comuns para comparar anos. No teste da Tabela 14, recalculámos a normalização da intensidade exportadora e da exposição setorial externa usando apenas os dados até ao ano anterior a cada choque. O teste avalia o uso de informação futura nesta dimensão.",
       "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 45"
     },
     "en-US": {
       "q": "Why does 2007 IVEEM use min-max parameters from future years?",
-      "a": "The main version uses common bounds for the whole series to compare years. This uses full-period information. We also tested a version using only information available up to each year.",
+      "a": "The main series uses common bounds to compare years. In Table 14 we recalculated the normalization of export intensity and external sector exposure using data only through the year before each shock. This tests the use of future information in that dimension.",
       "source": "IVEEM thesis defense study guide (November 2026), question 45"
     },
     "es": {
       "q": "¿Por qué IVEEM de 2007 usa parámetros min-max de años futuros?",
-      "a": "La versión principal usa límites comunes a toda la serie para comparar años. Esto usa información del período completo. Probamos también una versión con información disponible solo hasta cada año.",
+      "a": "La serie principal usa límites comunes para comparar años. En la tabla 14 recalculamos la normalización de la intensidad exportadora y de la exposición sectorial externa con datos solo hasta el año anterior a cada choque. Así evaluamos el uso de información futura en esa dimensión.",
       "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 45"
     },
     "fr": {
       "q": "Pourquoi l’IVEEM de 2007 utilise-t-il des paramètres min-max d’années futures ?",
-      "a": "La version principale utilise des bornes communes à toute la série pour comparer les années. Cela utilise l’information de toute la période. Nous avons également testé une version limitée aux informations disponibles jusqu’à chaque année.",
+      "a": "La série principale utilise des bornes communes pour comparer les années. Dans le tableau 14, nous avons recalculé la normalisation de l’intensité des exportations et de l’exposition sectorielle extérieure avec les données disponibles jusqu’à l’année précédant chaque choc. Ce test évalue l’usage de données futures dans cette dimension.",
       "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 45"
     },
     "zh": {
       "q": "为什么2007年的IVEEM使用未来年份的min-max参数？",
-      "a": "主版本对整个序列采用统一边界以比较不同年份，因此使用全时期信息。我们也检验了只使用截至各年份可得信息的版本。",
+      "a": "主序列用统一的上下限比较各年。表 14 中，我们只使用截至每次冲击前一年的数据，重新对出口强度和行业外部风险敞口进行归一化，以检验该维度使用未来信息的影响。",
       "source": "IVEEM论文答辩学习指南（2026年11月），问题45"
     },
     "hi": {
       "q": "2007 का IVEEM भविष्य के वर्षों के min-max पैरामीटर क्यों लेता है?",
-      "a": "मुख्य संस्करण वर्ष तुलना के लिए पूरी शृंखला की समान सीमाएँ लेता है। इससे पूरी अवधि की जानकारी आती है। केवल प्रत्येक वर्ष तक उपलब्ध जानकारी वाला संस्करण भी जाँचा गया।",
+      "a": "मुख्य शृंखला में वर्षों की तुलना के लिए समान सीमाएँ हैं। तालिका 14 में हर आघात से पहले के वर्ष तक के आँकड़ों से ही निर्यात तीव्रता और क्षेत्रवार बाहरी जोखिम का सामान्यीकरण दोबारा किया गया। इससे इस आयाम में भविष्य की जानकारी के उपयोग का परीक्षण होता है।",
       "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 45"
     },
     "ar": {
       "q": "لماذا يستخدم IVEEM لعام 2007 معلمات min-max من سنوات لاحقة؟",
-      "a": "يستخدم الإصدار الرئيسي حدوداً مشتركة للسلسلة كلها لمقارنة السنوات، أي معلومات الفترة الكاملة. واختبرنا أيضاً إصداراً يستخدم المعلومات المتاحة حتى كل سنة فقط.",
+      "a": "تستخدم السلسلة الأساسية حدودًا مشتركة لمقارنة السنوات. في الجدول 14 أعدنا تطبيع كثافة التصدير والانكشاف الخارجي للقطاعات باستخدام البيانات حتى السنة السابقة لكل صدمة فقط. يختبر ذلك استخدام معلومات مستقبلية في هذا البعد.",
       "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 45"
     },
     "bn": {
       "q": "2007-এর IVEEM ভবিষ্যৎ বছরের min-max প্যারামিটার কেন ব্যবহার করে?",
-      "a": "প্রধান সংস্করণ বছর তুলনার জন্য পুরো ধারার অভিন্ন সীমা ব্যবহার করে। এতে পূর্ণ সময়ের তথ্য আসে। শুধু প্রতিটি বছর পর্যন্ত উপলব্ধ তথ্যের সংস্করণও পরীক্ষা করেছি।",
+      "a": "মূল ধারায় বছরগুলোর তুলনায় একই সীমা ব্যবহৃত হয়। সারণি 14-এ প্রতিটি অভিঘাতের আগের বছর পর্যন্ত তথ্য নিয়ে রপ্তানি তীব্রতা ও খাতভিত্তিক বাহ্যিক ঝুঁকির স্বাভাবিকীকরণ আবার করেছি। এতে এই মাত্রায় ভবিষ্যতের তথ্য ব্যবহারের প্রভাব পরীক্ষা করা যায়।",
       "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 45"
     },
     "id": {
       "q": "Mengapa IVEEM 2007 memakai parameter min-max dari tahun mendatang?",
-      "a": "Versi utama memakai batas sama untuk seluruh seri agar tahun dapat dibandingkan. Ini memakai informasi periode penuh. Kami juga menguji versi yang hanya memakai informasi hingga tiap tahun.",
+      "a": "Seri utama memakai batas yang sama untuk membandingkan tahun. Dalam Tabel 14 kami menghitung ulang normalisasi intensitas ekspor dan paparan eksternal sektoral hanya dengan data sampai tahun sebelum tiap guncangan. Ini menguji penggunaan informasi masa depan dalam dimensi tersebut.",
       "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 45"
     },
     "ur": {
       "q": "2007 کا IVEEM آئندہ برسوں کے min-max پیرامیٹرز کیوں لیتا ہے؟",
-      "a": "مرکزی نسخہ برسوں کے موازنے کے لیے پورے سلسلے کی مشترک حدود لیتا ہے۔ اس میں پوری مدت کی معلومات آتی ہیں۔ ہر سال تک دستیاب معلومات والا نسخہ بھی جانچا۔",
+      "a": "مرکزی سلسلے میں برسوں کے موازنے کے لیے مشترک حدیں ہیں۔ جدول 14 میں ہر جھٹکے سے پہلے کے سال تک کے اعداد ہی سے برآمدی شدت اور شعبہ وار بیرونی خطرے کی معمول بندی دوبارہ کی گئی۔ اس سے اس پہلو میں مستقبل کی معلومات کے استعمال کی جانچ ہوتی ہے۔",
       "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 45"
     }
   },
@@ -13215,104 +13215,104 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "A40": {
     "pt-PT": {
       "q": "O limiar de tratamento fiscal tem robustez independente?",
-      "a": "A documentação histórica não estabeleceu a reprodução independente de todos os cenários de sensibilidade do limiar fiscal. O critério adoptado foi exploratório. Consulte as ressalvas fiscais da versão pública; não se deve afirmar uma validação que não foi demonstrada.",
+      "a": "Verificámos cinco limiares fiscais de 2015 a 2023. Com 0,01 houve 206 substituições ou preenchimentos. Com 0,02, usado na série, foram 88. Com 0,05 foram 30. O resultado depende do critério. A verificação reproduz as decisões com a documentação disponível e não prova que um limiar seja ideal. Consulte os cenários no diagnóstico fiscal.",
       "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 40"
     },
     "en-US": {
       "q": "Does the fiscal treatment threshold have independent robustness evidence?",
-      "a": "Historical documentation did not establish independent reproduction of all fiscal threshold sensitivity scenarios. The adopted criterion was exploratory. Consult the public version's fiscal caveats; do not claim validation that has not been demonstrated.",
+      "a": "We checked five fiscal thresholds from 2015 to 2023. At 0.01 there were 206 replacements or missing values filled. At 0.02, used in the series, there were 88. At 0.05 there were 30. Results depend on the criterion. The check reproduces decisions with available documentation and does not establish an optimal threshold. See the scenarios in the fiscal assessment.",
       "source": "Supplementary thesis defense question guide (October 2026), question 40"
     },
     "es": {
       "q": "¿Tiene el umbral de tratamiento fiscal evidencia de robustez independiente?",
-      "a": "La documentación histórica no estableció la reproducción independiente de todos los escenarios de sensibilidad del umbral fiscal. El criterio adoptado fue exploratorio. Consulte las salvedades fiscales de la versión pública; no afirme una validación no demostrada.",
+      "a": "Verificamos cinco umbrales fiscales de 2015 a 2023. Con 0,01 hubo 206 sustituciones o valores faltantes completados. Con 0,02, usado en la serie, fueron 88. Con 0,05 fueron 30. El resultado depende del criterio. Reprodujimos las decisiones con la documentación disponible sin demostrar que exista un umbral óptimo. Consulte los escenarios del diagnóstico fiscal.",
       "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 40"
     },
     "fr": {
       "q": "Le seuil de traitement budgétaire bénéficie-t-il d’une robustesse établie indépendamment ?",
-      "a": "La documentation historique n’a pas établi la reproduction indépendante de tous les scénarios de sensibilité du seuil budgétaire. Le critère retenu était exploratoire. Consultez les réserves budgétaires de la version publique ; n’affirmez pas une validation non démontrée.",
+      "a": "Nous avons vérifié cinq seuils budgétaires de 2015 à 2023. Au seuil de 0,01, nous comptons 206 remplacements ou valeurs manquantes complétées. Au seuil de 0,02 retenu pour la série, le total est de 88. À 0,05, il est de 30. Le résultat dépend du critère. Les documents disponibles permettent de reproduire ces décisions sans établir de seuil optimal. Consultez les scénarios du diagnostic budgétaire.",
       "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 40"
     },
     "zh": {
       "q": "财政数据处理阈值是否具有独立的稳健性证据？",
-      "a": "历史文档未能确立所有财政阈值敏感性情景的独立复现。所采用的标准是探索性的。请查阅公开版本的财政数据限制说明；不要声称尚未证实的验证。",
+      "a": "我们核验了 2015 至 2023 年的五个财政阈值。阈值为 0.01 时，替换或填补了 206 个值。序列采用的阈值为 0.02，对应 88 个值。阈值为 0.05 时为 30 个。结果取决于标准。我们依据现有资料复现了这些决定，但这不能证明哪个阈值最佳。请查看财政诊断中的情景。",
       "source": "论文答辩补充问题指南（2026年10月），问题40"
     },
     "hi": {
       "q": "क्या राजकोषीय डेटा उपचार की सीमा की स्वतंत्र मजबूती प्रमाणित है?",
-      "a": "ऐतिहासिक दस्तावेज सभी राजकोषीय सीमा संवेदनशीलता परिदृश्यों की स्वतंत्र पुनरुत्पत्ति स्थापित नहीं करते। चुना गया मानदंड अन्वेषणात्मक था। सार्वजनिक संस्करण की राजकोषीय सावधानियाँ देखें; अप्रमाणित सत्यापन का दावा न करें।",
+      "a": "हमने 2015 से 2023 तक पाँच राजकोषीय सीमाओं की जाँच की। 0.01 पर 206 मान बदले या भरे गए। शृंखला में प्रयुक्त 0.02 पर ऐसे 88 मामले और 0.05 पर 30 मामले थे। परिणाम मानदंड पर निर्भर करता है। उपलब्ध दस्तावेज़ों से निर्णय दोहराए जा सके, पर किसी सीमा का सर्वोत्तम होना सिद्ध नहीं हुआ। राजकोषीय आकलन में परिदृश्य देखें।",
       "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 40"
     },
     "ar": {
       "q": "هل توجد أدلة مستقلة على متانة عتبة المعالجة المالية؟",
-      "a": "لم تثبت الوثائق التاريخية إعادة إنتاج جميع سيناريوهات حساسية العتبة المالية بصورة مستقلة. كان المعيار المعتمد استكشافياً. راجع التحفظات المالية للنسخة العامة، ولا تدّع تحققاً لم يُثبت.",
+      "a": "راجعنا خمس عتبات مالية من 2015 إلى 2023. عند 0.01 استُبدلت أو استُكملت 206 قيم. وعند 0.02 المعتمدة في السلسلة بلغ العدد 88. وعند 0.05 بلغ 30. تعتمد النتيجة على المعيار. أعدنا إنتاج القرارات بالوثائق المتاحة وهذا لا يثبت أن عتبة معينة هي المثلى. راجع السيناريوهات في التشخيص المالي.",
       "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 40"
     },
     "bn": {
       "q": "রাজস্ব উপাত্ত প্রক্রিয়াকরণের সীমার স্বাধীন দৃঢ়তার প্রমাণ আছে কি?",
-      "a": "ঐতিহাসিক নথি রাজস্ব সীমার সংবেদনশীলতার সব পরিস্থিতির স্বাধীন পুনরুৎপাদন প্রতিষ্ঠা করেনি। নির্বাচিত মানদণ্ড ছিল অনুসন্ধানমূলক। প্রকাশ্য সংস্করণের রাজস্বসংক্রান্ত সতর্কতা দেখুন; অপ্রমাণিত যাচাই দাবি করবেন না।",
+      "a": "আমরা 2015 থেকে 2023 পর্যন্ত পাঁচটি আর্থিক সীমা যাচাই করেছি। 0.01 সীমায় 206টি মান বদলানো বা পূরণ করা হয়েছে। ধারায় ব্যবহৃত 0.02 সীমায় সংখ্যাটি 88 এবং 0.05 সীমায় 30। ফল নির্ভর করে মানদণ্ডের ওপর। উপলব্ধ নথি দিয়ে সিদ্ধান্তগুলো পুনরুৎপাদন করা গেলেও কোনো সীমা সর্বোত্তম বলে প্রমাণিত হয়নি। আর্থিক বিশ্লেষণে পরিস্থিতিগুলো দেখুন।",
       "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 40"
     },
     "id": {
       "q": "Apakah ambang penanganan fiskal memiliki bukti ketahanan independen?",
-      "a": "Dokumentasi historis tidak menetapkan reproduksi independen semua skenario sensitivitas ambang fiskal. Kriteria yang dipakai bersifat eksploratoris. Lihat catatan fiskal versi publik; jangan mengklaim validasi yang belum dibuktikan.",
+      "a": "Kami memeriksa lima ambang fiskal dari 2015 hingga 2023. Pada 0,01 ada 206 nilai yang diganti atau dilengkapi. Pada 0,02 yang digunakan dalam seri, jumlahnya 88. Pada 0,05 jumlahnya 30. Hasil bergantung pada kriteria. Kami mereproduksi keputusan dengan dokumen yang tersedia tanpa membuktikan ambang mana yang optimal. Lihat skenario dalam penilaian fiskal.",
       "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 40"
     },
     "ur": {
       "q": "کیا مالیاتی ڈیٹا کی پروسیسنگ کی حد کی آزاد مضبوطی کے شواہد ہیں؟",
-      "a": "تاریخی دستاویزات نے مالیاتی حد کی حساسیت کے تمام منظرناموں کی آزادانہ بازتولید قائم نہیں کی۔ اختیار کردہ معیار تحقیقی نوعیت کا تھا۔ عوامی ورژن کے مالیاتی تحفظات دیکھیں؛ غیر ثابت شدہ توثیق کا دعویٰ نہ کریں۔",
+      "a": "ہم نے 2015 سے 2023 تک پانچ مالی حدود کی جانچ کی۔ 0.01 پر 206 قدریں تبدیل یا مکمل کی گئیں۔ سلسلے میں استعمال ہونے والی حد 0.02 پر تعداد 88 اور 0.05 پر 30 تھی۔ نتیجہ معیار پر منحصر ہے۔ دستیاب دستاویزات سے فیصلے دوبارہ حاصل ہوئے مگر کسی حد کا بہترین ہونا ثابت نہیں ہوا۔ مالی جائزے میں مختلف صورتیں دیکھیں۔",
       "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 40"
     }
   },
   "A41": {
     "pt-PT": {
       "q": "Qual o método e a semente dos intervalos bootstrap?",
-      "a": "O material histórico regista reamostragens, mas não comprova todos os detalhes da rotina que gerou os intervalos publicados. Não é adequado inventar o método ou a semente. Consulte a documentação e o código da versão pertinente.",
+      "a": "Na Tabela 10 da monografia, os intervalos de 95% da AUC usam os percentis 2,5 e 97,5 de 1000 reamostragens de municípios com reposição, por episódio e limiar. A semente é 20260813 + ano inicial + limiar em pontos percentuais (0 ou 5 ou 10). Esta regra aplica-se a essa tabela.",
       "source": "Guia de perguntas complementares da defesa (outubro de 2026), questão 41"
     },
     "en-US": {
       "q": "What method and random seed were used for the bootstrap intervals?",
-      "a": "Historical materials record resampling but do not establish all details of the routine generating the published intervals. It would be inappropriate to invent a method or seed. Consult the documentation and code for the relevant version.",
+      "a": "In Table 10 of the monograph, the 95% AUC intervals use the 2.5 and 97.5 percentiles of 1000 bootstrap samples of municipalities drawn with replacement for each episode and threshold. The seed is 20260813 + start year + threshold in percentage points (0 or 5 or 10). This rule applies to that table.",
       "source": "Supplementary thesis defense question guide (October 2026), question 41"
     },
     "es": {
       "q": "¿Qué método y semilla se utilizaron para los intervalos bootstrap?",
-      "a": "El material histórico registra remuestreos, pero no demuestra todos los detalles de la rutina que generó los intervalos publicados. No es adecuado inventar método o semilla. Consulte la documentación y el código de la versión pertinente.",
+      "a": "En la tabla 10 de la monografía, los intervalos del 95% del AUC usan los percentiles 2,5 y 97,5 de 1000 remuestreos de municipios con reemplazo para cada episodio y umbral. La semilla es 20260813 + año inicial + umbral en puntos porcentuales (0 o 5 o 10). Esta regla corresponde a esa tabla.",
       "source": "Guía de preguntas complementarias de la defensa (octubre de 2026), pregunta 41"
     },
     "fr": {
       "q": "Quelle méthode et quelle graine ont été utilisées pour les intervalles bootstrap ?",
-      "a": "Le matériel historique indique des rééchantillonnages, sans établir tous les détails de la routine ayant produit les intervalles publiés. Il ne convient pas d’inventer une méthode ou une graine. Consultez la documentation et le code de la version pertinente.",
+      "a": "Dans le tableau 10 de la monographie, les intervalles à 95% de l’AUC utilisent les centiles 2,5 et 97,5 de 1000 rééchantillonnages de communes avec remise pour chaque épisode et chaque seuil. La graine est 20260813 + année initiale + seuil en points de pourcentage (0 ou 5 ou 10). Cette règle concerne ce tableau.",
       "source": "Guide des questions complémentaires de soutenance (octobre 2026), question 41"
     },
     "zh": {
       "q": "bootstrap区间采用了什么方法和随机种子？",
-      "a": "历史材料记录了重抽样，但未证实生成已公布区间的程序的全部细节。不应编造方法或种子。请查阅相关版本的文档与代码。",
+      "a": "论文表 10 中的 AUC 置信区间为 95%。对每个时期和阈值，采用市镇有放回重抽样 1000 次所得分布的第 2.5 和第 97.5 百分位数。随机种子为 20260813 + 起始年份 + 以百分点表示的阈值（0 或 5 或 10）。该规则适用于此表。",
       "source": "论文答辩补充问题指南（2026年10月），问题41"
     },
     "hi": {
       "q": "bootstrap अंतरालों के लिए कौन सी विधि और यादृच्छिक सीड उपयोग हुई?",
-      "a": "ऐतिहासिक सामग्री में पुनर्नमूना दर्ज है, लेकिन प्रकाशित अंतराल उत्पन्न करने वाली प्रक्रिया के सभी विवरण प्रमाणित नहीं हैं। विधि या सीड गढ़ना उचित नहीं है। संबंधित संस्करण के दस्तावेज और कोड देखें।",
+      "a": "शोध की तालिका 10 में AUC के 95% अंतराल के लिए हर प्रकरण और सीमा पर नगरपालिकाओं के प्रतिस्थापन सहित 1000 बार पुनर्नमूनाकरण से मिले 2.5 और 97.5 प्रतिशतक लिए गए हैं। यादृच्छिक बीज 20260813 + आरंभिक वर्ष + प्रतिशत अंकों में सीमा (0 या 5 या 10) है। यह नियम इसी तालिका पर लागू होता है।",
       "source": "शोध-प्रबंध प्रतिरक्षा पूरक प्रश्न मार्गदर्शिका (अक्टूबर 2026), प्रश्न 41"
     },
     "ar": {
       "q": "ما الطريقة والبذرة العشوائية المستخدمة لفترات bootstrap؟",
-      "a": "تسجل المواد التاريخية إعادة أخذ العينات لكنها لا تثبت جميع تفاصيل الإجراء الذي ولّد الفترات المنشورة. لا يصح اختلاق طريقة أو بذرة. راجع وثائق النسخة المعنية وشيفرتها.",
+      "a": "في الجدول 10 من الدراسة، تعتمد فترات الثقة البالغة 95% لمقياس AUC على المئينين 2.5 و97.5 من 1000 عينة من البلديات سُحبت مع الإرجاع لكل فترة وعتبة. بذرة التوليد العشوائي هي 20260813 + سنة البداية + العتبة بالنقاط المئوية (0 أو 5 أو 10). تخص هذه القاعدة ذلك الجدول.",
       "source": "دليل الأسئلة التكميلية للمناقشة (أكتوبر 2026)، السؤال 41"
     },
     "bn": {
       "q": "bootstrap ব্যবধানের পদ্ধতি ও র‌্যান্ডম সিড কী ছিল?",
-      "a": "ঐতিহাসিক উপকরণে পুনঃনমুনায়ন নথিভুক্ত, কিন্তু প্রকাশিত ব্যবধান তৈরি করার প্রক্রিয়ার সব বিবরণ প্রমাণিত নয়। পদ্ধতি বা সিড বানানো অনুচিত। সংশ্লিষ্ট সংস্করণের নথি ও কোড দেখুন।",
+      "a": "গবেষণার সারণি 10-এ AUC-এর 95% আস্থার ব্যবধান নির্ধারণে প্রতিটি পর্ব ও সীমার জন্য পৌরসভাগুলো থেকে প্রতিস্থাপনসহ 1000 বার পুনর্নমুনা নিয়ে 2.5 ও 97.5 পার্সেন্টাইল ব্যবহার করা হয়েছে। দৈব বীজ হলো 20260813 + শুরুর বছর + শতাংশ পয়েন্টে সীমা (0 বা 5 বা 10)। এই নিয়ম ওই সারণির জন্য প্রযোজ্য।",
       "source": "গবেষণাপত্র প্রতিরক্ষার পরিপূরক প্রশ্ন নির্দেশিকা (অক্টোবর 2026), প্রশ্ন 41"
     },
     "id": {
       "q": "Metode dan seed acak apa yang digunakan untuk interval bootstrap?",
-      "a": "Materi historis mencatat pengambilan sampel ulang, tetapi tidak membuktikan semua rincian prosedur pembentuk interval yang diterbitkan. Tidak tepat mengarang metode atau seed. Lihat dokumentasi dan kode versi yang relevan.",
+      "a": "Dalam Tabel 10 monografi, interval AUC 95% menggunakan persentil 2,5 dan 97,5 dari 1000 pengambilan sampel ulang munisipalitas dengan pengembalian untuk tiap episode dan ambang. Benih acaknya adalah 20260813 + tahun awal + ambang dalam poin persentase (0 atau 5 atau 10). Aturan ini berlaku untuk tabel tersebut.",
       "source": "Panduan pertanyaan tambahan ujian skripsi (Oktober 2026), pertanyaan 41"
     },
     "ur": {
       "q": "bootstrap وقفوں کے لیے کون سا طریقہ اور بے ترتیب سیڈ استعمال ہوا؟",
-      "a": "تاریخی مواد میں دوبارہ نمونہ گیری درج ہے مگر شائع شدہ وقفے بنانے والے طریقۂ کار کی تمام تفصیلات ثابت نہیں۔ طریقہ یا سیڈ گھڑنا مناسب نہیں۔ متعلقہ ورژن کی دستاویزات اور کوڈ دیکھیں۔",
+      "a": "مقالے کے جدول 10 میں AUC کے 95% اعتماد کے وقفوں کے لیے ہر دور اور حد پر بلدیات کے 1000 نمونے واپسی کے ساتھ دوبارہ لے کر 2.5 اور 97.5 پرسنٹائل استعمال کیے گئے ہیں۔ بے ترتیب اعداد کے لیے سیڈ 20260813 + ابتدائی سال + فیصدی پوائنٹس میں حد (0 یا 5 یا 10) ہے۔ یہ اصول اسی جدول کے لیے ہے۔",
       "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 41"
     }
   },

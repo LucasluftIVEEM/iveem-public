@@ -2,26 +2,26 @@
   "catalogo": {
     "respostas": 358,
     "pares_numericos": 3938,
-    "com_algarismos": 46,
+    "com_algarismos": 49,
     "media_2006": 0.5758573597423657,
     "media_2021": 0.5429327840551419,
     "media_2023": 0.5393557816113748
   },
   "navegador": {
-    "consultas": 300,
+    "consultas": 336,
     "por_idioma": {
-      "pt-BR": 25,
-      "pt-PT": 25,
-      "en-US": 25,
-      "en-GB": 25,
-      "es": 25,
-      "fr": 25,
-      "zh": 25,
-      "hi": 25,
-      "ar": 25,
-      "bn": 25,
-      "id": 25,
-      "ur": 25
+      "pt-BR": 28,
+      "pt-PT": 28,
+      "en-US": 28,
+      "en-GB": 28,
+      "es": 28,
+      "fr": 28,
+      "zh": 28,
+      "hi": 28,
+      "ar": 28,
+      "bn": 28,
+      "id": 28,
+      "ur": 28
     },
     "erros": []
   },
@@ -177,8 +177,14 @@
     }
   },
   "perguntas_motivacao": {
-    "variantes": 30,
-    "controles": 14,
+    "variantes": 31,
+    "controles": 16,
     "falhas": 0
+  },
+  "estudos_conferidos": {
+    "limiares_fiscais": 5,
+    "decisoes_fiscais_recalculadas": 17955,
+    "tabela10": "03-tabela10.json",
+    "confrontos_especificos": 11
   }
 }
