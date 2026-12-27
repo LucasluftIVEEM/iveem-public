@@ -31,6 +31,7 @@ jobs:
         run: |
           python qa/validar_painel.py --testar
           python qa/validar_candidata.py --self-test
+          python qa/ciencia/bootstrap_historico.py --self-test
           python qa/verificar_receitas.py
           python qa/ciencia/validacao.py
           python qa/ciencia/tempo.py
