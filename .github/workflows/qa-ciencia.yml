@@ -1,0 +1,108 @@
+name: QA dos estudos e modelos
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproducao-publica:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Conferir manifesto da edição
+        run: sha256sum -c ciencia/SHA256SUMS
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 lxml
+      - name: Reexecutar verificações e cálculos com os insumos públicos
+        run: |
+          python qa/validar_painel.py --testar
+          python qa/verificar_receitas.py
+          python qa/ciencia/validacao.py
+          python qa/ciencia/tempo.py
+          python qa/ciencia/fluxos.py
+          node qa/ciencia/vizinhos.cjs
+          node qa/ciencia/modelos.cjs > /tmp/iveem-modelos.json
+          node qa/ciencia/semantica.cjs > /tmp/iveem-semantica.json
+          python qa/ciencia/conferir.py
+          git diff --exit-code -- ciencia/08-fluxos.json ciencia/05-vizinhos.csv
+      - name: Comparar resultados recalculados com os publicados
+        run: |
+          python - <<'PY'
+          import json, math, subprocess
+          from pathlib import Path
+
+          def compare(a, b, path):
+              if isinstance(a, bool) or isinstance(b, bool):
+                  assert a is b, path
+              elif isinstance(a, int) and isinstance(b, int):
+                  assert a == b, path
+              elif isinstance(a, (int, float)) and isinstance(b, (int, float)):
+                  assert math.isclose(a, b, rel_tol=1e-9, abs_tol=1e-9), (path, a, b)
+              elif isinstance(a, dict) and isinstance(b, dict):
+                  assert a.keys() == b.keys(), path
+                  for k in a:
+                      compare(a[k], b[k], f"{path}.{k}")
+              elif isinstance(a, list) and isinstance(b, list):
+                  assert len(a) == len(b), path
+                  for i, (x, y) in enumerate(zip(a, b)):
+                      compare(x, y, f"{path}[{i}]")
+              else:
+                  assert type(a) is type(b) and a == b, (path, a, b)
+
+          for published, generated in [
+              ("ciencia/02-validacao.json", "ciencia/02-validacao.json"),
+              ("ciencia/04-tempo.json", "ciencia/04-tempo.json"),
+              ("ciencia/08-testes.json", "/tmp/iveem-modelos.json"),
+              ("ciencia/03-semantica.json", "/tmp/iveem-semantica.json"),
+          ]:
+              expected = json.loads(subprocess.check_output(["git", "show", "HEAD:" + published]))
+              observed = json.loads(Path(generated).read_text())
+              compare(expected, observed, published)
+              print("Conferido:", published)
+          PY
+  navegador-ciencia:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - run: npm install --prefix /tmp/iveem-axe --no-save --ignore-scripts axe-core@4.10.3
+      - name: Testar ciência e modelos em Chromium local
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/iveem-server.log 2>&1 &
+          curl --fail --silent --retry 10 --retry-connrefused http://127.0.0.1:8765/ciencia/ > /dev/null
+          python qa/ciencia/navegador.py /tmp/iveem-ciencia-local.json
+      - name: Confirmar publicação da versão testada
+        if: github.event_name == 'push'
+        run: python -c 'from qa.indexnow import wait_for_publication; wait_for_publication()'
+      - name: Testar ciência e modelos em produção
+        if: github.event_name == 'push'
+        env:
+          BASE_URL: https://iveem.com.br/
+        run: python qa/ciencia/navegador.py /tmp/iveem-ciencia-producao.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ciencia-qa
+          path: /tmp/iveem-ciencia-*.json
+          if-no-files-found: ignore
