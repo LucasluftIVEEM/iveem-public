@@ -25,3 +25,7 @@ O arquivo gerado em `qa/i18n-runtime-report.json` reúne os textos que precisam 
 ## Consolidação dos rascunhos
 
 Após o término da geração em lote, o workflow `i18n-assemble.yml` reconstrói o inventário da versão atual e consolida os artefatos em `i18n-consolidated-review`. O script `qa/i18n_prepare_review.cjs` preserva as traduções existentes, distingue lacunas e chaves obsoletas e revalida números, siglas e marcadores. O relatório não equivale a aprovação editorial, nem modifica o catálogo público. As variantes pt-PT e en-GB têm filas próprias de revisão. Execute `node qa/i18n_prepare_review.cjs --self-test` para testar as regras de consolidação.
+
+## Revisão interna de variantes regionais
+
+O tradutor nativo do portal passa a utilizar uma lista explícita de cinco frases científicas revistas para pt-PT (pontuações, percentagem e ausência de informação) e amplia a adaptação ortográfica de en-GB. A adaptação britânica preserva URLs e endereços de email; a distinção entre licence (substantivo) e license (verbo) é limitada a contextos nominais identificados. O teste site_i18n.cjs inclui um exemplo artificial para conferir essa distinção. Esta intervenção abrange o tradutor geral do portal; não significa revisão integral do conteúdo da Marie, dos catálogos próprios dos cadernos ou dos documentos científicos. Textos originais, citações e metodologia permanecem inalterados. Mantém-se o aviso de revisão linguística.
