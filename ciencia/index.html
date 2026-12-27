@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciência e modelos · IVEEM Paraná</title>
+<meta name="description" content="Confira a reprodução do IVEEM, os resultados com dados do IBGE e os limites de previsão. Compare os 399 municípios do Paraná e simule mudanças nas receitas.">
+<link rel="canonical" href="https://iveem.com.br/ciencia/">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="../assets/iveem-language.css?v=5">
+<link rel="stylesheet" href="../analises/painel.css">
+<link rel="stylesheet" href="ciencia.css">
+<script defer src="../assets/portal-catalogo.js?v=1"></script>
+<script defer src="../assets/iveem-native-i18n.js?v=39"></script>
+<script defer src="../assets/iveem-language.js?v=19"></script>
+<script defer src="idiomas.js"></script>
+<script defer src="modelos.js"></script>
+<script defer src="ciencia.js"></script>
+</head>
+<body>
+<a class="skip" translate="no" href="#main" data-key="skip">Ir para o conteúdo</a>
+<header><div class="head wrap"><a class="research-brand" href="/" translate="no"><img alt="" width="59" height="42" src="../assets/parana-marca.svg">IVEEM Paraná</a><a class="button" href="/analises/" data-key="back" translate="no">Análises municipais</a></div></header>
+<main class="wrap" id="main" translate="no">
+<div class="hero"><div><p class="over">IVEEM · Paraná · 2006–2023</p><h1 data-key="title">Ciência e modelos</h1></div><a class="button" href="#metodos" data-key="docs">Métodos e arquivos em português</a></div>
+<div class="jump"><a href="#resultados" data-key="results">Resultados e limites</a><a href="#comparar" data-key="peers">Municípios semelhantes</a></div>
+<section id="resultados" class="panel">
+<h2 data-key="results">Resultados e limites</h2>
+<div class="facts">
+<div><strong dir="ltr">7 179 / 7 179</strong><span data-key="rep">Índices reproduzidos a partir de agregados</span></div>
+<div><strong dir="ltr">ρ = −0,2340</strong><span data-key="external">PIB nominal · 2019–20</span></div>
+<div><strong dir="ltr">ρ = +0,4793</strong><span data-key="populationLoss">Perda populacional · 2010–22</span></div>
+</div>
+<p data-key="adverse">Um IVEEM maior esteve associado a menor perda de PIB nominal, contrariando a hipótese. A comparação não identifica causa nem prova ganho de previsão.</p>
+<aside><span data-key="note">Nota de atenção · Dois valores de p da Tabela 11 divergem na reestimação por microrregião. A conclusão a 5% permanece.</span> <a href="01-metodo.md" lang="pt-BR">Tabela 11 ↗</a></aside>
+</section>
+<section id="comparar" class="panel">
+<h2 data-key="peers">Municípios semelhantes</h2>
+<p data-key="peersNote"></p>
+<p role="status" id="state" data-key="loading">Verificando dados…</p>
+<div id="tools" hidden>
+<div class="filters"><label><span data-key="choose"></span><select id="city"></select></label><label><span data-key="criteria"></span><select id="mode"><option value="all" data-key="all"></option><option value="population" data-key="population"></option><option value="sector" data-key="sector"></option></select></label></div>
+<div id="near" aria-live="polite"></div>
+<div class="jump"><a href="05-vizinhos.csv" download>CSV · 399 × 3</a><a href="05-similaridade.md" lang="pt-BR">IBGE · 2021–22</a><a href="/analises/#similaridade">CP + FF + BSOF + DEXT ↗</a></div>
+</div>
+</section>
+<section class="panel" id="metodos"><h2 data-key="docs">Métodos e arquivos em português</h2>
+<ol lang="pt-BR" dir="ltr" class="papers">
+<li><a href="01-metodo.md">Reprodução da monografia</a> · <a href="01-tabelas.json">Tabelas</a> · <a href="01-espaco.json">Moran</a></li>
+<li><a href="02-validacao.md">Validação externa</a> · <a href="protocolo.md">Plano</a> · <a href="02-fontes.json">Fontes IBGE</a></li>
+<li><a href="03-revisao.md">Revisão semântica</a> · <a href="03-semantica.json">Verificações</a></li>
+<li><a href="04-tempo.md">Identificação e previsão</a> · <a href="04-tempo.json">Resultados anuais</a></li>
+<li><a href="05-similaridade.md">Similaridade estrutural externa</a> · <a href="ibge.json">Dados municipais</a></li>
+</ol>
+<a class="button" href="https://github.com/LucasluftIVEEM/iveem-public/tree/main/qa/ciencia">GitHub · IVEEM</a>
+</section>
+</main>
+<footer class="wrap" translate="no"><a href="/" data-key="home">Início</a> · IVEEM Paraná · v0.4.0</footer>
+</body>
+</html>

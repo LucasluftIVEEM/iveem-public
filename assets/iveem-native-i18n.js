@@ -29610,3 +29610,6 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
     window.IVEEM_LOCALIZED_PATTERNS[pattern] = translations;
   }
 })();
+/* IVEEM Ciencia */
+window.IVEEM_NATIVE_I18N["Ciência e modelos"]=["Research and models", "Ciência e modelos"];
+window.IVEEM_NATIVE_EXTRA["Ciência e modelos"]={"es": "Investigación y modelos", "fr": "Recherche et modèles", "zh": "研究与模型", "id": "Penelitian dan model", "ar": "الأبحاث والنماذج", "hi": "शोध और मॉडल", "bn": "গবেষণা ও মডেল", "ur": "تحقیق اور ماڈل"};
