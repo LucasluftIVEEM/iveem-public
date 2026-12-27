@@ -2,6 +2,15 @@
 (() => {
 const $=id=>document.getElementById(id), NS="http://www.w3.org/2000/svg", dims=[["cp","CP","#0057b8",""],["ff","FF","#c52232","12 6"],["bsof","BSOF","#08783e","2 8"],["dext","DEXT","#986600","14 5 3 5"]];
 const hasConsulta=Boolean($("municipio"));const city=$("municipio")||document.createElement("select"), first=$("ano-inicial")||document.createElement("input"), last=$("ano-final")||document.createElement("input"), search=$("municipio-busca")||document.createElement("input");if(!hasConsulta){city.append(new Option("Selecione",""));for(const [code,name] of window.IVEEM_CITIES||[])city.append(new Option(name+" · "+code,code));city.value="";}
+function linkAnalyses(){
+ for(const a of document.querySelectorAll("a[data-analise]")){
+   const url=new URL("/analises/",location.origin);
+   if(catalog.has(city.value)&&!isPR())url.searchParams.set("municipio",city.value);
+   if(+last.value>=2006&&+last.value<=2023)url.searchParams.set("ano",last.value);
+   url.hash=a.dataset.analise;
+   a.href=url.href;
+ }
+}
 const selectedPeriod=()=>Boolean(first.value&&last.value)&&Number(first.value)>=2006&&Number(last.value)<=2023&&Number(first.value)<=Number(last.value);
 const catalog=new Map(Array.from(city.options).filter(o=>o.value).map(o=>[o.value,o.textContent.split(" · ")[0]]));
 if(catalog.size!==399){if($("map-status"))$("map-status").textContent="Catálogo territorial indisponível.";if($("data-load-status"))$("data-load-status").textContent="Falha no catálogo territorial. Recarregue a página.";return;}
@@ -233,7 +242,6 @@ function notices(code,a,b,keys=null){
  const name=catalog.get(code),out=[];
  if(labor&&a<=2023&&b>=2022)out.push("RAIS/eSocial: a captação mudou em 2022 e 2023; comparações entre anos podem refletir mudanças de cobertura ou classificação.");
  if(fiscal&&a<=2018&&b>=2018)out.push("2018: mudança de classificação fiscal; diferenças de FF exigem cautela.");
- if(fiscal&&a<=2014)out.push("Para 2006–2014, rubricas contábeis RC/RT não estão disponibilizadas no pacote de detalhamento.");
  for(let y=a;y<=b;y++){
   if(labor&&expectedMissing.has(code+"/"+y))out.push(name+"/"+y+": "+(all?"CP, BSOF, DEXT e IVEEM indisponíveis por classificação CNAE incompleta; FF calculável.":keys.filter(k=>["cp","bsof","dext"].includes(k)).map(k=>k.toUpperCase()).join(", ")+" indisponível(is) por classificação CNAE incompleta.")+" Ausência não é zero.");
   const note=fiscalCases.get(name+"/"+y);if(fiscal&&note)out.push(name+"/"+y+": "+note);
@@ -323,7 +331,6 @@ function prAlerts(a,b,keys){
  if(labor&&a<=2023&&b>=2022)out.push("RAIS/eSocial: mudanças de captação em 2022 e 2023 podem afetar a comparação temporal.");
  if(labor&&a<=2008&&b>=2008)out.push("2008: Farol, Nova Prata do Iguaçu e Pato Branco não possuem CP, BSOF, DEXT e IVEEM calculáveis; as médias dessas séries usam 396 municípios, enquanto FF usa 399. A cobertura muda entre anos.");
  if(fiscal&&a<=2018&&b>=2018)out.push("2018: mudança de classificação contábil das receitas; interprete as diferenças fiscais com cautela.");
- if(fiscal&&a<=2014)out.push("2006–2014: rubricas RC/RT não estão disponíveis no pacote de detalhamento.");
  if(fiscal)out.push("A fragilidade fiscal e o IVEEM incluem tratamentos e ressalvas documentais municipais; consulte a proveniência da versão publicada.");
  return out;
 }
@@ -480,6 +487,7 @@ function initAssistant(){
  function cleanRepertoireQuery(raw){
   return knowledgeNorm(raw).replace(/^(?:marie|por favor|me diga|voce pode me dizer|gostaria de saber|queria saber|me explique|me explica|me responda|pode me dizer) (?=.)/,"").replace(/(?: por favor| marie)$/,"").trim();
  }
+ const researchPurpose=window.IVEEM_MARIE_PURPOSE||(()=>false);
  function findRepertoire(raw){
   const q=cleanRepertoireQuery(raw),exact=repertoireExact.get(q);
   if(exact)return exact;
@@ -696,6 +704,7 @@ function initAssistant(){
   if(owlQuestion(q)){debateTopic=null;const out=owlAnswer();return greeting?{...out,message:greeting+" "+out.message}:out;}
   const follow=debateAnswer(q);if(follow)return follow;
   debateTopic=null;
+  if(repertoire.some(r=>r.id==="M164")&&researchPurpose(q)&&!defenseExact.has(knowledgeNorm(q))&&!repertoireExact.has(knowledgeNorm(q))&&!publicFaqExact.has(q))return repertoireAnswer(repertoire.find(r=>r.id==="M164"));
   const profile=authorAnswer(q);if(profile)return greeting?{...profile,message:greeting+" "+profile.message}:profile;
   const extra=findRepertoire(q);if(extra)return repertoireAnswer(extra);
   const padded=" "+q+" ";
@@ -716,7 +725,15 @@ function initAssistant(){
   if(/\b(?:pix|vaquinha|doa\w*|arrecada\w*|golpe\w*|fraude\w*|pagamento\w*|pagar|cobran\w*|transferencia\w*|contribuicao financeira)\b/.test(q)&&(/\b(?:iveem|projeto|marie|site|portal|lucas|autor|voc[eê]|golpe\w*|fraude\w*|vaquinha|doa\w*|arrecada\w*)\b/.test(q)||/^(?:pix|pagamento|posso pagar|tem pix|qual (?:e )?a chave pix|como pagar|e pago|e gratuito)$/.test(q)))return result("O IVEEM é gratuito e não possui vaquinha, campanha de arrecadação ou chave Pix para doações. Se alguém pedir dinheiro em nome do projeto, não pague nem forneça dados pessoais. Confira os canais oficiais ou peça ajuda a uma pessoa de confiança. Se já fez um Pix suspeito, procure imediatamente seu banco, solicite a análise pelo MED e registre boletim de ocorrência; não aguarde resposta do projeto. Lucas Luft pode oferecer orientação educativa geral e indicar os órgãos competentes.",[["Prevenção de golpes e contatos oficiais","#prevencao-golpes"],["Banco Central — golpes e fraudes","https://www.bcb.gov.br/meubc/faqs/p/o-que-fazer-em-caso-de-golpe-fraude-ou-um-crime"],["Registrar BO de estelionato — Polícia Civil do Paraná","https://www.policiacivil.pr.gov.br/servicos/Servicos/BOs/Registrar-Boletim-de-Ocorrencia-de-estelionato-JGoMW930"]]);
   if(/\b(contato|contatos|email|instagram|linkedin|lattes|falar com|autor da pesquisa)\b/.test(q))return result("Claro! Você pode conversar com Lucas Luft pelo e-mail do projeto: iveem.lucasluft@gmail.com. Na seção Contato, também encontrará o Lattes, o LinkedIn e o Instagram dele. Espero que consiga esclarecer sua dúvida!",contacts);
   const mentioned=[];let remaining=padded;
-  for(const n of names){if(remaining.includes(" "+n.n+" ")||remaining.includes(" "+n.code+" ")){mentioned.push(n);remaining=remaining.replace(" "+n.n+" "," ").replace(" "+n.code+" "," ");}}
+  // Reconhecer primeiro os nomes longos, preservando a posição original para calcular o segundo menos o primeiro.
+  for(const n of names){
+   const tokens=[" "+n.n+" "," "+n.code+" "];
+   const positions=tokens.map(t=>remaining.indexOf(t)).filter(pos=>pos>=0);
+   if(!positions.length)continue;
+   mentioned.push({...n,position:Math.min(...positions)});
+   for(const token of tokens)remaining=remaining.replace(token," ".repeat(token.length));
+  }
+  mentioned.sort((a,b)=>a.position-b.position);
   const pr=/\b(parana inteiro|todo o parana|estado do parana|media do parana|parana como um todo|panorama estadual|parana)\b/.test(remaining)&&!mentioned.length;
   const explicitYears=[...new Set((raw.match(/\b(?:19|20)\d{2}\b/g)||[]).map(Number))];
   if(explicitYears.some(y=>y<2006||y>2023))return result("Gostaria de poder ajudar com esse período, mas a versão pública possui escores de 2006 a 2023. Não tenho resultados para os anos fora desse intervalo. Que tal consultar um ano disponível?",[["Dados e limitações","#dados"]]);
@@ -918,6 +935,7 @@ function initAssistant(){
   if(eq(c.debate)&&localDebate){const e=localDebate;begin();localChoices.clear();message("bot",e.objection||c.caution,[[c.docs,e.href]]);return true;}
   const hit=m.match(raw,localEntries(locale),locale);
   if(hit.kind==="exact"){begin();reply(hit.entry);return true;}
+  if(researchPurpose(raw,locale)){const e=localEntries(locale).find(r=>r.id==="M164");if(e){begin();reply(e);return true;}}
   const scores=localScoreQuery(raw,locale);
   if(scores){begin();localChoices.clear();localDebate=null;message("bot",scores.message,scores.links);return true;}
   if(hit.kind==="suggest"){begin();localChoices=new Map(hit.entries.map(e=>["__marie_local_"+e.id,e]));message("bot",c.suggest,[],hit.entries.map(e=>[e.q,"__marie_local_"+e.id]));return true;}
@@ -953,7 +971,7 @@ function initAssistant(){
   }
   localDebate=null;localChoices.clear();languageTicket++;for(const b of log.querySelectorAll(".assistant-choices button"))b.disabled=true;});window.addEventListener("pagehide",()=>{showPrivacy(false);privacySeen=false;reset();setOpen(false,false);});showPrivacy(false);reset();
 }
-function show(){if(!hasConsulta)return;renderMunicipalLinks();const a=Number(first.value),b=Number(last.value),invalidPeriod=Boolean(first.value&&last.value&&a>b),code=city.value,valid=catalog.has(code)&&selectedPeriod();const periodError=$("period-error");if(periodError){periodError.hidden=!invalidPeriod;for(const field of [first,last]){field.setAttribute("aria-invalid",String(invalidPeriod));if(invalidPeriod)field.setAttribute("aria-describedby","period-error");else field.removeAttribute("aria-describedby");}$("consulta-status").hidden=invalidPeriod;}const pr=isPR();if($("state-results")){$("municipal-results").hidden=pr;$("state-results").hidden=!pr;$("municipal-search-field").hidden=pr;$("municipal-city-field").hidden=pr;$("territory-fields").classList.toggle("state-mode",pr);}
+function show(){if(!hasConsulta)return;linkAnalyses();renderMunicipalLinks();const a=Number(first.value),b=Number(last.value),invalidPeriod=Boolean(first.value&&last.value&&a>b),code=city.value,valid=catalog.has(code)&&selectedPeriod();const periodError=$("period-error");if(periodError){periodError.hidden=!invalidPeriod;for(const field of [first,last]){field.setAttribute("aria-invalid",String(invalidPeriod));if(invalidPeriod)field.setAttribute("aria-describedby","period-error");else field.removeAttribute("aria-describedby");}$("consulta-status").hidden=invalidPeriod;}const pr=isPR();if($("state-results")){$("municipal-results").hidden=pr;$("state-results").hidden=!pr;$("municipal-search-field").hidden=pr;$("municipal-city-field").hidden=pr;$("territory-fields").classList.toggle("state-mode",pr);}
 if(pr){for(const el of document.querySelectorAll("#home-map .map-shape"))el.classList.remove("selected");const hover=$("home-map-hover");if(hover)hover.textContent="Paraná inteiro selecionado. Clique em uma cidade para consultar o município.";renderPR(a,b);updateExportControls();return;}
 $("export-selection").textContent="Baixar série completa do município (CSV)";$("export-description").textContent="O CSV contém os quatro subíndices e o IVEEM oficial para o município e período escolhidos, mesmo quando a visualização está filtrada.";
 const rows=valid?years.filter(y=>y>=a&&y<=b).map(y=>get(code,y)||{ano:y}):[];

@@ -466,7 +466,7 @@ window.IVEEM_DEFENSE_FAQ = [
   {
     "id": "B44",
     "q": "A validação com emprego posterior é independente se o índice usa a mesma RAIS?",
-    "a": "Não completamente. O IVEEM utiliza dados da RAIS e o desfecho também é emprego formal, embora de anos posteriores. Isso pode criar problemas comuns de medição. Seria útil validar o índice com outras fontes, como renda, produção ou arrecadação.",
+    "a": "A validação compartilha a RAIS com o índice. A perda usa o emprego do ano inicial e do ano final. O estoque inicial também participa da construção dos componentes, o que permite erros de medição comuns. Outra fonte de resultado ajudaria a testar essa dependência.",
     "aliases": [
       "validacao com a mesma rais",
       "dados compartilhados na validacao"
@@ -700,7 +700,7 @@ window.IVEEM_DEFENSE_FAQ = [
   {
     "id": "B66",
     "q": "Por que incluir a divisão 52 como setor externamente exposto?",
-    "a": "Porque a divisão 52 inclui armazenagem e atividades auxiliares dos transportes, que podem estar ligadas às cadeias exportadoras. Nem todas as atividades desse grupo dependem do comércio externo; por isso, fizemos um teste retirando a divisão e o índice praticamente não mudou.",
+    "a": "A divisão 52 inclui armazenagem e atividades auxiliares dos transportes. Ao retirá-la da exposição setorial e normalizar novamente essa medida, a mudança absoluta média no índice foi de cerca de 0,00056 ponto. Em um caso chegou a 0,0427. A estabilidade geral admite diferenças locais.",
     "aliases": [
       "incluir divisao 52",
       "cnae 52",

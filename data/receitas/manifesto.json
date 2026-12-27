@@ -1,0 +1,152 @@
+{
+  "versao": "2026.12.26-contas.1",
+  "serie": "2026.12.22-r13-recup.1",
+  "unidade": "centavos de real nominal",
+  "fonte": "Tesouro Nacional, FINBRA e Siconfi. Receitas municipais do Paraná. Tratamentos da referência IVEEM R13.",
+  "anos": {
+    "2006": {
+      "arquivo": "2006.json",
+      "sha256": "23ed9ceaaff935eb0fa89a5911408571bb2dfc18bbda3e59bf53bee5dc9d66d2",
+      "arquivo_fonte_sha256": "3b326e7b3fb7f4c24111d6ee8e9a8716b079a1a34884fea403d7b29ebb580baa",
+      "coluna": "Receita",
+      "quadros": 399,
+      "valores": 61845
+    },
+    "2007": {
+      "arquivo": "2007.json",
+      "sha256": "29e0234923029da53a6f6c47dcfb0a6a684af682ac639dfced8ca8ed9aea7d23",
+      "arquivo_fonte_sha256": "bb74d5b8cb709781fd9649b6bd3b28908c1362d663b2c62278c8e2fe6a1c2800",
+      "coluna": "Receita",
+      "quadros": 399,
+      "valores": 67830
+    },
+    "2008": {
+      "arquivo": "2008.json",
+      "sha256": "0ecf875dc8bfa2ea7ed851cd128930143af97da265ab6f0a2eafc6edcf556e9c",
+      "arquivo_fonte_sha256": "6f8145d71cca35ae42bc7bb7944d6b493adc994529eefbfb51d9668e2a87193e",
+      "coluna": "Receita",
+      "quadros": 399,
+      "valores": 67830
+    },
+    "2009": {
+      "arquivo": "2009.json",
+      "sha256": "5c7540cc582f32946a9ab4d3ad638979c254088c353f446257267be5561a57d3",
+      "arquivo_fonte_sha256": "19a89783856f3dd92a79b7f3de280807ca4a016d560e725aae490eb7104a9413",
+      "coluna": "Receita",
+      "quadros": 398,
+      "valores": 78804
+    },
+    "2010": {
+      "arquivo": "2010.json",
+      "sha256": "d8a7f22f9f92929970fa461057811cfcb27cb491a9dbfd1b2253f63b44e3deac",
+      "arquivo_fonte_sha256": "a8302bdcb797b6666144f72e79c5dcec8b82eb756bcabbef92905e66fd37867e",
+      "coluna": "Receita",
+      "quadros": 396,
+      "valores": 86724
+    },
+    "2011": {
+      "arquivo": "2011.json",
+      "sha256": "ae1baf227b6494f33e14abed3edd5ec391572215e5488441f677be8d4285100a",
+      "arquivo_fonte_sha256": "8ba08e2fe58c75b27915294134adbb870abd3084c6a15ec7f29cf476fe4440af",
+      "coluna": "Receita",
+      "quadros": 397,
+      "valores": 86943
+    },
+    "2012": {
+      "arquivo": "2012.json",
+      "sha256": "f23aef2c95a13897988e566b79d7b5019e437f6a95ac6343aed323fdcf245e59",
+      "arquivo_fonte_sha256": "8f94fc883e85900b67e870b4b70fd216163ea53e59cd83568d0031446234710a",
+      "coluna": "Receita",
+      "quadros": 395,
+      "valores": 86505
+    },
+    "2013": {
+      "arquivo": "2013.json",
+      "sha256": "15a1f1c3d5d17f7ad86fdc935714d9845877753f6f52b5546e596bfe9d5c463a",
+      "arquivo_fonte_sha256": "8bd258a4758ef47612466acce3dc896795e14f46bc8a000efac8e4c59dcad1a1",
+      "coluna": "Receitas Realizadas",
+      "quadros": 393,
+      "valores": 37407
+    },
+    "2014": {
+      "arquivo": "2014.json",
+      "sha256": "2ebc25c895c03651bc379e9435db89b3637bb11482802a5d0377f60267a80c3e",
+      "arquivo_fonte_sha256": "ef6f53fa1bd5733ddd1d64a5d571859b3b73c8726bd1a60880aa45d8bfc0327f",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 376,
+      "valores": 38616
+    },
+    "2015": {
+      "arquivo": "2015.json",
+      "sha256": "9201979b72a4bd410f1a8a8bdc6a52dedeb4a81602bb9be59be35297a03609be",
+      "arquivo_fonte_sha256": "141f3f4c18fef5abccd1152cc2b9de61d60deaca57d0d6389ad1d7c91b995fb3",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 398,
+      "valores": 46819
+    },
+    "2016": {
+      "arquivo": "2016.json",
+      "sha256": "906742fe7f49b8bb0dacd0f8e545218d6fa54fad40e70bb59064b9fe8aa1b85a",
+      "arquivo_fonte_sha256": "6b7e3a7e52d44fc13deaef85d4a5095e13994b064b75644c7b2293a6b6e49a8f",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 397,
+      "valores": 50142
+    },
+    "2017": {
+      "arquivo": "2017.json",
+      "sha256": "70b79d669a31cb3cb8fbd62cdb451b5611f8d96b914d0c6ebcae8a655c9824d3",
+      "arquivo_fonte_sha256": "1951af62b109f2210bf1278b14926bc8de4a524f7494a0cf58f25c66457aec7c",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 399,
+      "valores": 50477
+    },
+    "2018": {
+      "arquivo": "2018.json",
+      "sha256": "fee5d225345d5c73aa798cc0931e36427701708b5aca404e659c1c5b9dd8b424",
+      "arquivo_fonte_sha256": "d1a243f6ddc33ac708bcbff0b08746c4a0822af07ecd23cf1ac5a770e2437354",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 399,
+      "valores": 48164
+    },
+    "2019": {
+      "arquivo": "2019.json",
+      "sha256": "92a9ea841b7e6dabce14c3ea5a1bca51efdcfd4551bae3bfc611f0681f53f4ee",
+      "arquivo_fonte_sha256": "65d03c00d861dadb82507f2559c2c6ed3b43ed6e00ae8e7d9cee323303081e60",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 398,
+      "valores": 52099
+    },
+    "2020": {
+      "arquivo": "2020.json",
+      "sha256": "e4ba262b58ecdfd35e8d41239daf6c6ffb86c89b9d7d2e0ab53d1e391b449cea",
+      "arquivo_fonte_sha256": "5d08aa4d299f79cbbb3d5faba9282ac8c4d2cfb316929e7c192e5a2882bc9d93",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 399,
+      "valores": 53310
+    },
+    "2021": {
+      "arquivo": "2021.json",
+      "sha256": "7f5d1f86a4c60827b4ca63e8ceaf537fd52d153692dc2d59c61bd9e8d2e5c9d2",
+      "arquivo_fonte_sha256": "a80601a7771855c58e2a1b94041974cb379c1410a51cf87d68ea55c6c55995e5",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 399,
+      "valores": 53237
+    },
+    "2022": {
+      "arquivo": "2022.json",
+      "sha256": "4e5f9cbc2d99db403bd441002e7734333bcad02eaa25cffc8e3decd891c22e8f",
+      "arquivo_fonte_sha256": "a4883b24b9f1822d3aee044b44fd70540b0e60e184b891f222ce28c4499535b1",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 399,
+      "valores": 57425
+    },
+    "2023": {
+      "arquivo": "2023.json",
+      "sha256": "0fbb3b4f6da522042a5d3d31fcdbf9c34ebe92d2df0e4b4c2ddbbd9350b20d8d",
+      "arquivo_fonte_sha256": "0616048287894c3040870b4199a4dbcc7d363cc9ed4d9c45af6d6f5f211a962d",
+      "coluna": "Receitas Brutas Realizadas",
+      "quadros": 399,
+      "valores": 59816
+    }
+  }
+}

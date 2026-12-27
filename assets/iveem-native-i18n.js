@@ -300,9 +300,9 @@ window.IVEEM_NATIVE_I18N={
     "Do not share personal data. Your questions are neither transmitted nor stored by the assistant. The conversation is automatically cleared when you leave the page. Greetings use only the device's local date and time, without accessing your location.",
     "Não partilhe dados pessoais. As suas perguntas não são enviadas nem armazenadas pela assistente. A conversa é apagada automaticamente ao sair da página. Os cumprimentos utilizam apenas a data e a hora locais do dispositivo, sem consultar a sua localização."
   ],
-  "Pesquisa econômica · Transparência científica · Portal v0.2": [
-    "Economic research · Scientific transparency · Portal v0.2",
-    "Investigação económica · Transparência científica · Portal v0.2"
+  "Pesquisa econômica · Transparência científica · Portal v0.3": [
+    "Economic research · Scientific transparency · Portal v0.3",
+    "Investigação económica · Transparência científica · Portal v0.3"
   ],
   "Instagram oficial ↗": [
     "Official Instagram ↗",
@@ -2684,9 +2684,9 @@ window.IVEEM_NATIVE_I18N={
     "In the reference specification, basic fiscal fragility is 1 − tax revenue / current revenue. Adjustments, recoveries and interpolations require traceability; they are not automatically equivalent to the original accounting observation.",
     "Na especificação de referência, a fragilidade fiscal básica é 1 − receita tributária / receita corrente. Os ajustamentos, recuperações e interpolações exigem rastreabilidade; não equivalem automaticamente à observação contabilística original."
   ],
-  "A série de referência registra 15 interpolações e 88 intervenções fiscais. Há 52 confrontos documentais prioritários, não 52 escores ausentes. As rubricas RC/RT de 2006–2014 não estão no pacote de detalhamento; não serão reconstruídas a partir do escore. Divergências de perímetro, classificação de 2018 e versões dos demonstrativos exigem cautela.": [
-    "The reference series records 15 interpolations and 88 fiscal interventions. There are 52 priority documentary reconciliations, not 52 missing scores. The 2006–2014 RC/RT items are not in the detail package; they will not be reconstructed from the score. Differences in scope, the 2018 classification and statement versions require caution.",
-    "A série de referência regista 15 interpolações e 88 intervenções fiscais. Existem 52 confrontos documentais prioritários, e não 52 pontuações em falta. As rubricas RC/RT de 2006–2014 não constam do conjunto de dados detalhados; não serão reconstruídas a partir da pontuação. As divergências de perímetro, a classificação de 2018 e as versões das demonstrações contabilísticas exigem prudência."
+  "A série de referência registra 15 interpolações e 88 intervenções fiscais. Há 52 confrontos documentais prioritários, não 52 escores ausentes. Divergências de perímetro, classificação de 2018 e versões dos demonstrativos exigem cautela.": [
+    "The reference series records 15 interpolations and 88 fiscal interventions. There are 52 priority documentary reconciliations, not 52 missing scores. Differences in scope, the 2018 classification and statement versions require caution.",
+    "A série de referência regista 15 interpolações e 88 intervenções fiscais. Existem 52 confrontos documentais prioritários, e não 52 pontuações em falta. As divergências de perímetro, a classificação de 2018 e as versões das demonstrações contabilísticas exigem prudência."
   ],
   "Receitas em reais, fontes e indicadores de tratamento serão exibidos apenas conforme a cobertura homologada.": [
     "Revenue in Brazilian reais, sources and treatment indicators will be displayed only within validated coverage.",
@@ -2764,9 +2764,9 @@ window.IVEEM_NATIVE_I18N={
     "scientific limitations",
     "limitações científicas"
   ],
-  "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e arquivos internos permanecem fora da distribuição.": [
-    "The IVEEM Paraná panel contains 7,182 records for 399 municipalities between 2006 and 2023, of which 7,179 have complete scores. We provide the aggregate municipal score panel, dictionary, version and integrity controls. Microdata, small sectoral counts, raw accounting items and internal files remain outside distribution.",
-    "O painel IVEEM Paraná reúne 7.182 registos dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem valores completos. Disponibilizamos o painel agregado de valores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e ficheiros internos permanecem fora da distribuição."
+  "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas e arquivos internos permanecem fora da distribuição.": [
+    "The IVEEM Paraná panel contains 7,182 records for 399 municipalities between 2006 and 2023, of which 7,179 have complete scores. We provide the aggregate municipal score panel, dictionary, version and integrity controls. Microdata, small sectoral counts and internal files remain outside distribution.",
+    "O painel IVEEM Paraná reúne 7.182 registos dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem valores completos. Disponibilizamos o painel agregado de valores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas e ficheiros internos permanecem fora da distribuição."
   ],
   "O índice agregado combina quatro dimensões com pesos iguais na especificação de referência. Os filtros de período não recalcularão pesos ou normalização.": [
     "The aggregate index combines four equally weighted dimensions in the reference specification. Period filters do not recalculate weights or normalization.",
@@ -9626,15 +9626,15 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "id": "Jangan bagikan data pribadi. Asisten tidak mengirim atau menyimpan pertanyaan Anda. Percakapan otomatis dihapus saat meninggalkan halaman. Sapaan hanya menggunakan tanggal dan waktu lokal perangkat, tanpa memeriksa lokasi Anda.",
     "ur": "ذاتی ڈیٹا شیئر نہ کریں۔ معاون آپ کے سوالات نہ بھیجتی ہے نہ محفوظ کرتی ہے۔ صفحہ چھوڑنے پر گفتگو خودکار طور پر مٹ جاتی ہے۔ سلام صرف آلے کی مقامی تاریخ اور وقت استعمال کرتا ہے، آپ کا مقام معلوم نہیں کرتا۔"
   },
-  "Pesquisa econômica · Transparência científica · Portal v0.2": {
-    "es": "Investigación económica · Transparencia científica · Portal v0.2",
-    "fr": "Recherche économique · Transparence scientifique · Portail v0.2",
-    "zh": "经济研究 · 科学透明度 · 门户 v0.2",
-    "hi": "आर्थिक अनुसंधान · वैज्ञानिक पारदर्शिता · पोर्टल v0.2",
-    "ar": "بحث اقتصادي · شفافية علمية · بوابة v0.2",
-    "bn": "অর্থনৈতিক গবেষণা · বৈজ্ঞানিক স্বচ্ছতা · পোর্টাল v0.2",
-    "id": "Riset ekonomi · Transparansi ilmiah · Portal v0.2",
-    "ur": "معاشی تحقیق · سائنسی شفافیت · پورٹل v0.2"
+  "Pesquisa econômica · Transparência científica · Portal v0.3": {
+    "es": "Investigación económica · Transparencia científica · Portal v0.3",
+    "fr": "Recherche économique · Transparence scientifique · Portail v0.3",
+    "zh": "经济研究 · 科学透明度 · 门户 v0.3",
+    "hi": "आर्थिक अनुसंधान · वैज्ञानिक पारदर्शिता · पोर्टल v0.3",
+    "ar": "بحث اقتصادي · شفافية علمية · بوابة v0.3",
+    "bn": "অর্থনৈতিক গবেষণা · বৈজ্ঞানিক স্বচ্ছতা · পোর্টাল v0.3",
+    "id": "Riset ekonomi · Transparansi ilmiah · Portal v0.3",
+    "ur": "معاشی تحقیق · سائنسی شفافیت · پورٹل v0.3"
   },
   "Blog pessoal de Lucas Luft (abre em nova aba)": {
     "es": "Blog personal de Lucas Luft (se abre en otra pestaña)",
@@ -19835,15 +19835,15 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
     "id": "Dalam spesifikasi referensi, kerentanan fiskal dasar adalah 1 − penerimaan pajak / pendapatan berjalan. Penyesuaian, pemulihan dan interpolasi memerlukan keterlacakan; tidak otomatis setara dengan observasi akuntansi asli.",
     "ur": "حوالہ جاتی تخصیص میں بنیادی مالیاتی کمزوری 1 − ٹیکس آمدن / جاری آمدن ہے۔ ایڈجسٹمنٹ، بحالی اور انٹرپولیشن کی سراغ پذیری ضروری ہے؛ یہ خودکار طور پر اصل حسابی مشاہدے کے برابر نہیں۔"
   },
-  "A série de referência registra 15 interpolações e 88 intervenções fiscais. Há 52 confrontos documentais prioritários, não 52 escores ausentes. As rubricas RC/RT de 2006–2014 não estão no pacote de detalhamento; não serão reconstruídas a partir do escore. Divergências de perímetro, classificação de 2018 e versões dos demonstrativos exigem cautela.": {
-    "es": "La serie de referencia registra 15 interpolaciones y 88 intervenciones fiscales. Hay 52 cotejos documentales prioritarios, no 52 puntuaciones ausentes. Las partidas RC/RT de 2006–2014 no están en el paquete detallado; no se reconstruirán a partir de la puntuación. Las diferencias de perímetro, la clasificación de 2018 y las versiones de los estados contables exigen cautela.",
-    "fr": "La série de référence enregistre 15 interpolations et 88 interventions budgétaires. Il existe 52 rapprochements documentaires prioritaires, et non 52 scores manquants. Les rubriques RC/RT de 2006–2014 ne figurent pas dans le dossier détaillé ; elles ne seront pas reconstituées à partir du score. Les divergences de périmètre, la classification de 2018 et les versions des états comptables imposent la prudence.",
-    "zh": "参考序列记录15次插值和88次财政干预处理。有52项优先文件核对，而非52个缺失得分。2006–2014年的RC/RT科目不在明细包中，不会根据得分反推。范围差异、2018年分类及报表版本差异均需谨慎。",
-    "hi": "संदर्भ श्रृंखला में 15 अंतर्वेशन और 88 राजकोषीय हस्तक्षेप दर्ज हैं। 52 प्राथमिक दस्तावेजी मिलान हैं, 52 अनुपलब्ध स्कोर नहीं। 2006–2014 के RC/RT मद विवरण पैकेज में नहीं हैं; स्कोर से पुनर्निर्मित नहीं होंगे। दायरे में अंतर, 2018 का वर्गीकरण और लेखा विवरणों के संस्करण सावधानी माँगते हैं।",
-    "ar": "تسجل السلسلة المرجعية 15 عملية استيفاء و88 تدخلاً مالياً. توجد 52 مطابقة وثائقية ذات أولوية، لا 52 درجة مفقودة. بنود RC/RT للفترة 2006–2014 غير موجودة في حزمة التفاصيل؛ لن يعاد بناؤها من الدرجة. تتطلب اختلافات النطاق وتصنيف 2018 ونسخ الكشوف الحذر.",
-    "bn": "রেফারেন্স ধারায় 15টি ইন্টারপোলেশন ও 88টি রাজস্বসংক্রান্ত হস্তক্ষেপ নথিভুক্ত। 52টি অগ্রাধিকারপ্রাপ্ত নথি মিলিয়ে দেখার কাজ রয়েছে, 52টি অনুপস্থিত স্কোর নয়। 2006–2014-এর RC/RT খাত বিস্তারিত প্যাকেজে নেই; স্কোর থেকে পুনর্গঠন করা হবে না। পরিধির পার্থক্য, 2018-এর শ্রেণিবিন্যাস ও হিসাববিবরণীর সংস্করণে সতর্কতা প্রয়োজন।",
-    "id": "Seri referensi mencatat 15 interpolasi dan 88 intervensi fiskal. Ada 52 pencocokan dokumen prioritas, bukan 52 skor hilang. Pos RC/RT 2006–2014 tidak ada dalam paket rincian; tidak akan direkonstruksi dari skor. Perbedaan cakupan, klasifikasi 2018 dan versi laporan membutuhkan kehati-hatian.",
-    "ur": "حوالہ جاتی سلسلے میں 15 انٹرپولیشنز اور 88 مالیاتی مداخلتیں درج ہیں۔ 52 ترجیحی دستاویزی موازنے ہیں، 52 گم شدہ اسکور نہیں۔ 2006–2014 کے RC/RT مدات تفصیلی پیکج میں نہیں؛ اسکور سے دوبارہ نہیں بنائے جائیں گے۔ دائرہ کار کے اختلافات، 2018 کی درجہ بندی اور گوشواروں کے ورژن احتیاط چاہتے ہیں۔"
+  "A série de referência registra 15 interpolações e 88 intervenções fiscais. Há 52 confrontos documentais prioritários, não 52 escores ausentes. Divergências de perímetro, classificação de 2018 e versões dos demonstrativos exigem cautela.": {
+    "es": "La serie de referencia registra 15 interpolaciones y 88 intervenciones fiscales. Hay 52 cotejos documentales prioritarios, no 52 puntuaciones ausentes. Las diferencias de perímetro, la clasificación de 2018 y las versiones de los estados contables exigen cautela.",
+    "fr": "La série de référence enregistre 15 interpolations et 88 interventions budgétaires. Il existe 52 rapprochements documentaires prioritaires, et non 52 scores manquants. Les divergences de périmètre, la classification de 2018 et les versions des états comptables imposent la prudence.",
+    "zh": "参考序列记录15次插值和88次财政干预处理。有52项优先文件核对，而非52个缺失得分。范围差异、2018年分类及报表版本差异均需谨慎。",
+    "hi": "संदर्भ श्रृंखला में 15 अंतर्वेशन और 88 राजकोषीय हस्तक्षेप दर्ज हैं। 52 प्राथमिक दस्तावेजी मिलान हैं, 52 अनुपलब्ध स्कोर नहीं। दायरे में अंतर, 2018 का वर्गीकरण और लेखा विवरणों के संस्करण सावधानी माँगते हैं।",
+    "ar": "تسجل السلسلة المرجعية 15 عملية استيفاء و88 تدخلاً مالياً. توجد 52 مطابقة وثائقية ذات أولوية، لا 52 درجة مفقودة. تتطلب اختلافات النطاق وتصنيف 2018 ونسخ الكشوف الحذر.",
+    "bn": "রেফারেন্স ধারায় 15টি ইন্টারপোলেশন ও 88টি রাজস্বসংক্রান্ত হস্তক্ষেপ নথিভুক্ত। 52টি অগ্রাধিকারপ্রাপ্ত নথি মিলিয়ে দেখার কাজ রয়েছে, 52টি অনুপস্থিত স্কোর নয়। পরিধির পার্থক্য, 2018-এর শ্রেণিবিন্যাস ও হিসাববিবরণীর সংস্করণে সতর্কতা প্রয়োজন।",
+    "id": "Seri referensi mencatat 15 interpolasi dan 88 intervensi fiskal. Ada 52 pencocokan dokumen prioritas, bukan 52 skor hilang. Perbedaan cakupan, klasifikasi 2018 dan versi laporan membutuhkan kehati-hatian.",
+    "ur": "حوالہ جاتی سلسلے میں 15 انٹرپولیشنز اور 88 مالیاتی مداخلتیں درج ہیں۔ 52 ترجیحی دستاویزی موازنے ہیں، 52 گم شدہ اسکور نہیں۔ دائرہ کار کے اختلافات، 2018 کی درجہ بندی اور گوشواروں کے ورژن احتیاط چاہتے ہیں۔"
   },
   "BSOF = 1 − SOF. SOF é a participação dos vínculos elegíveis em atividades classificadas como sofisticadas na pesquisa. A divisão 84 não integra o denominador. Sofisticação não é sinônimo de diversificação ou intensidade tecnológica.": {
     "es": "BSOF = 1 − SOF. SOF es la participación de las relaciones laborales elegibles en actividades clasificadas como sofisticadas en la investigación. La división 84 no integra el denominador. Sofisticación no es sinónimo de diversificación o intensidad tecnológica.",
@@ -22445,15 +22445,15 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
 
 // Data coverage and scientific limitations.
 Object.assign(window.IVEEM_NATIVE_EXTRA,{
-  "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e arquivos internos permanecem fora da distribuição.": {
+  "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas e arquivos internos permanecem fora da distribuição.": {
     "es": "El panel IVEEM Paraná reúne 7.182 registros de los 399 municipios entre 2006 y 2023, de los cuales 7.179 tienen puntuaciones completas. Publicamos el panel agregado de puntuaciones municipales, el diccionario, la versión y los controles de integridad. Los microdatos, recuentos sectoriales pequeños, partidas brutas y archivos internos quedan fuera de la distribución.",
     "fr": "Le panel IVEEM Paraná rassemble 7.182 enregistrements des 399 communes entre 2006 et 2023, dont 7.179 disposent de scores complets. Nous diffusons le panel agrégé de scores municipaux, le dictionnaire, la version et les contrôles d’intégrité. Les microdonnées, petits effectifs sectoriels, rubriques brutes et fichiers internes restent exclus de la diffusion.",
     "zh": "IVEEM Paraná面板包含2006至2023年399个市镇的7.182条记录，其中7.179条具有完整得分。我们提供汇总市镇得分面板、数据字典、版本及完整性检查。微观数据、小样本行业计数、原始科目及内部文件不在分发范围内。",
-    "hi": "IVEEM Paraná पैनल में 2006 से 2023 तक 399 नगरपालिकाओं के 7.182 रिकॉर्ड हैं, जिनमें 7.179 के पूर्ण स्कोर हैं। हम समेकित नगरपालिका स्कोर पैनल, शब्दकोश, संस्करण और अखंडता जाँच उपलब्ध कराते हैं। सूक्ष्म डेटा, छोटे क्षेत्रीय गणना-समूह, कच्चे लेखा मद और आंतरिक फाइलें वितरण से बाहर हैं।",
-    "ar": "تجمع لوحة IVEEM Paraná عدد 7.182 سجلاً للبلديات الـ399 بين 2006 و2023، منها 7.179 بدرجات كاملة. نتيح اللوحة المجمعة لدرجات البلديات والقاموس والنسخة وضوابط السلامة. تبقى البيانات الجزئية والأعداد القطاعية الصغيرة والبنود الخام والملفات الداخلية خارج التوزيع.",
+    "hi": "IVEEM Paraná पैनल में 2006 से 2023 तक 399 नगरपालिकाओं के 7.182 रिकॉर्ड हैं, जिनमें 7.179 के पूर्ण स्कोर हैं। हम समेकित नगरपालिका स्कोर पैनल, शब्दकोश, संस्करण और अखंडता जाँच उपलब्ध कराते हैं। सूक्ष्म डेटा, छोटे क्षेत्रीय गणना-समूह और आंतरिक फाइलें वितरण से बाहर हैं।",
+    "ar": "تجمع لوحة IVEEM Paraná عدد 7.182 سجلاً للبلديات الـ399 بين 2006 و2023، منها 7.179 بدرجات كاملة. نتيح اللوحة المجمعة لدرجات البلديات والقاموس والنسخة وضوابط السلامة. تبقى البيانات الجزئية والأعداد القطاعية الصغيرة والملفات الداخلية خارج التوزيع.",
     "bn": "IVEEM Paraná প্যানেলে 2006 থেকে 2023 পর্যন্ত 399টি পৌরসভার 7.182টি রেকর্ড রয়েছে, যার 7.179টিতে পূর্ণ স্কোর আছে। সমন্বিত পৌর স্কোর প্যানেল, অভিধান, সংস্করণ ও অখণ্ডতা পরীক্ষা উপলব্ধ। মাইক্রোডেটা, ক্ষুদ্র খাতভিত্তিক গণনা, কাঁচা হিসাবখাত ও অভ্যন্তরীণ ফাইল বিতরণের বাইরে।",
-    "id": "Panel IVEEM Paraná mencakup 7.182 catatan dari 399 munisipalitas antara 2006 dan 2023, dengan 7.179 skor lengkap. Kami menyediakan panel agregat skor munisipal, kamus, versi dan pemeriksaan integritas. Mikrodata, jumlah sektoral kecil, pos mentah dan berkas internal tidak didistribusikan.",
-    "ur": "IVEEM Paraná پینل میں 2006 سے 2023 تک 399 بلدیات کے 7.182 ریکارڈ ہیں، جن میں 7.179 کے مکمل اسکور ہیں۔ مجموعی بلدیاتی اسکور پینل، لغت، ورژن اور سالمیت کی جانچ دستیاب ہیں۔ مائیکرو ڈیٹا، چھوٹی شعبہ وار گنتیاں، خام حسابی مدات اور اندرونی فائلیں تقسیم سے باہر ہیں۔"
+    "id": "Panel IVEEM Paraná mencakup 7.182 catatan dari 399 munisipalitas antara 2006 dan 2023, dengan 7.179 skor lengkap. Kami menyediakan panel agregat skor munisipal, kamus, versi dan pemeriksaan integritas. Mikrodata, jumlah sektoral kecil dan berkas internal tidak didistribusikan.",
+    "ur": "IVEEM Paraná پینل میں 2006 سے 2023 تک 399 بلدیات کے 7.182 ریکارڈ ہیں، جن میں 7.179 کے مکمل اسکور ہیں۔ مجموعی بلدیاتی اسکور پینل، لغت، ورژن اور سالمیت کی جانچ دستیاب ہیں۔ مائیکرو ڈیٹا، چھوٹی شعبہ وار گنتیاں اور اندرونی فائلیں تقسیم سے باہر ہیں۔"
   },
   "O índice agregado combina quatro dimensões com pesos iguais na especificação de referência. Os filtros de período não recalcularão pesos ou normalização.": {
     "es": "El índice agregado combina cuatro dimensiones con pesos iguales en la especificación de referencia. Los filtros de periodo no recalculan los pesos ni la normalización.",
@@ -22589,15 +22589,15 @@ Object.assign(window.IVEEM_NATIVE_EXTRA,{
 
 // Data page: provenance and source audit paragraphs.
 Object.assign(window.IVEEM_NATIVE_EXTRA,{
-  "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas, rubricas brutas e arquivos internos permanecem fora da distribuição.": {
-    "es": "El panel IVEEM Paraná reúne 7.182 registros de los 399 municipios entre 2006 y 2023, de los cuales 7.179 tienen puntuaciones completas. Facilitamos el panel agregado de puntuaciones municipales, el diccionario, la versión y los controles de integridad. Los microdatos, los recuentos sectoriales pequeños, las partidas brutas y los archivos internos quedan fuera de la distribución.",
-    "fr": "Le tableau IVEEM Paraná rassemble 7 182 enregistrements des 399 communes entre 2006 et 2023, dont 7 179 comportent des scores complets. Nous mettons à disposition les scores municipaux agrégés, le dictionnaire, la version et les contrôles d’intégrité. Les microdonnées, les faibles effectifs sectoriels, les rubriques brutes et les fichiers internes restent exclus de la diffusion.",
-    "zh": "IVEEM Paraná面板汇集399个市镇在2006至2023年间的7182条记录，其中7179条得分完整。我们提供汇总的市镇得分面板、数据字典、版本及完整性检查。微观数据、小规模行业计数、原始会计科目及内部文件不予分发。",
-    "hi": "IVEEM Paraná पैनल में 2006 से 2023 तक 399 नगरपालिकाओं के 7,182 रिकॉर्ड हैं, जिनमें 7,179 के स्कोर पूर्ण हैं। हम समेकित नगरपालिका स्कोर पैनल, शब्दकोश, संस्करण और अखंडता नियंत्रण उपलब्ध कराते हैं। सूक्ष्म डेटा, छोटे क्षेत्रीय गणना-मान, कच्चे लेखा मद और आंतरिक फाइलें वितरण से बाहर हैं।",
-    "ar": "تجمع لوحة IVEEM Paraná عدد 7,182 سجلاً للبلديات الـ399 بين 2006 و2023، منها 7,179 بدرجات كاملة. نتيح لوحة الدرجات البلدية المجمعة والقاموس والنسخة وضوابط السلامة. تبقى البيانات الجزئية والأعداد القطاعية الصغيرة والبنود الخام والملفات الداخلية خارج التوزيع.",
-    "bn": "IVEEM Paraná প্যানেলে 2006 থেকে 2023 পর্যন্ত 399 পৌরসভার 7,182টি রেকর্ড রয়েছে, যার 7,179টিতে সম্পূর্ণ স্কোর আছে। সমন্বিত পৌর স্কোর প্যানেল, উপাত্ত অভিধান, সংস্করণ ও অখণ্ডতা পরীক্ষা দেওয়া হয়। মাইক্রোডেটা, খাতের ক্ষুদ্র গণনা, কাঁচা হিসাবের খাত ও অভ্যন্তরীণ ফাইল বিতরণের বাইরে।",
-    "id": "Panel IVEEM Paraná memuat 7.182 catatan dari 399 munisipalitas antara 2006 dan 2023, dengan 7.179 skor lengkap. Kami menyediakan panel agregat skor munisipal, kamus data, versi dan kontrol integritas. Mikrodata, jumlah sektoral kecil, pos mentah dan berkas internal tidak didistribusikan.",
-    "ur": "IVEEM Paraná پینل میں 2006 سے 2023 تک 399 بلدیات کے 7,182 ریکارڈ ہیں، جن میں 7,179 کے اسکور مکمل ہیں۔ ہم مجموعی بلدیاتی اسکور پینل، ڈیٹا لغت، ورژن اور سالمیت کے کنٹرول مہیا کرتے ہیں۔ مائیکرو ڈیٹا، شعبہ وار چھوٹی گنتیاں، خام حسابی مدات اور داخلی فائلیں تقسیم سے باہر ہیں۔"
+  "O painel IVEEM Paraná reúne 7.182 registros dos 399 municípios entre 2006 e 2023, dos quais 7.179 possuem escores completos. Disponibilizamos o painel agregado de escores municipais, dicionário, versão e controles de integridade. Microdados, contagens setoriais pequenas e arquivos internos permanecem fora da distribuição.": {
+    "es": "El panel IVEEM Paraná reúne 7.182 registros de los 399 municipios entre 2006 y 2023, de los cuales 7.179 tienen puntuaciones completas. Facilitamos el panel agregado de puntuaciones municipales, el diccionario, la versión y los controles de integridad. Los microdatos, los recuentos sectoriales pequeños y los archivos internos quedan fuera de la distribución.",
+    "fr": "Le tableau IVEEM Paraná rassemble 7 182 enregistrements des 399 communes entre 2006 et 2023, dont 7 179 comportent des scores complets. Nous mettons à disposition les scores municipaux agrégés, le dictionnaire, la version et les contrôles d’intégrité. Les microdonnées, les faibles effectifs sectoriels et les fichiers internes restent exclus de la diffusion.",
+    "zh": "IVEEM Paraná面板汇集399个市镇在2006至2023年间的7182条记录，其中7179条得分完整。我们提供汇总的市镇得分面板、数据字典、版本及完整性检查。微观数据、小规模行业计数及内部文件不予分发。",
+    "hi": "IVEEM Paraná पैनल में 2006 से 2023 तक 399 नगरपालिकाओं के 7,182 रिकॉर्ड हैं, जिनमें 7,179 के स्कोर पूर्ण हैं। हम समेकित नगरपालिका स्कोर पैनल, शब्दकोश, संस्करण और अखंडता नियंत्रण उपलब्ध कराते हैं। सूक्ष्म डेटा, छोटे क्षेत्रीय गणना-मान और आंतरिक फाइलें वितरण से बाहर हैं।",
+    "ar": "تجمع لوحة IVEEM Paraná عدد 7,182 سجلاً للبلديات الـ399 بين 2006 و2023، منها 7,179 بدرجات كاملة. نتيح لوحة الدرجات البلدية المجمعة والقاموس والنسخة وضوابط السلامة. تبقى البيانات الجزئية والأعداد القطاعية الصغيرة والملفات الداخلية خارج التوزيع.",
+    "bn": "IVEEM Paraná প্যানেলে 2006 থেকে 2023 পর্যন্ত 399 পৌরসভার 7,182টি রেকর্ড রয়েছে, যার 7,179টিতে সম্পূর্ণ স্কোর আছে। সমন্বিত পৌর স্কোর প্যানেল, উপাত্ত অভিধান, সংস্করণ ও অখণ্ডতা পরীক্ষা দেওয়া হয়। মাইক্রোডেটা, খাতের ক্ষুদ্র গণনা ও অভ্যন্তরীণ ফাইল বিতরণের বাইরে।",
+    "id": "Panel IVEEM Paraná memuat 7.182 catatan dari 399 munisipalitas antara 2006 dan 2023, dengan 7.179 skor lengkap. Kami menyediakan panel agregat skor munisipal, kamus data, versi dan kontrol integritas. Mikrodata, jumlah sektoral kecil dan berkas internal tidak didistribusikan.",
+    "ur": "IVEEM Paraná پینل میں 2006 سے 2023 تک 399 بلدیات کے 7,182 ریکارڈ ہیں، جن میں 7,179 کے اسکور مکمل ہیں۔ ہم مجموعی بلدیاتی اسکور پینل، ڈیٹا لغت، ورژن اور سالمیت کے کنٹرول مہیا کرتے ہیں۔ مائیکرو ڈیٹا، شعبہ وار چھوٹی گنتیاں اور داخلی فائلیں تقسیم سے باہر ہیں۔"
   },
   "O índice agregado combina quatro dimensões com pesos iguais na especificação de referência. Os filtros de período não recalcularão pesos ou normalização.": {
     "es": "El índice agregado combina cuatro dimensiones con pesos iguales en la especificación de referencia. Los filtros de periodo no recalculan pesos ni normalización.",
@@ -24616,6 +24616,846 @@ Object.assign(window.IVEEM_LOCALIZED_PATTERNS,{
 // all locales use the same keys. Only marked captures are translated recursively.
 (() => {
   const messages = {
+  "Análises municipais": {
+    "en": "Municipal analyses",
+    "es": "Análisis municipales",
+    "fr": "Analyses municipales",
+    "zh": "市镇分析",
+    "hi": "नगरपालिका विश्लेषण",
+    "ar": "تحليلات البلديات",
+    "bn": "পৌরসভা বিশ্লেষণ",
+    "id": "Analisis munisipal",
+    "ur": "بلدیاتی تجزیے",
+    "pt-PT": "Análises municipais"
+  },
+  "Diagnóstico fiscal": {
+    "en": "Fiscal assessment",
+    "es": "Diagnóstico fiscal",
+    "fr": "Diagnostic budgétaire",
+    "zh": "财政诊断",
+    "hi": "राजकोषीय आकलन",
+    "ar": "التشخيص المالي",
+    "bn": "রাজস্ব মূল্যায়ন",
+    "id": "Diagnosis fiskal",
+    "ur": "مالیاتی جائزہ",
+    "pt-PT": "Diagnóstico fiscal"
+  },
+  "Laboratório de robustez": {
+    "en": "Robustness lab",
+    "es": "Laboratorio de robustez",
+    "fr": "Laboratoire de robustesse",
+    "zh": "稳健性实验室",
+    "hi": "सुदृढ़ता प्रयोगशाला",
+    "ar": "مختبر المتانة",
+    "bn": "দৃঢ়তা পরীক্ষাগার",
+    "id": "Laboratorium ketahanan",
+    "ur": "مضبوطی کی تجربہ گاہ",
+    "pt-PT": "Laboratório de robustez"
+  },
+  "Similaridade estrutural": {
+    "en": "Structural similarity",
+    "es": "Similitud estructural",
+    "fr": "Similarité structurelle",
+    "zh": "结构相似性",
+    "hi": "संरचनात्मक समानता",
+    "ar": "التشابه الهيكلي",
+    "bn": "কাঠামোগত সাদৃশ্য",
+    "id": "Kemiripan struktural",
+    "ur": "ساختی مماثلت",
+    "pt-PT": "Similaridade estrutural"
+  },
+  "Reprodutibilidade científica": {
+    "en": "Scientific reproducibility",
+    "es": "Reproducibilidad científica",
+    "fr": "Reproductibilité scientifique",
+    "zh": "科学可复现性",
+    "hi": "वैज्ञानिक पुनरुत्पादकता",
+    "ar": "قابلية تكرار النتائج العلمية",
+    "bn": "বৈজ্ঞানিক পুনরুৎপাদনযোগ্যতা",
+    "id": "Reprodusibilitas ilmiah",
+    "ur": "سائنسی نتائج کی تکرار پذیری",
+    "pt-PT": "Reprodutibilidade científica"
+  },
+  "Explore as contas e compare municípios.": {
+    "en": "Explore accounts and compare municipalities.",
+    "es": "Explore las cuentas y compare municipios.",
+    "fr": "Explorez les comptes et comparez les communes.",
+    "zh": "查阅账目并比较各市镇。",
+    "hi": "खाते देखें और नगरपालिकाओं की तुलना करें।",
+    "ar": "استكشف الحسابات وقارن بين البلديات.",
+    "bn": "হিসাব দেখুন ও পৌরসভাগুলির তুলনা করুন।",
+    "id": "Jelajahi akun dan bandingkan munisipalitas.",
+    "ur": "کھاتے دیکھیں اور بلدیات کا موازنہ کریں۔",
+    "pt-PT": "Explore as contas e compare municípios."
+  },
+  "Consulte tributos, transferências e deduções por exercício.": {
+    "en": "View taxes, transfers and deductions by fiscal year.",
+    "es": "Consulte tributos, transferencias y deducciones por ejercicio.",
+    "fr": "Consultez les impôts, transferts et déductions par exercice.",
+    "zh": "按财政年度查阅税收、转移支付和扣减。",
+    "hi": "वित्त वर्ष के अनुसार कर, अंतरण और कटौतियाँ देखें।",
+    "ar": "اطّلع على الضرائب والتحويلات والخصومات حسب السنة المالية.",
+    "bn": "অর্থবছর অনুযায়ী কর, হস্তান্তর ও কর্তন দেখুন।",
+    "id": "Lihat pajak, transfer, dan potongan per tahun anggaran.",
+    "ur": "مالی سال کے لحاظ سے ٹیکس، منتقلیاں اور کٹوتیاں دیکھیں۔",
+    "pt-PT": "Consulte tributos, transferências e deduções por exercício."
+  },
+  "Teste como outros pesos afetam o índice.": {
+    "en": "Test how different weights affect the index.",
+    "es": "Pruebe cómo afectan otros pesos al índice.",
+    "fr": "Testez l’effet d’autres pondérations sur l’indice.",
+    "zh": "测试不同权重如何影响指数。",
+    "hi": "जाँचें कि अलग-अलग भार सूचकांक को कैसे प्रभावित करते हैं।",
+    "ar": "اختبر أثر الأوزان المختلفة على المؤشر.",
+    "bn": "ভিন্ন ভিন্ন ওজন সূচককে কীভাবে প্রভাবিত করে তা পরীক্ষা করুন।",
+    "id": "Uji pengaruh bobot lain terhadap indeks.",
+    "ur": "جانچیں کہ مختلف وزن اشاریے پر کیسے اثر انداز ہوتے ہیں۔",
+    "pt-PT": "Teste como outros pesos afetam o índice."
+  },
+  "Encontre municípios com perfis próximos nas quatro dimensões.": {
+    "en": "Find municipalities with similar profiles across all four dimensions.",
+    "es": "Encuentre municipios con perfiles similares en las cuatro dimensiones.",
+    "fr": "Trouvez des communes aux profils proches dans les quatre dimensions.",
+    "zh": "查找四个维度特征均相近的市镇。",
+    "hi": "चारों आयामों में समान प्रोफ़ाइल वाली नगरपालिकाएँ खोजें।",
+    "ar": "ابحث عن بلديات متقاربة في الأبعاد الأربعة.",
+    "bn": "চারটি মাত্রায় একই ধরনের পৌরসভা খুঁজুন।",
+    "id": "Temukan munisipalitas dengan profil serupa pada keempat dimensi.",
+    "ur": "چاروں جہتوں میں ملتی جلتی بلدیات تلاش کریں۔",
+    "pt-PT": "Encontre municípios com perfis próximos nas quatro dimensões."
+  },
+  "Confira os cálculos, a base e as respostas da Marie.": {
+    "en": "Check the calculations, data and Marie’s answers.",
+    "es": "Compruebe los cálculos, los datos y las respuestas de Marie.",
+    "fr": "Vérifiez les calculs, les données et les réponses de Marie.",
+    "zh": "核对计算、数据和 Marie 的回答。",
+    "hi": "गणना, डेटा और Marie के उत्तर जाँचें।",
+    "ar": "راجع الحسابات والبيانات وإجابات Marie.",
+    "bn": "হিসাব, উপাত্ত ও Marie-এর উত্তর যাচাই করুন।",
+    "id": "Periksa perhitungan, data, dan jawaban Marie.",
+    "ur": "حساب، ڈیٹا اور Marie کے جوابات کی جانچ کریں۔",
+    "pt-PT": "Confira os cálculos, a base e as respostas da Marie."
+  },
+  "Em 39 municípios, a fragilidade fiscal caiu e o IVEEM subiu": {
+    "en": "Fiscal fragility fell and IVEEM rose in 39 municipalities",
+    "es": "En 39 municipios, la fragilidad fiscal bajó y el IVEEM subió",
+    "fr": "Dans 39 communes, la fragilité budgétaire a diminué et l’IVEEM a augmenté",
+    "zh": "39 个市镇的财政脆弱性下降，IVEEM 上升",
+    "hi": "39 नगरपालिकाओं में राजकोषीय नाज़ुकता घटी और IVEEM बढ़ा",
+    "ar": "انخفضت الهشاشة المالية وارتفع IVEEM في 39 بلدية",
+    "bn": "39টি পৌরসভায় রাজস্ব ভঙ্গুরতা কমেছে এবং IVEEM বেড়েছে",
+    "id": "Di 39 munisipalitas, kerentanan fiskal turun dan IVEEM naik",
+    "ur": "39 بلدیات میں مالیاتی کمزوری کم ہوئی اور IVEEM بڑھا",
+    "pt-PT": "Em 39 municípios, a fragilidade fiscal caiu e o IVEEM subiu"
+  },
+  "Veja como as quatro dimensões mudaram de 2006 a 2023 nos 399 municípios do Paraná.": {
+    "en": "See how the four dimensions changed from 2006 to 2023 in Paraná’s 399 municipalities.",
+    "es": "Vea cómo cambiaron las cuatro dimensiones de 2006 a 2023 en los 399 municipios de Paraná.",
+    "fr": "Découvrez l’évolution des quatre dimensions entre 2006 et 2023 dans les 399 communes du Paraná.",
+    "zh": "查看巴拉那州 399 个市镇的四个维度在 2006 至 2023 年间的变化。",
+    "hi": "देखें कि 2006 से 2023 तक पराना की 399 नगरपालिकाओं में चारों आयाम कैसे बदले।",
+    "ar": "تعرّف على تغير الأبعاد الأربعة من 2006 إلى 2023 في بلديات بارانا البالغ عددها 399.",
+    "bn": "2006 থেকে 2023 পর্যন্ত পারানার 399টি পৌরসভায় চারটি মাত্রা কীভাবে বদলেছে তা দেখুন।",
+    "id": "Lihat perubahan empat dimensi dari 2006 hingga 2023 di 399 munisipalitas Paraná.",
+    "ur": "دیکھیں کہ 2006 سے 2023 تک پرانا کی 399 بلدیات میں چاروں جہتیں کیسے بدلیں۔",
+    "pt-PT": "Veja como as quatro dimensões mudaram de 2006 a 2023 nos 399 municípios do Paraná."
+  },
+  "Ler análise": {
+    "en": "Read analysis",
+    "es": "Leer análisis",
+    "fr": "Lire l’analyse",
+    "zh": "阅读分析",
+    "hi": "विश्लेषण पढ़ें",
+    "ar": "اقرأ التحليل",
+    "bn": "বিশ্লেষণ পড়ুন",
+    "id": "Baca analisis",
+    "ur": "تجزیہ پڑھیں",
+    "pt-PT": "Ler análise"
+  },
+  "Divulgação científica": {
+    "en": "Science communication",
+    "es": "Divulgación científica",
+    "fr": "Vulgarisation scientifique",
+    "zh": "科学传播",
+    "hi": "विज्ञान संचार",
+    "ar": "التواصل العلمي",
+    "bn": "বিজ্ঞান প্রচার",
+    "id": "Komunikasi sains",
+    "ur": "سائنسی آگاہی",
+    "pt-PT": "Divulgação científica"
+  },
+  "Receitas municipais": {
+    "en": "Municipal revenue",
+    "es": "Ingresos municipales",
+    "fr": "Recettes municipales",
+    "zh": "市镇收入",
+    "hi": "नगरपालिका का राजस्व",
+    "ar": "إيرادات البلديات",
+    "bn": "পৌর রাজস্ব",
+    "id": "Pendapatan munisipal",
+    "ur": "بلدیاتی آمدنی",
+    "pt-PT": "Receitas municipais"
+  },
+  "Base de dados": {
+    "en": "Dataset",
+    "es": "Base de datos",
+    "fr": "Base de données",
+    "zh": "数据库",
+    "hi": "डेटासेट",
+    "ar": "قاعدة البيانات",
+    "bn": "উপাত্তভান্ডার",
+    "id": "Basis data",
+    "ur": "ڈیٹاسیٹ",
+    "pt-PT": "Base de dados"
+  },
+  "Reprodução": {
+    "en": "Replication",
+    "es": "Reproducción",
+    "fr": "Reproduction",
+    "zh": "复现",
+    "hi": "पुनरुत्पादन",
+    "ar": "تكرار النتائج",
+    "bn": "পুনরুৎপাদন",
+    "id": "Replikasi",
+    "ur": "نتائج کی تکرار",
+    "pt-PT": "Reprodução"
+  },
+  "Robustez": {
+    "en": "Robustness",
+    "es": "Robustez",
+    "fr": "Robustesse",
+    "zh": "稳健性",
+    "hi": "सुदृढ़ता",
+    "ar": "المتانة",
+    "bn": "দৃঢ়তা",
+    "id": "Ketahanan",
+    "ur": "مضبوطی",
+    "pt-PT": "Robustez"
+  },
+  "Similaridade": {
+    "en": "Similarity",
+    "es": "Similitud",
+    "fr": "Similarité",
+    "zh": "相似性",
+    "hi": "समानता",
+    "ar": "التشابه",
+    "bn": "সাদৃশ্য",
+    "id": "Kemiripan",
+    "ur": "مماثلت",
+    "pt-PT": "Similaridade"
+  },
+  "Ano-base": {
+    "en": "Reference year",
+    "es": "Año de referencia",
+    "fr": "Année de référence",
+    "zh": "基准年",
+    "hi": "आधार वर्ष",
+    "ar": "سنة الأساس",
+    "bn": "ভিত্তিবছর",
+    "id": "Tahun acuan",
+    "ur": "بنیادی سال",
+    "pt-PT": "Ano-base"
+  },
+  "Referência da análise": {
+    "en": "Analysis reference",
+    "es": "Referencia del análisis",
+    "fr": "Référence de l’analyse",
+    "zh": "分析版本",
+    "hi": "विश्लेषण का संदर्भ",
+    "ar": "مرجع التحليل",
+    "bn": "বিশ্লেষণের সূত্র",
+    "id": "Acuan analisis",
+    "ur": "تجزیے کا حوالہ",
+    "pt-PT": "Referência da análise"
+  },
+  "Integridade da série confirmada": {
+    "en": "Series integrity verified",
+    "es": "Integridad de la serie confirmada",
+    "fr": "Intégrité de la série vérifiée",
+    "zh": "序列完整性已确认",
+    "hi": "शृंखला की अखंडता सत्यापित",
+    "ar": "تم التحقق من سلامة السلسلة",
+    "bn": "ধারার অখণ্ডতা যাচাই করা হয়েছে",
+    "id": "Integritas seri terverifikasi",
+    "ur": "سلسلے کی سالمیت کی تصدیق ہوئی",
+    "pt-PT": "Integridade da série confirmada"
+  },
+  "Confira os cálculos e explore cenários com a série municipal de 2006 a 2023.": {
+    "en": "Check the calculations and explore scenarios using municipal data from 2006 to 2023.",
+    "es": "Revise los cálculos y explore escenarios con la serie municipal de 2006 a 2023.",
+    "fr": "Vérifiez les calculs et explorez des scénarios avec les séries municipales de 2006 à 2023.",
+    "zh": "使用 2006 至 2023 年的市镇数据核对计算并探索不同情景。",
+    "hi": "2006 से 2023 तक के नगरपालिका आँकड़ों से गणना जाँचें और परिदृश्य देखें।",
+    "ar": "راجع الحسابات واستكشف السيناريوهات باستخدام بيانات البلديات من 2006 إلى 2023.",
+    "bn": "2006 থেকে 2023 পর্যন্ত পৌর উপাত্ত দিয়ে হিসাব যাচাই করুন ও বিভিন্ন পরিস্থিতি দেখুন।",
+    "id": "Periksa perhitungan dan jelajahi skenario dengan data munisipal 2006 hingga 2023.",
+    "ur": "2006 سے 2023 تک کے بلدیاتی اعداد سے حساب جانچیں اور مختلف صورتیں دیکھیں۔",
+    "pt-PT": "Confira os cálculos e explore cenários com a série municipal de 2006 a 2023."
+  },
+  "De onde vêm as receitas do município?": {
+    "en": "Where does municipal revenue come from?",
+    "es": "¿De dónde provienen los ingresos municipales?",
+    "fr": "D’où viennent les recettes de la commune ?",
+    "zh": "市镇收入来自哪里？",
+    "hi": "नगरपालिका का राजस्व कहाँ से आता है?",
+    "ar": "من أين تأتي إيرادات البلدية؟",
+    "bn": "পৌরসভার রাজস্ব কোথা থেকে আসে?",
+    "id": "Dari mana pendapatan munisipalitas berasal?",
+    "ur": "بلدیاتی آمدنی کہاں سے آتی ہے؟",
+    "pt-PT": "De onde vêm as receitas do município?"
+  },
+  "De onde vem a receita corrente?": {
+    "en": "Where does current revenue come from?",
+    "es": "¿De dónde provienen los ingresos corrientes?",
+    "fr": "D’où viennent les recettes courantes ?",
+    "zh": "经常性收入来自哪里？",
+    "hi": "चालू राजस्व कहाँ से आता है?",
+    "ar": "من أين تأتي الإيرادات الجارية؟",
+    "bn": "চলতি রাজস্ব কোথা থেকে আসে?",
+    "id": "Dari mana pendapatan berjalan berasal?",
+    "ur": "جاری آمدنی کہاں سے آتی ہے؟",
+    "pt-PT": "De onde vem a receita corrente?"
+  },
+  "Tributos e repasses selecionados": {
+    "en": "Selected taxes and transfers",
+    "es": "Tributos y transferencias seleccionados",
+    "fr": "Impôts et transferts sélectionnés",
+    "zh": "选定的税收和转移支付",
+    "hi": "चयनित कर और अंतरण",
+    "ar": "ضرائب وتحويلات مختارة",
+    "bn": "নির্বাচিত কর ও হস্তান্তর",
+    "id": "Pajak dan transfer terpilih",
+    "ur": "منتخب ٹیکس اور منتقلیاں",
+    "pt-PT": "Tributos e repasses selecionados"
+  },
+  "Comparar receitas de dois municípios": {
+    "en": "Compare two municipalities’ revenues",
+    "es": "Comparar los ingresos de dos municipios",
+    "fr": "Comparer les recettes de deux communes",
+    "zh": "比较两个市镇的收入",
+    "hi": "दो नगरपालिकाओं के राजस्व की तुलना करें",
+    "ar": "مقارنة إيرادات بلديتين",
+    "bn": "দুই পৌরসভার রাজস্ব তুলনা করুন",
+    "id": "Bandingkan pendapatan dua munisipalitas",
+    "ur": "دو بلدیات کی آمدنی کا موازنہ کریں",
+    "pt-PT": "Comparar receitas de dois municípios"
+  },
+  "Segundo município, no mesmo exercício": {
+    "en": "Second municipality in the same fiscal year",
+    "es": "Segundo municipio, en el mismo ejercicio",
+    "fr": "Seconde commune, même exercice",
+    "zh": "同一财政年度的第二个市镇",
+    "hi": "उसी वित्त वर्ष की दूसरी नगरपालिका",
+    "ar": "البلدية الثانية في السنة المالية نفسها",
+    "bn": "একই অর্থবছরের দ্বিতীয় পৌরসভা",
+    "id": "Munisipalitas kedua pada tahun anggaran yang sama",
+    "ur": "اسی مالی سال میں دوسری بلدیہ",
+    "pt-PT": "Segundo município, no mesmo exercício"
+  },
+  "Ver todas as contas e deduções da fonte": {
+    "en": "View all source accounts and deductions",
+    "es": "Ver todas las cuentas y deducciones de la fuente",
+    "fr": "Voir tous les comptes et déductions de la source",
+    "zh": "查看来源中的所有账目和扣减",
+    "hi": "स्रोत के सभी खाते और कटौतियाँ देखें",
+    "ar": "عرض كل الحسابات والخصومات في المصدر",
+    "bn": "উৎসের সব হিসাব ও কর্তন দেখুন",
+    "id": "Lihat semua akun dan potongan dari sumber",
+    "ur": "ماخذ کے تمام کھاتے اور کٹوتیاں دیکھیں",
+    "pt-PT": "Ver todas as contas e deduções da fonte"
+  },
+  "Coluna da fonte": {
+    "en": "Source column",
+    "es": "Columna de la fuente",
+    "fr": "Colonne de la source",
+    "zh": "来源列",
+    "hi": "स्रोत स्तंभ",
+    "ar": "عمود المصدر",
+    "bn": "উৎসের কলাম",
+    "id": "Kolom sumber",
+    "ur": "ماخذ کا کالم",
+    "pt-PT": "Coluna da fonte"
+  },
+  "Pesquisar conta ou código": {
+    "en": "Search by account or code",
+    "es": "Buscar cuenta o código",
+    "fr": "Rechercher un compte ou un code",
+    "zh": "搜索科目或代码",
+    "hi": "खाता या कोड खोजें",
+    "ar": "البحث عن حساب أو رمز",
+    "bn": "হিসাব বা কোড খুঁজুন",
+    "id": "Cari akun atau kode",
+    "ur": "کھاتا یا کوڈ تلاش کریں",
+    "pt-PT": "Pesquisar conta ou código"
+  },
+  "Ocultar valores zero": {
+    "en": "Hide zero values",
+    "es": "Ocultar valores cero",
+    "fr": "Masquer les valeurs nulles",
+    "zh": "隐藏零值",
+    "hi": "शून्य मान छिपाएँ",
+    "ar": "إخفاء القيم الصفرية",
+    "bn": "শূন্য মান লুকান",
+    "id": "Sembunyikan nilai nol",
+    "ur": "صفر والی قدریں چھپائیں",
+    "pt-PT": "Ocultar valores zero"
+  },
+  "Origem, cobertura e precisão": {
+    "en": "Sources, coverage and precision",
+    "es": "Origen, cobertura y precisión",
+    "fr": "Origine, couverture et précision",
+    "zh": "来源、覆盖范围和精度",
+    "hi": "स्रोत, कवरेज और सटीकता",
+    "ar": "المصدر والتغطية والدقة",
+    "bn": "উৎস, পরিধি ও নির্ভুলতা",
+    "id": "Sumber, cakupan, dan presisi",
+    "ur": "ماخذ، دائرہ اور درستگی",
+    "pt-PT": "Origem, cobertura e precisão"
+  },
+  "Baixar contas filtradas em CSV": {
+    "en": "Download filtered accounts as CSV",
+    "es": "Descargar cuentas filtradas en CSV",
+    "fr": "Télécharger les comptes filtrés en CSV",
+    "zh": "以 CSV 格式下载筛选的账目",
+    "hi": "चुने हुए खाते CSV में डाउनलोड करें",
+    "ar": "تنزيل الحسابات المصفاة بصيغة CSV",
+    "bn": "বাছাই করা হিসাব CSV-তে ডাউনলোড করুন",
+    "id": "Unduh akun yang difilter dalam CSV",
+    "ur": "منتخب کھاتے CSV میں ڈاؤن لوڈ کریں",
+    "pt-PT": "Descarregar contas filtradas em CSV"
+  },
+  "Baixar comparação fiscal em CSV": {
+    "en": "Download fiscal comparison as CSV",
+    "es": "Descargar comparación fiscal en CSV",
+    "fr": "Télécharger la comparaison budgétaire en CSV",
+    "zh": "以 CSV 格式下载财政比较",
+    "hi": "राजकोषीय तुलना CSV में डाउनलोड करें",
+    "ar": "تنزيل المقارنة المالية بصيغة CSV",
+    "bn": "রাজস্ব তুলনা CSV-তে ডাউনলোড করুন",
+    "id": "Unduh perbandingan fiskal dalam CSV",
+    "ur": "مالیاتی موازنہ CSV میں ڈاؤن لوڈ کریں",
+    "pt-PT": "Descarregar comparação orçamental em CSV"
+  },
+  "Baixar diagnóstico fiscal em CSV": {
+    "en": "Download fiscal assessment as CSV",
+    "es": "Descargar diagnóstico fiscal en CSV",
+    "fr": "Télécharger le diagnostic budgétaire en CSV",
+    "zh": "以 CSV 格式下载财政诊断",
+    "hi": "राजकोषीय आकलन CSV में डाउनलोड करें",
+    "ar": "تنزيل التشخيص المالي بصيغة CSV",
+    "bn": "রাজস্ব মূল্যায়ন CSV-তে ডাউনলোড করুন",
+    "id": "Unduh diagnosis fiskal dalam CSV",
+    "ur": "مالیاتی جائزہ CSV میں ڈاؤن لوڈ کریں",
+    "pt-PT": "Descarregar diagnóstico orçamental em CSV"
+  },
+  "Os cálculos reproduzem a série?": {
+    "en": "Do the calculations reproduce the series?",
+    "es": "¿Los cálculos reproducen la serie?",
+    "fr": "Les calculs reproduisent-ils la série ?",
+    "zh": "计算结果能否复现该序列？",
+    "hi": "क्या गणना से शृंखला फिर प्राप्त होती है?",
+    "ar": "هل تعيد الحسابات إنتاج السلسلة؟",
+    "bn": "হিসাব থেকে কি ধারাটি পুনরুৎপাদন করা যায়?",
+    "id": "Apakah perhitungan menghasilkan kembali seri tersebut?",
+    "ur": "کیا حساب سے سلسلے کے نتائج دوبارہ حاصل ہوتے ہیں؟",
+    "pt-PT": "Os cálculos reproduzem a série?"
+  },
+  "Cobertura do painel municipal": {
+    "en": "Municipal panel coverage",
+    "es": "Cobertura del panel municipal",
+    "fr": "Couverture du panel municipal",
+    "zh": "市镇数据覆盖范围",
+    "hi": "नगरपालिका पैनल का कवरेज",
+    "ar": "تغطية بيانات البلديات",
+    "bn": "পৌর উপাত্তের পরিধি",
+    "id": "Cakupan panel munisipal",
+    "ur": "بلدیاتی ڈیٹا کا دائرہ",
+    "pt-PT": "Cobertura do painel municipal"
+  },
+  "O que a assistente pode afirmar?": {
+    "en": "What can the assistant say with confidence?",
+    "es": "¿Qué puede afirmar la asistente?",
+    "fr": "Que peut affirmer l’assistante ?",
+    "zh": "助手能确认什么？",
+    "hi": "सहायक क्या निश्चित रूप से कह सकती है?",
+    "ar": "ما الذي يمكن للمساعدة تأكيده؟",
+    "bn": "সহকারী কী নিশ্চিত করে বলতে পারে?",
+    "id": "Apa yang dapat dipastikan asisten?",
+    "ur": "معاون کیا بات یقین سے کہہ سکتی ہے؟",
+    "pt-PT": "O que a assistente pode afirmar?"
+  },
+  "Idioma da resposta": {
+    "en": "Answer language",
+    "es": "Idioma de respuesta",
+    "fr": "Langue de la réponse",
+    "zh": "回答语言",
+    "hi": "उत्तर की भाषा",
+    "ar": "لغة الإجابة",
+    "bn": "উত্তরের ভাষা",
+    "id": "Bahasa jawaban",
+    "ur": "جواب کی زبان",
+    "pt-PT": "Idioma da resposta"
+  },
+  "Perguntar à Marie": {
+    "en": "Ask Marie",
+    "es": "Preguntar a Marie",
+    "fr": "Demander à Marie",
+    "zh": "向 Marie 提问",
+    "hi": "Marie से पूछें",
+    "ar": "اسأل Marie",
+    "bn": "Marie-কে জিজ্ঞাসা করুন",
+    "id": "Tanya Marie",
+    "ur": "Marie سے پوچھیں",
+    "pt-PT": "Perguntar à Marie"
+  },
+  "Quanto os pesos mudam o resultado?": {
+    "en": "How much do the weights change the result?",
+    "es": "¿Cuánto cambian el resultado los pesos?",
+    "fr": "Dans quelle mesure les pondérations modifient-elles le résultat ?",
+    "zh": "权重对结果有多大影响？",
+    "hi": "भार बदलने से परिणाम कितना बदलता है?",
+    "ar": "إلى أي مدى تغير الأوزان النتيجة؟",
+    "bn": "ওজনে ফলাফল কতটা বদলে যায়?",
+    "id": "Seberapa besar bobot mengubah hasil?",
+    "ur": "وزن بدلنے سے نتیجہ کتنا بدلتا ہے؟",
+    "pt-PT": "Quanto os pesos mudam o resultado?"
+  },
+  "Pesos relativos": {
+    "en": "Relative weights",
+    "es": "Pesos relativos",
+    "fr": "Pondérations relatives",
+    "zh": "相对权重",
+    "hi": "सापेक्ष भार",
+    "ar": "الأوزان النسبية",
+    "bn": "আপেক্ষিক ওজন",
+    "id": "Bobot relatif",
+    "ur": "نسبتی وزن",
+    "pt-PT": "Pesos relativos"
+  },
+  "Restaurar pesos iguais": {
+    "en": "Restore equal weights",
+    "es": "Restaurar pesos iguales",
+    "fr": "Rétablir des poids égaux",
+    "zh": "恢复相等权重",
+    "hi": "समान भार बहाल करें",
+    "ar": "استعادة الأوزان المتساوية",
+    "bn": "সমান ওজন ফিরিয়ে আনুন",
+    "id": "Pulihkan bobot yang sama",
+    "ur": "مساوی وزن بحال کریں",
+    "pt-PT": "Restaurar pesos iguais"
+  },
+  "Excluir FF": {
+    "en": "Exclude FF",
+    "es": "Excluir FF",
+    "fr": "Exclure FF",
+    "zh": "排除 FF",
+    "hi": "FF को हटाएँ",
+    "ar": "استبعاد FF",
+    "bn": "FF বাদ দিন",
+    "id": "Kecualikan FF",
+    "ur": "FF خارج کریں",
+    "pt-PT": "Excluir FF"
+  },
+  "Publicado": {
+    "en": "Published",
+    "es": "Publicado",
+    "fr": "Publié",
+    "zh": "已发布",
+    "hi": "प्रकाशित",
+    "ar": "منشور",
+    "bn": "প্রকাশিত",
+    "id": "Diterbitkan",
+    "ur": "شائع شدہ",
+    "pt-PT": "Publicado"
+  },
+  "Simulação": {
+    "en": "Simulation",
+    "es": "Simulación",
+    "fr": "Simulation",
+    "zh": "模拟",
+    "hi": "अनुकरण",
+    "ar": "محاكاة",
+    "bn": "অনুকরণ",
+    "id": "Simulasi",
+    "ur": "نقالی",
+    "pt-PT": "Simulação"
+  },
+  "Baixar simulação do ano em CSV": {
+    "en": "Download annual simulation as CSV",
+    "es": "Descargar simulación anual en CSV",
+    "fr": "Télécharger la simulation annuelle en CSV",
+    "zh": "将年度模拟下载为 CSV",
+    "hi": "वार्षिक अनुकरण CSV में डाउनलोड करें",
+    "ar": "تنزيل محاكاة السنة بصيغة CSV",
+    "bn": "বার্ষিক অনুকরণ CSV-তে ডাউনলোড করুন",
+    "id": "Unduh simulasi tahunan dalam CSV",
+    "ur": "سالانہ نقالی CSV میں ڈاؤن لوڈ کریں",
+    "pt-PT": "Descarregar simulação anual em CSV"
+  },
+  "Quais municípios têm um perfil próximo?": {
+    "en": "Which municipalities have similar profiles?",
+    "es": "¿Qué municipios tienen un perfil similar?",
+    "fr": "Quelles communes ont un profil proche ?",
+    "zh": "哪些市镇的特征相近？",
+    "hi": "किन नगरपालिकाओं की प्रोफ़ाइल समान है?",
+    "ar": "ما البلديات ذات الخصائص المتقاربة؟",
+    "bn": "কোন পৌরসভাগুলির বৈশিষ্ট্য কাছাকাছি?",
+    "id": "Munisipalitas mana yang profilnya serupa?",
+    "ur": "کن بلدیات کی خصوصیات ملتی جلتی ہیں؟",
+    "pt-PT": "Quais municípios têm um perfil próximo?"
+  },
+  "Perfis mais próximos": {
+    "en": "Closest profiles",
+    "es": "Perfiles más cercanos",
+    "fr": "Profils les plus proches",
+    "zh": "最相近的特征",
+    "hi": "सबसे मिलती-जुलती प्रोफ़ाइल",
+    "ar": "أقرب الخصائص",
+    "bn": "সবচেয়ে কাছাকাছি বৈশিষ্ট্য",
+    "id": "Profil terdekat",
+    "ur": "قریب ترین خصوصیات",
+    "pt-PT": "Perfis mais próximos"
+  },
+  "Compare as dimensões": {
+    "en": "Compare dimensions",
+    "es": "Compare las dimensiones",
+    "fr": "Comparer les dimensions",
+    "zh": "比较各维度",
+    "hi": "आयामों की तुलना करें",
+    "ar": "قارن الأبعاد",
+    "bn": "মাত্রাগুলি তুলনা করুন",
+    "id": "Bandingkan dimensi",
+    "ur": "جہتوں کا موازنہ کریں",
+    "pt-PT": "Compare as dimensões"
+  },
+  "Município para comparação": {
+    "en": "Comparison municipality",
+    "es": "Municipio de comparación",
+    "fr": "Commune de comparaison",
+    "zh": "比较市镇",
+    "hi": "तुलना के लिए नगरपालिका",
+    "ar": "بلدية المقارنة",
+    "bn": "তুলনার পৌরসভা",
+    "id": "Munisipalitas pembanding",
+    "ur": "موازنے کے لیے بلدیہ",
+    "pt-PT": "Município para comparação"
+  },
+  "Baixar comparação em CSV": {
+    "en": "Download comparison as CSV",
+    "es": "Descargar comparación en CSV",
+    "fr": "Télécharger la comparaison en CSV",
+    "zh": "将比较结果下载为 CSV",
+    "hi": "तुलना CSV में डाउनलोड करें",
+    "ar": "تنزيل المقارنة بصيغة CSV",
+    "bn": "তুলনা CSV-তে ডাউনলোড করুন",
+    "id": "Unduh perbandingan dalam CSV",
+    "ur": "موازنہ CSV میں ڈاؤن لوڈ کریں",
+    "pt-PT": "Descarregar comparação em CSV"
+  },
+  "Abrir diagnóstico fiscal": {
+    "en": "Open fiscal assessment",
+    "es": "Abrir diagnóstico fiscal",
+    "fr": "Ouvrir le diagnostic budgétaire",
+    "zh": "打开财政诊断",
+    "hi": "राजकोषीय आकलन खोलें",
+    "ar": "فتح التشخيص المالي",
+    "bn": "রাজস্ব মূল্যায়ন খুলুন",
+    "id": "Buka diagnosis fiskal",
+    "ur": "مالیاتی جائزہ کھولیں",
+    "pt-PT": "Abrir diagnóstico fiscal"
+  },
+  "Salvar boletim em texto": {
+    "en": "Save bulletin as text",
+    "es": "Guardar boletín como texto",
+    "fr": "Enregistrer le bulletin en texte",
+    "zh": "将简报保存为文本",
+    "hi": "बुलेटिन पाठ के रूप में सहेजें",
+    "ar": "حفظ النشرة كنص",
+    "bn": "বুলেটিন পাঠ্য হিসেবে সংরক্ষণ করুন",
+    "id": "Simpan buletin sebagai teks",
+    "ur": "بلیٹن بطور متن محفوظ کریں",
+    "pt-PT": "Guardar boletim em texto"
+  },
+  "Baixar memória de cálculo em CSV": {
+    "en": "Download calculations as CSV",
+    "es": "Descargar cálculos en CSV",
+    "fr": "Télécharger les calculs en CSV",
+    "zh": "以 CSV 格式下载计算明细",
+    "hi": "गणना CSV में डाउनलोड करें",
+    "ar": "تنزيل الحسابات بصيغة CSV",
+    "bn": "হিসাব CSV-তে ডাউনলোড করুন",
+    "id": "Unduh perhitungan dalam CSV",
+    "ur": "حساب CSV میں ڈاؤن لوڈ کریں",
+    "pt-PT": "Descarregar cálculos em CSV"
+  },
+  "Conta ou cálculo": {
+    "en": "Account or calculation",
+    "es": "Cuenta o cálculo",
+    "fr": "Compte ou calcul",
+    "zh": "科目或计算",
+    "hi": "खाता या गणना",
+    "ar": "الحساب أو العملية",
+    "bn": "হিসাব বা গণনা",
+    "id": "Akun atau perhitungan",
+    "ur": "کھاتا یا حساب",
+    "pt-PT": "Conta ou cálculo"
+  },
+  "Quadro original": {
+    "en": "Original statement",
+    "es": "Estado original",
+    "fr": "État initial",
+    "zh": "原始报表",
+    "hi": "मूल विवरण",
+    "ar": "البيان الأصلي",
+    "bn": "মূল বিবরণী",
+    "id": "Laporan asli",
+    "ur": "اصل گوشوارہ",
+    "pt-PT": "Quadro original"
+  },
+  "Base da FF do estudo": {
+    "en": "Basis for FF in the study",
+    "es": "Base de la FF del estudio",
+    "fr": "Base de la FF de l’étude",
+    "zh": "研究使用的 FF 依据",
+    "hi": "अध्ययन में FF का आधार",
+    "ar": "أساس FF في الدراسة",
+    "bn": "গবেষণায় FF-এর ভিত্তি",
+    "id": "Dasar FF dalam studi",
+    "ur": "تحقیق میں FF کی بنیاد",
+    "pt-PT": "Base da FF do estudo"
+  },
+  "Receita corrente (RC)": {
+    "en": "Current revenue (RC)",
+    "es": "Ingresos corrientes (RC)",
+    "fr": "Recettes courantes (RC)",
+    "zh": "经常性收入 (RC)",
+    "hi": "चालू राजस्व (RC)",
+    "ar": "الإيرادات الجارية (RC)",
+    "bn": "চলতি রাজস্ব (RC)",
+    "id": "Pendapatan berjalan (RC)",
+    "ur": "جاری آمدنی (RC)",
+    "pt-PT": "Receita corrente (RC)"
+  },
+  "Receita tributária (RT)": {
+    "en": "Tax revenue (RT)",
+    "es": "Ingresos tributarios (RT)",
+    "fr": "Recettes fiscales (RT)",
+    "zh": "税收收入 (RT)",
+    "hi": "कर राजस्व (RT)",
+    "ar": "الإيرادات الضريبية (RT)",
+    "bn": "কর রাজস্ব (RT)",
+    "id": "Pendapatan pajak (RT)",
+    "ur": "ٹیکس آمدنی (RT)",
+    "pt-PT": "Receita tributária (RT)"
+  },
+  "Transferências correntes": {
+    "en": "Current transfers",
+    "es": "Transferencias corrientes",
+    "fr": "Transferts courants",
+    "zh": "经常性转移支付",
+    "hi": "चालू अंतरण",
+    "ar": "التحويلات الجارية",
+    "bn": "চলতি হস্তান্তর",
+    "id": "Transfer berjalan",
+    "ur": "جاری منتقلیاں",
+    "pt-PT": "Transferências correntes"
+  },
+  "Receitas de capital": {
+    "en": "Capital revenue",
+    "es": "Ingresos de capital",
+    "fr": "Recettes en capital",
+    "zh": "资本性收入",
+    "hi": "पूँजीगत राजस्व",
+    "ar": "الإيرادات الرأسمالية",
+    "bn": "মূলধনী রাজস্ব",
+    "id": "Pendapatan modal",
+    "ur": "سرمایہ جاتی آمدنی",
+    "pt-PT": "Receitas de capital"
+  },
+  "A fragilidade fiscal (FF) mede o complemento da participação tributária na receita corrente, com os ajustes da série. Compare as contas declaradas, os tratamentos e as transferências recebidas por cada município.": {
+    "en": "Fiscal fragility (FF) is one minus the share of taxes in current revenue after the series adjustments. Compare reported accounts, adjustments and transfers received by each municipality.",
+    "es": "La fragilidad fiscal (FF) es uno menos la proporción de tributos en los ingresos corrientes tras los ajustes de la serie. Compare las cuentas declaradas, los ajustes y las transferencias recibidas por cada municipio.",
+    "fr": "La fragilité budgétaire (FF) vaut un moins la part des impôts dans les recettes courantes après ajustement. Comparez les comptes déclarés, les traitements et les transferts reçus par commune.",
+    "zh": "财政脆弱性（FF）等于一减去经序列调整后的税收占经常性收入的比重。可比较各市镇申报的账目、调整和收到的转移支付。",
+    "hi": "राजकोषीय नाज़ुकता (FF) शृंखला के समायोजन के बाद एक में से चालू राजस्व में कर का हिस्सा घटाकर मिलती है। हर नगरपालिका के घोषित खातों, समायोजन और प्राप्त अंतरणों की तुलना करें।",
+    "ar": "تساوي الهشاشة المالية (FF) واحدًا ناقص حصة الضرائب من الإيرادات الجارية بعد تعديلات السلسلة. قارن الحسابات المعلنة والمعالجات والتحويلات التي تلقتها كل بلدية.",
+    "bn": "চলতি রাজস্বে করের অংশ সমন্বয়ের পর এক থেকে বিয়োগ করলে রাজস্ব ভঙ্গুরতা (FF) পাওয়া যায়। প্রতিটি পৌরসভার ঘোষিত হিসাব, সমন্বয় ও প্রাপ্ত হস্তান্তর তুলনা করুন।",
+    "id": "Kerentanan fiskal (FF) adalah satu dikurangi porsi pajak dalam pendapatan berjalan setelah penyesuaian seri. Bandingkan akun yang dilaporkan, penyesuaian, dan transfer yang diterima setiap munisipalitas.",
+    "ur": "مالیاتی کمزوری (FF) سلسلے کی ایڈجسٹمنٹ کے بعد ایک میں سے جاری آمدنی میں ٹیکس کا حصہ منہا کرنے سے ملتی ہے۔ ہر بلدیہ کے رپورٹ کردہ کھاتوں، ترامیم اور موصولہ منتقلیوں کا موازنہ کریں۔",
+    "pt-PT": "A fragilidade fiscal (FF) mede o complemento da participação tributária na receita corrente, com os ajustes da série. Compare as contas declaradas, os tratamentos e as transferências recebidas por cada município."
+  },
+  "Receitas municipais · JSON": {
+    "en": "Municipal revenue · JSON",
+    "es": "Ingresos municipales · JSON",
+    "fr": "Recettes municipales · JSON",
+    "zh": "市镇收入 · JSON",
+    "hi": "नगरपालिका का राजस्व · JSON",
+    "ar": "إيرادات البلديات · JSON",
+    "bn": "পৌর রাজস্ব · JSON",
+    "id": "Pendapatan munisipal · JSON",
+    "ur": "بلدیاتی آمدنی · JSON",
+    "pt-PT": "Receitas municipais · JSON"
+  },
+  "Receitas municipais · CSV": {
+    "en": "Municipal revenue · CSV",
+    "es": "Ingresos municipales · CSV",
+    "fr": "Recettes municipales · CSV",
+    "zh": "市镇收入 · CSV",
+    "hi": "नगरपालिका का राजस्व · CSV",
+    "ar": "إيرادات البلديات · CSV",
+    "bn": "পৌর রাজস্ব · CSV",
+    "id": "Pendapatan munisipal · CSV",
+    "ur": "بلدیاتی آمدنی · CSV",
+    "pt-PT": "Receitas municipais · CSV"
+  },
+  "Análises municipais · IVEEM Paraná": {
+    "en": "Municipal analyses · IVEEM Paraná",
+    "es": "Análisis municipales · IVEEM Paraná",
+    "fr": "Analyses municipales · IVEEM Paraná",
+    "zh": "市镇分析 · IVEEM Paraná",
+    "hi": "नगरपालिका विश्लेषण · IVEEM Paraná",
+    "ar": "تحليلات البلديات · IVEEM Paraná",
+    "bn": "পৌরসভা বিশ্লেষণ · IVEEM Paraná",
+    "id": "Analisis munisipal · IVEEM Paraná",
+    "ur": "بلدیاتی تجزیے · IVEEM Paraná",
+    "pt-PT": "Análises municipais · IVEEM Paraná"
+  },
+  "04 · Laboratório de robustez": {
+    "en": "04 · Robustness lab",
+    "es": "04 · Laboratorio de robustez",
+    "fr": "04 · Laboratoire de robustesse",
+    "zh": "04 · 稳健性实验室",
+    "hi": "04 · सुदृढ़ता प्रयोगशाला",
+    "ar": "04 · مختبر المتانة",
+    "bn": "04 · দৃঢ়তা পরীক্ষাগার",
+    "id": "04 · Laboratorium ketahanan",
+    "ur": "04 · مضبوطی کی تجربہ گاہ",
+    "pt-PT": "04 · Laboratório de robustez"
+  },
+  "01 · Reprodutibilidade científica": {
+    "en": "01 · Scientific reproducibility",
+    "es": "01 · Reproducibilidad científica",
+    "fr": "01 · Reproductibilité scientifique",
+    "zh": "01 · 科学可复现性",
+    "hi": "01 · वैज्ञानिक पुनरुत्पादकता",
+    "ar": "01 · قابلية تكرار النتائج العلمية",
+    "bn": "01 · বৈজ্ঞানিক পুনরুৎপাদনযোগ্যতা",
+    "id": "01 · Reprodusibilitas ilmiah",
+    "ur": "01 · سائنسی نتائج کی تکرار پذیری",
+    "pt-PT": "01 · Reprodutibilidade científica"
+  },
+  "06 · Similaridade estrutural": {
+    "en": "06 · Structural similarity",
+    "es": "06 · Similitud estructural",
+    "fr": "06 · Similarité structurelle",
+    "zh": "06 · 结构相似性",
+    "hi": "06 · संरचनात्मक समानता",
+    "ar": "06 · التشابه الهيكلي",
+    "bn": "06 · কাঠামোগত সাদৃশ্য",
+    "id": "06 · Kemiripan struktural",
+    "ur": "06 · ساختی مماثلت",
+    "pt-PT": "06 · Similaridade estrutural"
+  },
   "Escolher município": {
     "en": "Choose a municipality",
     "es": "Elegir municipio",

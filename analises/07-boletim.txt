@@ -1,0 +1,41 @@
+Em 39 municípios, a fragilidade fiscal caiu e o IVEEM subiu
+
+Entre 2006 e 2023, a maioria dos municípios do Paraná apresentou queda nas duas medidas. Os casos em que elas seguiram direções opostas ajudam a entender por que vale a pena abrir o índice por dimensão.
+
+Edição especial · 26 de dezembro de 2026 · Série histórica
+
+Como isso pode acontecer?
+
+Uma cidade pode passar a arrecadar uma parcela maior da receita corrente em tributos próprios e, no mesmo período, concentrar empregos em menos setores. Como cada dimensão representa um quarto do IVEEM, a mudança fiscal pode ser compensada pelas demais.
+
+Foi o que a conta do índice mostrou em 39 municípios. Neles, a soma das variações de concentração produtiva, baixa sofisticação setorial e exposição externa foi positiva e superou, em módulo, a redução da fragilidade fiscal. A composição varia de cidade para cidade.
+
+Municípios	IVEEM caiu	IVEEM subiu	Total
+FF caiu	343	39	382
+FF subiu	15	2	17
+Total	358	41	399
+
+O inverso também aconteceu. Em 15 municípios, a fragilidade fiscal aumentou e o índice caiu. Por isso, a leitura da média estadual precisa ser acompanhada da situação de cada localidade.
+
+Uma contribuição de cerca de um quarto da queda média
+
+A média municipal do IVEEM passou de 0,5758 para 0,5393. A redução de 0,0365 ponto inclui uma contribuição aritmética de aproximadamente 0,0097 ponto da dimensão fiscal, ou 26,7% da queda. A maior parcela da redução veio da concentração produtiva.
+
+Dimensão	2006	2023	Mudança média	Contribuição ao índice
+CP	0,2084	0,1559	-0,0524	-0,013121
+FF	0,9368	0,8978	-0,0389	-0,009746
+BSOF	0,9550	0,9310	-0,0239	-0,005997
+DEXT	0,2031	0,1726	-0,0305	-0,007636
+IVEEM	0,5758	0,5393	-0,0365	-0,036501
+
+Contribuição de cada dimensão = mudança média ÷ 4. Pequenas diferenças na soma dos valores exibidos decorrem da precisão de apresentação.
+
+O que a comparação não responde
+
+A variação da FF pode refletir mudanças nos tributos, nas outras receitas correntes, na classificação contábil ou no tratamento do dado. Para examinar a composição, abra as contas e compare receitas tributárias, transferências e demais grupos no mesmo exercício.
+
+A classificação fiscal mudou em 2018 e a transição da RAIS para o eSocial afeta a comparação do emprego formal nos anos finais. Até 2021, a média municipal também havia caído, para 0,5429. Esse recorte não elimina as demais diferenças de cobertura.
+
+Comparamos dois anos do estudo, sem estimar o efeito de uma política, a solvência municipal ou o risco atual de crise. O recorte não representa a conjuntura da semana.
+
+Fonte da análise · Lucas Luft, IVEEM Paraná, UEPG, 2026. Série 2026.12.22-r13-recup.1. Médias simples dos 399 municípios com os dois anos completos. Os cálculos foram feitos antes do truncamento dos escores.

@@ -1,0 +1,421 @@
+{
+  "versao": "2026.12.22-r13-recup.1",
+  "tolerancia_absoluta": 1e-10,
+  "comparacoes": {
+    "publico_mestra_cp": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "publico_R13_cp": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 1.1102230246251565e-16
+    },
+    "publico_mestra_ff": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "publico_R13_ff": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "publico_mestra_bsof": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "publico_R13_bsof": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 1.1102230246251565e-16
+    },
+    "publico_mestra_dext": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "publico_R13_dext": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 1.1102230246251565e-16
+    },
+    "publico_mestra_ieem": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "publico_R13_ieem": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 1.1102230246251565e-16
+    },
+    "agregacao_publica": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "RAIS_CP": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 4.440892098500626e-16
+    },
+    "RAIS_BSOF": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 3.3306690738754696e-16
+    },
+    "RAIS_ESE": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 1.1102230246251565e-16
+    },
+    "RAIS_elegiveis": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "RAIS_totais_com_CNAE": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "VAF_intermediario": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "FOB_intermediario": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "cambio_arquivo_BCB": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 1.7763568394002505e-15
+    },
+    "IEXP_recalculado": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 8.881784197001252e-16
+    },
+    "IEXP_normalizado": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "ESE_normalizada": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "DEXT_recalculada": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 4.579669976578771e-16
+    },
+    "FF_integracao": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "FF_saida": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "FF_imputadas": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "FF_tratadas_R13": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "R13_valores_88": {
+      "pares": 88,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "R13_RREO_87": {
+      "pares": 87,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 1.1102230246251565e-16
+    },
+    "A03_FF_52": {
+      "pares": 52,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 4.998224056862455e-13
+    },
+    "A03_FF_88": {
+      "pares": 88,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "recuperacoes": {
+      "pares": 2,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "FF_recalculada": {
+      "pares": 7182,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 3.3306690738754696e-16
+    },
+    "IVEEM_recalculado": {
+      "pares": 7179,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 3.3306690738754696e-16
+    },
+    "vista_cp": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "vista_ff": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "vista_bsof": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "vista_dext": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "vista_ieem": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "vista_emprego_t0": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "vista_emprego_t1": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "etapa4_cp": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "etapa4_ff": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "etapa4_bsof": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "etapa4_dext": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "etapa4_ieem": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "etapa4_emprego_t0": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "etapa4_emprego_t1": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "estoques_t0": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "estoques_t1": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "perdas": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 2.220446049250313e-16
+    },
+    "desfecho_0": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "desfecho_5": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    },
+    "desfecho_10": {
+      "pares": 1197,
+      "ausencias_divergentes": 0,
+      "acima_tolerancia": 0,
+      "erro_maximo": 0.0
+    }
+  },
+  "cambio": {
+    "anos": 18,
+    "cotacoes": 4517,
+    "erro_maximo_A15": 4.780876494023905e-13
+  },
+  "metodos_fiscais": {
+    "rubricas": 7077,
+    "RREO_mais_diferenca_habitual": 87,
+    "interpolacao": 15,
+    "recuperacao_documentada": 2,
+    "DCA_retificada": 1
+  },
+  "acoes_r13": {
+    "SUBSTITUIR": 82,
+    "PREENCHER": 6
+  },
+  "eventos_corrigidos": 7,
+  "tabela_15": [
+    {
+      "limiar": 0,
+      "porte": false,
+      "n": 1197,
+      "eventos": 431,
+      "razao_chances": 1.2650065848145757,
+      "gradiente_max": 1.5787371410169726e-13,
+      "truncada": "1.2650",
+      "referencia": "1.2650",
+      "confere": true
+    },
+    {
+      "limiar": 0,
+      "porte": true,
+      "n": 1197,
+      "eventos": 431,
+      "razao_chances": 1.607575840551944,
+      "gradiente_max": 7.202910497935885e-13,
+      "truncada": "1.6075",
+      "referencia": "1.6075",
+      "confere": true
+    },
+    {
+      "limiar": 5,
+      "porte": false,
+      "n": 1197,
+      "eventos": 244,
+      "razao_chances": 1.651149258319681,
+      "gradiente_max": 2.55351295663786e-13,
+      "truncada": "1.6511",
+      "referencia": "1.6511",
+      "confere": true
+    },
+    {
+      "limiar": 5,
+      "porte": true,
+      "n": 1197,
+      "eventos": 244,
+      "razao_chances": 1.8015634699184149,
+      "gradiente_max": 5.808316318781553e-13,
+      "truncada": "1.8015",
+      "referencia": "1.8015",
+      "confere": true
+    },
+    {
+      "limiar": 10,
+      "porte": false,
+      "n": 1197,
+      "eventos": 140,
+      "razao_chances": 2.0334951116547493,
+      "gradiente_max": 2.507438701115916e-13,
+      "truncada": "2.0334",
+      "referencia": "2.0334",
+      "confere": true
+    },
+    {
+      "limiar": 10,
+      "porte": true,
+      "n": 1197,
+      "eventos": 140,
+      "razao_chances": 2.155724458450896,
+      "gradiente_max": 5.03621050848549e-13,
+      "truncada": "2.1557",
+      "referencia": "2.1557",
+      "confere": true
+    }
+  ],
+  "alertas": [],
+  "comex_anos_arquivo_conferidos": 18,
+  "vaf_anos_arquivo_conferidos": 18,
+  "comex_consulta_atual": {
+    "unverified": 18
+  }
+}

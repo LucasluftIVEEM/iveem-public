@@ -489,7 +489,7 @@ window.IVEEM_MARIE_REPERTOIRE = [
       "ff alta é percentual de transferências?",
       "fragilidade fiscal mede repasses?"
     ],
-    "a": "Não exatamente. 80% da receita corrente não é tributária própria na definição adotada; pode incluir transferências e outras receitas.",
+    "a": "Uma FF de 0,8 indica participação tributária implícita de 20% na medida adotada. Os outros 80% podem incluir transferências e outras receitas. Se houve ajuste ou interpolação, consulte o tratamento antes de interpretar essa razão como dado contábil observado.",
     "objection": "A classificação contábil importa.",
     "href": "#metodologia-ff"
   },
@@ -933,7 +933,7 @@ window.IVEEM_MARIE_REPERTOIRE = [
       "o que significa aviso de qualidade?",
       "por que o resultado tem ressalvas?"
     ],
-    "a": "Identificam ausências, tratamentos ou limitações relevantes. Orientam uso responsável.",
+    "a": "As marcas indicam limitações ou tratamentos específicos. As 52 pendências A03 têm FF disponível. A marca FF_AJUSTADA cobre três delas. Para identificar as 88 decisões fiscais R13, consulte a documentação da versão.",
     "objection": "Um sinalizador não é automaticamente prova de erro.",
     "href": "#dados"
   },
@@ -957,7 +957,7 @@ window.IVEEM_MARIE_REPERTOIRE = [
       "todos os insumos foram verificados?",
       "a origem histórica dos dados está totalmente confirmada?"
     ],
-    "a": "Há pendências de proveniência histórica de Comex e VAF, arquivos cambiais e questões fiscais. As médias cambiais reconsultadas concordaram.",
+    "a": "Os arquivos históricos de exportações e as capturas do VAF conferiram com as referências arquivadas. As médias anuais de câmbio também foram confirmadas. Permanecem limitações na comparação com novas edições das fontes e na documentação fiscal.",
     "objection": "Não há homologação integral das fontes.",
     "href": "#dados"
   },
@@ -2048,5 +2048,35 @@ window.IVEEM_MARIE_REPERTOIRE = [
     "a": "Sou uma assistente baseada em regras e respostas editoriais. Posso apresentar contrapontos previstos, esclarecer conceitos e indicar documentação, mas não leio artigos enviados em tempo real nem avalio livremente toda hipótese inédita. Quando faltar suporte, admito a limitação e encaminho a questão ao autor.",
     "objection": "Resposta confiante não substitui verificação. Cordialidade não significa concordância científica.",
     "href": "#contato"
+  },
+  {
+    "id": "M164",
+    "category": "Método científico",
+    "aliases": [],
+    "q": "Por que o IVEEM foi criado se já existem outros índices?",
+    "a": "O IVEEM foi criado para investigar o que pode deixar a economia de um município mais vulnerável a choques. Uma cidade pode ter bons indicadores de saúde e educação e ainda depender de poucos setores para gerar empregos. O IDHM e o IFDM ajudam a acompanhar o desenvolvimento. O IVEEM complementa essa leitura ao reunir concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. Assim, é possível comparar os municípios do Paraná e identificar onde investigar essas fragilidades, sem prever crises.",
+    "objection": "A escolha depende da pergunta. Para estudar desenvolvimento humano, o IDHM pode ser mais adequado. Não há demonstração de superioridade geral do IVEEM.",
+    "href": "#metodologia"
   }
 ];
+ // Reconhecer a intenção de pesquisa separadamente de autoria, fórmula e consultas territoriais.
+window.IVEEM_MARIE_PURPOSE=function researchPurpose(raw,locale="pt-BR"){
+  const q=String(raw).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
+   .replace(/[^a-z0-9]+/g," ").trim().replace(/^(?:(?:ola|oi|bom dia|boa tarde|boa noite|marie|por favor) )+/,"").replace(/\boque\b/g,"o que").replace(/\b(?:pq|porq|porque|porqueh|pqque|porq ue)\b/g,"por que")
+   .replace(/\b(?:pra|p)\b/g,"para").replace(/\bq\b/g,"que").replace(/\b(?:iveeem|iveen|iweem|iveem)\b/g,"iveem");
+  const intent=/\b(?:por que|para que|para qual|proposito|objetivo|finalidade|razao|necessidade|necessari[oa]|motivo|motivou|motivacao|intuito|justifica\w*|precisa\w*|sentido|utilidade|funcao|serve|serviria|serventia|qual .*ideia|problema .*resolver|lacuna|levou|quis|busca)\b/.test(q);
+  const creates=/\b(?:cri(?:ar\w*|ad[oa]s?|ou|acao)|fe(?:z|it[oa])|fizeram|fazer|fazendo|elabor\w*|desenvolv(?:er\w*|id[oa]|eu)|invent\w*|propor|propos|propost[oa]|constru\w*|mont\w*|surg\w*|nasceu|exist\w*|idealiz\w*|pens(?:ou|ad[oa])|formular|concebeu|concebido|realizad[oa])\b/.test(q);
+  const subject=/\b(?:iveem|esse indice|este indice|desse indice|deste indice|o indice|esse indicador|este indicador|desse indicador|(?:d?essa|d?esta) pesquisa|(?:d?esse|d?este|o) estudo|esse projeto|desse projeto|a pesquisa|o projeto iveem)\b/.test(q);
+  const another=/\b(?:(?:nov[oa]|mais um|outr[oa]|outros|demais|tantos|um) (?:novo )?(?:indices?|indicador(?:es)?)|(?:indice|indicador) (?:nov[oa]|a mais)|ja (?:nao )?(?:tem|ha|existem?) (?:varios |tantos )?(?:indices|indicadores))\b/.test(q);
+  const also=/\b(?:ja|outros|tantos|demais|existentes|idhm|ifdm|idh|firjan|alternativa|usar|usamos|basear)\b/.test(q);
+  const purpose=/\b(?:para que (?:ele )?serve|para que (?:o )?iveem|finalidade|proposito|objetivo|intuito|serventia|utilidade|motivacao|funcao|necessidade|precisamos|necessari[oa]|razao de ser|qual .*ideia|lacuna|(?:que|qual) problema|o que .*quis|por que (?:o )?iveem$)\b/.test(q);
+  const unrelated=/\b(?:pix|boletim|mapa|site|pagina|portal|grafico|marie|ranking|escore|pontuacao|ipca|bolsa|ibovespa|imovel|corrupcao|eleitor\w*|peso[s]?|formula|divisao|cp|ff|bsof|dext|prever|prefeito|crise de|planilha|acoes|capital|inflacao|calcul\w*|custo|quanto custou|o que e o idhm|mercado de capitais)\b|\b\d{7}\b/.test(q);
+  if(!unrelated && ((subject&&intent&&(purpose||creates||(/\b(?:idhm|idh|ifdm|outr[oa]s? indic\w*)\b/.test(q)&&also))) ||
+    (another&&(intent||also)&&(creates||also||purpose||/\b(?:mais um|novo|outro) indice\b/.test(q))) ||
+    /^(?:e |mas |entao )?(?:para que (?:ele )?serve|por que (?:ele )?foi (?:feito|criado)|por que (?:criar )?(?:mais um|outro) indice)$/.test(q)))return true;
+  if(locale.startsWith("pt"))return false;
+  const t=String(raw).normalize("NFKC").toLowerCase();
+  if(/\d{4}|\b(?:cp|ff|dext|bsof)\b/u.test(t))return false;
+  const topic=/iveem|another index|new index|other (?:indices|indexes)|otro [ií]ndice|nuevo [ií]ndice|autre indice|nouvel indice|其他指数|indeks lain|indeks baru|مؤشر آخر|नया सूचकांक|নতুন সূচক|نیا اشاریہ/u.test(t);
+  return topic && /why .*(?:creat|develop|make|build|need|built|exist|another|new index|made|design)|what (?:is |was )?(?:the )?(?:purpose|goal|motivation)|what is iveem for|por qu[eé].*(?:cre|hizo|otro|nuevo|necesi)|para qu[eé] sirve|pourquoi .*(?:cr[ée]|autre|besoin|nouvel)|[aà] quoi sert|为什么.*(?:建|设|指数|iveem)|目的|mengapa.*(?:dibuat|indeks|perlu)|untuk apa|لماذا.*(?:مؤشر|iveem)|ما الهدف|क्यों.*(?:बना|ज़रूर)|কেন.*(?:তৈরি|দরকার)|کیوں.*(?:بنا|ضرورت)/u.test(t);
+ };

@@ -1,0 +1,184 @@
+{
+  "catalogo": {
+    "respostas": 358,
+    "pares_numericos": 3938,
+    "com_algarismos": 46,
+    "media_2006": 0.5758573597423657,
+    "media_2021": 0.5429327840551419,
+    "media_2023": 0.5393557816113748
+  },
+  "navegador": {
+    "consultas": 300,
+    "por_idioma": {
+      "pt-BR": 25,
+      "pt-PT": 25,
+      "en-US": 25,
+      "en-GB": 25,
+      "es": 25,
+      "fr": 25,
+      "zh": 25,
+      "hi": 25,
+      "ar": 25,
+      "bn": 25,
+      "id": 25,
+      "ur": 25
+    },
+    "erros": []
+  },
+  "recalculos": {
+    "2007": {
+      "n": 399,
+      "rho": 0.06596082536373866,
+      "p_bilateral_assintotico": 0.18855524876978322
+    },
+    "2013": {
+      "n": 399,
+      "rho": 0.03474714286854554,
+      "p_bilateral_assintotico": 0.4888713287747474
+    },
+    "2019": {
+      "n": 399,
+      "rho": -0.01877093114583046,
+      "p_bilateral_assintotico": 0.7085489200664109
+    },
+    "B66": {
+      "pares": 7179,
+      "media_modulo_delta": 0.0005586480884983213,
+      "maximo_modulo_delta": 0.04273326684397161,
+      "rho": 0.9987836252034226
+    }
+  },
+  "alcance": {
+    "originalFormulations": 1002,
+    "baseAnswers": 358,
+    "completeCatalog": true,
+    "locales": {
+      "pt-PT": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "en-US": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "en-GB": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "es": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "fr": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "zh": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "hi": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "ar": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "bn": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "id": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      },
+      "ur": {
+        "nativeBaseAnswers": 358,
+        "missing": 0,
+        "exact": 358,
+        "ambiguous": 0,
+        "translatedAliases": 645,
+        "aliasTotal": 645,
+        "aliasExact": 645,
+        "aliasAmbiguous": 0,
+        "aliasUnreachable": 0
+      }
+    }
+  },
+  "perguntas_motivacao": {
+    "variantes": 30,
+    "controles": 14,
+    "falhas": 0
+  }
+}

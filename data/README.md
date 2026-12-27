@@ -1,5 +1,9 @@
 # IVEEM Paraná — versão de divulgação 2026.12.22-r13-recup.1
 
+## Atualização de 26/12/2026
+
+A [reprodução](../analises/01-reproducao.md) confrontou a matriz com a R13 recuperada e reagrupou as 18 edições históricas de Comex Stat e VAF. Consulte as [receitas em separado](receitas/README.md), o [dicionário atualizado](../analises/02-dicionario.md) e os [tratamentos da FF](../analises/05-contas.md). Os registros abaixo documentam o estado das verificações na época de cada edição.
+
 ## Identificação e citação
 Resultados de pesquisa de Lucas Luft, monografia de Ciências Econômicas, Universidade Estadual de Ponta Grossa (UEPG), 2026, orientação da Profa. Dra. Augusta Pelinski Raiher. Portal de divulgação, não institucional. Citar autor, monografia, versão e data de acesso. https://iveem.com.br/
 

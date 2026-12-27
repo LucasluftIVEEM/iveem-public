@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Análises municipais · IVEEM Paraná</title>
+<meta name="description" content="Explore receitas, compare municípios e teste os pesos do IVEEM. Consulte o boletim e a conferência dos dados de 2006 a 2023 no Paraná.">
+<link rel="canonical" href="https://iveem.com.br/analises/">
+<meta property="og:title" content="Análises municipais · IVEEM Paraná">
+<meta property="og:url" content="https://iveem.com.br/analises/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="../assets/iveem-language.css?v=5">
+<script defer src="../assets/iveem-native-i18n.js?v=37"></script>
+<script defer src="../assets/iveem-language.js?v=18"></script>
+<link rel="stylesheet" href="painel.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header><div class="wrap head"><a class="brand" href="/"><img alt="" src="../assets/parana-marca.svg" width="59" height="42"><div>IVEEM <span>Paraná</span><small>Pesquisa econômica municipal</small></div></a><div class="actions"><a class="button" href="/">Início</a><a class="button" id="consult-city" href="/consulta/">Consulta Municipal</a></div></div></header>
+<main class="wrap" id="main">
+ <div class="hero"><div><p class="over">Caderno de pesquisa · 26 dez 2026</p><h1>Análises municipais</h1><p>Confira os cálculos e explore cenários com a série municipal de 2006 a 2023.</p></div>
+ <div class="source"><span>Referência da análise</span><strong>2026.12.22-r13-recup.1</strong><span id="state" role="status">Verificando a base…</span></div></div>
+ <noscript>Ative o JavaScript para usar este caderno.</noscript>
+ <div id="app" hidden>
+ <nav aria-label="Análises municipais">
+ <a href="#reproducao"><b>01</b>Reprodução</a>
+ <a href="#base"><b>02</b>Base de dados</a>
+ <a href="#marie"><b>03</b>Marie</a>
+ <a href="#laboratorio"><b>04</b>Robustez</a>
+ <a href="#fiscal"><b>05</b>Diagnóstico fiscal</a>
+ <a href="#similaridade"><b>06</b>Similaridade</a>
+ <a href="#boletim"><b>07</b>Boletim</a>
+ </nav>
+ <div id="selection" class="row panel" hidden>
+  <label>Município<select id="city"></select></label>
+  <label>Ano-base<select id="year"></select></label>
+  <div class="id" id="municipio-info"></div>
+ </div>
+ <section id="reproducao">
+  <p class="over">01 · Reprodutibilidade científica</p>
+  <h2 tabindex="-1">Os cálculos reproduzem a série?</h2>
+  <p class="intro">Os quatro componentes reconstituídos com os insumos históricos reproduzem todos os índices disponíveis. As edições das fontes e a forma de tratar as receitas importam.</p>
+  <div class="metrics">
+   <div><span>IVEEM reproduzidos</span><strong>7.179</strong><small>Todos os índices disponíveis</small></div>
+   <div><span>Comparações numéricas</span><strong>54</strong><small>Sem diferenças acima de 10⁻¹⁰</small></div>
+   <div><span>Razões de chances</span><strong>6 de 6</strong><small>Tabela 15 · 1.197 observações</small></div>
+   <div><span>Cotações do BCB</span><strong>4.517</strong><small>18 médias e contagens conferidas</small></div>
+  </div>
+  <div class="cols">
+   <article class="panel"><h3>O que foi conciliado</h3>
+   <p><b>Guaratuba, 2023.</b> A transferência especial da União aparece R$ 350 mil maior na consulta atual. Essa diferença explica a mudança de edição da FF. A DCA arquivada reproduz 0,6209.</p>
+   <p><b>Terra Boa, 2021, e Miraselva, 2023.</b> A consulta bruta repete anomalias já documentadas. O recálculo com as receitas recuperadas reproduz os valores do estudo.</p>
+   <p><b>RAIS, 2011.</b> O arquivo que faltava no pacote foi recuperado na pasta de processamento. O hash confere com o manifesto.</p></article>
+   <article class="panel"><h3>Até onde foi a verificação</h3>
+   <p>Os 18 arquivos anuais de exportações e as 18 capturas do VAF reproduziram os totais municipais. O MDIC retornou erro 503 na nova consulta. A comparação com a edição disponível hoje continua aberta.</p>
+   <p>Foram usados os agregados setoriais da RAIS e os registros de tratamento fiscal. A coleta de microdados e a certificação de todas as contas de origem ficaram fora do teste.</p>
+   <p class="hint">A conferência das contas encontrou diferenças de R$ 0,01 a R$ 0,46 em 36 quadros de 2006 a 2008. O diagnóstico fiscal identifica cada caso. Nenhum altera a FF nas quatro casas exibidas.</p></article>
+  </div>
+  <details><summary>Ver resultados da Tabela 15</summary><div id="logit"></div><p>Razões de chances para mais 0,10 ponto de IVEEM. Modelos logísticos com indicadores de episódio e, na última coluna, log do emprego inicial. São associações históricas. Estes coeficientes não estimam a probabilidade de crise de uma cidade.</p></details>
+  <details><summary>Examinar as 54 verificações</summary><div id="checks"></div></details>
+ </section>
+ <section id="base" hidden>
+  <p class="over">02 · Validação e documentação</p><h2 tabindex="-1">Cobertura do painel municipal</h2>
+  <p class="intro">Cada registro corresponde a um código IBGE e ano. Os escores vão de zero a um. Valores ausentes continuam vazios mesmo quando o peso da dimensão é zero.</p>
+  <div class="metrics" id="counts"></div>
+  <div class="cols"><article class="panel"><h3>Disponibilidade por ano</h3><div id="annual"></div></article>
+  <article class="panel"><h3>Marcas da série</h3><div id="flags"></div><p class="hint">As marcas podem coexistir. As 52 pendências de conferência têm FF disponível. Só três delas fazem parte das 88 decisões da R13. Uma linha sem marca pode ter recebido tratamento.</p></article></div>
+  <details><summary>Ler o dicionário dos campos</summary><div id="dictionary"></div></details>
+  <details><summary>Conferir a integridade do arquivo</summary><p id="hash" class="mono"></p><p>O verificador da versão testou chave, cobertura, tipos, escala, média, ausências, cenário A06 e sinalizadores. As 15 alterações de teste em cópias na memória foram detectadas.</p></details>
+ </section>
+ <section id="marie" hidden>
+  <p class="over">03 · Respostas da Marie</p><h2 tabindex="-1">O que a assistente pode afirmar?</h2>
+  <p class="intro">A validação encontrou suporte parcial para associações históricas. Nenhum dos três testes simples de Spearman sobre a magnitude da perda de emprego atingiu significância de 5%.</p>
+  <div class="metrics"><div><span>Respostas catalogadas</span><strong>358</strong><small>100 introdutórias e 258 especializadas</small></div><div><span>Testes em navegador</span><strong>300</strong><small>25 por língua</small></div><div><span>Pares de textos</span><strong>3.938</strong><small>Algarismos conferidos</small></div><div><span>Redações revisadas</span><strong>5</strong><small>Aplicadas nas 12 línguas</small></div></div>
+  <div class="panel"><h3>Criação do IVEEM e cinco respostas revisadas</h3><label>Idioma da resposta<select id="answer-language"></select></label><form id="try-marie">
+    <label for="question">Teste uma pergunta sobre o motivo da criação do IVEEM</label>
+    <div class="actions"><input id="question" translate="no" maxlength="300" required placeholder="Por que o IVEEM foi feito?"><button type="submit">Perguntar à Marie</button></div>
+    <div id="reply" translate="no" aria-live="polite"></div>
+    <p class="sub">Este teste usa a regra de reconhecimento do portal para esse tema. A conversa completa está disponível na página de consulta municipal.</p>
+   </form><div id="answers" translate="no"></div></div>
+  <details><summary>Ver correlações por episódio</summary><div id="rho"></div><p>Testes bilaterais assintóticos, sem ajuste espacial. Os modelos binários são exercícios exploratórios complementares. Ausência de significância não demonstra ausência de relação.</p></details>
+  <p class="hint">Os testes de presença e de números não certificam as nuances das traduções. A triagem dos textos ainda requer conferência de algumas referências históricas, como os testes espaciais, de placebo e de reamostragem.</p>
+  <button type="button" id="matrix">Baixar inventário das 358 respostas</button>
+ </section>
+ <section id="laboratorio" hidden>
+  <p class="over">04 · Laboratório de robustez</p><h2 tabindex="-1">Quanto os pesos mudam o resultado?</h2>
+  <p class="intro">A série publicada usa 25% em cada dimensão. Experimente outras proporções e observe o efeito no município e no conjunto do Paraná.</p>
+  <div class="cols">
+   <article class="panel"><h3>Pesos relativos</h3><p class="sub">Cada controle varia de 0 a 100. O cálculo divide cada peso pela soma dos quatro.</p>
+   <div id="weights"></div>
+   <div class="actions"><button id="reset">Restaurar pesos iguais</button><button id="omit" class="quiet">Excluir FF</button></div></article>
+   <article class="panel"><h3 id="lab-title"></h3><div id="local" aria-live="polite"></div><div id="lab-chart"></div><p id="lab-warning" class="sub"></p></article>
+  </div>
+  <div id="aggregate"></div>
+  <details open><summary>Comparar a retirada de cada dimensão</summary><p>A cada linha, uma dimensão recebe peso zero e as outras três têm pesos iguais. A comparação usa apenas os índices completos do ano.</p><div id="omit-table"></div></details>
+  <details><summary>Método e limites da simulação</summary><p>O coeficiente de Spearman compara as posições dos municípios nos dois cenários e atribui a posição média aos empates. Em série constante, fica indefinido. A mudança absoluta média é a média dos módulos das diferenças em pontos do índice. Uma correlação alta pode coexistir com diferenças locais.</p><p>Os escores usam os parâmetros originais de 2006 a 2023. A simulação altera somente os pesos. Ela não estima efeito causal, previsão ou superioridade dos pesos escolhidos.</p></details>
+  <button id="export-sim">Baixar simulação do ano em CSV</button>
+ </section>
+ <section id="fiscal" hidden>
+  <p class="over">05 · Diagnóstico fiscal municipal</p>
+  <h2 tabindex="-1">De onde vêm as receitas do município?</h2>
+  <p class="intro">A fragilidade fiscal (FF) mede o complemento da participação tributária na receita corrente, com os ajustes da série. Compare as contas declaradas, os tratamentos e as transferências recebidas por cada município.</p>
+  <div id="fiscal-summary" aria-live="polite"></div>
+  <article id="revenue" class="panel">
+   <p class="over">Receitas municipais · valores nominais em reais</p>
+   <h3 id="source-title">Contas do exercício</h3>
+   <div id="source-status" role="status"></div>
+   <div id="ledger" hidden>
+    <div id="reconciliation"></div>
+    <div class="cols">
+     <div><h3>De onde vem a receita corrente?</h3><div id="composition"></div></div>
+     <div><h3>Tributos e repasses selecionados</h3><div id="breakdown"></div></div>
+    </div>
+    <div id="reading"></div>
+    <details open id="account-pair"><summary>Comparar receitas de dois municípios</summary>
+     <label>Segundo município, no mesmo exercício<select id="account-peer"></select></label>
+     <div id="pair-readout" aria-live="polite"></div>
+     <button type="button" id="pair-csv" hidden>Baixar comparação fiscal em CSV</button>
+    </details>
+    <details open><summary>Ver todas as contas e deduções da fonte</summary>
+     <p class="sub">Os totais e as subcontas aparecem em linhas separadas. Somar todas as linhas contaria a mesma receita mais de uma vez. Uma conta não informada é diferente de uma conta com valor zero.</p>
+     <div class="filters">
+      <label>Coluna da fonte<select id="stage"></select></label>
+      <label>Pesquisar conta ou código<input type="search" id="account-search" placeholder="Ex. IPTU, ISS, FPM ou 1.7"></label>
+      <label><input id="zero-check" type="checkbox"> Ocultar valores zero</label>
+     </div>
+     <div id="account-count" role="status"></div><div id="account-table" translate="no"></div>
+     <button id="export-accounts">Baixar contas filtradas em CSV</button>
+    </details>
+    <details><summary>Origem, cobertura e precisão</summary><div id="origin"></div></details>
+   </div>
+  </article>
+  <div class="cols">
+   <article class="panel"><h3>Histórico de fragilidade fiscal</h3><div id="fiscal-chart"></div><p class="sub">A escala acompanha os valores observados. A linha tracejada representa a mediana anual de FF. Comparações que atravessam 2018 exigem cautela pela mudança de classificação das receitas.</p></article>
+   <article class="panel"><h3>Leitura do exercício selecionado</h3><div id="fiscal-notes"></div></article>
+  </div>
+  <details open><summary>Consultar a série e as ressalvas fiscais</summary><div id="fiscal-data"></div></details>
+  <details><summary>Quais informações faltam para avaliar a situação fiscal?</summary><p>Confirme a composição da receita corrente e as transferências nos demonstrativos do exercício. Confira os tratamentos documentados, as datas das retificações e a classificação usada antes de comparar anos. Para avaliar a capacidade de pagamento são necessários dados de dívida, liquidez e obrigações.</p><p>A série usa a fórmula FF = 1 − RT/RC, com os ajustes da versão. O complemento é uma participação implícita. O índice de fragilidade não mede diretamente a parcela de transferências, a qualidade da gestão ou a solvência. Uma FF menor, isoladamente, não prescreve aumento de tributos.</p></details>
+  <button id="export-fiscal">Baixar diagnóstico fiscal em CSV</button>
+ </section>
+ <section id="similaridade" hidden>
+  <p class="over">06 · Similaridade estrutural</p>
+  <h2 tabindex="-1">Quais municípios têm um perfil próximo?</h2>
+  <p class="intro">Compare a composição do índice no mesmo ano. Duas cidades podem ter médias parecidas e combinações muito diferentes de concentração, fragilidade fiscal, sofisticação e exposição.</p>
+  <div class="panel">
+   <div class="row"><label>Perfis mais próximos<select id="peers-count"><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label><p id="peers-info" role="status"></p></div>
+   <div id="peers"></div>
+  </div>
+  <div id="peer-box" class="cols">
+   <article class="panel"><h3>Compare as dimensões</h3>
+    <label>Município para comparação<select id="peer"></select></label>
+    <div id="bars"></div>
+   </article>
+   <article class="panel"><h3>O que explica a distância?</h3><div id="diffs"></div></article>
+  </div>
+  <details><summary>Como a similaridade foi calculada?</summary>
+   <p>Para cada dimensão, subtraímos o escore do município de referência do escore do outro município. A distância é a raiz quadrada da média dos quadrados dessas quatro diferenças. Vai de zero a um. Quanto menor, mais parecidos são os perfis nessas medidas.</p>
+   <p>Usamos CP, FF, BSOF e DEXT sem arredondamento, com pesos iguais e sem contar o IVEEM uma segunda vez. Os pesos do laboratório não interferem aqui. Os componentes têm a mesma escala, mas dispersões diferentes. Os municípios sem perfil completo ficam fora. Em empate exato, o código IBGE define a ordem.</p>
+   <p>A proximidade é descritiva. Não implica igualdade de população, renda, localização ou capacidade de resposta a choques. A lista não é uma classificação de desempenho nem um grupo de controle causal.</p>
+  </details>
+  <button id="export-peers">Baixar comparação em CSV</button>
+ </section>
+ <section id="boletim" hidden>
+  <p class="over">07 · Boletim semanal IVEEM · análise própria</p>
+  <h2 tabindex="-1">Em 39 municípios, a fragilidade fiscal caiu e o IVEEM subiu</h2>
+  <p class="intro">Entre 2006 e 2023, a maioria dos municípios do Paraná apresentou queda nas duas medidas. Os casos em que elas seguiram direções opostas ajudam a entender por que vale a pena abrir o índice por dimensão.</p>
+  <p class="stamp edition">Edição especial · 26 de dezembro de 2026 · Série histórica</p>
+  <div class="metrics" id="issue-head"></div>
+  <article class="panel story">
+   <h3>Como isso pode acontecer?</h3>
+   <p>Uma cidade pode passar a arrecadar uma parcela maior da receita corrente em tributos próprios e, no mesmo período, concentrar empregos em menos setores. Como cada dimensão representa um quarto do IVEEM, a mudança fiscal pode ser compensada pelas demais.</p>
+   <p>Foi o que a conta do índice mostrou em 39 municípios. Neles, a soma das variações de concentração produtiva, baixa sofisticação setorial e exposição externa foi positiva e superou, em módulo, a redução da fragilidade fiscal. A composição varia de cidade para cidade.</p>
+   <div id="cross"></div>
+   <p>O inverso também aconteceu. Em 15 municípios, a fragilidade fiscal aumentou e o índice caiu. Por isso, a leitura da média estadual precisa ser acompanhada da situação de cada localidade.</p>
+   <h3>Uma contribuição de cerca de um quarto da queda média</h3>
+   <p>A média municipal do IVEEM passou de 0,5758 para 0,5393. A redução de 0,0365 ponto inclui uma contribuição aritmética de aproximadamente 0,0097 ponto da dimensão fiscal, ou 26,7% da queda. A maior parcela da redução veio da concentração produtiva.</p>
+   <div id="pieces"></div>
+   <h3>O que a comparação não responde</h3>
+   <p>A variação da FF pode refletir mudanças nos tributos, nas outras receitas correntes, na classificação contábil ou no tratamento do dado. Para examinar a composição, abra as contas e compare receitas tributárias, transferências e demais grupos no mesmo exercício.</p>
+   <p>A classificação fiscal mudou em 2018 e a transição da RAIS para o eSocial afeta a comparação do emprego formal nos anos finais. Até 2021, a média municipal também havia caído, para 0,5429. Esse recorte não elimina as demais diferenças de cobertura.</p>
+   <p class="hint">Comparamos dois anos do estudo, sem estimar o efeito de uma política, a solvência municipal ou o risco atual de crise. O recorte não representa a conjuntura da semana.</p>
+   <p class="sub">Fonte da análise · Lucas Luft, IVEEM Paraná, UEPG, 2026. Série 2026.12.22-r13-recup.1. Médias simples dos 399 municípios com os dois anos completos. Os cálculos foram feitos antes do truncamento dos escores.</p>
+  </article>
+  <details><summary>Conferir os 39 casos e as contribuições por município</summary><div id="opposite"></div></details>
+  <div class="actions"><button id="issue-export">Baixar memória de cálculo em CSV</button><button class="quiet" id="issue-text">Salvar boletim em texto</button><a class="button" id="issue-fiscal" href="#fiscal">Abrir diagnóstico fiscal</a></div>
+ </section>
+ </div>
+</main>
+<footer class="wrap"><strong>IVEEM Paraná · Lucas Luft, UEPG, 2026</strong><p>Série de divulgação descritiva. A apresentação dos escores trunca quatro casas. Os cálculos usam a precisão disponível. Silhueta do Paraná derivada da malha IBGE de 2022.</p><p class="links"><a href="/dados/">Dados</a><a href="/metodologia/">Metodologia</a><a href="/boletim-semanal/">Boletim Semanal</a><a href="/licenca-dados-v1.html">Licença de uso</a><a href="https://github.com/LucasluftIVEEM/iveem-public/tree/main/analises">GitHub</a></p></footer>
+<script src="../assets/marie-repertorio.js"></script>
+<script src="../assets/marie-banca.js"></script>
+<script src="../assets/marie-i18n.js"></script>
+<script src="analise.js"></script>
+<script src="contas.js"></script>
+<script src="painel.js"></script>
+</body></html>

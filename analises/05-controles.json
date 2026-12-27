@@ -1,0 +1,168 @@
+[
+  {
+    "ano": 2006,
+    "sha256": "3b326e7b3fb7f4c24111d6ee8e9a8716b079a1a34884fea403d7b29ebb580baa",
+    "valores": 61845,
+    "zeros": 34968,
+    "com_contas": 399,
+    "com_razao": 399,
+    "iguais": 399
+  },
+  {
+    "ano": 2007,
+    "sha256": "bb74d5b8cb709781fd9649b6bd3b28908c1362d663b2c62278c8e2fe6a1c2800",
+    "valores": 67830,
+    "zeros": 39787,
+    "com_contas": 399,
+    "com_razao": 399,
+    "iguais": 397,
+    "diferentes": 2
+  },
+  {
+    "ano": 2008,
+    "sha256": "6f8145d71cca35ae42bc7bb7944d6b493adc994529eefbfb51d9668e2a87193e",
+    "valores": 67830,
+    "zeros": 39561,
+    "com_contas": 399,
+    "com_razao": 399,
+    "iguais": 398,
+    "diferentes": 1
+  },
+  {
+    "ano": 2009,
+    "sha256": "19a89783856f3dd92a79b7f3de280807ca4a016d560e725aae490eb7104a9413",
+    "valores": 78804,
+    "zeros": 49827,
+    "com_contas": 398,
+    "com_razao": 398,
+    "iguais": 397,
+    "diferentes": 1
+  },
+  {
+    "ano": 2010,
+    "sha256": "a8302bdcb797b6666144f72e79c5dcec8b82eb756bcabbef92905e66fd37867e",
+    "valores": 86724,
+    "zeros": 55298,
+    "com_contas": 396,
+    "com_razao": 396,
+    "iguais": 396
+  },
+  {
+    "ano": 2011,
+    "sha256": "8ba08e2fe58c75b27915294134adbb870abd3084c6a15ec7f29cf476fe4440af",
+    "valores": 86943,
+    "zeros": 54592,
+    "com_contas": 397,
+    "com_razao": 397,
+    "iguais": 397
+  },
+  {
+    "ano": 2012,
+    "sha256": "8f94fc883e85900b67e870b4b70fd216163ea53e59cd83568d0031446234710a",
+    "valores": 86505,
+    "zeros": 53462,
+    "com_contas": 395,
+    "com_razao": 395,
+    "iguais": 394,
+    "diferentes": 1
+  },
+  {
+    "ano": 2013,
+    "sha256": "8bd258a4758ef47612466acce3dc896795e14f46bc8a000efac8e4c59dcad1a1",
+    "valores": 37407,
+    "com_contas": 393,
+    "com_razao": 392,
+    "iguais": 392
+  },
+  {
+    "ano": 2014,
+    "sha256": "ef6f53fa1bd5733ddd1d64a5d571859b3b73c8726bd1a60880aa45d8bfc0327f",
+    "valores": 38616,
+    "com_contas": 376,
+    "com_razao": 375,
+    "iguais": 375
+  },
+  {
+    "ano": 2015,
+    "sha256": "141f3f4c18fef5abccd1152cc2b9de61d60deaca57d0d6389ad1d7c91b995fb3",
+    "valores": 46819,
+    "zeros": 73,
+    "com_contas": 398,
+    "com_razao": 397,
+    "diferentes": 12,
+    "iguais": 385
+  },
+  {
+    "ano": 2016,
+    "sha256": "6b7e3a7e52d44fc13deaef85d4a5095e13994b064b75644c7b2293a6b6e49a8f",
+    "valores": 50142,
+    "zeros": 74,
+    "com_contas": 397,
+    "com_razao": 397,
+    "iguais": 390,
+    "diferentes": 7
+  },
+  {
+    "ano": 2017,
+    "sha256": "1951af62b109f2210bf1278b14926bc8de4a524f7494a0cf58f25c66457aec7c",
+    "valores": 50477,
+    "com_contas": 399,
+    "com_razao": 399,
+    "iguais": 386,
+    "diferentes": 13
+  },
+  {
+    "ano": 2018,
+    "sha256": "d1a243f6ddc33ac708bcbff0b08746c4a0822af07ecd23cf1ac5a770e2437354",
+    "valores": 48164,
+    "com_contas": 399,
+    "com_razao": 399,
+    "iguais": 378,
+    "diferentes": 21
+  },
+  {
+    "ano": 2019,
+    "sha256": "65d03c00d861dadb82507f2559c2c6ed3b43ed6e00ae8e7d9cee323303081e60",
+    "valores": 52099,
+    "com_contas": 398,
+    "com_razao": 398,
+    "iguais": 391,
+    "diferentes": 7
+  },
+  {
+    "ano": 2020,
+    "sha256": "5d08aa4d299f79cbbb3d5faba9282ac8c4d2cfb316929e7c192e5a2882bc9d93",
+    "valores": 53310,
+    "com_contas": 399,
+    "com_razao": 399,
+    "iguais": 395,
+    "diferentes": 4
+  },
+  {
+    "ano": 2021,
+    "sha256": "a80601a7771855c58e2a1b94041974cb379c1410a51cf87d68ea55c6c55995e5",
+    "valores": 53237,
+    "com_contas": 399,
+    "com_razao": 399,
+    "iguais": 394,
+    "diferentes": 5
+  },
+  {
+    "ano": 2022,
+    "sha256": "a4883b24b9f1822d3aee044b44fd70540b0e60e184b891f222ce28c4499535b1",
+    "valores": 57425,
+    "com_contas": 399,
+    "com_razao": 399,
+    "iguais": 387,
+    "diferentes": 12
+  },
+  {
+    "ano": 2023,
+    "sha256": "0616048287894c3040870b4199a4dbcc7d363cc9ed4d9c45af6d6f5f211a962d",
+    "valores": 59816,
+    "com_contas": 399,
+    "com_razao": 398,
+    "iguais": 393,
+    "diferentes": 5
+  }
+]

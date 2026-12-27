@@ -2137,52 +2137,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "M041": {
     "pt-PT": {
       "q": "Uma FF de 0,8 significa 80% de transferências?",
-      "a": "Não exatamente. 80% da receita corrente não é tributária própria na definição adotada; pode incluir transferências e outras receitas.",
+      "a": "Uma FF de 0,8 indica um peso tributário implícito de 20% na receita corrente. Os restantes 80% podem incluir transferências e outras receitas. Se houve ajustamento ou interpolação, verifique o tratamento antes de interpretar o rácio como dado contabilístico observado.",
       "objection": "A classificação contabilística é importante."
     },
     "en-US": {
       "q": "Does an FF of 0,8 mean 80% transfers?",
-      "a": "Not exactly. 80% of current revenue is not own tax revenue under the adopted definition; it may include transfers and other revenues.",
+      "a": "An FF score of 0.8 implies that tax revenue accounts for 20% of current revenue. The other 80% may include transfers and other receipts. Check for adjustments or interpolation before treating this ratio as an observed accounting figure.",
       "objection": "Accounting classification matters."
     },
     "es": {
       "q": "¿Una FF de 0,8 significa 80% de transferencias?",
-      "a": "No exactamente. El 80% del ingreso corriente no es ingreso tributario propio según la definición adoptada; puede incluir transferencias y otros ingresos.",
+      "a": "Una FF de 0,8 implica una participación tributaria del 20% en los ingresos corrientes. El 80% restante puede incluir transferencias y otros ingresos. Verifique los ajustes o la interpolación antes de interpretar la proporción como un dato contable observado.",
       "objection": "La clasificación contable importa."
     },
     "fr": {
       "q": "Une FF de 0,8 signifie-t-elle 80% de transferts ?",
-      "a": "Pas exactement. 80% des recettes courantes ne sont pas des recettes fiscales propres selon la définition retenue ; elles peuvent comprendre des transferts et d’autres recettes.",
+      "a": "Une FF de 0,8 implique une part fiscale de 20 % des recettes courantes. Les 80 % restants peuvent comprendre des transferts et d’autres recettes. Vérifiez les ajustements et les interpolations avant de considérer ce ratio comme une donnée comptable observée.",
       "objection": "La classification comptable compte."
     },
     "zh": {
       "q": "FF为0,8意味着80%是转移支付吗？",
-      "a": "不完全是。按所采用的定义，80%的经常性收入不是自有税收收入；其中可能包含转移支付和其他收入。",
+      "a": "FF 为 0.8 时，按这一指标推算，税收占经常性收入的 20%。其余 80% 可能包括转移支付和其他收入。在将这一比例视为实际会计数据之前，请核实是否经过调整或插值。",
       "objection": "会计分类很重要。"
     },
     "hi": {
       "q": "क्या FF का 0,8 होना 80% हस्तांतरण दर्शाता है?",
-      "a": "ठीक ऐसा नहीं। अपनाई गई परिभाषा में चालू राजस्व का 80% स्वयं का कर राजस्व नहीं है; इसमें हस्तांतरण और अन्य राजस्व शामिल हो सकते हैं।",
+      "a": "FF का मान 0.8 होने पर चालू राजस्व में करों का निहित हिस्सा 20% है। बाकी 80% में अंतरण और अन्य प्राप्तियाँ शामिल हो सकती हैं। इसे प्रत्यक्ष लेखा आँकड़ा मानने से पहले समायोजन या अंतर्वेशन की जाँच करें।",
       "objection": "लेखांकन वर्गीकरण महत्वपूर्ण है।"
     },
     "ar": {
       "q": "هل تعني FF البالغة 0,8 أن 80% تحويلات؟",
-      "a": "ليس تماماً. وفق التعريف المعتمد، 80% من الإيرادات الجارية ليست إيرادات ضريبية ذاتية؛ وقد تشمل تحويلات وإيرادات أخرى.",
+      "a": "تشير قيمة FF البالغة 0.8 إلى أن الحصة الضمنية للضرائب من الإيرادات الجارية هي 20%. وقد تشمل نسبة 80% المتبقية تحويلات وإيرادات أخرى. تحقّق من وجود تعديلات أو استيفاء للقيم قبل اعتبار النسبة رقماً محاسبياً مرصوداً.",
       "objection": "التصنيف المحاسبي مهم."
     },
     "bn": {
       "q": "FF-এর মান 0,8 মানে কি 80% হস্তান্তর?",
-      "a": "ঠিক তা নয়। গৃহীত সংজ্ঞায় চলতি রাজস্বের 80% নিজস্ব কর রাজস্ব নয়; এতে হস্তান্তর ও অন্যান্য রাজস্ব থাকতে পারে।",
+      "a": "FF-এর মান 0.8 হলে চলতি রাজস্বে করের অন্তর্নিহিত অংশ 20%। বাকি 80% অংশে হস্তান্তর ও অন্যান্য আয় থাকতে পারে। এই অনুপাতকে সরাসরি হিসাবের তথ্য হিসেবে ধরার আগে সমন্বয় বা অন্তর্বেশন হয়েছে কি না দেখুন।",
       "objection": "হিসাবরক্ষণ শ্রেণিবিন্যাস গুরুত্বপূর্ণ।"
     },
     "id": {
       "q": "Apakah FF sebesar 0,8 berarti 80% transfer?",
-      "a": "Tidak tepat demikian. 80% pendapatan berjalan bukan pendapatan pajak sendiri menurut definisi yang digunakan; dapat mencakup transfer dan pendapatan lain.",
+      "a": "FF sebesar 0,8 menyiratkan porsi pajak sebesar 20% dari pendapatan berjalan. Sisa 80% dapat mencakup transfer dan penerimaan lain. Periksa penyesuaian atau interpolasi sebelum menganggap rasio ini sebagai angka akuntansi yang diamati.",
       "objection": "Klasifikasi akuntansi penting."
     },
     "ur": {
       "q": "کیا FF کی قدر 0,8 کا مطلب 80% منتقلیاں ہیں؟",
-      "a": "بالکل نہیں۔ اختیار کردہ تعریف میں جاری آمدنی کا 80% اپنی ٹیکس آمدنی نہیں؛ اس میں منتقلیاں اور دیگر آمدنی شامل ہو سکتی ہیں۔",
+      "a": "FF کی قدر 0.8 ہو تو جاری آمدنی میں ٹیکس کا مضمر حصہ 20% ہے۔ باقی 80% میں منتقلیاں اور دیگر آمدنی شامل ہو سکتی ہیں۔ اسے براہ راست حسابی ریکارڈ کا تناسب سمجھنے سے پہلے جانچیں کہ آیا کوئی تبدیلی یا درمیانی قدر کا تخمینہ لگایا گیا ہے۔",
       "objection": "حسابداری کی درجہ بندی اہم ہے۔"
     }
   },
@@ -4853,52 +4853,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "M078": {
     "pt-PT": {
       "q": "O que são sinalizadores?",
-      "a": "Identificam ausências, tratamentos ou limitações relevantes. Orientam uma utilização responsável.",
+      "a": "As marcas indicam limitações ou tratamentos específicos. Os 52 casos pendentes de A03 têm FF disponível. A marca FF_AJUSTADA abrange três deles. Para identificar as 88 decisões fiscais de R13, consulte a documentação da versão.",
       "objection": "Um sinalizador não é automaticamente prova de erro."
     },
     "en-US": {
       "q": "What are data flags?",
-      "a": "They identify missing data, treatments or relevant limitations. They guide responsible use.",
+      "a": "Flags indicate specific limitations or treatments. All 52 cases pending under A03 have FF values. FF_AJUSTADA covers three of them. See the release documentation for the 88 fiscal decisions in R13.",
       "objection": "A flag is not automatically evidence of an error."
     },
     "es": {
       "q": "¿Qué son los indicadores de alerta?",
-      "a": "Identifican ausencias, tratamientos o limitaciones pertinentes. Orientan el uso responsable.",
+      "a": "Las marcas indican limitaciones o tratamientos específicos. Los 52 casos pendientes de A03 tienen FF. FF_AJUSTADA abarca tres de ellos. Consulte la documentación de la versión sobre las 88 decisiones fiscales de R13.",
       "objection": "Una alerta no demuestra automáticamente un error."
     },
     "fr": {
       "q": "Que sont les signalements ?",
-      "a": "Ils identifient les absences, traitements ou limites pertinents. Ils guident une utilisation responsable.",
+      "a": "Les indicateurs signalent des limites ou des traitements particuliers. Les 52 cas en suspens d’A03 ont une valeur FF. FF_AJUSTADA en couvre trois. Consultez la documentation de la version pour les 88 décisions budgétaires de R13.",
       "objection": "Un signalement n’est pas automatiquement une preuve d’erreur."
     },
     "zh": {
       "q": "什么是数据标记？",
-      "a": "标记指出缺失、数据处理或相关局限，指导负责任地使用数据。",
+      "a": "标记表示特定的局限或处理方式。A03 中的 52 个待核实案例均有 FF 值，其中三个带有 FF_AJUSTADA 标记。有关 R13 的 88 项财政处理决定，请查阅版本文档。",
       "objection": "标记并不自动证明存在错误。"
     },
     "hi": {
       "q": "डेटा चेतावनी चिह्न क्या हैं?",
-      "a": "वे अनुपलब्धता, प्रसंस्करण या महत्वपूर्ण सीमाओं को पहचानते हैं। जिम्मेदार उपयोग में मार्गदर्शन करते हैं।",
+      "a": "चिह्न खास सीमाएँ या प्रक्रियाएँ दर्शाते हैं। A03 के सभी 52 लंबित मामलों में FF उपलब्ध है। इनमें से तीन पर FF_AJUSTADA चिह्न है। R13 के 88 राजकोषीय निर्णयों के लिए संस्करण के दस्तावेज़ देखें।",
       "objection": "चिह्न स्वतः त्रुटि का प्रमाण नहीं है।"
     },
     "ar": {
       "q": "ما علامات تنبيه البيانات؟",
-      "a": "تحدد البيانات المفقودة أو المعالجات أو القيود ذات الصلة. وترشد إلى الاستخدام المسؤول.",
+      "a": "توضح العلامات قيوداً أو معالجات محددة. تتوفر قيمة FF في جميع الحالات المعلّقة البالغ عددها 52 في A03. وتشمل علامة FF_AJUSTADA ثلاثاً منها. راجع وثائق الإصدار للاطلاع على القرارات المالية البالغ عددها 88 في R13.",
       "objection": "ليست علامة التنبيه دليلاً تلقائياً على خطأ."
     },
     "bn": {
       "q": "উপাত্ত সতর্কতা চিহ্ন কী?",
-      "a": "এগুলি অনুপস্থিতি, প্রক্রিয়াকরণ বা প্রাসঙ্গিক সীমা শনাক্ত করে। দায়িত্বশীল ব্যবহার নির্দেশ করে।",
+      "a": "চিহ্নগুলো নির্দিষ্ট সীমাবদ্ধতা বা প্রক্রিয়াকরণ বোঝায়। A03-এর অমীমাংসিত 52টি ক্ষেত্রেই FF আছে। এর মধ্যে তিনটিতে FF_AJUSTADA চিহ্ন রয়েছে। R13-এর 88টি রাজস্বসংক্রান্ত সিদ্ধান্তের জন্য সংস্করণের নথি দেখুন।",
       "objection": "সতর্কতা চিহ্ন স্বয়ংক্রিয়ভাবে ভুলের প্রমাণ নয়।"
     },
     "id": {
       "q": "Apa itu penanda data?",
-      "a": "Penanda mengidentifikasi data hilang, pengolahan atau keterbatasan relevan. Membantu penggunaan bertanggung jawab.",
+      "a": "Penanda menunjukkan keterbatasan atau perlakuan tertentu. Seluruh 52 kasus A03 yang masih menunggu pemeriksaan memiliki nilai FF. Tiga di antaranya bertanda FF_AJUSTADA. Lihat dokumentasi versi untuk 88 keputusan fiskal R13.",
       "objection": "Penanda bukan otomatis bukti kesalahan."
     },
     "ur": {
       "q": "ڈیٹا کے انتباہی نشانات کیا ہیں؟",
-      "a": "یہ مفقود ڈیٹا، پراسیسنگ یا متعلقہ حدود کی شناخت کرتے ہیں۔ ذمہ دار استعمال کی رہنمائی کرتے ہیں۔",
+      "a": "علامتیں مخصوص حدود یا طریقۂ کار بتاتی ہیں۔ A03 کے تمام 52 زیر التوا معاملات میں FF موجود ہے۔ ان میں سے تین پر FF_AJUSTADA کی علامت ہے۔ R13 کے 88 مالیاتی فیصلوں کے لیے اس نسخے کی دستاویزات دیکھیں۔",
       "objection": "نشانی خود بخود غلطی کا ثبوت نہیں۔"
     }
   },
@@ -5688,52 +5688,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "M080": {
     "pt-PT": {
       "q": "Que fontes continuam a necessitar de autenticação?",
-      "a": "Subsistem questões de proveniência histórica de Comex e VAF, ficheiros cambiais e questões fiscais. As médias cambiais consultadas novamente concordaram.",
+      "a": "Os ficheiros históricos de exportações e as capturas do VAF coincidiram com as referências arquivadas. As médias cambiais anuais também foram confirmadas. Persistem limitações na comparação com novas edições das fontes e na documentação orçamental.",
       "objection": "Não existe homologação integral das fontes."
     },
     "en-US": {
       "q": "Which sources still need authentication?",
-      "a": "Outstanding issues concern historical Comex and VAF provenance, exchange-rate files and fiscal questions. Rechecked exchange-rate averages agreed.",
+      "a": "Historical export files and VAF snapshots matched the archived references. Annual average exchange rates were also confirmed. Checks against newer source releases and fiscal documentation remain incomplete.",
       "objection": "There is no complete certification of sources."
     },
     "es": {
       "q": "¿Qué fuentes aún necesitan autenticación?",
-      "a": "Quedan cuestiones de procedencia histórica de Comex y VAF, archivos cambiarios y cuestiones fiscales. Los promedios cambiarios consultados nuevamente coincidieron.",
+      "a": "Los archivos históricos de exportaciones y las capturas del VAF coincidieron con las referencias archivadas. También se confirmaron los tipos de cambio medios anuales. La comparación con nuevas ediciones de las fuentes y la documentación fiscal siguen siendo parciales.",
       "objection": "No hay homologación integral de las fuentes."
     },
     "fr": {
       "q": "Quelles sources restent à authentifier ?",
-      "a": "Des questions de provenance historique de Comex et VAF, de fichiers de change et de données fiscales restent ouvertes. Les moyennes de change revérifiées concordaient.",
+      "a": "Les fichiers historiques des exportations et les captures du VAF concordent avec les références archivées. Les taux de change moyens annuels ont aussi été confirmés. Les comparaisons avec les nouvelles éditions des sources et la documentation budgétaire restent incomplètes.",
       "objection": "Il n’existe pas de validation intégrale des sources."
     },
     "zh": {
       "q": "哪些来源仍需验证？",
-      "a": "Comex和VAF的历史来源追溯、汇率文件及财政问题仍待解决。重新查询的平均汇率一致。",
+      "a": "历史出口文件和 VAF 快照与存档参考资料一致。年度平均汇率也已核实。与新版数据源的比对以及财政资料的核查仍不完整。",
       "objection": "尚未全面认证所有来源。"
     },
     "hi": {
       "q": "किन स्रोतों का प्रमाणीकरण बाकी है?",
-      "a": "Comex और VAF की ऐतिहासिक स्रोत-प्रामाणिकता, विनिमय दर फाइलें और राजकोषीय प्रश्न बाकी हैं। दोबारा जाँचे गए औसत विनिमय दर मेल खाते थे।",
+      "a": "निर्यात की ऐतिहासिक फ़ाइलें और VAF की सहेजी गई प्रतियाँ अभिलेखों से मेल खाती हैं। वार्षिक औसत विनिमय दरों की भी पुष्टि हुई। स्रोतों के नए संस्करणों से तुलना और राजकोषीय दस्तावेज़ों की जाँच अभी अधूरी है।",
       "objection": "स्रोतों का पूर्ण प्रमाणीकरण नहीं हुआ है।"
     },
     "ar": {
       "q": "ما المصادر التي لا تزال بحاجة إلى التحقق؟",
-      "a": "تظل مسائل منشأ Comex وVAF التاريخي وملفات الصرف والمسائل المالية قائمة. وتطابقت متوسطات الصرف عند إعادة فحصها.",
+      "a": "تطابقت ملفات الصادرات التاريخية ولقطات VAF مع المراجع المؤرشفة. وتأكدت أيضاً متوسطات أسعار الصرف السنوية. لا تزال المقارنة مع الإصدارات الأحدث للمصادر ومراجعة الوثائق المالية غير مكتملتين.",
       "objection": "لا توجد مصادقة شاملة على المصادر."
     },
     "bn": {
       "q": "কোন উৎসগুলির সত্যতা যাচাই বাকি?",
-      "a": "Comex ও VAF-এর ঐতিহাসিক উৎস, বিনিময় হার ফাইল ও রাজস্ব বিষয় বাকি। পুনরায় যাচাইকৃত গড় বিনিময় হার মিলেছে।",
+      "a": "রপ্তানির ঐতিহাসিক ফাইল এবং VAF-এর সংরক্ষিত প্রতিলিপি আর্কাইভের তথ্যের সঙ্গে মিলেছে। বার্ষিক গড় বিনিময় হারও নিশ্চিত হয়েছে। উৎসের নতুন সংস্করণের সঙ্গে তুলনা ও রাজস্বসংক্রান্ত নথির যাচাই এখনও অসম্পূর্ণ।",
       "objection": "সব উৎসের পূর্ণ অনুমোদন নেই।"
     },
     "id": {
       "q": "Sumber mana yang masih perlu diautentikasi?",
-      "a": "Masih ada persoalan asal-usul historis Comex dan VAF, berkas kurs dan masalah fiskal. Rata-rata kurs yang diperiksa ulang sesuai.",
+      "a": "Berkas ekspor historis dan salinan tampilan VAF sesuai dengan referensi dalam arsip. Rata-rata kurs tahunan juga telah dikonfirmasi. Perbandingan dengan edisi sumber terbaru dan pemeriksaan dokumentasi fiskal masih belum lengkap.",
       "objection": "Belum ada pengesahan menyeluruh sumber."
     },
     "ur": {
       "q": "کن ذرائع کی تصدیق باقی ہے؟",
-      "a": "Comex اور VAF کے تاریخی ماخذ، شرح مبادلہ فائلوں اور مالیاتی مسائل کی تصدیق باقی ہے۔ دوبارہ جانچی گئی اوسط شرحیں مطابقت رکھتی تھیں۔",
+      "a": "برآمدات کی تاریخی فائلیں اور VAF کی محفوظ نقول ریکارڈ سے مطابقت رکھتی ہیں۔ سالانہ اوسط شرح مبادلہ کی بھی تصدیق ہوئی۔ ذرائع کے نئے نسخوں سے موازنہ اور مالیاتی دستاویزات کی جانچ ابھی نامکمل ہیں۔",
       "objection": "ذرائع کی مکمل توثیق نہیں ہوئی۔"
     }
   },
@@ -11019,52 +11019,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "B44": {
     "pt-PT": {
       "q": "É independente a validação com emprego posterior se o índice usa a mesma RAIS?",
-      "a": "Não completamente. O IVEEM e o resultado utilizam emprego formal da RAIS, ainda que de anos diferentes. Podem partilhar problemas de medição. Seria útil validar com rendimento, produção ou arrecadação de outras fontes.",
+      "a": "A validação e o índice usam a RAIS. A perda compara o emprego nos anos inicial e final. O emprego inicial também entra na construção dos componentes, o que pode gerar erros de medição comuns. Outra fonte para o resultado ajudaria a testar essa dependência.",
       "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 44"
     },
     "en-US": {
       "q": "Is validation with later employment independent if the index uses the same RAIS?",
-      "a": "Not completely. IVEEM and the outcome use formal employment from RAIS, albeit in different years. They may share measurement problems. Validation with income, output or revenues from other sources would be useful.",
+      "a": "Validation and the index both use RAIS. Job losses compare employment in the first and last years. Initial employment also enters the components, so measurement errors may be shared. An independent outcome source would help assess this dependence.",
       "source": "IVEEM thesis defense study guide (November 2026), question 44"
     },
     "es": {
       "q": "¿Es independiente la validación con empleo posterior si el índice usa la misma RAIS?",
-      "a": "No completamente. IVEEM y el resultado usan empleo formal de RAIS, aunque de años distintos. Pueden compartir problemas de medición. Sería útil validar con ingresos, producción o recaudación de otras fuentes.",
+      "a": "La validación y el índice usan la RAIS. La pérdida compara el empleo del año inicial con el del año final. El empleo inicial también interviene en los componentes, por lo que pueden compartir errores de medición. Otra fuente para el resultado ayudaría a evaluar esta dependencia.",
       "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 44"
     },
     "fr": {
       "q": "La validation par l’emploi ultérieur est-elle indépendante si l’indice utilise la même RAIS ?",
-      "a": "Pas entièrement. L’IVEEM et le résultat utilisent l’emploi formel de RAIS, bien que d’années différentes. Ils peuvent partager des erreurs de mesure. Valider avec revenus, production ou recettes d’autres sources serait utile.",
+      "a": "La validation et l’indice utilisent la RAIS. La perte compare les emplois des années initiale et finale. Les effectifs initiaux entrent aussi dans les composantes, ce qui peut entraîner des erreurs de mesure communes. Une autre source pour le résultat aiderait à évaluer cette dépendance.",
       "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 44"
     },
     "zh": {
       "q": "若指数使用同一RAIS，后续就业验证是否独立？",
-      "a": "不完全独立。IVEEM与结果均使用RAIS正规就业数据，虽然年份不同。可能存在共同测量问题。使用其他来源的收入、产出或税收数据验证会有帮助。",
+      "a": "验证和指数都使用 RAIS。就业损失通过比较起始年和结束年的就业人数来衡量。起始年的就业数据也用于计算各分项，因此可能存在共同的测量误差。采用其他来源的结果数据有助于检验这种依赖性。",
       "source": "IVEEM论文答辩学习指南（2026年11月），问题44"
     },
     "hi": {
       "q": "समान RAIS के उपयोग पर बाद के रोजगार से सत्यापन स्वतंत्र है?",
-      "a": "पूरी तरह नहीं। IVEEM और परिणाम RAIS के औपचारिक रोजगार डेटा लेते हैं, हालांकि वर्ष भिन्न हैं। मापन समस्याएँ साझा हो सकती हैं। अन्य स्रोतों की आय, उत्पादन या राजस्व से सत्यापन उपयोगी होगा।",
+      "a": "सत्यापन और सूचकांक दोनों में RAIS का उपयोग होता है। रोज़गार की हानि के लिए शुरुआती और अंतिम वर्ष की तुलना होती है। शुरुआती रोज़गार घटकों में भी शामिल है, इसलिए मापन त्रुटियाँ साझा हो सकती हैं। दूसरे स्रोत के परिणाम से इस निर्भरता की जाँच हो सकेगी।",
       "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 44"
     },
     "ar": {
       "q": "هل التحقق بالعمل اللاحق مستقل إذا استخدم المؤشر RAIS نفسها؟",
-      "a": "ليس تماماً. يستخدم IVEEM والنتيجة العمل الرسمي من RAIS وإن اختلفت السنوات. وقد يشتركان في مشكلات قياس. ومن المفيد التحقق بالدخل أو الإنتاج أو الإيرادات من مصادر أخرى.",
+      "a": "يعتمد التحقق والمؤشر على RAIS. تُحسب خسارة الوظائف بمقارنة عددها في سنتي البداية والنهاية. ويدخل عدد الوظائف الأولي أيضاً في حساب المكونات، مما قد يسبب أخطاء قياس مشتركة. ويساعد استخدام مصدر آخر للنتيجة على اختبار هذا الاعتماد.",
       "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 44"
     },
     "bn": {
       "q": "একই RAIS ব্যবহার করলে পরবর্তী কর্মসংস্থান দিয়ে যাচাই স্বাধীন কি?",
-      "a": "পুরোপুরি নয়। IVEEM ও ফল RAIS-এর আনুষ্ঠানিক কর্মসংস্থান ব্যবহার করে, যদিও বছর আলাদা। পরিমাপ সমস্যা যৌথ হতে পারে। অন্য উৎসের আয়, উৎপাদন বা রাজস্ব দিয়ে যাচাই সহায়ক।",
+      "a": "যাচাই ও সূচক উভয়েই RAIS ব্যবহার করে। কর্মসংস্থানের ক্ষতি হিসাব করতে শুরুর ও শেষ বছরের তুলনা করা হয়। শুরুর কর্মসংস্থান উপাদানগুলোর হিসাবেও ব্যবহৃত হয়, তাই পরিমাপের ত্রুটি অভিন্ন হতে পারে। ফলাফলের জন্য অন্য উৎস নিলে এই নির্ভরতা যাচাই করা যাবে।",
       "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 44"
     },
     "id": {
       "q": "Apakah validasi dengan pekerjaan selanjutnya independen jika indeks memakai RAIS yang sama?",
-      "a": "Tidak sepenuhnya. IVEEM dan hasil memakai pekerjaan formal RAIS, meski pada tahun berbeda. Masalah pengukuran bisa sama. Validasi dengan pendapatan, produksi atau penerimaan dari sumber lain bermanfaat.",
+      "a": "Validasi dan indeks sama-sama menggunakan RAIS. Kehilangan pekerjaan dihitung dengan membandingkan jumlah pekerjaan pada tahun awal dan akhir. Jumlah awal juga dipakai dalam komponen sehingga kesalahan pengukuran bisa sama. Sumber hasil lain dapat membantu menguji ketergantungan ini.",
       "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 44"
     },
     "ur": {
       "q": "ایک ہی RAIS استعمال ہو تو بعد کے روزگار سے توثیق آزاد ہے؟",
-      "a": "مکمل طور پر نہیں۔ IVEEM اور نتیجہ RAIS کا رسمی روزگار لیتے ہیں اگرچہ برس مختلف ہیں۔ پیمائشی مسائل مشترک ہو سکتے ہیں۔ دوسرے ذرائع کی آمدنی، پیداوار یا وصولی سے جانچ مفید ہوگی۔",
+      "a": "تصدیق اور اشاریہ دونوں RAIS استعمال کرتے ہیں۔ روزگار میں کمی کے لیے پہلے اور آخری سال کا موازنہ ہوتا ہے۔ ابتدائی روزگار اجزا کے حساب میں بھی شامل ہے، اس لیے پیمائش کی غلطیاں مشترک ہو سکتی ہیں۔ نتیجے کے لیے دوسرا ذریعہ اس انحصار کو جانچنے میں مدد دے گا۔",
       "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 44"
     }
   },
@@ -12169,52 +12169,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "B66": {
     "pt-PT": {
       "q": "Porque incluir a divisão 52 como sector exposto ao exterior?",
-      "a": "A divisão 52 inclui armazenagem e actividades auxiliares dos transportes, que podem estar ligadas às cadeias exportadoras. Nem todas as actividades desse grupo dependem do comércio externo; por isso, fizemos um teste retirando a divisão e o índice praticamente não mudou.",
+      "a": "A divisão 52 inclui armazenagem e atividades auxiliares dos transportes. Ao excluí-la da exposição setorial e normalizar novamente essa medida, a variação absoluta média do índice foi de cerca de 0,00056 pontos. Num caso atingiu 0,0427. A estabilidade global admite diferenças locais.",
       "source": "Guia de estudo da defesa do IVEEM (novembro de 2026), questão 66"
     },
     "en-US": {
       "q": "Why include division 52 as an externally exposed sector?",
-      "a": "Division 52 includes warehousing and transport support activities, which can be linked to export supply chains. Not all activities in this group depend on foreign trade; we therefore tested removing the division, and the index barely changed.",
+      "a": "Division 52 includes warehousing and transport support activities. Excluding it from sector exposure and normalizing that measure again changed the index by about 0.00056 points on average in absolute terms. One case reached 0.0427. Overall stability can mask local differences.",
       "source": "IVEEM thesis defense study guide (November 2026), question 66"
     },
     "es": {
       "q": "¿Por qué incluir la división 52 como sector expuesto al exterior?",
-      "a": "La división 52 incluye almacenamiento y actividades auxiliares del transporte, que pueden vincularse con cadenas exportadoras. No todas dependen del comercio exterior; por ello probamos excluir la división y el índice apenas cambió.",
+      "a": "La división 52 abarca almacenamiento y actividades auxiliares del transporte. Al excluirla de la exposición sectorial y volver a normalizar esa medida, el cambio absoluto medio del índice fue de unos 0,00056 puntos. Un caso alcanzó 0,0427. La estabilidad general admite diferencias locales.",
       "source": "Guía de estudio de la defensa de IVEEM (noviembre de 2026), pregunta 66"
     },
     "fr": {
       "q": "Pourquoi inclure la division 52 parmi les secteurs exposés à l’extérieur ?",
-      "a": "La division 52 comprend l’entreposage et les activités auxiliaires des transports, qui peuvent être liées aux chaînes d’exportation. Toutes ces activités ne dépendent pas du commerce extérieur ; nous avons donc testé le retrait de la division et l’indice a très peu changé.",
+      "a": "La division 52 comprend l’entreposage et les services auxiliaires des transports. Après son retrait de l’exposition sectorielle et une nouvelle normalisation de cette mesure, la variation absolue moyenne de l’indice était d’environ 0,00056 point. Un cas a atteint 0,0427. La stabilité globale peut masquer des écarts locaux.",
       "source": "Guide de préparation à la soutenance de l’IVEEM (novembre 2026), question 66"
     },
     "zh": {
       "q": "为何将第52类纳入对外暴露行业？",
-      "a": "第52类包括仓储和运输辅助活动，可能与出口供应链相关。并非该类所有活动都依赖对外贸易，因此我们进行了剔除该类的检验，指数几乎未变。",
+      "a": "第 52 大类包括仓储和运输辅助活动。从行业暴露度中剔除该类并重新归一化后，指数的平均绝对变化约为 0.00056 点，有一个案例达到 0.0427 点。总体稳定仍可能掩盖局部差异。",
       "source": "IVEEM论文答辩学习指南（2026年11月），问题66"
     },
     "hi": {
       "q": "प्रभाग 52 को बाहरी जोखिम-संपर्क वाले क्षेत्र के रूप में क्यों शामिल करें?",
-      "a": "प्रभाग 52 में भंडारण और परिवहन सहायक गतिविधियाँ हैं, जो निर्यात शृंखलाओं से जुड़ी हो सकती हैं। इस समूह की सभी गतिविधियाँ विदेशी व्यापार पर निर्भर नहीं हैं; इसलिए हमने प्रभाग को हटाकर परीक्षण किया और सूचकांक लगभग नहीं बदला।",
+      "a": "प्रभाग 52 में भंडारण और परिवहन की सहायक गतिविधियाँ आती हैं। इसे क्षेत्रीय जोखिम से हटाकर माप को फिर सामान्यीकृत करने पर सूचकांक में औसत निरपेक्ष बदलाव लगभग 0.00056 अंक था। एक मामले में यह 0.0427 तक पहुँचा। समग्र स्थिरता के बावजूद स्थानीय अंतर हो सकते हैं।",
       "source": "IVEEM शोध-प्रबंध प्रतिरक्षा अध्ययन मार्गदर्शिका (नवंबर 2026), प्रश्न 66"
     },
     "ar": {
       "q": "لماذا إدراج القسم 52 ضمن القطاعات المعرضة للخارج؟",
-      "a": "يشمل القسم 52 التخزين والأنشطة المساندة للنقل التي قد ترتبط بسلاسل التصدير. ليست كل أنشطة هذه المجموعة معتمدة على التجارة الخارجية؛ لذا اختبرنا استبعاد القسم ولم يتغير المؤشر إلا قليلاً جداً.",
+      "a": "يشمل القسم 52 التخزين والأنشطة المساندة للنقل. بعد استبعاده من التعرض القطاعي وإعادة تطبيع المقياس، بلغ متوسط التغير المطلق في المؤشر نحو 0.00056 نقطة. وفي حالة واحدة بلغ 0.0427. وقد يخفي الاستقرار العام فروقاً محلية.",
       "source": "دليل دراسة مناقشة IVEEM (نوفمبر 2026)، السؤال 66"
     },
     "bn": {
       "q": "বিভাগ 52-কে বাহ্যিকভাবে উন্মুক্ত খাত হিসেবে কেন অন্তর্ভুক্ত করা হয়েছে?",
-      "a": "বিভাগ 52-তে গুদামজাতকরণ ও পরিবহন সহায়ক কার্যক্রম রয়েছে, যা রপ্তানি সরবরাহ শৃঙ্খলের সঙ্গে যুক্ত হতে পারে। সব কার্যক্রম বৈদেশিক বাণিজ্যনির্ভর নয়; তাই বিভাগটি বাদ দিয়ে পরীক্ষা করেছি, সূচক প্রায় অপরিবর্তিত ছিল।",
+      "a": "বিভাগ 52-তে গুদামজাতকরণ ও পরিবহন সহায়ক কার্যক্রম রয়েছে। খাতভিত্তিক উন্মুক্ততা থেকে এটি বাদ দিয়ে আবার স্বাভাবিকীকরণ করলে সূচকের গড় পরম পরিবর্তন প্রায় 0.00056 পয়েন্ট হয়। একটি ক্ষেত্রে তা 0.0427 পর্যন্ত পৌঁছায়। সামগ্রিক স্থিতিশীলতার মধ্যেও স্থানীয় পার্থক্য থাকে।",
       "source": "IVEEM গবেষণাপত্র প্রতিরক্ষা অধ্যয়ন নির্দেশিকা (নভেম্বর 2026), প্রশ্ন 66"
     },
     "id": {
       "q": "Mengapa memasukkan divisi 52 sebagai sektor terpapar eksternal?",
-      "a": "Divisi 52 meliputi pergudangan dan kegiatan penunjang transportasi yang dapat terkait dengan rantai ekspor. Tidak semua aktivitas kelompok ini bergantung pada perdagangan luar negeri; kami menguji penghapusan divisi tersebut dan indeks nyaris tidak berubah.",
+      "a": "Divisi 52 mencakup pergudangan dan kegiatan penunjang transportasi. Setelah divisi ini dikeluarkan dari paparan sektoral dan ukuran itu dinormalisasi ulang, rata-rata perubahan absolut indeks sekitar 0,00056 poin. Satu kasus mencapai 0,0427. Kestabilan umum dapat menyembunyikan perbedaan lokal.",
       "source": "Panduan belajar ujian skripsi IVEEM (November 2026), pertanyaan 66"
     },
     "ur": {
       "q": "ڈویژن 52 کو بیرونی خطرات سے معرض شعبہ کیوں سمجھا گیا؟",
-      "a": "ڈویژن 52 میں گودام داری اور نقل و حمل کی معاون سرگرمیاں شامل ہیں جو برآمدی زنجیروں سے منسلک ہو سکتی ہیں۔ اس گروہ کی تمام سرگرمیاں بیرونی تجارت پر منحصر نہیں؛ لہذا ہم نے ڈویژن نکال کر جانچ کی اور اشاریہ تقریباً نہیں بدلا۔",
+      "a": "ڈویژن 52 میں گودام اور نقل و حمل کی معاون سرگرمیاں شامل ہیں۔ اسے شعبہ جاتی اثرپذیری سے نکال کر پیمانے کو دوبارہ معمول پر لانے سے اشاریے میں اوسط مطلق تبدیلی تقریباً 0.00056 پوائنٹ تھی۔ ایک معاملے میں یہ 0.0427 تک پہنچی۔ مجموعی استحکام کے باوجود مقامی فرق ہو سکتا ہے۔",
       "source": "IVEEM مقالے کے دفاع کا مطالعہ رہنما (نومبر 2026)، سوال 66"
     }
   },
@@ -13678,6 +13678,60 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
       "q": "ایک ہی حوالہ کئی مرتبہ کیوں آتا ہے؟",
       "a": "ایک کام تصور، طریقۂ اثر، طریقہ کار کے انتخاب اور حد جیسے مختلف پہلوؤں کی بنیاد ہو سکتا ہے۔ ہر حوالہ متعلقہ دعوے کی تائید کرے؛ تکرار تنہا نہ غلطی ثابت کرتی ہے نہ معیار۔",
       "source": "مقالے کے دفاع کے اضافی سوالات کا رہنما (اکتوبر 2026)، سوال 48"
+    }
+  }
+});
+Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
+  "M164": {
+    "pt-PT": {
+      "q": "Por que razão foi criado o IVEEM se já existem outros índices?",
+      "a": "O IVEEM foi criado para investigar o que pode tornar a economia de um município mais vulnerável a choques. Uma cidade pode ter bons indicadores de saúde e educação e depender de poucos setores para criar emprego. O IDHM e o IFDM ajudam a acompanhar o desenvolvimento. O IVEEM complementa essa leitura ao reunir concentração produtiva, fragilidade orçamental, baixa sofisticação setorial e exposição externa. Permite comparar municípios do Paraná e orientar a análise dessas fragilidades, sem prever crises.",
+      "objection": "A escolha depende da pergunta. Para estudar o desenvolvimento humano, o IDHM pode ser mais adequado. Não foi demonstrada uma superioridade geral do IVEEM."
+    },
+    "en-US": {
+      "q": "Why was IVEEM created when other indices already exist?",
+      "a": "IVEEM was created to study what can make a municipal economy vulnerable to shocks. A town can have good health and education outcomes while relying on just a few industries for jobs. IDHM and IFDM help track development. IVEEM complements them by combining production concentration, fiscal fragility, low sectoral sophistication and external exposure. This helps compare municipalities in Paraná and identify vulnerabilities worth investigating without predicting crises.",
+      "objection": "The choice depends on the question. IDHM may be better suited to studying human development. General superiority of IVEEM has not been demonstrated."
+    },
+    "es": {
+      "q": "¿Por qué se creó el IVEEM si ya existen otros índices?",
+      "a": "El IVEEM se creó para investigar qué puede hacer más vulnerable a la economía municipal ante un choque. Una ciudad puede tener buenos indicadores de salud y educación y depender de pocos sectores para generar empleo. El IDHM y el IFDM ayudan a seguir el desarrollo. El IVEEM complementa esa lectura al combinar concentración productiva, fragilidad fiscal, baja sofisticación sectorial y exposición externa. Permite comparar municipios de Paraná e identificar fragilidades para investigar, sin predecir crisis.",
+      "objection": "La elección depende de la pregunta. Para estudiar el desarrollo humano puede convenir el IDHM. No se ha demostrado una superioridad general del IVEEM."
+    },
+    "fr": {
+      "q": "Pourquoi avoir créé l’IVEEM alors que d’autres indices existent déjà ?",
+      "a": "L’IVEEM a été créé pour étudier ce qui peut rendre une économie municipale vulnérable aux chocs. Une ville peut avoir de bons résultats en santé et en éducation tout en dépendant de quelques secteurs pour l’emploi. L’IDHM et l’IFDM suivent le développement. L’IVEEM complète cette lecture en réunissant concentration productive, fragilité budgétaire, faible sophistication sectorielle et exposition extérieure. Il aide à comparer les communes du Paraná et à repérer les fragilités à étudier, sans prédire de crises.",
+      "objection": "Le choix dépend de la question. L’IDHM peut mieux convenir à l’étude du développement humain. Aucune supériorité générale de l’IVEEM n’a été démontrée."
+    },
+    "zh": {
+      "q": "已经有其他指数了，为什么还要创建 IVEEM？",
+      "a": "创建 IVEEM 是为了研究哪些因素可能使市镇经济更容易受到冲击。一座城市即使在医疗和教育方面表现良好，就业也可能依赖少数行业。IDHM 和 IFDM 有助于跟踪发展情况。IVEEM 从生产集中度、财政脆弱性、行业复杂程度偏低和对外暴露度四个方面补充分析，便于比较巴拉那州各市镇，找出值得进一步研究的薄弱环节，不能用来预测危机。",
+      "objection": "选择指标取决于研究问题。研究人类发展时，IDHM 可能更合适。没有证据表明 IVEEM 在所有方面都更优。"
+    },
+    "hi": {
+      "q": "दूसरे सूचकांक मौजूद हैं तो IVEEM क्यों बनाया गया?",
+      "a": "IVEEM यह जानने के लिए बनाया गया कि किन कारणों से नगरपालिका की अर्थव्यवस्था झटकों के प्रति संवेदनशील हो सकती है। स्वास्थ्य और शिक्षा में अच्छे नतीजों के बावजूद कोई शहर रोज़गार के लिए कुछ ही उद्योगों पर निर्भर हो सकता है। IDHM और IFDM विकास पर नज़र रखते हैं। IVEEM उत्पादन का संकेंद्रण, राजकोषीय कमज़ोरी, क्षेत्रों का कम परिष्कार और बाहरी प्रभावों के प्रति संवेदनशीलता जोड़ता है। इससे पराना की नगरपालिकाओं की तुलना और आगे की जाँच में मदद मिलती है। यह संकट का पूर्वानुमान नहीं लगाता।",
+      "objection": "चयन सवाल पर निर्भर है। मानव विकास के अध्ययन के लिए IDHM बेहतर हो सकता है। IVEEM की सार्वभौमिक श्रेष्ठता सिद्ध नहीं हुई है।"
+    },
+    "ar": {
+      "q": "لماذا أُنشئ IVEEM مع وجود مؤشرات أخرى؟",
+      "a": "أُنشئ IVEEM لدراسة ما قد يجعل اقتصاد البلدية أكثر عرضة للصدمات. قد تحقق مدينة نتائج جيدة في الصحة والتعليم وتعتمد في الوقت نفسه على قطاعات قليلة لتوفير الوظائف. يتابع IDHM وIFDM التنمية، ويكمّلهما IVEEM بالجمع بين تركز الإنتاج والهشاشة المالية وانخفاض التطور القطاعي والانكشاف الخارجي. يفيد ذلك في مقارنة بلديات بارانا وتحديد مواطن الضعف التي تستحق الدراسة من دون التنبؤ بالأزمات.",
+      "objection": "يعتمد الاختيار على السؤال. قد يكون IDHM أنسب لدراسة التنمية البشرية. لم يثبت تفوق عام لمؤشر IVEEM."
+    },
+    "bn": {
+      "q": "অন্য সূচক থাকতে IVEEM কেন তৈরি করা হয়েছিল?",
+      "a": "পৌর অর্থনীতিকে কোন বিষয়গুলো আঘাতের মুখে ঝুঁকিপূর্ণ করতে পারে তা জানতে IVEEM তৈরি করা হয়। স্বাস্থ্য ও শিক্ষায় ভালো ফল করেও একটি শহর কর্মসংস্থানের জন্য অল্প কয়েকটি খাতের ওপর নির্ভরশীল হতে পারে। IDHM ও IFDM উন্নয়ন পর্যবেক্ষণে সহায়তা করে। IVEEM এর সঙ্গে উৎপাদনের কেন্দ্রীভবন, রাজস্বের দুর্বলতা, খাতের স্বল্প পরিশীলন ও বাহ্যিক প্রভাবের মাত্রা যোগ করে। এতে পারানার পৌরসভাগুলোর তুলনা ও দুর্বলতা চিহ্নিত করা যায়। এটি সংকটের পূর্বাভাস দেয় না।",
+      "objection": "কোন সূচক উপযুক্ত তা প্রশ্নের ওপর নির্ভর করে। মানব উন্নয়নের জন্য IDHM বেশি উপযুক্ত হতে পারে। সব ক্ষেত্রে IVEEM শ্রেষ্ঠ বলে প্রমাণিত হয়নি।"
+    },
+    "id": {
+      "q": "Mengapa IVEEM dibuat jika sudah ada indeks lain?",
+      "a": "IVEEM dibuat untuk meneliti hal yang dapat membuat ekonomi daerah rentan terhadap guncangan. Sebuah kota dapat memiliki hasil kesehatan dan pendidikan yang baik tetapi bergantung pada sedikit sektor untuk lapangan kerja. IDHM dan IFDM membantu memantau pembangunan. IVEEM melengkapinya dengan menggabungkan konsentrasi produksi, kerapuhan fiskal, rendahnya kecanggihan sektoral dan paparan eksternal. Ini membantu membandingkan daerah di Paraná dan mengidentifikasi kerentanan untuk diteliti tanpa meramalkan krisis.",
+      "objection": "Pilihannya bergantung pada pertanyaan. IDHM mungkin lebih sesuai untuk meneliti pembangunan manusia. Keunggulan umum IVEEM belum dibuktikan."
+    },
+    "ur": {
+      "q": "دوسرے اشاریے موجود ہیں تو IVEEM کیوں بنایا گیا؟",
+      "a": "IVEEM اس لیے بنایا گیا کہ معلوم ہو کن عوامل سے مقامی معیشت کو جھٹکوں کا زیادہ خطرہ ہو سکتا ہے۔ صحت اور تعلیم میں اچھے نتائج کے باوجود شہر روزگار کے لیے چند شعبوں پر منحصر ہو سکتا ہے۔ IDHM اور IFDM ترقی پر نظر رکھتے ہیں۔ IVEEM پیداوار کے ارتکاز، مالی کمزوری، شعبوں کی کم تکنیکی نفاست اور بیرونی اثرپذیری کو یکجا کر کے اس تجزیے کی تکمیل کرتا ہے۔ اس سے پارانا کی بلدیات کا موازنہ اور مزید تحقیق کے لیے کمزوریوں کی نشاندہی ہو سکتی ہے۔ یہ بحران کی پیش گوئی نہیں کرتا۔",
+      "objection": "انتخاب سوال پر منحصر ہے۔ انسانی ترقی کے مطالعے کے لیے IDHM زیادہ موزوں ہو سکتا ہے۔ IVEEM کی عمومی برتری ثابت نہیں ہوئی۔"
     }
   }
 });
