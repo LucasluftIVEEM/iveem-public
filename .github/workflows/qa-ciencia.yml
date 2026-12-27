@@ -30,6 +30,7 @@ jobs:
       - name: Reexecutar verificações e cálculos com os insumos públicos
         run: |
           python qa/validar_painel.py --testar
+          python qa/validar_candidata.py --self-test
           python qa/verificar_receitas.py
           python qa/ciencia/validacao.py
           python qa/ciencia/tempo.py
