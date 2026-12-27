@@ -1,0 +1,19 @@
+OK /
+OK /consulta/
+OK /metodologia/
+OK /dados/
+OK /comparador/
+OK /boletim-semanal/
+OK /perguntas/
+OK /sobre/
+OK /contato/
+OK /privacidade/
+OK: navegação interna em uma única aba e botão Voltar.
+OK: cabeçalho 1101 {'noOverlap': True, 'leadingGap': 14, 'font': 15, 'labels': False}
+OK: cabeçalho 1164 {'noOverlap': True, 'leadingGap': 14, 'font': 15, 'labels': False}
+OK: cabeçalho 1280 {'noOverlap': True, 'leadingGap': 14, 'font': 15, 'labels': False}
+OK: cabeçalho 1366 {'noOverlap': True, 'leadingGap': 14, 'font': 15, 'labels': False}
+OK: cabeçalho 1400 {'noOverlap': True, 'leadingGap': 14, 'font': 16, 'labels': False}
+OK: cabeçalho 1440 {'noOverlap': True, 'leadingGap': 14, 'font': 16, 'labels': False}
+OK: cabeçalho 1920 {'noOverlap': True, 'leadingGap': 28, 'font': 16, 'labels': True}
+OK: integridade, sintaxe, 10 rotas, Marie, mapa, gráficos, comparador, CSV, FAQ, tema e navegação móvel.

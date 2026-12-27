@@ -1,0 +1,47 @@
+[
+  {
+    "id": 52157296702,
+    "name": "Marie — testes de internacionalização local",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52157296702",
+    "head_sha": "32f16314c53208163cfca64bee43fa539f299c34",
+    "updated_at": "2026-12-27T19:08:30Z"
+  },
+  {
+    "id": 52157296668,
+    "name": "IndexNow — atualização do portal",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52157296668",
+    "head_sha": "32f16314c53208163cfca64bee43fa539f299c34",
+    "updated_at": "2026-12-27T19:08:39Z"
+  },
+  {
+    "id": 52157296653,
+    "name": "QA científico e navegador",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52157296653",
+    "head_sha": "32f16314c53208163cfca64bee43fa539f299c34",
+    "updated_at": "2026-12-27T19:11:15Z"
+  },
+  {
+    "id": 52157296665,
+    "name": "QA do portal multipágina",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52157296665",
+    "head_sha": "32f16314c53208163cfca64bee43fa539f299c34",
+    "updated_at": "2026-12-27T19:13:11Z"
+  },
+  {
+    "id": 52157295238,
+    "name": "pages build and deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52157295238",
+    "head_sha": "32f16314c53208163cfca64bee43fa539f299c34",
+    "updated_at": "2026-12-27T19:08:23Z"
+  }
+]
