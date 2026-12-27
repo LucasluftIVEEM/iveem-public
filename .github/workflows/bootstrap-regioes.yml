@@ -1,0 +1,44 @@
+name: Conferência pública dos agrupamentos IBGE
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/bootstrap-regioes.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regioes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verificar os 399 municípios e 39/29 grupos
+        run: |
+          python - <<'PY'
+          import json, hashlib, urllib.request
+          from pathlib import Path
+          url = "https://servicodados.ibge.gov.br/api/v1/localidades/estados/41/municipios"
+          with urllib.request.urlopen(url, timeout=60) as response:
+              raw = response.read()
+          rows = sorted(json.loads(raw), key=lambda r:r["id"])
+          cities = [str(r["id"]) for r in rows]
+          public = sorted({r[0] for r in json.loads(Path("data/iveem.json").read_bytes())})
+          assert cities == public and len(cities)==399
+          codes = [[r["microrregiao"]["id"],r["regiao-imediata"]["id"]] for r in rows]
+          assert len({r[0] for r in codes})==39 and len({r[1] for r in codes})==29
+          print("SHA256 resposta IBGE:",hashlib.sha256(raw).hexdigest())
+          print("SHA256 ordem códigos:",hashlib.sha256(",".join(cities).encode()).hexdigest())
+          print("MICRO:",",".join(str(r[0]) for r in codes))
+          print("IMEDIATA:",",".join(str(r[1]) for r in codes))
+          Path("/tmp/iveem-regioes.json").write_text(json.dumps([{"id":int(c),"microrregiao":{"id":x},"regiao-imediata":{"id":y}} for c,(x,y) in zip(cities,codes)],separators=(",",":"))+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agrupamentos-publicos-ibge
+          path: /tmp/iveem-regioes.json
