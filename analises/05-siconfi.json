@@ -1,0 +1,1033 @@
+{
+  "api": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/",
+  "registros": 52,
+  "lacunas": {
+    "RREO_sem_linhas": 46,
+    "DCA_sem_par": 4,
+    "DCA_sem_RT": 1,
+    "RREO_sem_RT": 1
+  },
+  "calculos": {
+    "direta": 47,
+    "rreo": 3,
+    "tce": 2
+  },
+  "verificacoes": [
+    {
+      "ibge": "4102208",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 135,
+          "sha256": "c834546c886afaa4144df3052007a16db2d281df620340f5bb87b04d297305a7"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "6fb7668680e4f9fe465f01a9e25c311a416a012648c132d901b794d698f760a0"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "bb627ab9cfe01fc25689b677abbab98704a26efdf7e78a1fa7e0092e0ad2b9bb"
+        }
+      }
+    },
+    {
+      "ibge": "4102752",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 92,
+          "sha256": "9cc3f4dbb2595ddbdf3545480180830ad7a7f3602138921a100aeb21731a6677"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "907f1f6d0074f858b39f7f72d78aad3e0fdfcd3f045eb2d55249769ff921a068"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "a8047f1135a355f78569bfb0d1d11be0e0bbb285c5295b4939e608fd8910d5f7"
+        }
+      }
+    },
+    {
+      "ibge": "4102752",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 98,
+          "sha256": "41ca5ef7ce93a281391f50bd6ff84efc250ccc16e5d08ed0259e6e5f57ab6b01"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "948c60a7d73e5ccd7cb2843c9c86f21f562234b553afd0e449c34f086b51c95c"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "3500442fa90f07dacc7bc0eb2bb84e67bd81f643113afe8bdc4084b7b5139083"
+        }
+      }
+    },
+    {
+      "ibge": "4102752",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 102,
+          "sha256": "61d8784882ca0ed4164eb6c84985080c779d903cfb11f42ecf7949fa649051b3"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "a10c085d59a81f7952615a2ec8fbbe0cea0ab234031a22a6dd31ab2a6bac2d56"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "6cca1f288d0e649c8ebeb45c432b3e2cedde0f2c7e37c65a556f22ebafa8e7ec"
+        }
+      }
+    },
+    {
+      "ibge": "4102802",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 113,
+          "sha256": "18fbebf81cb44d7dc526f941c9ea234519405083aed98d678046717cf3027845"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "88971a54fe8ad2deab8c212877af155b149d3ab89a663f1d0f03a4b62b6f940a"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "845168571e47778da797d7480a11dd07b4c57ce3932ee31cbfb99b19ba683f7d"
+        }
+      }
+    },
+    {
+      "ibge": "4104709",
+      "ano": 2022,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 152,
+          "sha256": "5dd21d258a53376e86609cd707786a816ae0bb43236eea58f4b7a4dff64ca206"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "a0b38a091429c2f37387da65acd7056bce7e2bcc0c13e981696d21d88128c839"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "3b12cbd93d91e6e77a7a465e095c8dd80f85e93e92f3ac2a0ceca763824f606e"
+        }
+      }
+    },
+    {
+      "ibge": "4104808",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 191,
+          "sha256": "b81b9fc718674b16ca4f84e08829ed814a265c0a518d97273fc5aa08f98ffc68"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "7c4c6f809953aeced7edfe3e248245c7564a7ef8576b6db885fab4e349c4cd7b"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "eb9a3701ebf8532e35506d81ffb428fdea10006758f7f07004844fa8a52303ee"
+        }
+      }
+    },
+    {
+      "ibge": "4106001",
+      "ano": 2016,
+      "lacuna": "DCA_sem_par",
+      "calculo": "rreo",
+      "fontes": {
+        "dca": {
+          "linhas": 0,
+          "sha256": "6e59304fd82f9b9340784fa7d2731ac59e7a38e8f4b11546e890a6c3e8592976"
+        },
+        "rreo": {
+          "linhas": 291,
+          "sha256": "b6ad224398429f92194e5804ef5afbdd3853b3f18883bfa6c1fa7a596a848b43"
+        }
+      }
+    },
+    {
+      "ibge": "4107009",
+      "ano": 2015,
+      "lacuna": "DCA_sem_RT",
+      "calculo": "rreo",
+      "fontes": {
+        "dca": {
+          "linhas": 80,
+          "sha256": "771816daccb60ad178ba0b3392c9164b2de5311dadc5352b9cffc631b7f33937"
+        },
+        "rreos": {
+          "linhas": 301,
+          "sha256": "ec9ad3abd100764263cdc6dbac1ff50fef1598ce94319959ecbadfa3ac205a06"
+        }
+      }
+    },
+    {
+      "ibge": "4107108",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 136,
+          "sha256": "170747bdee3c2851dc933ebfabcdd4b449fb05ffb594f669b15f7b694e331607"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "6b5b5543bf14cf791079d75635f1727e4eb029697d780e3b506b3ffdc2297418"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "b086c1e5d91dda6314311b71f294f28fc98ad7ee097f3828f280affacc8c2362"
+        }
+      }
+    },
+    {
+      "ibge": "4107108",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 150,
+          "sha256": "2c80e67f67e2650f87e0ed883621d67f00267a59ae324886bb1852984265f92d"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "d2f39c827944a746f0fc7aed63024fbe0d5f5beff5d7dfd9edf064f7ec7afda2"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "d7e85bd920c2358d5c3845fc919673ae10e2b24cd76e03acb49b10f62a3332a8"
+        }
+      }
+    },
+    {
+      "ibge": "4108551",
+      "ano": 2019,
+      "lacuna": "DCA_sem_par",
+      "calculo": "tce",
+      "fontes": {
+        "dca": {
+          "linhas": 0,
+          "sha256": "8e4d699c6fc3c75d1323f377ba727e070d0d2d996d54340babe984482e195949"
+        },
+        "rreos": {
+          "linhas": 370,
+          "sha256": "bc874fc86978819c88a51832dc39a1bb0761ddbe5219965927e2a4ccd5a249b0"
+        }
+      }
+    },
+    {
+      "ibge": "4108908",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 82,
+          "sha256": "68df526381320a10fe31daee94fe5f88f40e4c544786d5381902c1f8a2ce7d2f"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "b7113a334686f1a7f1df6d2c9ea69931c0d73ddfb1f26fa220b0b5f3d7c3bdbf"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "54b0999b7fcfccecaeff328faf8136f6cb15431f9800c1cc070220742d0dd107"
+        }
+      }
+    },
+    {
+      "ibge": "4109500",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 84,
+          "sha256": "7843365476269564f33e9f62ec6d682ce35e43adc2031e48457a664102df54d7"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "db3086b1c227e3b62fe76ae0182506b899fbdb69af749db456c046204a2ee81c"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "f855b4b6a9458c90f50ebe708dbd4128f34b1d505565c8d02c1c26884e8fc265"
+        }
+      }
+    },
+    {
+      "ibge": "4109500",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 92,
+          "sha256": "7a0ae06805964b139c6929fd7d3799adc7dd54b0ff51d2f8d7df11b538c860d0"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "95b7d24612189c8bdc0982f23d81dc5c741a29477587b49b18373e6da711d4a1"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "e07dac3784f4b0a236bea43e7bfb6f13388a430cffccc6adf44221c6f7b9d5f6"
+        }
+      }
+    },
+    {
+      "ibge": "4110300",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 115,
+          "sha256": "be6eb2640e1ea6e3b5fc4037380a7fb77fde568ceabd5c6068270a6619bd1008"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "2879358c9db156440b18866bf50fa4838c426f21c90886e42f4c765a7afe00b4"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "5a752923770a6bb5e4d08983b5feb956e915c2e666fb4aa099a38a1a03f3ee0c"
+        }
+      }
+    },
+    {
+      "ibge": "4110300",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 75,
+          "sha256": "b9496accec07eb8d1c07da3f3566b608788a4df8a371b86f18d4905fe9b77bcb"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "ee2300d7157aa226ecd9d0886c435be51362f8defa3254af1a60157acb4b2daf"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "0ed3d4ed86bcdac49ea05caf19ec0e278a13438026094769a6422c35fedfa9cb"
+        }
+      }
+    },
+    {
+      "ibge": "4110607",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 159,
+          "sha256": "94f1974dc3b58b580db3e56a10814fd5803349fbf56d22025b5effb2f0abaa24"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "6cb4d95499df375f6f2bf81b3f8040386229b9fdbff6f705007193f4ad97cc0b"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "d163d6ec1b0e3cf6e10851e0f0a211e2958ea450cf92606ef7ba6d8ff8e3ba94"
+        }
+      }
+    },
+    {
+      "ibge": "4110607",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 177,
+          "sha256": "f0986fc64828abc72a2dab3c96e221b505719f2b6ce2ff65c70808d525a12879"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "0f49779aeb32368c93541b7e811d6758df15be16bc189154045ce605b846047b"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "8b59bf55930a59614f011d0b1ba600f6bb4728fc8b1c540d6110615a3619af70"
+        }
+      }
+    },
+    {
+      "ibge": "4111902",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 126,
+          "sha256": "d8007f7307dcaf622eaacfd9a2580de944f4e4e2ca4bb5d8a9d1abfde1bbeac3"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "33d3937a610ee5afafee6e60bb501f59cfe27a5a92562453e77cb514201e8593"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "17ad65161b5fa3260d6d3821f43797f276b1be50ddd1c08f56357bbf403acae6"
+        }
+      }
+    },
+    {
+      "ibge": "4111902",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 128,
+          "sha256": "5ce255ae2f2612fd484bf3c499e991ec14559a3893285231f4f6482c70ff917e"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "71d01d9bd29786eb9b60cd287218e10c07e0c0118c8f6adc45751b11df976ab5"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "16acfa5c788aa236c53c3c67a804e92089b6e4d1c2e3c76be5973c365115810e"
+        }
+      }
+    },
+    {
+      "ibge": "4111902",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 132,
+          "sha256": "7a0268896ad8f16eed21c42b5b8d0a2b8d7a9b7596f2f62d002103c4bc03ec51"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "f3b43eceb3cf2f7ba9a93f9c4d589444a4df9c60ec8a624bdd2832fbd6fe7ba5"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "51954d6b592fb9acdd3e1c01c089e7ad2dd133f1717171f278a13e096dde34d7"
+        }
+      }
+    },
+    {
+      "ibge": "4112108",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 147,
+          "sha256": "1e3b39174524dcdd3c23bede10a27af35b2205d03a57f70da98661f113f21f1b"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "01bdf359885bc11f5104ed2e9dbe5b45ea72ebd14160411cdf5fe0d30abac12c"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "844a43b6e57220de32085656f0ba424aec49ee8e5f29e7deb04e3374183ca3cf"
+        }
+      }
+    },
+    {
+      "ibge": "4112108",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 157,
+          "sha256": "ef00ddb9f6602f0b18c0572cac85b9be113e735e8ec19faa3cbef6098ffc1392"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "37acf273a29d36dca3801831e1e7cecb199cba0a99dd867ed3c78f0514a03c4d"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "554495a8c74346afb27366bf480c013a12e6cdff65699370dea831a14418b80e"
+        }
+      }
+    },
+    {
+      "ibge": "4112702",
+      "ano": 2016,
+      "lacuna": "DCA_sem_par",
+      "calculo": "rreo",
+      "fontes": {
+        "dca": {
+          "linhas": 0,
+          "sha256": "67fea71621a4c333cffb9ef0e7b5942ab6db6faabc68956c8d9b1533a0000de0"
+        },
+        "rreo": {
+          "linhas": 321,
+          "sha256": "bcdd3b774675ed700aa7d692cbfc184d3fe17c6df135e77dfe3287f688bc1254"
+        }
+      }
+    },
+    {
+      "ibge": "4112900",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 92,
+          "sha256": "01af7c50c5dbbb54b77e99f9e137b5a701cbc1d3518f2af9414ba79277b62aa5"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "8709e2fd5cffba8fa286a0ad28997e5b31e6958a2f4d1b2e6647ac0fdebf9c07"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "1e596c9f257db79c256bb499b80a8e473e527965cfa0b85c142bf8cbd1d5402d"
+        }
+      }
+    },
+    {
+      "ibge": "4112900",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 101,
+          "sha256": "b4f4a8eff08f9e0ce5a65c8f827e6f51c277718da8f42a0cb90ba5624db9e98e"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "0ca6aa66321869b34ef0ae18533985a6c6d4c6c92ce2d6c636d8fa898bab9087"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "16552b49e3a7ad39c6be9b908f5fed9c34a88ac0af8f9a620af0b7b19b233555"
+        }
+      }
+    },
+    {
+      "ibge": "4112900",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 94,
+          "sha256": "d3cd8eb28e10a13af7d6aa2621b4d4bc74d75a574e0033d9895cb07ebc5dde05"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "b199e53b189d59d2e4ae44e9750696f9dab39348c450990d360e19d5e35aa399"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "bcbc8e5f74a99988e7bccee15b3ee4684957fd61c42a51b86b67fc84d4e776f0"
+        }
+      }
+    },
+    {
+      "ibge": "4116406",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 77,
+          "sha256": "2465f4f1c907b05f87742f3feeb185af9b036b7f9b11cff593d1a4736cc24ed0"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "5668a90be9937ddc52ed50d10554efae97004fd173b88fc3e8112c46c46faab8"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "b3e84e26d8e6743d019bb7c233f8f3c26c6eeb8edfeafa598ee85a013b413f5f"
+        }
+      }
+    },
+    {
+      "ibge": "4117503",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 116,
+          "sha256": "956cfbae0261aa8fa5bbd06bd5ab265d954eb3100ff2491efaa9ff7bd4d5ed45"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "1d6f3a37dbfc78b426d2b25fd426a02640b14e7246b426e2a21ed30bca0c8e39"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "efeddc1775e9fefc861153190b76602f6a73d927baa53203595a51f2aa2543ff"
+        }
+      }
+    },
+    {
+      "ibge": "4117503",
+      "ano": 2023,
+      "lacuna": "RREO_sem_RT",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 147,
+          "sha256": "717f9241843d0e5436b0ec3100bccf4b2ac0154b944dfad1de4c6e337b79b07e"
+        },
+        "rreo": {
+          "linhas": 193,
+          "sha256": "550a6743124184cb5b2d0e0cf466b59afe317e594ba9459238286b3d6852035c"
+        }
+      }
+    },
+    {
+      "ibge": "4118105",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 140,
+          "sha256": "70488ad5116b47d3d05e16904f979c11113ad13a3626d573f3ffbc6f3a2fb13c"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "6e62ad92ff0dd219047fed780c796587457405a3c6e6ecf828bedc64df7738ea"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "a414ca885d78f95a1a2cccefd581136903605e79b7a4c9671589403a4dfb58fc"
+        }
+      }
+    },
+    {
+      "ibge": "4118105",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 75,
+          "sha256": "e454a7255aad6622383ed9c533a36e0bd54c423871afb1027c71ed71071b70a6"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "95a771b8829413f768e515357eecba0431d0e503d9708cae19910559549c2800"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "c293debe41c65fe9b1842dddad03eff2afaae3a35676050f6d35e5e05b3295f3"
+        }
+      }
+    },
+    {
+      "ibge": "4118808",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 148,
+          "sha256": "e926a60f2c85bdfdb778029f5c577a1bccd841f12d15075a7d3158ef73044e0e"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "ef0e868690eecae9ba2d881a1b560c38c1283c1cc50b28aa51a24516173264b6"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "fcf4736d2e931015c056be081ae43fb095a3deacc20e20b46cb85a75f96579d4"
+        }
+      }
+    },
+    {
+      "ibge": "4118808",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 156,
+          "sha256": "aa718113484229375f33d47a608395a4d10385ca6fe25587478928a06389ce68"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "bb220fb9618ca3152e37a3d319cc432d3d0b47ad184896dfd170dd530749e320"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "63aad74d29bdcfc271c32ff5291c2cc65538544ceb72d54b0541e7657ab68e86"
+        }
+      }
+    },
+    {
+      "ibge": "4119400",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 119,
+          "sha256": "0934627823877bc64fbe0dc422dcad3fd8c0fe7ea623023347cf6197b3dc93ef"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "f715b67c99ecc4ce1aab59c1f5105d40ef6e0e6cfafaaa1dc62b6bb0fce41cd5"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "19adf808f83dfad0f6eda01fa72e7f71acda69ead2270b0f29d978092ef9b795"
+        }
+      }
+    },
+    {
+      "ibge": "4120408",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 113,
+          "sha256": "049810e2c6e48e82e1acb34ca0981f753c0832b22234986b25a83f9e7228a564"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "fc03b626666c3ba82f780e07fa9f7854b848da7193fd0ad4a17cab3228938ade"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "7c36b429a053eebe22babeba52cd57e046e6b6b44439c30b86f2b45dc6b713fc"
+        }
+      }
+    },
+    {
+      "ibge": "4120408",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 102,
+          "sha256": "27a1f3468c9d68892042c6ff1530ec50e641af8f4ffd31d0666bee974024ec8c"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "460bb1310f71a248f069dc314206a6ef9b7ac0f4e42f509bcf5ea801321c9165"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "abc057432a309311c93477fcc006e6279622caa4fa073df63d2e15d228f56b20"
+        }
+      }
+    },
+    {
+      "ibge": "4121307",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 90,
+          "sha256": "21a4a737f9254de9bbd6d61eaf658c251d636ce7b7a5f6323b96255b001333b6"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "0c18c91f9645fa4e92b446fbb5d898b604c324e8abac280da0e6940b205ceadf"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "d7f7052e334dabd7aa6daeba0b1740f0eabe7e7f67aceada9718e2a81f3d7c11"
+        }
+      }
+    },
+    {
+      "ibge": "4122800",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 100,
+          "sha256": "4b092e3bc1a889085a5ca9a115ee2c445471c2e2c3c665a6abc8dde2d8992033"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "57ccb39544db62895bc09504adc6aca4a15ad62336d1dff6ce48d00db928d168"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "0492cdc3d4b3267cb3e87694039dbbe7aad5bc4008dead65335d35b14401bd22"
+        }
+      }
+    },
+    {
+      "ibge": "4122800",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 106,
+          "sha256": "ae542419972857b83bf8f6fac23e2c3dac8f108251abc57ad0ec1a2273964e08"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "b8628d2b22c0adc1d14ad0c20b16cedfba4be31f016ee38e92b0c67b824aba45"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "cf53e741ead451cb94ca5ced80ad2caf01651add8be1cfb64b74cb125f3da109"
+        }
+      }
+    },
+    {
+      "ibge": "4123204",
+      "ano": 2015,
+      "lacuna": "DCA_sem_par",
+      "calculo": "tce",
+      "fontes": {
+        "dca": {
+          "linhas": 0,
+          "sha256": "48043927f5396744193efc19ef10f09d2b776ec9b31f6c0cbdeda602c3f2ed22"
+        },
+        "rreos": {
+          "linhas": 254,
+          "sha256": "55b5c63eb3d8b1c1baf2b6076137e6d47ff658b36579e4f69362918ef2388236"
+        }
+      }
+    },
+    {
+      "ibge": "4123402",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 164,
+          "sha256": "35575f846e8a5a606a76ae3aabf3b48864d34c841eb8a8f7a4a32c0539317e1b"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "e01ac8a41dc8701a17694a9c9044da822d99b629d4f7fb731afc4801fe24e2ec"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "2a4618bf94479c6e5d0f8e6974d5ae5921879dd151399d28fdbf5dd4d7c44d56"
+        }
+      }
+    },
+    {
+      "ibge": "4124004",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 110,
+          "sha256": "58109c276e9a8c044b873d2294068307daa1ff1e583866681b690d07fbee75dd"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "28ce8fe07ed07500bd796a4572d7dfb44aeeffb0acf9398040c2a0e194dcc6e1"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "7cac7a2b6f7eda1a84ecc888a546b2ad665c710c0cd1cd9c911a2e896650e94a"
+        }
+      }
+    },
+    {
+      "ibge": "4124202",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 91,
+          "sha256": "273aeb33ec5e4248e1543081834a65bf0c353fc9d95a4fe738d38bd0a2a52fcb"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "d19ec42e4411bb9e7a5a72d5c9d21c5a20329547a44ed8b2ea443b04f4661878"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "6509e65006f9783569698b12d93c2e8972c50d715fd622918a6b75df9a990805"
+        }
+      }
+    },
+    {
+      "ibge": "4124202",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 93,
+          "sha256": "6c49391b93571d8374d16719e5b39a9b46349130ea26be8fe86ce381ed985281"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "4113923222855fea2c7630c752c53876dc375fcbd437a2b4ebcffeccf663b534"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "1e681f9a697b5dbfb6becbdca22dfc876adbaf61520ccb16f7d64009289a8849"
+        }
+      }
+    },
+    {
+      "ibge": "4124202",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 79,
+          "sha256": "7e2f7523f3f3621197983a0b75a5bed2a1d07fec0b2486b17dd5d9ae2d162598"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "e49a5aa0d50b9a1b3a378c0b0c81bc8293f8704a3581981f611e562e8fdd5725"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "49da2420b9cce1f26422f38f85e0c7f1583b43f1ba87139980e1f2f92f39258b"
+        }
+      }
+    },
+    {
+      "ibge": "4124202",
+      "ano": 2018,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 102,
+          "sha256": "50d97221a177e7fdd8f6a45ad4c4fbacb1772597c85db5d5739fc9f96aea5118"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "d048b7875591a0cce43cb318e603fe9341e3ab6e857e497b6f2dd80884f883e5"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "bb1c7bce9163546082f6aaab506eed2e2106dfb06654e4911aed667f3188ff99"
+        }
+      }
+    },
+    {
+      "ibge": "4124905",
+      "ano": 2015,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 94,
+          "sha256": "1f6dac976b70a94abb80c982dbd0f60a5d715198f1383b46a13255bd8e5361c3"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "0b5c476ac2cb20aabeca29b063e74bf6346f14b53f617b0aa906b25c78096675"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "eddd092c098bd49e88f2deffe235540fc79255d4721a72673e98a38119caec57"
+        }
+      }
+    },
+    {
+      "ibge": "4124905",
+      "ano": 2016,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 101,
+          "sha256": "422435e69f36926decea04a81cd4d5c035f7e2b5fa7bbe11d1083b83fc343d9a"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "447bb173504a1dcee3799c59acfb9f9eae90ad45ca52a02956a2a369e514f823"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "0d1091560322ace80a5736c9dd3e4c715302179272d277bca362b0b6df58f34a"
+        }
+      }
+    },
+    {
+      "ibge": "4124905",
+      "ano": 2017,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 62,
+          "sha256": "b031f08c5ac86890394501862dcdabfab2f9754758abd8bf9e2fe2cf53700325"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "690a69a25ecc61080346453da00b0d329e35819653cb174767b1b9fa5885123c"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "1e3542c374831c17125b38b0f7ce97e0c37689b936b5a3b9c161c1c9d94b545d"
+        }
+      }
+    },
+    {
+      "ibge": "4128302",
+      "ano": 2018,
+      "lacuna": "RREO_sem_linhas",
+      "calculo": "direta",
+      "fontes": {
+        "dca": {
+          "linhas": 104,
+          "sha256": "e50fc56103398dfbf6006f9a232408fd98c3427d3e06bc15162b57afb2d21e27"
+        },
+        "rreo": {
+          "linhas": 0,
+          "sha256": "dbd2de5e539ee280d5d9a0af22c6f57a74c418256898c01afc3312e8cf39d548"
+        },
+        "rreos": {
+          "linhas": 0,
+          "sha256": "6fee033220a3742e9984f7f78f239490bae9f9b8c8f4aa47475a8118c8c18a71"
+        }
+      }
+    }
+  ]
+}

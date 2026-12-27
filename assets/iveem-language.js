@@ -91,6 +91,7 @@ function nativeText(raw,locale,depth=0){
  if(depth>6||!raw||!/[a-zÀ-ÿ]/i.test(raw))return null;
  const key=raw.trim(),hit=window.IVEEM_NATIVE_I18N?.[key],english=locale==="en-US"||locale==="en-GB";
  let value=english?hit?.[0]:locale==="pt-PT"?hit?.[1]:window.IVEEM_NATIVE_EXTRA?.[key]?.[locale];
+ if(value===undefined && window.IVEEM_RESEARCH_TEXT)value=window.IVEEM_RESEARCH_TEXT(key,locale);
  if(value===undefined){
   for(const [regex,pattern,template,kind] of patterns){
    const m=key.match(regex);if(!m)continue;

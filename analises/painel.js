@@ -34,7 +34,7 @@
    })]);
    return {raw,release:JSON.parse(release),cities,proof:JSON.parse(proof),review:JSON.parse(review),matrix,answers:Object.fromEntries(langs)};
  }
- const answerIDs=["M164","M041","M078","M080","B44","B66"];
+ const answerIDs=["M164","M041","M078","M080","B44","B66","A40","B45","A41"];
  const languageList=[["pt-BR","Português · Brasil"],["pt-PT","Português · Portugal"],["en-US","English · US"],["en-GB","English · UK"],["es","Español"],["fr","Français"],["zh","中文"],["hi","हिन्दी"],["ar","العربية"],["bn","বাংলা"],["id","Bahasa Indonesia"],["ur","اردو"]];
  const {raw,release,cities,proof,review,matrix,answers,contas}=await read();
  const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(raw))),b=>b.toString(16).padStart(2,"0")).join("");
@@ -75,7 +75,7 @@
    });
    return svg+'</svg><div class="chart-label">'+lines.map(([n],i)=>'<span class="key '+(i?'alt':'')+'">'+safe(n)+'</span>').join("")+'</div>';
  }
- put("checks",table("Testes de reprodução",["Comparação","Pares","Nulos divergentes","Fora do limite","Erro máximo"],Object.entries(proof.comparacoes).map(([k,r])=>[k.replaceAll("_"," "),num(r.pares),r.ausencias_divergentes,r.acima_tolerancia,r.erro_maximo.toExponential(2).replace(".",",")])));
+ put("checks",table("Testes de reprodução",["Comparação","Pares","Nulos divergentes","Fora do limite","Erro máximo"],Object.entries(proof.comparacoes).map(([k,r])=>[k,num(r.pares),r.ausencias_divergentes,r.acima_tolerancia,r.erro_maximo.toExponential(2).replace(".",",")])));
  const odds=proof.tabela_15;
  put("logit",table("Associações históricas",["Perda","Eventos","Sem porte","Com porte"],[0,5,10].map(k=>{
    const a=odds.filter(r=>r.limiar===k);
@@ -109,6 +109,7 @@
    const q=$("question").value.trim(),locale=$("answer-language").value;
    const [id,question,answer]=answers[locale].find(a=>a[0]==="M164");
    const matches=window.IVEEM_MARIE_PURPOSE(q,locale)||q===question;
+   $("reply").translate=!matches;
    $("reply").lang=matches?locale:"pt-BR";$("reply").dir="auto";
    put("reply",matches?note(answer):note("O teste abrange somente a criação do índice. Experimente perguntar por que criar um novo índice se já existe o IDHM.",true));
  };
@@ -166,13 +167,41 @@
  for(const k of ["Paranaguá/2007","Pinhais/2007","Inajá/2008","Colombo/2009","Pato Branco/2012"])notesByCity[k]="Valor FINBRA original rejeitado. A confirmação contábil independente permanece pendente.";
  function fiscalNotes(r){
    const list=r[7].filter(k=>/^(FF_|A03_|A06_|CLASSIFICACAO_)/.test(k)).map(k=>flags[k]);
+   if(r[7].includes("A03_DOCUMENTACAO_INCOMPLETA")){
+     const [code,year]=r;
+     list.push(code==="4117503" && year===2023?"Falta a receita tributária no RREO. A FF usa a DCA.":
+       r[7].includes("FF_RECUPERADA")||r[7].includes("FF_AJUSTADA")?"A DCA não contém o par de contas necessário à conferência. Consulte o tratamento da FF.":"O RREO não trouxe linhas nas duas modalidades consultadas. A FF usa a DCA.");
+   }
    if(r[7].includes("FF_AJUSTADA"))list.push("O uso de mediana no ajuste do RREO não demonstra equivalência contábil.");
    const extra=notesByCity[names.get(r[0])+"/"+r[1]];
    if(extra)list.push(extra);
    return list;
  }
  const renderLedger=await contasMunicipais({$,put,note,table,fmt,num,safe,opt,csv,signed,names,row,rows,M,filename,contas});
+ function renderThresholds(c,y){
+   const button=$("thresholds-csv");
+   button.hidden=true;button.onclick=null;
+   if(y<2015){
+     put("thresholds-output",note("Simulações fiscais disponíveis de 2015 a 2023."));
+     return;
+   }
+   const {limiares,alteracoes}=window.IVEEM_LIMIARES;
+   const base=row(c,y)[3],alternatives=alteracoes[c+"/"+y];
+   const results=limiares.map((t,i)=>{
+     const adjusted=alternatives?.[i]??base,diff=adjusted-base;
+     return [t,adjusted,diff,diff/4];
+   });
+   const labels=["Limiar","FF no cenário","Mudança na FF","Mudança no IVEEM"];
+   put("thresholds-output",table("Quanto o critério fiscal altera o resultado?",labels,
+     results.map(([t,f,d,id])=>[fmt(t,2),fmt(f,6),signed(d),signed(id)]))+
+     (alternatives?"":note("A FF é igual nos cinco cenários deste município e ano.")));
+   button.hidden=false;
+   button.onclick=()=>csv("IVEEM-limiares-"+c+"-"+y,
+      ["versao","codigo_ibge","municipio","ano","limiar","ff_cenario","mudanca_ff","mudanca_iveem"],
+      results.map(r=>[filename,c,names.get(c),y,...r]));
+ }
  function fiscal(c,y){
+   renderThresholds(c,y);
    renderLedger(c,y);
    const all=years.map(year=>M.fiscal(rows,c,year)),v=all[y-2006];
    const notes=fiscalNotes(row(c,y));
@@ -184,7 +213,7 @@
     ["Variação em um ano",signed(v.annual),v.annual===null?"Início da série":"FF de "+y+" menos "+(y-1)]
    ]));
    put("fiscal-chart",chart([[names.get(c),all.map(d=>d.ff)],["Mediana",all.map(d=>d.med)]],"Fragilidade fiscal e mediana por ano, de 2006 a 2023"));
-   put("fiscal-notes","<p>Em "+y+", a FF de <b>"+safe(names.get(c))+"</b> ficou "+gap+" dos municípios do Paraná. A diferença, em pontos de FF, foi de "+signed(v.gap)+".</p><p>"+(v.contribution===null?"O IVEEM está ausente. A FF segue disponível de forma isolada.":"A contribuição aritmética da dimensão para o IVEEM foi de "+fmt(v.contribution)+" ponto, com peso de 25%.")+"</p>"+(notes.length?note(notes.join(" • "),true):note("Sem ressalva fiscal específica nas marcas consultadas. Isso não confirma que todos os valores foram observados diretamente."))+"<p class='sub'>A participação é implícita no escore tratado. Ela não separa todas as transferências nem avalia solvência.</p>");
+   put("fiscal-notes","<p>Em "+y+", a FF de "+safe(names.get(c))+" ficou "+gap+" dos municípios do Paraná. A diferença, em pontos de FF, foi de "+signed(v.gap)+".</p><p>"+(v.contribution===null?"O IVEEM está ausente. A FF segue disponível de forma isolada.":"A contribuição aritmética da dimensão para o IVEEM foi de "+fmt(v.contribution)+" ponto, com peso de 25%.")+"</p>"+(notes.length?note(notes.join(" • "),true):note("Sem ressalva fiscal específica nas marcas consultadas. Isso não confirma que todos os valores foram observados diretamente."))+"<p class='sub'>A participação é implícita no escore tratado. Ela não separa todas as transferências nem avalia solvência.</p>");
    const records=all.map((t,i)=>[years[i],t.ff,t.med,t.gap,t.implied,t.annual,t.contribution,fiscalNotes(row(c,years[i])).join(" | ")]);
    put("fiscal-data",table("Série fiscal de "+names.get(c),["Ano","FF","Mediana","Diferença","RT/RC implícita","Variação anual","FF × 0,25","Ressalvas"],records.map(([year,ff,med,gap,rt,annual,part,msg])=>[year,fmt(ff),fmt(med),signed(gap),fmt(rt,2)+"%",signed(annual),fmt(part),msg||"—"])));
    $("export-fiscal").onclick=()=>csv("IVEEM-fiscal-"+c,["versao","codigo_ibge","municipio","ano","ff","mediana_ff","ff_menos_mediana","participacao_tributaria_implicita_pct","variacao_anual_ff","contribuicao_ff","ressalvas"],records.map(r=>[filename,c,names.get(c),...r]));
@@ -210,7 +239,7 @@
      const important=dims.filter((_,i)=>squared[i]===highest);
      const label=(v,other)=>'<div class="bar-row"><div class="rail"><i class="'+(other?"alt":"")+'" style="width:'+(100*v)+'%"></i></div><span>'+fmt(v)+'</span></div>';
      put("bars",'<div class="chart-label"><span class="key">'+safe(a)+'</span><span class="key alt">'+safe(b)+'</span></div>'+dims.map((d,i)=>'<div class="bars"><b>'+labels[i]+'</b>'+label(ref[i+2],false)+label(r[i+2],true)+'</div>').join("")+'<p class="sub">Todas as barras usam uma escala de zero a um.</p>');
-     const explain=ss===0?"Os quatro componentes são idênticos.":"Maior participação na distância ao quadrado em "+important.join(" e ")+".";
+     const explain=ss===0?"Os quatro componentes são idênticos.":"Maior participação na distância ao quadrado em "+important.join(" + ")+".";
      const marks=t=>t[7].map(k=>flags[k]).join(", ");
      put("diffs",'<p>'+safe(b)+' menos '+safe(a)+' em '+y+'. Diferenças expressas em pontos de cada componente.</p>'+table("Participação nas diferenças",["Dimensão","Diferença","Parcela do quadrado"],dims.map((d,i)=>[d,signed(dif[i]),ss>0?fmt(100*squared[i]/ss,1)+"%":"—"]))+
        note("Distância = "+fmt(dist,5)+". "+explain)+[ref,r].map(t=>marks(t)?'<p class="sub"><b>'+safe(names.get(t[0]))+"</b> · "+safe(marks(t))+'</p>':"").join(""));

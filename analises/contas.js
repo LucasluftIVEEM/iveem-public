@@ -189,7 +189,7 @@ async function contasMunicipais({$,put,note,table,fmt,num,safe,opt,csv,signed,na
      const s=$("stage").value,term=norm($("account-search").value.trim()),nozero=$("zero-check").checked;
      const part=records.filter(t=>(!s||t.stage===s)&&(!nozero||t.v!==0)&&norm(t.label+" "+(t.key||"")+" "+(groupNames[t.key]||"")).includes(term));
      $("account-count").textContent=part.length+" de "+records.length+" valores. Totais e subcontas podem se sobrepor.";
-     put("account-table",part.length?table("Rubricas e valores declarados",["Conta na fonte","Coluna","R$ nominais"],part.map(t=>[t.label,t.stage,cash(t.v)])):note("Nenhuma conta disponível para esta seleção."));
+     put("account-table",part.length?table("Rubricas e valores declarados",["Conta na fonte","Coluna","R$ nominais"],part.map(t=>[t.label,t.stage,cash(t.v)])).replace("<tbody>",'<tbody translate="no">'):note("Nenhuma conta disponível para esta seleção."));
      $("export-accounts").disabled=part.length===0;
      $("export-accounts").onclick=()=>csv("IVEEM-contas-"+code+"-"+y,["versao","codigo_ibge","municipio","ano","fonte","coluna","conta_original","valor_reais","sha256_fonte"],part.map(t=>[filename,code,names.get(code),y,origin,t.stage,t.label,(t.v/100).toFixed(2).replace(".",","),book.sha256]));
    }

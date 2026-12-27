@@ -69,7 +69,7 @@ with sync_playwright() as a:
   assert number(by_key['4109609',2023][4]) in t[17],(code,17)
   revised=p.evaluate("""l=>{
    const originals=[...window.IVEEM_MARIE_REPERTOIRE,...window.IVEEM_DEFENSE_FAQ];
-   return ["M041","M078","M080","B44","B66","M164"].filter(id=>{
+   return ["M041","M078","M080","B44","B66","M164","A40","A41","B45"].filter(id=>{
     const r=l==="pt-BR"?originals.find(s=>s.id===id):window.IVEEM_MARIE_MATCHER.record(id,l);
     document.querySelector("#assistant-reset").click();
     document.querySelector("#assistant-input").value=r.q;
@@ -80,7 +80,7 @@ with sync_playwright() as a:
    });
   }""",code)
   assert not revised,(code,revised)
-  data[code]=len(t)+6
+  data[code]=len(t)+9
  assert not errors,errors
  print(json.dumps({"consultas":sum(data.values()),"por_idioma":data,"erros":errors},indent=2))
  b.close()

@@ -476,7 +476,7 @@ window.IVEEM_DEFENSE_FAQ = [
   {
     "id": "B45",
     "q": "Por que o IVEEM de 2007 usa parâmetros min-max calculados com anos futuros?",
-    "a": "A versão principal usa os mesmos limites de normalização para toda a série, facilitando comparar anos diferentes. Mas isso usa informações do período completo. Por isso, também testamos uma versão que utiliza apenas informações disponíveis até cada ano analisado.",
+    "a": "A série principal usa limites comuns para comparar anos. No teste da Tabela 14, recalculamos a normalização da intensidade exportadora e da exposição setorial externa usando só os dados até o ano anterior a cada choque. O teste avalia o uso de informação futura nessa dimensão.",
     "aliases": [
       "normalizacao com informacao futura",
       "look ahead bias",
@@ -899,7 +899,7 @@ window.IVEEM_DEFENSE_FAQ = [
   {
     "id": "A40",
     "q": "O limiar de tratamento fiscal tem robustez independente?",
-    "a": "A documentação histórica não estabeleceu reprodução independente de todos os cenários de sensibilidade do limiar fiscal. O critério adotado foi exploratório. Consulte as ressalvas fiscais da versão pública; não se deve afirmar validação que não foi demonstrada.",
+    "a": "Conferimos cinco limiares fiscais de 2015 a 2023. Com 0,01 houve 206 substituições ou preenchimentos. Com 0,02, usado na série, foram 88. Com 0,05 foram 30. O resultado depende do critério. A conferência reproduz as decisões com a documentação disponível e não prova que um limiar seja ideal. Veja os cenários no diagnóstico fiscal.",
     "aliases": [
       "limiar fiscal tau",
       "sensibilidade do limiar fiscal"
@@ -909,7 +909,7 @@ window.IVEEM_DEFENSE_FAQ = [
   {
     "id": "A41",
     "q": "Qual método e semente dos intervalos bootstrap?",
-    "a": "O material histórico registra reamostragens, mas não comprova todos os detalhes da rotina geradora dos intervalos publicados. Não é adequado inventar método ou semente. Consulte a documentação e os códigos da versão pertinente.",
+    "a": "Na Tabela 10 da monografia, os intervalos de 95% da AUC usam os percentis 2,5 e 97,5 de 1000 reamostragens de municípios com reposição, por episódio e limiar. A semente é 20260813 + ano inicial + limiar em pontos percentuais (0 ou 5 ou 10). Essa regra vale para essa tabela.",
     "aliases": [
       "semente bootstrap",
       "intervalos bootstrap tabela 10"
