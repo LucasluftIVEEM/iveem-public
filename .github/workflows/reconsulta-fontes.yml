@@ -1,0 +1,40 @@
+name: Reconsulta periódica das fontes oficiais
+on:
+  schedule:
+    - cron: '23 12 5 * *'
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/reconsulta-fontes.yml'
+      - 'qa/reconsulta_fontes.py'
+permissions:
+  contents: read
+concurrency:
+  group: reconsulta-fontes-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verificar:
+    name: Reconsulta de ${{ matrix.fonte }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        fonte: [bcb, ibge, comex, siconfi]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml
+      - name: Comparar fonte atual com a edição arquivada
+        run: python qa/reconsulta_fontes.py ${{ matrix.fonte }} /tmp/iveem-reconsulta
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reconsulta-${{ matrix.fonte }}
+          path: /tmp/iveem-reconsulta/relatorio.json
+          if-no-files-found: error
