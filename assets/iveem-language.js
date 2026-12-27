@@ -87,6 +87,27 @@ function compose(key,locale,depth){
   if(sentences.length>1)return join(sentences);
  }
 }
+// Explicit regional review of selected scientific interface phrases. Do not
+// rewrite proper names, quoted sources or arbitrary Portuguese text globally.
+const ptPortugal=Object.freeze({
+ "Média dos escores anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é porcentagem de exportações.":"Média das pontuações anuais de exposição externa, que combinam intensidade exportadora e exposição setorial normalizadas; não é uma percentagem de exportações.",
+ "Selecione município e período para consultar os escores.":"Selecione o município e o período para consultar as pontuações.",
+ "Não é possível dizer se o IVEEM melhorou ou piorou: falta um dos escores.":"Não é possível dizer se o IVEEM melhorou ou piorou: falta uma das pontuações.",
+ "Falta escore no ano inicial ou final.":"Falta a pontuação do ano inicial ou final.",
+ "O painel contém escores agregados, não microdados nem rubricas brutas. Consulte o":"O painel contém pontuações agregadas, não microdados nem rubricas brutas. Consulte o"
+});
+const britishWords=Object.freeze({labor:"labour",catalog:"catalogue",dialog:"dialogue",gray:"grey",analyze:"analyse",analyzing:"analysing",analyzes:"analyses",analyzed:"analysed",specialization:"specialisation",specialized:"specialised",realized:"realised",stabilize:"stabilise",normalization:"normalisation",normalized:"normalised",normalizing:"normalising",defense:"defence",neighbors:"neighbours",neighbor:"neighbour",neighborhood:"neighbourhood",behavior:"behaviour",modeling:"modelling",modeled:"modelled",favorable:"favourable",unfavorable:"unfavourable"});
+function regionalEnglish(value){
+ // Keep links, email addresses, and code-like identifiers intact.
+ return value.split(/(https?:\/\/[^\s<>"']+|mailto:[^\s<>"']+|[\w.+-]+@[\w.-]+\.[A-Za-z]{2,})/u).map((part,i)=>{
+  if(i%2)return part;
+  const adapt=(m)=>{const word=britishWords[m.toLowerCase()];return m===m.toUpperCase()?word.toUpperCase():m[0]===m[0].toUpperCase()?word[0].toUpperCase()+word.slice(1):word;};
+  return part.replace(/\b(?:labor|catalog|dialog|gray|analyze|analyzing|analyzes|analyzed|specialization|specialized|realized|stabilize|normalization|normalized|normalizing|defense|neighbors|neighbor|neighborhood|behavior|modeling|modeled|favorable|unfavorable)\b/gi,adapt)
+   // British English distinguishes the noun licence from the verb license.
+   .replace(/\blicenses\b/gi,m=>m[0]==="L"?"Licences":"licences")
+   .replace(/\blicense\b/gi,(m,offset,s)=>/(?:\bto|\bcan|\bmay|\bmust|\bwill|\bshould|\bcould|\bwould|\bshall)\s+$/i.test(s.slice(0,offset))?m:m[0]==="L"?"Licence":"licence");
+ }).join("");
+}
 function nativeText(raw,locale,depth=0){
  if(depth>6||!raw||!/[a-zÀ-ÿ]/i.test(raw))return null;
  const key=raw.trim(),hit=window.IVEEM_NATIVE_I18N?.[key],english=locale==="en-US"||locale==="en-GB";
@@ -108,7 +129,7 @@ function nativeText(raw,locale,depth=0){
   }
  }
  if(value===undefined)value=compose(key,locale,depth);
- if(value===undefined)return null;if(locale==="en-GB")value=value.replace(/\bLabor\b/g,"Labour").replace(/\blicense\b/g,"licence").replace(/\bcatalog\b/g,"catalogue").replace(/\bdialog\b/g,"dialogue").replace(/\bGray\b/g,"Grey").replace(/\bgray\b/g,"grey").replace(/\banalyze\b/g,"analyse").replace(/\banalyzing\b/g,"analysing").replace(/\banalyzes\b/g,"analyses").replace(/\bCatalog\b/g,"Catalogue").replace(/\blabor\b/g,"labour").replace(/\bspecialization\b/gi,m=>m[0]==="S"?"Specialisation":"specialisation").replace(/\brealized\b/g,"realised").replace(/\bstabilize\b/g,"stabilise").replace(/\bnormalization\b/g,"normalisation").replace(/\bnormalized\b/g,"normalised");return raw.replace(key,()=>value);
+ if(value===undefined)return null;if(locale==="pt-PT"&&Object.hasOwn(ptPortugal,key))value=ptPortugal[key];if(locale==="en-GB")value=regionalEnglish(value);return raw.replace(key,()=>value);
 }
 // Static editorial strings have an immutable Portuguese source. Browser page
 // translation and repeated locale changes must never become their new source.
