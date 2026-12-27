@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Cite a versão do portal usada. Para os escores, cite separadamente o painel de dados e informe a data de acesso."
+type: software
+title: "IVEEM Paraná — Portal científico e laboratório de modelos econômicos"
+authors:
+  - family-names: "Luft"
+    given-names: "Lucas"
+    orcid: "https://orcid.org/0009-0008-7414-8733"
+version: "0.4.0"
+date-released: 2026-12-27
+repository-code: "https://github.com/LucasluftIVEEM/iveem-public"
+url: "https://iveem.com.br/ciencia/"
+keywords:
+  - "vulnerabilidade econômica"
+  - "municípios do Paraná"
+  - "reprodutibilidade"
+references:
+  - type: data
+    title: "IVEEM Paraná — Painel de resultados agregados, 2006–2023"
+    authors:
+      - family-names: "Luft"
+        given-names: "Lucas"
+        orcid: "https://orcid.org/0009-0008-7414-8733"
+    version: "2026.12.22-r13-recup.1"
+    year: 2026
+    url: "https://iveem.com.br/dados/"

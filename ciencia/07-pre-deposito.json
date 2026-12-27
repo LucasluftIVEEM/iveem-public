@@ -1,0 +1,76 @@
+{
+  "status": "rascunho sem DOI reservado ou registrado",
+  "schema_CFF_verificado": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+  "registros": [
+    {
+      "titles": [
+        {
+          "title": "IVEEM Paraná — Portal científico e laboratório de modelos econômicos",
+          "lang": "pt-BR"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Luft, Lucas",
+          "nameType": "Personal",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://orcid.org/0009-0008-7414-8733",
+              "nameIdentifierScheme": "ORCID",
+              "schemeUri": "https://orcid.org/"
+            }
+          ]
+        }
+      ],
+      "publicationYear": 2026,
+      "publisher": "Lucas Luft",
+      "language": "pt-BR",
+      "version": "0.4.0",
+      "types": {
+        "resourceTypeGeneral": "Software"
+      },
+      "url": "https://iveem.com.br/ciencia/",
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "URL",
+          "alternateIdentifier": "https://github.com/LucasluftIVEEM/iveem-public/tree/v0.4.0"
+        }
+      ]
+    },
+    {
+      "titles": [
+        {
+          "title": "IVEEM Paraná — Painel de resultados agregados, 2006–2023",
+          "lang": "pt-BR"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Luft, Lucas",
+          "nameType": "Personal",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://orcid.org/0009-0008-7414-8733",
+              "nameIdentifierScheme": "ORCID",
+              "schemeUri": "https://orcid.org/"
+            }
+          ]
+        }
+      ],
+      "publicationYear": 2026,
+      "publisher": "Lucas Luft",
+      "language": "pt-BR",
+      "version": "2026.12.22-r13-recup.1",
+      "types": {
+        "resourceTypeGeneral": "Dataset"
+      },
+      "url": "https://iveem.com.br/dados/",
+      "rightsList": [
+        {
+          "rights": "Licença de acesso e uso dos resultados agregados do IVEEM Paraná",
+          "rightsUri": "https://iveem.com.br/licenca-dados-v1.html"
+        }
+      ]
+    }
+  ]
+}
