@@ -33,3 +33,10 @@ Contato: iveem.lucasluft@gmail.com
 ## IndexNow
 
 O workflow [IndexNow](.github/workflows/indexnow.yml) notifica as URLs canônicas do início, da consulta, das análises e do boletim após alterações nos arquivos públicos relevantes em `main`. Antes do envio, compara a versão publicada com o repositório e verifica a chave pública do protocolo. Também pode ser executado manualmente em Actions. HTTP 200 significa recebimento e HTTP 202 significa recebimento com verificação pendente; nenhum dos dois garante indexação. Nenhuma informação de visitantes é enviada. O Google Search Console continua sendo utilizado separadamente.
+
+
+## Reconsulta periódica de fontes
+
+O workflow [Reconsulta periódica das fontes oficiais](.github/workflows/reconsulta-fontes.yml) compara mensalmente as referências históricas de BCB, IBGE, Comex Stat e os 52 confrontos A03 do Siconfi. Os relatórios de cada fonte ficam nos artefatos da execução, com data, escopo e estado de conferência. Uma falha de consulta não demonstra erro nos dados históricos. A execução não altera a série oficial, não publica novos dados e não substitui revisão científica.
+
+Para ampliar o painel a outros anos, reunir edições autorizadas de RAIS, FINBRA/Siconfi, Comex Stat, câmbio e VAF; documentar cobertura, classificação, licenças, hashes e tratamentos; reconstruir uma série candidata em ambiente separado; comparar os escores e as normalizações com a referência; revisar efeitos de mudanças de perímetro e de extremos da normalização. A publicação de uma nova versão exige aprovação científica e manifesto próprio. A reconsulta de RAIS/VAF e a expansão anual não são automatizadas por este workflow.
