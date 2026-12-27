@@ -5,7 +5,7 @@ import numpy as np
 from scipy.stats import rankdata, spearmanr
 from scipy.special import xlogy
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 rows = json.loads((ROOT / "data/iveem.json").read_bytes())
 ref = json.loads((ROOT / "ciencia/01-tabelas.json").read_bytes())
 complete = [r for r in rows if r[6] is not None]
