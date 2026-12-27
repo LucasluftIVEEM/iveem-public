@@ -104,8 +104,9 @@ function regionalEnglish(value){
   const adapt=(m)=>{const word=britishWords[m.toLowerCase()];return m===m.toUpperCase()?word.toUpperCase():m[0]===m[0].toUpperCase()?word[0].toUpperCase()+word.slice(1):word;};
   return part.replace(/\b(?:labor|catalog|dialog|gray|analyze|analyzing|analyzes|analyzed|specialization|specialized|realized|stabilize|normalization|normalized|normalizing|defense|neighbors|neighbor|neighborhood|behavior|modeling|modeled|favorable|unfavorable)\b/gi,adapt)
    // British English distinguishes the noun licence from the verb license.
-   .replace(/\blicenses\b/gi,m=>m[0]==="L"?"Licences":"licences")
-   .replace(/\blicense\b/gi,(m,offset,s)=>/(?:\bto|\bcan|\bmay|\bmust|\bwill|\bshould|\bcould|\bwould|\bshall)\s+$/i.test(s.slice(0,offset))?m:m[0]==="L"?"Licence":"licence");
+   .replace(/\b(third-party|open|data|redistribution|use|source|BCB|general) licenses?\b/gi,m=>m.replace(/licenses?$/i,x=>x.toLowerCase()==="licenses"?"licences":"licence"))
+   .replace(/\b(a|an|the|this|its|any) license\b/gi,m=>m.replace(/license$/i,"licence"))
+   .replace(/\blicense conditions\b/gi,m=>m.replace(/license/i,"licence"));
  }).join("");
 }
 function nativeText(raw,locale,depth=0){
