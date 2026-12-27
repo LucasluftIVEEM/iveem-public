@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="../analises/painel.css">
 <link rel="stylesheet" href="ciencia.css">
 <script defer src="../assets/portal-catalogo.js?v=1"></script>
-<script defer src="../assets/iveem-native-i18n.js?v=39"></script>
+<script defer src="controle.js"></script>
 <script defer src="../assets/iveem-language.js?v=19"></script>
 <script defer src="idiomas.js"></script>
 <script defer src="modelos.js"></script>
@@ -20,7 +20,7 @@
 <body>
 <a class="skip" translate="no" href="#main" data-key="skip">Ir para o conteúdo</a>
 <header><div class="head wrap"><a class="research-brand" href="/" translate="no"><img alt="" width="59" height="42" src="../assets/parana-marca.svg">IVEEM Paraná</a><a class="button" href="/analises/" data-key="back" translate="no">Análises municipais</a></div></header>
-<main class="wrap" id="main" translate="no">
+<main class="wrap" id="main" tabindex="-1" translate="no">
 <div class="hero"><div><p class="over">IVEEM · Paraná · 2006–2023</p><h1 data-key="title">Ciência e modelos</h1></div><a class="button" href="#metodos" data-key="docs">Métodos e arquivos em português</a></div>
 <div class="jump"><a href="#resultados" data-key="results">Resultados e limites</a><a href="#comparar" data-key="peers">Municípios semelhantes</a></div>
 <section id="resultados" class="panel">
@@ -43,6 +43,11 @@
 <div class="jump"><a href="05-vizinhos.csv" download>CSV · 399 × 3</a><a href="05-similaridade.md" lang="pt-BR">IBGE · 2021–22</a><a href="/analises/#similaridade">CP + FF + BSOF + DEXT ↗</a></div>
 </div>
 </section>
+<section class="panel" id="dispositivo">
+<h2 data-key="device"></h2><p data-key="deviceNote"></p>
+<button id="measure" type="button"><span data-key="download"></span> · JSON</button>
+<output id="measurement" dir="ltr"></output>
+</section>
 <section class="panel" id="metodos"><h2 data-key="docs">Métodos e arquivos em português</h2>
 <ol lang="pt-BR" dir="ltr" class="papers">
 <li><a href="01-metodo.md">Reprodução da monografia</a> · <a href="01-tabelas.json">Tabelas</a> · <a href="01-espaco.json">Moran</a></li>
@@ -50,6 +55,7 @@
 <li><a href="03-revisao.md">Revisão semântica</a> · <a href="03-semantica.json">Verificações</a></li>
 <li><a href="04-tempo.md">Identificação e previsão</a> · <a href="04-tempo.json">Resultados anuais</a></li>
 <li><a href="05-similaridade.md">Similaridade estrutural externa</a> · <a href="ibge.json">Dados municipais</a></li>
+<li><a href="06-acessibilidade.md">Acessibilidade e desempenho</a> · <a href="06-navegador.json">Medições</a></li>
 </ol>
 <a class="button" href="https://github.com/LucasluftIVEEM/iveem-public/tree/main/qa/ciencia">GitHub · IVEEM</a>
 </section>

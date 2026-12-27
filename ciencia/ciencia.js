@@ -9,6 +9,28 @@
  const cities=new Map(window.IVEEM_CITIES);
  const models=window.IVEEM_SCIENCE;
  let near,data;
+ function download(name,data,type){
+  const a=node("a"),href=URL.createObjectURL(new Blob([data],{type}));
+  a.download=name;
+  a.href=href;
+  document.body.append(a);
+  a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(href),30000);
+ }
+ let lcp=null;
+ if(window.PerformanceObserver?.supportedEntryTypes?.includes("largest-contentful-paint")){
+  new PerformanceObserver(list=>{lcp=list.getEntries().at(-1)?.startTime??lcp}).observe({type:"largest-contentful-paint",buffered:true});
+ }
+ $("measure").onclick=()=>{
+  const nav=performance.getEntriesByType("navigation")[0];
+  const fcp=performance.getEntriesByName("first-contentful-paint")[0]?.startTime??null;
+  const snapshot={versao:"0.4.0",pagina:"/ciencia/",largura:innerWidth,altura:innerHeight,
+   excesso_horizontal_px:Math.max(0,document.documentElement.scrollWidth-document.documentElement.clientWidth),
+   fcp_ms:fcp,lcp_ate_clique_ms:lcp,dom_ms:nav?.domContentLoadedEventEnd||null,carga_ms:nav?.loadEventEnd||null,
+   movimento_reduzido:matchMedia("(prefers-reduced-motion: reduce)").matches};
+  $("measurement").textContent=" · "+innerWidth+" × "+innerHeight+" px · FCP "+(fcp==null?"—":num(fcp,0)+" ms");
+  download("IVEEM-dispositivo.json",JSON.stringify(snapshot,null,2),"application/json");
+ };
  async function load(url,hash){
   const response=await fetch(url);
   if(!response.ok)throw Error("HTTP "+response.status);

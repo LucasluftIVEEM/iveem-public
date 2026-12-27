@@ -1,0 +1,165 @@
+{
+  "origem": "local",
+  "perfis": [
+    {
+      "largura": 1366,
+      "altura": 768,
+      "movel_emulado": false,
+      "amostras": [
+        {
+          "dom_ms": 238.10000000149012,
+          "load_ms": 261.19999999925494,
+          "fcp_ms": 308,
+          "bytes": 285460,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 123.60000000149012,
+          "load_ms": 133.30000000074506,
+          "fcp_ms": 204,
+          "bytes": 285460,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 159.19999999925494,
+          "load_ms": 170.5,
+          "fcp_ms": 176,
+          "bytes": 285460,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 1366,
+        "altura": 768,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 176,
+        "lcp_ate_clique_ms": 176,
+        "dom_ms": 159.19999999925494,
+        "carga_ms": 170.5,
+        "movimento_reduzido": true
+      }
+    },
+    {
+      "largura": 360,
+      "altura": 800,
+      "movel_emulado": true,
+      "amostras": [
+        {
+          "dom_ms": 185,
+          "load_ms": 197.79999999701977,
+          "fcp_ms": 188,
+          "bytes": 285460,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 189.39999999850988,
+          "load_ms": 201.59999999776483,
+          "fcp_ms": 208,
+          "bytes": 285460,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 220.30000000074506,
+          "load_ms": 227.60000000149012,
+          "fcp_ms": 256,
+          "bytes": 285460,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 360,
+        "altura": 800,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 256,
+        "lcp_ate_clique_ms": 256,
+        "dom_ms": 220.30000000074506,
+        "carga_ms": 227.60000000149012,
+        "movimento_reduzido": true
+      }
+    },
+    {
+      "largura": 320,
+      "altura": 640,
+      "movel_emulado": true,
+      "amostras": [
+        {
+          "dom_ms": 179,
+          "load_ms": 186,
+          "fcp_ms": 204,
+          "bytes": 285460,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 416.30000000074506,
+          "load_ms": 512.9000000022352,
+          "fcp_ms": 508,
+          "bytes": 285460,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 282.8999999985099,
+          "load_ms": 309.5,
+          "fcp_ms": 276,
+          "bytes": 285460,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 320,
+        "altura": 640,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 276,
+        "lcp_ate_clique_ms": 276,
+        "dom_ms": 282.8999999985099,
+        "carga_ms": 309.5,
+        "movimento_reduzido": true
+      }
+    }
+  ],
+  "idiomas": [
+    "pt-BR",
+    "pt-PT",
+    "en-US",
+    "en-GB",
+    "es",
+    "fr",
+    "zh",
+    "hi",
+    "ar",
+    "bn",
+    "id",
+    "ur"
+  ],
+  "chromium": "156.0.8078.79",
+  "axe_ar": {
+    "versao": "4.10.3",
+    "aprovados": 27,
+    "pendentes": [],
+    "violacoes": []
+  },
+  "erros": []
+}
