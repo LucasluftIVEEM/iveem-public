@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-12-27",
+  "fonte": "IBGE, SIDRA e API de Localidades",
+  "fontes": {
+    "regioes": {
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/41/municipios",
+      "sha256": "aa5f984155444aece8f3647bd480b11fcb41a409c669b2c58bd4410db7ae7c23",
+      "linhas": 399
+    },
+    "pib": {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2041/v/37/p/2006-2023?formato=json",
+      "sha256": "94c7d7fa73abbac9c1871561df157d3619651bbbe1d42c060cae38817c78bff2",
+      "linhas": 7182
+    },
+    "censo": {
+      "url": "https://apisidra.ibge.gov.br/values/t/4714/n6/in%20n3%2041/v/93,6318,614/p/2022?formato=json",
+      "sha256": "f5b35318fd3ac6c97f4dafa7c948497dad80da5a3ac3acfa9e521c7e452e770e",
+      "linhas": 1197
+    },
+    "variacao": {
+      "url": "https://apisidra.ibge.gov.br/values/t/4709/n6/in%20n3%2041/v/93,5936/p/2022?formato=json",
+      "sha256": "b60e621c398a5a77cb03763f3b89579c4ea23a38b7c5ab0a88355a92463382f4",
+      "linhas": 798
+    },
+    "vab": {
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2041/v/498,513,517,6575,525/p/2021?formato=json",
+      "sha256": "646ffab6ce265646c046d175572d75ee2d11f67153f40b1765398cd00cf27ab4",
+      "linhas": 1995
+    }
+  },
+  "nota": "PIB de 2006 a 2023 e VAB de 2021 em mil reais correntes. VAB em ordem total, agropecuária, indústria, serviços exceto administração, administração pública. População compatibilizada de 2010 calculada por diferença da tabela 4709. Densidade em hab/km².",
+  "sha256": "e5ce7e0b6998abad352bf53c4efdbbe8bdbcf20cabf2e496288b8781b82ddf5c"
+}
