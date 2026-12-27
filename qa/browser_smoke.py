@@ -786,7 +786,8 @@ try:
             page.evaluate("window.__restoreMarieClock()")
         page.locator("#assistant-reset").click()
         expect(ask("Olá!")).to_contain_text("Olá!")
-        expect(page.locator("#assistant-disclaimer")).to_be_hidden()
+        # The privacy preview stays visible for 10 seconds independently of typing.
+        expect(page.locator("#assistant-disclaimer")).to_be_hidden(timeout=12000)
         expect(page.locator("#assistant-privacy")).to_have_attribute("aria-expanded", "false")
         page.locator("#assistant-privacy").click()
         expect(page.locator("#assistant-disclaimer")).to_be_visible()
