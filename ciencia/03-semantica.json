@@ -1,0 +1,98 @@
+[
+  {
+    "idioma": "pt-BR",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "pt-PT",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "en-US",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "en-GB",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "es",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "fr",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "zh",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "id",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "ar",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "hi",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "bn",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  },
+  {
+    "idioma": "ur",
+    "mediana_painel": 15,
+    "mediana_caderno": 15,
+    "razao_chances": 2,
+    "negacao": 5,
+    "incremento": 1
+  }
+]
