@@ -1,0 +1,81 @@
+name: QA integral do caderno e da Marie
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  controles:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Recalcular descritivas e robustez da série pública
+        run: python qa/robustez_publica.py > /tmp/robustez-publica.json
+      - name: Verificar caderno, respostas e idiomas
+        run: |
+          node qa/revisao.cjs
+          node qa/caderno_i18n.cjs
+          node qa/site_i18n.cjs
+          node qa/marie_i18n.cjs
+          node qa/marie_coverage.cjs --require-complete
+          node qa/marie_numeros.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: robustez-publica
+          path: /tmp/robustez-publica.json
+  navegacao:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [caderno, portatil, marie]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Servir a cópia de trabalho
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 >/tmp/iveem-http.log 2>&1 &
+          curl --fail --silent --retry 10 --retry-connrefused http://127.0.0.1:8765/ > /dev/null
+      - name: Caderno e publicação histórica
+        if: matrix.suite == 'caderno'
+        run: |
+          python qa/caderno_navegador.py
+          python qa/analises_idiomas.py
+          python qa/analises_publicacao.py
+      - name: Caderno portátil e idiomas
+        if: matrix.suite == 'portatil'
+        run: |
+          node qa/gerar_caderno.cjs caderno-teste.html
+          python qa/caderno_navegador.py --portatil
+          python qa/analises_idiomas.py --portatil
+      - name: Respostas científicas e motivação da Marie
+        if: matrix.suite == 'marie'
+        run: |
+          python qa/marie_ciencia.py
+          python qa/marie_motivacao.py
