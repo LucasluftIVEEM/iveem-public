@@ -2,6 +2,7 @@
 from playwright.sync_api import sync_playwright
 
 questions=[
+    "Por que Lucas criou o IVEEM?",
     "Por que o iveem foi feito?",
     "Quero saber o por que o autor viu a necessidade de fazer um novo índice, por que? Já não tem outros índices em que se podemos basear?",
     "Por que o autor viu a necessidade de fazer um novo índice se já temos outros?",
@@ -34,6 +35,8 @@ questions=[
     "qual foi a finalidade da criação do IVEEM?"
 ]
 controls=[
+    "O que esse índice tem de diferente para os outros índices compostos tipo o firjam?",
+    "Quais são os outros índices?",
     "Por que o IVEEM usa pesos iguais?",
     "Por que o IVEEM de Curitiba caiu em 2023?",
     "Qual é o IVEEM de Curitiba em 2023?",
@@ -63,10 +66,23 @@ with sync_playwright() as pw:
        item?.querySelector('button')?.click();
        return item?.querySelector('p')?.innerText;
     })""",questions+controls)
+    assert "aproximar a pesquisa da sociedade" in answers[0]
     failures=[]
     for i,(q,v) in enumerate(zip(questions+controls,answers)):
         good=bool(v) and v.startswith('O IVEEM foi criado para investigar') and 'IDHM' in v and 'IFDM' in v
         if not v or good!=(i<len(questions)):failures.append((q,str(v)[:75]))
     assert not failures,failures
+    p.locator("#assistant-reset").click()
+    p.locator("#assistant-input").fill(questions[0])
+    p.locator("#assistant-input").press("Enter")
+    reply=p.locator("#assistant-messages .bot").last
+    reply.evaluate('el => el.querySelector(".assistant-choices button")?.click()')
+    assert "IDHM" in reply.inner_text() and "aproximar a pesquisa da sociedade" in reply.inner_text()
+    assert reply.locator('a[href="https://orcid.org/0009-0008-7414-8733"]').is_visible()
+    p.locator("#assistant-reset").click()
+    p.locator("#assistant-input").fill(controls[0])
+    p.locator("#assistant-input").press("Enter")
+    reply.evaluate('el => el.querySelector(".assistant-choices button")?.click()')
+    assert "IFDM" in reply.inner_text() and reply.get_by_role("button",name="Sim",exact=True).is_visible()
     print(len(questions),"intenções e",len(controls),"controles aprovados")
     b.close()

@@ -2072,7 +2072,7 @@ window.IVEEM_MARIE_PURPOSE=function researchPurpose(raw,locale="pt-BR"){
   const purpose=/\b(?:para que (?:ele )?serve|para que (?:o )?iveem|finalidade|proposito|objetivo|intuito|serventia|utilidade|motivacao|funcao|necessidade|precisamos|necessari[oa]|razao de ser|qual .*ideia|lacuna|(?:que|qual) problema|o que .*quis|por que (?:o )?iveem$)\b/.test(q);
   const unrelated=/\b(?:pix|boletim|mapa|site|pagina|portal|grafico|marie|ranking|escore|pontuacao|ipca|bolsa|ibovespa|imovel|corrupcao|eleitor\w*|peso[s]?|formula|divisao|cp|ff|bsof|dext|prever|prefeito|crise de|planilha|acoes|capital|inflacao|calcul\w*|custo|quanto custou|o que e o idhm|mercado de capitais)\b|\b\d{7}\b/.test(q);
   if(!unrelated && ((subject&&intent&&(purpose||creates||(/\b(?:idhm|idh|ifdm|outr[oa]s? indic\w*)\b/.test(q)&&also))) ||
-    (another&&(intent||also)&&(creates||also||purpose||/\b(?:mais um|novo|outro) indice\b/.test(q))) ||
+    (another&&(intent||/\bja (?:nao )?(?:tem|temos|ha|existem?)\b/.test(q))&&(creates||also||purpose||/\b(?:mais um|novo|outro) indice\b/.test(q))) ||
     /^(?:e |mas |entao )?(?:para que (?:ele )?serve|por que (?:ele )?foi (?:feito|criado)|por que (?:criar )?(?:mais um|outro) indice)$/.test(q)))return true;
   if(locale.startsWith("pt"))return false;
   const t=String(raw).normalize("NFKC").toLowerCase();

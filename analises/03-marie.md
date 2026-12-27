@@ -11,7 +11,7 @@
 
 ## Por que criar o IVEEM se já existem outros índices?
 
-A nova resposta M164 explica o objetivo documentado da pesquisa com um exemplo de dependência de poucos setores mesmo em uma cidade com bons indicadores sociais. Ela distingue o foco do IVEEM dos objetivos do IDHM e do IFDM. O reconhecimento usa expressões de propósito, criação, necessidade e existência de outros índices. Perguntas de autoria, cálculo e resultados municipais seguem fluxos próprios. O teste adicional `python qa/marie_motivacao.py` conferiu 30 perguntas de propósito e 14 de controle em largura de 360 px, inclusive as duas formulações originais. A cobertura é de um conjunto finito de frases.
+A nova resposta M164 explica o objetivo documentado da pesquisa com um exemplo de dependência de poucos setores mesmo em uma cidade com bons indicadores sociais. Ela distingue o foco do IVEEM dos objetivos do IDHM e do IFDM. O reconhecimento usa expressões de propósito, criação, necessidade e existência de outros índices. Perguntas de autoria, cálculo e resultados municipais seguem fluxos próprios. O teste adicional `python qa/marie_motivacao.py` conferiu 31 perguntas de propósito e 16 de controle em largura de 360 px, inclusive as duas formulações originais. A cobertura é de um conjunto finito de frases.
 
 ## Redações já aplicadas no catálogo
 

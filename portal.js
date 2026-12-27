@@ -704,8 +704,18 @@ function initAssistant(){
   if(owlQuestion(q)){debateTopic=null;const out=owlAnswer();return greeting?{...out,message:greeting+" "+out.message}:out;}
   const follow=debateAnswer(q);if(follow)return follow;
   debateTopic=null;
-  if(repertoire.some(r=>r.id==="M164")&&researchPurpose(q)&&!defenseExact.has(knowledgeNorm(q))&&!repertoireExact.has(knowledgeNorm(q))&&!publicFaqExact.has(q))return repertoireAnswer(repertoire.find(r=>r.id==="M164"));
-  const profile=authorAnswer(q);if(profile)return greeting?{...profile,message:greeting+" "+profile.message}:profile;
+  const profile=authorAnswer(q);
+  const purpose=repertoire.find(r=>r.id==="M164");
+  if(purpose&&researchPurpose(q)&&!defenseExact.has(knowledgeNorm(q))&&!repertoireExact.has(knowledgeNorm(q))&&!publicFaqExact.has(q)){
+   if(profile?.message===authorProfile.privacy)return profile;
+   const response=repertoireAnswer(purpose);
+   if(/\b(?:lucas|luft|autor|criador)\b/.test(q)){
+    response.message+=" O trabalho nasceu da monografia de Lucas Luft na UEPG. Ao divulgar os dados, o autor busca aproximar a pesquisa da sociedade.";
+    response.links.push(...authorLinks);
+   }
+   return response;
+  }
+  if(profile)return greeting?{...profile,message:greeting+" "+profile.message}:profile;
   const extra=findRepertoire(q);if(extra)return repertoireAnswer(extra);
   const padded=" "+q+" ";
   // General scientific questions must not fall through to a municipal score query.

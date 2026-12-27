@@ -754,6 +754,9 @@ try:
             page.locator("#assistant-input").fill(question)
             page.locator("#assistant-input").press("Enter")
             reply = page.locator("#assistant-messages .bot").last
+            # Exercise the skip control for long replies. Other checks wait for the animation.
+            if question != "Por que Lucas criou o IVEEM?" and reply.get_attribute("aria-busy") == "true":
+                reply.evaluate("""el => el.querySelector(".assistant-choices button")?.click()""")
             expect(reply).not_to_have_attribute("aria-busy", "true", timeout=12000)
             return reply
         # Horário simulado, sem depender do fuso ou da hora do executor.
@@ -823,6 +826,9 @@ try:
         ):
             reply = ask(question)
             expect(reply).to_contain_text(expected)
+            if question == "Por que Lucas criou o IVEEM?":
+                expect(reply).to_contain_text("IDHM")
+                expect(reply).to_contain_text("IFDM")
             if expected == "vida privada reservada":
                 expect(reply.locator('a[href="/contato/#contato"]')).to_be_visible()
             else:
