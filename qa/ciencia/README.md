@@ -61,3 +61,7 @@ python qa/verificar_limiares.py "$TAU01" "$A24" "$TAU03" "$TAU04" "$TAU05"
 ```
 
 O arquivo intermediário matriz.json é de uso restrito. Os registros têm a ordem código, ano, emprego elegível, CP, FF, BSOF, ESE, IEXP, entropia setorial auxiliar, tipo de FF, DEXT, índice, DEXT expansiva e índice expansivo. As referências numéricas no arquivo referencias.json são inteiros em unidades de 0,0001 transcritos de células selecionadas da monografia. Os scripts não executam programas dos pacotes históricos. A cópia local das entradas autorizadas e os microdados da RAIS não são parte do repositório público.
+
+## Reprodução histórica do bootstrap
+
+A divergência da Tabela 11 foi resolvida. Consulte [09-bootstrap.md](../../ciencia/09-bootstrap.md) e os hashes em [09-bootstrap.json](../../ciencia/09-bootstrap.json). Para reproduzir os seis valores-p, preserve a ordem crescente dos identificadores históricos (413–451), em vez de ordenar pelos códigos oficiais do IBGE. Os insumos e a rotina original estão no pacote interno de reprodução de 27/12/2026. A primeira reimplementação com códigos oficiais permanece como sensibilidade Monte Carlo.
