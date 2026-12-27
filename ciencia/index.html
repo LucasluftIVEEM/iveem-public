@@ -22,7 +22,7 @@
 <header><div class="head wrap"><a class="research-brand" href="/" translate="no"><img alt="" width="59" height="42" src="../assets/parana-marca.svg">IVEEM Paraná</a><a class="button" href="/analises/" data-key="back" translate="no">Análises municipais</a></div></header>
 <main class="wrap" id="main" tabindex="-1" translate="no">
 <div class="hero"><div><p class="over">IVEEM · Paraná · 2006–2023</p><h1 data-key="title">Ciência e modelos</h1></div><a class="button" href="#metodos" data-key="docs">Métodos e arquivos em português</a></div>
-<div class="jump"><a href="#resultados" data-key="results">Resultados e limites</a><a href="#comparar" data-key="peers">Municípios semelhantes</a></div>
+<div class="jump"><a href="#resultados" data-key="results">Resultados e limites</a><a href="#modelos" data-key="lab">Laboratório de modelos econômicos</a><a href="#comparar" data-key="peers">Municípios semelhantes</a></div>
 <section id="resultados" class="panel">
 <h2 data-key="results">Resultados e limites</h2>
 <div class="facts">
@@ -43,6 +43,22 @@
 <div class="jump"><a href="05-vizinhos.csv" download>CSV · 399 × 3</a><a href="05-similaridade.md" lang="pt-BR">IBGE · 2021–22</a><a href="/analises/#similaridade">CP + FF + BSOF + DEXT ↗</a></div>
 </div>
 </section>
+<section id="modelos" class="panel">
+<h2 data-key="lab">Laboratório de modelos econômicos</h2>
+<p data-key="labNote"></p>
+<button type="button" id="open-lab" disabled data-key="run">Abrir simulador</button>
+<div hidden id="lab-body">
+<div class="filters">
+<label><span data-key="method"></span><select id="model"><option value="fiscal" data-key="finance"></option><option value="vab" data-key="value"></option></select></label>
+<label><span data-key="choose"></span><select id="place"></select></label>
+<label id="period"><span data-key="year"></span><select id="date"></select></label>
+</div>
+<p id="context"></p>
+<div id="sliders" class="filters"></div>
+<div id="outcome" aria-live="polite"></div>
+<div class="jump"><button type="button" data-key="reset" id="clear"></button><button type="button" id="save"><span data-key="download"></span> · CSV</button><a href="/analises/#fiscal" id="source"></a></div>
+</div>
+</section>
 <section class="panel" id="dispositivo">
 <h2 data-key="device"></h2><p data-key="deviceNote"></p>
 <button id="measure" type="button"><span data-key="download"></span> · JSON</button>
@@ -57,6 +73,7 @@
 <li><a href="05-similaridade.md">Similaridade estrutural externa</a> · <a href="ibge.json">Dados municipais</a></li>
 <li><a href="06-acessibilidade.md">Acessibilidade e desempenho</a> · <a href="06-navegador.json">Medições</a></li>
 <li><a href="07-citacao.md">Citações e situação do DOI</a> · <a href="../CITATION.cff" download>CFF</a> · <a href="iveem.bib" download>BibLaTeX</a></li>
+<li><a href="08-modelos.md">Modelos econômicos</a> · <a href="08-testes.json">Testes de cenários</a></li>
 </ol>
 <a class="button" href="https://github.com/LucasluftIVEEM/iveem-public/tree/main/qa/ciencia">GitHub · IVEEM</a>
 </section>

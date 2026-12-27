@@ -8,7 +8,7 @@ Releitura de 18 arquivos nacionais do Comex Stat e 18 relatórios de VAF da SEFA
 
 FF = 1 − tributos / receitas correntes, com contas em centavos e tratamentos documentados. O programa recalcula as 87 medianas municipais sem o próprio ano e as 15 interpolações pelos extremos reconstruídos. As 7.080 demais razões incluem recuperações e edições documentais. A origem são as rubricas do portal e o arquivo de conciliação, sem nova auditoria contábil de cada documento-fonte. Repetição dos 17.955 casos de limiar R13 e das 52 verificações A03 com respostas arquivadas do Tesouro. Resultados idênticos aos arquivos do caderno. A mudança de edição de Guaratuba já está explicada no [histórico](../analises/01-reproducao.md).
 
-O cálculo dos componentes e da média simples antecede a leitura da série de controle. As 7.182 FF e os 7.179 índices completos conferem a 10⁻¹⁰, com erro absoluto máximo no índice de 4,45 × 10⁻¹⁶ ou menos. Nenhuma ausência deslocada.
+O cálculo dos componentes e da média simples antecede a leitura da série de controle. As 7.182 FF e os 7.179 índices completos conferem a 10⁻¹⁰, com erro absoluto máximo no índice de aproximadamente 4,44 × 10⁻¹⁶. Nenhuma ausência deslocada.
 
 ## Conferência da monografia
 

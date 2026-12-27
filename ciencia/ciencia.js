@@ -59,10 +59,96 @@
   });
   $("near").replaceChildren(...cards);
  }
+ let flows,active=false,rates=[],last,fields=[];
+ const fiscal=()=>$("model").value==="fiscal";
+ const money=v=>new Intl.NumberFormat(loc(),{style:"currency",currency:"BRL"}).format(v/100);
+ function lab(reset=true){
+  if(!active)return;
+  const code=$("place").value,year=+$("date").value,fin=fiscal();
+  const base=fin?flows[code][year-2006]:data[code].vab2021;
+  const inputs=fin?["tax","transfers","other"]:["farm","ind","services","public"];
+  fields=fin?[...inputs,"revenue","FF","IVEEM"]:[...inputs,"value"];
+  $("period").hidden=!fin;
+  $("source").href=fin?"/analises/?municipio="+code+"&ano="+year+"#fiscal":"02-fontes.json";
+  $("source").textContent=fin?t("finance")+" ↗":"IBGE · 2021 ↗";
+  $("context").textContent=t(fin?"taxNote":"sectorNote");
+  $("save").hidden=$("clear").hidden=!base;
+  $("sliders").replaceChildren();
+  if(!base){
+   last=null;
+   $("outcome").textContent=t("adjusted");
+   return;
+  }
+  if(reset)rates=inputs.map(()=>0);
+  function update(){
+   last=fin?models.finance(base,rates):models.sectors(base,rates);
+   const list=node("div");
+   list.className="metrics";
+   const order=fin?[3,4,5,0,1,2]:[4,0,1,2,3];
+   for(const j of order){
+    const x=last.base[j],y=last.sim[j],key=fields[j];
+    if(x===null){list.append(node("p",t("missing")));continue;}
+    const format=fin&&j>3?v=>num(v,6):money;
+    const el=node("div"),items=node("dl");
+    el.className="metric";
+    el.append(node("h3",["FF","IVEEM"].includes(key)?key:t(key)));
+    for(const [name,val] of [["baseline",x],["simulation",y],["change",y-x]]){
+     const pair=node("div"),amount=node("dd",format(val));
+     amount.dir="auto";
+     pair.append(node("dt",t(name)),amount);
+     items.append(pair);
+    }
+    el.append(items);list.append(el);
+   }
+   $("outcome").replaceChildren(list);
+  }
+  inputs.forEach((field,i)=>{
+   const label=node("label"),input=node("input"),value=node("strong");
+   input.type="range";input.min=-50;input.max=50;input.step=1;input.value=rates[i];
+   input.id="change-"+field;
+   const set=()=>{rates[i]=Number(input.value);value.textContent=(rates[i]>0?"+":"")+num(rates[i],0)+" %";input.setAttribute("aria-valuetext",value.textContent)};
+   set();
+   value.setAttribute("aria-hidden","true");
+   input.oninput=()=>{set();update()};
+   label.append(node("span",t(field)),value,input);$("sliders").append(label);
+  });
+  update();
+ }
+ $("open-lab").onclick=async()=>{
+  const button=$("open-lab");
+  button.disabled=true;button.textContent=t("loading");
+  try{
+   flows=await load("08-fluxos.json","0998efdbc1b5095efd84ccebf3d9cb2dd4476a0bde14fb9dcc8b797a7164940c");
+   if(!near||!data)throw Error("IBGE");
+   $("place").replaceChildren();$("date").replaceChildren();
+   for(const [code,name] of cities)$("place").add(new Option(name,code));
+   $("place").value=$("city").value;
+   for(let y=2023;y>=2006;y--)$("date").add(new Option(y,y));
+   active=true;lab();
+   $("lab-body").hidden=false;button.hidden=true;
+   $("model").focus({preventScroll:true});
+  }catch{
+   active=false;button.disabled=false;button.textContent=t("error");
+  }
+ };
+ for(const k of ["model","place","date"])$(k).onchange=()=>lab();
+ $("clear").onclick=()=>{rates.fill(0);$("sliders").querySelectorAll("input").forEach(el=>el.value=0);lab()};
+ $("save").onclick=()=>{
+  if(!last)return;
+  const code=$("place").value,year=fiscal()?$("date").value:"2021";
+  const rows=["ibge;ano;modelo;variavel;unidade;variacao_pct_aplicada;referencia;simulacao;diferenca;versao"];
+  fields.forEach((k,i)=>{
+   const x=last.base[i],y=last.sim[i],scalar=["FF","IVEEM"].includes(k);
+   const fmt=v=>scalar?v.toFixed(12):(v/100).toFixed(2);
+   rows.push([code,year,$("model").value,k,scalar?"ponto":"BRL",rates[i]??"",...(x===null?["NA","NA","NA"]:[fmt(x),fmt(y),fmt(y-x)]),"0.4.0"].join(";"));
+  });
+  download("IVEEM-"+$("model").value+"-"+code+"-"+year+".csv",rows.join("\r\n")+"\r\n","text/csv");
+ };
  function language(){
   document.querySelectorAll("[data-key]").forEach(n=>n.textContent=t(n.dataset.key));
   document.title=t("title")+" · IVEEM Paraná";
   if(near)render();
+  if(active)lab(false);
  }
  document.addEventListener("iveem:languagechange",language);
  document.addEventListener("DOMContentLoaded",language);
@@ -79,6 +165,7 @@
   render();
   $("state").hidden=true;
   $("tools").hidden=false;
+  $("open-lab").disabled=false;
  }
  start().catch(()=>{near=null;$("state").dataset.key="error";language()});
 })();

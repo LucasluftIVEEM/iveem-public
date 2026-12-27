@@ -10,7 +10,7 @@ LUFT, Lucas. *IVEEM Paraná — Painel de resultados agregados, 2006–2023*. Ve
 
 **Pesquisa de origem**
 
-LUFT, Lucas. *Vulnerabilidade econômica estrutural nos municípios do Paraná — construção e validação do IVEEM (2006–2023)*. Trabalho de conclusão de curso em Ciências Econômicas, Universidade Estadual de Ponta Grossa, 2026. A publicação do portal não implica endosso institucional.
+LUFT, Lucas. *Vulnerabilidade econômica estrutural nos municípios do Paraná: construção e validação do IVEEM (2006–2023)*. Trabalho de conclusão de curso em Ciências Econômicas, Universidade Estadual de Ponta Grossa, 2026. A publicação do portal não implica endosso institucional.
 
 **Estudos externos**
 

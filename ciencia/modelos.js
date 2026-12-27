@@ -27,5 +27,27 @@ globalThis.IVEEM_SCIENCE=(()=>{
    }).filter(r=>r.code!==key).sort((x,y)=>x.distance-y.distance||x.code.localeCompare(y.code));
   };
  }
- return {study,profile};
+ function adjust(v,pct){
+  check(Number.isSafeInteger(v)&&v>=0&&Number.isInteger(pct)&&Math.abs(pct)<=50);
+  check(Number.isSafeInteger(v*(100+pct)));
+  return Math.round(v*(100+pct)/100);
+ }
+ function finance(row,rates){
+  check(row?.length===4&&rates.length===3);
+  const [rc,rt,tr,index]=row;
+  check(rc>0&&rt+tr<=rc&&(index===null||Number.isFinite(index)&&index>=0&&index<=1));
+  const amounts=[rt,tr,rc-rt-tr],changed=amounts.map((v,i)=>adjust(v,rates[i]));
+  const total=changed.reduce((a,b)=>a+b,0);
+  const ff0=1-rt/rc,ff=1-changed[0]/total;
+  return {base:[...amounts,rc,ff0,index],sim:[...changed,total,ff,index===null?null:index+(ff-ff0)/4]};
+ }
+ function sectors(v,rates){
+  check(v.length===5&&rates.length===4);
+  const [total,...parts]=v.map(n=>n*100000);
+  const sim=parts.map((v,i)=>adjust(v,rates[i]));
+  const delta=sim.reduce((a,v,i)=>a+v-parts[i],0);
+  return {base:[...parts,total],sim:[...sim,total+delta]};
+ }
+ return {study,profile,finance,sectors};
+
 })();

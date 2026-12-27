@@ -6,7 +6,7 @@ Na página Ciência e modelos, foram testados foco e salto de conteúdo por tecl
 
 ## Carga
 
-[Antes](06-antes.json) e [depois](06-navegador.json) do recorte do catálogo de idiomas, na etapa de construção da página. Cada ensaio registra três contextos novos por largura em servidor local sem compressão e sem limitar a velocidade da CPU. Os bytes vistos até a medição caíram de 2.791.462 para 285.460. Os tempos oscilaram. A redução de tráfego não equivale à mesma melhora em velocidade. FCP marca a primeira pintura com conteúdo e load marca o evento de carga. Os arquivos de validação final documentam a versão com o laboratório integrado.
+[Antes](06-antes.json) e [depois](06-navegador.json) do recorte do catálogo de idiomas, na etapa de construção da página. Cada ensaio registra três contextos novos por largura em servidor local sem compressão e sem limitar a velocidade da CPU. Os bytes vistos até a medição caíram de 2.791.462 para 285.460. Os tempos oscilaram. A redução de tráfego não equivale à mesma melhora em velocidade. FCP marca a primeira pintura com conteúdo e load marca o evento de carga. Na [medição com o laboratório](08-navegador.json), a entrada inicial transferiu cerca de 305 KB. As contas do simulador são solicitadas somente ao abri-lo.
 
 ## Dispositivos
 

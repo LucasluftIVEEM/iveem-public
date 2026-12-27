@@ -43,6 +43,35 @@ with sync_playwright() as pw:
         assert snapshot['largura']==w and snapshot['excesso_horizontal_px']==0,snapshot
         results['perfis'].append(dict(largura=w,altura=h,movel_emulado=w<500,amostras=samples,axe=audit(page),medicao=snapshot))
         print(w,samples,flush=True)
+        page.locator('#open-lab').click()
+        expect(page.locator('#lab-body')).to_be_visible(timeout=25000)
+        expect(page.locator('#place')).to_have_value('4106902')
+        page.locator('#change-transfers').focus()
+        page.keyboard.press('ArrowRight')
+        with page.expect_download() as file:page.locator('#save').click()
+        content=Path(file.value.path()).read_text()
+        assert '4106902;2023;fiscal;transfers;BRL;1;' in content
+        dff=float(content.splitlines()[5].split(';')[8])
+        assert dff>0
+        page.locator('#clear').click()
+        expect(page.locator('#change-transfers')).to_have_value('0')
+        page.locator('#place').select_option('4109609')
+        expect(page.locator('#save')).to_be_hidden()
+        assert 'municipio=4109609&ano=2023#fiscal' in page.locator('#source').get_attribute('href')
+        page.locator('#place').select_option('4107553')
+        page.locator('#date').select_option('2008')
+        with page.expect_download() as file:page.locator('#save').click()
+        assert ';IVEEM;ponto;;NA;NA;NA;' in Path(file.value.path()).read_text()
+        page.locator('#model').select_option('vab')
+        page.locator('#change-farm').focus()
+        page.keyboard.press('Home')
+        expect(page.locator('#change-farm')).to_have_value('-50')
+        with page.expect_download() as file:page.locator('#save').click()
+        assert '4107553;2021;vab;farm;BRL;-50;' in Path(file.value.path()).read_text()
+        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        if trial==2: results['perfis'][-1]['axe_laboratorio']=audit(page)
+        assert not results['perfis'][-1]['axe_laboratorio']['violacoes']
+
         if w==320:
             for lang in langs:
                 page.locator('#iveem-language-control select').evaluate('(el,l)=>{el.value=l;el.dispatchEvent(new Event("change"))}',lang)
@@ -50,6 +79,8 @@ with sync_playwright() as pw:
                 assert page.locator('html').get_attribute('lang')==lang,lang
                 assert page.locator('main').get_attribute('dir')==('rtl' if lang in ('ar','ur') else 'ltr')
                 assert page.locator('.peer').count()==6
+                expect(page.locator('#change-farm')).to_have_value('-50')
+                assert page.locator('.metric').count()==5
                 assert page.evaluate("Object.values(IVEEM_CIENCIA_I18N).every(r=>r.length===11&&r.every(v=>v.trim()))")
                 assert page.evaluate("Array.from(document.querySelectorAll('[data-key]')).every(n=>n.textContent.trim())")
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),lang
