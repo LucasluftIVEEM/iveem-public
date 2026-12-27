@@ -1,9 +1,17 @@
 # IVEEM | Portal científico
 
+## Ciência e modelos · 27/12/2026
+
+[Estudos e arquivos](ciencia/README.md) · [Aplicação](https://iveem.com.br/ciencia/) · [Relatório completo](ciencia/relatorio.pdf) · [Reprodução](qa/ciencia/README.md) · [Citação](CITATION.cff)
+
+Os testes externos não demonstraram ganho de previsão do PIB nominal. Consulte as limitações, inclusive a diferença no bootstrap por microrregião, antes de interpretar os resultados.
+
+## Portal
+
 Portal de divulgação da monografia de Ciências Econômicas de Lucas Luft na UEPG (2026), sob orientação da Profa. Dra. Augusta Pelinski Raiher. Não é um site institucional da universidade.
 
 - Domínio: https://iveem.com.br/
-- Versão do portal: **v0.3.1** (arquitetura multipágina, início introdutório e consulta municipal em `/consulta/`)
+- Versão do portal: **v0.4.0** (arquitetura multipágina, início introdutório e consulta municipal em `/consulta/`)
 - Versão da base científica: 2026.12.22-r13-recup.1
 - Escopo: 399 municípios, 2006–2023, 7.182 registros, 7.179 escores completos.
 - [Dicionário, proveniência e limitações](data/README.md)

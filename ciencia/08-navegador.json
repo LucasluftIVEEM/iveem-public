@@ -7,24 +7,24 @@
       "movel_emulado": false,
       "amostras": [
         {
-          "dom_ms": 250.60000000149012,
-          "load_ms": 265.80000000074506,
-          "fcp_ms": 296,
-          "bytes": 305339,
+          "dom_ms": 241.80000000074506,
+          "load_ms": 250.39999999850988,
+          "fcp_ms": 272,
+          "bytes": 305696,
           "excesso": 0
         },
         {
-          "dom_ms": 213.69999999925494,
-          "load_ms": 222,
-          "fcp_ms": 220,
-          "bytes": 305339,
+          "dom_ms": 214.19999999925494,
+          "load_ms": 249.60000000149012,
+          "fcp_ms": 256,
+          "bytes": 305696,
           "excesso": 0
         },
         {
-          "dom_ms": 162.30000000074506,
-          "load_ms": 176.69999999925494,
-          "fcp_ms": 156,
-          "bytes": 305339,
+          "dom_ms": 157.79999999701977,
+          "load_ms": 198,
+          "fcp_ms": 192,
+          "bytes": 305696,
           "excesso": 0
         }
       ],
@@ -40,10 +40,10 @@
         "largura": 1366,
         "altura": 768,
         "excesso_horizontal_px": 0,
-        "fcp_ms": 156,
-        "lcp_ate_clique_ms": 156,
-        "dom_ms": 162.30000000074506,
-        "carga_ms": 176.69999999925494,
+        "fcp_ms": 192,
+        "lcp_ate_clique_ms": 192,
+        "dom_ms": 157.79999999701977,
+        "carga_ms": 198,
         "movimento_reduzido": true
       },
       "axe_laboratorio": {
@@ -59,24 +59,24 @@
       "movel_emulado": true,
       "amostras": [
         {
-          "dom_ms": 164.79999999701977,
-          "load_ms": 190.19999999925494,
-          "fcp_ms": 144,
-          "bytes": 305339,
+          "dom_ms": 187.5,
+          "load_ms": 197.59999999776483,
+          "fcp_ms": 200,
+          "bytes": 305696,
           "excesso": 0
         },
         {
-          "dom_ms": 87.5,
-          "load_ms": 128.30000000074506,
-          "fcp_ms": 160,
-          "bytes": 305339,
+          "dom_ms": 193.80000000074506,
+          "load_ms": 205.89999999850988,
+          "fcp_ms": 200,
+          "bytes": 305696,
           "excesso": 0
         },
         {
-          "dom_ms": 125,
-          "load_ms": 157.89999999850988,
-          "fcp_ms": 128,
-          "bytes": 305339,
+          "dom_ms": 212.59999999776483,
+          "load_ms": 283.19999999925494,
+          "fcp_ms": 208,
+          "bytes": 305696,
           "excesso": 0
         }
       ],
@@ -92,10 +92,10 @@
         "largura": 360,
         "altura": 800,
         "excesso_horizontal_px": 0,
-        "fcp_ms": 128,
-        "lcp_ate_clique_ms": 128,
-        "dom_ms": 125,
-        "carga_ms": 157.89999999850988,
+        "fcp_ms": 208,
+        "lcp_ate_clique_ms": 208,
+        "dom_ms": 212.59999999776483,
+        "carga_ms": 283.19999999925494,
         "movimento_reduzido": true
       },
       "axe_laboratorio": {
@@ -111,24 +111,24 @@
       "movel_emulado": true,
       "amostras": [
         {
-          "dom_ms": 98.10000000149012,
-          "load_ms": 153.69999999925494,
-          "fcp_ms": 172,
-          "bytes": 305339,
+          "dom_ms": 175.89999999850988,
+          "load_ms": 187.19999999925494,
+          "fcp_ms": 180,
+          "bytes": 305696,
           "excesso": 0
         },
         {
-          "dom_ms": 102.09999999776483,
-          "load_ms": 106.89999999850988,
-          "fcp_ms": 124,
-          "bytes": 305339,
+          "dom_ms": 185.89999999850988,
+          "load_ms": 200.80000000074506,
+          "fcp_ms": 184,
+          "bytes": 305696,
           "excesso": 0
         },
         {
-          "dom_ms": 125.5,
-          "load_ms": 145.90000000223517,
-          "fcp_ms": 112,
-          "bytes": 305339,
+          "dom_ms": 166.69999999925494,
+          "load_ms": 178.89999999850988,
+          "fcp_ms": 168,
+          "bytes": 305696,
           "excesso": 0
         }
       ],
@@ -144,10 +144,10 @@
         "largura": 320,
         "altura": 640,
         "excesso_horizontal_px": 0,
-        "fcp_ms": 112,
-        "lcp_ate_clique_ms": 112,
-        "dom_ms": 125.5,
-        "carga_ms": 145.90000000223517,
+        "fcp_ms": 168,
+        "lcp_ate_clique_ms": 168,
+        "dom_ms": 166.69999999925494,
+        "carga_ms": 178.89999999850988,
         "movimento_reduzido": true
       },
       "axe_laboratorio": {

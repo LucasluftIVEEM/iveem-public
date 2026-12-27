@@ -7,3 +7,13 @@ Português do Brasil é a referência. As demais opções são português de Por
 - O catálogo principal passou em 1.950 chaves, depois em 1.951 com a inclusão do acesso aos estudos. Foram verificadas 4.236 combinações de texto e idioma do caderno, 358 respostas de referência da Marie e 3.938 pares traduzidos na verificação de números. A inspeção de sentido é uma amostra de risco e não uma revisão humana nativa de cada resposta livre. Arquivos científicos, nomes próprios e documentos originais conservam o idioma de origem.
 
 A diferença entre versões está no histórico de analises/idiomas.js. Os resultados de qa/ciencia/semantica.cjs são reproduzíveis sem rede.
+
+## Pontos de leitura
+
+| Expressão | O que precisa ser preservado |
+|---|---|
+| Mediana | Posição central na distribuição ordenada, distinta da média. |
+| Razão de chances | Razão entre duas chances. Uma chance é p/(1 − p). |
+| Sem significância estatística | Os dados não bastaram para rejeitar a hipótese nula no nível escolhido. |
+| Receita não informada | Ausência de informação não equivale a valor declarado igual a zero. |
+| Perfil semelhante | A distância descritiva não cria, por si, um grupo de controle. |

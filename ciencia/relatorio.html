@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IVEEM Paraná · Oito estudos e testes da versão 0.4.0</title>
+<link rel="canonical" href="https://iveem.com.br/ciencia/relatorio.html">
+<style>
+*{box-sizing:border-box}body{background:#edf4f8;color:#17324b;font:17px/1.6 system-ui, sans-serif;margin:0}main{max-width:920px;margin:30px auto}header,section{background:white;padding:clamp(20px,5vw,50px);margin-bottom:20px;border-radius:14px;overflow-wrap:anywhere}
+header{border-top:8px solid #087269}a{color:#0f568a;text-underline-offset:.2em}
+h1,h2,h3{line-height:1.18;letter-spacing:-.025em;color:#0b2e4d;margin:1.1em 0 .55em}h1{font-size:clamp(32px,6vw,52px);margin-top:.55em}h2{font-size:1.7em;margin-top:.35em}h3{color:#006760;font-size:1.18em}small{color:#126762;font-weight:750;letter-spacing:.09em}p,ul,ol{margin:.9em 0}li+li{margin-top:.45em}ul,ol{padding-inline-start:1.35em}
+.summary{background:#e9f7f4;border-inline-start:4px solid #12736a;padding:12px 18px}.summary p{margin:.45em 0}.small{font-size:.91em;color:#466177}
+table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.35}th{background:#103c60;color:white}td,th{padding:9px 8px}tr:nth-child(odd){background:#eef5fa}td,th{text-align:right;border-bottom:1px solid #d3e1ed}td:first-child,th:first-child{text-align:left}
+@media(max-width:560px){table{font-size:.78em}td,th{padding:7px 4px}section,header{padding:18px}main{margin:0}h2{font-size:1.4em}}
+@media print{@page{size:A4;margin:19mm 17mm 20mm}body{font:10.2pt/1.42 Arial,sans-serif;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{margin:0}header,section{padding:0;border:0;margin:0}section{break-before:page}h1{font-size:32pt}h2{font-size:19pt}h3{font-size:13pt}h2,h3{break-after:avoid}p,table,li{break-inside:avoid}a{text-decoration:none}.back{display:none}th,td{padding:5pt}#etapa1{font-size:9.6pt;line-height:1.33}#etapa1 p{margin:.63em 0}#etapa1 h3:nth-of-type(2){break-before:page}}
+</style></head><body><main><header id="top">
+<small>IVEEM PARANÁ &nbsp; / &nbsp; PESQUISA ECONÔMICA MUNICIPAL</small>
+<h1>O que os dados permitem concluir?</h1>
+<p class="small">Oito estudos e testes · Portal 0.4.0 · 27 de dezembro de 2026<br>Pesquisa original de Lucas Luft · Ciências Econômicas · UEPG</p>
+<div class="summary">
+<p><strong>7.179 de 7.179 índices completos reproduzidos.</strong> A conferência partiu de agregados. A série continua com as três ausências de 2008.</p>
+<p><strong>O resultado externo contraria a hipótese principal.</strong> Em 2019–20, maior IVEEM acompanhou menor perda de PIB nominal. A associação com a perda populacional em 2010–22 tem sentido oposto.</p>
+<p><strong>Não foi demonstrado ganho de previsão.</strong> Os 3.106 casos de teste também não autorizam concluir que o índice cause mudanças na atividade econômica.</p>
+</div>
+<h3>Guia de leitura</h3>
+<ul><li><a href="#etapa1">1 · Segunda implementação da metodologia</a></li><li><a href="#etapa2">2 · O que se observa fora da base do IVEEM?</a></li><li><a href="#etapa3">3 · Revisão de sentido e cobertura</a></li><li><a href="#etapa4">4 · Identificação e capacidade preditiva</a></li><li><a href="#etapa5">5 · Municípios semelhantes por dados do IBGE</a></li><li><a href="#etapa6">6 · Acessibilidade, desempenho e teste local</a></li><li><a href="#etapa7">7 · Como citar a versão consultada</a></li><li><a href="#etapa8">8 · Laboratório de modelos econômicos</a></li><li><a href="#etapa9">Plano de análise externa · 27 de dezembro de 2026</a></li></ul>
+<p class="small">A série de referência é 2026.12.22-r13-recup.1. O trabalho técnico de reimplementação e os experimentos desta edição são complementares à monografia. Consulte os dados e os programas no <a href="https://github.com/LucasluftIVEEM/iveem-public/tree/v0.4.0">GitHub</a> e o <a href="https://iveem.com.br/ciencia/">painel de Ciência e modelos</a>.</p></header><section id="etapa1"><small>IVEEM &nbsp; / &nbsp; ESTUDO 01</small><h2>1 · Segunda implementação da metodologia</h2>
+<p>Referência de 27/12/2026. Lucas Luft, UEPG, 2026, versão de divulgação 2026.12.22-r13-recup.1. Reimplementação computacional no projeto IVEEM. Não houve certificação por equipe externa. Os coeficientes e os escores públicos continuam os mesmos.</p>
+<p>A rotina lê os agregados da RAIS por município e divisão, inclusive a recuperação de 2011. Exclui a divisão 84. Calcula CP por (86 Σ n² − N²)/(85 N²), BSOF pela parcela fora das 22 divisões sofisticadas e ESE pelas 19 divisões expostas. As listas constam do código. A RAIS individual e a extração original dos vínculos não foram refeitas. Em 2008, a CNAE de 32 vínculos não permite completar Farol, Nova Prata do Iguaçu e Pato Branco. Os três permanecem sem índice, com FF.</p>
+<p>Releitura de 18 arquivos nacionais do Comex Stat e 18 relatórios de VAF da SEFA-PR. As 1.237.797 linhas do Paraná foram totalizadas com zeros apenas após a conferência de cobertura. Controle anual dos totais de FOB e kg por código contra o confronto da API. Nova coleta das 4.517 cotações do SGS 1 do Banco Central do Brasil, licença ODbL. IEXP = FOB × média anual do câmbio / VAF. DEXT = média das reescalas mínimo–máximo de IEXP e ESE no período. A versão de normalização expansiva limita os extremos ao ano de origem.</p>
+<p>FF = 1 − tributos / receitas correntes, com contas em centavos e tratamentos documentados. O programa recalcula as 87 medianas municipais sem o próprio ano e as 15 interpolações pelos extremos reconstruídos. As 7.080 demais razões incluem recuperações e edições documentais. A origem são as rubricas do portal e o arquivo de conciliação, sem nova auditoria contábil de cada documento-fonte. Repetição dos 17.955 casos de limiar R13 e das 52 verificações A03 com respostas arquivadas do Tesouro. Resultados idênticos aos arquivos do caderno. A mudança de edição de Guaratuba já está explicada no <a href="../analises/01-reproducao.md">histórico</a>.</p>
+<p>O cálculo dos componentes e da média simples antecede a leitura da série de controle. As 7.182 FF e os 7.179 índices completos conferem a 10⁻¹⁰, com erro absoluto máximo no índice de aproximadamente 4,44 × 10⁻¹⁶. Nenhuma ausência deslocada.</p>
+<h3>Erros absolutos de reconstrução</h3>
+<table>
+<thead>
+<tr>
+<th>Medida</th>
+<th style="text-align: right;">Pares válidos</th>
+<th style="text-align: right;">Ausentes</th>
+<th style="text-align: right;">Maior diferença</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CP · concentração produtiva</td>
+<td style="text-align: right;">7.179</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4,44 × 10⁻¹⁶</td>
+</tr>
+<tr>
+<td>FF · fragilidade fiscal</td>
+<td style="text-align: right;">7.182</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3,33 × 10⁻¹⁶</td>
+</tr>
+<tr>
+<td>BSOF · baixa sofisticação</td>
+<td style="text-align: right;">7.179</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4,44 × 10⁻¹⁶</td>
+</tr>
+<tr>
+<td>DEXT · exposição externa</td>
+<td style="text-align: right;">7.179</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4,58 × 10⁻¹⁶</td>
+</tr>
+<tr>
+<td>IVEEM · média simples</td>
+<td style="text-align: right;">7.179</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4,44 × 10⁻¹⁶</td>
+</tr>
+</tbody>
+</table>
+<p>O limite foi aplicado aos valores antes de qualquer arredondamento de exibição. Uma única ausência em posição diferente interrompe a rotina. O <a href="01-reconstrucao.json">arquivo de conferência</a> registra também as impressões digitais dos insumos anuais.</p>
+<h3>Conferência da monografia</h3>
+<ul>
+<li>Tabelas 1–5. Estatísticas anuais, extremos por código, correlações e Moran global. Malha municipal IBGE 2022, vizinhos por vértice, segmento ou 1/5/10 centroides mais próximos em EPSG 5880. Pesos de linha unitários. Teste bilateral centrado em −1/398, com 9.999 permutações, semente 20260813. As cinco matrizes confirmam associação espacial positiva nos níveis. Para a variação, os cinco p são superiores a 0,33.</li>
+<li>Tabela 6. Nove alternativas e quintis calculados por teto de 5 × (posto médio − 0,5)/N. Ordem de cada tripla no JSON — Spearman, mesmo quintil, mesmo ou adjacente. 10 mil sorteios uniformes de 0,125 a 0,375 antes da normalização. Quantis 5%, 50%, 95% das correlações. Semente 20260813.</li>
+<li>Tabelas 7–11. Perdas proporcionais (inicial − final)/inicial em 2007–09, 2013–16 e 2019–20. T7 contém rho, p, média e mediana. Quintis com 80/80/79/80/80 municípios. AUC pela comparação de pares e <a href="../analises/03-tabela10.json">checagem de 27 resultados</a> com mil reamostragens em cada combinação de episódio e limiar. Logit conjunto com indicadores de episódio, erros agrupados por município, microrregião e região imediata. Testes bilaterais de Wald.</li>
+<li>Tabelas 12–16. Em cada rodada de validação por episódio, ajuste sem indicadores em dois episódios e teste no terceiro, 798/399 pares. AUC mede ordenação e Brier mede erro quadrático das probabilidades. Os modelos conjuntos verificam extremos expansivos, antecipação e postergação do término, porte inicial, janela 2017–19, expansões e variações absolutas. As razões de chances se referem a +0,10 ponto. O exercício por episódios permite treino no futuro em algumas rodadas e não mede previsão em tempo real.</li>
+<li>Apêndices. Descritivas em casos completos, contagens com e sem FF, quartis de porte fixados em 2006, regressão de 2019 e modelos com os quatro componentes. Os controles automáticos de quatro casas por truncamento somam 243 células selecionadas, com repetições entre tabelas e sem discrepâncias. Não abrangem cada célula dos apêndices, seleção bibliográfica, figuras ou a reconstrução integral dos perímetros fiscais históricos.</li>
+</ul>
+<h3>Nota de atenção · Tabela 11</h3>
+<p>Na reestimação do modelo linear de probabilidade, o wild bootstrap por 39 microrregiões produziu p = 0,1076 para qualquer perda e 0,0066 para perdas de pelo menos 5%. A monografia informa 0,1120 e 0,0050. Foram usadas 4.999 réplicas, hipótese nula imposta, pesos de Rademacher, semente 20260813 e grupos em ordem de código. As três probabilidades por 29 regiões imediatas e o terceiro limiar microrregional conferiram. A ordenação dos grupos afeta o sorteio. As verificações de ordenações alternativas não permitiram atribuir a diferença a uma causa específica. Com 49.999 sorteios por microrregião os valores foram 0,10650, 0,00526 e 0,00004. Nenhuma decisão a 5% mudou. A divergência permanece documentada, sem substituir o resultado publicado ou escolher uma semente para aproximá-lo.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="etapa2"><small>IVEEM &nbsp; / &nbsp; ESTUDO 02</small><h2>2 · O que se observa fora da base do IVEEM?</h2>
+<p>A hipótese era que maior IVEEM inicial acompanhasse perdas maiores. Em cada janela, comparamos os postos do índice e de ln(valor inicial / valor final) nos 399 municípios do Paraná. Uma perda positiva indica queda e uma perda negativa indica crescimento. Fonte externa é origem de dados, não garantia de independência estatística ou de ausência de insumos comuns.</p>
+<table>
+<thead>
+<tr>
+<th>Desfecho e período</th>
+<th style="text-align: right;">Spearman</th>
+<th style="text-align: right;">IC 95% regional</th>
+<th style="text-align: right;">p ajustado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PIB nominal 2019–20, principal</td>
+<td style="text-align: right;">−0,2340</td>
+<td style="text-align: right;">−0,3878 a −0,0696</td>
+<td style="text-align: right;">0,0078</td>
+</tr>
+<tr>
+<td>PIB nominal 2015–16</td>
+<td style="text-align: right;">−0,1208</td>
+<td style="text-align: right;">−0,2204 a −0,0004</td>
+<td style="text-align: right;">0,0636</td>
+</tr>
+<tr>
+<td>PIB nominal 2022–23</td>
+<td style="text-align: right;">−0,1296</td>
+<td style="text-align: right;">−0,2737 a +0,0315</td>
+<td style="text-align: right;">0,0992</td>
+</tr>
+<tr>
+<td>População 2010–22, secundário</td>
+<td style="text-align: right;">+0,4793</td>
+<td style="text-align: right;">+0,3689 a +0,5744</td>
+<td style="text-align: right;">fora da família</td>
+</tr>
+</tbody>
+</table>
+<p><strong>O resultado principal contraria a hipótese.</strong> Em 2019–20, os municípios com IVEEM maior tenderam a ter maior crescimento nominal do PIB. O sinal das outras duas janelas foi o mesmo, sem rejeição a 5% após correção. Variações de preços, peso do setor agropecuário, composição das atividades e tamanho do município podem influir. O PIB corrente não mede produção real, renda familiar nem perda de emprego. A presença de informações econômicas administrativas em fontes distintas também limita a independência do confronto.</p>
+<p>O sinal demográfico é compatível com maior perda ou crescimento mais lento de população, com p bilateral regional de 0,0002 em análise secundária. Usa a base populacional de 2010 compatibilizada pelo IBGE, obtida subtraindo a variação absoluta do total de 2022. Migração, fecundidade, mortalidade e escala municipal impedem atribuição ao índice. Os testes não dão uma validação geral de previsão de crises.</p>
+<h3>Como conferir</h3>
+<p>O <a href="#etapa9">plano</a> antecedeu a leitura dos desfechos. Os dados são do <a href="02-fontes.json">IBGE</a>, SIDRA 5938, 4714 e 4709, unidos por código, sem imputação. Em 4.999 reamostragens com reposição das 29 regiões imediatas, os postos foram recalculados com empates médios. O IC percentil é pontual. O p bilateral usa |rho* − rho| ≥ |rho|, com correção de uma réplica, e o ajuste de Holm cobre apenas as três janelas de PIB. São aproximações com poucos grupos, sujeitos a dependência entre regiões. O JSON ainda mostra p assintótico sob independência municipal para comparação.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="etapa3"><small>IVEEM &nbsp; / &nbsp; ESTUDO 03</small><h2>3 · Revisão de sentido e cobertura</h2>
+<p>Português do Brasil é a referência. As demais opções são português de Portugal, inglês dos Estados Unidos e do Reino Unido, espanhol, francês, chinês, indonésio, árabe, hindi, bengali e urdu. As duas variantes de inglês compartilham o catálogo do caderno.</p>
+<ul>
+<li>Foram corrigidas 60 células distintas de 13 textos ou modelos. O vínculo de salto para o conteúdo foi corrigido em bengali. O texto espanhol sobre o ajuste do RREO dizia média. Agora usa mediana. A tradução francesa das razões de chances sugeria risco. Em hindi e bengali, a ressalva sobre proximidade municipal podia sugerir igualdade de características. A redação explicita que essa equivalência não decorre da distância.</li>
+<li>Os testes por idioma conferem menções a mediana em 15 itens do portal e 15 do caderno, termos de razão de chances, incremento decimal e presença de negações. A validação lexical identifica regressões específicas. Uma negação presente pode ainda estar fora de posição.</li>
+<li>O catálogo principal passou em 1.950 chaves, depois em 1.951 com a inclusão do acesso aos estudos. Foram verificadas 4.236 combinações de texto e idioma do caderno, 358 respostas de referência da Marie e 3.938 pares traduzidos na verificação de números. A inspeção de sentido é uma amostra de risco e não uma revisão humana nativa de cada resposta livre. Arquivos científicos, nomes próprios e documentos originais conservam o idioma de origem.</li>
+</ul>
+<p>A diferença entre versões está no histórico de analises/idiomas.js. Os resultados de qa/ciencia/semantica.cjs são reproduzíveis sem rede.</p>
+<h3>Pontos de leitura</h3>
+<table>
+<thead>
+<tr>
+<th>Expressão</th>
+<th>O que precisa ser preservado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mediana</td>
+<td>Posição central na distribuição ordenada, distinta da média.</td>
+</tr>
+<tr>
+<td>Razão de chances</td>
+<td>Razão entre duas chances. Uma chance é p/(1 − p).</td>
+</tr>
+<tr>
+<td>Sem significância estatística</td>
+<td>Os dados não bastaram para rejeitar a hipótese nula no nível escolhido.</td>
+</tr>
+<tr>
+<td>Receita não informada</td>
+<td>Ausência de informação não equivale a valor declarado igual a zero.</td>
+</tr>
+<tr>
+<td>Perfil semelhante</td>
+<td>A distância descritiva não cria, por si, um grupo de controle.</td>
+</tr>
+</tbody>
+</table><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="etapa4"><small>IVEEM &nbsp; / &nbsp; ESTUDO 04</small><h2>4 · Identificação e capacidade preditiva</h2>
+<h3>A diferença de crescimento mudou em 2020?</h3>
+<p>Fixamos os 80 maiores e os 80 menores IVEEM de 2019. O desfecho é 100 × variação anual do log do PIB municipal nominal em mil reais. As unidades são pontos logarítmicos multiplicados por 100. Não representam variação real de produção. As diferenças abaixo usam o grupo de índice maior menos o grupo de índice menor. Erros agrupados pelas 28 regiões imediatas presentes, com correção de amostra finita e quantis t de 27 graus de liberdade.</p>
+<table>
+<thead>
+<tr>
+<th>Contraste</th>
+<th style="text-align: right;">Diferença</th>
+<th style="text-align: right;">IC 95%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crescimento em 2018</td>
+<td style="text-align: right;">−2,36</td>
+<td style="text-align: right;">−7,46 a +2,73</td>
+</tr>
+<tr>
+<td>Crescimento em 2019</td>
+<td style="text-align: right;">−1,63</td>
+<td style="text-align: right;">−5,61 a +2,35</td>
+</tr>
+<tr>
+<td>Crescimento em 2020</td>
+<td style="text-align: right;">+9,23</td>
+<td style="text-align: right;">+2,47 a +16,00</td>
+</tr>
+<tr>
+<td>Placebo, 2019 menos 2018</td>
+<td style="text-align: right;">+0,74</td>
+<td style="text-align: right;">−7,60 a +9,07</td>
+</tr>
+<tr>
+<td>Mudança, 2020 menos 2019</td>
+<td style="text-align: right;">+10,86</td>
+<td style="text-align: right;">+1,65 a +20,07</td>
+</tr>
+<tr>
+<td>Sensibilidade, 2020 menos a média anterior</td>
+<td style="text-align: right;">+11,23</td>
+<td style="text-align: right;">+3,33 a +19,13</td>
+</tr>
+</tbody>
+</table>
+<p>A diferença aumentou no sentido contrário ao de maior perda entre municípios com índice mais alto. O placebo tem intervalo amplo. O resultado não estabelece tendências paralelas, tampouco descarta diferenças de composição ou choques de preços setoriais. Não há atribuição aleatória nem grupo sem exposição à pandemia. O índice histórico também usa extremos do painel completo. <strong>O efeito causal permanece não identificado.</strong> Os intervalos são pontuais, sem ajuste pela multiplicidade dos diagnósticos.</p>
+<h3>O índice ajuda a prever o crescimento nominal do PIB?</h3>
+<p>Para prever o ano t, treinamos com anos de destino de 2008 até t−1. Os preditores são o log do PIB em t−1, o crescimento em t−1 e, no terceiro modelo, a variante do índice calculada com os extremos de IEXP e ESE observados até t−1. As razões fiscais devem ser diretas, evitando interpolações ou acertos que dependem de anos posteriores. O arquivo 04-expansivo.json traz somente essa variante de teste por código na ordem 2006–23. Nulo indica exclusão. A versão pública permanece inalterada.</p>
+<table>
+<thead>
+<tr>
+<th>Previsão para 2016–23</th>
+<th style="text-align: right;">Erro absoluto médio</th>
+<th style="text-align: right;">Raiz do erro quadrático médio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Média histórica do treino</td>
+<td style="text-align: right;">9,4376</td>
+<td style="text-align: right;">12,8740</td>
+</tr>
+<tr>
+<td>Nível e crescimento defasados</td>
+<td style="text-align: right;">9,3341</td>
+<td style="text-align: right;">12,4515</td>
+</tr>
+<tr>
+<td>Referência mais índice experimental</td>
+<td style="text-align: right;">9,3379</td>
+<td style="text-align: right;">12,4593</td>
+</tr>
+</tbody>
+</table>
+<p>Nos 3.106 pares avaliáveis de 3.192, a inclusão do índice reduziu o erro absoluto médio em cinco dos oito anos. No conjunto, a diferença de erro foi +0,0038. O intervalo de 95% vai de −0,0208 a +0,0267, por 4.999 reamostragens das regiões com os resíduos históricos pareados, sem reestimar os modelos. Não se demonstrou ganho preditivo adicional para este desfecho. As edições retrospectivas não simulam atrasos de divulgação nem revisões em tempo real. O diagnóstico não é previsão individual. Consulte os <a href="04-tempo.json">resultados anuais</a>.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="etapa5"><small>IVEEM &nbsp; / &nbsp; ESTUDO 05</small><h2>5 · Municípios semelhantes por dados do IBGE</h2>
+<p>O perfil externo é fixo no tempo. Usa os 399 municípios, população e habitantes por km² do Censo de 2022, e quatro participações no valor adicionado bruto de 2021, último ano com decomposição setorial nessa edição. Cada percentual é o valor da atividade dividido pelo VAB municipal total. Administração inclui defesa, educação e saúde públicas e seguridade social. Outros serviços excluem esse agregado. Pequenas diferenças da soma frente a 100% decorrem da precisão da tabela.</p>
+<h3>Distância</h3>
+<p>Aplicar log natural à população e densidade. Dividir cada diferença pelo desvio-padrão populacional da variável nos 399 municípios. A distância demográfica é a raiz da média dos dois quadrados padronizados. A setorial é a raiz da média dos quatro quadrados das diferenças padronizadas de participação. O perfil conjunto usa a raiz da média de três termos — quadrado padronizado de população, de densidade e da distância setorial. Assim, o bloco setorial tem peso de um terço. Os pesos são escolhas descritivas. As participações são correlacionadas e somam aproximadamente 100%.</p>
+<p>O painel mostra os cinco menores valores sem o próprio município. Empates usam código IBGE crescente. A planilha lista o vizinho mais próximo de cada código para os perfis all, population e sector. Os 476.406 pares direcionais passaram pelos testes de ordem, simetria e cobertura. No perfil conjunto, em 48 de 399 casos o primeiro vizinho pertence à mesma região imediata. Proximidade estrutural não equivale a proximidade geográfica ou a um controle causal. A comparação histórica por componentes continua disponível no caderno e não incorpora informação futura do Censo.</p>
+<h3>Como a escolha muda os pares</h3>
+<table>
+<thead>
+<tr>
+<th>Perfil</th>
+<th style="text-align: right;">Peso demográfico</th>
+<th style="text-align: right;">Peso setorial</th>
+<th style="text-align: right;">Primeiro par na mesma região imediata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conjunto</td>
+<td style="text-align: right;">2/3</td>
+<td style="text-align: right;">1/3</td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr>
+<td>População e densidade</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr>
+<td>Composição setorial</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">35</td>
+</tr>
+</tbody>
+</table>
+<p>A região não entra na fórmula. Esses totais servem para descrever a distribuição e não para validar um critério de escolha. O <a href="05-vizinhos.csv">CSV dos primeiros vizinhos</a> contém os três resultados por município.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="etapa6"><small>IVEEM &nbsp; / &nbsp; ESTUDO 06</small><h2>6 · Acessibilidade, desempenho e teste local</h2>
+<p>Em 27/12/2026, o Chromium 156 em Linux executou os testes automatizados em servidor local. No <a href="06-portal.json">portal</a>, o axe-core 4.10.3 verificou regras WCAG A e AA automatizáveis em 17 estados. Não foram detectadas violações. Em seis estados, o axe deixou o contraste para inspeção por causa de valores curtos em SVG, sobreposição de sugestões ou tabela parcialmente visível. A <a href="06-contraste.json">verificação complementar</a> das cores de primeiro plano e de fundo sem sobreposição cobriu rótulos, ajuda e células nos temas claro, cinza e preto, com mínimo de 6,05 para 1. A medida não resolve todas as condições de oclusão.</p>
+<p>Na página Ciência e modelos, foram testados foco e salto de conteúdo por teclado, idioma e direção em 12 opções, alteração de município, troca de critério, integridade de arquivos e rejeição de resposta adulterada. Em três larguras e uma verificação adicional em árabe, o axe não registrou violações. A análise por software não certifica conformidade WCAG nem substitui teste com leitores de tela e usuários.</p>
+<h3>Carga</h3>
+<p><a href="06-antes.json">Antes</a> e <a href="06-navegador.json">depois</a> do recorte do catálogo de idiomas, na etapa de construção da página. Cada ensaio registra três contextos novos por largura em servidor local sem compressão e sem limitar a velocidade da CPU. Os bytes vistos até a medição caíram de 2.791.462 para 285.460. Os tempos oscilaram. A redução de tráfego não equivale à mesma melhora em velocidade. FCP marca a primeira pintura com conteúdo e load marca o evento de carga. Na <a href="08-navegador.json">medição com o laboratório</a>, a entrada inicial transferiu cerca de 305 KB. As contas do simulador são solicitadas somente ao abri-lo.</p>
+<h3>Dispositivos</h3>
+<p>As larguras de 360 e 320 px usam emulação de toque e tamanho. O ambiente disponível não forneceu telefone físico. Esta etapa de campo continua aberta. Na seção “Teste no seu dispositivo”, o botão grava localmente dimensões, excesso horizontal, eventos de carga, preferência por movimento reduzido, FCP e maior pintura observada até o clique quando disponíveis. Ausência de suporte gera valor nulo. A página não envia a medição. O JSON não prova por si só que o aparelho é físico.</p>
+<p>Roteiro de campo — identificar separadamente modelo de aparelho, navegador e conexão. Em Android com TalkBack e iOS com VoiceOver, fazer três carregamentos sem cache e três com cache. Verificar 200% de zoom, orientação horizontal e vertical, ordem de foco, anúncio dos resultados, seleção de vizinhos, recuperação de erros e exportação. Não incluir identificadores pessoais. Arquivar os resultados de campo separadamente das simulações.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="etapa7"><small>IVEEM &nbsp; / &nbsp; ESTUDO 07</small><h2>7 · Como citar a versão consultada</h2>
+<p><strong>Portal e código</strong></p>
+<p>LUFT, Lucas. <em>IVEEM Paraná — Portal científico e laboratório de modelos econômicos</em>. Versão 0.4.0. 27 dez. 2026. <a href="https://github.com/LucasluftIVEEM/iveem-public/tree/v0.4.0">Código da versão</a>.</p>
+<p><strong>Dados</strong></p>
+<p>LUFT, Lucas. <em>IVEEM Paraná — Painel de resultados agregados, 2006–2023</em>. Versão 2026.12.22-r13-recup.1. 22 dez. 2026. <a href="https://iveem.com.br/dados/">Dados e metodologia</a>. Informe a data efetiva de acesso. Mantenha os créditos das fontes originais e diferencie as simulações de escores publicados.</p>
+<p><strong>Pesquisa de origem</strong></p>
+<p>LUFT, Lucas. <em>Vulnerabilidade econômica estrutural nos municípios do Paraná: construção e validação do IVEEM (2006–2023)</em>. Trabalho de conclusão de curso em Ciências Econômicas, Universidade Estadual de Ponta Grossa, 2026. A publicação do portal não implica endosso institucional.</p>
+<p><strong>Estudos externos</strong></p>
+<p>Citar também o IBGE, Sistema IBGE de Recuperação Automática, tabelas 5938, 4714 e 4709, API de Localidades e Malha Municipal 2022 do Paraná, conforme a análise. Consultas e hashes em <a href="02-fontes.json">fontes externas</a> e <a href="01-espaco.json">análise espacial</a>.</p>
+<h3>Estado do DOI em 27/12/2026</h3>
+<p>As buscas por IVEEM no título em <a href="https://api.datacite.org/dois?query=titles.title%3AIVEEM">DataCite</a> e por título e autor em <a href="https://api.crossref.org/works?query.title=IVEEM&amp;query.author=Lucas%20Luft">Crossref</a> não localizaram um identificador confirmado para esta versão. Ausência nos resultados consultados não exclui registros com outro título. Nenhum DOI foi atribuído, reservado ou publicado neste processo.</p>
+<p>O <a href="../CITATION.cff">CFF</a> foi validado pelo esquema 1.2.0. O <a href="iveem.bib">arquivo bibliográfico</a> separa software e dados. O <a href="07-pre-deposito.json">rascunho</a> reúne campos para depósito em serviço autorizado. Não é uma submissão. O identificador só entra nas referências depois da confirmação do repositório depositário. Não se atribuiu licença aberta ao software. A <a href="../licenca-dados-v1.html">licença de dados</a> não concede autorização geral de redistribuição. Um eventual depósito precisa respeitar a titularidade, o escopo da licença e as condições de cada fonte.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="etapa8"><small>IVEEM &nbsp; / &nbsp; ESTUDO 08</small><h2>8 · Laboratório de modelos econômicos</h2>
+<p>O simulador apresenta dois exercícios de contabilidade municipal. A escolha de −50% a +50%, em passos de um ponto percentual, delimita o controle da interface. Não se trata de faixa provável. Os valores são nominais no ano escolhido. Restaurar as variações para zero recupera a referência.</p>
+<h3>Modelo de receitas municipais · 2006–2023</h3>
+<p>A receita corrente (RC) é decomposta em tributária (RT), transferências correntes (T) e saldo de outras receitas correntes (O = RC − RT − T). As subcontas, como IPTU, ISS e cotas de transferência, já estão nos totais. Somá-las novamente duplicaria valores. Aplicam-se as três taxas separadamente, com arredondamento em centavos por grupo. As identidades usadas são as seguintes.</p>
+<ul>
+<li>RC simulada = RT simulada + T simulada + O simulada.</li>
+<li>FF simulada = 1 − RT simulada / RC simulada.</li>
+<li>IVEEM simulado = IVEEM de referência + (FF simulada − FF de referência) / 4, com CP, BSOF e DEXT fixos.</li>
+</ul>
+<p>Com receita tributária fixa, mais transferências podem elevar a FF ao mesmo tempo que aumentam os recursos disponíveis. Com os outros grupos fixos, elevar a arrecadação tributária reduz a FF. Essa é uma propriedade da fórmula. O resultado não informa saldo orçamentário, solvência, eficiência ou mérito da administração. A classificação de receitas mudou em 2018. Não se devem combinar percentuais entre exercícios sem conferir o perímetro das contas.</p>
+<p>A matriz 08-fluxos.json tem posições anuais de 2006 a 2023 por código IBGE. Cada posição contém RC, RT e T em centavos e o índice de referência. Estão disponíveis 7.044 pares diretos. Os 138 demais, com tratamento fiscal específico, ficam nulos para evitar misturar perímetros. Para os três casos sem CNAE de 2008, somente as receitas e a FF são calculadas. O painel remete ao diagnóstico com o mesmo município e ano.</p>
+<h3>Modelo de valor adicionado bruto · 2021</h3>
+<p>Os quatro valores setoriais do IBGE recebem taxas próprias. O VAB simulado é o total original mais a soma das variações dos setores. O pequeno resíduo de arredondamento do total original permanece constante. Os valores em mil reais da tabela 5938 foram convertidos para reais. O modelo não supõe efeitos indiretos, migração de empregos, reação fiscal ou multiplicador. VAB não é PIB.</p>
+<h3>Controles</h3>
+<p>Foram testadas todas as combinações de −50%, zero e +50% em cada grupo, totalizando 190.188 cenários de receitas e 32.319 de VAB. Verificaram-se identidade com choque zero, sinal da FF, preservação das lacunas, soma e recomposição do índice a 10⁻¹⁰. O CSV exporta valores do exercício, parâmetros e versão com ponto decimal, separador ponto e vírgula e NA para índice ausente.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="etapa9"><small>IVEEM &nbsp; / &nbsp; APÊNDICE</small><h2>Plano de análise externa · 27 de dezembro de 2026</h2>
+<p>Plano local escrito antes da extração dos desfechos. Não é pré-registro independente. Universo fixo de 399 municípios do Paraná, chaves IBGE de sete dígitos. Nenhuma interpolação de desfecho.</p>
+<ol>
+<li>Comparar o IVEEM inicial à perda proporcional em log do PIB municipal nominal do IBGE. Hipótese direcional de maior perda com maior vulnerabilidade. Janela principal 2019–20. Replicações 2015–16 e 2022–23, conforme disponibilidade. Spearman bilateral, intervalos percentis de 95% por reamostragem de regiões imediatas e ajuste de Holm na família de três testes. Reportar também sinal, resultados nulos e contrários. Examinar a mudança populacional intercensitária de 2010 a 2022 como desfecho secundário. Fontes externas à matriz, com possível sobreposição econômica e de insumos no PIB. Nenhum é padrão-ouro.</li>
+<li>Identificação. Comparar a mudança de crescimento em 2020 entre quintis extremos definidos em 2019. Examinar os dois anos anteriores e um contraste placebo. Agrupar por região imediata. Exposição observacional e choque disseminado impedem interpretar a diferença como efeito causal identificado.</li>
+<li>Previsão retrospectiva. Estimar ano a ano de 2016 a 2023 com treinamento estritamente anterior. Prever crescimento nominal de log do PIB, usando como referências média do treino e regressão com nível e crescimento anterior. Testar ganho incremental da composição com extremos até a origem e razões fiscais diretas. Comparar erro absoluto e quadrático na mesma amostra. Os dados são de edição revisada e não documentam o que estava disponível a cada data.</li>
+<li>Se dados ou definição exigirem mudança, registrar motivo, versão, cobertura e sensibilidade. Nenhuma dessas análises altera o IVEEM.</li>
+</ol><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section></main></body></html>

@@ -1,5 +1,9 @@
 # Estado de publicação da série de 22/12/2026
 
+## Portal 0.4.0 · 27/12/2026
+
+A página [Ciência e modelos](https://iveem.com.br/ciencia/) reúne os [oito estudos](ciencia/README.md), a comparação externa por dados do IBGE e os simuladores de receitas e de valor adicionado. A série do painel não mudou. A execução não registra um DOI nem certifica acessibilidade em aparelhos físicos. [Citações e metadados](ciencia/07-citacao.md).
+
 ## Portal 0.3.1 · 27/12/2026
 
 [Escopo da revisão](analises/00-revisao.md). Foram atualizados o caderno multilíngue, a evidência da Marie e o diagnóstico fiscal. A série de escores e o boletim histórico foram preservados.

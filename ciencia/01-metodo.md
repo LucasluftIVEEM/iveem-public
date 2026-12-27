@@ -10,6 +10,18 @@ FF = 1 − tributos / receitas correntes, com contas em centavos e tratamentos d
 
 O cálculo dos componentes e da média simples antecede a leitura da série de controle. As 7.182 FF e os 7.179 índices completos conferem a 10⁻¹⁰, com erro absoluto máximo no índice de aproximadamente 4,44 × 10⁻¹⁶. Nenhuma ausência deslocada.
 
+## Erros absolutos de reconstrução
+
+| Medida | Pares válidos | Ausentes | Maior diferença |
+|---|---:|---:|---:|
+| CP · concentração produtiva | 7.179 | 3 | 4,44 × 10⁻¹⁶ |
+| FF · fragilidade fiscal | 7.182 | 0 | 3,33 × 10⁻¹⁶ |
+| BSOF · baixa sofisticação | 7.179 | 3 | 4,44 × 10⁻¹⁶ |
+| DEXT · exposição externa | 7.179 | 3 | 4,58 × 10⁻¹⁶ |
+| IVEEM · média simples | 7.179 | 3 | 4,44 × 10⁻¹⁶ |
+
+O limite foi aplicado aos valores antes de qualquer arredondamento de exibição. Uma única ausência em posição diferente interrompe a rotina. O [arquivo de conferência](01-reconstrucao.json) registra também as impressões digitais dos insumos anuais.
+
 ## Conferência da monografia
 
 - Tabelas 1–5. Estatísticas anuais, extremos por código, correlações e Moran global. Malha municipal IBGE 2022, vizinhos por vértice, segmento ou 1/5/10 centroides mais próximos em EPSG 5880. Pesos de linha unitários. Teste bilateral centrado em −1/398, com 9.999 permutações, semente 20260813. As cinco matrizes confirmam associação espacial positiva nos níveis. Para a variação, os cinco p são superiores a 0,33.
