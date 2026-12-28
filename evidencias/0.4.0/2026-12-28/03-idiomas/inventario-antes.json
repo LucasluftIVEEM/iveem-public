@@ -1,0 +1,6578 @@
+{
+  "/": {
+    "distinctStrings": 84,
+    "counts": {
+      "pt-PT": {
+        "translated": 25,
+        "explicitIdentity": 46,
+        "review": 13
+      },
+      "en-US": {
+        "translated": 72,
+        "explicitIdentity": 1,
+        "review": 11
+      },
+      "en-GB": {
+        "translated": 72,
+        "explicitIdentity": 1,
+        "review": 11
+      },
+      "es": {
+        "translated": 68,
+        "explicitIdentity": 5,
+        "review": 11
+      },
+      "fr": {
+        "translated": 72,
+        "explicitIdentity": 1,
+        "review": 11
+      },
+      "zh": {
+        "translated": 73,
+        "explicitIdentity": 0,
+        "review": 11
+      },
+      "hi": {
+        "translated": 73,
+        "explicitIdentity": 0,
+        "review": 11
+      },
+      "ar": {
+        "translated": 73,
+        "explicitIdentity": 0,
+        "review": 11
+      },
+      "bn": {
+        "translated": 73,
+        "explicitIdentity": 0,
+        "review": 11
+      },
+      "id": {
+        "translated": 71,
+        "explicitIdentity": 2,
+        "review": 11
+      },
+      "ur": {
+        "translated": 73,
+        "explicitIdentity": 0,
+        "review": 11
+      }
+    },
+    "candidates": [
+      {
+        "source": "IVEEM",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "PARANÁ",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Paraná",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "01 · CP",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "02 · FF",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "03 · BSOF",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "04 · DEXT",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Nº 001 · Por que os choques não atingem todos da mesma forma?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "28/12/2026 · O IPCA-15 de dezembro, o orçamento de duas famílias e um mapa do emprego formal nos 399 municípios do Paraná em 2023.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Ler o boletim",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IVEEM Paraná",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE — Instituto Brasileiro de Geografia e Estatística. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      },
+      {
+        "source": "IPCA — Índice Nacional de Preços ao Consumidor Amplo. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      }
+    ]
+  },
+  "/boletim-semanal/": {
+    "distinctStrings": 117,
+    "counts": {
+      "pt-PT": {
+        "translated": 7,
+        "explicitIdentity": 28,
+        "review": 82
+      },
+      "en-US": {
+        "translated": 35,
+        "explicitIdentity": 1,
+        "review": 81
+      },
+      "en-GB": {
+        "translated": 35,
+        "explicitIdentity": 1,
+        "review": 81
+      },
+      "es": {
+        "translated": 31,
+        "explicitIdentity": 5,
+        "review": 81
+      },
+      "fr": {
+        "translated": 35,
+        "explicitIdentity": 1,
+        "review": 81
+      },
+      "zh": {
+        "translated": 36,
+        "explicitIdentity": 0,
+        "review": 81
+      },
+      "hi": {
+        "translated": 36,
+        "explicitIdentity": 0,
+        "review": 81
+      },
+      "ar": {
+        "translated": 36,
+        "explicitIdentity": 0,
+        "review": 81
+      },
+      "bn": {
+        "translated": 36,
+        "explicitIdentity": 0,
+        "review": 81
+      },
+      "id": {
+        "translated": 34,
+        "explicitIdentity": 2,
+        "review": 81
+      },
+      "ur": {
+        "translated": 36,
+        "explicitIdentity": 0,
+        "review": 81
+      }
+    },
+    "candidates": [
+      {
+        "source": "IVEEM",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "PARANÁ",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Compreender a economia. Entender seus impactos.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Segundas-feiras, às 8h · horário de Brasília · Acesso gratuito",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Edição inaugural ·",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Nº 001 · Inflação, confiança e desigualdades econômicas",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Por que os choques não atingem todos da mesma forma?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O IPCA-15 de dezembro, o orçamento de duas famílias e um mapa do emprego formal nos 399 municípios do Paraná em 2023.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Ler a edição nº 001",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Baixar PDF",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Conheça a proposta",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A economia faz parte da sua vida. Compreendê-la não deveria ser um privilégio.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Você já se perguntou por que os preços aumentam? Por que os juros mudam? Por que alguns municípios crescem mais do que outros? Ou como uma decisão econômica tomada em Brasília, ou mesmo em outro país, pode afetar o seu trabalho, sua renda e sua cidade?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O Boletim Semanal IVEEM nasce para ajudar você a compreender essas e muitas outras questões. Nossa proposta é aproximar o conhecimento econômico da sociedade, tornando informações complexas mais acessíveis, sem abrir mão do rigor científico.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Didático",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Para todos, mesmo sem conhecimentos prévios de economia.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Científico",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Com dados verificáveis, transparência e reconhecimento das incertezas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Gratuito",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Leitura aberta no site e download em PDF, sem cadastro ou pagamento.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Ler a edição mais recente",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Entender a estrutura do boletim",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que é o Boletim Semanal IVEEM?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "É uma publicação semanal, gratuita e de caráter educativo, dedicada à análise dos principais acontecimentos econômicos regionais, nacionais e internacionais.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Mais do que apresentar notícias, buscamos explicar:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que aconteceu?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Por que aconteceu?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que os dados mostram?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Como isso pode afetar a sociedade?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que podemos aprender com essas experiências?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Sempre que pertinente, relacionaremos esses acontecimentos à realidade dos municípios brasileiros e às quatro dimensões de vulnerabilidade econômica investigadas pelo IVEEM, respeitando o alcance territorial e temporal da base original.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Para quem é o boletim?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Para estudantes, trabalhadores, empresários, pesquisadores, professores, gestores públicos e qualquer pessoa curiosa sobre o funcionamento da sociedade. Você não precisa ter conhecimentos prévios de economia para acompanhar nossas publicações.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Como cada edição será organizada?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Resumo da semana",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Uma apresentação rápida e acessível dos principais acontecimentos econômicos.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que as evidências mostram?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Dados, indicadores, gráficos, mapas e informações provenientes de fontes verificáveis.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Entendendo a economia",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Explicações sobre os mecanismos econômicos envolvidos, suas possíveis causas e consequências.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Aprendendo com a história",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Acontecimentos históricos semelhantes, quando pertinentes, destacando suas diferenças e os ensinamentos que podem oferecer.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que podemos concluir?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Uma síntese das evidências, acompanhada das limitações e incertezas existentes.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que podemos fazer na prática?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Reflexões e possibilidades de ação fundamentadas em evidências, considerando diferentes realidades sociais e econômicas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Cada edição apresentará referências, fontes de informação e, quando necessário, notas metodológicas. O panorama macroeconômico poderá incluir o último Relatório Focus disponível no fechamento editorial, identificando sua data e distinguindo expectativas de resultados observados. O número de acontecimentos variará conforme a relevância e a qualidade das evidências.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Uma maneira diferente de aprender economia",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O boletim combinará gráficos, mapas, infográficos, ilustrações, exemplos cotidianos, explicações intuitivas, análises científicas e comparações históricas. Escolha como explorar cada edição:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Leitura visual",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Entenda os principais resultados com gráficos, mapas e indicadores explicados.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Leitura didática",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Entenda os mecanismos econômicos com exemplos e explicações acessíveis.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Leitura científica",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Aprofunde-se nas evidências, hipóteses, métodos, limitações e referências.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Simplificar a comunicação, nunca a ciência.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Quando serão publicadas as edições?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Toda segunda-feira, às 8h",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Horário de Brasília. As edições estarão disponíveis gratuitamente para leitura integral no site, com possibilidade de baixar cada edição em PDF para leitura offline. Não será necessário cadastro, assinatura ou pagamento.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Nosso compromisso com a ciência e a sociedade",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Rigor científico.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Transparência metodológica.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Informação fundamentada em evidências.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Pluralidade de perspectivas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Independência editorial.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Reconhecimento das incertezas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Correção transparente de eventuais erros.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Democratização do conhecimento econômico.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Não pretendemos oferecer respostas definitivas para todas as questões econômicas. A ciência é um processo contínuo de investigação, questionamento, aprendizado e revisão. Críticas fundamentadas, sugestões e contribuições são sempre bem-vindas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Informação, educação e responsabilidade",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O conteúdo possui finalidade educativa, informativa e de divulgação científica. As análises não constituem aconselhamento financeiro, econômico ou profissional individualizado, nem substituem a orientação de profissionais habilitados.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O boletim interpreta a conjuntura, mas não recalcula automaticamente o índice nem comprova efeitos causais. A base original publicada abrange 399 municípios do Paraná, de 2006 a 2023. Consulte a",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Vamos compreender a economia juntos?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A economia está presente nas decisões que tomamos, nas oportunidades que encontramos e nas dificuldades que enfrentamos. Quanto mais compreendemos seu funcionamento, melhores condições temos para interpretar a realidade, questionar informações e participar conscientemente da sociedade.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Seja bem-vindo ao Boletim Semanal IVEEM.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Conhecimento científico, linguagem acessível e compromisso com a sociedade.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Consulte as edições por data ou baixe o PDF para ler sem conexão.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Material anterior ao lançamento",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Análise histórica do IVEEM, publicada antes da estreia da série semanal numerada.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IVEEM Paraná",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA — Índice Nacional de Preços ao Consumidor Amplo. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      },
+      {
+        "source": "Princípios do boletim",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      }
+    ]
+  },
+  "/boletim-semanal/001/": {
+    "distinctStrings": 343,
+    "counts": {
+      "pt-PT": {
+        "translated": 5,
+        "explicitIdentity": 28,
+        "review": 310
+      },
+      "en-US": {
+        "translated": 38,
+        "explicitIdentity": 1,
+        "review": 304
+      },
+      "en-GB": {
+        "translated": 38,
+        "explicitIdentity": 1,
+        "review": 304
+      },
+      "es": {
+        "translated": 33,
+        "explicitIdentity": 6,
+        "review": 304
+      },
+      "fr": {
+        "translated": 38,
+        "explicitIdentity": 1,
+        "review": 304
+      },
+      "zh": {
+        "translated": 39,
+        "explicitIdentity": 0,
+        "review": 304
+      },
+      "hi": {
+        "translated": 39,
+        "explicitIdentity": 0,
+        "review": 304
+      },
+      "ar": {
+        "translated": 39,
+        "explicitIdentity": 0,
+        "review": 304
+      },
+      "bn": {
+        "translated": 39,
+        "explicitIdentity": 0,
+        "review": 304
+      },
+      "id": {
+        "translated": 37,
+        "explicitIdentity": 2,
+        "review": 304
+      },
+      "ur": {
+        "translated": 39,
+        "explicitIdentity": 0,
+        "review": 304
+      }
+    },
+    "candidates": [
+      {
+        "source": "IVEEM",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "PARANÁ",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Boletim Semanal IVEEM · Nº 001 ·",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "28 de dezembro de 2026",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Inflação, confiança e desigualdades econômicas",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Por que os choques não atingem todos da mesma forma?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Por",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Lucas Luft",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": ", bacharel em Ciências Econômicas pela UEPG",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Semana de 21 a 27 de dezembro de 2026 · Fechamento em 27/12/2026",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Baixar o boletim em PDF",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Ver todas as edições",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Em foco",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Preços",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Confiança",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Atividade",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Focus",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Mapa",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Simulador",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Fontes",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Imprimir",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "1. Municípios em foco e resumo da semana",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Como o emprego formal se distribui no Paraná?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Em 2023,",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "316 dos 399 municípios paranaenses",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "registraram concentração produtiva (CP) abaixo de 0,20. Em 13, a CP chegou a 0,40 ou mais. Os três exemplos a seguir mostram o contraste entre municípios.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Curitiba",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Santo Inácio",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Mirador",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A CP varia de 0 a 1. Quanto maior o valor, mais o emprego formal se concentra em poucos setores. Se um deles reduz as contratações, as alternativas de trabalho em outros setores podem ser mais limitadas. O indicador não mede a inflação local nem prevê perdas. Os exemplos não representam o estado inteiro.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IVEEM, base pública, 2023",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "(escores truncados a quatro casas);",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE, códigos municipais",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Consulte os 399 municípios no mapa.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Divulgações de 21 a 27 de dezembro",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "R$ 216,7 bi",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "VBP agropecuário do Paraná",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "22/12 · Projeção para 2026, com alta nominal de 1,7% sobre 2025.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA-15 · Curitiba (RM)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "23/12 · não representa todo o Paraná.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA-15 · Brasil",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "23/12 · A variação passou de 0,22% em novembro para 0,67% em dezembro.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "84,0 pontos",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Confiança do consumidor",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "22/12 · Alta de 0,5 ponto no mês.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Focus · IPCA de 2027",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "21/12 · A mediana das expectativas era de 5,32% na semana anterior.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Até onde vão os dados?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A pesquisa de preços cobre a região metropolitana de Curitiba. Não há uma taxa de inflação para cada um dos 399 municípios nesta edição.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Fontes da semana:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "BCB (21/12)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE (23/12)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "FGV IBRE (22/12)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "DERAL (22/12)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que muda na sua vida?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Inflação e supermercado:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Inflação é o aumento generalizado dos preços. Uma cesta hipotética de R$ 100 custaria R$ 100,67 após uma alta de 0,67%, como no IPCA-15 de dezembro. Sua cesta real pode variar.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Confiança e emprego:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Se as famílias adiarem compras por insegurança, o comércio pode vender menos. Isso pode afetar contratações, mas não é uma previsão de demissões.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Expectativas e orçamento:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O Focus reúne estimativas de mercado para inflação, juros e crescimento. Elas ajudam a entender cenários futuros, mas não são reajustes de preços nem garantias de resultados.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Agropecuária e sua cidade:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Mudanças nas safras e nos preços podem afetar a renda rural, o comércio e o emprego local. O resultado depende das atividades de cada município.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Exemplos didáticos e mecanismos possíveis, não previsões individuais.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "2. O que as evidências mostram?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "2.1. O IPCA-15 acelerou em dezembro",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA de novembro",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "subiu 0,36%, ante 0,14% em outubro. Acumulou 4,47% no ano e 4,82% em 12 meses. O IBGE divulgou esses dados em 11 de dezembro, antes da semana em análise. A divulgação do IPCA de dezembro está",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "prevista para 12 de janeiro de 2027",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Entenda os indicadores: IPCA e IPCA-15",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Índice Nacional de Preços ao Consumidor Amplo. Mede a variação média dos preços de uma cesta de bens e serviços para famílias com renda de 1 a 40 salários mínimos, nas áreas pesquisadas. É a referência oficial das metas de inflação. A coleta ocorre geralmente do início ao fim do mês.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA-15:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "indicador oficial distinto, divulgado mais cedo, com metodologia semelhante, coleta geralmente do dia 16 do mês anterior ao dia 15 do mês de referência e abrangência geográfica menor (11 áreas, ante 16 no IPCA). É chamado de prévia, mas não é previsão nem resultado parcial exato do IPCA mensal. Ambos podem divergir.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA-15 de dezembro:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,67% no mês, 5,08% em 12 meses; divulgado em 23/12. Não é o fechamento anual do IPCA.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE — IPCA",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA-15",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O IPCA-15 passou de 0,22% para 0,67%, diferença de 0,45 ponto percentual, e acumulou 5,08% em 2026. Não se trata do IPCA definitivo do ano. A coleta de referência do IPCA-15 de dezembro ocorreu de 17 de novembro a 15 de dezembro.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 1 — IPCA-15 mensal, resultado nacional (variação %)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Outubro",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Novembro",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Dezembro",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE, fascículo de dezembro, tabela 1.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 2 — IPCA-15 nacional, variação mensal por grupo (%)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A linha vertical marca o zero. Quedas aparecem à esquerda.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Alimentação e bebidas",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Transportes",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Vestuário",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Habitação",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Despesas pessoais",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Saúde e cuidados pessoais",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Comunicação",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Educação",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Artigos de residência",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE, tabela 1; elaboração IVEEM.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Os grupos reúnem vários bens e serviços; 1,34% em alimentação não significa que todos os alimentos subiram 1,34%. Alimentação, transportes e habitação contribuíram com cerca de 82% do índice mensal. Tomate, cebola e batata-inglesa tiveram aumentos expressivos, mas isso não significa que todos os alimentos ficaram mais caros. O grupo alimentação e bebidas desacelerou ante novembro (1,51%).",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Inflação de 1%: tudo fica 1% mais caro?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Não.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A inflação é uma média ponderada das variações de preços de uma cesta de bens e serviços. Produtos com maior peso no orçamento de referência influenciam mais o índice.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Imagine uma cesta com apenas dois produtos, cada um custando R$ 50:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Produto A: +4%",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "R$ 50 → R$ 52",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Produto B: −2%",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "R$ 50 → R$ 49",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Total: R$ 100 → R$ 101 (+1%).",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Um preço subiu, outro caiu, e a cesta ficou 1% mais cara. Na vida real, os pesos variam entre produtos e famílias.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Mas por que alguns preços caem mesmo com inflação?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Imagine uma boa safra de tomate: se a oferta aumentar e a demanda permanecer semelhante, o preço tende a cair. Já uma quebra de safra pode reduzir a oferta e elevar o preço. Promoções, sazonalidade, custos de produção e transporte, câmbio, estoques e concorrência também influenciam os preços. Assim, encontrar produtos mais baratos no supermercado não contradiz uma inflação positiva: sua cesta, sua loja e o período da compra podem ser diferentes dos pesquisados pelo índice.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "E quando os preços mudam?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O índice divulgado mede variações já observadas durante um período: sua publicação não provoca reajustes automáticos. Os preços podem mudar antes ou depois da divulgação, conforme custos, estoques, demanda, concorrência e decisões das empresas. Contratos com correção monetária seguem o índice, o período de referência e as datas de reajuste previstos nas regras aplicáveis. Não existe prazo único para todos os reajustes.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Exemplo hipotético, com pesos iniciais iguais. Não representa uma previsão de preços nem uma cesta oficial do IBGE.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 3 — IPCA-15 nacional: produtos selecionados, dezembro de 2026 (%)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Tomate",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Cebola",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Batata-inglesa",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Carnes",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Leite longa vida",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE, comentários do fascículo de dezembro.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O tomate subiu 16,52% em todo o Brasil?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Não. O valor resume a variação nacional estimada pelo IPCA-15, com base em preços coletados em 11 áreas urbanas e ponderações do IBGE. Não é o reajuste de cada loja, cidade ou estado. Porto Alegre está na pesquisa; o Amazonas não integra diretamente a cobertura do IPCA-15. Uma pessoa pode encontrar tomate mais barato em sua cidade mesmo com alta nacional.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Se um quilo custasse R$ 10,00 e tivesse exatamente essa alta, passaria a R$ 11,65 (arredondado aos centavos). Exemplo hipotético, não preço observado.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE — abrangência e metodologia do IPCA-15",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 4 — IPCA-15 acumulado em 12 meses, áreas selecionadas (%)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Goiânia",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Porto Alegre",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Brasil",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE, tabela 2.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Curitiba e Porto Alegre referem-se às respectivas áreas metropolitanas pesquisadas; Goiânia, ao município. Brasil é o agregado ponderado das 11 áreas, não a média simples das três localidades exibidas. Cada valor se refere à cesta geral em 12 meses, não ao preço do tomate nem ao mês de dezembro isolado. Diferenças podem refletir preços, pesos de consumo, tarifas e outros fatores; não identificamos causalmente esses determinantes.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Região metropolitana de Curitiba e Brasil",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Comparação regional — IPCA-15 de dezembro de 2026 (variação mensal, %)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Curitiba (RM)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Índice geral",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE, fascículo de dezembro, p. 6, divulgado em 23/12/2026",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": ". Valores conferidos na tabela original.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Enquanto habitação encareceu 0,65% no agregado nacional, o grupo recuou 0,27% na região de Curitiba. Isso não significa que todos os aluguéis ou contas de energia caíram na região.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Como acompanhar os preços no Paraná?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O IPR – Alimentos e Bebidas, do IPARDES, acompanha preços de alimentação no domicílio com notas fiscais eletrônicas, produzindo resultados para o Paraná e nove municípios pesquisados. A cobertura de 91 produtos não inclui todos os bens e serviços do IPCA. Não é substituto do IPCA nem mede separadamente os 399 municípios. Aqui, o IPR aparece como fonte de consulta. A comparação mensal acima usa apenas os dados do IPCA-15.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPARDES — ampliação e painel do IPR",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "2.2. A confiança melhora, mas a avaliação das finanças atuais recua",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que é o ICC?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O Índice de Confiança do Consumidor, da FGV IBRE, reúne respostas de consumidores sobre a situação econômica atual e suas expectativas. É expresso em pontos, não em porcentagem de consumidores nem em valor de compras.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 5 — Confiança do consumidor, índices padronizados (pontos)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A linha dourada marca a referência histórica de 100 pontos. O índice pode ultrapassar esse nível.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "ICC novembro",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "83,5 pontos",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "ICC dezembro",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "84,0 pontos",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Situação atual",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "79,1 pontos",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Expectativas",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "88,2 pontos",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Finanças familiares atuais",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "67,7 pontos",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "FGV IBRE, dezembro de 2026",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "comentários da divulgação",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "84 pontos: isso é bom ou ruim?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A escala da FGV é padronizada: 100 pontos são a referência histórica; abaixo disso, o resultado é desfavorável, e acima, favorável. Não é uma nota de 0 a 100 nem significa que 84% das pessoas estão confiantes. A pesquisa consulta consumidores de sete capitais: Belo Horizonte, Brasília, Porto Alegre, Recife, Salvador, Rio de Janeiro e São Paulo.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Situação atual: avaliação do presente; expectativas: visão dos próximos seis meses; finanças familiares atuais: percepção da própria situação financeira. A confiança melhorou ligeiramente, mas continua abaixo da referência. Não é uma medida direta de renda ou emprego.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "FGV — abrangência da sondagem",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Metodologia, p. 23",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O ICC subiu de 83,5 para 84,0 pontos (+0,5 ponto) e a média móvel trimestral permaneceu em 84,1. A percepção das finanças familiares correntes caiu 1,5 ponto. Sondagens medem percepções; não constituem medidas diretas de consumo realizado nem previsões certas de vendas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "2.3. O PIB do Paraná cresceu no terceiro trimestre",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O IPARDES publicou o resultado em 16 de dezembro, antes da semana analisada.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que é o PIB?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Produto Interno Bruto: valor dos bens e serviços finais produzidos em um território em determinado período. O crescimento real procura descontar os efeitos dos preços; o nominal não. PIB não é o salário de cada morador.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 6 — PIB real, 3º trimestre ante o 2º trimestre de 2026",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Paraná",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPARDES, divulgação de 16/12/2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A diferença é de 0,94 ponto percentual. O PIB nominal do Paraná somou R$ 811,2 bilhões nos quatro trimestres encerrados em setembro de 2026. PIB nominal inclui preços; crescimento real procura medir volume. A média estadual não informa diretamente a trajetória de cada município.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "2.4. A projeção para a agropecuária do Paraná",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que é o VBP?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Valor Bruto da Produção: estima o valor da produção agropecuária a partir dos preços e quantidades produzidas, antes de descontar custos. Não equivale a lucro nem ao PIB do setor.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 7 — VBP agropecuário projetado para 2026",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Pecuária",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "R$ 114,7 bi",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Agricultura",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "R$ 91,7 bi",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Setor florestal",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "R$ 10,3 bi",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "SEAB/DERAL, estimativa de 22/12/2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O DERAL projeta R$ 216,7 bilhões (+1,7% nominal ante 2025). A produção de trigo deve cair 38%, enquanto a produção de milho da primeira safra aumentou 37%, segundo a divulgação. VBP mede valor bruto da produção, não lucro, valor adicionado ou renda disponível. A projeção depende de preços e volumes e será revisada em 2027.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Uma economia municipal exposta a trigo pode enfrentar condições diferentes de outra especializada em milho. Sem dados locais contemporâneos, não podemos inferir quais municípios ganharam ou perderam em 2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "2.5. O que o mercado espera para 2027?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que significam Focus, Selic e câmbio?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Focus:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "pesquisa do Banco Central com expectativas de mercado; não é previsão oficial do BCB.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Selic:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "taxa básica de juros, que influencia o custo do crédito e o retorno de aplicações, sem determinar diretamente todas as taxas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Câmbio:",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "preço de uma moeda em outra; aqui, quantos reais são necessários para comprar um dólar.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 8 — Medianas das expectativas de mercado para 2027",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "PIB real",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Meta Selic no fim do ano",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Câmbio médio de dezembro (R$/US$)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "R$ 5,50",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "R$ 5,55",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Banco Central, Focus de 18/12, divulgado em 21/12.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Como o Banco Central define os indicadores.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O câmbio corresponde à média de dezembro de 2027. A Selic é a meta anualizada esperada para o fim daquele ano. As medianas representam as projeções dos participantes da pesquisa até o fechamento desta edição e podem mudar.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "2.6. A concentração do emprego formal nos municípios paranaenses",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O que significa concentração produtiva (CP)?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "É uma dimensão do IVEEM que sintetiza a concentração setorial do emprego formal. Escores mais altos indicam maior concentração conforme a metodologia do índice; não são probabilidades nem percentuais de risco.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Comparamos os 399 municípios do Paraná com base nos escores de CP de 2023 da versão pública 2026.12.22-r13-recup.1 do IVEEM. A média simples foi 0,1559 e a mediana 0,1309. Cada município recebeu o mesmo peso. Calculamos as estatísticas com os valores originais e truncamos os resultados em quatro casas decimais para exibição.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 9 — Distribuição dos escores CP, 2023",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0 a < 0,10",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "113 municípios",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,10 a < 0,20",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "203 municípios",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,20 a < 0,30",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "55 municípios",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,30 a < 0,40",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "15 municípios",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,40 a 1",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "13 municípios",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Fonte: IVEEM, data/iveem.json; elaboração própria. Classes fixas, limite superior exclusivo, salvo 1.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 10 — Mapa da concentração produtiva, Paraná, 2023",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Consulte um município em 2023",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "399 municípios. Selecione um nome na lista ou toque em uma área do mapa.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0 a < 0,10: 113",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,10 a < 0,20: 203",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,20 a < 0,30: 55",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,30 a < 0,40: 15",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,40 a 1: 13",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Fonte: IVEEM (2023); geometria simplificada da malha municipal IBGE 2022. Escores de 0 a 1, não probabilidades. Classes descritivas, sem limiares de risco validados.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "316 dos 399 municípios têm CP inferior a 0,20; 13 têm CP igual ou superior a 0,40. A distribuição não identifica a cadeia produtiva dominante nem mede exposição específica a trigo, milho ou inflação. Dados de 2023 não são resultados de 2026. A transição RAIS/eSocial nos anos finais exige cautela em comparações temporais.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Reproduzir os cálculos e consultar a base",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Carregue",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "iveem.json",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": ", selecione as linhas cujo segundo elemento é 2023, use o terceiro elemento (CP), conte valores nas classes e calcule média = soma(CP)/399; mediana = 200º valor ordenado. Ver",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "documentação",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": ". Os cálculos foram feitos antes de truncar os escores para quatro casas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "r = [x for x in dados if x[1] == 2023 and x[2] is not None]\nv = sorted(x[2] for x in r)\nassert len(v) == 399\nmedia = sum(v) / len(v)\nmediana = v[199]",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "3. Entendendo a economia",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "3.1. A inflação de cada família",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Imagine que os alimentos subam 1,34% e as demais despesas, 0,40%. A família A dedica 40% do orçamento à alimentação e a família B, 15%. Uma média ponderada dá",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,7760% para A",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "0,5410% para B",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": ". A diferença é de 0,2350 ponto percentual. Mude os pesos ou as taxas para ver como essa diferença se altera.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Simulador didático",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Inflação dos alimentos (%)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Demais despesas (%)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Peso da alimentação na família A (%)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Peso da alimentação na família B (%)",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Restaurar exemplo",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A: 0,7760% · B: 0,5410% · Diferença: 0,2350 p.p.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Modelo hipotético com pesos fixos, sem substituição. Não estima o custo de vida efetivo de qualquer família.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Kaplan e Schulhofer-Wohl (2017), em estudo com dados de compras de famílias, encontram heterogeneidade nas inflações individuais, inclusive diferenças nos preços pagos por bens semelhantes. O exemplo acima ilustra apenas o canal da composição do orçamento; não replica seus resultados nem os extrapola para o Brasil.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "3.2. Da economia nacional à economia local",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Choque de preços ou de produção",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Mudanças possíveis em renda real, custos e demanda",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Respostas diferentes de famílias, setores e municípios",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O IVEEM organiza quatro dimensões: concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. Elas sugerem canais possíveis de transmissão, não previsões determinísticas. Uma economia especializada pode beneficiar-se de um choque positivo ou sofrer mais diante de choque adverso; integração entre setores e capacidades de adaptação também importam. Martin e Sunley (2015) discutem a diversidade conceitual e os determinantes da resiliência regional. Não estimamos aqui efeitos causais.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "4. Aprendendo com a história",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 11 — Brasil: IPCA anual, 2015–2016",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE, divulgação de janeiro de 2017.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Figura 12 — Brasil: crescimento real do PIB, 2015–2016",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE, revisão publicada em 2018.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Em ambos os anos houve retração do PIB, apesar da desaceleração da inflação em 2016. Trata-se de precedente histórico, não previsão de repetição. Um trimestre negativo não equivale a dois anos de contração; os contextos institucionais, fiscais e externos diferem.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "5. O que podemos concluir?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "A análise municipal revela diferenças estruturais expressivas na concentração produtiva de 2023. Os resultados estaduais e nacionais da semana contextualizam possíveis canais de transmissão, mas não permitem atribuir a cada município a inflação, a confiança ou o crescimento observados em outras escalas. A análise descritiva do IVEEM demonstra heterogeneidade da concentração produtiva em 2023, mas não mensura o impacto dos choques de 2026. As expectativas para 2027 são incertas. Para testar efeitos municipais, seriam necessários dados contemporâneos, identificação dos choques e desenho empírico capaz de enfrentar confundimento e causalidade reversa.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "6. O que podemos fazer na prática?",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Famílias",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Comparar preços nos estabelecimentos locais e despesas próprias; considerar substituições sem sacrificar nutrição ou necessidades essenciais. Há custos de tempo e deslocamento.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Trabalhadores",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Acompanhar vagas e qualificação acessível no município e na região de deslocamento, sem comprometer renda ou emprego atual sem avaliar alternativas.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Empresas",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Monitorar custos, demanda e caixa; testar cenários antes de assumir compromissos, considerando custos de ajustes e restrições financeiras.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Gestores públicos",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Acompanhar composição produtiva, receitas e despesas, identificando vulnerabilidades e alternativas compatíveis com restrições fiscais e legais.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Possibilidades gerais de caráter educativo, não recomendações individualizadas nem promessas de resultados. A adequação depende de cada situação.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "7. Fontes e transparência",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE. INPC e IPCA de novembro de 2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Banco Central do Brasil. Sistema Expectativas de Mercado, p. 12.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPARDES. Cobertura do Índice de Preços Regional.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Malha municipal simplificada do IBGE, 2022, disponibilizada pelo IVEEM.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "FGV IBRE. Sondagem do Consumidor: abrangência e conceitos.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "FGV IBRE. Sondagem do Consumidor: aspectos conceituais e metodológicos, 2025, p. 23.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE. IPCA: principais resultados de novembro de 2026. 11 dez. 2026. Calendário de divulgação.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE. IPCA-15: metodologia, população e abrangência.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE. IPCA-15, dezembro de 2026, 23 dez. 2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "FGV IBRE. Sondagem do consumidor, 22 dez. 2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "FGV IBRE. Comentários da sondagem, 22 dez. 2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPARDES. PIB do Paraná, 16 dez. 2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "SEAB/DERAL. Projeção do VBP, 22 dez. 2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "BANCO CENTRAL DO BRASIL. Focus, referência 18 dez. 2026.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE. IPCA de 2016, 2017.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IBGE. Revisão do PIB de 2016, 2018.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "KAPLAN, G.; SCHULHOFER-WOHL, S. Inflation at the household level. Journal of Monetary Economics, v. 91, p. 19–38, 2017. DOI 10.1016/j.jmoneco.2017.08.002.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "MARTIN, R.; SUNLEY, P. On the notion of regional economic resilience: conceptualization and explanation. Journal of Economic Geography, v. 15, n. 1, p. 1–42, 2015. DOI 10.1093/jeg/lbu015.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "LUFT, Lucas. IVEEM, monografia de Ciências Econômicas, UEPG, 2026. Base pública 2026.12.22-r13-recup.1.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Dados e documentação",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Edição 001 · Versão 1.0. A análise dos municípios utiliza a base pública do IVEEM consultada em 28/12/2026. Os gráficos são de elaboração própria, com os dados das fontes indicadas. A discussão dos dois estudos acadêmicos se baseia nos resumos e nos dados bibliográficos.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O IVEEM nasceu de uma monografia na UEPG e é uma iniciativa independente. Este conteúdo tem finalidade educativa. Eventuais correções serão identificadas nesta página.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Envie uma sugestão ou comunique um erro.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Próxima edição prevista para 4 de janeiro de 2027, às 8h (Brasília).",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Simplificar a comunicação, nunca a ciência.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Baixar PDF",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Voltar ao início da edição ↑",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IVEEM Paraná",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "Nesta edição",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "IPCA — Índice Nacional de Preços ao Consumidor Amplo. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      },
+      {
+        "source": "IBGE — Instituto Brasileiro de Geografia e Estatística. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      },
+      {
+        "source": "PIB — Produto Interno Bruto. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      },
+      {
+        "source": "BCB — Banco Central do Brasil. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      },
+      {
+        "source": "RAIS — Relação Anual de Informações Sociais. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      },
+      {
+        "source": "eSocial — Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas. Mostrar explicação",
+        "locales": [
+          "pt-PT"
+        ]
+      },
+      {
+        "source": "Boletim IVEEM nº 001 | Inflação e economias municipais",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      },
+      {
+        "source": "O IPCA-15 de dezembro, o orçamento de duas famílias e um mapa do emprego formal nos 399 municípios do Paraná em 2023.",
+        "locales": [
+          "pt-PT",
+          "en-US",
+          "en-GB",
+          "es",
+          "fr",
+          "zh",
+          "hi",
+          "ar",
+          "bn",
+          "id",
+          "ur"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "origem": "https://iveem.com.br/",
+  "perfis": [
+    {
+      "largura": 1366,
+      "altura": 768,
+      "movel_emulado": false,
+      "amostras": [
+        {
+          "dom_ms": 782.5,
+          "load_ms": 786.3999999985099,
+          "fcp_ms": 684,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 861.3999999985099,
+          "load_ms": 870,
+          "fcp_ms": 612,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 484.19999999925494,
+          "load_ms": 490.5,
+          "fcp_ms": 484,
+          "bytes": 104203,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 1366,
+        "altura": 768,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 484,
+        "lcp_ate_clique_ms": 484,
+        "dom_ms": 484.19999999925494,
+        "carga_ms": 490.5,
+        "movimento_reduzido": true
+      },
+      "axe_laboratorio": {
+        "versao": "4.10.3",
+        "aprovados": 28,
+        "pendentes": [],
+        "violacoes": []
+      }
+    },
+    {
+      "largura": 360,
+      "altura": 800,
+      "movel_emulado": true,
+      "amostras": [
+        {
+          "dom_ms": 492.30000000074506,
+          "load_ms": 501.6000000014901,
+          "fcp_ms": 500,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 517.8999999985099,
+          "load_ms": 527,
+          "fcp_ms": 512,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 459.6000000014901,
+          "load_ms": 465.19999999925494,
+          "fcp_ms": 468,
+          "bytes": 104203,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 360,
+        "altura": 800,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 468,
+        "lcp_ate_clique_ms": 468,
+        "dom_ms": 459.6000000014901,
+        "carga_ms": 465.19999999925494,
+        "movimento_reduzido": true
+      },
+      "axe_laboratorio": {
+        "versao": "4.10.3",
+        "aprovados": 28,
+        "pendentes": [],
+        "violacoes": []
+      }
+    },
+    {
+      "largura": 320,
+      "altura": 640,
+      "movel_emulado": true,
+      "amostras": [
+        {
+          "dom_ms": 505.6000000014901,
+          "load_ms": 534.6999999992549,
+          "fcp_ms": 512,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 491.3999999985099,
+          "load_ms": 494.3999999985099,
+          "fcp_ms": 492,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 521.3999999985099,
+          "load_ms": 530,
+          "fcp_ms": 528,
+          "bytes": 104203,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 320,
+        "altura": 640,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 528,
+        "lcp_ate_clique_ms": 528,
+        "dom_ms": 521.3999999985099,
+        "carga_ms": 530,
+        "movimento_reduzido": true
+      },
+      "axe_laboratorio": {
+        "versao": "4.10.3",
+        "aprovados": 28,
+        "pendentes": [],
+        "violacoes": []
+      }
+    }
+  ],
+  "idiomas": [
+    "pt-BR",
+    "pt-PT",
+    "en-US",
+    "en-GB",
+    "es",
+    "fr",
+    "zh",
+    "hi",
+    "ar",
+    "bn",
+    "id",
+    "ur"
+  ],
+  "chromium": "156.0.8078.79",
+  "axe_ar": {
+    "versao": "4.10.3",
+    "aprovados": 28,
+    "pendentes": [],
+    "violacoes": []
+  },
+  "erros": []
+}

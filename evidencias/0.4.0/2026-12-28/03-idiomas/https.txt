@@ -1,0 +1,27 @@
+/ 200 https://iveem.com.br/ 20893 bytes
+consulta/ 200 https://iveem.com.br/consulta/ 44252 bytes
+metodologia/ 200 https://iveem.com.br/metodologia/ 24056 bytes
+dados/ 200 https://iveem.com.br/dados/ 24041 bytes
+comparador/ 200 https://iveem.com.br/comparador/ 14089 bytes
+boletim-semanal/ 200 https://iveem.com.br/boletim-semanal/ 24417 bytes
+perguntas/ 200 https://iveem.com.br/perguntas/ 51013 bytes
+sobre/ 200 https://iveem.com.br/sobre/ 12715 bytes
+contato/ 200 https://iveem.com.br/contato/ 12476 bytes
+privacidade/ 200 https://iveem.com.br/privacidade/ 18819 bytes
+boletim-semanal/ 200 https://iveem.com.br/boletim-semanal/ 24417 bytes
+boletim-semanal/001/ 200 https://iveem.com.br/boletim-semanal/001/ 87736 bytes
+ciencia/relatorio.html 200 https://iveem.com.br/ciencia/relatorio.html 40174 bytes
+ciencia/relatorio-rev1.pdf 200 https://iveem.com.br/ciencia/relatorio-rev1.pdf 258018 bytes
+ciencia/09-rechecagem.json 200 https://iveem.com.br/ciencia/09-rechecagem.json 2475 bytes
+ciencia/ 200 https://iveem.com.br/ciencia/ 6441 bytes
+ciencia/ibge.json 200 https://iveem.com.br/ciencia/ibge.json 112595 bytes
+ciencia/08-fluxos.json 200 https://iveem.com.br/ciencia/08-fluxos.json 376292 bytes
+analises/ 200 https://iveem.com.br/analises/ 20891 bytes
+data/receitas/manifesto.json 200 https://iveem.com.br/data/receitas/manifesto.json 5944 bytes
+assets/favicon.png 200 https://iveem.com.br/assets/favicon.png 37028 bytes
+favicon.ico 200 https://iveem.com.br/favicon.ico 37050 bytes
+robots.txt 200 https://iveem.com.br/robots.txt 65 bytes
+release.json 200 https://iveem.com.br/release.json 650 bytes
+data/iveem.json 200 https://iveem.com.br/data/iveem.json 837819 bytes
+assets/mapa-pr-2022.json 200 https://iveem.com.br/assets/mapa-pr-2022.json 2902346 bytes
+Produção: HTTPS, HTML, manifesto, dados e malha conferidos. 2026.12.22-r13-recup.1

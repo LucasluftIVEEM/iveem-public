@@ -1,0 +1,600 @@
+{
+  "origem": "https://iveem.com.br",
+  "opcoes": [
+    "pt-BR",
+    "pt-PT",
+    "en-US",
+    "en-GB",
+    "es",
+    "fr",
+    "zh",
+    "hi",
+    "ar",
+    "bn",
+    "id",
+    "ur"
+  ],
+  "chaves_boletim": 121,
+  "chaves_destaque": 3,
+  "telas": [
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "pt-PT",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "en-US",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "en-GB",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "es",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "fr",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "zh",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "hi",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "ar",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "bn",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "id",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "ur",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 320,
+      "idioma": "pt-BR",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "pt-PT",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "en-US",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "en-GB",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "es",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "fr",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "zh",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "hi",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "ar",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "bn",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "id",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "ur",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 320,
+      "idioma": "pt-BR",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "pt-PT",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "en-US",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "en-GB",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "es",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "fr",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "zh",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "hi",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "ar",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "bn",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "id",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "ur",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 320,
+      "idioma": "pt-BR",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "pt-PT",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "en-US",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "en-GB",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "es",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "fr",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "zh",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "hi",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "ar",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "bn",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "id",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "ur",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/",
+      "largura": 1366,
+      "idioma": "pt-BR",
+      "excesso": 0,
+      "seletores": 3,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "pt-PT",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "en-US",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "en-GB",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "es",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "fr",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "zh",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "hi",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "ar",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "bn",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "id",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "ur",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/",
+      "largura": 1366,
+      "idioma": "pt-BR",
+      "excesso": 0,
+      "seletores": 7,
+      "mapa_e_simulador": false
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "pt-PT",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "en-US",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "en-GB",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "es",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "fr",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "zh",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "hi",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "ar",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "bn",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "id",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "ur",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    },
+    {
+      "pagina": "/boletim-semanal/001/",
+      "largura": 1366,
+      "idioma": "pt-BR",
+      "excesso": 0,
+      "seletores": 9,
+      "mapa_e_simulador": true
+    }
+  ],
+  "erros": [],
+  "escopo": "Destaque, apresentação, navegação e controles. Texto assinado e PDF em português do Brasil.",
+  "chromium": "156.0.8078.79"
+}

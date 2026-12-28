@@ -1,5 +1,7 @@
 # IVEEM 0.4.0 · Evidências da versão pública
 
+> **Atualização de 28/12/2026.** A ordem histórica das microrregiões reproduziu os seis valores-p da Tabela 11. Leia o [suplemento com as três publicações](2026-12-28/README.md), o [PDF atualizado](2026-12-28/01-reproducao/relatorio-rev1.pdf) e os registros de testes. Os arquivos abaixo preservam a edição de 27/12.
+
 Data de execução e conferência — 27 de dezembro de 2026. Commit 32f16314c53208163cfca64bee43fa539f299c34. Série original 2026.12.22-r13-recup.1.
 
 O relatório reúne oito etapas e está disponível em https://iveem.com.br/ciencia/relatorio.html. A pasta ciencia contém as notas por etapa, a versão em PDF, dados e resultados calculados. A pasta qa/ciencia documenta os programas e insumos. A pasta publicacao contém os testes realizados após a implantação, tabelas em CSV com separador ponto e vírgula e decimal por vírgula e os cinco identificadores das execuções do GitHub Actions. O código completo está em https://github.com/LucasluftIVEEM/iveem-public/tree/v0.4.0.

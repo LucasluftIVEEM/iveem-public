@@ -1,0 +1,8 @@
+28/12/2026 · Chromium em produção · qa/boletim_idiomas.py
+/ 320 12
+/boletim-semanal/ 320 24
+/boletim-semanal/001/ 320 36
+playwright._impl._errors.TimeoutError: Locator.text_content: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#home-bulletin-title").first
+O navegador não localizou o título ao reabrir a página inicial em 1.366 px. A resposta HTTP dessa tentativa não foi registrada. Causa indeterminada. A verificação foi repetida integralmente, sem alteração no código ou no domínio.

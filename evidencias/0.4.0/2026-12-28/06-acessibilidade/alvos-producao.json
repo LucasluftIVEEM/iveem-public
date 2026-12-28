@@ -1,0 +1,132 @@
+{
+  "pagina": "https://iveem.com.br/boletim-semanal/001/",
+  "chromium": "156.0.8078.79",
+  "ensaios": [
+    {
+      "largura": 320,
+      "toque_emulado": true,
+      "alvos": [
+        {
+          "largura": 50.9375,
+          "altura": 26.796875,
+          "centro_clicavel": true
+        },
+        {
+          "largura": 168.234375,
+          "altura": 25.078125,
+          "centro_clicavel": true
+        }
+      ],
+      "teclado": true,
+      "excesso": 0
+    },
+    {
+      "largura": 360,
+      "toque_emulado": true,
+      "alvos": [
+        {
+          "largura": 50.9375,
+          "altura": 26.796875,
+          "centro_clicavel": true
+        },
+        {
+          "largura": 168.234375,
+          "altura": 25.078125,
+          "centro_clicavel": true
+        }
+      ],
+      "teclado": true,
+      "excesso": 0
+    },
+    {
+      "largura": 390,
+      "toque_emulado": true,
+      "alvos": [
+        {
+          "largura": 50.9375,
+          "altura": 26.796875,
+          "centro_clicavel": true
+        },
+        {
+          "largura": 168.234375,
+          "altura": 25.078125,
+          "centro_clicavel": true
+        }
+      ],
+      "teclado": true,
+      "excesso": 0
+    },
+    {
+      "largura": 768,
+      "toque_emulado": false,
+      "alvos": [
+        {
+          "largura": 46.9375,
+          "altura": 24,
+          "centro_clicavel": true
+        },
+        {
+          "largura": 168.234375,
+          "altura": 25.078125,
+          "centro_clicavel": true
+        }
+      ],
+      "teclado": true,
+      "excesso": 0
+    },
+    {
+      "largura": 1024,
+      "toque_emulado": false,
+      "alvos": [
+        {
+          "largura": 46.9375,
+          "altura": 24,
+          "centro_clicavel": true
+        },
+        {
+          "largura": 168.234375,
+          "altura": 25.078125,
+          "centro_clicavel": true
+        }
+      ],
+      "teclado": true,
+      "excesso": 0
+    },
+    {
+      "largura": 1366,
+      "toque_emulado": false,
+      "alvos": [
+        {
+          "largura": 46.9375,
+          "altura": 24,
+          "centro_clicavel": true
+        },
+        {
+          "largura": 168.234375,
+          "altura": 25.078125,
+          "centro_clicavel": true
+        }
+      ],
+      "teclado": true,
+      "excesso": 0
+    },
+    {
+      "largura": 1440,
+      "toque_emulado": false,
+      "alvos": [
+        {
+          "largura": 46.9375,
+          "altura": 24,
+          "centro_clicavel": true
+        },
+        {
+          "largura": 168.234375,
+          "altura": 25.078125,
+          "centro_clicavel": true
+        }
+      ],
+      "teclado": true,
+      "excesso": 0
+    }
+  ]
+}

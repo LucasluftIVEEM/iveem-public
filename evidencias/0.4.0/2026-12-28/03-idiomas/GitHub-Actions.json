@@ -1,0 +1,56 @@
+[
+  {
+    "conclusion": "success",
+    "head_sha": "d21bcf16256fa6499376ef0a93ac7961c364bce5",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52391878366",
+    "id": 52391878366,
+    "name": "QA dos estudos e modelos",
+    "status": "completed",
+    "updated_at": "2026-12-28T21:44:40Z"
+  },
+  {
+    "conclusion": "success",
+    "head_sha": "d21bcf16256fa6499376ef0a93ac7961c364bce5",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52391875703",
+    "id": 52391875703,
+    "name": "pages build and deployment",
+    "status": "completed",
+    "updated_at": "2026-12-28T21:44:10Z"
+  },
+  {
+    "conclusion": "success",
+    "head_sha": "d21bcf16256fa6499376ef0a93ac7961c364bce5",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52391878193",
+    "id": 52391878193,
+    "name": "QA integral do caderno e da Marie",
+    "status": "completed",
+    "updated_at": "2026-12-28T21:45:04Z"
+  },
+  {
+    "conclusion": "success",
+    "head_sha": "d21bcf16256fa6499376ef0a93ac7961c364bce5",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52391878229",
+    "id": 52391878229,
+    "name": "IndexNow — atualização do portal",
+    "status": "completed",
+    "updated_at": "2026-12-28T21:44:24Z"
+  },
+  {
+    "conclusion": "success",
+    "head_sha": "d21bcf16256fa6499376ef0a93ac7961c364bce5",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52391878197",
+    "id": 52391878197,
+    "name": "QA científico e navegador",
+    "status": "completed",
+    "updated_at": "2026-12-28T21:46:54Z"
+  },
+  {
+    "conclusion": "success",
+    "head_sha": "d21bcf16256fa6499376ef0a93ac7961c364bce5",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52391878135",
+    "id": 52391878135,
+    "name": "QA do portal multipágina",
+    "status": "completed",
+    "updated_at": "2026-12-28T21:48:22Z"
+  }
+]

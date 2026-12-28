@@ -1,0 +1,7 @@
+﻿grupo;contracao;p_monografia;K_historico_4999;p_historico_4999;K_ibge_4999;p_ibge_4999;K_ibge_499999;p_ibge_499999;decisao_a_5_porcento_em_todas_as_execucoes
+microrregiao;> 0%;0,1120;559;0,112000;537;0,107600;53955;0,107912;não rejeita H0
+microrregiao;≥ 5%;0,0050;24;0,005000;32;0,006600;2472;0,004946;rejeita H0
+microrregiao;≥ 10%;0,0002;0;0,000200;0;0,000200;11;0,000024;rejeita H0
+regiao_imediata;> 0%;0,0926;462;0,092600;462;0,092600;42776;0,085554;não rejeita H0
+regiao_imediata;≥ 5%;0,0012;5;0,001200;5;0,001200;447;0,000896;rejeita H0
+regiao_imediata;≥ 10%;0,0002;0;0,000200;0;0,000200;5;0,000012;rejeita H0

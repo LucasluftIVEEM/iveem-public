@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-27",
+  "status": "reproducao_historica_confirmada",
+  "n": 1197,
+  "grupos": {
+    "microrregiao": 39,
+    "regiao_imediata": 29
+  },
+  "semente": 20260813,
+  "B": 4999,
+  "insumos": {
+    "notebook_original": "fe5b056b44a3f09fca02355b765c15e7fce0fe07c1b35bf7c8ed7cba6246bd4f",
+    "mapa_historico": "095f7ea07176c5156f62c2608558f7c4de29faf22d0e2eeb800830c746094b7e",
+    "eventos_R13": "bf38d6733885cecb0c37a2a249fea73fe7cd535b61d32e99185fd58582bfcadc",
+    "eventos_auditados": "206ca688a68d27416f2f1cf94d841b8ca54aa91df3b3ea1c81b5ec92dfc9c363",
+    "base_mestra": "5f7505a6a2721b7ab162e271db3b390d19d4d5148497fa9808ec5327d593fdcb",
+    "ibge_resposta": "aa5f984155444aece8f3647bd480b11fcb41a409c669b2c58bd4410db7ae7c23"
+  },
+  "api_ibge_run": 52166196806,
+  "particoes_identicas": true,
+  "resultado": [
+    {
+      "grupo": "microrregiao",
+      "limiar": 0,
+      "K": 559,
+      "p_monografia": 0.112,
+      "p_reproduzido": 0.112,
+      "p_codigos_IBGE": 0.1076,
+      "p_IBGE_B499999": 0.107912
+    },
+    {
+      "grupo": "microrregiao",
+      "limiar": 5,
+      "K": 24,
+      "p_monografia": 0.005,
+      "p_reproduzido": 0.005,
+      "p_codigos_IBGE": 0.0066,
+      "p_IBGE_B499999": 0.004946
+    },
+    {
+      "grupo": "microrregiao",
+      "limiar": 10,
+      "K": 0,
+      "p_monografia": 0.0002,
+      "p_reproduzido": 0.0002,
+      "p_codigos_IBGE": 0.0002,
+      "p_IBGE_B499999": 0.000024
+    },
+    {
+      "grupo": "regiao_imediata",
+      "limiar": 0,
+      "K": 462,
+      "p_monografia": 0.0926,
+      "p_reproduzido": 0.0926,
+      "p_codigos_IBGE": 0.0926,
+      "p_IBGE_B499999": 0.085554
+    },
+    {
+      "grupo": "regiao_imediata",
+      "limiar": 5,
+      "K": 5,
+      "p_monografia": 0.0012,
+      "p_reproduzido": 0.0012,
+      "p_codigos_IBGE": 0.0012,
+      "p_IBGE_B499999": 0.000896
+    },
+    {
+      "grupo": "regiao_imediata",
+      "limiar": 10,
+      "K": 0,
+      "p_monografia": 0.0002,
+      "p_reproduzido": 0.0002,
+      "p_codigos_IBGE": 0.0002,
+      "p_IBGE_B499999": 0.000012
+    }
+  ],
+  "nota": "A ordem dos rótulos altera a realização Monte Carlo. Dados restritos não republicados. Nenhuma conclusão a 5% mudou."
+}

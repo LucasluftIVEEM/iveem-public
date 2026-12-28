@@ -1,0 +1,27 @@
+{
+  "commit": "d21bcf16256fa6499376ef0a93ac7961c364bce5",
+  "testes": "qa/boletim_idiomas.py",
+  "nota": "Horários de gravação em UTC. As duas execuções completas geraram JSON idêntico, guardado uma vez. Ambas foram feitas após o teste inicial incompleto, sem mudança de código.",
+  "rodadas": [
+    {
+      "fim_utc": "2026-12-28T21:45:27.555824+00:00",
+      "telas_concluidas": 36,
+      "situacao": "interrompida",
+      "registro": "primeira-execucao.txt"
+    },
+    {
+      "fim_utc": "2026-12-28T21:46:13.908997+00:00",
+      "telas_concluidas": 72,
+      "situacao": "completa",
+      "registro": "idiomas-producao.json",
+      "sha256": "e5965c5bd2504d58f72b040d4f29ee890c13775ee053edfe185b0407f76e5460"
+    },
+    {
+      "fim_utc": "2026-12-28T21:46:50.106546+00:00",
+      "telas_concluidas": 72,
+      "situacao": "completa",
+      "registro": "idiomas-producao.json",
+      "sha256": "e5965c5bd2504d58f72b040d4f29ee890c13775ee053edfe185b0407f76e5460"
+    }
+  ]
+}

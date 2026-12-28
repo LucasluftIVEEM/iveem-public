@@ -1,0 +1,183 @@
+{
+  "origem": "https://iveem.com.br/",
+  "perfis": [
+    {
+      "largura": 1366,
+      "altura": 768,
+      "movel_emulado": false,
+      "amostras": [
+        {
+          "dom_ms": 729.5999999977648,
+          "load_ms": 737.3000000007451,
+          "fcp_ms": 768,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 785.1000000014901,
+          "load_ms": 792.1999999992549,
+          "fcp_ms": 812,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 1190.300000000745,
+          "load_ms": 1194.6000000014901,
+          "fcp_ms": 652,
+          "bytes": 104203,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 1366,
+        "altura": 768,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 652,
+        "lcp_ate_clique_ms": 652,
+        "dom_ms": 1190.300000000745,
+        "carga_ms": 1194.6000000014901,
+        "movimento_reduzido": true
+      },
+      "axe_laboratorio": {
+        "versao": "4.10.3",
+        "aprovados": 28,
+        "pendentes": [],
+        "violacoes": []
+      }
+    },
+    {
+      "largura": 360,
+      "altura": 800,
+      "movel_emulado": true,
+      "amostras": [
+        {
+          "dom_ms": 1016.8000000007451,
+          "load_ms": 1020.3000000007451,
+          "fcp_ms": 672,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 787.4000000022352,
+          "load_ms": 795,
+          "fcp_ms": 616,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 613.0999999977648,
+          "load_ms": 619.1999999992549,
+          "fcp_ms": 480,
+          "bytes": 104203,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 360,
+        "altura": 800,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 480,
+        "lcp_ate_clique_ms": 480,
+        "dom_ms": 613.0999999977648,
+        "carga_ms": 619.1999999992549,
+        "movimento_reduzido": true
+      },
+      "axe_laboratorio": {
+        "versao": "4.10.3",
+        "aprovados": 28,
+        "pendentes": [],
+        "violacoes": []
+      }
+    },
+    {
+      "largura": 320,
+      "altura": 640,
+      "movel_emulado": true,
+      "amostras": [
+        {
+          "dom_ms": 497,
+          "load_ms": 505.4000000022352,
+          "fcp_ms": 500,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 589.3000000007451,
+          "load_ms": 592.5,
+          "fcp_ms": 544,
+          "bytes": 104203,
+          "excesso": 0
+        },
+        {
+          "dom_ms": 451.30000000074506,
+          "load_ms": 457.6000000014901,
+          "fcp_ms": 452,
+          "bytes": 104203,
+          "excesso": 0
+        }
+      ],
+      "axe": {
+        "versao": "4.10.3",
+        "aprovados": 27,
+        "pendentes": [],
+        "violacoes": []
+      },
+      "medicao": {
+        "versao": "0.4.0",
+        "pagina": "/ciencia/",
+        "largura": 320,
+        "altura": 640,
+        "excesso_horizontal_px": 0,
+        "fcp_ms": 452,
+        "lcp_ate_clique_ms": 452,
+        "dom_ms": 451.30000000074506,
+        "carga_ms": 457.6000000014901,
+        "movimento_reduzido": true
+      },
+      "axe_laboratorio": {
+        "versao": "4.10.3",
+        "aprovados": 28,
+        "pendentes": [],
+        "violacoes": []
+      }
+    }
+  ],
+  "idiomas": [
+    "pt-BR",
+    "pt-PT",
+    "en-US",
+    "en-GB",
+    "es",
+    "fr",
+    "zh",
+    "hi",
+    "ar",
+    "bn",
+    "id",
+    "ur"
+  ],
+  "chromium": "156.0.8078.79",
+  "axe_ar": {
+    "versao": "4.10.3",
+    "aprovados": 28,
+    "pendentes": [],
+    "violacoes": []
+  },
+  "erros": []
+}

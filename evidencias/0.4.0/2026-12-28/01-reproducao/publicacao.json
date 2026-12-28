@@ -1,0 +1,928 @@
+{
+  "commit": "1d8cda53e5de52d5f03332d6691b905152bb4d49",
+  "hora_utc": "2026-12-28T21:26:52.376322+00:00",
+  "arquivos": 115,
+  "iguais": 115,
+  "resultados": [
+    {
+      "url": "https://iveem.com.br/CITATION.cff",
+      "arquivo": "CITATION.cff",
+      "sha256": "df3bcd8be98437323fddb16cf71998a35e6c67940a8d8ba699b4d7673726a5db",
+      "bytes": 915,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/README.md",
+      "arquivo": "README.md",
+      "sha256": "716f2844f35108948f78c752c14649c45740e98617da72aa9c3e2028a5dd76e1",
+      "bytes": 5341,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/RELEASE.md",
+      "arquivo": "RELEASE.md",
+      "sha256": "6d51b13be249cca10933ed514412c9a3b7f35ace0a5d60954a7e57e4cd9c0593",
+      "bytes": 3970,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/analises/idiomas.js",
+      "arquivo": "analises/idiomas.js",
+      "sha256": "b4a53318cafdcd93fb47cfe785469e6570592a8cac28220ad9ab33339b056df0",
+      "bytes": 334813,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/analises/",
+      "arquivo": "analises/index.html",
+      "sha256": "2e212eefda73cd5f523f4b40c6d0c7f13049f6fbc61eeeac1d92fe775cdd45b0",
+      "bytes": 20891,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/assets/iveem-language.js",
+      "arquivo": "assets/iveem-language.js",
+      "sha256": "548abb15eb22071bbb0cd7cdc40be436a41dad068c746e7024ca3c1b6f82f1f7",
+      "bytes": 29552,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/assets/iveem-native-i18n.js",
+      "arquivo": "assets/iveem-native-i18n.js",
+      "sha256": "c323d89159e7c5755048cf4c5b65dc874ae0be1667c7b68e75c0e51c33585341",
+      "bytes": 2513710,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/boletim-semanal/001/IVEEM-Boletim-001-2026-12-28.pdf",
+      "arquivo": "boletim-semanal/001/IVEEM-Boletim-001-2026-12-28.pdf",
+      "sha256": "be2a8aa923cbbb7c570a7f98d589a024a5e556aa5ede0c889420f2f9b91eae99",
+      "bytes": 664205,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/boletim-semanal/001/capa.png",
+      "arquivo": "boletim-semanal/001/capa.png",
+      "sha256": "e91189e148398d3495ea56b094818d5ceb43271e4560a72b6a19b2e9816950f3",
+      "bytes": 168922,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/boletim-semanal/001/",
+      "arquivo": "boletim-semanal/001/index.html",
+      "sha256": "c43824fba0e70b0f92100b6550385adbf33c11b620c1f7557692603b29a19729",
+      "bytes": 86743,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/boletim-semanal/",
+      "arquivo": "boletim-semanal/index.html",
+      "sha256": "6134f4946c3b28a85f1706d46649ec09b1bf28481bef4df1dbe949ae1cdd3535",
+      "bytes": 24230,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/01-espaco.json",
+      "arquivo": "ciencia/01-espaco.json",
+      "sha256": "41fb1f2716c9cef1453dfcd8d4505ff84f85a63eb3a9c47b9527c2756b0847c4",
+      "bytes": 1551,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/01-metodo.md",
+      "arquivo": "ciencia/01-metodo.md",
+      "sha256": "4ec7b93741e3273e17e14f98245f77d6c0e2d159f10ce3801ad1af608babc63f",
+      "bytes": 5912,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/01-reconstrucao.json",
+      "arquivo": "ciencia/01-reconstrucao.json",
+      "sha256": "4f4aa5d7a0f762f4cc646b7acab5c9c9a911985ce1ad1fbca5594fb7586ccd2d",
+      "bytes": 9527,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/01-tabelas.json",
+      "arquivo": "ciencia/01-tabelas.json",
+      "sha256": "6b573946db2842e5a0d647d2c0a6055e49f238d59789c188182887e08252bb36",
+      "bytes": 32677,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/02-fontes.json",
+      "arquivo": "ciencia/02-fontes.json",
+      "sha256": "799b83e1fcdae6f9b256b91d38875133a0a3e7fc2223308ebcf440fc9091ddf3",
+      "bytes": 1617,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/02-validacao.json",
+      "arquivo": "ciencia/02-validacao.json",
+      "sha256": "0cc8fbda929498c60e7c0358c54c0f0e6fb38698bcc1c78a2a56f412210e214c",
+      "bytes": 1347,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/02-validacao.md",
+      "arquivo": "ciencia/02-validacao.md",
+      "sha256": "ff92772285cba3cc9be60a407514ddf81dc1d3e01125fb95fc52cd17e42cee19",
+      "bytes": 2414,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/03-revisao.md",
+      "arquivo": "ciencia/03-revisao.md",
+      "sha256": "a5a80c021ea9b7dc951a7f60fc5dfc849a2ae4b1d7e2ee98fa429245d3761a85",
+      "bytes": 2181,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/03-semantica.json",
+      "arquivo": "ciencia/03-semantica.json",
+      "sha256": "4cd9e39070f58f3e2ed85e7f077286834d6c33d26611c262ae9017edc916246f",
+      "bytes": 1743,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/04-expansivo.json",
+      "arquivo": "ciencia/04-expansivo.json",
+      "sha256": "18b89ea5128afb2fbb810a315ee7f26a45231adedbb6bde372051efadfed5245",
+      "bytes": 110348,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/04-tempo.json",
+      "arquivo": "ciencia/04-tempo.json",
+      "sha256": "fd9be661e286525a3729e9a840e73fa8355d564cdf2fee5c8011ee4818519ac0",
+      "bytes": 6619,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/04-tempo.md",
+      "arquivo": "ciencia/04-tempo.md",
+      "sha256": "e03fc80e6eb712b4fe6a01ac034f40908df7e59c90bf6f073a4d4efe1f07a20d",
+      "bytes": 2874,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/05-similaridade.md",
+      "arquivo": "ciencia/05-similaridade.md",
+      "sha256": "e5ca66b0daab386d6dddd335a2876af4cf86b1ac9b09548b1d5811b8893dc9b7",
+      "bytes": 2239,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/05-vizinhos.csv",
+      "arquivo": "ciencia/05-vizinhos.csv",
+      "sha256": "130f8e64788344000bda1c25e48b9b59b9c74560eea772fcd12be837d07dc1c3",
+      "bytes": 42324,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/06-acessibilidade.md",
+      "arquivo": "ciencia/06-acessibilidade.md",
+      "sha256": "fa7ce41f1b89825716b3af7b06746ab6a49ca088c9dea9e52eea0fb6b6cf3c87",
+      "bytes": 2762,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/06-antes.json",
+      "arquivo": "ciencia/06-antes.json",
+      "sha256": "59755ac210e1b86b6444391c3a18fcbfce0e0630d3b99ad6e61b89f23e9acac5",
+      "bytes": 3652,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/06-contraste.json",
+      "arquivo": "ciencia/06-contraste.json",
+      "sha256": "5ea8a7f0ae5e0ed0d69fb256f3fd1791d9fd988bcd8382f37af2b766277bb418",
+      "bytes": 997,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/06-navegador.json",
+      "arquivo": "ciencia/06-navegador.json",
+      "sha256": "ac9eef85541185f4ad5920028b2dad9394c89456a850e128948f770da5227d84",
+      "bytes": 3571,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/06-portal.json",
+      "arquivo": "ciencia/06-portal.json",
+      "sha256": "f4183cf2faf614bd7824a55c685eba79315df47cbc6968f8426beeab7bd53100",
+      "bytes": 4147,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/07-citacao.md",
+      "arquivo": "ciencia/07-citacao.md",
+      "sha256": "b31b78f46644b85b142724750c56ed8456f1b744caee57762ae610a833447b20",
+      "bytes": 2231,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/07-pre-deposito.json",
+      "arquivo": "ciencia/07-pre-deposito.json",
+      "sha256": "d2d50e830a4f64f5fcbed7f49449b7408b46c738bdd3f4f2055e90ee98d32672",
+      "bytes": 2120,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/08-fluxos.json",
+      "arquivo": "ciencia/08-fluxos.json",
+      "sha256": "0998efdbc1b5095efd84ccebf3d9cb2dd4476a0bde14fb9dcc8b797a7164940c",
+      "bytes": 376292,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/08-modelos.md",
+      "arquivo": "ciencia/08-modelos.md",
+      "sha256": "78f2e070b6d6205da1da605406649df3a788562b85897d3227ef4d292584fe8a",
+      "bytes": 2764,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/08-navegador.json",
+      "arquivo": "ciencia/08-navegador.json",
+      "sha256": "3d9a2eeb155bd253bed7884751c35e7fefc4b83b55cbd118002c20d6a34fd634",
+      "bytes": 4042,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/08-testes.json",
+      "arquivo": "ciencia/08-testes.json",
+      "sha256": "5d22f91b9f0faa24d96352fadd4592e2ab9706154b018cb41a4256714e832242",
+      "bytes": 156,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/09-bootstrap.json",
+      "arquivo": "ciencia/09-bootstrap.json",
+      "sha256": "26a893a74b6bee070db180b5c55d455a11d5f574e84d2c70a10ae60e652b2787",
+      "bytes": 2198,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/09-bootstrap.md",
+      "arquivo": "ciencia/09-bootstrap.md",
+      "sha256": "465050800728750d6b56a542338d52d7425aa0c21f1dc0df3202b0f25314794c",
+      "bytes": 3757,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/09-rechecagem.json",
+      "arquivo": "ciencia/09-rechecagem.json",
+      "sha256": "71b0300b49d0fb8e854d03fcae4617156031429133bc7ba7f240c703634afb61",
+      "bytes": 2475,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/README.md",
+      "arquivo": "ciencia/README.md",
+      "sha256": "68f669572a582fd689c8e38fe88f29c021ad5fd3f0b8af095ecd1a96e720d801",
+      "bytes": 3451,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/SHA256SUMS",
+      "arquivo": "ciencia/SHA256SUMS",
+      "sha256": "3efe0826497fa6042999bca711e5e1889e732baa58d4f3112dd8cec84ce7fecf",
+      "bytes": 6039,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/ciencia.css",
+      "arquivo": "ciencia/ciencia.css",
+      "sha256": "0d00ea709e82873205967dba98b979325261c2e09826deee9dded167068ca61a",
+      "bytes": 3678,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/ciencia.js",
+      "arquivo": "ciencia/ciencia.js",
+      "sha256": "5bbb324d45fe73a45028ce11cfd64ffb4b1a4d201c84884d9015acc3eb20d859",
+      "bytes": 8009,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/controle.js",
+      "arquivo": "ciencia/controle.js",
+      "sha256": "badce983cf9703b945cecb627865a0e2acada80c3d018edd81b058a46d36c6c5",
+      "bytes": 7732,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/ibge.json",
+      "arquivo": "ciencia/ibge.json",
+      "sha256": "e5ce7e0b6998abad352bf53c4efdbbe8bdbcf20cabf2e496288b8781b82ddf5c",
+      "bytes": 112595,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/idiomas.js",
+      "arquivo": "ciencia/idiomas.js",
+      "sha256": "12e6215f787aee6c910e25ead7ae58059fe548fa2149bfc24ca6ab454f8463ff",
+      "bytes": 29611,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/",
+      "arquivo": "ciencia/index.html",
+      "sha256": "005ab8da400d7c72e068df20e5a22ce21d8d1814a8f86230cb26b1bd83ddaa95",
+      "bytes": 6441,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/iveem.bib",
+      "arquivo": "ciencia/iveem.bib",
+      "sha256": "71a4d0073c2ea724d28d93d3f3ec46988c7aedfa55ed61753631d14e7dfebfff",
+      "bytes": 557,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/modelos.js",
+      "arquivo": "ciencia/modelos.js",
+      "sha256": "1ad6621bc91dfd36412abd350a3bd666622fcd56c5c6d192ff9228b0bef2d59e",
+      "bytes": 2338,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/protocolo.md",
+      "arquivo": "ciencia/protocolo.md",
+      "sha256": "fd5d74d137358c893b949ec1ad3b821e413af42460027e5e6718c9345de0d1f7",
+      "bytes": 1815,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/relatorio-rev1.pdf",
+      "arquivo": "ciencia/relatorio-rev1.pdf",
+      "sha256": "93036ed29f90292ed3b4f12b493964f756c5cf813a1a3cab3941c00484228b3e",
+      "bytes": 258018,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/relatorio.html",
+      "arquivo": "ciencia/relatorio.html",
+      "sha256": "785f5218008581be9e30b74335e8ded914080a46ae7ea214d2b630b0801d0121",
+      "bytes": 40174,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/ciencia/relatorio.pdf",
+      "arquivo": "ciencia/relatorio.pdf",
+      "sha256": "1608d7af7ff08736cabb4cd3ee6dc32883a4cddefddf31ff7fe2dbddd0a7604e",
+      "bytes": 230156,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/comparador/",
+      "arquivo": "comparador/index.html",
+      "sha256": "b0563e30fa46df99c8777f44631c9557218874c50bb6fe36356e36b5edcd92ec",
+      "bytes": 14089,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/consulta/",
+      "arquivo": "consulta/index.html",
+      "sha256": "cb5835bb3bd4c1f043e8b2ee8b16850a011dccb407b1af780bd3b203ebedf669",
+      "bytes": 44252,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/contato/",
+      "arquivo": "contato/index.html",
+      "sha256": "880c4acd4a5088308ad754a1a025c5b948332d6c511314d7897ad0e9036800b7",
+      "bytes": 12476,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/dados/",
+      "arquivo": "dados/index.html",
+      "sha256": "6325eedc148c399a8a721ba5697bee9d71f4626274d6e2ea0e4a4933cc15ad13",
+      "bytes": 24041,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/iveem.json",
+      "arquivo": "data/iveem.json",
+      "sha256": "79fab0daaec6c3aeb8583769d79d39ef2cab8ae5045b7c7563de9ccf1956c9c8",
+      "bytes": 837819,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/preparacao-candidata.md",
+      "arquivo": "data/preparacao-candidata.md",
+      "sha256": "edc76cc9888a3d2081fa62f59565718af5e785ae81880060f6837fe1d2f22e35",
+      "bytes": 3189,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2006.json",
+      "arquivo": "data/receitas/2006.json",
+      "sha256": "23ed9ceaaff935eb0fa89a5911408571bb2dfc18bbda3e59bf53bee5dc9d66d2",
+      "bytes": 517972,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2007.json",
+      "arquivo": "data/receitas/2007.json",
+      "sha256": "29e0234923029da53a6f6c47dcfb0a6a684af682ac639dfced8ca8ed9aea7d23",
+      "bytes": 562774,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2008.json",
+      "arquivo": "data/receitas/2008.json",
+      "sha256": "0ecf875dc8bfa2ea7ed851cd128930143af97da265ab6f0a2eafc6edcf556e9c",
+      "bytes": 567440,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2009.json",
+      "arquivo": "data/receitas/2009.json",
+      "sha256": "5c7540cc582f32946a9ab4d3ad638979c254088c353f446257267be5561a57d3",
+      "bytes": 638514,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2010.json",
+      "arquivo": "data/receitas/2010.json",
+      "sha256": "d8a7f22f9f92929970fa461057811cfcb27cb491a9dbfd1b2253f63b44e3deac",
+      "bytes": 703583,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2011.json",
+      "arquivo": "data/receitas/2011.json",
+      "sha256": "ae1baf227b6494f33e14abed3edd5ec391572215e5488441f677be8d4285100a",
+      "bytes": 713513,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2012.json",
+      "arquivo": "data/receitas/2012.json",
+      "sha256": "f23aef2c95a13897988e566b79d7b5019e437f6a95ac6343aed323fdcf245e59",
+      "bytes": 717365,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2013.json",
+      "arquivo": "data/receitas/2013.json",
+      "sha256": "15a1f1c3d5d17f7ad86fdc935714d9845877753f6f52b5546e596bfe9d5c463a",
+      "bytes": 478262,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2014.json",
+      "arquivo": "data/receitas/2014.json",
+      "sha256": "2ebc25c895c03651bc379e9435db89b3637bb11482802a5d0377f60267a80c3e",
+      "bytes": 515081,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2015.json",
+      "arquivo": "data/receitas/2015.json",
+      "sha256": "9201979b72a4bd410f1a8a8bdc6a52dedeb4a81602bb9be59be35297a03609be",
+      "bytes": 633378,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2016.json",
+      "arquivo": "data/receitas/2016.json",
+      "sha256": "906742fe7f49b8bb0dacd0f8e545218d6fa54fad40e70bb59064b9fe8aa1b85a",
+      "bytes": 675617,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2017.json",
+      "arquivo": "data/receitas/2017.json",
+      "sha256": "70b79d669a31cb3cb8fbd62cdb451b5611f8d96b914d0c6ebcae8a655c9824d3",
+      "bytes": 675010,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2018.json",
+      "arquivo": "data/receitas/2018.json",
+      "sha256": "fee5d225345d5c73aa798cc0931e36427701708b5aca404e659c1c5b9dd8b424",
+      "bytes": 647173,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2019.json",
+      "arquivo": "data/receitas/2019.json",
+      "sha256": "92a9ea841b7e6dabce14c3ea5a1bca51efdcfd4551bae3bfc611f0681f53f4ee",
+      "bytes": 712378,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2020.json",
+      "arquivo": "data/receitas/2020.json",
+      "sha256": "e4ba262b58ecdfd35e8d41239daf6c6ffb86c89b9d7d2e0ab53d1e391b449cea",
+      "bytes": 732447,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2021.json",
+      "arquivo": "data/receitas/2021.json",
+      "sha256": "7f5d1f86a4c60827b4ca63e8ceaf537fd52d153692dc2d59c61bd9e8d2e5c9d2",
+      "bytes": 736983,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2022.json",
+      "arquivo": "data/receitas/2022.json",
+      "sha256": "4e5f9cbc2d99db403bd441002e7734333bcad02eaa25cffc8e3decd891c22e8f",
+      "bytes": 799188,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/2023.json",
+      "arquivo": "data/receitas/2023.json",
+      "sha256": "0fbb3b4f6da522042a5d3d31fcdbf9c34ebe92d2df0e4b4c2ddbbd9350b20d8d",
+      "bytes": 832748,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/data/receitas/manifesto.json",
+      "arquivo": "data/receitas/manifesto.json",
+      "sha256": "99f8db77e209c67e4830c1e36154802331a29d5083fc003245ecfabbe0d33e1d",
+      "bytes": 5944,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/",
+      "arquivo": "index.html",
+      "sha256": "b7ee22dc08888b493860c16e4d0f9270c1e46c8238bf498cfb3ad13f40496b72",
+      "bytes": 20830,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/metodologia/",
+      "arquivo": "metodologia/index.html",
+      "sha256": "069f858db95144c0aa53531d57f129b91057660b47682a6c8ae7609b46c3b2ed",
+      "bytes": 24056,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/perguntas/",
+      "arquivo": "perguntas/index.html",
+      "sha256": "7c3fc78ff98c859b2aaf7d611a130b7cd500544a33d574993d09bb9fedcc01b1",
+      "bytes": 51013,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/privacidade/",
+      "arquivo": "privacidade/index.html",
+      "sha256": "a831cc147cd2695db66f43d3660e7388c6b631cfe2234787b05f290f9fee6b24",
+      "bytes": 18819,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/I18N-REVIEW.md",
+      "arquivo": "qa/I18N-REVIEW.md",
+      "sha256": "8df443ae54dc1a877c05c89fa0726cca1db7c1d41bc1d7b833593888c04621ff",
+      "bytes": 5265,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/analises_publicacao.py",
+      "arquivo": "qa/analises_publicacao.py",
+      "sha256": "11882b17ec95352ff3b2216600448b904f55c34e0fb6257b2a3f91cf48658639",
+      "bytes": 4967,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/.gitignore",
+      "arquivo": "qa/ciencia/.gitignore",
+      "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+      "bytes": 13,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/README.md",
+      "arquivo": "qa/ciencia/README.md",
+      "sha256": "8436b07132f60f23003f06b4e64649970a64e02f53388b16426aa14c60055b3d",
+      "bytes": 5712,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/bootstrap.py",
+      "arquivo": "qa/ciencia/bootstrap.py",
+      "sha256": "63cd1ea7314c93279829db9b0a1af2c7001408bfc96c03d13d84a2b9a8a3ce7f",
+      "bytes": 6061,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/cambio.py",
+      "arquivo": "qa/ciencia/cambio.py",
+      "sha256": "cf6b1ec96e11c3ae9c49c86bf5e69ff88e6eba3902fa7820102ed88a11f33093",
+      "bytes": 1501,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/citacao.py",
+      "arquivo": "qa/ciencia/citacao.py",
+      "sha256": "236d16f7a7e95aee0194dc5f1503b741dcf02e47f1b5658954a7bea5ab06e365",
+      "bytes": 2367,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/conferir.py",
+      "arquivo": "qa/ciencia/conferir.py",
+      "sha256": "8dae8722c7212ae91a475f153ce5a80a3e31d443206906b918de33f11440cc47",
+      "bytes": 4335,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/contraste.py",
+      "arquivo": "qa/ciencia/contraste.py",
+      "sha256": "98d3826f5ae65feff2aa989daf141394fc02db06750cd935710d36df1b0cc8bf",
+      "bytes": 1957,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/controle.cjs",
+      "arquivo": "qa/ciencia/controle.cjs",
+      "sha256": "a071e514319d4ddd806dd41fed444e7a4ba60ff1c427c24fa037cc10d174327d",
+      "bytes": 395,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/espaco.py",
+      "arquivo": "qa/ciencia/espaco.py",
+      "sha256": "dc9f08b218d4608b89e6ab0a3026f84ed40ce9aa30641fdf5ea215b1d1c5956c",
+      "bytes": 3110,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/expansivo.py",
+      "arquivo": "qa/ciencia/expansivo.py",
+      "sha256": "77c77987edc51aefd834a0d23f8d1260f0db6326862b960ea9f975d4c995ba20",
+      "bytes": 540,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/fluxos.py",
+      "arquivo": "qa/ciencia/fluxos.py",
+      "sha256": "85a46a4c45b5a74463ee8e7f316060f81edefcf9c441a008403811f47bc000f9",
+      "bytes": 1212,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/ibge.py",
+      "arquivo": "qa/ciencia/ibge.py",
+      "sha256": "13b8c2114a34f8c9ebabb6e021a79720dfae5dc3fc2bcdffec918ccb2bdba4ff",
+      "bytes": 3495,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/modelos.cjs",
+      "arquivo": "qa/ciencia/modelos.cjs",
+      "sha256": "f5419e52e03a296873ba0e869d965c25684a80cba2091816abe81cdce734cfb9",
+      "bytes": 1798,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/navegador.py",
+      "arquivo": "qa/ciencia/navegador.py",
+      "sha256": "cce9dae07e78fa897c9da6df97310b79012fd40b423e4f6c8ea6a14783cf0526",
+      "bytes": 7215,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/reconstruir.py",
+      "arquivo": "qa/ciencia/reconstruir.py",
+      "sha256": "1e1bf3fa26e2164b2bb1cf2615d2c44663504bb3eacfcefc009ccacaa56f573d",
+      "bytes": 10106,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/referencias.json",
+      "arquivo": "qa/ciencia/referencias.json",
+      "sha256": "e8e26c944399dddfb7d8933985723565f8d3d64917d25f72ce4ac5fde89372ed",
+      "bytes": 2084,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/relatorio.py",
+      "arquivo": "qa/ciencia/relatorio.py",
+      "sha256": "73d7e13dca998067914ae3d4f0e089288fef2bd25db88a9dbea915e03d5f0ab0",
+      "bytes": 6355,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/semantica.cjs",
+      "arquivo": "qa/ciencia/semantica.cjs",
+      "sha256": "6f0108e4f0a2444450df3ba4a301fddc30d4c01ea039e7deda50511f8efc91b1",
+      "bytes": 1733,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/tabelas.py",
+      "arquivo": "qa/ciencia/tabelas.py",
+      "sha256": "026f2fca289a1ca50728c6655a1693c8550c1ae8deb06b70da3ea60d0ffbde68",
+      "bytes": 11576,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/tempo.py",
+      "arquivo": "qa/ciencia/tempo.py",
+      "sha256": "08e8e1e8a8fbe72e58b9a4fbbeadc5462d5764d6d4b869cba676ab1573df51ad",
+      "bytes": 3473,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/validacao.py",
+      "arquivo": "qa/ciencia/validacao.py",
+      "sha256": "55f895e3a0eda8050ac4e1926ae3003c6ac7f25a652b5924babab3543a4c9ecc",
+      "bytes": 2780,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/ciencia/vizinhos.cjs",
+      "arquivo": "qa/ciencia/vizinhos.cjs",
+      "sha256": "b89d75865e565e6dad461d6fcf2a5f6f2e73aa0a98680937018a75931e627a2c",
+      "bytes": 1438,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/indexnow.py",
+      "arquivo": "qa/indexnow.py",
+      "sha256": "e61a7ea5111a5ddc61354c26da23c699be29da0d4a876279734d9ebf61bc69f9",
+      "bytes": 3918,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/production_smoke.py",
+      "arquivo": "qa/production_smoke.py",
+      "sha256": "9a4bf3831079eb44edf78dcf3e4e5a998bf325cb8fe8c3ebdab456551fc5a1aa",
+      "bytes": 3926,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/reconsulta_fontes.py",
+      "arquivo": "qa/reconsulta_fontes.py",
+      "sha256": "18af2ec27d9f5ef5ec583aac5fc2c9a058842449d0509fea2be5b88a1c57be63",
+      "bytes": 5220,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/robustez_publica.py",
+      "arquivo": "qa/robustez_publica.py",
+      "sha256": "d977e58ffd393e20a4bbe4af887984979b8855cdd77239364d3a205e49391fa3",
+      "bytes": 2885,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/site_i18n.cjs",
+      "arquivo": "qa/site_i18n.cjs",
+      "sha256": "5e117ec72f1a0be5d28c5804d8fd4ea503e4f704c5267935d2f1db59db033973",
+      "bytes": 8958,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/qa/validar_candidata.py",
+      "arquivo": "qa/validar_candidata.py",
+      "sha256": "2dcc36b906bd448e295807f5295a42d7eb2d55c9dcff56fc8f27651cedf83233",
+      "bytes": 9021,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/release.json",
+      "arquivo": "release.json",
+      "sha256": "2148b6c1fa81f527e04909b14256491390464c531ca237c6003235ebd84131a9",
+      "bytes": 650,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/sitemap.xml",
+      "arquivo": "sitemap.xml",
+      "sha256": "75098653728bc4f7cddaee48d53dd6525927a9ef5c04ddd987b86de13e997119",
+      "bytes": 1454,
+      "http": 200,
+      "confere": true
+    },
+    {
+      "url": "https://iveem.com.br/sobre/",
+      "arquivo": "sobre/index.html",
+      "sha256": "db86e280e45ca96a5ed3e863f12e204dede4d6ac2908e199465ae31668f1a3fb",
+      "bytes": 12715,
+      "http": 200,
+      "confere": true
+    }
+  ]
+}

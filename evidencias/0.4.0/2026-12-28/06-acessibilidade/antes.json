@@ -1,0 +1,551 @@
+{
+  "url": "https://iveem.com.br/",
+  "scope": "WCAG A/AA automatizável, 19 estados incluindo páginas independentes e temas escuros; revisão manual continua necessária",
+  "results": [
+    {
+      "state": "desktop inicial",
+      "axe_version": "4.10.3",
+      "passes": 32,
+      "inapplicable": 30,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop comparação",
+      "axe_version": "4.10.3",
+      "passes": 31,
+      "inapplicable": 31,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop FAQ aberto",
+      "axe_version": "4.10.3",
+      "passes": 28,
+      "inapplicable": 34,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop metodologia/",
+      "axe_version": "4.10.3",
+      "passes": 22,
+      "inapplicable": 40,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop dados/",
+      "axe_version": "4.10.3",
+      "passes": 27,
+      "inapplicable": 35,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop boletim-semanal/",
+      "axe_version": "4.10.3",
+      "passes": 24,
+      "inapplicable": 38,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "help": "Elements must only use permitted ARIA attributes",
+          "nodes": [
+            {
+              "alvo": [
+                "div[aria-label=\"Princípios do boletim\"]"
+              ],
+              "motivo": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute.",
+              "trechos": "<div class=\"bi-grid\" aria-label=\"Princípios do boletim\">"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "state": "desktop boletim-semanal/001/",
+      "axe_version": "4.10.3",
+      "passes": 34,
+      "inapplicable": 28,
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "description": "Ensure touch targets have sufficient size and space",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "target-size",
+                  "data": {
+                    "messageKey": "partiallyObscured",
+                    "minSize": 24,
+                    "width": 46.9,
+                    "height": 1.6
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<a href=\"/dados/\">Dados e documentação</a>",
+                      "target": [
+                        "li:nth-child(19) > a[href$=\"dados/\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Target has insufficient size because it is partially obscured (smallest space is 46.9px by 1.6px, should be at least 24px by 24px)"
+                },
+                {
+                  "id": "target-offset",
+                  "data": {
+                    "closestOffset": 1.6,
+                    "minOffset": 24
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<a href=\"https://doi.org/10.1093/jeg/lbu015\">MARTIN, R.; SUNLEY, P. On the notion of regional economic resilience: conceptualization and explanation. Journal of Economic Geography, v. 15, n. 1, p. 1–42, 2015. DOI 10.1093/jeg/lbu015.</a>",
+                      "target": [
+                        "li:nth-child(18) > a"
+                      ]
+                    },
+                    {
+                      "html": "<a href=\"/dados/\">Dados e documentação</a>",
+                      "target": [
+                        "li:nth-child(19) > a[href$=\"dados/\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 1.6px instead of at least 24px."
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" class=\"abbr-help\" data-term=\"IVEEM\" aria-label=\"IVEEM — Índice de Vulnerabilidade Econômica Estrutural Municipal. Mostrar explicação\" aria-expanded=\"false\">IVEEM</button>",
+              "target": [
+                "li:nth-child(19) > .abbr-text > .abbr-help[data-term=\"IVEEM\"][type=\"button\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Target has insufficient size because it is partially obscured (smallest space is 46.9px by 1.6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 1.6px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "alvo": [
+                ".ed-flow > span[aria-hidden=\"true\"]:nth-child(2)"
+              ],
+              "motivo": "Fix any of the following:\n  Element content contains only non-text characters",
+              "trechos": "<span aria-hidden=\"true\">↓</span>"
+            },
+            {
+              "alvo": [
+                "span[aria-hidden=\"true\"]:nth-child(4)"
+              ],
+              "motivo": "Fix any of the following:\n  Element content contains only non-text characters",
+              "trechos": "<span aria-hidden=\"true\">↓</span>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "state": "desktop ciencia/relatorio.html",
+      "axe_version": "4.10.3",
+      "passes": 15,
+      "inapplicable": 47,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop sobre/",
+      "axe_version": "4.10.3",
+      "passes": 24,
+      "inapplicable": 38,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop contato/",
+      "axe_version": "4.10.3",
+      "passes": 22,
+      "inapplicable": 40,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop privacidade/",
+      "axe_version": "4.10.3",
+      "passes": 27,
+      "inapplicable": 35,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "mobile menu aberto",
+      "axe_version": "4.10.3",
+      "passes": 33,
+      "inapplicable": 29,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "alvo": [
+                "td:nth-child(6)"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+              "trechos": "<td>Selecione município e período</td>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "state": "mobile ausência e ressalvas",
+      "axe_version": "4.10.3",
+      "passes": 35,
+      "inapplicable": 27,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "alvo": [
+                "text[y=\"242\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+              "trechos": "<text x=\"37\" y=\"242\" text-anchor=\"end\">0</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"187\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"37\" y=\"187\" text-anchor=\"end\">0,25</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"132\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"37\" y=\"132\" text-anchor=\"end\">0,5</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"77\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"37\" y=\"77\" text-anchor=\"end\">0,75</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"22\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+              "trechos": "<text x=\"37\" y=\"22\" text-anchor=\"end\">1</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"77.25\"][y=\"260\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"77.25\" y=\"260\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"CP\">CP</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"139.75\"][y=\"260\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"139.75\" y=\"260\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"FF\">FF</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"17.744015007648386\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"139.75\" y=\"17.744015007648386\" text-anchor=\"middle\" class=\"chart-bar-value\">0,9784</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"202.25\"][y=\"260\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"202.25\" y=\"260\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"BSOF\">BSOF</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"264.75\"][y=\"260\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"264.75\" y=\"260\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"DEXT\">DEXT</text>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "state": "gray consulta anual",
+      "axe_version": "4.10.3",
+      "passes": 34,
+      "inapplicable": 28,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "alvo": [
+                "#dim-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"272\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+              "trechos": "<text x=\"49\" y=\"272\" text-anchor=\"end\">0</text>"
+            },
+            {
+              "alvo": [
+                "#dim-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"209.5\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"49\" y=\"209.5\" text-anchor=\"end\">0,25</text>"
+            },
+            {
+              "alvo": [
+                "#dim-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"147\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"49\" y=\"147\" text-anchor=\"end\">0,5</text>"
+            },
+            {
+              "alvo": [
+                "#dim-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"84.5\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"49\" y=\"84.5\" text-anchor=\"end\">0,75</text>"
+            },
+            {
+              "alvo": [
+                "#dim-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"22\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+              "trechos": "<text x=\"49\" y=\"22\" text-anchor=\"end\">1</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"137.375\"][y=\"294\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"137.375\" y=\"294\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"CP\">CP</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"243.34714402289848\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"137.375\" y=\"243.34714402289848\" text-anchor=\"middle\" class=\"chart-bar-value\">0,0786</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"296.125\"][y=\"294\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"296.125\" y=\"294\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"FF\">FF</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"28.40490439270181\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"296.125\" y=\"28.40490439270181\" text-anchor=\"middle\" class=\"chart-bar-value\">0,9383</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"454.875\"][y=\"294\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"454.875\" y=\"294\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"BSOF\">BSOF</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"47.69967532467541\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"454.875\" y=\"47.69967532467541\" text-anchor=\"middle\" class=\"chart-bar-value\">0,8612</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"613.625\"][y=\"294\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"613.625\" y=\"294\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"DEXT\">DEXT</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"232.8463923498631\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"613.625\" y=\"232.8463923498631\" text-anchor=\"middle\" class=\"chart-bar-value\">0,1206</text>"
+            },
+            {
+              "alvo": [
+                "#aggregate-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"272\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+              "trechos": "<text x=\"49\" y=\"272\" text-anchor=\"end\">0</text>"
+            },
+            {
+              "alvo": [
+                "#aggregate-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"209.5\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"49\" y=\"209.5\" text-anchor=\"end\">0,25</text>"
+            },
+            {
+              "alvo": [
+                "#aggregate-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"147\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"49\" y=\"147\" text-anchor=\"end\">0,5</text>"
+            },
+            {
+              "alvo": [
+                "#aggregate-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"84.5\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"49\" y=\"84.5\" text-anchor=\"end\">0,75</text>"
+            },
+            {
+              "alvo": [
+                "#aggregate-plot > svg[viewBox=\"0 0 720 310\"][data-scale-min=\"0\"][data-scale-max=\"1\"] > text[y=\"22\"][x=\"49\"][text-anchor=\"end\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+              "trechos": "<text x=\"49\" y=\"22\" text-anchor=\"end\">1</text>"
+            },
+            {
+              "alvo": [
+                ".chart-bar-name[x=\"375.5\"][y=\"294\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"375.5\" y=\"294\" text-anchor=\"middle\" class=\"chart-bar-name\" data-term=\"IVEEM\">IVEEM</text>"
+            },
+            {
+              "alvo": [
+                "text[y=\"138.0745290225347\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "trechos": "<text x=\"375.5\" y=\"138.0745290225347\" text-anchor=\"middle\" class=\"chart-bar-value\">0,4997</text>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "state": "gray período inválido",
+      "axe_version": "4.10.3",
+      "passes": 32,
+      "inapplicable": 30,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "gray mobile sugestões",
+      "axe_version": "4.10.3",
+      "passes": 36,
+      "inapplicable": 26,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "alvo": [
+                "#municipio-busca-ajuda > .abbr-text"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+              "trechos": "<span class=\"abbr-text\">"
+            },
+            {
+              "alvo": [
+                "#municipio-busca-ajuda > .abbr-text > .abbr-help[data-term=\"IBGE\"][type=\"button\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+              "trechos": "<button type=\"button\" class=\"abbr-help\" data-term=\"IBGE\" aria-label=\"IBGE — Instituto Brasileiro de Geografia e Estatística. Mostrar explica"
+            },
+            {
+              "alvo": [
+                "td:nth-child(6)"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+              "trechos": "<td>Selecione município e período</td>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "state": "black consulta anual",
+      "axe_version": "4.10.3",
+      "passes": 32,
+      "inapplicable": 30,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "black período inválido",
+      "axe_version": "4.10.3",
+      "passes": 32,
+      "inapplicable": 30,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "black mobile sugestões",
+      "axe_version": "4.10.3",
+      "passes": 36,
+      "inapplicable": 26,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "alvo": [
+                "#municipio-busca-ajuda > .abbr-text"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+              "trechos": "<span class=\"abbr-text\">"
+            },
+            {
+              "alvo": [
+                "#municipio-busca-ajuda > .abbr-text > .abbr-help[data-term=\"IBGE\"][type=\"button\"]"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+              "trechos": "<button type=\"button\" class=\"abbr-help\" data-term=\"IBGE\" aria-label=\"IBGE — Instituto Brasileiro de Geografia e Estatística. Mostrar explica"
+            },
+            {
+              "alvo": [
+                "td:nth-child(6)"
+              ],
+              "motivo": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element",
+              "trechos": "<td>Selecione município e período</td>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

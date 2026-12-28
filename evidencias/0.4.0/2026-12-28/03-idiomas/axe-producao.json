@@ -1,0 +1,200 @@
+{
+  "url": "https://iveem.com.br/",
+  "scope": "WCAG A/AA automatizável, 19 estados incluindo boletim, relatório e temas escuros. A revisão manual continua necessária.",
+  "results": [
+    {
+      "state": "desktop inicial",
+      "axe_version": "4.10.3",
+      "passes": 32,
+      "inapplicable": 30,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop comparação",
+      "axe_version": "4.10.3",
+      "passes": 31,
+      "inapplicable": 31,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop FAQ aberto",
+      "axe_version": "4.10.3",
+      "passes": 28,
+      "inapplicable": 34,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop metodologia/",
+      "axe_version": "4.10.3",
+      "passes": 22,
+      "inapplicable": 40,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop dados/",
+      "axe_version": "4.10.3",
+      "passes": 27,
+      "inapplicable": 35,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop boletim-semanal/",
+      "axe_version": "4.10.3",
+      "passes": 27,
+      "inapplicable": 35,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop boletim-semanal/001/",
+      "axe_version": "4.10.3",
+      "passes": 34,
+      "inapplicable": 28,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "state": "desktop ciencia/relatorio.html",
+      "axe_version": "4.10.3",
+      "passes": 15,
+      "inapplicable": 47,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop sobre/",
+      "axe_version": "4.10.3",
+      "passes": 24,
+      "inapplicable": 38,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop contato/",
+      "axe_version": "4.10.3",
+      "passes": 22,
+      "inapplicable": 40,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "desktop privacidade/",
+      "axe_version": "4.10.3",
+      "passes": 27,
+      "inapplicable": 35,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "mobile menu aberto",
+      "axe_version": "4.10.3",
+      "passes": 33,
+      "inapplicable": 29,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "state": "mobile ausência e ressalvas",
+      "axe_version": "4.10.3",
+      "passes": 35,
+      "inapplicable": 27,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 10
+        }
+      ]
+    },
+    {
+      "state": "gray consulta anual",
+      "axe_version": "4.10.3",
+      "passes": 34,
+      "inapplicable": 28,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 20
+        }
+      ]
+    },
+    {
+      "state": "gray período inválido",
+      "axe_version": "4.10.3",
+      "passes": 32,
+      "inapplicable": 30,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "gray mobile sugestões",
+      "axe_version": "4.10.3",
+      "passes": 36,
+      "inapplicable": 26,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ]
+    },
+    {
+      "state": "black consulta anual",
+      "axe_version": "4.10.3",
+      "passes": 34,
+      "inapplicable": 28,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 20
+        }
+      ]
+    },
+    {
+      "state": "black período inválido",
+      "axe_version": "4.10.3",
+      "passes": 32,
+      "inapplicable": 30,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "black mobile sugestões",
+      "axe_version": "4.10.3",
+      "passes": 36,
+      "inapplicable": 26,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ]
+    }
+  ]
+}
