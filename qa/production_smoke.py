@@ -28,6 +28,10 @@ assert 'Portal v0.4.0' in html and 'Portal v0.4.0' in consulta
 for path in ("metodologia/", "dados/", "comparador/", "boletim-semanal/", "perguntas/", "sobre/", "contato/", "privacidade/"):
     assert 'Portal v0.4.0' in get(path).decode("utf-8")
 assert 'href="/analises/#fiscal"' in html and 'data-analise="fiscal"' in consulta
+for route in ("boletim-semanal/", "boletim-semanal/001/"):
+    assert get(route) == (ROOT / route / "index.html").read_bytes(), route
+for path in ("ciencia/relatorio.html", "ciencia/relatorio-rev1.pdf", "ciencia/09-rechecagem.json"):
+    assert get(path) == (ROOT / path).read_bytes(), path
 assert 'id="modelos"' in get("ciencia/").decode("utf-8")
 assert get("ciencia/ibge.json") == (ROOT / "ciencia/ibge.json").read_bytes()
 assert get("ciencia/08-fluxos.json") == (ROOT / "ciencia/08-fluxos.json").read_bytes()

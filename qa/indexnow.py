@@ -17,7 +17,9 @@ KEY_FILE = KEY + ".txt"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 USER_AGENT = "IVEEM-IndexNow/1.0"
 # Apenas páginas canônicas são notificadas; arquivos de dados e âncoras não são enviados.
-FILES = {"ciencia/index.html": "ciencia/", "ciencia/ciencia.js": "ciencia/ciencia.js", "analises/index.html": "analises/", "data/receitas/manifesto.json": "data/receitas/manifesto.json", "index.html": "", "consulta/index.html": "consulta/", "assets/site-routes.js": "assets/site-routes.js", "assets/portal-multipagina.css": "assets/portal-multipagina.css", "portal.js": "portal.js", "assets/glossario.js": "assets/glossario.js",
+FILES = {"boletim-semanal/index.html": "boletim-semanal/", "boletim-semanal/001/index.html": "boletim-semanal/001/",
+         "ciencia/relatorio.html": "ciencia/relatorio.html", "ciencia/09-rechecagem.json": "ciencia/09-rechecagem.json",
+         "ciencia/index.html": "ciencia/", "ciencia/ciencia.js": "ciencia/ciencia.js", "analises/index.html": "analises/", "data/receitas/manifesto.json": "data/receitas/manifesto.json", "index.html": "", "consulta/index.html": "consulta/", "assets/site-routes.js": "assets/site-routes.js", "assets/portal-multipagina.css": "assets/portal-multipagina.css", "portal.js": "portal.js", "assets/glossario.js": "assets/glossario.js",
          "release.json": "release.json", "sitemap.xml": "sitemap.xml",
          "assets/favicon.png": "assets/favicon.png", "favicon.ico": "favicon.ico", "robots.txt": "robots.txt",
          "licenca-dados-v1.html": "licenca-dados-v1.html", KEY_FILE: KEY_FILE}

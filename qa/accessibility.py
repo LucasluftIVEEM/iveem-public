@@ -22,7 +22,7 @@ results = []
 tags = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]
 try:
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        browser = p.chromium.launch(**({"executable_path": os.environ["CHROME"]} if "CHROME" in os.environ else {}))
         page = browser.new_page(locale="pt-BR", viewport={"width": 1440, "height": 900})
         page.goto(base + "consulta/", wait_until="domcontentloaded")
         expect(page.locator("#data-load-status")).to_contain_text("7.182", timeout=45000)
@@ -54,8 +54,16 @@ try:
         page.locator("#faq-search").fill("vulnerabilidade")
         page.locator(".faq-item:visible summary").first.click()
         audit("desktop FAQ aberto")
-        for route in ("metodologia/", "dados/", "boletim-semanal/", "sobre/", "contato/", "privacidade/"):
+        for route in ("metodologia/", "dados/", "boletim-semanal/", "boletim-semanal/001/",
+                      "ciencia/relatorio.html", "sobre/", "contato/", "privacidade/"):
             page.goto(base + route)
+            if route == "boletim-semanal/":
+                expect(page.locator(".bi-grid[aria-label]")).to_have_attribute("role", "group")
+            elif route == "boletim-semanal/001/":
+                expect(page.locator('.ed-refs .abbr-help[data-term="IVEEM"]')).to_be_visible()
+                expect(page.locator('.ed-refs a[href="/dados/"]')).to_be_visible()
+            elif route == "ciencia/relatorio.html":
+                expect(page.locator("#bootstrap-reproducao")).to_be_visible()
             audit("desktop " + route)
         page.goto(base + "consulta/")
         page.set_viewport_size({"width": 390, "height": 844})
@@ -86,12 +94,12 @@ try:
             audit(theme + " mobile sugestões")
         browser.close()
 finally:
-    report = {"url": base, "scope": "WCAG A/AA automatizável, 17 estados incluindo páginas independentes e temas escuros; revisão manual continua necessária",
+    report = {"url": base, "scope": "WCAG A/AA automatizável, 19 estados incluindo boletim, relatório e temas escuros. A revisão manual continua necessária.",
               "results": results}
-    (ROOT / "qa" / f"{label}-axe.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    Path(os.environ.get("AXE_REPORT", ROOT / "qa" / f"{label}-axe.json")).write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     if server:
         server.shutdown()
         server.server_close()
-assert len(results) == 17, "Estados incompletos"
+assert len(results) == 19, "Estados incompletos"
 assert not any(r["violations"] for r in results), "Existem violações automatizadas; consultar JSON"
 print("Acessibilidade automatizada aprovada:", base)
