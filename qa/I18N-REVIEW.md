@@ -29,3 +29,11 @@ Após o término da geração em lote, o workflow `i18n-assemble.yml` reconstró
 ## Revisão interna de variantes regionais
 
 O tradutor nativo do portal passa a utilizar uma lista explícita de cinco frases científicas revistas para pt-PT (pontuações, percentagem e ausência de informação) e amplia a adaptação ortográfica de en-GB. A adaptação britânica preserva URLs e endereços de email; a distinção entre licence (substantivo) e license (verbo) é limitada a contextos nominais identificados. O teste site_i18n.cjs inclui um exemplo artificial para conferir essa distinção. Esta intervenção abrange o tradutor geral do portal; não significa revisão integral do conteúdo da Marie, dos catálogos próprios dos cadernos ou dos documentos científicos. Textos originais, citações e metodologia permanecem inalterados. Mantém-se o aviso de revisão linguística.
+
+## Boletim semanal e destaque da edição nº 001
+
+As 121 entradas de `boletim-semanal/idiomas.js` e as três do destaque na página inicial em `boletim-semanal/destaque.js` complementam o catálogo geral. A ordem dos idiomas está explícita nos dois arquivos. A página inicial carrega somente as três entradas do destaque. Revisar também a data e as chamadas ao lançar outra edição.
+
+A apresentação, o índice de navegação, os controles, avisos, instruções do mapa e unidades do simulador foram adaptados. O artigo assinado, as referências e o PDF mantêm o original brasileiro. A identificação do idioma do artigo aparece no cabeçalho da edição. A revisão assistida por IA cobre termos selecionados e não certifica equivalência humana de todas as traduções. Na comparação de duas taxas, a unidade da diferença é ponto percentual. O simulador usa pesos fixos e não estima o custo de vida efetivo de uma família.
+
+Com o portal servido na porta 8765 e Chromium do Playwright, execute `python qa/boletim_idiomas.py /tmp/idiomas-boletim.json` e `python qa/alvos_boletim.py /tmp/alvos-boletim.json`. Para produção, defina `BASE_URL=https://iveem.com.br/`. O primeiro teste percorre três páginas, doze escolhas de idioma e duas larguras. Verifica retorno ao original, sentido de escrita, valores numéricos, mapa, troca de língua com Curitiba selecionada e pesos do simulador, entrada inválida e restauração. O segundo verifica as referências com teclado, mouse e toque emulado em sete larguras.
