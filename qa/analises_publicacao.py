@@ -20,6 +20,29 @@ with sync_playwright() as pw:
             if "/data/receitas/20" in r.url else None)
     page.goto(BASE, wait_until="networkidle")
     page.locator("#home-bulletin-link").click()
+    destaque = page.url
+    expect(page.locator("main a[download]").first).to_be_visible()
+    page.locator('main a[href="/boletim-semanal/"]').first.click()
+    expect(page.locator('section[aria-labelledby="latest"] a').first).to_have_attribute(
+        "href", "/" + destaque.removeprefix(BASE))
+    acervo = page.locator('section[aria-labelledby="archive"]')
+    acervo.locator('a[href="/boletim-semanal/001/"]').click()
+    expect(page.locator("#cp-map path")).to_have_count(399)
+    page.select_option("#cp-town", "4106902")
+    expect(page.locator("#cp-result")).to_contain_text("Curitiba · CP 0,0520")
+    expect(page.locator("#ed-out")).to_contain_text("0,2350 p.p.")
+    page.locator("#ed-food").fill("2")
+    expect(page.locator("#ed-out")).to_contain_text("0,4000 p.p.")
+    page.locator("#ed-reset").click()
+    expect(page.locator("#ed-out")).to_contain_text("0,2350 p.p.")
+    assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+    with page.expect_download() as event:
+        page.locator('main a[download]').first.click()
+    pdf = ROOT / "boletim-semanal" / "001" / "IVEEM-Boletim-001-2026-12-28.pdf"
+    assert event.value.path().read_bytes() == pdf.read_bytes()
+    print("Destaque e acervo conferidos, incluindo mapa, simulador e PDF da edição 001.")
+    page.locator('main a[href="/boletim-semanal/"]').first.click()
+    acervo.locator('a[href="/analises/#boletim"]').click()
     expect(page.locator("#boletim")).to_be_visible()
     assert not years
     for button, name in [("issue-text", "07-boletim.txt"), ("issue-export", "07-memoria.csv")]:
