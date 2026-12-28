@@ -9,19 +9,19 @@ h1,h2,h3{line-height:1.18;letter-spacing:-.025em;color:#0b2e4d;margin:1.1em 0 .5
 .summary{background:#e9f7f4;border-inline-start:4px solid #12736a;padding:12px 18px}.summary p{margin:.45em 0}.small{font-size:.91em;color:#466177}
 table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.35}th{background:#103c60;color:white}td,th{padding:9px 8px}tr:nth-child(odd){background:#eef5fa}td,th{text-align:right;border-bottom:1px solid #d3e1ed}td:first-child,th:first-child{text-align:left}
 @media(max-width:560px){table{font-size:.78em}td,th{padding:7px 4px}section,header{padding:18px}main{margin:0}h2{font-size:1.4em}}
-@media print{@page{size:A4;margin:19mm 17mm 20mm}body{font:10.2pt/1.42 Arial,sans-serif;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{margin:0}header,section{padding:0;border:0;margin:0}section{break-before:page}h1{font-size:32pt}h2{font-size:19pt}h3{font-size:13pt}h2,h3{break-after:avoid}p,table,li{break-inside:avoid}a{text-decoration:none}.back{display:none}th,td{padding:5pt}#etapa1{font-size:9.6pt;line-height:1.33}#etapa1 p{margin:.63em 0}#etapa1 h3:nth-of-type(2){break-before:page}}
+@media print{@page{size:A4;margin:19mm 17mm 20mm}body{font:10.2pt/1.42 Arial,sans-serif;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{margin:0}header,section{padding:0;border:0;margin:0}section{break-before:page}h1{font-size:32pt}h2{font-size:19pt}h3{font-size:13pt}h2,h3{break-after:avoid}p,table,li{break-inside:avoid}a{text-decoration:none}.back{display:none}th,td{padding:5pt}#etapa1,#bootstrap-reproducao{font-size:9.6pt;line-height:1.33}#etapa1 p,#bootstrap-reproducao p{margin:.63em 0}#bootstrap-reproducao h2{font-size:16pt}#bootstrap-reproducao td,#bootstrap-reproducao th{padding:4pt}#etapa1 h3:nth-of-type(2){break-before:page}}
 </style></head><body><main><header id="top">
 <small>IVEEM PARANÁ &nbsp; / &nbsp; PESQUISA ECONÔMICA MUNICIPAL</small>
 <h1>O que os dados permitem concluir?</h1>
-<p class="small">Oito estudos e testes · Portal 0.4.0 · 27 de dezembro de 2026<br>Pesquisa original de Lucas Luft · Ciências Econômicas · UEPG</p>
+<p class="small">Oito estudos e testes · Portal 0.4.0 · Revisão de 28 de dezembro de 2026<br>Pesquisa original de Lucas Luft · Ciências Econômicas · UEPG</p>
 <div class="summary">
-<p><strong>7.179 de 7.179 índices completos reproduzidos.</strong> A conferência partiu de agregados. A série continua com as três ausências de 2008.</p>
+<p><strong>7.179 de 7.179 índices completos reproduzidos.</strong> A conferência partiu de agregados. As três lacunas de 2008 permanecem. A Tabela 11 foi confirmada nos seis testes com a ordem histórica das microrregiões.</p>
 <p><strong>O resultado externo contraria a hipótese principal.</strong> Em 2019–20, maior IVEEM acompanhou menor perda de PIB nominal. A associação com a perda populacional em 2010–22 tem sentido oposto.</p>
 <p><strong>Não foi demonstrado ganho de previsão.</strong> Os 3.106 casos de teste também não autorizam concluir que o índice cause mudanças na atividade econômica.</p>
 </div>
 <h3>Guia de leitura</h3>
-<ul><li><a href="#etapa1">1 · Segunda implementação da metodologia</a></li><li><a href="#etapa2">2 · O que se observa fora da base do IVEEM?</a></li><li><a href="#etapa3">3 · Revisão de sentido e cobertura</a></li><li><a href="#etapa4">4 · Identificação e capacidade preditiva</a></li><li><a href="#etapa5">5 · Municípios semelhantes por dados do IBGE</a></li><li><a href="#etapa6">6 · Acessibilidade, desempenho e teste local</a></li><li><a href="#etapa7">7 · Como citar a versão consultada</a></li><li><a href="#etapa8">8 · Laboratório de modelos econômicos</a></li><li><a href="#etapa9">Plano de análise externa · 27 de dezembro de 2026</a></li></ul>
-<p class="small">A série de referência é 2026.12.22-r13-recup.1. O trabalho técnico de reimplementação e os experimentos desta edição são complementares à monografia. Consulte os dados e os programas no <a href="https://github.com/LucasluftIVEEM/iveem-public/tree/v0.4.0">GitHub</a> e o <a href="https://iveem.com.br/ciencia/">painel de Ciência e modelos</a>.</p></header><section id="etapa1"><small>IVEEM &nbsp; / &nbsp; ESTUDO 01</small><h2>1 · Segunda implementação da metodologia</h2>
+<ul><li><a href="#etapa1">1 · Segunda implementação da metodologia</a></li><li><a href="#etapa2">2 · O que se observa fora da base do IVEEM?</a></li><li><a href="#etapa3">3 · Revisão de sentido e cobertura</a></li><li><a href="#etapa4">4 · Identificação e capacidade preditiva</a></li><li><a href="#etapa5">5 · Municípios semelhantes por dados do IBGE</a></li><li><a href="#etapa6">6 · Acessibilidade, desempenho e teste local</a></li><li><a href="#etapa7">7 · Como citar a versão consultada</a></li><li><a href="#etapa8">8 · Laboratório de modelos econômicos</a></li><li><a href="#etapa9">Plano de análise externa · 27 de dezembro de 2026</a></li><li><a href="#bootstrap-reproducao">Tabela 11 · Reprodução histórica e nova verificação</a></li></ul>
+<p class="small">A série de referência é 2026.12.22-r13-recup.1. O trabalho técnico de reimplementação e os experimentos desta edição são complementares à monografia. Consulte os dados e os programas no <a href="https://github.com/LucasluftIVEEM/iveem-public/tree/main/qa/ciencia">GitHub</a> e o <a href="https://iveem.com.br/ciencia/">painel de Ciência e modelos</a>.</p></header><section id="etapa1"><small>IVEEM &nbsp; / &nbsp; ESTUDO 01</small><h2>1 · Segunda implementação da metodologia</h2>
 <p>Referência de 27/12/2026. Lucas Luft, UEPG, 2026, versão de divulgação 2026.12.22-r13-recup.1. Reimplementação computacional no projeto IVEEM. Não houve certificação por equipe externa. Os coeficientes e os escores públicos continuam os mesmos.</p>
 <p>A rotina lê os agregados da RAIS por município e divisão, inclusive a recuperação de 2011. Exclui a divisão 84. Calcula CP por (86 Σ n² − N²)/(85 N²), BSOF pela parcela fora das 22 divisões sofisticadas e ESE pelas 19 divisões expostas. As listas constam do código. A RAIS individual e a extração original dos vínculos não foram refeitas. Em 2008, a CNAE de 32 vínculos não permite completar Farol, Nova Prata do Iguaçu e Pato Branco. Os três permanecem sem índice, com FF.</p>
 <p>Releitura de 18 arquivos nacionais do Comex Stat e 18 relatórios de VAF da SEFA-PR. As 1.237.797 linhas do Paraná foram totalizadas com zeros apenas após a conferência de cobertura. Controle anual dos totais de FOB e kg por código contra o confronto da API. Nova coleta das 4.517 cotações do SGS 1 do Banco Central do Brasil, licença ODbL. IEXP = FOB × média anual do câmbio / VAF. DEXT = média das reescalas mínimo–máximo de IEXP e ESE no período. A versão de normalização expansiva limita os extremos ao ano de origem.</p>
@@ -79,9 +79,9 @@ table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.35}th{ba
 <li>Tabelas 12–16. Em cada rodada de validação por episódio, ajuste sem indicadores em dois episódios e teste no terceiro, 798/399 pares. AUC mede ordenação e Brier mede erro quadrático das probabilidades. Os modelos conjuntos verificam extremos expansivos, antecipação e postergação do término, porte inicial, janela 2017–19, expansões e variações absolutas. As razões de chances se referem a +0,10 ponto. O exercício por episódios permite treino no futuro em algumas rodadas e não mede previsão em tempo real.</li>
 <li>Apêndices. Descritivas em casos completos, contagens com e sem FF, quartis de porte fixados em 2006, regressão de 2019 e modelos com os quatro componentes. Os controles automáticos de quatro casas por truncamento somam 243 células selecionadas, com repetições entre tabelas e sem discrepâncias. Não abrangem cada célula dos apêndices, seleção bibliográfica, figuras ou a reconstrução integral dos perímetros fiscais históricos.</li>
 </ul>
-<h3>Nota de atenção · Tabela 11</h3>
-<aside id="bootstrap-reproducao"><h3>Atualização de 27/12/2026 · reprodução confirmada</h3><p>Todos os seis valores-p da Tabela 11 foram reproduzidos com a base R13 e o mapeamento histórico. As duas diferenças anteriores decorreram da ordem dos identificadores das microrregiões, que altera a associação dos pesos de Rademacher aos grupos. Nenhuma conclusão a 5% mudou. O PDF original permanece como registro histórico da primeira reimplementação. <a href="09-bootstrap.md">Nota técnica</a> · <a href="09-bootstrap.json">Resultados e hashes</a>.</p><p>Microrregiões: 0,1120; 0,0050; 0,0002. Regiões imediatas: 0,0926; 0,0012; 0,0002.</p></aside><p><strong>Registro histórico anterior à resolução:</strong></p>
-<p>Na reestimação do modelo linear de probabilidade, o wild bootstrap por 39 microrregiões produziu p = 0,1076 para qualquer perda e 0,0066 para perdas de pelo menos 5%. A monografia informa 0,1120 e 0,0050. Foram usadas 4.999 réplicas, hipótese nula imposta, pesos de Rademacher, semente 20260813 e grupos em ordem de código. As três probabilidades por 29 regiões imediatas e o terceiro limiar microrregional conferiram. A ordenação dos grupos afeta o sorteio. As verificações de ordenações alternativas não permitiram atribuir a diferença a uma causa específica. Com 49.999 sorteios por microrregião os valores foram 0,10650, 0,00526 e 0,00004. Nenhuma decisão a 5% mudou. A divergência permanece documentada, sem substituir o resultado publicado ou escolher uma semente para aproximá-lo.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<h3>Tabela 11 · Reprodução confirmada</h3>
+<p>As duas diferenças da primeira execução foram resolvidas. Os identificadores históricos de microrregião e os códigos atuais do IBGE agrupam os mesmos municípios em ordens diferentes. Com a mesma semente, a ordem determina qual sequência de pesos cada grupo recebe. Ao restaurar a ordem histórica, reproduzimos os seis valores-p da monografia. Nenhuma decisão a 5% mudou.</p>
+<p>A primeira execução, com os códigos do IBGE, continua disponível como teste de sensibilidade. Veja a <a href="#bootstrap-reproducao">tabela comparativa e a verificação suplementar</a> e os <a href="09-rechecagem.json">resultados agregados</a>. O <a href="relatorio.pdf">PDF de 27/12</a> documenta o estágio anterior à resolução.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
 <section id="etapa2"><small>IVEEM &nbsp; / &nbsp; ESTUDO 02</small><h2>2 · O que se observa fora da base do IVEEM?</h2>
 <p>A hipótese era que maior IVEEM inicial acompanhasse perdas maiores. Em cada janela, comparamos os postos do índice e de ln(valor inicial / valor final) nos 399 municípios do Paraná. Uma perda positiva indica queda e uma perda negativa indica crescimento. Fonte externa é origem de dados, não garantia de independência estatística ou de ausência de insumos comuns.</p>
 <table>
@@ -316,4 +316,68 @@ table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.35}th{ba
 <li>Identificação. Comparar a mudança de crescimento em 2020 entre quintis extremos definidos em 2019. Examinar os dois anos anteriores e um contraste placebo. Agrupar por região imediata. Exposição observacional e choque disseminado impedem interpretar a diferença como efeito causal identificado.</li>
 <li>Previsão retrospectiva. Estimar ano a ano de 2016 a 2023 com treinamento estritamente anterior. Prever crescimento nominal de log do PIB, usando como referências média do treino e regressão com nível e crescimento anterior. Testar ganho incremental da composição com extremos até a origem e razões fiscais diretas. Comparar erro absoluto e quadrático na mesma amostra. Os dados são de edição revisada e não documentam o que estava disponível a cada data.</li>
 <li>Se dados ou definição exigirem mudança, registrar motivo, versão, cobertura e sensibilidade. Nenhuma dessas análises altera o IVEEM.</li>
-</ol><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section></main></body></html>
+</ol><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>
+<section id="bootstrap-reproducao"><small>IVEEM &nbsp; / &nbsp; APÊNDICE</small><h2>Tabela 11 · Reprodução histórica e nova verificação</h2>
+<p>A segunda implementação de 27/12 registrou p = 0,1076 e 0,0066 nos dois primeiros limiares por microrregião. Recuperamos o notebook 15_RODADA4_AUDITORIAS_SUPLEMENTARES_FINAL.ipynb, a versão R13 de 1.197 eventos, a visão auditada equivalente e o mapa histórico da Rodada 4. Os hashes dos insumos conferem com os manifestos originais. O código original (célula 11) reproduziu os seis valores da monografia. Uma implementação vetorizada independente da mesma rotina reproduziu os seis valores tanto com R13 quanto com a visão auditada.</p>
+<table>
+<thead>
+<tr>
+<th>Agrupamento</th>
+<th style="text-align: right;">Contração</th>
+<th style="text-align: right;">Monografia</th>
+<th style="text-align: right;">Reprodução histórica</th>
+<th style="text-align: right;">Ordenação por código IBGE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microrregião</td>
+<td style="text-align: right;">&gt; 0%</td>
+<td style="text-align: right;">0,1120</td>
+<td style="text-align: right;">0,1120</td>
+<td style="text-align: right;">0,1076</td>
+</tr>
+<tr>
+<td>Microrregião</td>
+<td style="text-align: right;">≥ 5%</td>
+<td style="text-align: right;">0,0050</td>
+<td style="text-align: right;">0,0050</td>
+<td style="text-align: right;">0,0066</td>
+</tr>
+<tr>
+<td>Microrregião</td>
+<td style="text-align: right;">≥ 10%</td>
+<td style="text-align: right;">0,0002</td>
+<td style="text-align: right;">0,0002</td>
+<td style="text-align: right;">0,0002</td>
+</tr>
+<tr>
+<td>Região imediata</td>
+<td style="text-align: right;">&gt; 0%</td>
+<td style="text-align: right;">0,0926</td>
+<td style="text-align: right;">0,0926</td>
+<td style="text-align: right;">0,0926</td>
+</tr>
+<tr>
+<td>Região imediata</td>
+<td style="text-align: right;">≥ 5%</td>
+<td style="text-align: right;">0,0012</td>
+<td style="text-align: right;">0,0012</td>
+<td style="text-align: right;">0,0012</td>
+</tr>
+<tr>
+<td>Região imediata</td>
+<td style="text-align: right;">≥ 10%</td>
+<td style="text-align: right;">0,0002</td>
+<td style="text-align: right;">0,0002</td>
+<td style="text-align: right;">0,0002</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Causa identificada.</strong> Os identificadores históricos de microrregião 413–451 correspondem biunivocamente aos 39 códigos oficiais do IBGE. O agrupamento dos 399 municípios é idêntico. Os códigos de região imediata são iguais. A ordem crescente dos identificadores históricos difere da ordem crescente dos códigos oficiais. Com o mesmo gerador e a mesma semente, a permutação dos rótulos atribui pesos de Rademacher diferentes a cada grupo. A mudança é da simulação de Monte Carlo. A composição dos grupos, a hipótese e os escores permanecem iguais. A resposta da API de Localidades tem o mesmo SHA-256 registrado em 02-fontes.json.</p>
+<p>O algoritmo original usa LPM com intercepto e indicadores de episódio, hipótese nula imposta, teste t bilateral com covariância agrupada CR1, B=4.999, semente 20260813 e p=(K+1)/(B+1). As contagens K históricas são 559, 24, 0 por microrregião e 462, 5, 0 por região imediata. A ampliação para 499.999 sorteios com os códigos oficiais é uma análise de sensibilidade de Monte Carlo. Obtivemos p = 0,107912, 0,004946, 0,000024 (micro) e 0,085554, 0,000896, 0,000012 (imediata). Nenhuma decisão a 5% mudou.</p>
+<p>A série, o manuscrito e o PDF histórico da edição 0.4.0 permanecem inalterados. O arquivo <a href="09-bootstrap.json">09-bootstrap.json</a> documenta os resultados agregados e os hashes. Os dados de emprego e o notebook original permanecem no acervo interno de acesso controlado. Não há certificação integral de microdados nem identificação causal.</p>
+<h3>Verificação de 28 de dezembro</h3>
+<p>Recalculamos os 1.197 eventos com os estoques de emprego e o IVEEM reconstruídos. A planilha de mapeamento da Rodada 4 foi confrontada município por município com a resposta do IBGE. Houve correspondência de todos os 399 códigos. Os identificadores históricos de 413 a 451 preservam os mesmos 39 grupos. As 29 regiões imediatas coincidem diretamente.</p>
+<p>Uma nova implementação calcula as contribuições por grupo em blocos, com conferência das cinco primeiras réplicas de cada execução por regressão direta. Os 18 resultados conferem com a referência de 27/12, incluindo os testes por código oficial com 4.999 e 499.999 sorteios. K é a contagem de estatísticas simuladas pelo menos tão extremas quanto a observada em valor absoluto.</p>
+<p>O <a href="09-rechecagem.json">arquivo da nova verificação</a> inclui os códigos do IBGE na ordem histórica, as contagens e os hashes da planilha e da consulta. A planilha XLSX utilizada nesta etapa tem identificação própria, distinta do arquivo de mapeamento da etapa anterior. O confronto estabelece equivalência de agrupamentos. Não pressupõe igualdade binária dos dois arquivos.</p><p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section></main></body></html>

@@ -1,6 +1,6 @@
 # IVEEM Paraná · Ciência e modelos · 0.4.0
 
-[Site](https://iveem.com.br/ciencia/) · [Relatório de leitura](https://iveem.com.br/ciencia/relatorio.html) · [PDF](relatorio.pdf) · [Programas e instruções](../qa/ciencia/README.md) · [Plano anterior aos desfechos](protocolo.md)
+[Site](https://iveem.com.br/ciencia/) · [Relatório de leitura](https://iveem.com.br/ciencia/relatorio.html) · [PDF atualizado](relatorio-rev1.pdf) · [PDF original](relatorio.pdf) · [Programas e instruções](../qa/ciencia/README.md) · [Plano anterior aos desfechos](protocolo.md)
 
 Os resultados abaixo complementam a pesquisa original de Lucas Luft. A execução e a revisão computacional foram assistidas por IA. Não houve revisão independente por pares. Edição técnica de 27/12/2026, com série [2026.12.22-r13-recup.1](../release.json) inalterada.
 
@@ -20,3 +20,5 @@ No JSON de tabelas, o campo “porte” indica inclusão do log do emprego inici
 Os documentos técnicos e os resultados numéricos têm o português do Brasil como referência. O painel interativo tem doze opções de idioma. O arquivo SHA256SUMS permite verificar a entrega sem acesso ao Drive.
 
 A nota de resolução de 27/12/2026 complementa a edição original preservada na tag v0.4.0. O PDF original registra o estado da investigação antes dessa resolução.
+
+Em 28/12/2026, a [nova implementação](../qa/ciencia/bootstrap.py) conferiu os [18 resultados da Tabela 11 e das análises de sensibilidade](09-rechecagem.json). A revisão de leitura inclui a resolução e preserva o PDF original.

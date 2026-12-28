@@ -60,6 +60,47 @@ check(len(read(OUT / "06-portal.json")["results"]) == 17, "axe")
 check(len(read(OUT / "07-pre-deposito.json")["registros"]) == 2, "referências")
 r = read(OUT / "08-testes.json")
 check(r["cenarios_receitas"] + r["cenarios_vab"] == 222507, "laboratório")
+ref = read(OUT / "09-bootstrap.json")
+audit = read(OUT / "09-rechecagem.json")
+check(
+    audit["particoes_identicas"]
+    and audit["n"] == ref["n"] == 1197
+    and audit["municipios"] == 399
+    and audit["imediatas"] == 29,
+    "cobertura regional",
+)
+check(
+    audit["semente"] == ref["semente"] == 20260813
+    and audit["sha256_api"] == ref["insumos"]["ibge_resposta"],
+    "identificação do teste",
+)
+check(
+    sorted(audit["ordem_ibge_por_id_historico_413_a_451"]) == list(range(41001, 41040)),
+    "ordem dos 39 grupos",
+)
+check(len(audit["resultados"]) == len(ref["resultado"]) == 6, "seis contrastes")
+check(
+    {(r["grupo"], r["limiar"]) for r in audit["resultados"]}
+    == {(g, k) for g in ["microrregiao", "regiao_imediata"] for k in [0, 5, 10]},
+    "abrangência da Tabela 11",
+)
+for old, new in zip(ref["resultado"], audit["resultados"]):
+    check(all(old[k] == new[k] for k in ("grupo", "limiar")), "grupo e limiar")
+    check(new["historico_4999"]["K"] == old["K"], "contagem histórica")
+    for field, key, B in [
+        ("historico_4999", "p_monografia", 4999),
+        ("ibge_4999", "p_codigos_IBGE", 4999),
+        ("ibge_499999", "p_IBGE_B499999", 499999),
+    ]:
+        v = new[field]
+        check(
+            0 <= v["K"] <= B and v["p"] == (v["K"] + 1) / (B + 1) == old[key], "valor-p"
+        )
+check(
+    sha((OUT / "relatorio.pdf").read_bytes())
+    == "1608d7af7ff08736cabb4cd3ee6dc32883a4cddefddf31ff7fe2dbddd0a7604e",
+    "PDF de referência histórica",
+)
 for file in ["index.html", "relatorio.html"]:
     dom = html.parse(OUT / file)
     for ref in dom.xpath("//@src | //@href"):

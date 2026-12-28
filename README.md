@@ -2,7 +2,7 @@
 
 ## Ciência e modelos · 27/12/2026
 
-[Estudos e arquivos](ciencia/README.md) · [Aplicação](https://iveem.com.br/ciencia/) · [Relatório completo](ciencia/relatorio.pdf) · [Reprodução](qa/ciencia/README.md) · [Citação](CITATION.cff)
+[Estudos e arquivos](ciencia/README.md) · [Aplicação](https://iveem.com.br/ciencia/) · [Relatório com suplemento](ciencia/relatorio-rev1.pdf) · [Reprodução](qa/ciencia/README.md) · [Citação](CITATION.cff)
 
 Os testes externos não demonstraram ganho de previsão do PIB nominal. Consulte as limitações antes de interpretar os resultados. A [reprodução histórica da Tabela 11](ciencia/09-bootstrap.md) confirmou os seis valores-p; a divergência anterior foi explicada pela ordem dos identificadores das microrregiões.
 

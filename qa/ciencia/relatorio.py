@@ -7,7 +7,8 @@ import markdown
 base = Path(__file__).resolve().parents[2]
 folder = base / "ciencia"
 names = [next(folder.glob(f"{j:02}-*.md")) for j in range(1, 9)] + [
-    folder / "protocolo.md"
+    folder / "protocolo.md",
+    folder / "09-bootstrap.md",
 ]
 intro = """<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -20,13 +21,13 @@ h1,h2,h3{line-height:1.18;letter-spacing:-.025em;color:#0b2e4d;margin:1.1em 0 .5
 .summary{background:#e9f7f4;border-inline-start:4px solid #12736a;padding:12px 18px}.summary p{margin:.45em 0}.small{font-size:.91em;color:#466177}
 table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.35}th{background:#103c60;color:white}td,th{padding:9px 8px}tr:nth-child(odd){background:#eef5fa}td,th{text-align:right;border-bottom:1px solid #d3e1ed}td:first-child,th:first-child{text-align:left}
 @media(max-width:560px){table{font-size:.78em}td,th{padding:7px 4px}section,header{padding:18px}main{margin:0}h2{font-size:1.4em}}
-@media print{@page{size:A4;margin:19mm 17mm 20mm}body{font:10.2pt/1.42 Arial,sans-serif;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{margin:0}header,section{padding:0;border:0;margin:0}section{break-before:page}h1{font-size:32pt}h2{font-size:19pt}h3{font-size:13pt}h2,h3{break-after:avoid}p,table,li{break-inside:avoid}a{text-decoration:none}.back{display:none}th,td{padding:5pt}#etapa1{font-size:9.6pt;line-height:1.33}#etapa1 p{margin:.63em 0}#etapa1 h3:nth-of-type(2){break-before:page}}
+@media print{@page{size:A4;margin:19mm 17mm 20mm}body{font:10.2pt/1.42 Arial,sans-serif;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{margin:0}header,section{padding:0;border:0;margin:0}section{break-before:page}h1{font-size:32pt}h2{font-size:19pt}h3{font-size:13pt}h2,h3{break-after:avoid}p,table,li{break-inside:avoid}a{text-decoration:none}.back{display:none}th,td{padding:5pt}#etapa1,#bootstrap-reproducao{font-size:9.6pt;line-height:1.33}#etapa1 p,#bootstrap-reproducao p{margin:.63em 0}#bootstrap-reproducao h2{font-size:16pt}#bootstrap-reproducao td,#bootstrap-reproducao th{padding:4pt}#etapa1 h3:nth-of-type(2){break-before:page}}
 </style></head><body><main><header>
 <small>IVEEM PARANÁ &nbsp; / &nbsp; PESQUISA ECONÔMICA MUNICIPAL</small>
 <h1>O que os dados permitem concluir?</h1>
-<p class="small">Oito estudos e testes · Portal 0.4.0 · 27 de dezembro de 2026<br>Pesquisa original de Lucas Luft · Ciências Econômicas · UEPG</p>
+<p class="small">Oito estudos e testes · Portal 0.4.0 · Revisão de 28 de dezembro de 2026<br>Pesquisa original de Lucas Luft · Ciências Econômicas · UEPG</p>
 <div class="summary">
-<p><strong>7.179 de 7.179 índices completos reproduzidos.</strong> A conferência partiu de agregados. A série continua com as três ausências de 2008.</p>
+<p><strong>7.179 de 7.179 índices completos reproduzidos.</strong> A conferência partiu de agregados. As três lacunas de 2008 permanecem. A Tabela 11 foi confirmada nos seis testes com a ordem histórica das microrregiões.</p>
 <p><strong>O resultado externo contraria a hipótese principal.</strong> Em 2019–20, maior IVEEM acompanhou menor perda de PIB nominal. A associação com a perda populacional em 2010–22 tem sentido oposto.</p>
 <p><strong>Não foi demonstrado ganho de previsão.</strong> Os 3.106 casos de teste também não autorizam concluir que o índice cause mudanças na atividade econômica.</p>
 </div>
@@ -35,21 +36,23 @@ table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.35}th{ba
 parts = []
 for j, p in enumerate(names, 1):
     src = p.read_text()
+    anchor = "bootstrap-reproducao" if p.name == "09-bootstrap.md" else f"etapa{j}"
     title = src.splitlines()[0][2:]
-    intro += f'<li><a href="#etapa{j}">{title}</a></li>'
+    intro += f'<li><a href="#{anchor}">{title}</a></li>'
     raw = markdown.markdown(src, extensions=["tables"])
     for tag in ("h2", "h1"):
         raw = raw.replace(tag + ">", "h" + str(int(tag[-1]) + 1) + ">")
     raw = raw.replace('href="protocolo.md"', 'href="#etapa9"')
+    raw = raw.replace('href="09-bootstrap.md"', 'href="#bootstrap-reproducao"')
     parts.append(
-        f'<section id="etapa{j}"><small>IVEEM &nbsp; / &nbsp; {"ESTUDO "+str(j).zfill(2) if j<=8 else "APÊNDICE"}</small>'
+        f'<section id="{anchor}"><small>IVEEM &nbsp; / &nbsp; {"ESTUDO "+str(j).zfill(2) if j<=8 else "APÊNDICE"}</small>'
         + raw
         + '<p class="back"><a href="#top">Voltar ao sumário</a> · <a href="./">Abrir o painel</a></p></section>'
     )
 intro = (
     intro.replace("<header>", '<header id="top">')
     + """</ul>
-<p class="small">A série de referência é 2026.12.22-r13-recup.1. O trabalho técnico de reimplementação e os experimentos desta edição são complementares à monografia. Consulte os dados e os programas no <a href="https://github.com/LucasluftIVEEM/iveem-public/tree/v0.4.0">GitHub</a> e o <a href="https://iveem.com.br/ciencia/">painel de Ciência e modelos</a>.</p></header>"""
+<p class="small">A série de referência é 2026.12.22-r13-recup.1. O trabalho técnico de reimplementação e os experimentos desta edição são complementares à monografia. Consulte os dados e os programas no <a href="https://github.com/LucasluftIVEEM/iveem-public/tree/main/qa/ciencia">GitHub</a> e o <a href="https://iveem.com.br/ciencia/">painel de Ciência e modelos</a>.</p></header>"""
 )
 content = intro + "\n".join(parts) + "</main></body></html>\n"
 (folder / "relatorio.html").write_text(content)
@@ -83,6 +86,6 @@ if len(sys.argv) > 1:
             outline=True,
             display_header_footer=True,
             header_template="<div></div>",
-            footer_template='<div style="width:100%;margin:0 17mm;font-size:9px;color:#416078;display:flex;justify-content:space-between;border-top:1px solid #c6dbe2;padding-top:7px"><span>IVEEM PARANÁ &nbsp; · &nbsp; PESQUISA E TESTES &nbsp; / &nbsp; 27 DEZ 2026</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>',
+            footer_template='<div style="width:100%;margin:0 17mm;font-size:9px;color:#416078;display:flex;justify-content:space-between;border-top:1px solid #c6dbe2;padding-top:7px"><span>IVEEM PARANÁ &nbsp; · &nbsp; PESQUISA E TESTES &nbsp; / &nbsp; 28 DEZ 2026</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>',
         )
         b.close()

@@ -65,3 +65,13 @@ O arquivo intermediário matriz.json é de uso restrito. Os registros têm a ord
 ## Reprodução histórica do bootstrap
 
 A divergência da Tabela 11 foi resolvida. Consulte [09-bootstrap.md](../../ciencia/09-bootstrap.md) e os hashes em [09-bootstrap.json](../../ciencia/09-bootstrap.json). Para reproduzir os seis valores-p, preserve a ordem crescente dos identificadores históricos (413–451), em vez de ordenar pelos códigos oficiais do IBGE. Os insumos e a rotina original estão no pacote interno de reprodução de 27/12/2026. A primeira reimplementação com códigos oficiais permanece como sensibilidade Monte Carlo.
+
+### Conferência de 28/12/2026
+
+O programa adicional usa a matriz reconstruída localmente na primeira etapa. Com a planilha de mapeamento PR autorizada, instale openpyxl antes de executar o comando.
+
+```sh
+OPENBLAS_NUM_THREADS=1 python qa/ciencia/bootstrap.py ../cache-iveem/matriz.json ../cache-iveem/regioes.json "$MAPA_PR_XLSX"
+```
+
+Sem a planilha, omita o último argumento para conferir os resultados com a ordem dos códigos publicada em 09-rechecagem.json. Nesse caso o verificador não reescreve a evidência de origem. Em ambos os modos é necessário o arquivo de trabalho de emprego. Não o copie ao repositório. O teste público em conferir.py valida as contagens, os denominadores e os resultados do documento sem os insumos privados. A nova edição do relatório se chama relatorio-rev1.pdf. Preserve o PDF de 27/12 na raiz de ciencia.
