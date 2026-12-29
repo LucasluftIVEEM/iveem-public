@@ -57,3 +57,9 @@ section{padding-top:6px}
 details{padding:0}
 details[open] summary{margin-bottom:0}
 @media(max-width:550px){nav{display:flex}nav a{flex-basis:100%;justify-content:flex-start;padding-inline:15px}}
+
+#fiscalAudit table{border-collapse:collapse;width:100%;min-width:0;font-size:clamp(.83rem,2.3vw,1rem)}
+#fiscalAudit th,#fiscalAudit td{padding:12px 6px;white-space:normal;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;text-align:start}
+#fiscalAudit tbody th{font-weight:500}
+#fiscalAudit td,#fiscalAudit thead th:not(:first-child){text-align:center;width:17%;white-space:nowrap;overflow-wrap:normal}
+#fiscalAudit thead th{color:var(--ink);background:var(--pale)}

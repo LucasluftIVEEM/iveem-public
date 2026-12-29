@@ -14,7 +14,15 @@ with sync_playwright() as p:
     errors = []
     page = b.new_page(locale="pt-BR", reduced_motion="reduce")
     page.on("pageerror", lambda error: errors.append(str(error)))
+    chamadas = []
+
+    def impedir(route):
+        chamadas.append("consulta")
+        route.abort()
+
+    page.route("https://raw.githubusercontent.com/**", impedir)
     page.goto(url + "/verificacao/#M044", wait_until="networkidle")
+    assert chamadas == []
     expect(page.locator("details[open]")).to_have_id("entry-M044")
     expect(page.locator(".note").first).to_be_attached()
     expect(page.locator("#entry-M044 .inside p").first).to_contain_text("nula")
@@ -47,6 +55,19 @@ with sync_playwright() as p:
             ), (width, lang, "marie")
             page.locator("#tabData").click()
             expect(page.locator("#reports article")).to_have_count(len(dados["anos"]))
+            expect(page.locator("#openYear h3")).to_have_text(
+                str(dados["em_curso"]["ano"])
+            )
+            expect(page.locator("#openYear .item")).to_have_count(2)
+            expect(page.locator("#scenarios a")).to_have_count(2)
+            expect(page.locator("#employmentAudit a").first).to_have_attribute(
+                "href", "rais.json"
+            )
+            for seletor in ["#scenarios p[data-i]", "#employmentAudit p[data-i]"]:
+                paragrafo = page.locator(seletor).inner_text()
+                assert len(paragrafo) > 30
+                if not lang.startswith("pt"):
+                    assert not paragrafo.startswith(("Testamos", "Os totais"))
             for card in page.locator("#reports details summary").all():
                 card.click()
             assert page.evaluate(
@@ -58,7 +79,7 @@ with sync_playwright() as p:
         print(width, len(langs), "idiomas, duas seções", flush=True)
     page.locator("#tabData").click()
     page.locator("#iveem-language-control select").select_option("pt-BR", force=True)
-    page.route("https://raw.githubusercontent.com/**", lambda route: route.abort())
+    assert chamadas == ["consulta"]
     page.locator("#latest").click()
     expect(page.locator("#status")).to_contain_text("salvo")
     expect(page.locator("#reports article")).to_have_count(len(dados["anos"]))
@@ -81,6 +102,66 @@ with sync_playwright() as p:
     page.locator("#latest").click()
     expect(page.locator("#status")).to_contain_text("GitHub ·")
     expect(page.locator("#reports article").first.locator("details")).to_have_count(0)
+    page.locator("#latest").click()
+    amostra["verificado_utc"] = "2025-01-01T00:00:00Z"
+    page.locator("#latest").click()
+    expect(page.locator("#status")).to_contain_text("anterior")
+    amostra["publicacao_autorizada"] = True
+    amostra["verificado_utc"] = dados["verificado_utc"]
+    page.locator("#latest").click()
+    expect(page.locator("#status")).to_contain_text("salvo")
+    amostra = json.loads(json.dumps(dados))
+    page.goto(url + "/verificacao/?test=automatico#fontes", wait_until="networkidle")
+    expect(page.locator("#status")).to_contain_text("GitHub ·")
+    # Simular a primeira tentativa do exercício seguinte, sem escores fictícios.
+    page.locator("#latest").click()
+    ano = amostra["em_curso"]["ano"]
+    amostra["anos"].append(
+        dict(
+            ano=ano,
+            situacao="incompleto",
+            fontes={k: dict(estado="pendente") for k in amostra["anos"][0]["fontes"]},
+        )
+    )
+    amostra["em_curso"].update(
+        ano=ano + 1,
+        data_local=f"{ano+1}-01-05",
+        primeira_tentativa=f"{ano+2}-01-05",
+        BCB=dict(estado="sem_confirmacao"),
+    )
+    amostra["em_curso"]["Comex Stat"] = dict(estado="sem_confirmacao")
+    amostra["verificado_utc"] = f"{ano+1}-01-05T14:13:00+00:00"
+    page.locator("#latest").click()
+    expect(page.locator("#reports article")).to_have_count(len(dados["anos"]) + 1)
+    expect(page.locator("#openYear h3")).to_have_text(str(ano + 1))
+    expect(page.locator("#reports article").last.locator("h3")).to_have_text(str(ano))
+    page.locator("#latest").click()
+    amostra["anos"][-1].update(
+        situacao="intervalo",
+        fontes={
+            k: dict(estado="conferida", municipios=399)
+            for k in amostra["anos"][0]["fontes"]
+        },
+        teste_parcial=dict(
+            municipios=399,
+            estado="ensaio_dca",
+            sha256="d" * 64,
+            publicacao_autorizada=False,
+        ),
+    )
+    amostra["anos"][-1]["fontes"]["FINBRA/Siconfi"].update(
+        estado="preliminar", rreo=399
+    )
+    page.locator("#latest").click()
+    expect(page.locator("#reports article").last).to_contain_text("Falta ano anterior")
+    expect(page.locator("#reports article").last.locator(".note")).to_contain_text(
+        "399/399"
+    )
+    page.locator("#latest").click()
+    amostra["anos"][-1]["teste_parcial"]["publicacao_autorizada"] = True
+    page.locator("#latest").click()
+    expect(page.locator("#status")).to_contain_text("salvo")
+    amostra = json.loads(json.dumps(dados))
     page.route("**/verificacao/fontes.json", lambda route: route.fulfill(json={}))
     page.goto(url + "/verificacao/?test=fonte#M044", wait_until="networkidle")
     expect(page.locator("#entry-M044[open]")).to_be_visible()
@@ -94,4 +175,6 @@ with sync_playwright() as p:
     expect(page.locator("#problem")).to_be_visible()
     assert not errors, errors
     b.close()
-print("Busca, 4 correções, página, link direto e contingência de cada seção aprovados.")
+print(
+    "Busca, quatro correções, links, retorno ao arquivo salvo, contingência e transição do ano em curso aprovados."
+)

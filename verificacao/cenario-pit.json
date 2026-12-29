@@ -1,0 +1,18 @@
+{
+  "ano": 2024,
+  "municipios": 399,
+  "oficial": false,
+  "candidata": false,
+  "publicacao_de_escores": false,
+  "metodo": "Teste de sensibilidade com a FF calculada pelas contas 5020 e 5030 do PIT consolidado de dezembro em todos os municípios. Sem mistura de fontes fiscais. Os demais insumos e limites são os mesmos do ensaio com DCA bruta.",
+  "limite": "O PIT e a DCA têm perímetros contábeis distintos. A diferença entre cenários não mede o erro de uma das fontes. Os dois municípios sem DCA ficam fora da comparação.",
+  "diferenca_iveem_em_relacao_a_dca": {
+    "pares": 397,
+    "media_absoluta": 0.0026400345767224683,
+    "mediana_absoluta": 0.0024112573104186907,
+    "maxima_absoluta": 0.018713555610731403,
+    "acima_de_0005": 11
+  },
+  "sha256_ensaio_dca": "4723efab6aba564517965822fc05db6e4c194504e303819c9c2e2905a0127163",
+  "sha256_controle_pit": "e72317b0d5f15b6513adacab5c54ee17dc358f5586992e20f79a6d71032aeebb"
+}

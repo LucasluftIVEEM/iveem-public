@@ -196,13 +196,19 @@
     "resultados": "busca, filtros, paginação, link direto, falha de comunicação, recuperação e troca entre relatórios do GitHub e do portal"
   },
   "atualizacao": {
-    "testes_sem_rede": 12,
+    "testes_sem_rede": 27,
     "validacao_candidata": {
       "positivos": 4,
       "negativos": 4
     },
     "falhas_painel_detectadas": 15,
     "teste_de_2023": "retrospectiva.json",
-    "coleta": "fontes.json"
+    "coleta": "fontes.json",
+    "execucao_de_teste": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52605017038",
+    "conferencia_rais": "rais.json",
+    "conferencia_decimal": "ensaio-2024.json",
+    "cenario_fiscal": "cenario-pit.json",
+    "confronto_pit": "confronto-pit.json",
+    "triagem": "triagem-fiscal.json"
   }
 }

@@ -23,6 +23,7 @@ function renderText(){
  document.title=text("title")+" · IVEEM Paraná";
 }
 const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+let consulted=false,notice='';
 let catalog,report,snapshot,items=[],page=0,external=false,busy=false;
 const perPage=10;
 function localize(){
@@ -78,6 +79,19 @@ function search(active="",move=false){
 const remote="https://raw.githubusercontent.com/LucasluftIVEEM/iveem-public/monitoramento/verificacao/fontes.json";
 const names=["RAIS","FINBRA/Siconfi","Comex Stat","BCB","VAF"];
 function valid(data){
+ const now=data?.em_curso, years=data?.anos;
+ if(!Array.isArray(years)||!years.length||years.length>100||data.ultimo_oficial!==2023)return false;
+ if(now&&(now.ano!==years.at(-1).ano+1||now.situacao!=="em_curso"||now.entra_no_calculo!==false||
+   now.primeira_tentativa!==String(now.ano+1)+"-01-05"||!now.BCB||!now["Comex Stat"]))return false;
+ const count=n=>Number.isInteger(n)&&n>=0&&n<=399;
+ for(const row of years){
+  const t=row.teste_parcial,p=row.pit;
+  if(t&&(!count(t.municipios)||t.publicacao_autorizada!==false||!["incompleto","intervalo"].includes(row.situacao)||
+   !["limites","ensaio_dca"].includes(t.estado)||(t.estado==="ensaio_dca"&&(!t.municipios||
+   (t.municipios===399)!==(row.situacao==="intervalo")||!(/^[0-9a-f]{64}$/).test(t.sha256)))))return false;
+  if(p&&(!count(p.solicitados)||!count(p.conferidos)||p.conferidos>p.solicitados||p.substituicao_automatica!==false))return false;
+  if(!["revisao","incompleto","intervalo","limites"].includes(row.situacao))return false;
+ }
  return data.referencia==="2026.12.22-r13-recup.1"&&data.serie_preservada===true&&
  data.publicacao_autorizada===false&&Number.isFinite(Date.parse(data.verificado_utc))&&data.anos.length>0&&
  data.anos.every((row,i)=>row.ano===2024+i&&names.every(n=>["conferida","pendente","preliminar"].includes(row.fontes[n]?.estado)));
@@ -89,12 +103,32 @@ function describe(name,s){
  if(s.municipios===399)return "399/399";
  return text(["conexao","sem_arquivo","sem_definitivo"].includes(s.motivo)?s.motivo:"validacao");
 }
+function calendar(){
+ const box=$("openYear"),current=report.em_curso;
+ box.replaceChildren();box.hidden=!current;
+ if(!current)return;
+ const date=iso=>new Date(iso+"T12:00:00Z").toLocaleDateString(lang.locale,{dateStyle:"medium",timeZone:"UTC"});
+ const head=el("div","","year");
+ head.append(el("h3",current.ano),el("span",text("open"),"hold"));
+ box.append(head,el("p",text("coverage")));
+ for(const key of ["Comex Stat","BCB"]){
+  const item=current[key],wire=el("div","","item");
+  let title=text("validacao");
+  if(key==="Comex Stat"&&item.meses>0&&item.meses<=12)title=item.meses+"/12 "+text("months");
+  if(key==="BCB"&&item.cotacoes>0&&item.ultima_data)title=item.cotacoes+" "+text("rates")+" · "+date(item.ultima_data);
+  wire.append(el("bdi",key),el("strong",text(item.estado==="parcial"?"partial":"pending"),"hold"),el("span",title));
+  box.append(wire);
+ }
+ box.append(el("p",text("first")+" · "+date(current.primeira_tentativa),"note"));
+}
 function updates(){
+ calendar();
  $("latest").textContent=text(external?"snapshot":"latest");
  $("version").textContent=report.referencia;
  $("reports").replaceChildren();
  $("status").textContent=(external?"GitHub":"IVEEM")+" · "+text("update")+" · "+
   new Date(report.verificado_utc).toLocaleString(lang.locale,{dateStyle:"medium",timeStyle:"short"});
+ if(notice)$("status").textContent+=" · "+text(notice);
  $("json").href=external?remote:"fontes.json";
  $("json").textContent=text("data")+" · JSON";
  for(const row of report.anos){
@@ -125,6 +159,14 @@ function updates(){
     gaps.append(inside);box.append(gaps);
    }
   }
+  if(row.pit){
+   const p=row.pit;
+   box.append(el("p","PIT · "+p.conferidos+"/"+p.solicitados+" · "+text("pit")));
+  }
+  if(row.teste_parcial){
+   const trial=row.teste_parcial;
+   box.append(el("p",trial.estado==="limites"?text("limites"):text("testDca")+" · "+trial.municipios+"/399","note"));
+  }
   $("reports").append(box);
  }
 }
@@ -135,7 +177,8 @@ function render(move=false){
   if(current)$(id).setAttribute("aria-current","page");else $(id).removeAttribute("aria-current");
  }
  $("problem").hidden=!!(sources?report:catalog);
- $("latest").disabled=!report;
+ $("latest").disabled=!report||busy;
+ if(sources&&report&&!consulted){consulted=true;refresh();}
  if(sources||!catalog)return;
  const active=Object.hasOwn(catalog.itens,hash)?hash:"";
  if(active){$("term").value="";$("changed").checked=false;}
@@ -149,6 +192,20 @@ async function load(url){
  const r=await fetch(url,{cache:"no-cache",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(20000)});
  if(!r.ok)throw new Error("HTTP "+r.status);
  return r.json();
+}
+async function refresh(){
+ if(busy||!report)return;
+ notice="";
+ if(external){report=snapshot;external=false;updates();return;}
+ busy=true;$("latest").disabled=true;
+ try{
+  const data=await load(remote);
+  if(!valid(data))throw new Error("report");
+  if(Date.parse(data.verificado_utc)>=Date.parse(snapshot.verificado_utc)){
+   report=data;external=true;updates();
+  }else{notice="prior";updates();}
+ }catch{report=snapshot;external=false;notice="offline";updates();}
+ finally{busy=false;$("latest").disabled=false;}
 }
 async function start(){
  renderText();
@@ -170,18 +227,7 @@ async function start(){
  for(const [id,step] of [["prev",-1],["next",1]]){
   $(id).onclick=()=>{history.replaceState(null,"","#marie");page+=step;search("",true);};
  }
- $("latest").onclick=async()=>{
-  if(busy||!report)return;
-  if(external){report=snapshot;external=false;updates();return;}
-  busy=true;$("latest").disabled=true;
-  try{
-   const data=await load(remote);
-   if(!valid(data))throw new Error("report");
-   if(Date.parse(data.verificado_utc)>=Date.parse(report.verificado_utc)){report=data;external=true;}
-   updates();
-  }catch{updates();$("status").textContent+=" · "+text("offline");}
-  finally{busy=false;$("latest").disabled=false;}
- };
+ $("latest").onclick=refresh;
  window.addEventListener("hashchange",()=>render(true));
  document.addEventListener("iveem:languagechange",()=>{renderText();if(catalog)localize();if(report)updates();render();});
 }

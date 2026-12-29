@@ -9,13 +9,13 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="../assets/iveem-language.css?v=5">
 <link rel="stylesheet" href="../analises/painel.css">
-<link rel="stylesheet" href="verificacao.css">
+<link rel="stylesheet" href="verificacao.css?v=3">
 <script defer src="../assets/iveem-native-i18n.js?v=20261228-3"></script>
 <script defer src="../assets/iveem-language.js?v=20"></script>
 <script defer src="../assets/portal-catalogo.js?v=20261228-3"></script>
 <script defer src="../assets/marie-i18n.js?v=20261228-3"></script>
-<script defer src="idiomas.js?v=2"></script>
-<script defer src="verificacao.js?v=2"></script>
+<script defer src="idiomas.js?v=3"></script>
+<script defer src="verificacao.js?v=3"></script>
 </head>
 <body translate="no">
 <a class="skip" href="#main" data-i="skip">Ir para o conteúdo</a>
@@ -43,10 +43,33 @@
   <p class="over" id="version" dir="ltr"></p>
   <h2 id="dataTitle" data-i="data">Atualização das bases</h2>
   <p data-i="policy">A série oficial cobre 2006 a 2023. A coleta é mensal. Cada novo ano exige cinco fontes completas, conciliação fiscal e revisão antes da publicação.</p>
+  <p data-i="auto">No dia 5 de cada mês, a rotina verifica os anos encerrados e calcula os que têm dados suficientes. Este painel consulta o relatório mais recente no GitHub ao abrir.</p>
   <div class="tools"><button id="latest" data-i="latest">Consultar a última execução no GitHub</button><a href="https://github.com/LucasluftIVEEM/iveem-public/actions/workflows/atualizar-bases.yml">GitHub Actions</a></div>
   <p role="status" id="status"></p>
  </div>
  <div id="reports"></div>
+ <div id="openYear" class="panel" hidden></div>
+ <div class="panel" id="fiscalAudit">
+  <p class="over" dir="ltr">2024 – 2025 · 29.12.2026</p>
+  <h3 data-i="fiscal">Conferência das contas fiscais</h3>
+  <p data-i="care">As fontes podem descontar receitas de formas diferentes. Sinalizamos diferenças de FF acima de 0,02 ponto após descontar a mediana municipal de 2015 a 2023. Isso pede conferência e não comprova erro.</p>
+  <table><thead><tr><th scope="col">Paraná</th><th scope="col">2024</th><th scope="col">2025</th></tr></thead>
+   <tbody><tr><th scope="row" data-i="same">PIT e DCA com as duas receitas iguais</th><td dir="ltr">3/397</td><td dir="ltr">2/388</td></tr>
+   <tr><th scope="row" data-i="excess">Casos para revisar entre DCA e RREO</th><td dir="ltr">7/395</td><td dir="ltr">9/387</td></tr></tbody></table>
+  <div class="tools"><a href="confronto-pit.json">PIT · JSON</a><a href="triagem-fiscal.json">DCA × RREO · JSON</a><a href="cobertura-fiscal.csv" download>CSV · 798 · pt-BR ↓</a></div>
+ </div>
+ <div class="panel" id="scenarios">
+  <p class="over" dir="ltr">29.12.2026</p>
+  <h3 data-i="simulation">2024 · Cenários em revisão</h3>
+  <p data-i="pitTest">Testamos as contas do PIT nas 399 cidades, separadamente da DCA bruta. Nas 397 cidades com as duas fontes, a diferença média absoluta no IVEEM foi de 0,00264 ponto. Os testes não geram classificação oficial.</p>
+  <div class="tools"><a href="ensaio-2024.json">DCA · 397 · JSON</a><a href="cenario-pit.json">PIT · 399 · JSON</a></div>
+ </div>
+ <div class="panel" id="employmentAudit">
+  <p class="over" dir="ltr">2023 – 2025 · 29.12.2026</p>
+  <h3 data-i="employment">RAIS · Comparação com 2023</h3>
+  <p data-i="stock">Os totais de 2024 e 2025 conferem com os do Ministério após excluir vínculos classificados como abandonados. Aplicar esse critério a 2023 mudaria o IVEEM em até 0,01098 ponto. A série publicada foi preservada.</p>
+  <div class="tools"><a href="rais.json">RAIS · 2023 – 2025 · JSON</a><a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais/rais-2025" data-i="release">Tabelas publicadas pelo MTE</a></div>
+ </div>
  <div class="panel"><h3 data-i="replay">Teste retrospectivo de 2023</h3><p data-i="error">399 municípios recalculados. A maior diferença absoluta no IVEEM foi de 3,33 × 10⁻¹⁶, abaixo da tolerância de 10⁻¹⁰.</p>
  <div class="tools"><a href="retrospectiva.json">JSON · 2023</a><a href="vaf-2024.json">VAF · 2024 · JSON</a><a href="https://github.com/LucasluftIVEEM/iveem-public/blob/main/data/preparacao-candidata.md" data-i="method">Método e limites</a></div></div>
 </section>

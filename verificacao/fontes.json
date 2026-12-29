@@ -6,9 +6,16 @@
       "ano": 2024,
       "fontes": {
         "RAIS": {
-          "estado": "pendente",
-          "motivo": "conexao",
-          "sha256_tabelas_mte": "175c696341bb2821dc6a210367ccd20ba8e9e5f9d790daef195b76b3ee90ab38"
+          "estado": "conferida",
+          "sha256": "6c5d2b3490e9a751e2abd6df740b80cc7678dc4ab4b7201757c03bf033116e89",
+          "edicao": "agregados",
+          "estoque": 3679776,
+          "municipios": 399,
+          "sha256_arquivo_mte": "6b062f90a01a14ed073dfea2e3b515b696a5cce7ea32ae7272608f8dcab16c07",
+          "ativos_antes": 3717135,
+          "abandonados": 37359,
+          "sha256_tabelas_mte": "175c696341bb2821dc6a210367ccd20ba8e9e5f9d790daef195b76b3ee90ab38",
+          "estoque_pr_mte": 3679776
         },
         "FINBRA/Siconfi": {
           "estado": "pendente",
@@ -46,18 +53,37 @@
           "municipios": 399,
           "sha256_valores": "30c71ea9ddda4effe32d812f7b93b5bf9d7827d26c821feec7ee16ceaec04c88",
           "edicao": "definitivo",
-          "sha256": "fb400315142a6ee3ee5d04fed16861562df546a70174651f026c6d452c537349"
+          "sha256": "5dc1119e468f4a4199473163f6916b1e44180afafee0bd1abc70da60c6a58d66"
         }
       },
-      "situacao": "incompleto"
+      "situacao": "incompleto",
+      "teste_parcial": {
+        "estado": "ensaio_dca",
+        "municipios": 397,
+        "sha256": "4723efab6aba564517965822fc05db6e4c194504e303819c9c2e2905a0127163",
+        "publicacao_autorizada": false
+      },
+      "pit": {
+        "solicitados": 2,
+        "conferidos": 2,
+        "substituicao_automatica": false,
+        "sha256": "c9e103bf16185b72ca2191edf3cad1f81adc8a37ed79414bbd677091295cd972"
+      }
     },
     {
       "ano": 2025,
       "fontes": {
         "RAIS": {
-          "estado": "pendente",
-          "motivo": "conexao",
-          "sha256_tabelas_mte": "b53279b80448e4b5545eee3192130215727d066c62dcce7e77337921ea14efff"
+          "estado": "conferida",
+          "sha256": "949d2f74671a357c384d5c3060f0b77eb90c65ee615f30050630abd19ea91d57",
+          "edicao": "agregados",
+          "estoque": 3806237,
+          "municipios": 399,
+          "sha256_arquivo_mte": "c537caaaa8318b04e6f4cbbc7e59b130988668b7ea58ce67a0ab2caebf2f5bd0",
+          "ativos_antes": 3846728,
+          "abandonados": 40491,
+          "sha256_tabelas_mte": "b53279b80448e4b5545eee3192130215727d066c62dcce7e77337921ea14efff",
+          "estoque_pr_mte": 3806237
         },
         "FINBRA/Siconfi": {
           "estado": "pendente",
@@ -109,10 +135,34 @@
           "municipios": 0
         }
       },
-      "situacao": "incompleto"
+      "situacao": "incompleto",
+      "pit": {
+        "solicitados": 11,
+        "conferidos": 11,
+        "substituicao_automatica": false,
+        "sha256": "7a63d93980704f23107b4ad1923f2f2d8936503f6cac19f34347df52fab8cdf5"
+      }
     }
   ],
   "publicacao_autorizada": false,
-  "verificado_utc": "2026-12-29T01:34:56+00:00",
+  "verificado_utc": "2026-12-29T20:09:42+00:00",
+  "em_curso": {
+    "ano": 2026,
+    "data_local": "2026-12-29",
+    "primeira_tentativa": "2027-01-05",
+    "situacao": "em_curso",
+    "entra_no_calculo": false,
+    "BCB": {
+      "estado": "parcial",
+      "cotacoes": 247,
+      "ultima_data": "2026-12-29",
+      "sha256": "284c5d22a427ef226f1ab6b60c8a430bb5f88f150a81b3e41be0d76f6f3c28c8"
+    },
+    "Comex Stat": {
+      "estado": "parcial",
+      "meses": 11,
+      "sha256": "883a35b21e1558a79b7ffbc668b557c612c7c67cd1ed7233e172c64d55f59acd"
+    }
+  },
   "serie_preservada": true
 }
