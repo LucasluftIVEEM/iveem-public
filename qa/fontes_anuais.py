@@ -257,8 +257,11 @@ def extrair_rais(stream, *, controle=None):
     return jobs
 
 
-def edicao_mte(year):
-    """Confirmar uma publicação agregada não significa que ela serve de entrada."""
+def tabelas_mte(year, folder):
+    """A publicação agregada é um controle do estoque estadual."""
+    cache = folder / "rais-tabelas.xlsx"
+    if cache.is_file():
+        return cache.read_bytes()
     url = (
         "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/"
         f"programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais/rais-{year}"
@@ -277,7 +280,63 @@ def edicao_mte(year):
         validar(info.file_size < 30_000_000, "tabela MTE")
         text = z.read(info).decode("utf-8")
         validar(str(year) in text and "EMPREGO" in text.upper(), "edição MTE")
-    return hashlib.sha256(raw).hexdigest()
+    cache.write_bytes(raw)
+    return raw
+
+
+def estoque_estadual(rows, year):
+    # Identificar a coluna pelo ano e a linha pela UF. A posição muda por edição.
+    anos = [r for r in rows if any(header(str(v)) == "INDICADORES" for v in r)]
+    validar(len(anos) == 1, "cabeçalho da Tabela 2")
+    (j,) = [i for i, v in enumerate(anos[0]) if str(v).strip() == str(year)]
+    (pr,) = [r[j] for r in rows if any(str(v).strip() == "Paraná" for v in r)]
+    (br,) = [r[j] for r in rows if any(header(str(v)) == "ESTOQUETOTAL" for v in r)]
+    validar(
+        all(type(n) in (float, int) and n == int(n) for n in (pr, br)) and 0 < pr < br,
+        "estoque PR",
+    )
+    return int(pr)
+
+
+def edicao_mte(year, folder):
+    import openpyxl
+
+    raw = tabelas_mte(year, folder)
+    with zipfile.ZipFile(io.BytesIO(raw)) as pacote:
+        validar(
+            sum(k.file_size for k in pacote.infolist()) < 100_000_000, "tabelas MTE"
+        )
+    book = openpyxl.load_workbook(
+        io.BytesIO(raw), read_only=True, data_only=True, keep_links=False
+    )
+    try:
+        sheet = book["TABELA 2"]
+        rows = list(sheet.iter_rows(max_row=220, max_col=30, values_only=True))
+        validar(
+            any(str(v).strip() == f"Ano: {year}" for row in rows for v in row),
+            "ano da divulgação RAIS",
+        )
+        return dict(
+            sha256_tabelas_mte=hashlib.sha256(raw).hexdigest(),
+            estoque_pr_mte=estoque_estadual(rows, year),
+        )
+    finally:
+        book.close()
+
+
+def conciliar_rais(meta, edicao):
+    validar(
+        type(meta.get("abandonados")) is int
+        and meta["abandonados"] >= 0
+        and type(meta.get("ativos_antes")) is int
+        and meta["ativos_antes"] - meta["abandonados"] == meta["estoque"],
+        "tratamento do abandono",
+    )
+    validar(
+        meta["estoque"] == edicao["estoque_pr_mte"],
+        "estoque estadual diverge da Tabela 2",
+    )
+    return {**meta, **edicao}
 
 
 def trecho_mte(p, year, name, size, i):
@@ -380,6 +439,7 @@ def rais(folder, year):
         jobs, meta = baixar_rais(folder, year)
         if jobs is None:
             return None, meta
+    meta["estoque"] = sum(sum(v.values()) for v in jobs.values())
     result = {}
     for c, row in jobs.items():
         row.pop(84, None)

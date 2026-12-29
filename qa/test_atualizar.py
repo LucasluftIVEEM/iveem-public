@@ -11,6 +11,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+import retencao
 import atualizar_bases as proc
 import fontes_anuais as fontes
 from validar_painel import load, validate
@@ -50,6 +51,14 @@ class Atualizacao(unittest.TestCase):
         with self.assertRaises(FileExistsError):
             proc.executar(out, 2024)
         validate(*load())
+        cofre = self.tmp / "restrito"
+        retencao.guardar(out / "fontes.json", out, cofre)
+        self.assertEqual(
+            (cofre / "candidato.json").read_bytes(),
+            (out / "candidato.json").read_bytes(),
+        )
+        self.assertTrue((cofre / "comparacao.json").is_file())
+        self.assertFalse((cofre / "2024").exists())
 
     def test_ano_ausente(self):
         def preparar(folder, ano, history):
@@ -124,6 +133,30 @@ class Atualizacao(unittest.TestCase):
         ]:
             with self.assertRaises(ValueError):
                 fontes.extrair_rais(io.BytesIO(bad.encode()), controle={})
+
+    def test_total_estadual_antes_de_retirar_administracao(self):
+        rows = [
+            ["Indicadores", 2023, 2024, 2025],
+            ["Estoque Total", 120, 130, 150],
+            ["Paraná", 12, 13, 15],
+        ]
+        self.assertEqual(fontes.estoque_estadual(rows, 2024), 13)
+        self.assertEqual(fontes.estoque_estadual(rows, 2025), 15)
+        with self.assertRaises(ValueError):
+            fontes.estoque_estadual(rows, 2026)
+        with self.assertRaises(ValueError):
+            fontes.estoque_estadual(rows + rows[-1:], 2024)
+        meta = dict(ativos_antes=17, abandonados=2, estoque=15)
+        ed = dict(estoque_pr_mte=15)
+        self.assertEqual(fontes.conciliar_rais(meta, ed)["estoque"], 15)
+        for errado in [
+            dict(ativos_antes=18),
+            dict(abandonados=-1),
+            dict(estoque=14),
+            dict(ativos_antes=16, estoque=14),
+        ]:
+            with self.assertRaises(ValueError):
+                fontes.conciliar_rais({**meta, **errado}, ed)
 
     def test_rais_duplicada(self):
         header = "ano;codigo_ibge_7d;divisao_cnae;vinculos_ativos\n"
@@ -294,6 +327,49 @@ class Atualizacao(unittest.TestCase):
         linhas = json.loads((root / "2024/teste-parcial.json").read_bytes())["linhas"]
         self.assertEqual([r[0] for r in linhas], fontes.CODES[1:])
         self.assertAlmostEqual(linhas[0][3], 0.88)
+        cofre = self.tmp / "restrito"
+        retencao.guardar(root / "fontes.json", root, cofre)
+        self.assertEqual(
+            sorted(p.name for p in cofre.iterdir()),
+            ["fontes.json", "publico.json", "teste-parcial.json"],
+        )
+        (root / "2024/teste-parcial.json").write_text("[]")
+        with self.assertRaises(ValueError):
+            retencao.guardar(root / "fontes.json", root, self.tmp / "adulterado")
+        self.assertFalse((self.tmp / "adulterado").exists())
+
+    def test_arquivo_incompleto_ou_adulterado(self):
+        r = dict(
+            referencia=proc.VERSION,
+            ultimo_oficial=2023,
+            serie_preservada=True,
+            publicacao_autorizada=False,
+            anos=[dict(ano=2024, situacao="incompleto")],
+        )
+        self.assertEqual(retencao.selecionar(r), {})
+        r["anos"][0]["teste_parcial"] = dict(
+            estado="ensaio_dca",
+            municipios=397,
+            sha256="0" * 64,
+            publicacao_autorizada=False,
+        )
+        self.assertEqual(retencao.selecionar(r), {"2024/teste-parcial.json": "0" * 64})
+        for k, v in [
+            ("publicacao_autorizada", True),
+            ("serie_preservada", False),
+            ("ultimo_oficial", 2024),
+        ]:
+            with self.assertRaises(ValueError):
+                retencao.selecionar(dict(r, **{k: v}))
+        for k, v in [
+            ("sha256", "desconhecido"),
+            ("municipios", 399),
+            ("publicacao_autorizada", True),
+        ]:
+            with self.assertRaises(ValueError), patch.dict(
+                r["anos"][0]["teste_parcial"], {k: v}
+            ):
+                retencao.selecionar(r)
 
     def test_pit_xml_consolidado(self):
         def montar(cidade="Abatiá", ano=2024, mes=12, rt=15):

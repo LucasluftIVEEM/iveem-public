@@ -15,6 +15,7 @@ from pit_anual import conferir as conferir_pit
 from fontes_anuais import (
     CODES,
     edicao_mte,
+    conciliar_rais,
     bcb,
     comex,
     rais,
@@ -170,6 +171,10 @@ def preparar(folder, year, history=None):
                             "hash da fonte RAIS",
                         )
                         meta["sha256_arquivo_mte"] = original
+                    for k in ("ativos_antes", "abandonados"):
+                        meta[k] = comprovante.get(k)
+                if name == "RAIS" and values is not None and not history:
+                    meta = conciliar_rais(meta, edicao_mte(year, folder))
             if history:
                 validar(meta["sha256"] == hashes[name], "edição histórica divergente")
             if values is not None:
@@ -190,7 +195,7 @@ def preparar(folder, year, history=None):
                 print(name, type(e).__name__, str(e)[:300], file=f)
         if name == "RAIS" and info["estado"] == "pendente":
             try:
-                info["sha256_tabelas_mte"] = edicao_mte(year)
+                info.update(edicao_mte(year, folder))
             except Exception:
                 # Relatar o insucesso da consulta secundária independentemente do FTP.
                 info["tabelas_mte"] = "nao_confirmadas"

@@ -9,6 +9,9 @@ on:
       - 'qa/atualizar_bases.py'
       - 'qa/calendario_anual.py'
       - 'qa/pit_anual.py'
+      - 'qa/retencao.py'
+      - 'qa/triagem_fiscal.py'
+      - 'qa/conferir_parcial.py'
       - 'qa/fontes_anuais.py'
       - 'qa/test_atualizar.py'
       - 'qa/validar_candidata.py'
@@ -30,7 +33,7 @@ jobs:
           python-version: '3.12'
       - name: Dependências e testes sem rede
         run: |
-          python -m pip install lxml
+          python -m pip install lxml openpyxl==3.1.5 defusedxml
           command -v 7zz || command -v 7z || sudo apt-get install -y 7zip
           python qa/test_atualizar.py -v
           python qa/validar_candidata.py --self-test
