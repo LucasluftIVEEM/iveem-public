@@ -1,0 +1,174 @@
+(()=>{
+"use strict";
+const $=id=>document.getElementById(id), lang=window.IVEEM_LANGUAGE;
+const locales=["pt","en","es","fr","zh","id","ar","hi","bn","ur"];
+const text=key=>{
+ const locale=lang.locale;
+ if(locale==="pt-PT"&&window.IVEEM_AUDIT_PT[key])return window.IVEEM_AUDIT_PT[key];
+ const words=window.IVEEM_AUDIT_TEXT[key]?.split("|");
+ if(!words)throw new Error(key);
+ return words[locales.indexOf(locale.split("-")[0])]||words[0];
+};
+const el=(tag,value="",cls="")=>{
+ const node=document.createElement(tag);
+ node.textContent=value;
+ if(cls)node.className=cls;
+ return node;
+};
+function link(label,url){
+ const node=el("a",label);node.href=url;return node;
+}
+function renderText(){
+ for(const node of document.querySelectorAll("[data-i]"))node.textContent=text(node.dataset.i);
+ document.title=text("title")+" · IVEEM Paraná";
+}
+const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+let catalog,report,items=[],page=0,external=false,busy=false;
+const perPage=10;
+function localize(){
+ items=Object.entries(catalog.itens).map(([id,r])=>{
+  let q=r.pergunta,a=r.resposta;
+  if(lang.locale!=="pt-BR"){
+   if(id.startsWith("faq-")){
+    q=lang.translateText(q);a=lang.translateText(a);
+   }else{
+    const entry=window.IVEEM_MARIE_MATCHER.record(id,lang.locale);
+    q=entry.q;a=entry.a;
+   }
+  }
+  return {id,q,a,r,index:fold([id,q,a,r.pergunta,r.resposta,r.parecer].join(" "))};
+ });
+}
+function card({id,q,a,r},active){
+ const box=el("details"),summary=el("summary"),code=el("b",id);
+ code.dir="ltr";box.id="entry-"+id;
+ summary.append(code,el("span",q));box.append(summary);
+ const panel=el("div","","inside"),answer=el("p",a),note=el("div","","note");
+ answer.dir="auto";
+ note.append(el("strong",text("note")+" · pt-BR"));
+ const body=el("p",r.parecer);body.lang="pt-BR";body.dir="ltr";note.append(body);
+ const refs=el("div","","refs");
+ for(const key of r.referencias){
+  const [label,url]=catalog.fontes[key],a=link(label,url);
+  a.lang="pt-BR";a.dir="ltr";refs.append(a);
+ }
+ const direct=link(text("link")+" · "+id,"#"+id);
+ refs.append(direct);
+ panel.append(answer,note,refs);box.append(panel);
+ if(active)box.open=true;
+ return box;
+}
+function search(active="",move=false){
+ const terms=fold($("term").value.trim()).split(/\s+/);
+ const rows=items.filter(r=>(!$("changed").checked||catalog.mudancas.includes(r.id))&&terms.every(w=>r.index.includes(w)));
+ if(active)page=Math.floor(rows.findIndex(r=>r.id===active)/perPage);
+ const n=Math.ceil(rows.length/perPage);
+ page=Math.max(0,Math.min(n-1,page));
+ const start=page*perPage;
+ $("results").replaceChildren(...rows.slice(start,start+perPage).map(r=>card(r,r.id===active)));
+ $("count").textContent=text("results")+" · "+rows.length+" / "+items.length;
+ $("pages").textContent=(n?page+1:0)+" / "+n;
+ $("prev").disabled=page===0;
+ $("next").disabled=page>=n-1;
+ if(move){
+  const dest=active?$("entry-"+active):$("results").firstElementChild;
+  if(dest){dest.firstElementChild.focus({preventScroll:true});dest.scrollIntoView({block:"start"});}
+ }
+}
+const remote="https://raw.githubusercontent.com/LucasluftIVEEM/iveem-public/monitoramento/verificacao/fontes.json";
+const names=["RAIS","FINBRA/Siconfi","Comex Stat","BCB","VAF"];
+function valid(data){
+ return data.referencia==="2026.12.22-r13-recup.1"&&data.serie_preservada===true&&
+ data.publicacao_autorizada===false&&Number.isFinite(Date.parse(data.verificado_utc))&&data.anos.length>0&&
+ data.anos.every((row,i)=>row.ano===2024+i&&names.every(n=>["conferida","pendente","preliminar"].includes(row.fontes[n]?.estado)));
+}
+function describe(name,s){
+ if(name==="FINBRA/Siconfi"&&s.municipios!=null)return "DCA "+s.municipios+"/399 · RREO "+s.rreo+"/399";
+ if(s.meses)return s.meses+" "+text("months")+" · "+s.municipios+"/399";
+ if(s.cotacoes)return s.cotacoes+" "+text("rates");
+ if(s.municipios===399)return "399/399";
+ return text(["conexao","sem_arquivo","sem_definitivo"].includes(s.motivo)?s.motivo:"validacao");
+}
+function updates(){
+ $("version").textContent=report.referencia;
+ $("reports").replaceChildren();
+ $("status").textContent=(external?"GitHub":"IVEEM")+" · "+text("update")+" · "+
+  new Date(report.verificado_utc).toLocaleString(lang.locale,{dateStyle:"medium",timeStyle:"short"});
+ $("json").href=external?remote:"fontes.json";
+ $("json").textContent=text("data")+" · JSON";
+ for(const row of report.anos){
+  const box=el("article","","panel"),head=el("div","","year");
+  const heading=el("h3",String(row.ano));heading.dir="ltr";
+  const reason={intervalo:"intervalo",limites:"limites",revisao:"review"}[row.situacao]||"hold";
+  head.append(heading,el("span",text(reason),"hold"));box.append(head);
+  for(const name of names){
+   const s=row.fontes[name],wire=el("div","","item");
+   const status={conferida:"checked",preliminar:"partial",pendente:"pending"}[s.estado];
+   const label=el("bdi",name),value=el("span",describe(name,s));value.dir="auto";
+   wire.append(label,el("strong",text(status),status==="checked"?"ok":"hold"),value);
+   if(name==="RAIS"&&s.sha256_tabelas_mte){
+    value.append(el("br"),link(text("release"),"https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais/rais-"+row.ano));
+   }
+   box.append(wire);
+   if(name==="FINBRA/Siconfi"&&(s.lacunas_dca?.length||s.lacunas_rreo?.length)){
+    const gaps=el("details"),inside=el("div","","inside"),cities=new Map(window.IVEEM_CITIES);
+    const summary=el("summary");summary.append(el("span",text("missing")));gaps.append(summary);
+    for(const [label,codes] of [["DCA",s.lacunas_dca],["RREO",s.lacunas_rreo]]){
+     if(!codes?.length)continue;
+     const line=el("p",label+" · "+codes.map(c=>cities.get(c)).join(", "));line.dir="ltr";line.lang="pt-BR";
+     inside.append(line);
+    }
+    gaps.append(inside);box.append(gaps);
+   }
+  }
+  $("reports").append(box);
+ }
+}
+function render(move=false){
+ const hash=location.hash.slice(1),sources=hash==="fontes";
+ $("review").hidden=sources;$("updates").hidden=!sources;
+ for(const [id,current] of [["tabMarie",!sources],["tabData",sources]]){
+  if(current)$(id).setAttribute("aria-current","page");else $(id).removeAttribute("aria-current");
+ }
+ if(sources)return;
+ const active=Object.hasOwn(catalog.itens,hash)?hash:"";
+ if(active){$("term").value="";$("changed").checked=false;}
+ search(active,move&&!!active);
+}
+function filter(){
+ if(location.hash!=="#marie")history.replaceState(null,"","#marie");
+ page=0;search();
+}
+async function load(url){
+ const r=await fetch(url,{cache:"no-cache",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(20000)});
+ if(!r.ok)throw new Error("HTTP "+r.status);
+ return r.json();
+}
+async function start(){
+ renderText();
+ [catalog,report]=await Promise.all([load("marie.json"),load("fontes.json")]);
+ if(!valid(report))throw new Error("version");
+ localize();updates();render(true);
+ $("term").addEventListener("input",filter);
+ $("changed").addEventListener("change",filter);
+ $("find").addEventListener("reset",e=>{e.preventDefault();$("term").value="";$("changed").checked=false;filter();$("term").focus();});
+ $("find").addEventListener("submit",e=>{e.preventDefault();filter();search("",true);});
+ for(const [id,step] of [["prev",-1],["next",1]]){
+  $(id).onclick=()=>{history.replaceState(null,"","#marie");page+=step;search("",true);};
+ }
+ $("latest").onclick=async()=>{
+  if(busy)return;
+  busy=true;$("latest").disabled=true;
+  try{
+   const data=await load(remote);
+   if(!valid(data))throw new Error("report");
+   if(Date.parse(data.verificado_utc)>=Date.parse(report.verificado_utc)){report=data;external=true;}
+   updates();
+  }catch{updates();$("status").textContent+=" · "+text("offline");}
+  finally{busy=false;$("latest").disabled=false;}
+ };
+ window.addEventListener("hashchange",()=>render(true));
+ document.addEventListener("iveem:languagechange",()=>{renderText();localize();updates();render();});
+}
+start().catch(()=>{$("problem").hidden=false;});
+})();

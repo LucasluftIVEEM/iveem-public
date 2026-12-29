@@ -1,6 +1,23 @@
 # 3 · Auditoria científica da Marie
 
-**Revisão de 27/12/2026.** O [inventário](03-matriz.csv) reúne as 100 respostas introdutórias, as 164 complementares e as 94 adaptadas dos guias de defesa. Cada linha informa o alcance da conferência. Os [resultados](03-resultados.json) separam cobertura, testes de consulta e recálculos. O inventário não equivale a 358 pareceres científicos individuais.
+**Revisão de 28/12/2026.** A [consulta pública](https://iveem.com.br/verificacao/#marie) apresenta os 358 pareceres em português do Brasil, com o texto conferido e as referências de cada resposta. A [matriz em CSV](03-matriz.csv) e o [catálogo em JSON](../verificacao/marie.json) cobrem 100 perguntas introdutórias, 164 complementares e 94 adaptadas dos guias de defesa. Os [resultados anteriores](03-resultados.json) documentam o recorte inicial.
+
+## O que a revisão individual cobre
+
+Revisão interna assistida por IA. Para cada texto em português do Brasil, examinamos a afirmação central, a relação com o conceito, a fonte ou a conta aplicável e os limites de interpretação. Os 358 pareceres têm 572 remissões a 69 referências distintas. As remissões incluem documentação primária, tabelas, código, obras de referência e registros bibliográficos. Algumas editoras limitam o acesso direto. Uma indicação bibliográfica não implica que se tenha verificado a íntegra de uma obra. Os exemplos empresariais são ilustrações. Os relatos sobre o autor são atribuídos a ele.
+
+O trabalho não inclui parecer de avaliador externo, autenticação de todas as bases originais nem validação humana em cada idioma. As respostas geradas a partir de consultas municipais e as conversas fora do catálogo têm cobertura própria e limitada. Os cálculos e os testes documentados abaixo têm alcance mais específico que a leitura conceitual.
+
+| Texto corrigido nos 12 idiomas | Motivo |
+|---|---|
+| faq-034 | O código e os resultados agregados já estão disponíveis. Os insumos necessários à reprodução integral têm condições de acesso próprias. |
+| M039 | Dois dígitos identificam a divisão da CNAE. O termo grupo designa outro nível da classificação. |
+| M044 | A razão RT/RC só diminui com RC maior e RT positiva fixa. Com RT nula e RC positiva, a FF permanece em um. |
+| M068 | As rubricas de receita agregadas por município e ano estão disponíveis. Os arquivos brutos das fontes não são redistribuídos pelo portal. |
+
+O teste de navegador enviou as 358 perguntas principais nos 12 idiomas, conferiu o texto devolvido e o destino do link individual. Passaram 4.296 de 4.296 consultas. A busca inclui a redação local, o texto original, o código e o parecer. O identificador pode ser aberto diretamente, por exemplo [M044](https://iveem.com.br/verificacao/#M044).
+
+`python qa/pareceres.py` compara o texto revisado com o catálogo em uso, verifica referências internas e testa as 18 médias anuais, os resultados históricos de significância, os cortes fiscais e a regra da Tabela 10. Uma mudança na pergunta ou na resposta exige reler e atualizar a ficha antes de gerar o CSV com `python qa/pareceres.py --gerar-csv`. O gerador não redige nem aprova pareceres. Com o servidor na porta 8765, executar também `python qa/consultas_marie.py` e `python qa/verificacao_site.py`.
 
 ## Conferências executadas
 

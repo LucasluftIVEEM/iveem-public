@@ -1,0 +1,117 @@
+{
+  "referencia": "2026.12.22-r13-recup.1",
+  "ultimo_oficial": 2023,
+  "anos": [
+    {
+      "ano": 2024,
+      "fontes": {
+        "RAIS": {
+          "estado": "pendente",
+          "motivo": "conexao",
+          "sha256_tabelas_mte": "175c696341bb2821dc6a210367ccd20ba8e9e5f9d790daef195b76b3ee90ab38"
+        },
+        "FINBRA/Siconfi": {
+          "estado": "pendente",
+          "municipios": 397,
+          "rreo": 396,
+          "pares": 395,
+          "sem_dca_com_rreo": 1,
+          "falhas": 0,
+          "lacunas_dca": [
+            "4108908",
+            "4115903"
+          ],
+          "lacunas_rreo": [
+            "4104709",
+            "4108908",
+            "4118808"
+          ],
+          "sha256": "4ef41d6d9e168a0aad8845a404c10018d8391686c04075e5699d8732bec61352",
+          "motivo": "cobertura"
+        },
+        "Comex Stat": {
+          "estado": "conferida",
+          "municipios": 399,
+          "com_registro": 231,
+          "meses": 12,
+          "sha256": "458c6008f8c429a933c39f81990e214f35c5c0bb2c91c660fc7f46f2aa5e4cf8"
+        },
+        "BCB": {
+          "estado": "conferida",
+          "cotacoes": 253,
+          "sha256": "6d604412ba2f95fc93463b3f35dd24e8cd020ba1e2db08502b22d90d751e164a"
+        },
+        "VAF": {
+          "estado": "conferida",
+          "municipios": 399,
+          "edicao": "definitivo",
+          "sha256": "fb400315142a6ee3ee5d04fed16861562df546a70174651f026c6d452c537349"
+        }
+      },
+      "situacao": "incompleto"
+    },
+    {
+      "ano": 2025,
+      "fontes": {
+        "RAIS": {
+          "estado": "pendente",
+          "motivo": "conexao",
+          "sha256_tabelas_mte": "b53279b80448e4b5545eee3192130215727d066c62dcce7e77337921ea14efff"
+        },
+        "FINBRA/Siconfi": {
+          "estado": "pendente",
+          "municipios": 388,
+          "rreo": 392,
+          "pares": 387,
+          "sem_dca_com_rreo": 5,
+          "falhas": 0,
+          "lacunas_dca": [
+            "4100806",
+            "4104709",
+            "4108908",
+            "4110078",
+            "4113809",
+            "4114500",
+            "4115903",
+            "4118808",
+            "4119103",
+            "4119301",
+            "4121901"
+          ],
+          "lacunas_rreo": [
+            "4104709",
+            "4108908",
+            "4114500",
+            "4115903",
+            "4117297",
+            "4118808",
+            "4121901"
+          ],
+          "sha256": "9d415036d302d31eea2ee431c7b8b3bc59f350de379ac87029dadb02539bc467",
+          "motivo": "cobertura"
+        },
+        "Comex Stat": {
+          "estado": "conferida",
+          "municipios": 399,
+          "com_registro": 234,
+          "meses": 12,
+          "sha256": "05c441e06a51716e56ee95b0be5666a51489619458883e31da0e250df9aa6bee"
+        },
+        "BCB": {
+          "estado": "conferida",
+          "cotacoes": 252,
+          "sha256": "b785dec8c762496b6351ab6e72a42d6ea7ba8b47b8fbe94ad98242f4c352fcd9"
+        },
+        "VAF": {
+          "estado": "pendente",
+          "motivo": "sem_definitivo",
+          "municipios": 0
+        }
+      },
+      "situacao": "incompleto"
+    }
+  ],
+  "publicacao_autorizada": false,
+  "verificado_utc": "2026-12-29T01:34:56+00:00",
+  "serie_preservada": true
+}

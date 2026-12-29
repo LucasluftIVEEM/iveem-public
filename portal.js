@@ -465,7 +465,8 @@ function initAssistant(){
  const defense=Array.isArray(window.IVEEM_DEFENSE_FAQ)?window.IVEEM_DEFENSE_FAQ:[];
  const knowledgeNorm=v=>norm(v).replace(/\boque\b/g,"o que").replace(/\bfirjam\b/g,"firjan").replace(/\b(?:vc|vcs)\b/g,"voce");
  const defenseExact=new Map();for(const r of defense)for(const phrase of [r.q,...r.aliases]){const k=knowledgeNorm(phrase);if(!defenseExact.has(k))defenseExact.set(k,r);}
- const defenseAnswer=r=>{debateTopic={q:r.q,a:r.a+"\n\nFonte: "+r.source+".",objection:"A resposta depende das hipóteses e evidências descritas na documentação. Os resultados históricos da defesa não representam nova validação da versão pública recuperada.",href:"#metodologia"};return result(r.a+"\n\nFonte: "+r.source+". As conclusões empíricas do material de defesa são históricas; não representam nova validação da versão pública recuperada.",[...(r.links||[]),["Metodologia e limitações","#metodologia"],["Perguntas e respostas","#perguntas"]]);};
+ const auditLink=id=>[localize("Consultar verificação")+" · "+id,"/verificacao/#"+id];
+ const defenseAnswer=r=>{debateTopic={q:r.q,a:r.a+"\n\nFonte: "+r.source+".",objection:"A resposta depende das hipóteses e evidências descritas na documentação. Os resultados históricos da defesa não representam nova validação da versão pública recuperada.",href:"#metodologia"};return result(r.a+"\n\nFonte: "+r.source+". As conclusões empíricas do material de defesa são históricas; não representam nova validação da versão pública recuperada.",[auditLink(r.id),...(r.links||[]),["Metodologia e limitações","#metodologia"],["Perguntas e respostas","#perguntas"]]);};
  function findDefense(q,allowFuzzy=false){
   const k=knowledgeNorm(q),exact=defenseExact.get(k);if(exact)return exact;
   // A high-specificity comparison alias also accepts common misspellings.
@@ -481,6 +482,7 @@ function initAssistant(){
  const repertoire=Array.isArray(window.IVEEM_MARIE_REPERTOIRE)?window.IVEEM_MARIE_REPERTOIRE:[];
  const repertoireExact=new Map();
  for(const r of repertoire)for(const phrase of [r.q,...r.aliases])repertoireExact.set(knowledgeNorm(phrase),r);
+ const canonical=new Map([...defense,...repertoire].map(r=>[knowledgeNorm(r.q),r]));
  const publicFaqExact=new Map(faq.map(r=>[knowledgeNorm(r.question),r]));
  let debateTopic=null;
  let localDebate=null,localChoices=new Map();
@@ -496,7 +498,7 @@ function initAssistant(){
  }
  const specificObjection=q=>/^(?:discordo (?:porque|pois|que|de|do|da)|nao concordo (?:porque|pois|que|com)|minha (?:critica|objecao) (?:e|seria)|meu argumento (?:e|seria)|tenho uma objecao|quero debater|quero discutir)(?: |$)/.test(q);
  const debateIntent=q=>/^(?:discordo(?: de voce| disso)?|nao concordo(?: com voce| com isso)?|nao acredito(?: nisso)?|isso nao faz sentido|qual (?:e )?(?:a |o )?(?:limitacao|contraponto|objecao|problema)(?: disso| desse argumento)?|quais (?:sao )?(?:as )?limitacoes(?: disso)?|e se estiver errado|mas e se estiver errado|por que|por que isso|pq|explique melhor|pode explicar melhor|tem certeza|como (?:eu )?posso verificar(?: isso)?|como verificar(?: isso)?|qual (?:e )?a fonte(?: disso)?|quais (?:sao )?as fontes(?: disso)?|tem (?:alguma )?evidencia(?: disso)?|qual (?:seria|e) (?:o )?argumento contrario|me mostre o outro lado|existe outra interpretacao|o que poderia refutar isso|qual (?:e )?a hipotese alternativa|como testar isso|quero entender melhor|nao entendi|pode dar mais detalhes)$/.test(q);
- const repertoireAnswer=r=>{debateTopic=r;return result(r.a,[["Fonte e contexto no portal",r.href],["Perguntas e respostas","#perguntas"]]);};
+ const repertoireAnswer=r=>{debateTopic=r;return result(r.a,[auditLink(r.id),["Fonte e contexto no portal",r.href],["Perguntas e respostas","#perguntas"]]);};
  function debateAnswer(q){
   if(!debateTopic||(!debateIntent(q)&&!specificObjection(q)))return null;
   const r=debateTopic;
@@ -675,6 +677,10 @@ function initAssistant(){
  function owlAnswer(){return result("Boa pergunta! 🦉 A coruja foi escolhida como símbolo da Marie porque, em diferentes tradições culturais, especialmente na tradição ocidental associada à deusa Atena da mitologia grega, ela representa a sabedoria e o conhecimento. Na identidade da assistente, a coruja simboliza também a curiosidade, a observação cuidadosa, o pensamento crítico e a busca pelo aprendizado. Esses valores combinam com a proposta do IVEEM de aproximar o conhecimento científico da sociedade, de maneira gratuita e acessível. A ideia não é que a Marie saiba tudo, mas que incentive as pessoas a fazer perguntas, examinar evidências e reconhecer os limites do que sabemos. Afinal, aprender também é saber questionar! 😊");}
  function answer(raw){
   let q=knowledgeNorm(raw);if(!q)return unknown();
+  // A formulação publicada tem prioridade sobre apelidos e intenções genéricas.
+  const known=canonical.get(q);
+  if(known)return known.source?defenseAnswer(known):repertoireAnswer(known);
+  const directPublicFaq=publicFaqExact.get(q);if(directPublicFaq){debateTopic={q:directPublicFaq.question,a:directPublicFaq.answer,objection:"Esta explicação é introdutória. O mecanismo econômico precisa ser confrontado com dados, hipóteses e evidências do caso concreto.",href:"#perguntas"};return result(directPublicFaq.answer,[auditLink(directPublicFaq.id),["Perguntas e respostas","#perguntas"]]);}
   // Conversational courtesy is separate from scientific intent recognition.
   let greeting="";
   const opening=q.match(/^(?:(?:oi|ola|opa|e ai)(?: marie)? )?(bom dia|boa tarde|boa noite|boa madrugada)(?= |$)|^(oi|ola|opa|e ai)(?= |$)/);
@@ -729,7 +735,7 @@ function initAssistant(){
   const definition=/\b(?:o que (?:e|significa)(?: o)? iveem|qual (?:e )?(?:o )?significado (?:do|de) iveem|definicao (?:do|de) iveem|explique (?:o )?iveem|me explique (?:o )?iveem|o que (?:o )?iveem mede|para que serve (?:o )?iveem|como funciona (?:o )?iveem)\b/.test(q);
   if(shortAnswer&&definition&&!/\b(?:19|20)\d{2}\b/.test(q)&&!names.some(n=>padded.includes(" "+n.n+" ")||padded.includes(" "+n.code+" ")))return result("O IVEEM (Índice de Vulnerabilidade Econômica Estrutural Municipal) mede características que podem tornar uma economia municipal mais vulnerável: concentração produtiva, fragilidade fiscal, baixa sofisticação setorial e exposição externa. Vai de 0 a 1; escores maiores indicam maior vulnerabilidade medida, não probabilidade de crise.",[["Metodologia","#metodologia"]]);
   const directDefense=findDefense(q);if(directDefense)return defenseAnswer(directDefense);
-  const directPublicFaq=publicFaqExact.get(q);if(directPublicFaq){debateTopic={q:directPublicFaq.question,a:directPublicFaq.answer,objection:"Esta explicação é introdutória. O mecanismo econômico precisa ser confrontado com dados, hipóteses e evidências do caso concreto.",href:"#perguntas"};return result(directPublicFaq.answer,[["Perguntas e respostas","#perguntas"]]);}
+
   if(/\b(?:firjan|ifdm)\b/.test(q)&&! /\bifgf\b/.test(q)&&/^(?:(?:o que e|o que significa|qual e|explique|indice|o indice|me fale sobre|fale sobre) )?(?:(?:o )?indice )?(?:firjan|ifdm)(?: de desenvolvimento municipal)?$/.test(q)){const entry=defense.find(r=>r.id==="B19");if(entry)return result("O IFDM é o Índice FIRJAN de Desenvolvimento Municipal. Ele acompanha emprego e renda, educação e saúde. É diferente do IVEEM, que diagnostica fragilidades da estrutura econômica. Os dois índices são complementares. 😊",entry.links||[]);}
   if(/\b(?:bc\s*protege|banco central protege|registrato|vazamento (?:de |dos? |meus? )?(?:dados|cpf|cnpj)|(?:dados|cpf|cnpj) (?:vazad\w*|vazou|vazaram)|(?:proteger|bloquear|protecao (?:do|de|da)) (?:meu |minha |o |a )?(?:cpf|cnpj)|(?:abrir|abriram|abertura de) contas? (?:em meu nome|no meu nome|indevid\w*|fraudulent\w*))\b/.test(q))return result("O BC PROTEGE+ é gratuito e permite impedir a abertura de novas contas e a inclusão como titular ou representante nas contas abrangidas pelo serviço enquanto a proteção estiver ativa. Acesse o Meu BC com sua conta gov.br prata ou ouro e verificação em duas etapas. Você pode ativar a proteção mesmo sem vazamento de dados e desativá-la quando precisar abrir uma conta. Para verificar relacionamentos bancários já existentes, consulte o Registrato (relatório CCS). A proteção não elimina dados vazados nem impede todos os golpes. Se houver fraude em andamento, procure imediatamente seu banco. Nunca pague pelo serviço nem compartilhe suas credenciais.",[["BC PROTEGE+ — serviço oficial","https://www.gov.br/pt-br/servicos/proteger-se-com-o-bc-protege"],["Registrato — contas e relacionamentos","https://www.bcb.gov.br/meubc/relatoriocontasrelacionamentos/"],["Orientações de segurança do IVEEM","#protecao-dados-financeiros"]]);
   if(/\b(?:pix|vaquinha|doa\w*|arrecada\w*|golpe\w*|fraude\w*|pagamento\w*|pagar|cobran\w*|transferencia\w*|contribuicao financeira)\b/.test(q)&&(/\b(?:iveem|projeto|marie|site|portal|lucas|autor|voc[eê]|golpe\w*|fraude\w*|vaquinha|doa\w*|arrecada\w*)\b/.test(q)||/^(?:pix|pagamento|posso pagar|tem pix|qual (?:e )?a chave pix|como pagar|e pago|e gratuito)$/.test(q)))return result("O IVEEM é gratuito e não possui vaquinha, campanha de arrecadação ou chave Pix para doações. Se alguém pedir dinheiro em nome do projeto, não pague nem forneça dados pessoais. Confira os canais oficiais ou peça ajuda a uma pessoa de confiança. Se já fez um Pix suspeito, procure imediatamente seu banco, solicite a análise pelo MED e registre boletim de ocorrência; não aguarde resposta do projeto. Lucas Luft pode oferecer orientação educativa geral e indicar os órgãos competentes.",[["Prevenção de golpes e contatos oficiais","#prevencao-golpes"],["Banco Central — golpes e fraudes","https://www.bcb.gov.br/meubc/faqs/p/o-que-fazer-em-caso-de-golpe-fraude-ou-um-crime"],["Registrar BO de estelionato — Polícia Civil do Paraná","https://www.policiacivil.pr.gov.br/servicos/Servicos/BOs/Registrar-Boletim-de-Ocorrencia-de-estelionato-JGoMW930"]]);
@@ -757,7 +763,7 @@ function initAssistant(){
   const found=findFAQ(q);
   if(!explicitYears.length&&!mentioned.length&&!pr&&!q.includes("consulta selecionada")){const advanced=findDefense(q,true);if(advanced)return defenseAnswer(advanced);}
 
-  if(conceptual&&found)return result(found.answer,[["Perguntas e respostas","#perguntas"]]);
+  if(conceptual&&found)return result(found.answer,[auditLink(found.id),["Perguntas e respostas","#perguntas"]]);
   if(conceptual&&asked.length===1){const k=asked[0],d=focusDescriptions[k];return result(d.title+". "+d.direction+" "+d.limit+(k==="iveem"?" IVEEM = (CP + FF + BSOF + DEXT) / 4.":""),[["Metodologia","#metodologia-"+(k==="iveem"?"agregacao":k)]]);}
   const context=/\b(consulta selecionada|minha consulta|municipio selecionado|cidade selecionada|periodo selecionado|meu municipio|minha cidade)\b/.test(q)||(!conceptual&&(explicitYears.length>0||/\b(?:escores?|valor(?:es)?|qual (?:e )?o iveem|quanto (?:e|foi)|consulte|consultar|mostre|resultados|melhorou|piorou|evolucao)\b/.test(q)));
   if(!mentioned.length&&!pr&&!context&&asked.length>0&&!conceptual&&!found)return result("Posso ajudar com a metodologia ou com os escores de um município. 😊 Você quer entender um conceito do IVEEM ou consultar resultados de uma cidade? Se for uma dúvida conceitual, pode reformulá-la sem indicar município.",[["Metodologia","#metodologia"],["Perguntas e respostas","#perguntas"]]);
@@ -768,7 +774,7 @@ function initAssistant(){
    if(geographicRest&&(!mentioned.length||(asked.length&&!policy&&!trend)||/\b(compare|comparar|comparacao|versus|vs)\b/.test(q)))return result("Quero ter certeza de que vou consultar o município correto. 😊 Não identifiquei com segurança todos os termos da sua pergunta. Pode confirmar o nome do município ou reformular a pergunta? Não vou usar outro município no lugar.",[["Escolher município","#resultados"]]);
   }
   const hasTerritory=mentioned.length||pr||context;
-  if(!hasTerritory)return found?result(found.answer,[["Perguntas e respostas","#perguntas"]]):unknown();
+  if(!hasTerritory)return found?result(found.answer,[auditLink(found.id),["Perguntas e respostas","#perguntas"]]):unknown();
   if(!mentioned.length&&!pr&&!context)return unknown();
   if(!mentioned.length&&!pr&&context&&(!explicitContext||(!isPR()&&!catalog.has(city.value))))return result("Com prazer! Para eu consultar os dados corretos, você pode me informar o nome do município ou selecioná-lo nos filtros?",[["Escolher município","#resultados"]]);
   if(/\b(por que|causa|causou|culpa|previsao|prever|prefeito|partido|populacao|pib|salario|desemprego|ranking|melhor cidade|pior cidade|maior municipio|menor municipio|quantos empregos|quantos habitantes)\b/.test(q)&&!policy)return unknown();
@@ -939,11 +945,14 @@ function initAssistant(){
   const locale=window.IVEEM_LANGUAGE?.locale,m=window.IVEEM_MARIE_MATCHER;if(!locale||locale==="pt-BR"||!m)return false;const c=m.copy(locale);if(!c)return false;
   const q=m.norm(raw,locale),eq=terms=>terms.some(t=>m.norm(t,locale)===q);
   const begin=()=>{languageTicket++;finishTyping();pendingClarification=null;debateTopic=null;for(const b of log.querySelectorAll(".assistant-choices button"))b.disabled=true;message("user",display);input.value="";};
-  const reply=e=>{localDebate=e;localChoices.clear();message("bot",e.a+(e.source?"\n\n"+e.source:""),[[c.docs,e.href],[c.faq,"/perguntas/"]]);};
+  const reply=e=>{localDebate=e;localChoices.clear();message("bot",e.a+(e.source?"\n\n"+e.source:""),[auditLink(e.id),[c.docs,e.href],[c.faq,"/perguntas/"]]);};
   if(localChoices.has(raw)){const e=localChoices.get(raw);begin();reply(e);return true;}
   if(eq(c.greet)||eq(c.thanks)){begin();localChoices.clear();message("bot",eq(c.greet)?c.hello:c.welcome);return true;}
   if(eq(c.debate)&&localDebate){const e=localDebate;begin();localChoices.clear();message("bot",e.objection||c.caution,[[c.docs,e.href]]);return true;}
-  const hit=m.match(raw,localEntries(locale),locale);
+  const entries=localEntries(locale);
+  const exact=entries.find(e=>m.norm(e.q,locale)===q);
+  if(exact){begin();reply(exact);return true;}
+  const hit=m.match(raw,entries,locale);
   if(hit.kind==="exact"){begin();reply(hit.entry);return true;}
   if(researchPurpose(raw,locale)){const e=localEntries(locale).find(r=>r.id==="M164");if(e){begin();reply(e);return true;}}
   const scores=localScoreQuery(raw,locale);

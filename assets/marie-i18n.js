@@ -3862,52 +3862,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "M039": {
     "pt-PT": {
       "q": "O que é a CNAE de dois dígitos?",
-      "a": "São grupos de atividades ao nível de divisão da CNAE 2.0. Fornecem uma classificação comum para as proporções.",
+      "a": "Os dois dígitos identificam uma divisão da CNAE 2.0. Usamos as divisões para calcular a quota de cada atividade no emprego elegível.",
       "objection": "Outro nível de agregação pode alterar o HHI."
     },
     "en-US": {
       "q": "What is two-digit CNAE?",
-      "a": "These are activity groups at the division level of CNAE 2.0. They provide a common classification for shares.",
+      "a": "The two digits identify a division of CNAE 2.0. We use divisions to calculate each activity's share of eligible employment.",
       "objection": "A different aggregation level can change HHI."
     },
     "es": {
       "q": "¿Qué es la CNAE de dos dígitos?",
-      "a": "Son grupos de actividades al nivel de división de la CNAE 2.0. Proporcionan una clasificación común para las participaciones.",
+      "a": "Los dos dígitos identifican una división de la CNAE 2.0. Usamos las divisiones para calcular la participación de cada actividad en el empleo incluido.",
       "objection": "Otro nivel de agregación puede cambiar HHI."
     },
     "fr": {
       "q": "Qu’est-ce que la CNAE à deux chiffres ?",
-      "a": "Ce sont des groupes d’activités au niveau des divisions de la CNAE 2.0. Ils fournissent une classification commune des parts.",
+      "a": "Les deux chiffres identifient une division de la CNAE 2.0. Les divisions servent à calculer la part de chaque activité dans les emplois retenus.",
       "objection": "Un autre niveau d’agrégation peut modifier HHI."
     },
     "zh": {
       "q": "什么是两位数CNAE？",
-      "a": "指CNAE 2.0行业大类层级的活动组，为各占比提供统一分类。",
+      "a": "两位数字表示 CNAE 2.0 的一个大类。我们按大类计算各项活动在符合条件的就业岗位中所占的比重。",
       "objection": "不同聚合层级可能改变HHI。"
     },
     "hi": {
       "q": "दो अंकों की CNAE क्या है?",
-      "a": "ये CNAE 2.0 के प्रभाग स्तर पर गतिविधियों के समूह हैं। हिस्सों के लिए समान वर्गीकरण देते हैं।",
+      "a": "दो अंक CNAE 2.0 के एक प्रभाग को दर्शाते हैं। इन प्रभागों से पात्र रोज़गार में हर गतिविधि का हिस्सा निकाला जाता है।",
       "objection": "समूहन का अन्य स्तर HHI बदल सकता है।"
     },
     "ar": {
       "q": "ما CNAE ذات الرقمين؟",
-      "a": "هي مجموعات أنشطة على مستوى الأقسام في CNAE 2.0. وتوفر تصنيفاً موحداً للحصص.",
+      "a": "يحدد الرقمان قسماً من تصنيف CNAE 2.0. نستخدم الأقسام لحساب حصة كل نشاط من الوظائف المشمولة.",
       "objection": "قد يغير مستوى تجميع آخر HHI."
     },
     "bn": {
       "q": "দুই অঙ্কের CNAE কী?",
-      "a": "এগুলি CNAE 2.0-এর বিভাগ স্তরের কার্যক্রমের গোষ্ঠী। অংশগুলির জন্য সাধারণ শ্রেণিবিন্যাস দেয়।",
+      "a": "দুই অঙ্কে CNAE 2.0-এর একটি বিভাগ চিহ্নিত হয়। এই বিভাগগুলোর সাহায্যে বিবেচ্য কর্মসংস্থানে প্রতিটি কার্যক্রমের অংশ গণনা করি।",
       "objection": "ভিন্ন সমষ্টিকরণ স্তর HHI বদলাতে পারে।"
     },
     "id": {
       "q": "Apa itu CNAE dua digit?",
-      "a": "Kelompok kegiatan pada tingkat divisi CNAE 2.0. Memberi klasifikasi bersama bagi porsi.",
+      "a": "Dua digit menunjukkan satu golongan pokok CNAE 2.0. Kami menggunakannya untuk menghitung proporsi tiap kegiatan dalam lapangan kerja yang memenuhi kriteria.",
       "objection": "Tingkat agregasi lain dapat mengubah HHI."
     },
     "ur": {
       "q": "دو ہندسوں والی CNAE کیا ہے؟",
-      "a": "یہ CNAE 2.0 کے شعبہ جاتی درجے پر سرگرمیوں کے گروہ ہیں۔ حصوں کے لیے مشترک درجہ بندی فراہم کرتے ہیں۔",
+      "a": "دو ہندسے CNAE 2.0 کے ایک ڈویژن کی نشاندہی کرتے ہیں۔ ان ڈویژنوں سے زیر شمار ملازمتوں میں ہر سرگرمی کا حصہ نکالا جاتا ہے۔",
       "objection": "تجمیع کا دوسرا درجہ HHI بدل سکتا ہے۔"
     }
   },
@@ -3966,52 +3966,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "M044": {
     "pt-PT": {
       "q": "O que acontece se o FPM aumentar?",
-      "a": "Mantendo RT, o aumento de RC por transferências aumenta a FF. Pode ocorrer mesmo com melhoria da capacidade de financiar serviços.",
+      "a": "Se as transferências aumentarem a receita corrente (RC) e a receita tributária (RT) se mantiver positiva e constante, a FF aumenta, mesmo que melhore a capacidade de financiar serviços. Se a RT for nula, a FF não muda.",
       "objection": "A autonomia relativa não mede diretamente a segurança financeira."
     },
     "en-US": {
       "q": "What happens if FPM increases?",
-      "a": "Holding RT constant, higher RC from transfers raises FF. This can occur even as the ability to finance services improves.",
+      "a": "If transfers raise current revenue (RC) while tax revenue (RT) stays positive and constant, FF rises even if the capacity to fund services improves. If RT stays at zero, FF is unchanged.",
       "objection": "Relative autonomy does not directly measure financial security."
     },
     "es": {
       "q": "¿Qué ocurre si aumenta FPM?",
-      "a": "Manteniendo RT, un aumento de RC por transferencias eleva FF. Puede ocurrir incluso si mejora la capacidad de financiar servicios.",
+      "a": "Si las transferencias aumentan los ingresos corrientes (RC) y los tributarios (RT) se mantienen positivos y constantes, la FF aumenta aunque mejore la capacidad de financiar servicios. Si los RT siguen en cero, la FF no cambia.",
       "objection": "La autonomía relativa no mide directamente la seguridad financiera."
     },
     "fr": {
       "q": "Que se passe-t-il si le FPM augmente ?",
-      "a": "À RT constant, une hausse de RC due aux transferts augmente FF. Cela peut se produire même si la capacité de financer les services s’améliore.",
+      "a": "Si les transferts font augmenter les recettes courantes (RC) et que les recettes fiscales (RT) restent positives et constantes, la FF augmente même si la capacité de financer les services s’améliore. Si les RT restent nulles, la FF ne change pas.",
       "objection": "L’autonomie relative ne mesure pas directement la sécurité financière."
     },
     "zh": {
       "q": "FPM增加会发生什么？",
-      "a": "RT不变时，转移支付使RC增加，FF随之上升。即使公共服务融资能力改善，也可能如此。",
+      "a": "如果转移支付使经常性收入（RC）增加，而税收收入（RT）为正且保持不变，即使公共服务的资金保障能力改善，FF 也会上升。如果 RT 一直为零，FF 不变。",
       "objection": "相对自主性不直接衡量财务安全。"
     },
     "hi": {
       "q": "FPM बढ़ने पर क्या होगा?",
-      "a": "RT स्थिर रहने पर हस्तांतरण से RC की वृद्धि FF बढ़ाती है। सेवाओं के वित्तपोषण की क्षमता बेहतर होने पर भी ऐसा हो सकता है।",
+      "a": "यदि अंतरण से चालू राजस्व (RC) बढ़ता है और कर राजस्व (RT) धनात्मक और स्थिर रहता है, तो सेवाओं के वित्तपोषण की क्षमता सुधरने पर भी FF बढ़ता है। RT शून्य बना रहे तो FF नहीं बदलता।",
       "objection": "सापेक्ष स्वायत्तता सीधे वित्तीय सुरक्षा नहीं मापती।"
     },
     "ar": {
       "q": "ماذا يحدث إذا زاد FPM؟",
-      "a": "مع ثبات RT تؤدي زيادة RC بفعل التحويلات إلى ارتفاع FF. وقد يحدث ذلك حتى مع تحسن القدرة على تمويل الخدمات.",
+      "a": "إذا زادت التحويلات الإيرادات الجارية (RC) وظلت الإيرادات الضريبية (RT) موجبة وثابتة، ارتفع مؤشر FF حتى لو تحسنت القدرة على تمويل الخدمات. وإذا بقيت RT صفراً لم يتغير FF.",
       "objection": "لا تقيس الاستقلالية النسبية الأمان المالي مباشرة."
     },
     "bn": {
       "q": "FPM বাড়লে কী হয়?",
-      "a": "RT অপরিবর্তিত থাকলে হস্তান্তরের কারণে RC বাড়া FF বাড়ায়। সেবা অর্থায়ন ক্ষমতা উন্নত হলেও এটি ঘটতে পারে।",
+      "a": "হস্তান্তরে চলতি রাজস্ব (RC) বাড়লে এবং কর রাজস্ব (RT) ধনাত্মক ও স্থির থাকলে পরিষেবায় অর্থায়নের ক্ষমতা উন্নত হলেও FF বাড়ে। RT শূন্য থাকলে FF বদলায় না।",
       "objection": "আপেক্ষিক স্বায়ত্তশাসন আর্থিক নিরাপত্তা সরাসরি মাপে না।"
     },
     "id": {
       "q": "Apa yang terjadi jika FPM meningkat?",
-      "a": "Dengan RT tetap, kenaikan RC akibat transfer meningkatkan FF. Hal ini bisa terjadi meskipun kemampuan membiayai layanan membaik.",
+      "a": "Jika transfer menaikkan pendapatan berjalan (RC) sementara penerimaan pajak (RT) tetap positif dan konstan, FF naik meski kemampuan mendanai layanan membaik. Jika RT tetap nol, FF tidak berubah.",
       "objection": "Otonomi relatif tidak mengukur keamanan finansial secara langsung."
     },
     "ur": {
       "q": "FPM بڑھنے پر کیا ہوگا؟",
-      "a": "RT برقرار ہو تو منتقلیوں سے RC بڑھنا FF بڑھاتا ہے۔ خدمات کی مالی فراہمی کی صلاحیت بہتر ہونے پر بھی ایسا ہو سکتا ہے۔",
+      "a": "اگر منتقلی سے جاری آمدنی (RC) بڑھے اور ٹیکس کی آمدنی (RT) مثبت اور مستقل رہے تو خدمات کی مالی اعانت کی صلاحیت بہتر ہونے پر بھی FF بڑھتا ہے۔ اگر RT صفر رہے تو FF نہیں بدلتا۔",
       "objection": "نسبتی خودمختاری مالی تحفظ براہ راست نہیں ناپتی۔"
     }
   },
@@ -4541,52 +4541,52 @@ Object.assign(window.IVEEM_MARIE_LOCAL_RECORDS,{
   "M068": {
     "pt-PT": {
       "q": "Que dados posso descarregar?",
-      "a": "Pontuações agregadas, sinalizadores, dicionário e manifesto; CSV completo, JSON e exportações de consultas. Os dados brutos setoriais e fiscais não são distribuídos.",
+      "a": "Pode descarregar pontuações, indicadores de qualidade, dicionário, manifesto, tabelas em CSV e JSON e contas de receita agregadas por município e ano. O portal não redistribui os ficheiros em bruto das fontes fiscais e setoriais.",
       "objection": "Consulte a licença."
     },
     "en-US": {
       "q": "What data can I download?",
-      "a": "Aggregate scores, flags, dictionary and manifest; full CSV, JSON and query exports. Raw sectoral and fiscal data are not distributed.",
+      "a": "You can download scores, flags, the dictionary, the manifest, CSV and JSON tables and revenue accounts aggregated by municipality and year. The portal does not redistribute raw fiscal or sector files.",
       "objection": "Check the license."
     },
     "es": {
       "q": "¿Qué datos puedo descargar?",
-      "a": "Puntuaciones agregadas, alertas, diccionario y manifiesto; CSV completo, JSON y exportaciones de consultas. No se distribuyen datos sectoriales y fiscales brutos.",
+      "a": "Puede descargar puntuaciones, marcas, diccionario, manifiesto, tablas en CSV y JSON y cuentas de ingresos agregadas por municipio y año. El portal no redistribuye archivos fiscales o sectoriales en bruto.",
       "objection": "Consulte la licencia."
     },
     "fr": {
       "q": "Quelles données puis-je télécharger ?",
-      "a": "Scores agrégés, signalements, dictionnaire et manifeste ; CSV complet, JSON et exports des consultations. Les données sectorielles et fiscales brutes ne sont pas distribuées.",
+      "a": "Vous pouvez télécharger les scores, les indicateurs de qualité, le dictionnaire, le manifeste, les tableaux CSV et JSON et les comptes de recettes agrégés par commune et par année. Le portail ne redistribue pas les fichiers fiscaux ou sectoriels bruts.",
       "objection": "Consultez la licence."
     },
     "zh": {
       "q": "我可以下载哪些数据？",
-      "a": "汇总得分、数据标记、字典和清单；完整CSV、JSON及查询导出。不分发原始行业和财政数据。",
+      "a": "可下载得分、标记、数据字典、清单、CSV 和 JSON 表格以及按市镇和年份汇总的收入科目。本站不再分发原始财政或行业文件。",
       "objection": "请查阅许可证。"
     },
     "hi": {
       "q": "मैं कौन-सा डेटा डाउनलोड कर सकता हूँ?",
-      "a": "समग्र स्कोर, चेतावनी चिह्न, शब्दकोश और मैनिफेस्ट; पूर्ण CSV, JSON और खोज निर्यात। कच्चा क्षेत्रगत और राजकोषीय डेटा वितरित नहीं है।",
+      "a": "आप स्कोर, संकेतक, शब्दकोश, मैनिफ़ेस्ट, CSV और JSON तालिकाएँ और नगरपालिका व वर्ष के अनुसार समेकित राजस्व खाते डाउनलोड कर सकते हैं। पोर्टल मूल राजकोषीय या क्षेत्रवार फ़ाइलें फिर से वितरित नहीं करता है।",
       "objection": "लाइसेंस देखें।"
     },
     "ar": {
       "q": "ما البيانات التي يمكنني تنزيلها؟",
-      "a": "الدرجات المجمعة وعلامات التنبيه والقاموس والبيان؛ وملفات CSV الكاملة وJSON وتصدير الاستعلامات. ولا توزع البيانات القطاعية والمالية الخام.",
+      "a": "يمكنك تنزيل الدرجات والعلامات والقاموس وبيان الملفات وجداول CSV وJSON وحسابات الإيرادات المجمعة حسب البلدية والسنة. لا تعيد البوابة توزيع الملفات المالية أو القطاعية الخام.",
       "objection": "راجع الترخيص."
     },
     "bn": {
       "q": "কোন উপাত্ত ডাউনলোড করতে পারি?",
-      "a": "সমষ্টিগত স্কোর, সতর্কতা চিহ্ন, অভিধান ও ম্যানিফেস্ট; সম্পূর্ণ CSV, JSON ও অনুসন্ধান রপ্তানি। মূল খাতগত ও রাজস্ব উপাত্ত বিতরণ করা হয় না।",
+      "a": "স্কোর, চিহ্ন, অভিধান, ফাইলের তালিকা, CSV ও JSON সারণি এবং পৌরসভা ও বছর অনুযায়ী সমষ্টিগত রাজস্ব হিসাব ডাউনলোড করা যায়। পোর্টালটি আর্থিক ও খাতভিত্তিক মূল ফাইল পুনরায় বিতরণ করে না।",
       "objection": "লাইসেন্স দেখুন।"
     },
     "id": {
       "q": "Data apa yang dapat saya unduh?",
-      "a": "Skor agregat, penanda, kamus dan manifes; CSV lengkap, JSON dan ekspor pencarian. Data mentah sektoral dan fiskal tidak didistribusikan.",
+      "a": "Anda dapat mengunduh skor, penanda, kamus, manifes, tabel CSV dan JSON serta akun pendapatan yang diagregasikan per kota dan tahun. Portal ini tidak mendistribusikan ulang berkas fiskal atau sektoral mentah.",
       "objection": "Periksa lisensi."
     },
     "ur": {
       "q": "میں کون سا ڈیٹا ڈاؤن لوڈ کر سکتا ہوں؟",
-      "a": "مجموعی اسکور، انتباہی نشانات، لغت اور مینی فیسٹ؛ مکمل CSV، JSON اور تلاش کی برآمدات۔ خام شعبہ جاتی اور مالیاتی ڈیٹا تقسیم نہیں کیا جاتا۔",
+      "a": "آپ اسکور، علامات، لغت، فہرست، CSV اور JSON جدول اور بلدیہ اور سال کے حساب سے مجموعی آمدنی کے کھاتے ڈاؤن لوڈ کر سکتے ہیں۔ پورٹل مالیاتی یا شعبہ جاتی خام فائلیں دوبارہ تقسیم نہیں کرتا۔",
       "objection": "لائسنس دیکھیں۔"
     }
   },

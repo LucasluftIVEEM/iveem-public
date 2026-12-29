@@ -39,7 +39,12 @@ O workflow [IndexNow](.github/workflows/indexnow.yml) notifica as URLs canônica
 
 O workflow [Reconsulta periódica das fontes oficiais](.github/workflows/reconsulta-fontes.yml) compara mensalmente as referências históricas de BCB, IBGE, Comex Stat e os 52 confrontos A03 do Siconfi. Os relatórios de cada fonte ficam nos artefatos da execução, com data, escopo e estado de conferência. Uma falha de consulta não demonstra erro nos dados históricos. A execução não altera a série oficial, não publica novos dados e não substitui revisão científica.
 
-Para ampliar o painel a outros anos, reunir edições autorizadas de RAIS, FINBRA/Siconfi, Comex Stat, câmbio e VAF; documentar cobertura, classificação, licenças, hashes e tratamentos; reconstruir uma série candidata em ambiente separado; comparar os escores e as normalizações com a referência; revisar efeitos de mudanças de perímetro e de extremos da normalização. A publicação de uma nova versão exige aprovação científica e manifesto próprio. A reconsulta de RAIS/VAF e a expansão anual não são automatizadas por este workflow.
+A [atualização anual](.github/workflows/atualizar-bases.yml) consulta RAIS, FINBRA/Siconfi, Comex Stat, BCB e VAF para os anos encerrados após 2023. Cada rodada informa lacunas, limitações de acesso e quais anos podem ser calculados como candidatos. O [procedimento](data/preparacao-candidata.md) mantém os insumos e candidatos fora do site. A série oficial só muda após revisão da versão.
+
+## Consulta das verificações
+
+- [Marie](https://iveem.com.br/verificacao/#marie) reúne 358 pareceres internos em português do Brasil, busca por assunto e 12 versões do catálogo de respostas. Consulte também o [escopo](analises/03-marie.md) e a [matriz](analises/03-matriz.csv).
+- [Atualização das bases](https://iveem.com.br/verificacao/#fontes) mostra a cobertura por ano e fonte. O registro mais recente fica na ramificação `monitoramento`. O [teste retrospectivo de 2023](verificacao/retrospectiva.json) compara os resultados recalculados com a série oficial.
 
 
 ## Fechamento técnico interno e avaliação futura

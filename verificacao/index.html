@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verificações científicas · IVEEM Paraná</title>
+<meta name="description" content="Consulte as respostas da Marie, seus pareceres e referências. Acompanhe as fontes anuais e os testes das próximas edições do IVEEM.">
+<link rel="canonical" href="https://iveem.com.br/verificacao/">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="../assets/iveem-language.css?v=5">
+<link rel="stylesheet" href="../analises/painel.css">
+<link rel="stylesheet" href="verificacao.css">
+<script defer src="../assets/iveem-native-i18n.js?v=20261228-3"></script>
+<script defer src="../assets/iveem-language.js?v=19"></script>
+<script defer src="../assets/portal-catalogo.js?v=20261228-3"></script>
+<script defer src="../assets/marie-i18n.js?v=20261228-3"></script>
+<script defer src="idiomas.js"></script>
+<script defer src="verificacao.js"></script>
+</head>
+<body translate="no">
+<a class="skip" href="#main" data-i="skip">Ir para o conteúdo</a>
+<header><div class="head wrap"><a class="research-brand" href="/"><img alt="" width="59" height="42" src="../assets/parana-marca.svg">IVEEM Paraná</a><a class="button quiet" href="/analises/" data-i="back">Análises municipais</a></div></header>
+<main class="wrap" id="main" tabindex="-1">
+<div class="hero"><div><p class="over">IVEEM · Paraná</p><h1 data-i="title">Verificações científicas</h1></div></div>
+<nav><a href="#marie" id="tabMarie" aria-current="page"><b>03</b><span data-i="answers">Respostas da Marie</span></a><a href="#fontes" id="tabData"><b>08</b><span data-i="data">Atualização das bases</span></a></nav>
+<noscript lang="pt-BR">Para pesquisar, ative o JavaScript. Os arquivos para consulta direta estão no rodapé.</noscript>
+<section id="review" aria-labelledby="reviewTitle">
+ <div class="panel">
+  <div class="row"><div><p class="over"><time datetime="2026-12-28">28.12.2026</time> · pt-BR</p><h2 id="reviewTitle" data-i="answers">Respostas da Marie</h2></div><img src="../assets/marie.svg" width="68" height="68" alt=""></div>
+  <p data-i="scope">Revisão interna com apoio de IA das 358 respostas em português do Brasil. Os pareceres não certificam as traduções nem cobrem conversas livres.</p>
+  <form id="find" role="search">
+   <label for="term" data-i="search">Pesquisar pergunta, resposta ou código</label>
+   <div class="query"><input type="search" id="term" maxlength="180" autocomplete="off" placeholder="IVEEM, FF, M164…"><button type="reset" class="quiet" data-i="clear">Limpar</button></div>
+   <label class="check"><input id="changed" type="checkbox"><span data-i="changes">Apenas as quatro correções desta revisão</span></label>
+  </form>
+ </div>
+ <div class="row pager"><output id="count" aria-live="polite"></output><a href="../analises/03-matriz.csv" download>CSV · 358 · pt-BR ↓</a></div>
+ <div id="results"></div>
+ <div class="row pager"><button id="prev" data-i="prev">Anterior</button><span id="pages" dir="ltr"></span><button id="next" data-i="next">Próxima</button></div>
+</section>
+<section id="updates" hidden aria-labelledby="dataTitle">
+ <div class="panel">
+  <p class="over" id="version" dir="ltr"></p>
+  <h2 id="dataTitle" data-i="data">Atualização das bases</h2>
+  <p data-i="policy">A série oficial cobre 2006 a 2023. A coleta é mensal. Cada novo ano exige cinco fontes completas, conciliação fiscal e revisão antes da publicação.</p>
+  <div class="tools"><button id="latest" data-i="latest">Consultar a última execução no GitHub</button><a href="https://github.com/LucasluftIVEEM/iveem-public/actions/workflows/atualizar-bases.yml">GitHub Actions</a></div>
+  <p role="status" id="status"></p>
+ </div>
+ <div id="reports"></div>
+ <div class="panel"><h3 data-i="replay">Teste retrospectivo de 2023</h3><p data-i="error">399 municípios recalculados. A maior diferença absoluta no IVEEM foi de 3,33 × 10⁻¹⁶, abaixo da tolerância de 10⁻¹⁰.</p>
+ <div class="tools"><a href="retrospectiva.json">JSON · 2023</a><a href="https://github.com/LucasluftIVEEM/iveem-public/blob/main/data/preparacao-candidata.md" data-i="method">Método e limites</a></div></div>
+</section>
+<p id="problem" role="alert" hidden data-i="failed">Não foi possível carregar os dados. Consulte os arquivos abaixo.</p>
+<footer><a href="marie.json">Marie · JSON</a><a href="../analises/03-matriz.csv">Marie · CSV</a><a href="fontes.json" id="json">08 · JSON</a><a href="testes.json">QA · JSON</a><a href="https://github.com/LucasluftIVEEM/iveem-public/tree/main/verificacao">GitHub</a><a href="/dados/" data-i="files">Dados</a></footer>
+</main>
+</body>
+</html>

@@ -1,10 +1,11 @@
 """Coleta em área temporária externa. Nenhum arquivo bruto vai ao site."""
 
 import csv
+import io
+import zipfile
 import datetime as dt
 import ftplib
 import hashlib
-import io
 import json
 import math
 import re
@@ -220,6 +221,29 @@ def extrair_rais(stream):
     return jobs
 
 
+def edicao_mte(year):
+    """Confirmar uma publicação agregada não significa que ela serve de entrada."""
+    url = (
+        "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/"
+        f"programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais/rais-{year}"
+    )
+    doc = html.fromstring(get(url))
+    href = next(
+        a.get("href")
+        for a in doc.xpath("//a[@href]")
+        if "TABELAS" in standard(a.text_content())
+        and ".xlsx" in a.get("href")
+        and a.get("href").startswith(url + "/")
+    )
+    raw = get(href.removesuffix("/view"))
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        info = z.getinfo("xl/sharedStrings.xml")
+        validar(info.file_size < 30_000_000, "tabela MTE")
+        text = z.read(info).decode("utf-8")
+        validar(str(year) in text and "EMPREGO" in text.upper(), "edição MTE")
+    return hashlib.sha256(raw).hexdigest()
+
+
 def baixar_rais(folder, year):
     # Apenas dados públicos não identificados, Sul ou PR, canal indicado pelo MTE.
     exe = shutil.which("7zz") or shutil.which("7z")
@@ -346,6 +370,8 @@ def siconfi(folder, year):
             not r.get("dca") and bool(r.get("rreo") or r.get("rreos")) for r in rows
         ),
         falhas=sum(bool(r["falhas"]) for r in rows),
+        lacunas_dca=[r["ibge"] for r in rows if not r.get("dca")],
+        lacunas_rreo=[r["ibge"] for r in rows if not (r.get("rreo") or r.get("rreos"))],
         sha256=sha(path),
     )
     if len(values) < 399:

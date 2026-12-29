@@ -11,7 +11,7 @@ const params=s=>(s.match(/\{\d\}/g)||[]).sort();
 const fill=s=>s.replace(/\{(\d)\}/g,(_,k)=>"Z"+k+"Ω");
 const digits=s=>(s.replace("10⁻¹⁰","").match(/\d+/g)||[]).sort();
 assert.equal(new Set(rows.map(r=>r[0])).size,rows.length);
-assert.equal(rows.length,353);
+assert.equal(rows.length,355);
 let checks=0;
 for(const row of rows){
  assert.equal(row.length,11);

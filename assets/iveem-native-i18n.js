@@ -1,5 +1,9 @@
 /* Native translations and dynamic templates. */
 window.IVEEM_NATIVE_I18N={
+  "Atualização das bases": ["Data updates", "Atualização das bases"],
+  "Verificações da Marie": ["Marie’s answer reviews", "Verificações da Marie"],
+  "Marie e atualização das bases": ["Marie and data updates", "Marie e atualização das bases"],
+  "Consultar verificação": ["View review", "Consultar verificação"],
   "Ir ao conteúdo": [
     "Skip to content",
     "Ir para o conteúdo"
@@ -2088,9 +2092,9 @@ window.IVEEM_NATIVE_I18N={
     "Can I reproduce the IVEEM calculations?",
     "Posso refazer os cálculos do IVEEM?"
   ],
-  "A metodologia busca permitir replicação. Ela exige dados e versões de origem, parâmetros, código e regras de tratamento. Os produtos para reprodução pública ainda dependem de revisão e liberação; o portal não afirma que já estejam disponíveis.": [
-    "The methodology aims to enable replication. It requires source data and versions, parameters, code and treatment rules. Materials for public replication still require review and release; the portal does not claim they are already available.",
-    "A metodologia procura permitir a replicação. Exige dados e versões de origem, parâmetros, código e regras de tratamento. Os materiais para reprodução pública ainda dependem de revisão e disponibilização; o portal não afirma que já estejam disponíveis."
+  "O código e os resultados agregados são públicos. Para reproduzir a série completa, é preciso ter acesso às versões autorizadas das bases e aplicar as regras de tratamento e os parâmetros documentados.": [
+    "The code and aggregate results are public. Reproducing the complete series requires access to the authorized versions of the datasets and use of the documented processing rules and parameters.",
+    "O código e os resultados agregados são públicos. Para reproduzir a série completa, é necessário aceder às versões autorizadas das bases e aplicar as regras de tratamento e os parâmetros documentados."
   ],
   "O que é a taxa Selic?": [
     "What is the Selic rate?",
@@ -3785,6 +3789,10 @@ window.IVEEM_NATIVE_PATTERNS=[
   ]
 ];
 window.IVEEM_NATIVE_EXTRA={
+  "Atualização das bases": {"es": "Actualización de datos", "fr": "Mise à jour des données", "zh": "数据更新", "id": "Pembaruan data", "ar": "تحديث البيانات", "hi": "डेटा अपडेट", "bn": "ডেটা হালনাগাদ", "ur": "ڈیٹا کی تازہ کاری"},
+  "Verificações da Marie": {"es": "Revisión de respuestas de Marie", "fr": "Vérification des réponses de Marie", "zh": "Marie 回答核查", "id": "Tinjauan jawaban Marie", "ar": "مراجعة إجابات ماري", "hi": "मैरी के उत्तरों की समीक्षा", "bn": "মারির উত্তরের পর্যালোচনা", "ur": "میری کے جوابات کا جائزہ"},
+  "Marie e atualização das bases": {"es": "Marie y actualización de datos", "fr": "Marie et mise à jour des données", "zh": "Marie 与数据更新", "id": "Marie dan pembaruan data", "ar": "ماري وتحديث البيانات", "hi": "मैरी और डेटा अपडेट", "bn": "মারি ও ডেটা হালনাগাদ", "ur": "میری اور ڈیٹا کی تازہ کاری"},
+  "Consultar verificação": {"es": "Consultar revisión", "fr": "Consulter la vérification", "zh": "查看核查结果", "id": "Lihat tinjauan", "ar": "عرض المراجعة", "hi": "समीक्षा देखें", "bn": "পর্যালোচনা দেখুন", "ur": "جائزہ دیکھیں"},
   "Início": {
     "es": "Inicio",
     "fr": "Accueil",
@@ -7095,15 +7103,15 @@ window.IVEEM_NATIVE_EXTRA={
     "ur": "کیا میں IVEEM کے حسابات دوبارہ کر سکتا ہوں؟",
     "bn": "IVEEM-এর গণনা পুনরুৎপাদন করতে পারি কি?"
   },
-  "A metodologia busca permitir replicação. Ela exige dados e versões de origem, parâmetros, código e regras de tratamento. Os produtos para reprodução pública ainda dependem de revisão e liberação; o portal não afirma que já estejam disponíveis.": {
-    "es": "La metodología busca permitir la replicación. Requiere datos y versiones de origen, parámetros, código y reglas de tratamiento. Los materiales de reproducción pública aún dependen de revisión y publicación; el portal no afirma que ya estén disponibles.",
-    "fr": "La méthodologie vise à permettre la réplication. Elle exige les données et versions sources, les paramètres, le code et les règles de traitement. Les matériaux de réplication publique restent soumis à révision et publication ; le portail n’affirme pas qu’ils sont déjà disponibles.",
-    "zh": "研究方法旨在支持复现，需要原始数据及其版本、参数、代码和处理规则。公开复现材料仍需审核和发布；门户网站并不声称它们已可用。",
-    "id": "Metodologi bertujuan memungkinkan replikasi. Diperlukan data dan versi sumber, parameter, kode, serta aturan pengolahan. Bahan replikasi publik masih perlu ditinjau dan dirilis; portal tidak menyatakan bahwa bahan itu sudah tersedia.",
-    "hi": "कार्यप्रणाली पुनरुत्पादन संभव बनाने का प्रयास करती है। इसके लिए मूल डेटा और संस्करण, पैरामीटर, कोड और प्रसंस्करण नियम चाहिए। सार्वजनिक पुनरुत्पादन सामग्री अभी समीक्षा और प्रकाशन पर निर्भर है; पोर्टल उसे उपलब्ध नहीं बताता।",
-    "ar": "تسعى المنهجية إلى إتاحة إعادة الإنتاج، وهو ما يتطلب البيانات المصدرية وإصداراتها والمعلمات والشيفرة وقواعد المعالجة. ولا تزال مواد إعادة الإنتاج العامة رهن المراجعة والنشر؛ ولا يدعي الموقع أنها متاحة بالفعل.",
-    "ur": "طریقۂ کار کا مقصد حساب کو قابل تکرار بنانا ہے۔ اس کے لیے اصل ڈیٹا اور نسخے، پیرامیٹرز، کوڈ اور پراسیسنگ کے قواعد درکار ہیں۔ عوامی تکرار کے مواد کی جانچ اور اشاعت باقی ہے؛ پورٹل یہ دعویٰ نہیں کرتا کہ یہ پہلے ہی دستیاب ہیں۔",
-    "bn": "পদ্ধতির লক্ষ্য পুনরুৎপাদন সম্ভব করা। এর জন্য উৎস উপাত্ত ও সংস্করণ, প্যারামিটার, কোড এবং প্রক্রিয়াকরণের নিয়ম দরকার। জনসাধারণের জন্য পুনরুৎপাদন উপকরণ এখনও পর্যালোচনা ও প্রকাশের অপেক্ষায়; পোর্টাল এগুলি ইতিমধ্যে উপলব্ধ বলে দাবি করে না।"
+  "O código e os resultados agregados são públicos. Para reproduzir a série completa, é preciso ter acesso às versões autorizadas das bases e aplicar as regras de tratamento e os parâmetros documentados.": {
+    "es": "El código y los resultados agregados son públicos. Para reproducir toda la serie hay que acceder a las versiones autorizadas de las bases y aplicar las reglas de tratamiento y los parámetros documentados.",
+    "fr": "Le code et les résultats agrégés sont publics. Pour reproduire toute la série, il faut accéder aux versions autorisées des bases et appliquer les règles de traitement et les paramètres documentés.",
+    "zh": "代码和汇总结果已公开。要复现完整序列，需要获得经授权的数据集版本，并使用文档中列出的处理规则和参数。",
+    "id": "Kode dan hasil agregat tersedia untuk umum. Untuk menghasilkan kembali seluruh seri, diperlukan akses ke versi data yang diizinkan serta penerapan aturan pengolahan dan parameter yang didokumentasikan.",
+    "hi": "कोड और समेकित परिणाम सार्वजनिक हैं। पूरी शृंखला दोहराने के लिए डेटासेट के अधिकृत संस्करणों तक पहुँच और दस्तावेज़ में दिए गए प्रसंस्करण नियमों और मापदंडों का उपयोग आवश्यक है।",
+    "ar": "الشفرة والنتائج المجمعة متاحة للجمهور. تتطلب إعادة إنتاج السلسلة كاملةً الوصول إلى النسخ المصرح بها من قواعد البيانات وتطبيق قواعد المعالجة والمعاملات الموثقة.",
+    "ur": "کوڈ اور مجموعی نتائج عوام کے لیے دستیاب ہیں۔ پوری سیریز دوبارہ تیار کرنے کے لیے ڈیٹا کے مجاز نسخوں تک رسائی اور دستاویز میں درج پراسیسنگ کے اصولوں اور پیرامیٹرز کا استعمال ضروری ہے۔",
+    "bn": "কোড ও সমষ্টিগত ফলাফল সবার জন্য উন্মুক্ত। সম্পূর্ণ ধারাটি পুনরুৎপাদন করতে ডেটাসেটের অনুমোদিত সংস্করণে প্রবেশাধিকার এবং নথিভুক্ত প্রক্রিয়াকরণ বিধি ও পরামিতির ব্যবহার প্রয়োজন।"
   },
   "O que é a taxa Selic?": {
     "es": "¿Qué es la tasa Selic?",

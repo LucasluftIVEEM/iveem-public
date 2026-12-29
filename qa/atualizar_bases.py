@@ -10,7 +10,17 @@ import subprocess
 import sys
 from pathlib import Path
 from ciencia.reconstruir import fiscal
-from fontes_anuais import CODES, bcb, comex, rais, sefa, siconfi, sha, validar
+from fontes_anuais import (
+    CODES,
+    edicao_mte,
+    bcb,
+    comex,
+    rais,
+    sefa,
+    siconfi,
+    sha,
+    validar,
+)
 from validar_painel import ROOT, VERSION, load, validate
 from validar_candidata import compare
 
@@ -120,6 +130,16 @@ def preparar(folder, year, history=None):
     real = {}
     status = {}
     flags = {}
+    if history:
+        expected = next(r for r in REF["anos"] if r["ano"] == year)
+        mdic = json.loads((ROOT / "analises/01-comex.json").read_bytes())["anos"]
+        hashes = {
+            "RAIS": expected["sha256_rais"],
+            "BCB": expected["sha256_bcb"],
+            "VAF": expected["sha256_vaf"],
+            "Comex Stat": next(r["sha256"] for r in mdic if r["ano"] == year),
+            "FINBRA/Siconfi": REF["sha256_tau"],
+        }
     for name, fn in FONTES.items():
         info = {}
         try:
@@ -139,6 +159,8 @@ def preparar(folder, year, history=None):
                 )
             else:
                 values, meta = fn(folder, year)
+            if history:
+                validar(meta["sha256"] == hashes[name], "edição histórica divergente")
             if values is not None:
                 if name != "BCB":
                     validar(sorted(values) == CODES, "grade incompleta")
@@ -155,6 +177,12 @@ def preparar(folder, year, history=None):
             info = dict(estado="pendente", motivo="validacao")
             with (folder / "erros.log").open("a") as f:
                 print(name, type(e).__name__, str(e)[:300], file=f)
+        if name == "RAIS" and info["estado"] == "pendente":
+            try:
+                info["sha256_tabelas_mte"] = edicao_mte(year)
+            except Exception:
+                # Relatar o insucesso da consulta secundária independentemente do FTP.
+                info["tabelas_mte"] = "nao_confirmadas"
         status[name] = info
         print(year, name, info["estado"], info.get("motivo", ""), flush=True)
     return real, status, flags
@@ -222,6 +250,9 @@ def executar(destino, ate, cache=None, history=None):
     destino.mkdir(mode=0o700, parents=True, exist_ok=False)
     if cache:
         cache = externo(cache)
+        validar(
+            cache.is_dir() and cache not in destino.parents, "separe insumos e destino"
+        )
     primeiro = ULTIMO if history else ULTIMO + 1
     validar(
         primeiro <= ate < dt.date.today().year and (not history or ate == ULTIMO),

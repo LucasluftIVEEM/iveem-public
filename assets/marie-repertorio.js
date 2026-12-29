@@ -465,7 +465,7 @@ window.IVEEM_MARIE_REPERTOIRE = [
       "o que são divisões cnae?",
       "por que usar divisões econômicas?"
     ],
-    "a": "São grupos de atividades no nível de divisão da CNAE 2.0. Fornecem classificação comum para as participações.",
+    "a": "Os dois dígitos identificam uma divisão da CNAE 2.0. Usamos as divisões para calcular as participações de cada atividade no emprego elegível.",
     "objection": "Outro nível de agregação pode mudar o HHI.",
     "href": "#metodologia-cp"
   },
@@ -525,7 +525,7 @@ window.IVEEM_MARIE_REPERTOIRE = [
       "mais fpm aumenta a ff?",
       "transferências maiores pioram o índice?"
     ],
-    "a": "Mantida RT, aumento de RC por transferências eleva FF. Isso pode ocorrer mesmo com melhora da capacidade de financiar serviços.",
+    "a": "Se as transferências aumentam a receita corrente (RC) e a receita tributária (RT) permanece positiva e constante, a FF aumenta, mesmo que melhore a capacidade de financiar serviços. Se a RT for nula, a FF não muda.",
     "objection": "Autonomia relativa não mede segurança financeira diretamente.",
     "href": "#metodologia-ff"
   },
@@ -813,7 +813,7 @@ window.IVEEM_MARIE_REPERTOIRE = [
       "onde baixo a base do iveem?",
       "o painel tem dados para download?"
     ],
-    "a": "Escores agregados, sinalizadores, dicionário e manifesto; CSV completo, JSON e exportações de consultas. Dados brutos setoriais e fiscais não são distribuídos.",
+    "a": "Você pode baixar escores, sinalizadores, dicionário, manifesto, tabelas em CSV e JSON e contas de receita agregadas por município e ano. O portal não redistribui os arquivos brutos das fontes fiscais e setoriais.",
     "objection": "Confira a licença.",
     "href": "#dados"
   },

@@ -33,7 +33,7 @@ jobs:
           node qa/site_i18n.cjs
           node qa/marie_i18n.cjs
           node qa/marie_coverage.cjs --require-complete
-          node qa/marie_numeros.cjs
+          python qa/pareceres.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -79,3 +79,5 @@ jobs:
         run: |
           python qa/marie_ciencia.py
           python qa/marie_motivacao.py
+          python qa/consultas_marie.py
+          python qa/verificacao_site.py
