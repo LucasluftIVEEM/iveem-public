@@ -32,11 +32,36 @@ jobs:
           command -v 7zz || command -v 7z || sudo apt-get install -y 7zip
           python qa/test_atualizar.py -v
           python qa/validar_candidata.py --self-test
+      - name: Examinar o catálogo público do MTE em teste manual de uma ramificação
+        if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
+        run: |
+          PYTHONPATH=qa python - <<'PY'
+          import datetime, ftplib, re
+          from atualizar_bases import ULTIMO
+          from fontes_anuais import RAIS
+          for ano in range(ULTIMO+1, datetime.date.today().year):
+              etapa = 'conexao'
+              try:
+                  with ftplib.FTP(RAIS, timeout=50) as ftp:
+                      ftp.login()
+                      etapa = 'pasta'
+                      ftp.cwd(f'/pdet/microdados/RAIS/{ano}')
+                      etapa = 'arquivos'
+                      opcoes = [f for f in ftp.nlst() if re.fullmatch(r'[A-Za-z0-9_ .-]{1,90}', f)
+                                and ('SUL' in f.upper() or '_PR.' in f.upper())]
+                      print(ano, 'opções públicas PR e Sul', opcoes[:6])
+                      for f in opcoes[:6]:
+                          etapa = 'tamanho'
+                          ftp.voidcmd('TYPE I')
+                          print(ano, f, ftp.size(f))
+              except ftplib.all_errors as e:
+                  print(ano, etapa, type(e).__name__, str(e)[:3] if str(e)[:3].isdigit() else '')
+          PY
       - name: Conferir as cinco fontes e calcular anos completos para revisão
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: python qa/atualizar_bases.py "$RUNNER_TEMP/iveem"
       - uses: actions/upload-artifact@v4
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           name: situacao-das-bases
           path: ${{ runner.temp }}/iveem/fontes.json
