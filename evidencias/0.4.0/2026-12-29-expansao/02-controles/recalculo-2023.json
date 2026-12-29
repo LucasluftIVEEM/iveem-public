@@ -1,0 +1,63 @@
+{
+  "referencia": "2026.12.22-r13-recup.1",
+  "ultimo_oficial": 2023,
+  "anos": [
+    {
+      "ano": 2023,
+      "fontes": {
+        "RAIS": {
+          "estado": "conferida",
+          "sha256": "76c18381c5e50b90752b52c4ed0e4248388f65ca9409ffca1e0f712e198bec65",
+          "edicao": "agregados",
+          "municipios": 399
+        },
+        "FINBRA/Siconfi": {
+          "estado": "conferida",
+          "municipios": 399,
+          "edicao": "historico",
+          "sha256": "b9b5ee945d14b49e82de80737475dfbfe950fb0eb55fcf24be96124e63cd528b"
+        },
+        "Comex Stat": {
+          "estado": "conferida",
+          "municipios": 399,
+          "com_registro": 243,
+          "meses": 12,
+          "sha256": "24dc2247cc4b37a2a9db3c895a10bfd7bea90915ce2ebc5007c114648e509938"
+        },
+        "BCB": {
+          "estado": "conferida",
+          "cotacoes": 249,
+          "sha256": "45a23cb5fd3c5e1cef456c06a522c14329d74c04fd88e545fd7c4eac062ef96f"
+        },
+        "VAF": {
+          "estado": "conferida",
+          "municipios": 399,
+          "sha256_valores": "ed6c874669dda8116af570a36aab831b6445ebed65bf74363a81ae11545f00d4",
+          "edicao": "recalculo",
+          "sha256": "55c83de8c21ca7d68e72a0d8f8792dec23e3e8a952d202cdca2a16e8d25a9f03"
+        }
+      },
+      "situacao": "revisao"
+    }
+  ],
+  "publicacao_autorizada": false,
+  "verificado_utc": "2026-12-29T11:04:22+00:00",
+  "candidata": {
+    "ate": 2023,
+    "novas_linhas": 0,
+    "historico_alterado": 0
+  },
+  "retrospectiva": {
+    "ano": 2023,
+    "municipios": 399,
+    "erro_maximo": {
+      "cp": 3.7470027081099033e-16,
+      "ff": 3.3306690738754696e-16,
+      "bsof": 4.440892098500626e-16,
+      "dext": 3.469446951953614e-16,
+      "iveem": 3.3306690738754696e-16
+    },
+    "tolerancia": 1e-10
+  },
+  "serie_preservada": true
+}

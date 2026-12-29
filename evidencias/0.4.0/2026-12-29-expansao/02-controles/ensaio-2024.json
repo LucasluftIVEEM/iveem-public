@@ -1,0 +1,16 @@
+{
+  "ano": 2024,
+  "municipios": 397,
+  "metodo": "Segunda conta decimal, 40 dígitos, mesmos insumos e leitor do VAF. DCA bruta sem conciliação.",
+  "tolerancia": 1e-10,
+  "divergencias_acima_da_tolerancia": 0,
+  "erro_maximo": {
+    "cp": 4.6073674977108816e-17,
+    "ff": 1.2979600399295823e-16,
+    "bsof": 1.039039039039039e-16,
+    "dext": 9.853873321115006e-17,
+    "iveem": 1.6464101144004242e-16
+  },
+  "sha256_ensaio": "4723efab6aba564517965822fc05db6e4c194504e303819c9c2e2905a0127163",
+  "publicacao_autorizada": false
+}

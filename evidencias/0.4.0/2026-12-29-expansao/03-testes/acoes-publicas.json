@@ -1,0 +1,74 @@
+[
+  {
+    "name": "QA integral do caderno e da Marie",
+    "id": 52605333688,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "b38885d0f94b53f097b19f1aecf607024036c084",
+    "head_branch": "main",
+    "created_at": "2026-12-29T20:17:51Z",
+    "updated_at": "2026-12-29T20:19:19Z",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52605333688"
+  },
+  {
+    "name": "QA dos estudos e modelos",
+    "id": 52605333617,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "b38885d0f94b53f097b19f1aecf607024036c084",
+    "head_branch": "main",
+    "created_at": "2026-12-29T20:17:51Z",
+    "updated_at": "2026-12-29T20:18:59Z",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52605333617"
+  },
+  {
+    "name": "QA científico e navegador",
+    "id": 52605333642,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "b38885d0f94b53f097b19f1aecf607024036c084",
+    "head_branch": "main",
+    "created_at": "2026-12-29T20:17:51Z",
+    "updated_at": "2026-12-29T20:20:48Z",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52605333642"
+  },
+  {
+    "name": "QA do portal multipágina",
+    "id": 52605333751,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "b38885d0f94b53f097b19f1aecf607024036c084",
+    "head_branch": "main",
+    "created_at": "2026-12-29T20:17:51Z",
+    "updated_at": "2026-12-29T20:22:51Z",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52605333751"
+  },
+  {
+    "name": "pages build and deployment",
+    "id": 52605330568,
+    "event": "dynamic",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "b38885d0f94b53f097b19f1aecf607024036c084",
+    "head_branch": "main",
+    "created_at": "2026-12-29T20:17:50Z",
+    "updated_at": "2026-12-29T20:18:28Z",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52605330568"
+  },
+  {
+    "name": "Atualização anual das bases do IVEEM",
+    "id": 52605017038,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "4efc79c21797f4ccedecf179a971d127ba31a495",
+    "head_branch": "expansao/calculo-anual",
+    "created_at": "2026-12-29T20:16:04Z",
+    "updated_at": "2026-12-29T20:16:35Z",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52605017038"
+  }
+]

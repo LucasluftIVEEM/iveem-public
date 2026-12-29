@@ -1,5 +1,7 @@
 # IVEEM 0.4.0 · Evidências da versão pública
 
+> **Ampliação anual de 29/12/2026.** Consulte o [suplemento de 2024 a 2026](2026-12-29-expansao/README.md), a [cobertura de 798 registros](2026-12-29-expansao/01-cobertura/cobertura-fiscal.csv) e os [testes do portal](2026-12-29-expansao/03-testes/acoes-publicas.json). A série oficial permanece de 2006 a 2023.
+
 > **Atualização de 29/12/2026.** Consulte o [suplemento da Marie e da atualização das bases](2026-12-29/README.md), os [358 pareceres](2026-12-29/03-marie/03-matriz.csv) e a [cobertura fiscal por município](2026-12-29/08-bases/cobertura-municipal.csv).
 
 > **Atualização de 28/12/2026.** A ordem histórica das microrregiões reproduziu os seis valores-p da Tabela 11. Leia o [suplemento com as três publicações](2026-12-28/README.md), o [PDF atualizado](2026-12-28/01-reproducao/relatorio-rev1.pdf) e os registros de testes. Os arquivos abaixo preservam a edição de 27/12.

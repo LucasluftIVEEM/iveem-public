@@ -1,0 +1,57 @@
+{
+  "versao": "2026.12.22-r13-recup.1",
+  "municipios": 399,
+  "linhas": 7182,
+  "completos": 7179,
+  "erro_maximo_media": 2.220446049250313e-16,
+  "completos_por_ano": {
+    "2006": 399,
+    "2007": 399,
+    "2008": 396,
+    "2009": 399,
+    "2010": 399,
+    "2011": 399,
+    "2012": 399,
+    "2013": 399,
+    "2014": 399,
+    "2015": 399,
+    "2016": 399,
+    "2017": 399,
+    "2018": 399,
+    "2019": 399,
+    "2020": 399,
+    "2021": 399,
+    "2022": 399,
+    "2023": 399
+  },
+  "ausencias": [
+    [
+      "4107553",
+      "Farol",
+      2008
+    ],
+    [
+      "4117255",
+      "Nova Prata do Iguaçu",
+      2008
+    ],
+    [
+      "4118501",
+      "Pato Branco",
+      2008
+    ]
+  ],
+  "linhas_sinalizadas": 1264,
+  "sinalizadores": {
+    "A03_DOCUMENTACAO_INCOMPLETA": 52,
+    "A06_CENARIO_NAO_INCORPORADO": 1,
+    "CLASSIFICACAO_FISCAL_2018": 399,
+    "CNAE_INCOMPLETA": 3,
+    "DEXT_AUSENTE": 3,
+    "FF_AJUSTADA": 3,
+    "FF_INTERPOLADA": 15,
+    "FF_RECUPERADA": 2,
+    "RAIS_ESOCIAL": 798
+  },
+  "falhas_simuladas_detectadas": 15
+}

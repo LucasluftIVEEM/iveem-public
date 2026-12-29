@@ -1,0 +1,36 @@
+test_agregacao_direta_e_releitura (__main__.Atualizacao.test_agregacao_direta_e_releitura) ... ok
+test_ano_ausente (__main__.Atualizacao.test_ano_ausente) ... ok
+test_ano_completo_apos_lacuna (__main__.Atualizacao.test_ano_completo_apos_lacuna) ... ok
+test_arquivo_incompleto_ou_adulterado (__main__.Atualizacao.test_arquivo_incompleto_ou_adulterado) ... ok
+test_calendario_virada (__main__.Atualizacao.test_calendario_virada) ... validacao_estrutural_concluida
+validacao_estrutural_concluida
+validacao_estrutural_concluida
+ok
+test_cambio (__main__.Atualizacao.test_cambio) ... ok
+test_cenario_pit_apenas_ff (__main__.Atualizacao.test_cenario_pit_apenas_ff) ... ok
+test_comex (__main__.Atualizacao.test_comex) ... ok
+test_ensaio_nega_dca_sem_conferencia (__main__.Atualizacao.test_ensaio_nega_dca_sem_conferencia) ... ok
+test_ensaio_sem_substituicao (__main__.Atualizacao.test_ensaio_sem_substituicao) ... ok
+test_estoque_principal (__main__.Atualizacao.test_estoque_principal) ... ok
+test_faixas_mte (__main__.Atualizacao.test_faixas_mte) ... ok
+test_fiscal (__main__.Atualizacao.test_fiscal) ... ok
+test_fluxo (__main__.Atualizacao.test_fluxo) ... validacao_estrutural_concluida
+ok
+test_ftp_acentos (__main__.Atualizacao.test_ftp_acentos) ... ok
+test_leiaute_mte_2024_e_2025 (__main__.Atualizacao.test_leiaute_mte_2024_e_2025) ... ok
+test_limites (__main__.Atualizacao.test_limites) ... ok
+test_parciais_separadas (__main__.Atualizacao.test_parciais_separadas) ... ok
+test_pit_xml_consolidado (__main__.Atualizacao.test_pit_xml_consolidado) ... ok
+test_rais (__main__.Atualizacao.test_rais) ... ok
+test_rais_duplicada (__main__.Atualizacao.test_rais_duplicada) ... ok
+test_rejeita_alteracao (__main__.Atualizacao.test_rejeita_alteracao) ... ok
+test_repositorio (__main__.Atualizacao.test_repositorio) ... ok
+test_rreo_com_falha_tecnica (__main__.Atualizacao.test_rreo_com_falha_tecnica) ... ok
+test_total_estadual_antes_de_retirar_administracao (__main__.Atualizacao.test_total_estadual_antes_de_retirar_administracao) ... ok
+test_vaf (__main__.Atualizacao.test_vaf) ... ok
+test_vaf_emissao (__main__.Atualizacao.test_vaf_emissao) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 2.203s
+
+OK

@@ -1,0 +1,14 @@
+2024 RAIS conferida
+2024 FINBRA/Siconfi pendente cobertura
+2024 Comex Stat conferida
+2024 BCB conferida
+2024 VAF conferida
+2025 RAIS conferida
+2025 FINBRA/Siconfi pendente cobertura
+2025 Comex Stat conferida
+2025 BCB conferida
+2025 VAF pendente sem_definitivo
+2024 agregado idêntico 6c5d2b3490e9a751e2abd6df740b80cc7678dc4ab4b7201757c03bf033116e89
+2025 agregado idêntico 949d2f74671a357c384d5c3060f0b77eb90c65ee615f30050630abd19ea91d57
+Conferência decimal, hash do ensaio de 2024 e retenção reproduzidos com os agregados do MTE já extraídos. FTP simulado a partir das contagens, sem nova transferência.
+SHA-256 do ensaio de 2024 4723efab6aba564517965822fc05db6e4c194504e303819c9c2e2905a0127163
