@@ -1,0 +1,84 @@
+{
+  "referencia": "2026.12.22-r13-recup.1",
+  "ultimo_oficial": 2023,
+  "anos": [
+    {
+      "ano": 2024,
+      "fontes": {
+        "RAIS": {
+          "estado": "pendente",
+          "motivo": "validacao"
+        },
+        "FINBRA/Siconfi": {
+          "estado": "pendente",
+          "municipios": 397,
+          "rreo": 396,
+          "pares": 395,
+          "sem_dca_com_rreo": 1,
+          "falhas": 0,
+          "sha256": "4ef41d6d9e168a0aad8845a404c10018d8391686c04075e5699d8732bec61352",
+          "motivo": "cobertura"
+        },
+        "Comex Stat": {
+          "estado": "conferida",
+          "municipios": 399,
+          "com_registro": 231,
+          "meses": 12,
+          "sha256": "458c6008f8c429a933c39f81990e214f35c5c0bb2c91c660fc7f46f2aa5e4cf8"
+        },
+        "BCB": {
+          "estado": "conferida",
+          "cotacoes": 253,
+          "sha256": "6d604412ba2f95fc93463b3f35dd24e8cd020ba1e2db08502b22d90d751e164a"
+        },
+        "VAF": {
+          "estado": "conferida",
+          "municipios": 399,
+          "edicao": "definitivo",
+          "sha256": "22bc5644d5544c1a10b09edd62a1de387d9ca604ba83e3ae9c2c53592cebcc2c"
+        }
+      },
+      "situacao": "incompleto"
+    },
+    {
+      "ano": 2025,
+      "fontes": {
+        "RAIS": {
+          "estado": "pendente",
+          "motivo": "validacao"
+        },
+        "FINBRA/Siconfi": {
+          "estado": "pendente",
+          "municipios": 388,
+          "rreo": 392,
+          "pares": 387,
+          "sem_dca_com_rreo": 5,
+          "falhas": 0,
+          "sha256": "9d415036d302d31eea2ee431c7b8b3bc59f350de379ac87029dadb02539bc467",
+          "motivo": "cobertura"
+        },
+        "Comex Stat": {
+          "estado": "conferida",
+          "municipios": 399,
+          "com_registro": 234,
+          "meses": 12,
+          "sha256": "05c441e06a51716e56ee95b0be5666a51489619458883e31da0e250df9aa6bee"
+        },
+        "BCB": {
+          "estado": "conferida",
+          "cotacoes": 252,
+          "sha256": "b785dec8c762496b6351ab6e72a42d6ea7ba8b47b8fbe94ad98242f4c352fcd9"
+        },
+        "VAF": {
+          "estado": "pendente",
+          "motivo": "sem_definitivo",
+          "municipios": 0
+        }
+      },
+      "situacao": "incompleto"
+    }
+  ],
+  "publicacao_autorizada": false,
+  "verificado_utc": "2026-12-29T01:59:03+00:00",
+  "serie_preservada": true
+}
