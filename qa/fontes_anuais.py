@@ -1,0 +1,354 @@
+"""Coleta em área temporária externa. Nenhum arquivo bruto vai ao site."""
+
+import csv
+import datetime as dt
+import ftplib
+import hashlib
+import io
+import json
+import math
+import re
+import shutil
+import statistics
+import subprocess
+import time
+import unicodedata
+import urllib.parse
+import urllib.request
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from lxml import html
+
+from ciencia.reconstruir import EXP, SOF, cities, standard, vaf
+from verificar_comex import CODES, fetch
+from verificar_siconfi import pair, read
+
+VAF = "https://www.sefanet.pr.gov.br/FPM_DFC/Internet/frmConsultaIndFPM"
+RAIS = "ftp.mtps.gov.br"
+DIVISOES = set(range(1, 100)) - {4, 34, 40, 44, 48, 54, 57, 67, 76, 83, 89, 98}
+NOMES = cities()
+COD6 = {c[:6]: c for c in CODES}
+assert sorted(NOMES.values()) == CODES and len(COD6) == 399
+
+
+def validar(ok, msg):
+    if not ok:
+        raise ValueError(msg)
+
+
+def sha(p):
+    with p.open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+def get(url, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, headers=headers or {})
+    with urllib.request.urlopen(req, timeout=55) as r:
+        return r.read()
+
+
+def bcb(folder, year):
+    p = folder / "bcb.json"
+    if not p.exists():
+        raw = get(
+            f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F{year}&dataFinal=31%2F12%2F{year}"
+        )
+        p.write_bytes(raw)
+    rows = json.loads(p.read_bytes())
+    dates = [dt.datetime.strptime(r["data"], "%d/%m/%Y").date() for r in rows]
+    rates = [float(r["valor"]) for r in rows]
+    validar(
+        230 < len(rows) == len(set(dates)) < 265
+        and all(d.year == year for d in dates)
+        and {d.month for d in dates} == set(range(1, 13))
+        and min(dates).day <= 6
+        and max(dates).day >= 26
+        and all(math.isfinite(r) and r > 0 for r in rates),
+        "calendário ou taxa SGS 1",
+    )
+    return statistics.mean(rates), dict(cotacoes=len(rows), sha256=sha(p))
+
+
+def comex(folder, year):
+    cache = folder / "mdic"
+    cache.mkdir(exist_ok=True)
+    (state,) = [int(r["id"]) for r in fetch(cache, "state")[0] if r["text"] == "Paraná"]
+    codes = {
+        r["text"]: str(r["id"])
+        for r in fetch(cache, "city")[0]
+        if r["text"].endswith(" - PR")
+    }
+    validar(sorted(codes.values()) == CODES, "Códigos MDIC")
+
+    def consultar(month):
+        body = {
+            "flow": "export",
+            "monthDetail": month,
+            "period": {"from": f"{year}-01", "to": f"{year}-12"},
+            "filters": [{"filter": "state", "values": [state]}],
+            "details": [] if month else ["city"],
+            "metrics": ["metricFOB", "metricKG"],
+        }
+        rows = fetch(cache, "mes" if month else str(year), body)["list"]
+        result = {}
+        for row in rows:
+            key = int(row["monthNumber"]) if month else codes[row["noMunMinsgUf"]]
+            vals = [str(row[k]) for k in body["metrics"]]
+            validar(
+                int(row["year"]) == year
+                and key not in result
+                and all(s.isdecimal() for s in vals),
+                "linha MDIC",
+            )
+            result[key] = tuple(map(int, vals))
+        return result
+
+    annual, monthly = consultar(False), consultar(True)
+    validar(
+        set(monthly) == set(range(1, 13)) and 0 < len(annual) <= 399, "cobertura MDIC"
+    )
+    for k in (0, 1):
+        validar(
+            sum(v[k] for v in annual.values())
+            == sum(v[k] for v in monthly.values())
+            > 0,
+            "total mensal MDIC",
+        )
+    # O recorte é estadual e os dois totais foram conciliados antes do preenchimento.
+    lines = "".join(
+        f"{c};{annual.get(c,(0,0))[0]};{annual.get(c,(0,0))[1]}\n" for c in CODES
+    )
+    return {c: annual.get(c, (0, 0))[0] for c in CODES}, dict(
+        municipios=399,
+        com_registro=len(annual),
+        meses=12,
+        sha256=hashlib.sha256(lines.encode()).hexdigest(),
+    )
+
+
+def sefa(folder, year):
+    path = folder / "vaf.html"
+    if not path.exists():
+        form = VAF + "1.asp"
+        doc = html.fromstring(get(form))
+        base = int(doc.xpath('//input[@name="eAnoBase"]/@value')[0])
+        validar(year <= base, "exercício fora do formulário SEFA")
+        for tp in (3, 2):
+            fields = dict(
+                eExercicio=year,
+                eAnoindice=year + 1,
+                eAnovig=year + 2,
+                eAnoBase=base,
+                etpIndice=tp,
+                selmunicd=0,
+                eIndice="",
+                eMunicipio="",
+                etpRelatorio=0,
+                b1="Continuar",
+            )
+            raw = get(
+                VAF + "11.asp",
+                urllib.parse.urlencode(fields).encode(),
+                {"Referer": form},
+            )
+            tx = standard(html.fromstring(raw).text_content())
+            if "NAOEXISTE" in tx and tp == 3:
+                continue
+            path.write_bytes(raw)
+            break
+    raw = path.read_bytes()
+    tx = standard(html.fromstring(raw).text_content())
+    if "NAOEXISTEINDICEDEFINITIVO" in tx:
+        return None, dict(motivo="sem_definitivo", municipios=0)
+    validar("DEFINITIVO" in tx and "PROVISORIO" not in tx, "edição VAF")
+    valores = vaf(raw, NOMES, year)
+    return valores, dict(
+        municipios=len(valores),
+        edicao="recalculo" if "RECALCULO" in tx else "definitivo",
+        sha256=sha(path),
+    )
+
+
+def header(s):
+    key = unicodedata.normalize("NFKD", s.upper()).encode("ascii", "ignore").decode()
+    return re.sub("[^A-Z0-9]", "", key)
+
+
+def extrair_rais(stream):
+    # A saída em modo texto do 7-Zip nunca é extraída para caminhos do arquivo.
+    first = stream.readline()
+    try:
+        columns = first.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        columns = first.decode("latin1")
+    keys = [header(c) for c in columns.split(";")]
+
+    def index(options):
+        (i,) = [i for i, k in enumerate(keys) if k in options]
+        return i
+
+    mun = index({"MUNICIPIO", "CODIGOMUNICIPIO"})
+    ativo = index(
+        {
+            "VINCULOATIVO3112",
+            "VINCULOATIVO3112IND",
+            "INDVINCULOATIVO3112",
+            "INDVINCULOATIVO3112IND",
+        }
+    )
+    cnae = index({"CNAE20CLASSE"} if "CNAE20CLASSE" in keys else {"CNAE20SUBCLASSE"})
+    # A RAIS pode trazer classe e subclasse, dando preferência à classe.
+    largura = 5 if keys[cnae] == "CNAE20CLASSE" else 7
+    jobs = {c: Counter() for c in CODES}
+    for line in stream:
+        cols = line.rstrip(b"\r\n").split(b";")
+        validar(len(cols) == len(keys), "esquema de vínculos")
+        city = cols[mun].strip(b'" ')
+        if not city.startswith(b"41"):
+            continue
+        active = cols[ativo].strip(b'" ')
+        validar(active in (b"0", b"1"), "vínculo sem estado")
+        if active == b"0":
+            continue
+        c = COD6[city.decode("ascii")]
+        raw = cols[cnae].strip(b'" ')
+        validar(raw.isdigit() and len(raw) in (largura - 1, largura), "CNAE incompleta")
+        d = int(raw.zfill(largura)[:2])
+        validar(d in DIVISOES, "CNAE desconhecida")
+        jobs[c][d] += 1
+    return jobs
+
+
+def baixar_rais(folder, year):
+    # Apenas dados públicos não identificados, Sul ou PR, canal indicado pelo MTE.
+    exe = shutil.which("7zz") or shutil.which("7z")
+    validar(exe, "7-Zip ausente")
+    with ftplib.FTP(RAIS, timeout=95) as ftp:
+        ftp.login()
+        ftp.cwd(f"/pdet/microdados/RAIS/{year}")
+        files = {Path(f).name.upper(): Path(f).name for f in ftp.nlst()}
+        names = [
+            "RAIS_VINC_PUB_PR.7Z",
+            "RAIS_VINC_PUB_SUL.7Z",
+            f"RAIS_VINC_PUB_SUL_{year}.7Z",
+        ]
+        name = next((files[n] for n in names if n in files), None)
+        if name is None:
+            return None, dict(motivo="sem_arquivo")
+        p = folder / "rais.7z"
+        ftp.voidcmd("TYPE I")
+        size = ftp.size(name)
+        validar(0 < size < 5_000_000_000, "tamanho RAIS")
+        with p.open("xb") as out:
+            ftp.retrbinary("RETR " + name, out.write, 1024 * 256)
+        validar(p.stat().st_size == size, "RAIS truncada")
+    with subprocess.Popen(
+        [exe, "x", "-so", "-bd", "-y", str(p)],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.DEVNULL,
+        stdin=subprocess.DEVNULL,
+    ) as proc:
+        try:
+            dados = extrair_rais(proc.stdout)
+        except Exception:
+            proc.kill()
+            raise
+        validar(proc.wait() == 0, "arquivo RAIS inválido")
+    return dados, dict(sha256=sha(p), edicao="mte_ftp")
+
+
+def rais(folder, year):
+    path = folder / "rais.csv"
+    if path.exists():
+        jobs = {c: {} for c in CODES}
+        with path.open(encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f, delimiter=";"):
+                c, d, n = (
+                    r["codigo_ibge_7d"],
+                    int(r["divisao_cnae"]),
+                    int(r["vinculos_ativos"]),
+                )
+                validar(
+                    int(r["ano"]) == year
+                    and d in DIVISOES
+                    and d not in jobs[c]
+                    and n >= 0,
+                    "chave RAIS",
+                )
+                jobs[c][d] = n
+        meta = dict(sha256=sha(path), edicao="agregados")
+    else:
+        jobs, meta = baixar_rais(folder, year)
+        if jobs is None:
+            return None, meta
+    result = {}
+    for c, row in jobs.items():
+        row.pop(84, None)
+        n = sum(row.values())
+        validar(n > 0, "sem emprego elegível")
+        cp = (86 * sum(v * v for v in row.values()) - n * n) / (85 * n * n)
+        bs = sum(v for k, v in row.items() if k not in SOF) / n
+        ese = sum(v for k, v in row.items() if k in EXP) / n
+        result[c] = (cp, bs, ese)
+    return result, dict(meta, municipios=len(result))
+
+
+def par(c, year, folder, kind):
+    for attempt in range(3):
+        try:
+            rows, digest = read(folder, c, year, kind)
+            if any(r.get("uf", "PR") != "PR" for r in rows):
+                raise ValueError("UF")
+            rc, rt = pair(rows, kind)
+            if None in (rc, rt):
+                return None, digest
+            validar(0 <= rt <= rc and rc > 0, "contas inconsistentes")
+            return [rc, rt], digest
+        except (OSError, TimeoutError):
+            if attempt == 2:
+                raise
+            time.sleep(2**attempt)
+
+
+def siconfi(folder, year):
+    cache = folder / "siconfi"
+    cache.mkdir(exist_ok=True)
+
+    def consultar(c):
+        result = dict(ibge=c, ano=year, hashes={}, falhas=[])
+        for kind in ["dca", "rreo", "rreos"]:
+            if kind == "rreos" and result.get("rreo"):
+                break
+            try:
+                result[kind], result["hashes"][kind] = par(c, year, cache, kind)
+            except (ValueError, OSError, KeyError, ArithmeticError) as e:
+                result["falhas"].append(kind)
+        return result
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        rows = list(pool.map(consultar, CODES))
+    values = {}
+    for r in rows:
+        d, rr = r.get("dca"), r.get("rreo") or r.get("rreos")
+        if d:
+            values[r["ibge"]] = 1 - d[1] / d[0]
+            if rr:
+                r["diferenca_bruta"] = values[r["ibge"]] - (1 - rr[1] / rr[0])
+    # Nunca substituir silenciosamente uma DCA por uma razão com outro perímetro.
+    path = folder / "conferencia-fiscal.json"
+    path.write_text(json.dumps(rows, sort_keys=True, allow_nan=False))
+    meta = dict(
+        municipios=len(values),
+        rreo=sum(bool(r.get("rreo") or r.get("rreos")) for r in rows),
+        pares=sum("diferenca_bruta" in r for r in rows),
+        sem_dca_com_rreo=sum(
+            not r.get("dca") and bool(r.get("rreo") or r.get("rreos")) for r in rows
+        ),
+        falhas=sum(bool(r["falhas"]) for r in rows),
+        sha256=sha(path),
+    )
+    if len(values) < 399:
+        meta["motivo"] = "cobertura"
+        return None, meta
+    return values, meta

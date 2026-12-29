@@ -1,0 +1,70 @@
+name: Atualização anual das bases do IVEEM
+on:
+  schedule:
+    - cron: '43 12 5 * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/atualizar-bases.yml'
+      - 'qa/atualizar_bases.py'
+      - 'qa/fontes_anuais.py'
+      - 'qa/test_atualizar.py'
+      - 'qa/validar_candidata.py'
+permissions:
+  contents: read
+concurrency:
+  group: atualizar-bases-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  coletar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependências e testes sem rede
+        run: |
+          python -m pip install lxml
+          command -v 7zz || command -v 7z || sudo apt-get install -y 7zip
+          python qa/test_atualizar.py -v
+          python qa/validar_candidata.py --self-test
+      - name: Conferir as cinco fontes e calcular anos completos para revisão
+        if: github.event_name != 'pull_request'
+        run: python qa/atualizar_bases.py "$RUNNER_TEMP/iveem"
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          name: situacao-das-bases
+          path: ${{ runner.temp }}/iveem/fontes.json
+          if-no-files-found: error
+          retention-days: 90
+  registrar:
+    needs: coletar
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: situacao-das-bases
+      - name: Atualizar somente o relatório público na ramificação monitoramento
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          jq -e '.serie_preservada == true and .publicacao_autorizada == false and (.anos | length > 0)' fontes.json
+          api="repos/$GITHUB_REPOSITORY"
+          if ! gh api "$api/git/ref/heads/monitoramento" >/dev/null 2>&1; then
+            gh api -X POST "$api/git/refs" -f ref=refs/heads/monitoramento -f sha="$GITHUB_SHA" >/dev/null
+          fi
+          file="$api/contents/verificacao/fontes.json"
+          old=$(gh api "$file?ref=monitoramento" --jq .sha 2>/dev/null || true)
+          args=()
+          if [ -n "$old" ]; then args+=(-f "sha=$old"); fi
+          gh api -X PUT "$file" "${args[@]}" -f branch=monitoramento -f "content=$(base64 -w0 fontes.json)" -f "message=Conferência anual das fontes · execução $GITHUB_RUN_ID" --jq .content.html_url
