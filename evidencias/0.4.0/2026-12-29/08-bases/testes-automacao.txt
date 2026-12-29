@@ -1,0 +1,18 @@
+test_ano_ausente (__main__.Atualizacao.test_ano_ausente) ... ok
+test_cambio (__main__.Atualizacao.test_cambio) ... ok
+test_comex (__main__.Atualizacao.test_comex) ... ok
+test_fiscal (__main__.Atualizacao.test_fiscal) ... ok
+test_fluxo (__main__.Atualizacao.test_fluxo) ... validacao_estrutural_concluida
+ok
+test_limites (__main__.Atualizacao.test_limites) ... ok
+test_rais (__main__.Atualizacao.test_rais) ... ok
+test_rais_duplicada (__main__.Atualizacao.test_rais_duplicada) ... ok
+test_rejeita_alteracao (__main__.Atualizacao.test_rejeita_alteracao) ... ok
+test_repositorio (__main__.Atualizacao.test_repositorio) ... ok
+test_vaf (__main__.Atualizacao.test_vaf) ... ok
+test_vaf_emissao (__main__.Atualizacao.test_vaf_emissao) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.757s
+
+OK

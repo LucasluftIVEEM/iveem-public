@@ -1,0 +1,18 @@
+{
+  "consultas": 336,
+  "por_idioma": {
+    "pt-BR": 28,
+    "pt-PT": 28,
+    "en-US": 28,
+    "en-GB": 28,
+    "es": 28,
+    "fr": 28,
+    "zh": 28,
+    "hi": 28,
+    "ar": 28,
+    "bn": 28,
+    "id": 28,
+    "ur": 28
+  },
+  "erros": []
+}

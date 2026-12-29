@@ -1,0 +1,799 @@
+﻿ano;codigo_ibge;municipio;par_dca;par_rreo
+2024;4100103;Abatiá;sim;sim
+2024;4100202;Adrianópolis;sim;sim
+2024;4100301;Agudos do Sul;sim;sim
+2024;4100400;Almirante Tamandaré;sim;sim
+2024;4100459;Altamira do Paraná;sim;sim
+2024;4100509;Altônia;sim;sim
+2024;4100608;Alto Paraná;sim;sim
+2024;4100707;Alto Piquiri;sim;sim
+2024;4100806;Alvorada do Sul;sim;sim
+2024;4100905;Amaporã;sim;sim
+2024;4101002;Ampére;sim;sim
+2024;4101051;Anahy;sim;sim
+2024;4101101;Andirá;sim;sim
+2024;4101150;Ângulo;sim;sim
+2024;4101200;Antonina;sim;sim
+2024;4101309;Antônio Olinto;sim;sim
+2024;4101408;Apucarana;sim;sim
+2024;4101507;Arapongas;sim;sim
+2024;4101606;Arapoti;sim;sim
+2024;4101655;Arapuã;sim;sim
+2024;4101705;Araruna;sim;sim
+2024;4101804;Araucária;sim;sim
+2024;4101853;Ariranha do Ivaí;sim;sim
+2024;4101903;Assaí;sim;sim
+2024;4102000;Assis Chateaubriand;sim;sim
+2024;4102109;Astorga;sim;sim
+2024;4102208;Atalaia;sim;sim
+2024;4102307;Balsa Nova;sim;sim
+2024;4102406;Bandeirantes;sim;sim
+2024;4102505;Barbosa Ferraz;sim;sim
+2024;4102604;Barracão;sim;sim
+2024;4102703;Barra do Jacaré;sim;sim
+2024;4102752;Bela Vista da Caroba;sim;sim
+2024;4102802;Bela Vista do Paraíso;sim;sim
+2024;4102901;Bituruna;sim;sim
+2024;4103008;Boa Esperança;sim;sim
+2024;4103024;Boa Esperança do Iguaçu;sim;sim
+2024;4103040;Boa Ventura de São Roque;sim;sim
+2024;4103057;Boa Vista da Aparecida;sim;sim
+2024;4103107;Bocaiúva do Sul;sim;sim
+2024;4103156;Bom Jesus do Sul;sim;sim
+2024;4103206;Bom Sucesso;sim;sim
+2024;4103222;Bom Sucesso do Sul;sim;sim
+2024;4103305;Borrazópolis;sim;sim
+2024;4103354;Braganey;sim;sim
+2024;4103370;Brasilândia do Sul;sim;sim
+2024;4103404;Cafeara;sim;sim
+2024;4103453;Cafelândia;sim;sim
+2024;4103479;Cafezal do Sul;sim;sim
+2024;4103503;Califórnia;sim;sim
+2024;4103602;Cambará;sim;sim
+2024;4103701;Cambé;sim;sim
+2024;4103800;Cambira;sim;sim
+2024;4103909;Campina da Lagoa;sim;sim
+2024;4103958;Campina do Simão;sim;sim
+2024;4104006;Campina Grande do Sul;sim;sim
+2024;4104055;Campo Bonito;sim;sim
+2024;4104105;Campo do Tenente;sim;sim
+2024;4104204;Campo Largo;sim;sim
+2024;4104253;Campo Magro;sim;sim
+2024;4104303;Campo Mourão;sim;sim
+2024;4104402;Cândido de Abreu;sim;sim
+2024;4104428;Candói;sim;sim
+2024;4104451;Cantagalo;sim;sim
+2024;4104501;Capanema;sim;sim
+2024;4104600;Capitão Leônidas Marques;sim;sim
+2024;4104659;Carambeí;sim;sim
+2024;4104709;Carlópolis;sim;não
+2024;4104808;Cascavel;sim;sim
+2024;4104907;Castro;sim;sim
+2024;4105003;Catanduvas;sim;sim
+2024;4105102;Centenário do Sul;sim;sim
+2024;4105201;Cerro Azul;sim;sim
+2024;4105300;Céu Azul;sim;sim
+2024;4105409;Chopinzinho;sim;sim
+2024;4105508;Cianorte;sim;sim
+2024;4105607;Cidade Gaúcha;sim;sim
+2024;4105706;Clevelândia;sim;sim
+2024;4105805;Colombo;sim;sim
+2024;4105904;Colorado;sim;sim
+2024;4106001;Congonhinhas;sim;sim
+2024;4106100;Conselheiro Mairinck;sim;sim
+2024;4106209;Contenda;sim;sim
+2024;4106308;Corbélia;sim;sim
+2024;4106407;Cornélio Procópio;sim;sim
+2024;4106456;Coronel Domingos Soares;sim;sim
+2024;4106506;Coronel Vivida;sim;sim
+2024;4106555;Corumbataí do Sul;sim;sim
+2024;4106571;Cruzeiro do Iguaçu;sim;sim
+2024;4106605;Cruzeiro do Oeste;sim;sim
+2024;4106704;Cruzeiro do Sul;sim;sim
+2024;4106803;Cruz Machado;sim;sim
+2024;4106852;Cruzmaltina;sim;sim
+2024;4106902;Curitiba;sim;sim
+2024;4107009;Curiúva;sim;sim
+2024;4107108;Diamante do Norte;sim;sim
+2024;4107124;Diamante do Sul;sim;sim
+2024;4107157;Diamante D'Oeste;sim;sim
+2024;4107207;Dois Vizinhos;sim;sim
+2024;4107256;Douradina;sim;sim
+2024;4107306;Doutor Camargo;sim;sim
+2024;4107405;Enéas Marques;sim;sim
+2024;4107504;Engenheiro Beltrão;sim;sim
+2024;4107520;Esperança Nova;sim;sim
+2024;4107538;Entre Rios do Oeste;sim;sim
+2024;4107546;Espigão Alto do Iguaçu;sim;sim
+2024;4107553;Farol;sim;sim
+2024;4107603;Faxinal;sim;sim
+2024;4107652;Fazenda Rio Grande;sim;sim
+2024;4107702;Fênix;sim;sim
+2024;4107736;Fernandes Pinheiro;sim;sim
+2024;4107751;Figueira;sim;sim
+2024;4107801;Floraí;sim;sim
+2024;4107850;Flor da Serra do Sul;sim;sim
+2024;4107900;Floresta;sim;sim
+2024;4108007;Florestópolis;sim;sim
+2024;4108106;Flórida;sim;sim
+2024;4108205;Formosa do Oeste;sim;sim
+2024;4108304;Foz do Iguaçu;sim;sim
+2024;4108320;Francisco Alves;sim;sim
+2024;4108403;Francisco Beltrão;sim;sim
+2024;4108452;Foz do Jordão;sim;sim
+2024;4108502;General Carneiro;sim;sim
+2024;4108551;Godoy Moreira;sim;sim
+2024;4108601;Goioerê;sim;sim
+2024;4108650;Goioxim;sim;sim
+2024;4108700;Grandes Rios;sim;sim
+2024;4108809;Guaíra;sim;sim
+2024;4108908;Guairaçá;não;não
+2024;4108957;Guamiranga;sim;sim
+2024;4109005;Guapirama;sim;sim
+2024;4109104;Guaporema;sim;sim
+2024;4109203;Guaraci;sim;sim
+2024;4109302;Guaraniaçu;sim;sim
+2024;4109401;Guarapuava;sim;sim
+2024;4109500;Guaraqueçaba;sim;sim
+2024;4109609;Guaratuba;sim;sim
+2024;4109658;Honório Serpa;sim;sim
+2024;4109708;Ibaiti;sim;sim
+2024;4109757;Ibema;sim;sim
+2024;4109807;Ibiporã;sim;sim
+2024;4109906;Icaraíma;sim;sim
+2024;4110003;Iguaraçu;sim;sim
+2024;4110052;Iguatu;sim;sim
+2024;4110078;Imbaú;sim;sim
+2024;4110102;Imbituva;sim;sim
+2024;4110201;Inácio Martins;sim;sim
+2024;4110300;Inajá;sim;sim
+2024;4110409;Indianópolis;sim;sim
+2024;4110508;Ipiranga;sim;sim
+2024;4110607;Iporã;sim;sim
+2024;4110656;Iracema do Oeste;sim;sim
+2024;4110706;Irati;sim;sim
+2024;4110805;Iretama;sim;sim
+2024;4110904;Itaguajé;sim;sim
+2024;4110953;Itaipulândia;sim;sim
+2024;4111001;Itambaracá;sim;sim
+2024;4111100;Itambé;sim;sim
+2024;4111209;Itapejara d'Oeste;sim;sim
+2024;4111258;Itaperuçu;sim;sim
+2024;4111308;Itaúna do Sul;sim;sim
+2024;4111407;Ivaí;sim;sim
+2024;4111506;Ivaiporã;sim;sim
+2024;4111555;Ivaté;sim;sim
+2024;4111605;Ivatuba;sim;sim
+2024;4111704;Jaboti;sim;sim
+2024;4111803;Jacarezinho;sim;sim
+2024;4111902;Jaguapitã;sim;sim
+2024;4112009;Jaguariaíva;sim;sim
+2024;4112108;Jandaia do Sul;sim;sim
+2024;4112207;Janiópolis;sim;sim
+2024;4112306;Japira;sim;sim
+2024;4112405;Japurá;sim;sim
+2024;4112504;Jardim Alegre;sim;sim
+2024;4112603;Jardim Olinda;sim;sim
+2024;4112702;Jataizinho;sim;sim
+2024;4112751;Jesuítas;sim;sim
+2024;4112801;Joaquim Távora;sim;sim
+2024;4112900;Jundiaí do Sul;sim;sim
+2024;4112959;Juranda;sim;sim
+2024;4113007;Jussara;sim;sim
+2024;4113106;Kaloré;sim;sim
+2024;4113205;Lapa;sim;sim
+2024;4113254;Laranjal;sim;sim
+2024;4113304;Laranjeiras do Sul;sim;sim
+2024;4113403;Leópolis;sim;sim
+2024;4113429;Lidianópolis;sim;sim
+2024;4113452;Lindoeste;sim;sim
+2024;4113502;Loanda;sim;sim
+2024;4113601;Lobato;sim;sim
+2024;4113700;Londrina;sim;sim
+2024;4113734;Luiziana;sim;sim
+2024;4113759;Lunardelli;sim;sim
+2024;4113809;Lupionópolis;sim;sim
+2024;4113908;Mallet;sim;sim
+2024;4114005;Mamborê;sim;sim
+2024;4114104;Mandaguaçu;sim;sim
+2024;4114203;Mandaguari;sim;sim
+2024;4114302;Mandirituba;sim;sim
+2024;4114351;Manfrinópolis;sim;sim
+2024;4114401;Mangueirinha;sim;sim
+2024;4114500;Manoel Ribas;sim;sim
+2024;4114609;Marechal Cândido Rondon;sim;sim
+2024;4114708;Maria Helena;sim;sim
+2024;4114807;Marialva;sim;sim
+2024;4114906;Marilândia do Sul;sim;sim
+2024;4115002;Marilena;sim;sim
+2024;4115101;Mariluz;sim;sim
+2024;4115200;Maringá;sim;sim
+2024;4115309;Mariópolis;sim;sim
+2024;4115358;Maripá;sim;sim
+2024;4115408;Marmeleiro;sim;sim
+2024;4115457;Marquinho;sim;sim
+2024;4115507;Marumbi;sim;sim
+2024;4115606;Matelândia;sim;sim
+2024;4115705;Matinhos;sim;sim
+2024;4115739;Mato Rico;sim;sim
+2024;4115754;Mauá da Serra;sim;sim
+2024;4115804;Medianeira;sim;sim
+2024;4115853;Mercedes;sim;sim
+2024;4115903;Mirador;não;sim
+2024;4116000;Miraselva;sim;sim
+2024;4116059;Missal;sim;sim
+2024;4116109;Moreira Sales;sim;sim
+2024;4116208;Morretes;sim;sim
+2024;4116307;Munhoz de Melo;sim;sim
+2024;4116406;Nossa Senhora das Graças;sim;sim
+2024;4116505;Nova Aliança do Ivaí;sim;sim
+2024;4116604;Nova América da Colina;sim;sim
+2024;4116703;Nova Aurora;sim;sim
+2024;4116802;Nova Cantu;sim;sim
+2024;4116901;Nova Esperança;sim;sim
+2024;4116950;Nova Esperança do Sudoeste;sim;sim
+2024;4117008;Nova Fátima;sim;sim
+2024;4117057;Nova Laranjeiras;sim;sim
+2024;4117107;Nova Londrina;sim;sim
+2024;4117206;Nova Olímpia;sim;sim
+2024;4117214;Nova Santa Bárbara;sim;sim
+2024;4117222;Nova Santa Rosa;sim;sim
+2024;4117255;Nova Prata do Iguaçu;sim;sim
+2024;4117271;Nova Tebas;sim;sim
+2024;4117297;Novo Itacolomi;sim;sim
+2024;4117305;Ortigueira;sim;sim
+2024;4117404;Ourizona;sim;sim
+2024;4117453;Ouro Verde do Oeste;sim;sim
+2024;4117503;Paiçandu;sim;sim
+2024;4117602;Palmas;sim;sim
+2024;4117701;Palmeira;sim;sim
+2024;4117800;Palmital;sim;sim
+2024;4117909;Palotina;sim;sim
+2024;4118006;Paraíso do Norte;sim;sim
+2024;4118105;Paranacity;sim;sim
+2024;4118204;Paranaguá;sim;sim
+2024;4118303;Paranapoema;sim;sim
+2024;4118402;Paranavaí;sim;sim
+2024;4118451;Pato Bragado;sim;sim
+2024;4118501;Pato Branco;sim;sim
+2024;4118600;Paula Freitas;sim;sim
+2024;4118709;Paulo Frontin;sim;sim
+2024;4118808;Peabiru;sim;não
+2024;4118857;Perobal;sim;sim
+2024;4118907;Pérola;sim;sim
+2024;4119004;Pérola d'Oeste;sim;sim
+2024;4119103;Piên;sim;sim
+2024;4119152;Pinhais;sim;sim
+2024;4119202;Pinhalão;sim;sim
+2024;4119251;Pinhal de São Bento;sim;sim
+2024;4119301;Pinhão;sim;sim
+2024;4119400;Piraí do Sul;sim;sim
+2024;4119509;Piraquara;sim;sim
+2024;4119608;Pitanga;sim;sim
+2024;4119657;Pitangueiras;sim;sim
+2024;4119707;Planaltina do Paraná;sim;sim
+2024;4119806;Planalto;sim;sim
+2024;4119905;Ponta Grossa;sim;sim
+2024;4119954;Pontal do Paraná;sim;sim
+2024;4120002;Porecatu;sim;sim
+2024;4120101;Porto Amazonas;sim;sim
+2024;4120150;Porto Barreiro;sim;sim
+2024;4120200;Porto Rico;sim;sim
+2024;4120309;Porto Vitória;sim;sim
+2024;4120333;Prado Ferreira;sim;sim
+2024;4120358;Pranchita;sim;sim
+2024;4120408;Presidente Castelo Branco;sim;sim
+2024;4120507;Primeiro de Maio;sim;sim
+2024;4120606;Prudentópolis;sim;sim
+2024;4120655;Quarto Centenário;sim;sim
+2024;4120705;Quatiguá;sim;sim
+2024;4120804;Quatro Barras;sim;sim
+2024;4120853;Quatro Pontes;sim;sim
+2024;4120903;Quedas do Iguaçu;sim;sim
+2024;4121000;Querência do Norte;sim;sim
+2024;4121109;Quinta do Sol;sim;sim
+2024;4121208;Quitandinha;sim;sim
+2024;4121257;Ramilândia;sim;sim
+2024;4121307;Rancho Alegre;sim;sim
+2024;4121356;Rancho Alegre D'Oeste;sim;sim
+2024;4121406;Realeza;sim;sim
+2024;4121505;Rebouças;sim;sim
+2024;4121604;Renascença;sim;sim
+2024;4121703;Reserva;sim;sim
+2024;4121752;Reserva do Iguaçu;sim;sim
+2024;4121802;Ribeirão Claro;sim;sim
+2024;4121901;Ribeirão do Pinhal;sim;sim
+2024;4122008;Rio Azul;sim;sim
+2024;4122107;Rio Bom;sim;sim
+2024;4122156;Rio Bonito do Iguaçu;sim;sim
+2024;4122172;Rio Branco do Ivaí;sim;sim
+2024;4122206;Rio Branco do Sul;sim;sim
+2024;4122305;Rio Negro;sim;sim
+2024;4122404;Rolândia;sim;sim
+2024;4122503;Roncador;sim;sim
+2024;4122602;Rondon;sim;sim
+2024;4122651;Rosário do Ivaí;sim;sim
+2024;4122701;Sabáudia;sim;sim
+2024;4122800;Salgado Filho;sim;sim
+2024;4122909;Salto do Itararé;sim;sim
+2024;4123006;Salto do Lontra;sim;sim
+2024;4123105;Santa Amélia;sim;sim
+2024;4123204;Santa Cecília do Pavão;sim;sim
+2024;4123303;Santa Cruz de Monte Castelo;sim;sim
+2024;4123402;Santa Fé;sim;sim
+2024;4123501;Santa Helena;sim;sim
+2024;4123600;Santa Inês;sim;sim
+2024;4123709;Santa Isabel do Ivaí;sim;sim
+2024;4123808;Santa Izabel do Oeste;sim;sim
+2024;4123824;Santa Lúcia;sim;sim
+2024;4123857;Santa Maria do Oeste;sim;sim
+2024;4123907;Santa Mariana;sim;sim
+2024;4123956;Santa Mônica;sim;sim
+2024;4124004;Santana do Itararé;sim;sim
+2024;4124020;Santa Tereza do Oeste;sim;sim
+2024;4124053;Santa Terezinha de Itaipu;sim;sim
+2024;4124103;Santo Antônio da Platina;sim;sim
+2024;4124202;Santo Antônio do Caiuá;sim;sim
+2024;4124301;Santo Antônio do Paraíso;sim;sim
+2024;4124400;Santo Antônio do Sudoeste;sim;sim
+2024;4124509;Santo Inácio;sim;sim
+2024;4124608;São Carlos do Ivaí;sim;sim
+2024;4124707;São Jerônimo da Serra;sim;sim
+2024;4124806;São João;sim;sim
+2024;4124905;São João do Caiuá;sim;sim
+2024;4125001;São João do Ivaí;sim;sim
+2024;4125100;São João do Triunfo;sim;sim
+2024;4125209;São Jorge d'Oeste;sim;sim
+2024;4125308;São Jorge do Ivaí;sim;sim
+2024;4125357;São Jorge do Patrocínio;sim;sim
+2024;4125407;São José da Boa Vista;sim;sim
+2024;4125456;São José das Palmeiras;sim;sim
+2024;4125506;São José dos Pinhais;sim;sim
+2024;4125555;São Manoel do Paraná;sim;sim
+2024;4125605;São Mateus do Sul;sim;sim
+2024;4125704;São Miguel do Iguaçu;sim;sim
+2024;4125753;São Pedro do Iguaçu;sim;sim
+2024;4125803;São Pedro do Ivaí;sim;sim
+2024;4125902;São Pedro do Paraná;sim;sim
+2024;4126009;São Sebastião da Amoreira;sim;sim
+2024;4126108;São Tomé;sim;sim
+2024;4126207;Sapopema;sim;sim
+2024;4126256;Sarandi;sim;sim
+2024;4126272;Saudade do Iguaçu;sim;sim
+2024;4126306;Sengés;sim;sim
+2024;4126355;Serranópolis do Iguaçu;sim;sim
+2024;4126405;Sertaneja;sim;sim
+2024;4126504;Sertanópolis;sim;sim
+2024;4126603;Siqueira Campos;sim;sim
+2024;4126652;Sulina;sim;sim
+2024;4126678;Tamarana;sim;sim
+2024;4126702;Tamboara;sim;sim
+2024;4126801;Tapejara;sim;sim
+2024;4126900;Tapira;sim;sim
+2024;4127007;Teixeira Soares;sim;sim
+2024;4127106;Telêmaco Borba;sim;sim
+2024;4127205;Terra Boa;sim;sim
+2024;4127304;Terra Rica;sim;sim
+2024;4127403;Terra Roxa;sim;sim
+2024;4127502;Tibagi;sim;sim
+2024;4127601;Tijucas do Sul;sim;sim
+2024;4127700;Toledo;sim;sim
+2024;4127809;Tomazina;sim;sim
+2024;4127858;Três Barras do Paraná;sim;sim
+2024;4127882;Tunas do Paraná;sim;sim
+2024;4127908;Tuneiras do Oeste;sim;sim
+2024;4127957;Tupãssi;sim;sim
+2024;4127965;Turvo;sim;sim
+2024;4128005;Ubiratã;sim;sim
+2024;4128104;Umuarama;sim;sim
+2024;4128203;União da Vitória;sim;sim
+2024;4128302;Uniflor;sim;sim
+2024;4128401;Uraí;sim;sim
+2024;4128500;Wenceslau Braz;sim;sim
+2024;4128534;Ventania;sim;sim
+2024;4128559;Vera Cruz do Oeste;sim;sim
+2024;4128609;Verê;sim;sim
+2024;4128625;Alto Paraíso;sim;sim
+2024;4128633;Doutor Ulysses;sim;sim
+2024;4128658;Virmond;sim;sim
+2024;4128708;Vitorino;sim;sim
+2024;4128807;Xambrê;sim;sim
+2025;4100103;Abatiá;sim;sim
+2025;4100202;Adrianópolis;sim;sim
+2025;4100301;Agudos do Sul;sim;sim
+2025;4100400;Almirante Tamandaré;sim;sim
+2025;4100459;Altamira do Paraná;sim;sim
+2025;4100509;Altônia;sim;sim
+2025;4100608;Alto Paraná;sim;sim
+2025;4100707;Alto Piquiri;sim;sim
+2025;4100806;Alvorada do Sul;não;sim
+2025;4100905;Amaporã;sim;sim
+2025;4101002;Ampére;sim;sim
+2025;4101051;Anahy;sim;sim
+2025;4101101;Andirá;sim;sim
+2025;4101150;Ângulo;sim;sim
+2025;4101200;Antonina;sim;sim
+2025;4101309;Antônio Olinto;sim;sim
+2025;4101408;Apucarana;sim;sim
+2025;4101507;Arapongas;sim;sim
+2025;4101606;Arapoti;sim;sim
+2025;4101655;Arapuã;sim;sim
+2025;4101705;Araruna;sim;sim
+2025;4101804;Araucária;sim;sim
+2025;4101853;Ariranha do Ivaí;sim;sim
+2025;4101903;Assaí;sim;sim
+2025;4102000;Assis Chateaubriand;sim;sim
+2025;4102109;Astorga;sim;sim
+2025;4102208;Atalaia;sim;sim
+2025;4102307;Balsa Nova;sim;sim
+2025;4102406;Bandeirantes;sim;sim
+2025;4102505;Barbosa Ferraz;sim;sim
+2025;4102604;Barracão;sim;sim
+2025;4102703;Barra do Jacaré;sim;sim
+2025;4102752;Bela Vista da Caroba;sim;sim
+2025;4102802;Bela Vista do Paraíso;sim;sim
+2025;4102901;Bituruna;sim;sim
+2025;4103008;Boa Esperança;sim;sim
+2025;4103024;Boa Esperança do Iguaçu;sim;sim
+2025;4103040;Boa Ventura de São Roque;sim;sim
+2025;4103057;Boa Vista da Aparecida;sim;sim
+2025;4103107;Bocaiúva do Sul;sim;sim
+2025;4103156;Bom Jesus do Sul;sim;sim
+2025;4103206;Bom Sucesso;sim;sim
+2025;4103222;Bom Sucesso do Sul;sim;sim
+2025;4103305;Borrazópolis;sim;sim
+2025;4103354;Braganey;sim;sim
+2025;4103370;Brasilândia do Sul;sim;sim
+2025;4103404;Cafeara;sim;sim
+2025;4103453;Cafelândia;sim;sim
+2025;4103479;Cafezal do Sul;sim;sim
+2025;4103503;Califórnia;sim;sim
+2025;4103602;Cambará;sim;sim
+2025;4103701;Cambé;sim;sim
+2025;4103800;Cambira;sim;sim
+2025;4103909;Campina da Lagoa;sim;sim
+2025;4103958;Campina do Simão;sim;sim
+2025;4104006;Campina Grande do Sul;sim;sim
+2025;4104055;Campo Bonito;sim;sim
+2025;4104105;Campo do Tenente;sim;sim
+2025;4104204;Campo Largo;sim;sim
+2025;4104253;Campo Magro;sim;sim
+2025;4104303;Campo Mourão;sim;sim
+2025;4104402;Cândido de Abreu;sim;sim
+2025;4104428;Candói;sim;sim
+2025;4104451;Cantagalo;sim;sim
+2025;4104501;Capanema;sim;sim
+2025;4104600;Capitão Leônidas Marques;sim;sim
+2025;4104659;Carambeí;sim;sim
+2025;4104709;Carlópolis;não;não
+2025;4104808;Cascavel;sim;sim
+2025;4104907;Castro;sim;sim
+2025;4105003;Catanduvas;sim;sim
+2025;4105102;Centenário do Sul;sim;sim
+2025;4105201;Cerro Azul;sim;sim
+2025;4105300;Céu Azul;sim;sim
+2025;4105409;Chopinzinho;sim;sim
+2025;4105508;Cianorte;sim;sim
+2025;4105607;Cidade Gaúcha;sim;sim
+2025;4105706;Clevelândia;sim;sim
+2025;4105805;Colombo;sim;sim
+2025;4105904;Colorado;sim;sim
+2025;4106001;Congonhinhas;sim;sim
+2025;4106100;Conselheiro Mairinck;sim;sim
+2025;4106209;Contenda;sim;sim
+2025;4106308;Corbélia;sim;sim
+2025;4106407;Cornélio Procópio;sim;sim
+2025;4106456;Coronel Domingos Soares;sim;sim
+2025;4106506;Coronel Vivida;sim;sim
+2025;4106555;Corumbataí do Sul;sim;sim
+2025;4106571;Cruzeiro do Iguaçu;sim;sim
+2025;4106605;Cruzeiro do Oeste;sim;sim
+2025;4106704;Cruzeiro do Sul;sim;sim
+2025;4106803;Cruz Machado;sim;sim
+2025;4106852;Cruzmaltina;sim;sim
+2025;4106902;Curitiba;sim;sim
+2025;4107009;Curiúva;sim;sim
+2025;4107108;Diamante do Norte;sim;sim
+2025;4107124;Diamante do Sul;sim;sim
+2025;4107157;Diamante D'Oeste;sim;sim
+2025;4107207;Dois Vizinhos;sim;sim
+2025;4107256;Douradina;sim;sim
+2025;4107306;Doutor Camargo;sim;sim
+2025;4107405;Enéas Marques;sim;sim
+2025;4107504;Engenheiro Beltrão;sim;sim
+2025;4107520;Esperança Nova;sim;sim
+2025;4107538;Entre Rios do Oeste;sim;sim
+2025;4107546;Espigão Alto do Iguaçu;sim;sim
+2025;4107553;Farol;sim;sim
+2025;4107603;Faxinal;sim;sim
+2025;4107652;Fazenda Rio Grande;sim;sim
+2025;4107702;Fênix;sim;sim
+2025;4107736;Fernandes Pinheiro;sim;sim
+2025;4107751;Figueira;sim;sim
+2025;4107801;Floraí;sim;sim
+2025;4107850;Flor da Serra do Sul;sim;sim
+2025;4107900;Floresta;sim;sim
+2025;4108007;Florestópolis;sim;sim
+2025;4108106;Flórida;sim;sim
+2025;4108205;Formosa do Oeste;sim;sim
+2025;4108304;Foz do Iguaçu;sim;sim
+2025;4108320;Francisco Alves;sim;sim
+2025;4108403;Francisco Beltrão;sim;sim
+2025;4108452;Foz do Jordão;sim;sim
+2025;4108502;General Carneiro;sim;sim
+2025;4108551;Godoy Moreira;sim;sim
+2025;4108601;Goioerê;sim;sim
+2025;4108650;Goioxim;sim;sim
+2025;4108700;Grandes Rios;sim;sim
+2025;4108809;Guaíra;sim;sim
+2025;4108908;Guairaçá;não;não
+2025;4108957;Guamiranga;sim;sim
+2025;4109005;Guapirama;sim;sim
+2025;4109104;Guaporema;sim;sim
+2025;4109203;Guaraci;sim;sim
+2025;4109302;Guaraniaçu;sim;sim
+2025;4109401;Guarapuava;sim;sim
+2025;4109500;Guaraqueçaba;sim;sim
+2025;4109609;Guaratuba;sim;sim
+2025;4109658;Honório Serpa;sim;sim
+2025;4109708;Ibaiti;sim;sim
+2025;4109757;Ibema;sim;sim
+2025;4109807;Ibiporã;sim;sim
+2025;4109906;Icaraíma;sim;sim
+2025;4110003;Iguaraçu;sim;sim
+2025;4110052;Iguatu;sim;sim
+2025;4110078;Imbaú;não;sim
+2025;4110102;Imbituva;sim;sim
+2025;4110201;Inácio Martins;sim;sim
+2025;4110300;Inajá;sim;sim
+2025;4110409;Indianópolis;sim;sim
+2025;4110508;Ipiranga;sim;sim
+2025;4110607;Iporã;sim;sim
+2025;4110656;Iracema do Oeste;sim;sim
+2025;4110706;Irati;sim;sim
+2025;4110805;Iretama;sim;sim
+2025;4110904;Itaguajé;sim;sim
+2025;4110953;Itaipulândia;sim;sim
+2025;4111001;Itambaracá;sim;sim
+2025;4111100;Itambé;sim;sim
+2025;4111209;Itapejara d'Oeste;sim;sim
+2025;4111258;Itaperuçu;sim;sim
+2025;4111308;Itaúna do Sul;sim;sim
+2025;4111407;Ivaí;sim;sim
+2025;4111506;Ivaiporã;sim;sim
+2025;4111555;Ivaté;sim;sim
+2025;4111605;Ivatuba;sim;sim
+2025;4111704;Jaboti;sim;sim
+2025;4111803;Jacarezinho;sim;sim
+2025;4111902;Jaguapitã;sim;sim
+2025;4112009;Jaguariaíva;sim;sim
+2025;4112108;Jandaia do Sul;sim;sim
+2025;4112207;Janiópolis;sim;sim
+2025;4112306;Japira;sim;sim
+2025;4112405;Japurá;sim;sim
+2025;4112504;Jardim Alegre;sim;sim
+2025;4112603;Jardim Olinda;sim;sim
+2025;4112702;Jataizinho;sim;sim
+2025;4112751;Jesuítas;sim;sim
+2025;4112801;Joaquim Távora;sim;sim
+2025;4112900;Jundiaí do Sul;sim;sim
+2025;4112959;Juranda;sim;sim
+2025;4113007;Jussara;sim;sim
+2025;4113106;Kaloré;sim;sim
+2025;4113205;Lapa;sim;sim
+2025;4113254;Laranjal;sim;sim
+2025;4113304;Laranjeiras do Sul;sim;sim
+2025;4113403;Leópolis;sim;sim
+2025;4113429;Lidianópolis;sim;sim
+2025;4113452;Lindoeste;sim;sim
+2025;4113502;Loanda;sim;sim
+2025;4113601;Lobato;sim;sim
+2025;4113700;Londrina;sim;sim
+2025;4113734;Luiziana;sim;sim
+2025;4113759;Lunardelli;sim;sim
+2025;4113809;Lupionópolis;não;sim
+2025;4113908;Mallet;sim;sim
+2025;4114005;Mamborê;sim;sim
+2025;4114104;Mandaguaçu;sim;sim
+2025;4114203;Mandaguari;sim;sim
+2025;4114302;Mandirituba;sim;sim
+2025;4114351;Manfrinópolis;sim;sim
+2025;4114401;Mangueirinha;sim;sim
+2025;4114500;Manoel Ribas;não;não
+2025;4114609;Marechal Cândido Rondon;sim;sim
+2025;4114708;Maria Helena;sim;sim
+2025;4114807;Marialva;sim;sim
+2025;4114906;Marilândia do Sul;sim;sim
+2025;4115002;Marilena;sim;sim
+2025;4115101;Mariluz;sim;sim
+2025;4115200;Maringá;sim;sim
+2025;4115309;Mariópolis;sim;sim
+2025;4115358;Maripá;sim;sim
+2025;4115408;Marmeleiro;sim;sim
+2025;4115457;Marquinho;sim;sim
+2025;4115507;Marumbi;sim;sim
+2025;4115606;Matelândia;sim;sim
+2025;4115705;Matinhos;sim;sim
+2025;4115739;Mato Rico;sim;sim
+2025;4115754;Mauá da Serra;sim;sim
+2025;4115804;Medianeira;sim;sim
+2025;4115853;Mercedes;sim;sim
+2025;4115903;Mirador;não;não
+2025;4116000;Miraselva;sim;sim
+2025;4116059;Missal;sim;sim
+2025;4116109;Moreira Sales;sim;sim
+2025;4116208;Morretes;sim;sim
+2025;4116307;Munhoz de Melo;sim;sim
+2025;4116406;Nossa Senhora das Graças;sim;sim
+2025;4116505;Nova Aliança do Ivaí;sim;sim
+2025;4116604;Nova América da Colina;sim;sim
+2025;4116703;Nova Aurora;sim;sim
+2025;4116802;Nova Cantu;sim;sim
+2025;4116901;Nova Esperança;sim;sim
+2025;4116950;Nova Esperança do Sudoeste;sim;sim
+2025;4117008;Nova Fátima;sim;sim
+2025;4117057;Nova Laranjeiras;sim;sim
+2025;4117107;Nova Londrina;sim;sim
+2025;4117206;Nova Olímpia;sim;sim
+2025;4117214;Nova Santa Bárbara;sim;sim
+2025;4117222;Nova Santa Rosa;sim;sim
+2025;4117255;Nova Prata do Iguaçu;sim;sim
+2025;4117271;Nova Tebas;sim;sim
+2025;4117297;Novo Itacolomi;sim;não
+2025;4117305;Ortigueira;sim;sim
+2025;4117404;Ourizona;sim;sim
+2025;4117453;Ouro Verde do Oeste;sim;sim
+2025;4117503;Paiçandu;sim;sim
+2025;4117602;Palmas;sim;sim
+2025;4117701;Palmeira;sim;sim
+2025;4117800;Palmital;sim;sim
+2025;4117909;Palotina;sim;sim
+2025;4118006;Paraíso do Norte;sim;sim
+2025;4118105;Paranacity;sim;sim
+2025;4118204;Paranaguá;sim;sim
+2025;4118303;Paranapoema;sim;sim
+2025;4118402;Paranavaí;sim;sim
+2025;4118451;Pato Bragado;sim;sim
+2025;4118501;Pato Branco;sim;sim
+2025;4118600;Paula Freitas;sim;sim
+2025;4118709;Paulo Frontin;sim;sim
+2025;4118808;Peabiru;não;não
+2025;4118857;Perobal;sim;sim
+2025;4118907;Pérola;sim;sim
+2025;4119004;Pérola d'Oeste;sim;sim
+2025;4119103;Piên;não;sim
+2025;4119152;Pinhais;sim;sim
+2025;4119202;Pinhalão;sim;sim
+2025;4119251;Pinhal de São Bento;sim;sim
+2025;4119301;Pinhão;não;sim
+2025;4119400;Piraí do Sul;sim;sim
+2025;4119509;Piraquara;sim;sim
+2025;4119608;Pitanga;sim;sim
+2025;4119657;Pitangueiras;sim;sim
+2025;4119707;Planaltina do Paraná;sim;sim
+2025;4119806;Planalto;sim;sim
+2025;4119905;Ponta Grossa;sim;sim
+2025;4119954;Pontal do Paraná;sim;sim
+2025;4120002;Porecatu;sim;sim
+2025;4120101;Porto Amazonas;sim;sim
+2025;4120150;Porto Barreiro;sim;sim
+2025;4120200;Porto Rico;sim;sim
+2025;4120309;Porto Vitória;sim;sim
+2025;4120333;Prado Ferreira;sim;sim
+2025;4120358;Pranchita;sim;sim
+2025;4120408;Presidente Castelo Branco;sim;sim
+2025;4120507;Primeiro de Maio;sim;sim
+2025;4120606;Prudentópolis;sim;sim
+2025;4120655;Quarto Centenário;sim;sim
+2025;4120705;Quatiguá;sim;sim
+2025;4120804;Quatro Barras;sim;sim
+2025;4120853;Quatro Pontes;sim;sim
+2025;4120903;Quedas do Iguaçu;sim;sim
+2025;4121000;Querência do Norte;sim;sim
+2025;4121109;Quinta do Sol;sim;sim
+2025;4121208;Quitandinha;sim;sim
+2025;4121257;Ramilândia;sim;sim
+2025;4121307;Rancho Alegre;sim;sim
+2025;4121356;Rancho Alegre D'Oeste;sim;sim
+2025;4121406;Realeza;sim;sim
+2025;4121505;Rebouças;sim;sim
+2025;4121604;Renascença;sim;sim
+2025;4121703;Reserva;sim;sim
+2025;4121752;Reserva do Iguaçu;sim;sim
+2025;4121802;Ribeirão Claro;sim;sim
+2025;4121901;Ribeirão do Pinhal;não;não
+2025;4122008;Rio Azul;sim;sim
+2025;4122107;Rio Bom;sim;sim
+2025;4122156;Rio Bonito do Iguaçu;sim;sim
+2025;4122172;Rio Branco do Ivaí;sim;sim
+2025;4122206;Rio Branco do Sul;sim;sim
+2025;4122305;Rio Negro;sim;sim
+2025;4122404;Rolândia;sim;sim
+2025;4122503;Roncador;sim;sim
+2025;4122602;Rondon;sim;sim
+2025;4122651;Rosário do Ivaí;sim;sim
+2025;4122701;Sabáudia;sim;sim
+2025;4122800;Salgado Filho;sim;sim
+2025;4122909;Salto do Itararé;sim;sim
+2025;4123006;Salto do Lontra;sim;sim
+2025;4123105;Santa Amélia;sim;sim
+2025;4123204;Santa Cecília do Pavão;sim;sim
+2025;4123303;Santa Cruz de Monte Castelo;sim;sim
+2025;4123402;Santa Fé;sim;sim
+2025;4123501;Santa Helena;sim;sim
+2025;4123600;Santa Inês;sim;sim
+2025;4123709;Santa Isabel do Ivaí;sim;sim
+2025;4123808;Santa Izabel do Oeste;sim;sim
+2025;4123824;Santa Lúcia;sim;sim
+2025;4123857;Santa Maria do Oeste;sim;sim
+2025;4123907;Santa Mariana;sim;sim
+2025;4123956;Santa Mônica;sim;sim
+2025;4124004;Santana do Itararé;sim;sim
+2025;4124020;Santa Tereza do Oeste;sim;sim
+2025;4124053;Santa Terezinha de Itaipu;sim;sim
+2025;4124103;Santo Antônio da Platina;sim;sim
+2025;4124202;Santo Antônio do Caiuá;sim;sim
+2025;4124301;Santo Antônio do Paraíso;sim;sim
+2025;4124400;Santo Antônio do Sudoeste;sim;sim
+2025;4124509;Santo Inácio;sim;sim
+2025;4124608;São Carlos do Ivaí;sim;sim
+2025;4124707;São Jerônimo da Serra;sim;sim
+2025;4124806;São João;sim;sim
+2025;4124905;São João do Caiuá;sim;sim
+2025;4125001;São João do Ivaí;sim;sim
+2025;4125100;São João do Triunfo;sim;sim
+2025;4125209;São Jorge d'Oeste;sim;sim
+2025;4125308;São Jorge do Ivaí;sim;sim
+2025;4125357;São Jorge do Patrocínio;sim;sim
+2025;4125407;São José da Boa Vista;sim;sim
+2025;4125456;São José das Palmeiras;sim;sim
+2025;4125506;São José dos Pinhais;sim;sim
+2025;4125555;São Manoel do Paraná;sim;sim
+2025;4125605;São Mateus do Sul;sim;sim
+2025;4125704;São Miguel do Iguaçu;sim;sim
+2025;4125753;São Pedro do Iguaçu;sim;sim
+2025;4125803;São Pedro do Ivaí;sim;sim
+2025;4125902;São Pedro do Paraná;sim;sim
+2025;4126009;São Sebastião da Amoreira;sim;sim
+2025;4126108;São Tomé;sim;sim
+2025;4126207;Sapopema;sim;sim
+2025;4126256;Sarandi;sim;sim
+2025;4126272;Saudade do Iguaçu;sim;sim
+2025;4126306;Sengés;sim;sim
+2025;4126355;Serranópolis do Iguaçu;sim;sim
+2025;4126405;Sertaneja;sim;sim
+2025;4126504;Sertanópolis;sim;sim
+2025;4126603;Siqueira Campos;sim;sim
+2025;4126652;Sulina;sim;sim
+2025;4126678;Tamarana;sim;sim
+2025;4126702;Tamboara;sim;sim
+2025;4126801;Tapejara;sim;sim
+2025;4126900;Tapira;sim;sim
+2025;4127007;Teixeira Soares;sim;sim
+2025;4127106;Telêmaco Borba;sim;sim
+2025;4127205;Terra Boa;sim;sim
+2025;4127304;Terra Rica;sim;sim
+2025;4127403;Terra Roxa;sim;sim
+2025;4127502;Tibagi;sim;sim
+2025;4127601;Tijucas do Sul;sim;sim
+2025;4127700;Toledo;sim;sim
+2025;4127809;Tomazina;sim;sim
+2025;4127858;Três Barras do Paraná;sim;sim
+2025;4127882;Tunas do Paraná;sim;sim
+2025;4127908;Tuneiras do Oeste;sim;sim
+2025;4127957;Tupãssi;sim;sim
+2025;4127965;Turvo;sim;sim
+2025;4128005;Ubiratã;sim;sim
+2025;4128104;Umuarama;sim;sim
+2025;4128203;União da Vitória;sim;sim
+2025;4128302;Uniflor;sim;sim
+2025;4128401;Uraí;sim;sim
+2025;4128500;Wenceslau Braz;sim;sim
+2025;4128534;Ventania;sim;sim
+2025;4128559;Vera Cruz do Oeste;sim;sim
+2025;4128609;Verê;sim;sim
+2025;4128625;Alto Paraíso;sim;sim
+2025;4128633;Doutor Ulysses;sim;sim
+2025;4128658;Virmond;sim;sim
+2025;4128708;Vitorino;sim;sim
+2025;4128807;Xambrê;sim;sim

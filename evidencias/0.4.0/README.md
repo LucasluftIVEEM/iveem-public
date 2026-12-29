@@ -1,5 +1,7 @@
 # IVEEM 0.4.0 · Evidências da versão pública
 
+> **Atualização de 29/12/2026.** Consulte o [suplemento da Marie e da atualização das bases](2026-12-29/README.md), os [358 pareceres](2026-12-29/03-marie/03-matriz.csv) e a [cobertura fiscal por município](2026-12-29/08-bases/cobertura-municipal.csv).
+
 > **Atualização de 28/12/2026.** A ordem histórica das microrregiões reproduziu os seis valores-p da Tabela 11. Leia o [suplemento com as três publicações](2026-12-28/README.md), o [PDF atualizado](2026-12-28/01-reproducao/relatorio-rev1.pdf) e os registros de testes. Os arquivos abaixo preservam a edição de 27/12.
 
 Data de execução e conferência — 27 de dezembro de 2026. Commit 32f16314c53208163cfca64bee43fa539f299c34. Série original 2026.12.22-r13-recup.1.

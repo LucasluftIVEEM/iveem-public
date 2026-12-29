@@ -1,0 +1,108 @@
+{
+  "implantacao_e_testes": [
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-29T10:33:58Z",
+      "event": "push",
+      "head_sha": "8d4ec9ce9b5fdb84527a6a67c5d0ffc73822e6a8",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52502017758",
+      "id": 52502017758,
+      "name": "IndexNow — atualização do portal",
+      "status": "completed",
+      "updated_at": "2026-12-29T10:34:43Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-29T10:33:58Z",
+      "event": "push",
+      "head_sha": "8d4ec9ce9b5fdb84527a6a67c5d0ffc73822e6a8",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52502017572",
+      "id": 52502017572,
+      "name": "Marie — testes de internacionalização local",
+      "status": "completed",
+      "updated_at": "2026-12-29T10:35:01Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-29T10:33:58Z",
+      "event": "push",
+      "head_sha": "8d4ec9ce9b5fdb84527a6a67c5d0ffc73822e6a8",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52502017694",
+      "id": 52502017694,
+      "name": "QA integral do caderno e da Marie",
+      "status": "completed",
+      "updated_at": "2026-12-29T10:35:21Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-29T10:33:58Z",
+      "event": "push",
+      "head_sha": "8d4ec9ce9b5fdb84527a6a67c5d0ffc73822e6a8",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52502017570",
+      "id": 52502017570,
+      "name": "QA dos estudos e modelos",
+      "status": "completed",
+      "updated_at": "2026-12-29T10:35:11Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-29T10:33:58Z",
+      "event": "push",
+      "head_sha": "8d4ec9ce9b5fdb84527a6a67c5d0ffc73822e6a8",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52502017584",
+      "id": 52502017584,
+      "name": "QA científico e navegador",
+      "status": "completed",
+      "updated_at": "2026-12-29T10:38:08Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-29T10:33:58Z",
+      "event": "push",
+      "head_sha": "8d4ec9ce9b5fdb84527a6a67c5d0ffc73822e6a8",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52502017742",
+      "id": 52502017742,
+      "name": "QA do portal multipágina",
+      "status": "completed",
+      "updated_at": "2026-12-29T10:38:55Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-29T10:33:57Z",
+      "event": "dynamic",
+      "head_sha": "8d4ec9ce9b5fdb84527a6a67c5d0ffc73822e6a8",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52502015253",
+      "id": 52502015253,
+      "name": "pages build and deployment",
+      "status": "completed",
+      "updated_at": "2026-12-29T10:34:37Z"
+    }
+  ],
+  "coleta_inicial": {
+    "conclusion": "success",
+    "created_at": "2026-12-29T01:21:13Z",
+    "event": "workflow_dispatch",
+    "head_sha": "5805e2ae440e0ed2f3cbfb24154832a2bc2de543",
+    "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52424401506",
+    "id": 52424401506,
+    "name": "Atualização anual das bases do IVEEM",
+    "status": "completed",
+    "updated_at": "2026-12-29T01:59:18Z"
+  },
+  "etapas_da_coleta": [
+    {
+      "completed_at": "2026-12-29T01:59:07Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52424401506/job/162168156002",
+      "name": "coletar",
+      "started_at": "2026-12-29T01:21:17Z"
+    },
+    {
+      "completed_at": "2026-12-29T01:59:17Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52424401506/job/162184931570",
+      "name": "registrar",
+      "started_at": "2026-12-29T01:59:10Z"
+    }
+  ]
+}

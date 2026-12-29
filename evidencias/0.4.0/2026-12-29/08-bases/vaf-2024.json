@@ -1,0 +1,31 @@
+{
+  "ano_base": 2024,
+  "fonte": "SEFA-PR · IPM definitivo",
+  "comparacao": "duas capturas do relatório oficial, ambas processadas na área local",
+  "capturas": [
+    {
+      "coleta_utc": "2026-12-29T01:11:49+00:00",
+      "bytes": 863348,
+      "municipios": 399,
+      "sha256_valores": "30c71ea9ddda4effe32d812f7b93b5bf9d7827d26c821feec7ee16ceaec04c88",
+      "edicao": "definitivo",
+      "sha256": "fb400315142a6ee3ee5d04fed16861562df546a70174651f026c6d452c537349"
+    },
+    {
+      "coleta_utc": "2026-12-29T10:28:59+00:00",
+      "bytes": 863348,
+      "municipios": 399,
+      "sha256_valores": "30c71ea9ddda4effe32d812f7b93b5bf9d7827d26c821feec7ee16ceaec04c88",
+      "edicao": "definitivo",
+      "sha256": "a197e79a1776500c37933205e6869b3d6980817913f32c0ef770039e69d7ba2a"
+    }
+  ],
+  "linhas_html_distintas": 1,
+  "campo_distinto": "data e hora de emissão",
+  "municipios_conferidos": 399,
+  "valores_divergentes": 0,
+  "regra": "Código IBGE de sete dígitos, ponto e vírgula, VAF inteiro em reais e LF, ordenação por código, ASCII.",
+  "execucao_github": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52424401506",
+  "relatorio_da_execucao": "https://github.com/LucasluftIVEEM/iveem-public/blob/b96e9122c1523050e142abcb19dfe44054b60e6e/verificacao/fontes.json",
+  "limite": "A primeira execução no GitHub registrou o hash do HTML e a cobertura de 399 municípios. O arquivo bruto do executor não foi preservado. A comparação dos valores se refere às duas coletas locais."
+}
