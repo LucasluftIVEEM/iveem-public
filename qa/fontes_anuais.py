@@ -256,7 +256,7 @@ def baixar_rais(folder, year):
     # Apenas dados públicos não identificados, Sul ou PR, canal indicado pelo MTE.
     exe = shutil.which("7zz") or shutil.which("7z")
     validar(exe, "7-Zip ausente")
-    with ftplib.FTP(RAIS, timeout=95) as ftp:
+    with ftplib.FTP(RAIS, timeout=95, encoding="latin-1") as ftp:
         ftp.login()
         ftp.cwd(f"/pdet/microdados/RAIS/{year}")
         files = {Path(f).name.upper(): Path(f).name for f in ftp.nlst()}

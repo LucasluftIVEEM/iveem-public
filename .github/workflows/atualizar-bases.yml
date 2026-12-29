@@ -42,7 +42,7 @@ jobs:
           for ano in range(ULTIMO+1, datetime.date.today().year):
               etapa = 'conexao'
               try:
-                  with ftplib.FTP(RAIS, timeout=50) as ftp:
+                  with ftplib.FTP(RAIS, timeout=50, encoding="latin-1") as ftp:
                       ftp.login()
                       etapa = 'pasta'
                       ftp.cwd(f'/pdet/microdados/RAIS/{ano}')
