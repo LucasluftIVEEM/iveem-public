@@ -184,7 +184,7 @@ def header(s):
     return re.sub("[^A-Z0-9]", "", key)
 
 
-def extrair_rais(stream):
+def extrair_rais(stream, *, controle=None):
     # A saída em modo texto do 7-Zip nunca é extraída para caminhos do arquivo.
     first = stream.readline()
     try:
@@ -211,6 +211,13 @@ def extrair_rais(stream):
         }
     )
     cnae = index({"CNAE20CLASSE"} if "CNAE20CLASSE" in keys else {"CNAE20SUBCLASSE"})
+    # O MTE segrega os vínculos abandonados do estoque principal.
+    # Não presumir que o indicador ausente significa zero.
+    col_abandono = {"INDVINCULOABANDONADO", "VINCULOABANDONADO"}
+    abandono = index(col_abandono) if set(keys) & col_abandono else None
+    if controle is not None:
+        validar(abandono is not None, "indicador de abandono ausente")
+        controle.update(ativos_antes=0, abandonados=0)
     # A RAIS pode trazer classe e subclasse, dando preferência à classe.
     largura = 5 if keys[cnae] == "CNAE20CLASSE" else 7
     jobs = {c: Counter() for c in CODES}
@@ -230,6 +237,15 @@ def extrair_rais(stream):
             continue
         c = COD6.get(city)
         validar(c is not None, "município desconhecido")
+        if controle is not None:
+            controle["ativos_antes"] += 1
+        if abandono is not None:
+            flag = cols[abandono].strip()
+            validar(flag in ("0", "1"), "indicador de abandono inválido")
+            if flag == "1":
+                if controle is not None:
+                    controle["abandonados"] += 1
+                continue
         raw = cols[cnae].strip()
         validar(
             raw.isascii() and raw.isdigit() and len(raw) in (largura - 1, largura),
@@ -326,12 +342,18 @@ def baixar_rais(folder, year):
         stdin=subprocess.DEVNULL,
     ) as proc:
         try:
-            dados = extrair_rais(proc.stdout)
+            controle = {}
+            dados = extrair_rais(proc.stdout, controle=controle)
         except Exception:
             proc.kill()
             raise
         validar(proc.wait() == 0, "arquivo RAIS inválido")
-    return dados, dict(sha256=sha(p), edicao="mte_ftp")
+    estoque = sum(sum(v.values()) for v in dados.values())
+    validar(
+        estoque == controle["ativos_antes"] - controle["abandonados"],
+        "balanço de vínculos",
+    )
+    return dados, dict(sha256=sha(p), edicao="mte_ftp", estoque=estoque, **controle)
 
 
 def rais(folder, year):

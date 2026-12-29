@@ -109,6 +109,22 @@ class Atualizacao(unittest.TestCase):
             self.assertEqual(jobs["4100103"], {1: 1})
             self.assertEqual(sum(sum(v.values()) for v in jobs.values()), 1)
 
+    def test_estoque_principal(self):
+        exemplo = (
+            '"Município - Código","Ind Vínculo Ativo 31/12 - Código","CNAE 2.0 Classe - Código","Ind Vínculo Abandonado - Código"\n'
+            "410010,1,01113,0\n410010,1,01113,1\n410010,0,01113,0\n420010,1,01113,0\n"
+        )
+        controle = {}
+        jobs = fontes.extrair_rais(io.BytesIO(exemplo.encode()), controle=controle)
+        self.assertEqual(jobs["4100103"], {1: 1})
+        self.assertEqual(controle, dict(ativos_antes=2, abandonados=1))
+        for bad in [
+            exemplo.replace("Abandonado", "Outro"),
+            exemplo.replace("1113,1", "1113,9"),
+        ]:
+            with self.assertRaises(ValueError):
+                fontes.extrair_rais(io.BytesIO(bad.encode()), controle={})
+
     def test_rais_duplicada(self):
         header = "ano;codigo_ibge_7d;divisao_cnae;vinculos_ativos\n"
         (self.tmp / "rais.csv").write_text(header + "2024;4100103;11;80\n" * 2)
@@ -309,6 +325,40 @@ class Atualizacao(unittest.TestCase):
         ]:
             with self.assertRaises(ValueError):
                 montar(**caso)
+
+    def test_faixas_mte(self):
+        original = bytes(range(247)) * 1803
+        p = self.tmp / "teste"
+        p.write_bytes(bytes(len(original)))
+        with patch.object(fontes.ftplib, "FTP") as ftp:
+            mock = ftp.return_value.__enter__.return_value
+            mock.size.return_value = len(original)
+            sock = mock.transfercmd.return_value.__enter__.return_value
+            for i in (1, 0, 2):
+                f = io.BytesIO(original[i * len(original) // 3 :])
+                sock.recv.side_effect = f.read
+                fontes.trecho_mte(p, 2024, "teste", len(original), i)
+                mock.transfercmd.assert_called_with(
+                    "RETR teste", rest=i * len(original) // 3 or None
+                )
+            self.assertEqual(p.read_bytes(), original)
+            sock.recv.side_effect = lambda n: b""
+            with self.assertRaisesRegex(ValueError, "truncada"):
+                fontes.trecho_mte(p, 2024, "teste", len(original), 2)
+            mock.size.return_value = len(original) - 1
+            with self.assertRaisesRegex(ValueError, "mudou"):
+                fontes.trecho_mte(p, 2024, "teste", len(original), 2)
+
+    def test_ensaio_nega_dca_sem_conferencia(self):
+        dados = entradas()
+        del dados["FINBRA/Siconfi"]
+        status = {"FINBRA/Siconfi": dict(motivo="cobertura", falhas=1, sha256="0" * 64)}
+        self.assertIsNone(proc.testar_parcial(self.tmp, 2024, dados, status))
+        status["FINBRA/Siconfi"]["falhas"] = 0
+        (self.tmp / "conferencia-fiscal.json").write_text("[]")
+        with self.assertRaisesRegex(ValueError, "alterada"):
+            proc.testar_parcial(self.tmp, 2024, dados, status)
+        self.assertFalse((self.tmp / "teste-parcial.json").exists())
 
     def test_ftp_acentos(self):
         with patch.object(fontes.shutil, "which", return_value="7zz"), patch.object(
