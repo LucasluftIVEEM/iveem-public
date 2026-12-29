@@ -62,6 +62,36 @@ with sync_playwright() as p:
     page.locator("#latest").click()
     expect(page.locator("#status")).to_contain_text("salvo")
     expect(page.locator("#reports article")).to_have_count(len(dados["anos"]))
+    page.unroute("https://raw.githubusercontent.com/**")
+
+    def receive(route):
+        route.fulfill(json=amostra, headers={"Access-Control-Allow-Origin": "*"})
+
+    amostra = json.loads(json.dumps(dados))
+    fiscal = amostra["anos"][0]["fontes"]["FINBRA/Siconfi"]
+    for k in ("lacunas_dca", "lacunas_rreo"):
+        fiscal.pop(k)
+    page.route("https://raw.githubusercontent.com/**", receive)
+    page.locator("#latest").click()
+    expect(page.locator("#status")).to_contain_text("GitHub ·")
+    expect(page.locator("#reports article").first).to_contain_text("Guairaçá")
+    page.locator("#latest").click()
+    expect(page.locator("#status")).to_contain_text("IVEEM ·")
+    fiscal["sha256"] = "0" * 64
+    page.locator("#latest").click()
+    expect(page.locator("#status")).to_contain_text("GitHub ·")
+    expect(page.locator("#reports article").first.locator("details")).to_have_count(0)
+    page.route("**/verificacao/fontes.json", lambda route: route.fulfill(json={}))
+    page.goto(url + "/verificacao/?test=fonte#M044", wait_until="networkidle")
+    expect(page.locator("#entry-M044[open]")).to_be_visible()
+    page.locator("#tabData").click()
+    expect(page.locator("#problem")).to_be_visible()
+    page.unroute("**/verificacao/fontes.json")
+    page.route("**/verificacao/marie.json", lambda route: route.abort())
+    page.goto(url + "/verificacao/?test=marie#fontes", wait_until="networkidle")
+    expect(page.locator("#reports article")).to_have_count(len(dados["anos"]))
+    page.locator("#tabMarie").click()
+    expect(page.locator("#problem")).to_be_visible()
     assert not errors, errors
     b.close()
-print("Busca, 4 correções, página, link direto e contingência aprovados.")
+print("Busca, 4 correções, página, link direto e contingência de cada seção aprovados.")

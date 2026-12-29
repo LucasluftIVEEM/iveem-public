@@ -33,6 +33,14 @@ O MTE disponibilizou as duas planilhas de síntese, identificadas por SHA-256. O
 
 O [teste retrospectivo](retrospectiva.json) reconstituiu 2023 para os 399 municípios usando insumos históricos de referência. O erro máximo no IVEEM foi de 3,33 × 10⁻¹⁶. O teste exercita o processamento dos agregados, os cálculos e o confronto com a referência. Os controles de falhas e de extensão sintética em pasta temporária são separados desse ensaio real.
 
+## 29 de dezembro · Rechecagem das fontes
+
+A [execução no GitHub](https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52424401506) terminou nas duas etapas. A [saída preservada](https://github.com/LucasluftIVEEM/iveem-public/blob/b96e9122c1523050e142abcb19dfe44054b60e6e/verificacao/fontes.json) confirma as contagens de cobertura. Os hashes fiscais, do Comex Stat e do BCB coincidiram nos dois anos. A primeira execução registrou a RAIS como pendente. Na coleta local, o FTP não respondeu e as planilhas gerais não ofereciam o recorte necessário.
+
+O HTML do VAF de 2024 traz a hora de emissão. A primeira coleta automática só registrou o hash do arquivo, portanto a igualdade dos valores daquela execução não pode ser comprovada a partir dele. Em [duas coletas locais](vaf-2024.json), a única linha diferente foi a da data e hora. Os 399 valores municipais coincidiram. A partir desta revisão preservamos tanto o hash do arquivo quanto o dos valores ordenados por código. O teste adicional varia separadamente a emissão, a ordem e uma observação. Os 12 testes locais da atualização passaram.
+
+No painel, o visitante pode alternar entre o relatório do site e o do GitHub. Quando o relatório anterior à inclusão das listas por município não traz os códigos, a página só usa a lista do site se a conferência fiscal tiver o mesmo SHA-256. A tradução nativa do catálogo continua imediata. Quando o modelo opcional do navegador exige download, a instalação pode ser iniciada pelo botão de tradução no dispositivo.
+
 ## Como conferir
 
 Os [testes e suas contagens](testes.json) acompanham os arquivos. Para a interface, iniciar um servidor local na raiz com `python -m http.server 8765 --bind 127.0.0.1`. Usar Python 3.12 com lxml, Playwright e Chromium, além de Node.js. Os demais requisitos e o acesso controlado aos insumos estão no procedimento de atualização.

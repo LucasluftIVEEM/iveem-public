@@ -127,6 +127,27 @@ class Atualizacao(unittest.TestCase):
         self.assertIsNone(v)
         self.assertEqual(meta["motivo"], "sem_definitivo")
 
+    def test_vaf_emissao(self):
+        p = self.tmp / "vaf.html"
+        valores = {c: i + 1 for i, c in enumerate(fontes.CODES)}
+
+        def extracao(hora, amostra):
+            p.write_text("<html>Definitivo " + hora + "</html>")
+            with patch.object(fontes, "vaf", return_value=amostra):
+                return fontes.sefa(self.tmp, 2024)[1]
+
+        inicio = extracao("08:30", valores)
+        fim = extracao("08:31", dict(reversed(list(valores.items()))))
+        self.assertNotEqual(inicio["sha256"], fim["sha256"])
+        self.assertEqual(inicio["sha256_valores"], fim["sha256_valores"])
+        valores[fontes.CODES[23]] += 1
+        self.assertNotEqual(
+            inicio["sha256_valores"], extracao("08:32", valores)["sha256_valores"]
+        )
+        valores.pop(fontes.CODES[0])
+        with self.assertRaises(ValueError):
+            fontes.assinatura_vaf(valores)
+
     def test_comex(self):
         def fetch(cache, k, query=None):
             if k == "city":

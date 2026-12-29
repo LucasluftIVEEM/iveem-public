@@ -23,7 +23,7 @@ function renderText(){
  document.title=text("title")+" · IVEEM Paraná";
 }
 const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
-let catalog,report,items=[],page=0,external=false,busy=false;
+let catalog,report,snapshot,items=[],page=0,external=false,busy=false;
 const perPage=10;
 function localize(){
  items=Object.entries(catalog.itens).map(([id,r])=>{
@@ -90,6 +90,7 @@ function describe(name,s){
  return text(["conexao","sem_arquivo","sem_definitivo"].includes(s.motivo)?s.motivo:"validacao");
 }
 function updates(){
+ $("latest").textContent=text(external?"snapshot":"latest");
  $("version").textContent=report.referencia;
  $("reports").replaceChildren();
  $("status").textContent=(external?"GitHub":"IVEEM")+" · "+text("update")+" · "+
@@ -103,6 +104,9 @@ function updates(){
   head.append(heading,el("span",text(reason),"hold"));box.append(head);
   for(const name of names){
    const s=row.fontes[name],wire=el("div","","item");
+   // A primeira execução não incluía códigos. Só reutilizar a lista para a mesma conferência fiscal.
+   const cached=snapshot.anos.find(item=>item.ano===row.ano)?.fontes[name];
+   const fiscal=name==="FINBRA/Siconfi"&&!s.lacunas_dca&&s.sha256&&s.sha256===cached?.sha256?cached:s;
    const status={conferida:"checked",preliminar:"partial",pendente:"pending"}[s.estado];
    const label=el("bdi",name),value=el("span",describe(name,s));value.dir="auto";
    wire.append(label,el("strong",text(status),status==="checked"?"ok":"hold"),value);
@@ -110,10 +114,10 @@ function updates(){
     value.append(el("br"),link(text("release"),"https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais/rais-"+row.ano));
    }
    box.append(wire);
-   if(name==="FINBRA/Siconfi"&&(s.lacunas_dca?.length||s.lacunas_rreo?.length)){
+   if(name==="FINBRA/Siconfi"&&(fiscal.lacunas_dca?.length||fiscal.lacunas_rreo?.length)){
     const gaps=el("details"),inside=el("div","","inside"),cities=new Map(window.IVEEM_CITIES);
     const summary=el("summary");summary.append(el("span",text("missing")));gaps.append(summary);
-    for(const [label,codes] of [["DCA",s.lacunas_dca],["RREO",s.lacunas_rreo]]){
+    for(const [label,codes] of [["DCA",fiscal.lacunas_dca],["RREO",fiscal.lacunas_rreo]]){
      if(!codes?.length)continue;
      const line=el("p",label+" · "+codes.map(c=>cities.get(c)).join(", "));line.dir="ltr";line.lang="pt-BR";
      inside.append(line);
@@ -126,11 +130,13 @@ function updates(){
 }
 function render(move=false){
  const hash=location.hash.slice(1),sources=hash==="fontes";
- $("review").hidden=sources;$("updates").hidden=!sources;
+ $("review").hidden=sources||!catalog;$("updates").hidden=!sources||!report;
  for(const [id,current] of [["tabMarie",!sources],["tabData",sources]]){
   if(current)$(id).setAttribute("aria-current","page");else $(id).removeAttribute("aria-current");
  }
- if(sources)return;
+ $("problem").hidden=!!(sources?report:catalog);
+ $("latest").disabled=!report;
+ if(sources||!catalog)return;
  const active=Object.hasOwn(catalog.itens,hash)?hash:"";
  if(active){$("term").value="";$("changed").checked=false;}
  search(active,move&&!!active);
@@ -146,9 +152,17 @@ async function load(url){
 }
 async function start(){
  renderText();
- [catalog,report]=await Promise.all([load("marie.json"),load("fontes.json")]);
- if(!valid(report))throw new Error("version");
- localize();updates();render(true);
+ // Um arquivo fora do ar não deve desativar as duas consultas.
+ const results=await Promise.allSettled([load("marie.json"),load("fontes.json")]);
+ try{
+  catalog=results[0].value;
+  localize();
+ }catch{catalog=null;$("find").hidden=true;}
+ try{
+  if(!valid(results[1].value))throw new Error("version");
+  snapshot=report=results[1].value;updates();
+ }catch{snapshot=report=null;}
+ render(true);
  $("term").addEventListener("input",filter);
  $("changed").addEventListener("change",filter);
  $("find").addEventListener("reset",e=>{e.preventDefault();$("term").value="";$("changed").checked=false;filter();$("term").focus();});
@@ -157,7 +171,8 @@ async function start(){
   $(id).onclick=()=>{history.replaceState(null,"","#marie");page+=step;search("",true);};
  }
  $("latest").onclick=async()=>{
-  if(busy)return;
+  if(busy||!report)return;
+  if(external){report=snapshot;external=false;updates();return;}
   busy=true;$("latest").disabled=true;
   try{
    const data=await load(remote);
@@ -168,7 +183,7 @@ async function start(){
   finally{busy=false;$("latest").disabled=false;}
  };
  window.addEventListener("hashchange",()=>render(true));
- document.addEventListener("iveem:languagechange",()=>{renderText();localize();updates();render();});
+ document.addEventListener("iveem:languagechange",()=>{renderText();if(catalog)localize();if(report)updates();render();});
 }
 start().catch(()=>{$("problem").hidden=false;});
 })();

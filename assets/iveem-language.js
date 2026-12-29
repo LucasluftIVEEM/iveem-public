@@ -266,7 +266,8 @@ async function activate(gesture=false){
  }catch{if(g===generation){capability="unavailable";setNote(nativeNotice());}}
  finally{if(g===generation){activating=false;applyButton.disabled=false;activationController=null;}}
 }
-function select(next){original();pref=next;lang=next==="auto"?browser():next;try{localStorage.setItem(key,pref);}catch{}applyButton.disabled=false;refresh();control.open=false;if(lang!==source)void activate(true);document.dispatchEvent(new CustomEvent("iveem:languagechange",{detail:{locale:lang}}));}
+// Aplicar o catálogo de imediato. Baixar um modelo opcional só pelo botão.
+function select(next){original();pref=next;lang=next==="auto"?browser():next;try{localStorage.setItem(key,pref);}catch{}applyButton.disabled=false;refresh();control.open=false;if(lang!==source)void activate();document.dispatchEvent(new CustomEvent("iveem:languagechange",{detail:{locale:lang}}));}
 window.IVEEM_LANGUAGE={sourceText(node){const r=saved.get(node);return r&&r.translated===node.nodeValue?r.original:node.nodeValue;},get current(){return primary(lang);},get locale(){return lang;},get active(){return Boolean(engine);},get capability(){return capability;},translateText(value,locale=lang){return locale===source?value:(nativeText(String(value),locale)??value);},async fromPortuguese(value){
  const text=String(value),native=nativeText(text,lang);
  if(lang===source||primary(lang)==="pt")return native??text;

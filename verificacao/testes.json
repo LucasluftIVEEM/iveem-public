@@ -193,10 +193,10 @@
     ],
     "idiomas": 12,
     "secoes": 2,
-    "resultados": "busca, filtros, paginação, link direto e indisponibilidade do GitHub verificados em Chromium"
+    "resultados": "busca, filtros, paginação, link direto, falha de comunicação, recuperação e troca entre relatórios do GitHub e do portal"
   },
   "atualizacao": {
-    "testes_sem_rede": 11,
+    "testes_sem_rede": 12,
     "validacao_candidata": {
       "positivos": 4,
       "negativos": 4

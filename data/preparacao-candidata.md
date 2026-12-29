@@ -20,6 +20,8 @@ O trabalho de coleta tem acesso de leitura ao repositório. Um trabalho separado
 | [BCB](https://dadosabertos.bcb.gov.br/dataset/1-taxa-de-cambio---livre---dolar-americano-venda---diario) | SGS 1, venda em reais por dólar, média das cotações disponíveis. Conferência de ano, datas únicas, cobertura mensal, extremos do calendário, quantidade e positividade. | A contagem anual plausível não certifica cada dia útil. |
 | [SEFA-PR](https://www.sefanet.pr.gov.br/FPM_DFC/Internet/frmConsultaIndFPM1.asp) | Primeiro o recálculo definitivo e, quando esse não existe, o definitivo. Conferência do ano-base na coluna do VAF, dos 399 municípios e da positividade. | Não se aproveita uma prévia nem se troca o ano-base pelo exercício de vigência. |
 
+Para o VAF, `sha256` identifica o HTML recebido, inclusive a hora de impressão. O campo `sha256_valores` identifica apenas as 399 linhas de código e VAF, no formato detalhado no [controle de 2024](../verificacao/vaf-2024.json). Comparar o mesmo ano-base e a mesma edição. A mudança do hash do HTML, isoladamente, não demonstra revisão dos valores.
+
 ### Tratamento fiscal
 
 A DCA fornece uma razão inicial de 1 − RT/RC. Também se conserva, na área restrita, a diferença para a razão bruta do RREO. Essas medidas podem ter perímetros distintos. A rotina nunca substitui automaticamente uma lacuna pelo RREO nem interpreta a diferença bruta como o limiar ajustado da R13. Com 399 razões da DCA é possível ensaiar uma candidata preliminar. A equivalência fiscal precisa ser verificada antes da publicação. Para usar a conciliação documentada, fornecer o arquivo de decisões descrito abaixo. As [regras históricas](../analises/05-contas.md) e os [cinco cenários de sensibilidade](../qa/verificar_limiares.py) continuam disponíveis.

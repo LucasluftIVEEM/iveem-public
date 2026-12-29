@@ -128,6 +128,13 @@ def comex(folder, year):
     )
 
 
+def assinatura_vaf(valores):
+    """Hash dos valores extraídos. A data e hora de emissão só afetam o HTML bruto."""
+    validar(sorted(valores) == CODES, "cobertura VAF")
+    linhas = "".join(f"{codigo};{valores[codigo]}\n" for codigo in CODES)
+    return hashlib.sha256(linhas.encode("ascii")).hexdigest()
+
+
 def sefa(folder, year):
     path = folder / "vaf.html"
     if not path.exists():
@@ -166,6 +173,7 @@ def sefa(folder, year):
     valores = vaf(raw, NOMES, year)
     return valores, dict(
         municipios=len(valores),
+        sha256_valores=assinatura_vaf(valores),
         edicao="recalculo" if "RECALCULO" in tx else "definitivo",
         sha256=sha(path),
     )

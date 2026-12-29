@@ -44,6 +44,7 @@
         "VAF": {
           "estado": "conferida",
           "municipios": 399,
+          "sha256_valores": "30c71ea9ddda4effe32d812f7b93b5bf9d7827d26c821feec7ee16ceaec04c88",
           "edicao": "definitivo",
           "sha256": "fb400315142a6ee3ee5d04fed16861562df546a70174651f026c6d452c537349"
         }

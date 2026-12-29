@@ -299,6 +299,27 @@ with sync_playwright() as p:
     hp.locator("#iveem-language-control select").select_option("pt-BR")
     expect(hp.locator("#hybrid-test")).to_have_text("Trecho de teste ainda sem catálogo.")
     hybrid.close()
+    # A language switch must not start a model download during navigation.
+    optional = browser.new_context(locale="pt-BR")
+    optional.add_init_script("""window.createdModels = 0;
+      Object.defineProperty(window, "Translator", {value: {
+        availability: async () => "downloadable",
+        create: async () => {window.createdModels++; return {translate:async s=>s,destroy(){}};}
+      }, configurable:true});""")
+    tp = optional.new_page()
+    tp.goto(BASE+"/perguntas/",wait_until="networkidle")
+    tp.locator("#iveem-language-control summary").click()
+    tp.locator("#iveem-language-control select").select_option("es")
+    tp.wait_for_function("window.IVEEM_LANGUAGE.capability === 'downloadable'")
+    assert tp.evaluate("window.createdModels") == 0
+    tp.reload(wait_until="networkidle")
+    tp.wait_for_function("window.IVEEM_LANGUAGE.capability === 'downloadable'")
+    assert tp.evaluate("window.createdModels") == 0
+    tp.locator("#iveem-language-control summary").click()
+    tp.locator("#iveem-language-control button").click()
+    tp.wait_for_function("window.IVEEM_LANGUAGE.capability === 'active'")
+    assert tp.evaluate("window.createdModels") == 1
+    optional.close()
     noapi = browser.new_context(locale="en-US")
     noapi.add_init_script("Object.defineProperty(window, 'Translator', {value: undefined, configurable: true});")
     np = noapi.new_page()
