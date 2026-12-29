@@ -158,6 +158,33 @@ class Atualizacao(unittest.TestCase):
             with self.assertRaises(ValueError):
                 fontes.conciliar_rais({**meta, **errado}, ed)
 
+    def test_agregacao_direta_e_releitura(self):
+        controle = dict(
+            sha256="a" * 64, edicao="mte_ftp", ativos_antes=4000, abandonados=10
+        )
+        jobs = {c: {84: 1, 2: 6, 22: 3} for c in fontes.CODES}
+        with patch.object(fontes, "baixar_rais", return_value=(jobs, controle)):
+            valores, meta = fontes.rais(self.tmp, 2024)
+        self.assertEqual(meta["sha256_arquivo_mte"], "a" * 64)
+        gravado = proc.autorizado(self.tmp, 2024, "rais.csv")
+        self.assertEqual(gravado["total"], 3990)
+        recalc, agregado = fontes.rais(self.tmp, 2024)
+        self.assertEqual(recalc, valores)
+        self.assertEqual(meta["sha256"], agregado["sha256"])
+        self.assertEqual(meta["estoque"], 3990)
+
+    def test_cenario_pit_apenas_ff(self):
+        from cenario_pit import comparar
+
+        pares = {c: (100, 30) for c in fontes.CODES}
+        base = {c: [c, 2024, 0.1, 0.8, 0.3, 0.4, 0.4, []] for c in fontes.CODES}
+        sim = [[c, 2024, 0.1, 0.7, 0.3, 0.4, 0.375, []] for c in fontes.CODES]
+        self.assertAlmostEqual(comparar(sim, base, pares)["media_absoluta"], 0.025)
+        sim[0][2] += 0.1
+        sim[0][6] += 0.025
+        with self.assertRaisesRegex(ValueError, "fora da FF"):
+            comparar(sim, base, pares)
+
     def test_rais_duplicada(self):
         header = "ano;codigo_ibge_7d;divisao_cnae;vinculos_ativos\n"
         (self.tmp / "rais.csv").write_text(header + "2024;4100103;11;80\n" * 2)
@@ -320,7 +347,7 @@ class Atualizacao(unittest.TestCase):
             r = proc.executar(root, 2025, monitorar=True)
         self.assertEqual(r["anos"][0]["teste_parcial"]["municipios"], 398)
         self.assertEqual(r["anos"][0]["pit"]["conferidos"], 1)
-        self.assertNotIn("teste_parcial", r["anos"][1])
+        self.assertEqual(r["anos"][1]["teste_parcial"]["municipios"], 398)
         self.assertNotIn("candidata", r)
         self.assertFalse((root / "candidato.json").exists())
         self.assertNotIn("linhas", r["anos"][0]["teste_parcial"])
@@ -331,12 +358,66 @@ class Atualizacao(unittest.TestCase):
         retencao.guardar(root / "fontes.json", root, cofre)
         self.assertEqual(
             sorted(p.name for p in cofre.iterdir()),
-            ["fontes.json", "publico.json", "teste-parcial.json"],
+            ["2024", "2025", "fontes.json", "publico.json"],
         )
+        for ano in (2024, 2025):
+            self.assertEqual(
+                [p.name for p in (cofre / str(ano)).iterdir()], ["teste-parcial.json"]
+            )
+            self.assertEqual(
+                json.loads((cofre / str(ano) / "teste-parcial.json").read_bytes())[
+                    "ano"
+                ],
+                ano,
+            )
         (root / "2024/teste-parcial.json").write_text("[]")
         with self.assertRaises(ValueError):
             retencao.guardar(root / "fontes.json", root, self.tmp / "adulterado")
         self.assertFalse((self.tmp / "adulterado").exists())
+
+    def test_ano_completo_apos_lacuna(self):
+        def preparar(folder, ano, history):
+            dados = entradas()
+            if ano == 2024:
+                del dados["VAF"]
+                return dados, {}, {}
+            path = folder / "conferencia-fiscal.json"
+            proc.salvar(
+                path, [dict(ano=ano, ibge=c, dca=[100, 20]) for c in fontes.CODES]
+            )
+            return (
+                dados,
+                {
+                    "FINBRA/Siconfi": dict(
+                        estado="preliminar",
+                        municipios=399,
+                        falhas=0,
+                        lacunas_dca=[],
+                        sha256=fontes.sha(path),
+                    )
+                },
+                {},
+            )
+
+        destino = self.tmp / "saida"
+        with patch.object(proc, "preparar", preparar):
+            r = proc.executar(destino, 2025)
+        self.assertEqual(r["anos"][1]["situacao"], "intervalo")
+        self.assertNotIn("candidata", r)
+        self.assertEqual(list(retencao.selecionar(r)), ["2025/teste-parcial.json"])
+        self.assertEqual(r["anos"][1]["teste_parcial"]["municipios"], 399)
+        self.assertFalse((destino / "candidato.json").exists())
+
+    def test_rreo_com_falha_tecnica(self):
+        def par(c, ano, folder, kind):
+            if c == fontes.CODES[0] and kind == "rreo":
+                raise OSError()
+            return [100, 20], "hash"
+
+        with patch.object(fontes, "par", par):
+            ff, meta = fontes.siconfi(self.tmp, 2024)
+        self.assertIsNone(ff)
+        self.assertEqual((meta["municipios"], meta["falhas"]), (399, 1))
 
     def test_arquivo_incompleto_ou_adulterado(self):
         r = dict(

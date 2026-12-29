@@ -415,6 +415,33 @@ def baixar_rais(folder, year):
     return dados, dict(sha256=sha(p), edicao="mte_ftp", estoque=estoque, **controle)
 
 
+def gravar_agregados(path, year, jobs, meta):
+    """Gera a mesma matriz de controle na coleta direta e na conferência offline."""
+    with path.open("x", encoding="utf-8", newline="") as fp:
+        w = csv.writer(fp, delimiter=";", lineterminator="\n")
+        w.writerow(["ano", "codigo_ibge_7d", "divisao_cnae", "vinculos_ativos"])
+        for c in CODES:
+            for k, n in sorted(jobs[c].items()):
+                w.writerow([year, c, k, n])
+    controle = dict(
+        ano=year,
+        sha256=sha(path),
+        sha256_fonte=meta["sha256"],
+        ativos_antes=meta["ativos_antes"],
+        abandonados=meta["abandonados"],
+        proveniencia="MTE, edição pública de vínculos PR/Sul, FTP do PDET",
+        licenca="Revisão interna. Conferir condições de uso antes de redistribuir.",
+        tratamento="Ativos em 31/12 com abandono igual a zero, PR, município e divisão da CNAE 2.0. A exclusão da divisão 84 ocorre na apuração do índice.",
+        municipios=len(jobs),
+        linhas=sum(len(v) for v in jobs.values()),
+        total=sum(sum(v.values()) for v in jobs.values()),
+    )
+    with path.with_suffix(".csv.json").open("x", encoding="utf-8") as fp:
+        json.dump(controle, fp, ensure_ascii=False, indent=2)
+        fp.write("\n")
+    return controle
+
+
 def rais(folder, year):
     path = folder / "rais.csv"
     if path.exists():
@@ -439,6 +466,9 @@ def rais(folder, year):
         jobs, meta = baixar_rais(folder, year)
         if jobs is None:
             return None, meta
+        comprovante = gravar_agregados(path, year, jobs, meta)
+        meta["sha256_arquivo_mte"] = meta["sha256"]
+        meta["sha256"] = comprovante["sha256"]
     meta["estoque"] = sum(sum(v.values()) for v in jobs.values())
     result = {}
     for c, row in jobs.items():
@@ -508,6 +538,9 @@ def siconfi(folder, year):
         lacunas_rreo=[r["ibge"] for r in rows if not (r.get("rreo") or r.get("rreos"))],
         sha256=sha(path),
     )
+    if meta["falhas"]:
+        meta["motivo"] = "validacao"
+        return None, meta
     if len(values) < 399:
         meta["motivo"] = "cobertura"
         return None, meta

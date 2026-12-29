@@ -41,13 +41,20 @@ def selecionar(rel):
         trial = row.get("teste_parcial")
         if trial and trial.get("estado") == "ensaio_dca":
             exigir(
-                row["ano"] == fim + 1
-                and row["situacao"] == "incompleto"
+                type(row["ano"]) is int
+                and row["ano"] > fim
+                and type(trial["municipios"]) is int
+                and (
+                    (row["situacao"] == "incompleto" and 0 < trial["municipios"] < 399)
+                    or (
+                        row["situacao"] == "intervalo"
+                        and row["ano"] > fim + 1
+                        and trial["municipios"] == 399
+                    )
+                )
                 and trial["publicacao_autorizada"] is False
-                and 0 < trial["municipios"] < 399
             )
-            files[f"{fim+1}/teste-parcial.json"] = trial["sha256"]
-            break
+            files[f"{row['ano']}/teste-parcial.json"] = trial["sha256"]
     exigir(all(re.fullmatch("[a-f0-9]{64}", v) for v in files.values()))
     return files
 
@@ -78,7 +85,8 @@ def guardar(publico, calculo, destino):
     )
     destino.mkdir(mode=0o700, exist_ok=False)
     for nome in nomes:
-        shutil.copyfile(calculo / nome, destino / Path(nome).name)
+        (destino / nome).parent.mkdir(mode=0o700, exist_ok=True)
+        shutil.copyfile(calculo / nome, destino / nome)
     shutil.copyfile(publico, destino / "publico.json")
 
 
@@ -98,8 +106,13 @@ if __name__ == "__main__":
             assinatura = hashlib.sha256(
                 json.dumps(files, sort_keys=True).encode()
             ).hexdigest()
-            ano = r.get("candidata", {}).get("ate", 2023) + int(
-                any("/teste-parcial.json" in nome for nome in files)
+            ano = max(
+                [r.get("candidata", {}).get("ate", 2023)]
+                + [
+                    int(nome.split("/")[0])
+                    for nome in files
+                    if nome.endswith("/teste-parcial.json")
+                ]
             )
             print(f"ano={ano}")
             print(f"nome=revisao-{ano}-{assinatura}")

@@ -260,8 +260,10 @@ def testar_parcial(folder, ano, fontes, meta):
     """Teste isolado por município com DCA bruta. Nunca entra na série candidata."""
     fiscal = meta.get("FINBRA/Siconfi", {})
     if (
-        set(fontes) != set(FONTES) - {"FINBRA/Siconfi"}
-        or fiscal.get("motivo") != "cobertura"
+        set(fontes) - {"FINBRA/Siconfi"} != set(FONTES) - {"FINBRA/Siconfi"}
+        or not (
+            fiscal.get("motivo") == "cobertura" or fiscal.get("estado") == "preliminar"
+        )
         or fiscal.get("falhas") != 0
     ):
         return None
@@ -287,6 +289,8 @@ def testar_parcial(folder, ano, fontes, meta):
         and sorted(set(CODES) - set(ff)) == sorted(fiscal["lacunas_dca"]),
         "lacunas DCA",
     )
+    if "FINBRA/Siconfi" in fontes:
+        validar(ff == fontes["FINBRA/Siconfi"] and len(ff) == 399, "razões DCA")
     if not ff:
         return None
     entradas = dict(fontes)
@@ -369,7 +373,8 @@ def executar(destino, ate, cache=None, history=None, *, monitorar=False):
                     series.extend(novas)
                     ultimo = year
                     rec["situacao"] = "revisao"
-        elif not history and year == ultimo + 1:
+        # Cada ano pode ser estudado em separado. A candidata continua sem saltos.
+        if not history and rec["situacao"] in {"incompleto", "intervalo"}:
             parcial = testar_parcial(folder, year, real, status)
             if parcial:
                 rec["teste_parcial"] = parcial
@@ -450,6 +455,21 @@ if __name__ == "__main__":
     a = cli.parse_args()
     ate = a.ate or (ULTIMO if a.repetir_2023 else hoje().year - 1)
     r = executar(a.destino, ate, a.insumos, a.repetir_2023, monitorar=a.monitorar)
+    # A coleta automática e a retenção privada só prosseguem após a segunda conta.
+    for registro in r["anos"]:
+        if registro.get("teste_parcial", {}).get("estado") == "ensaio_dca":
+            from conferir_parcial import conferir
+
+            ano = registro["ano"]
+            controle = conferir(a.destino, ano)
+            salvar(a.destino / str(ano) / "conferencia-decimal.json", controle)
+            print(
+                ano,
+                "verificação decimal",
+                controle["municipios"],
+                "municípios, erro máximo",
+                max(controle["erro_maximo"].values()),
+            )
     if "GITHUB_STEP_SUMMARY" in os.environ:
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
             print(

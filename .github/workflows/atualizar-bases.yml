@@ -10,6 +10,8 @@ on:
       - 'qa/calendario_anual.py'
       - 'qa/pit_anual.py'
       - 'qa/retencao.py'
+      - 'qa/cenario_pit.py'
+      - 'qa/ponte_rais.py'
       - 'qa/triagem_fiscal.py'
       - 'qa/conferir_parcial.py'
       - 'qa/fontes_anuais.py'
