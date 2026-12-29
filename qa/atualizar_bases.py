@@ -10,6 +10,8 @@ import subprocess
 import sys
 from pathlib import Path
 from ciencia.reconstruir import fiscal
+from calendario_anual import hoje, andamento
+from pit_anual import conferir as conferir_pit
 from fontes_anuais import (
     CODES,
     edicao_mte,
@@ -56,10 +58,10 @@ def externo(path):
     return p
 
 
-def calcular(ano, insumos, flags):
+def calcular(ano, insumos, flags, *, selecao=None):
     validar(insumos.keys() == FONTES.keys(), "cinco fontes necessárias")
     saida = []
-    for c in CODES:
+    for c in CODES if selecao is None else selecao:
         cp, bs, ese = insumos["RAIS"][c]
         ff = insumos["FINBRA/Siconfi"][c]
         iexp = insumos["Comex Stat"][c] * insumos["BCB"] / insumos["VAF"][c]
@@ -144,7 +146,7 @@ def preparar(folder, year, history=None):
         info = {}
         try:
             if name == "RAIS" and (folder / "rais.csv").exists() and not history:
-                autorizado(folder, year, "rais.csv")
+                comprovante = autorizado(folder, year, "rais.csv")
             if name == "FINBRA/Siconfi" and history:
                 validar(sha(history) == REF["sha256_tau"], "arquivo R13")
                 ff, _ = fiscal(CODES, history)
@@ -159,6 +161,15 @@ def preparar(folder, year, history=None):
                 )
             else:
                 values, meta = fn(folder, year)
+                if name == "RAIS" and not history and meta.get("edicao") == "agregados":
+                    original = comprovante.get("sha256_fonte")
+                    if original is not None:
+                        validar(
+                            len(original) == 64
+                            and all(x in "0123456789abcdef" for x in original),
+                            "hash da fonte RAIS",
+                        )
+                        meta["sha256_arquivo_mte"] = original
             if history:
                 validar(meta["sha256"] == hashes[name], "edição histórica divergente")
             if values is not None:
@@ -240,7 +251,70 @@ def gerar(pasta, base, cidades, series, registros, ultimo):
     return report
 
 
-def executar(destino, ate, cache=None, history=None):
+def testar_parcial(folder, ano, fontes, meta):
+    """Teste isolado por município com DCA bruta. Nunca entra na série candidata."""
+    fiscal = meta.get("FINBRA/Siconfi", {})
+    if (
+        set(fontes) != set(FONTES) - {"FINBRA/Siconfi"}
+        or fiscal.get("motivo") != "cobertura"
+        or fiscal.get("falhas") != 0
+    ):
+        return None
+    path = folder / "conferencia-fiscal.json"
+    validar(sha(path) == fiscal["sha256"], "conferência fiscal alterada")
+    rows = json.loads(path.read_bytes())
+    validar(
+        sorted(r["ibge"] for r in rows if r["ano"] == ano) == CODES
+        and len(rows) == len(CODES),
+        "grade DCA",
+    )
+    ff = {}
+    for r in rows:
+        if r.get("dca"):
+            rc, rt = r["dca"]
+            validar(
+                type(rc) is int and type(rt) is int and rc > 0 and 0 <= rt <= rc,
+                "par DCA",
+            )
+            ff[r["ibge"]] = 1 - rt / rc
+    validar(
+        len(ff) == fiscal["municipios"]
+        and sorted(set(CODES) - set(ff)) == sorted(fiscal["lacunas_dca"]),
+        "lacunas DCA",
+    )
+    if not ff:
+        return None
+    entradas = dict(fontes)
+    entradas["FINBRA/Siconfi"] = ff
+    try:
+        linhas = calcular(ano, entradas, {}, selecao=sorted(ff))
+    except ValueError as exc:
+        if str(exc) == "reestimar_limites":
+            return dict(estado="limites", municipios=0, publicacao_autorizada=False)
+        raise
+    out = folder / "teste-parcial.json"
+    salvar(
+        out,
+        dict(
+            ano=ano,
+            oficial=False,
+            publicacao_autorizada=False,
+            metodo="Ensaio com a DCA bruta, sem conciliação R13. Não incorporar ao painel.",
+            referencia=VERSION,
+            sem_par_dca=fiscal["lacunas_dca"],
+            linhas=linhas,
+        ),
+    )
+    return dict(
+        estado="ensaio_dca",
+        municipios=len(linhas),
+        sha256=sha(out),
+        publicacao_autorizada=False,
+    )
+
+
+def executar(destino, ate, cache=None, history=None, *, monitorar=False):
+    data_local = hoje()
     base, cidades = load()
     validate(base, cidades)
     validar(
@@ -255,7 +329,7 @@ def executar(destino, ate, cache=None, history=None):
         )
     primeiro = ULTIMO if history else ULTIMO + 1
     validar(
-        primeiro <= ate < dt.date.today().year and (not history or ate == ULTIMO),
+        primeiro <= ate < data_local.year and (not history or ate == ULTIMO),
         "somente anos encerrados",
     )
     records = []
@@ -290,6 +364,29 @@ def executar(destino, ate, cache=None, history=None):
                     series.extend(novas)
                     ultimo = year
                     rec["situacao"] = "revisao"
+        elif not history and year == ultimo + 1:
+            parcial = testar_parcial(folder, year, real, status)
+            if parcial:
+                rec["teste_parcial"] = parcial
+        if monitorar and not history:
+            lacunas = status.get("FINBRA/Siconfi", {}).get("lacunas_dca", [])
+            if 0 < len(lacunas) <= 40:
+                # Controle adicional sem substituir as contas, mesmo em caso de concordância.
+                try:
+                    _, controle = conferir_pit(folder / "pit", year, lacunas)
+                    salvar(folder / "conferencia-pit.json", controle)
+                    rec["pit"] = dict(
+                        solicitados=len(lacunas),
+                        conferidos=controle["conferidos"],
+                        substituicao_automatica=False,
+                        sha256=sha(folder / "conferencia-pit.json"),
+                    )
+                except Exception:
+                    rec["pit"] = dict(
+                        solicitados=len(lacunas),
+                        conferidos=0,
+                        substituicao_automatica=False,
+                    )
         records.append(rec)
     resultado = dict(
         referencia=VERSION,
@@ -298,6 +395,8 @@ def executar(destino, ate, cache=None, history=None):
         publicacao_autorizada=False,
         verificado_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
     )
+    if monitorar and not history:
+        resultado["em_curso"] = andamento(destino / "em-curso", data_local)
     if ultimo >= primeiro:
         rep = gerar(
             destino,
@@ -312,6 +411,8 @@ def executar(destino, ate, cache=None, history=None):
             novas_linhas=rep["novas_linhas"],
             historico_alterado=rep["historico_alterado"],
         )
+        if not history:
+            resultado["sha256_candidata"] = sha(destino / "candidato.json")
         if history:
             resultado["retrospectiva"] = dict(
                 ano=ULTIMO,
@@ -335,10 +436,15 @@ if __name__ == "__main__":
     cli.add_argument("destino", type=Path)
     cli.add_argument("--ate", type=int)
     cli.add_argument("--insumos", type=Path)
+    cli.add_argument(
+        "--monitorar",
+        action="store_true",
+        help="Conferir também o PIT e a cobertura do ano corrente",
+    )
     cli.add_argument("--repetir-2023", type=Path, metavar="TABELA_R13")
     a = cli.parse_args()
-    ate = a.ate or (ULTIMO if a.repetir_2023 else dt.date.today().year - 1)
-    r = executar(a.destino, ate, a.insumos, a.repetir_2023)
+    ate = a.ate or (ULTIMO if a.repetir_2023 else hoje().year - 1)
+    r = executar(a.destino, ate, a.insumos, a.repetir_2023, monitorar=a.monitorar)
     if "GITHUB_STEP_SUMMARY" in os.environ:
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
             print(
@@ -351,6 +457,16 @@ if __name__ == "__main__":
                     + ", ".join(
                         k + " (" + v["estado"] + ")" for k, v in row["fontes"].items()
                     ),
+                    file=f,
+                )
+                if "teste_parcial" in row:
+                    print(
+                        f"  - Ensaio interno com DCA bruta em {row['teste_parcial']['municipios']}/399 municípios.",
+                        file=f,
+                    )
+            if "em_curso" in r:
+                print(
+                    f"\n{r['em_curso']['ano']} em curso. Primeira tentativa em {r['em_curso']['primeira_tentativa']}.",
                     file=f,
                 )
             print(

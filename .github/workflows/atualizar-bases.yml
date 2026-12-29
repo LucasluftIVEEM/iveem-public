@@ -7,6 +7,8 @@ on:
     paths:
       - '.github/workflows/atualizar-bases.yml'
       - 'qa/atualizar_bases.py'
+      - 'qa/calendario_anual.py'
+      - 'qa/pit_anual.py'
       - 'qa/fontes_anuais.py'
       - 'qa/test_atualizar.py'
       - 'qa/validar_candidata.py'
@@ -18,7 +20,7 @@ concurrency:
 jobs:
   coletar:
     runs-on: ubuntu-24.04
-    timeout-minutes: 110
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,10 +38,11 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
         run: |
           PYTHONPATH=qa python - <<'PY'
-          import datetime, ftplib, re
+          import ftplib, re
+          from calendario_anual import hoje
           from atualizar_bases import ULTIMO
           from fontes_anuais import RAIS
-          for ano in range(ULTIMO+1, datetime.date.today().year):
+          for ano in range(ULTIMO+1, hoje().year):
               etapa = 'conexao'
               try:
                   with ftplib.FTP(RAIS, timeout=50, encoding="latin-1") as ftp:
@@ -59,7 +62,7 @@ jobs:
           PY
       - name: Conferir as cinco fontes e calcular anos completos para revisão
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        run: python qa/atualizar_bases.py "$RUNNER_TEMP/iveem"
+        run: python qa/atualizar_bases.py "$RUNNER_TEMP/iveem" --monitorar
       - uses: actions/upload-artifact@v4
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
@@ -83,7 +86,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          jq -e '.serie_preservada == true and .publicacao_autorizada == false and (.anos | length > 0)' fontes.json
+          jq -e '.serie_preservada == true and .publicacao_autorizada == false and (.anos | length > 0) and .em_curso.entra_no_calculo == false and .em_curso.ano == (.anos[-1].ano + 1) and ([.anos[] | select(has("teste_parcial")) | .teste_parcial.publicacao_autorizada] | all(. == false))' fontes.json
           api="repos/$GITHUB_REPOSITORY"
           if ! gh api "$api/git/ref/heads/monitoramento" >/dev/null 2>&1; then
             gh api -X POST "$api/git/refs" -f ref=refs/heads/monitoramento -f sha="$GITHUB_SHA" >/dev/null

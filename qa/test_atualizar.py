@@ -1,5 +1,9 @@
 """Ensaios sem rede. Valores de extensão são sintéticos e só vivem em pasta temporária."""
 
+import datetime as dt
+import zipfile
+import calendario_anual as cal
+import pit_anual as pit
 import io
 import json
 import tempfile
@@ -93,6 +97,18 @@ class Atualizacao(unittest.TestCase):
         with self.assertRaises(ValueError):
             fontes.extrair_rais(io.BytesIO(data.replace("01113;", "00000;").encode()))
 
+    def test_leiaute_mte_2024_e_2025(self):
+        csv_mte = (
+            '"CNAE 2.0 Classe - Código","Ind Vínculo Ativo 31/12 - Código","Município Trab - Código","Município - Código","Remuneração","CNAE 2.0 Subclasse - Código"\n'
+            '"01113","1","420010","410010","1305,50","0111301"\n'
+            '"01113","0","410010","410010","0,00","0111301"\n'
+            '"01113","1","410010","420010","100,00","0111301"\n'
+        )
+        for enc in ["utf-8-sig", "latin1"]:
+            jobs = fontes.extrair_rais(io.BytesIO(csv_mte.encode(enc)))
+            self.assertEqual(jobs["4100103"], {1: 1})
+            self.assertEqual(sum(sum(v.values()) for v in jobs.values()), 1)
+
     def test_rais_duplicada(self):
         header = "ano;codigo_ibge_7d;divisao_cnae;vinculos_ativos\n"
         (self.tmp / "rais.csv").write_text(header + "2024;4100103;11;80\n" * 2)
@@ -176,6 +192,133 @@ class Atualizacao(unittest.TestCase):
             ValueError, "total mensal"
         ):
             fontes.comex(self.tmp, 2024)
+
+    def test_calendario_virada(self):
+        for y in [2026, 2027, 2028]:
+            with patch.object(
+                proc, "hoje", return_value=dt.date(y, 12, 31)
+            ), patch.object(proc, "preparar") as mock:
+                with self.assertRaisesRegex(ValueError, "encerrados"):
+                    proc.executar(self.tmp / f"aberto{y}", y)
+                mock.assert_not_called()
+
+            def preparar(folder, ano, history):
+                d = entradas()
+                return d, {k: dict(estado="simulado") for k in d}, {}
+
+            with patch.object(
+                proc, "hoje", return_value=dt.date(y + 1, 1, 1)
+            ), patch.object(proc, "preparar", preparar):
+                r = proc.executar(self.tmp / f"fechado{y}", y)
+                self.assertEqual(r["candidata"]["novas_linhas"], (y - 2023) * 399)
+                self.assertEqual(r["candidata"]["historico_alterado"], 0)
+                self.assertEqual(len(r["sha256_candidata"]), 64)
+                self.assertFalse(r["publicacao_autorizada"])
+            self.assertEqual(
+                cal.agenda(dt.date(y, 12, 31))["primeira_tentativa"], f"{y+1}-01-05"
+            )
+
+    def test_parciais_separadas(self):
+        dia = dt.date(2026, 12, 29)
+        proc.salvar(self.tmp / "bcb.json", [{"data": "28/12/2026", "valor": "5.1"}])
+        d = self.tmp / "mdic"
+        d.mkdir()
+        proc.salvar(
+            d / "state.json", dict(success=True, data=[[dict(text="Paraná", id=41)]])
+        )
+        meses = [
+            dict(year=2026, monthNumber=m, metricFOB=2, metricKG=1)
+            for m in range(1, 12)
+        ]
+        proc.salvar(d / "mes.json", dict(success=True, data={"list": meses}))
+        a = cal.andamento(self.tmp, dia)
+        self.assertFalse(a["entra_no_calculo"])
+        self.assertEqual(a["Comex Stat"]["meses"], 11)
+        self.assertEqual(a["BCB"]["ultima_data"], "2026-12-28")
+        proc.salvar(d / "mes.json", dict(success=True, data={"list": meses[1:]}))
+        proc.salvar(self.tmp / "bcb.json", [dict(data="30/12/2026", valor="5.1")])
+        a = cal.andamento(self.tmp, dia)
+        for fonte in ["BCB", "Comex Stat"]:
+            self.assertEqual(a[fonte]["estado"], "sem_confirmacao")
+
+    def test_ensaio_sem_substituicao(self):
+        def preparar(folder, ano, history):
+            dados = entradas()
+            del dados["FINBRA/Siconfi"]
+            rows = [
+                dict(ano=ano, ibge=c, dca=[100, 12] if i else None, rreo=[110, 18])
+                for i, c in enumerate(fontes.CODES)
+            ]
+            p = folder / "conferencia-fiscal.json"
+            proc.salvar(p, rows)
+            meta = {
+                "FINBRA/Siconfi": dict(
+                    motivo="cobertura",
+                    falhas=0,
+                    municipios=398,
+                    lacunas_dca=fontes.CODES[:1],
+                    sha256=fontes.sha(p),
+                )
+            }
+            return dados, meta, {}
+
+        root = self.tmp / "resultados"
+        with patch.object(proc, "preparar", preparar), patch.object(
+            proc,
+            "conferir_pit",
+            return_value=({fontes.CODES[0]: [100, 30]}, dict(conferidos=1)),
+        ), patch.object(proc, "andamento", return_value={}):
+            r = proc.executar(root, 2025, monitorar=True)
+        self.assertEqual(r["anos"][0]["teste_parcial"]["municipios"], 398)
+        self.assertEqual(r["anos"][0]["pit"]["conferidos"], 1)
+        self.assertNotIn("teste_parcial", r["anos"][1])
+        self.assertNotIn("candidata", r)
+        self.assertFalse((root / "candidato.json").exists())
+        self.assertNotIn("linhas", r["anos"][0]["teste_parcial"])
+        linhas = json.loads((root / "2024/teste-parcial.json").read_bytes())["linhas"]
+        self.assertEqual([r[0] for r in linhas], fontes.CODES[1:])
+        self.assertAlmostEqual(linhas[0][3], 0.88)
+
+    def test_pit_xml_consolidado(self):
+        def montar(cidade="Abatiá", ano=2024, mes=12, rt=15):
+            doc = (
+                "<root>"
+                + "".join(
+                    f'<ReceitasConsolidado nmMunicipio="{cidade}" nrMes="{mes}" nrAno="{ano}" idSumarioItem="{k}" vlRealizadoAteOMes="{v}"/>'
+                    for k, v in [
+                        (5020, 100),
+                        (5030, rt),
+                        (5040, 16),
+                        (5070, -1),
+                        (5360, 85),
+                    ]
+                )
+                + "</root>"
+            )
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w") as z:
+                z.writestr("2024_410010_ReceitasConsolidado.xml", doc)
+            return pit.par_pit(buf.getvalue(), 2024, "4100103")
+
+        self.assertEqual(montar(), [10000, 1500])
+        for caso in [
+            dict(cidade="Curitiba"),
+            dict(ano=2025),
+            dict(mes=11),
+            dict(rt=17),
+        ]:
+            with self.assertRaises(ValueError):
+                montar(**caso)
+
+    def test_ftp_acentos(self):
+        with patch.object(fontes.shutil, "which", return_value="7zz"), patch.object(
+            fontes.ftplib, "FTP"
+        ) as ftp:
+            ftp.return_value.__enter__.return_value.nlst.return_value = [
+                b"Nota \x97 MTE.pdf".decode("latin1")
+            ]
+            self.assertIsNone(fontes.baixar_rais(self.tmp, 2025)[0])
+            self.assertEqual(ftp.call_args.kwargs["encoding"], "latin-1")
 
     def test_repositorio(self):
         with self.assertRaises(ValueError):

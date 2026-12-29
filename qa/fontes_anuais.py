@@ -191,7 +191,11 @@ def extrair_rais(stream):
         columns = first.decode("utf-8-sig")
     except UnicodeDecodeError:
         columns = first.decode("latin1")
-    keys = [header(c) for c in columns.split(";")]
+    # Em 2024/25 o MTE passou a usar CSV com vírgulas e títulos "... - Código".
+    # Os campos monetários também podem trazer vírgulas dentro das aspas.
+    separador = "," if columns.count(",") > columns.count(";") else ";"
+    cabecalho = next(csv.reader([columns], delimiter=separador, strict=True))
+    keys = [header(c).removesuffix("CODIGO") for c in cabecalho]
 
     def index(options):
         (i,) = [i for i, k in enumerate(keys) if k in options]
@@ -210,19 +214,27 @@ def extrair_rais(stream):
     # A RAIS pode trazer classe e subclasse, dando preferência à classe.
     largura = 5 if keys[cnae] == "CNAE20CLASSE" else 7
     jobs = {c: Counter() for c in CODES}
-    for line in stream:
-        cols = line.rstrip(b"\r\n").split(b";")
+    # O corpo só exige leitura de códigos ASCII. Latin-1 preserva todos os bytes,
+    # inclusive nas colunas textuais não utilizadas.
+    linhas = (line.decode("latin-1") for line in stream)
+    for cols in csv.reader(linhas, delimiter=separador, strict=True):
+        if not cols:
+            continue
         validar(len(cols) == len(keys), "esquema de vínculos")
-        city = cols[mun].strip(b'" ')
-        if not city.startswith(b"41"):
+        city = cols[mun].strip()
+        if not city.startswith("41"):
             continue
-        active = cols[ativo].strip(b'" ')
-        validar(active in (b"0", b"1"), "vínculo sem estado")
-        if active == b"0":
+        active = cols[ativo].strip()
+        validar(active in ("0", "1"), "vínculo sem estado")
+        if active == "0":
             continue
-        c = COD6[city.decode("ascii")]
-        raw = cols[cnae].strip(b'" ')
-        validar(raw.isdigit() and len(raw) in (largura - 1, largura), "CNAE incompleta")
+        c = COD6.get(city)
+        validar(c is not None, "município desconhecido")
+        raw = cols[cnae].strip()
+        validar(
+            raw.isascii() and raw.isdigit() and len(raw) in (largura - 1, largura),
+            "CNAE incompleta",
+        )
         d = int(raw.zfill(largura)[:2])
         validar(d in DIVISOES, "CNAE desconhecida")
         jobs[c][d] += 1
@@ -252,6 +264,25 @@ def edicao_mte(year):
     return hashlib.sha256(raw).hexdigest()
 
 
+def trecho_mte(p, year, name, size, i):
+    """Lê uma faixa do arquivo público via REST. O 7-Zip verifica o arquivo reunido."""
+    inicio, fim = size * i // 3, size * (i + 1) // 3
+    with ftplib.FTP(RAIS, timeout=95, encoding="latin-1") as ftp:
+        ftp.login()
+        ftp.cwd(f"/pdet/microdados/RAIS/{year}")
+        ftp.voidcmd("TYPE I")
+        validar(ftp.size(name) == size, "edição RAIS mudou")
+        with p.open("r+b") as out, ftp.transfercmd(
+            "RETR " + name, rest=inicio or None
+        ) as canal:
+            out.seek(inicio)
+            while out.tell() < fim:
+                chunk = canal.recv(min(262144, fim - out.tell()))
+                validar(chunk, "RAIS truncada")
+                out.write(chunk)
+        ftp.close()
+
+
 def baixar_rais(folder, year):
     # Apenas dados públicos não identificados, Sul ou PR, canal indicado pelo MTE.
     exe = shutil.which("7zz") or shutil.which("7z")
@@ -272,9 +303,22 @@ def baixar_rais(folder, year):
         ftp.voidcmd("TYPE I")
         size = ftp.size(name)
         validar(0 < size < 5_000_000_000, "tamanho RAIS")
+    if size >= 500_000_000:
         with p.open("xb") as out:
+            out.truncate(size)
+        try:
+            with ThreadPoolExecutor(max_workers=3) as pool:
+                list(pool.map(lambda i: trecho_mte(p, year, name, size, i), range(3)))
+        except ftplib.all_errors:
+            p.unlink()
+    if not p.exists():
+        with ftplib.FTP(RAIS, timeout=95, encoding="latin-1") as ftp, p.open(
+            "xb"
+        ) as out:
+            ftp.login()
+            ftp.cwd(f"/pdet/microdados/RAIS/{year}")
             ftp.retrbinary("RETR " + name, out.write, 1024 * 256)
-        validar(p.stat().st_size == size, "RAIS truncada")
+    validar(p.stat().st_size == size, "RAIS truncada")
     with subprocess.Popen(
         [exe, "x", "-so", "-bd", "-y", str(p)],
         stdout=subprocess.PIPE,
