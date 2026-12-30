@@ -18,7 +18,6 @@
           "estoque_pr_mte": 3679776
         },
         "FINBRA/Siconfi": {
-          "estado": "pendente",
           "municipios": 397,
           "rreo": 396,
           "pares": 395,
@@ -34,7 +33,16 @@
             "4118808"
           ],
           "sha256": "4ef41d6d9e168a0aad8845a404c10018d8391686c04075e5699d8732bec61352",
-          "motivo": "cobertura"
+          "estado": "conferida",
+          "edicao": "conciliada",
+          "origens": {
+            "dca": 392,
+            "rreo": 6,
+            "tce": 1
+          },
+          "conciliados": 399,
+          "sha256_ff": "c3e995ff575d5f6a8807689f2734e2e40610a62a02816d10866ff824f32781a2",
+          "sha256_decisoes": "172827ef1e2f46822fce24f88c617365f6e53f319adf7a738dc21b0a1e6263df"
         },
         "Comex Stat": {
           "estado": "conferida",
@@ -56,13 +64,7 @@
           "sha256": "5dc1119e468f4a4199473163f6916b1e44180afafee0bd1abc70da60c6a58d66"
         }
       },
-      "situacao": "incompleto",
-      "teste_parcial": {
-        "estado": "ensaio_dca",
-        "municipios": 397,
-        "sha256": "4723efab6aba564517965822fc05db6e4c194504e303819c9c2e2905a0127163",
-        "publicacao_autorizada": false
-      },
+      "situacao": "revisao",
       "pit": {
         "solicitados": 2,
         "conferidos": 2,
@@ -86,7 +88,6 @@
           "estoque_pr_mte": 3806237
         },
         "FINBRA/Siconfi": {
-          "estado": "pendente",
           "municipios": 388,
           "rreo": 392,
           "pares": 387,
@@ -115,7 +116,16 @@
             "4121901"
           ],
           "sha256": "9d415036d302d31eea2ee431c7b8b3bc59f350de379ac87029dadb02539bc467",
-          "motivo": "cobertura"
+          "estado": "conferida",
+          "edicao": "conciliada",
+          "origens": {
+            "dca": 383,
+            "rreo": 10,
+            "tce": 6
+          },
+          "conciliados": 399,
+          "sha256_ff": "d3feacc4ddb3688e93fe5b990e72ad4dfed174b7e267706c575fdf196016c959",
+          "sha256_decisoes": "172827ef1e2f46822fce24f88c617365f6e53f319adf7a738dc21b0a1e6263df"
         },
         "Comex Stat": {
           "estado": "conferida",
@@ -145,7 +155,7 @@
     }
   ],
   "publicacao_autorizada": false,
-  "verificado_utc": "2026-12-29T20:09:42+00:00",
+  "verificado_utc": "2026-12-30T00:59:55+00:00",
   "em_curso": {
     "ano": 2026,
     "data_local": "2026-12-29",
@@ -164,5 +174,11 @@
       "sha256": "883a35b21e1558a79b7ffbc668b557c612c7c67cd1ed7233e172c64d55f59acd"
     }
   },
+  "candidata": {
+    "ate": 2024,
+    "novas_linhas": 399,
+    "historico_alterado": 0
+  },
+  "sha256_candidata": "762502facab7cbfd28f17fb5a90668b488aadde0629ff94f828294c0f8019990",
   "serie_preservada": true
 }
