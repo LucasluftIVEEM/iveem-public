@@ -358,10 +358,8 @@ def trecho_mte(p, year, name, size, i):
         ftp.close()
 
 
-def baixar_rais(folder, year):
+def arquivo_rais(folder, year):
     # Apenas dados públicos não identificados, Sul ou PR, canal indicado pelo MTE.
-    exe = shutil.which("7zz") or shutil.which("7z")
-    validar(exe, "7-Zip ausente")
     with ftplib.FTP(RAIS, timeout=95, encoding="latin-1") as ftp:
         ftp.login()
         ftp.cwd(f"/pdet/microdados/RAIS/{year}")
@@ -373,7 +371,7 @@ def baixar_rais(folder, year):
         ]
         name = next((files[n] for n in names if n in files), None)
         if name is None:
-            return None, dict(motivo="sem_arquivo")
+            return None
         p = folder / "rais.7z"
         ftp.voidcmd("TYPE I")
         size = ftp.size(name)
@@ -394,6 +392,15 @@ def baixar_rais(folder, year):
             ftp.cwd(f"/pdet/microdados/RAIS/{year}")
             ftp.retrbinary("RETR " + name, out.write, 1024 * 256)
     validar(p.stat().st_size == size, "RAIS truncada")
+    return p
+
+
+def baixar_rais(folder, year):
+    exe = shutil.which("7zz") or shutil.which("7z")
+    validar(exe, "7-Zip ausente")
+    p = arquivo_rais(folder, year)
+    if p is None:
+        return None, dict(motivo="sem_arquivo")
     with subprocess.Popen(
         [exe, "x", "-so", "-bd", "-y", str(p)],
         stdout=subprocess.PIPE,
