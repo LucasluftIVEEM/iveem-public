@@ -63,3 +63,10 @@ details[open] summary{margin-bottom:0}
 #fiscalAudit tbody th{font-weight:500}
 #fiscalAudit td,#fiscalAudit thead th:not(:first-child){text-align:center;width:17%;white-space:nowrap;overflow-wrap:normal}
 #fiscalAudit thead th{color:var(--ink);background:var(--pale)}
+#lookup{margin-top:16px;padding:18px;background:var(--pale);border-radius:10px}
+#lookup label{font-weight:650;display:block}
+#place{display:block;width:100%;max-width:30rem;min-width:0;border:1px solid #788ba1;background:white;color:var(--ink);padding:10px;border-radius:8px;margin:6px 0 14px;font:inherit}
+#origins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));gap:12px}
+#origins div{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}
+#origins strong{color:#005e54}
+#origins .hold{flex-basis:100%;font-weight:500;font-size:.94rem}

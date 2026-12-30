@@ -14,12 +14,27 @@ Os testes do formulário verificaram o texto principal e o link para a ficha em 
 
 [Abrir o painel](https://iveem.com.br/verificacao/#fontes) · [Arquivo da conferência](fontes.json) · [Código e método](../data/preparacao-candidata.md) · [Execuções mensais](https://github.com/LucasluftIVEEM/iveem-public/actions/workflows/atualizar-bases.yml)
 
+### Decisões da revisão de 29/12
+
+**[Conciliação fiscal e comparabilidade da RAIS](conciliacao/README.md)** · [Decisões em 798 registros](conciliacao/decisoes.csv) · [Comparação dos recortes](conciliacao/comparabilidade.json)
+
+| Fonte da FF após a revisão | 2024 | 2025 |
+|---|---:|---:|
+| DCA | 392 | 383 |
+| RREO ajustado | 6 | 10 |
+| PIT do TCE-PR | 1 | 6 |
+| Total | 399 | 399 |
+
+Em 2024, a candidata em revisão cobre os 399 municípios. Em 2025, falta o VAF definitivo. As contas fiscais dos dois anos foram conciliadas. Para comparar 2023 e 2024, aplicamos o estoque principal da RAIS nos dois anos. Usar critérios distintos mudaria o sentido da variação em 14 municípios. A série oficial até 2023 permanece preservada.
+
+A consulta por município apresenta a origem usada em cada ano e sinaliza os [seis casos](conciliacao/deducoes.json) que inviabilizam apenas a razão líquida alternativa. Os números da coleta abaixo medem a cobertura antes das decisões. Os ensaios com DCA bruta e PIT isolado continuam disponíveis para análise de sensibilidade.
+
 | Indicador da coleta | 2024 | 2025 |
 |---|---:|---:|
 | DCA com receita corrente e tributária | 397 | 388 |
 | RREO com as duas contas | 396 | 392 |
 | Municípios com os dois pares | 395 | 387 |
-| Sem nenhum par utilizável | 1 | 6 |
+| Sem par na DCA e no RREO | 1 | 6 |
 | Falhas técnicas remanescentes nas consultas fiscais | 0 | 0 |
 | Meses conciliados no Comex Stat | 12 | 12 |
 | Municípios com registro de exportação | 231 | 234 |
@@ -46,11 +61,11 @@ O leitor passou a reconhecer a codificação do catálogo FTP, o formato CSV e o
 
 A divisão 84 da CNAE sai depois dessa verificação. O controle é estadual e usa uma segunda divulgação da mesma fonte. A conferência de totais não certifica cada célula municipal.
 
-**Comparabilidade com 2023.** O agregado histórico inclui o grupo separado no novo recorte. Mantendo o restante fixo, o [teste de sensibilidade](rais.json) indicou mudança superior a 10⁻¹⁰ ponto em 345 dos 399 resultados de 2023. A diferença média absoluta foi 0,000675 e a máxima foi 0,010979. Nos 397 pares do ensaio de 2024, os valores foram 0,000790 e 0,011574. Antes de incorporar uma extensão, a revisão deverá decidir sobre a continuidade do recorte e quantificar eventual revisão da série. Nenhuma nota histórica mudou.
+**Comparabilidade com 2023.** O agregado histórico inclui o grupo separado no novo recorte. Mantendo o restante fixo, o [teste de sensibilidade](rais.json) indicou mudança superior a 10⁻¹⁰ ponto em 345 dos 399 resultados de 2023. A diferença média absoluta foi 0,000675 e a máxima foi 0,010979. Nos 397 pares do ensaio de 2024, os valores foram 0,000790 e 0,011574. A [comparação com 399 municípios](conciliacao/comparabilidade.json) resolveu o recorte desta candidata. Nenhuma nota histórica mudou.
 
-### O que pode ser calculado
+### Ensaios anteriores à conciliação
 
-- **2024.** O [ensaio com DCA bruta](ensaio-2024.json) cobriu 397 municípios. Faltou o par de receitas da DCA em Guairaçá e Mirador. Mirador tem o par no RREO simplificado. Uma segunda conta com 40 dígitos decimais, os mesmos insumos e o mesmo leitor do VAF encontrou diferença máxima de 1,65 × 10⁻¹⁶ ponto no índice. A repetição reproduziu o arquivo por SHA-256. Essa verificação mede consistência aritmética. A conciliação fiscal continua pendente.
+- **2024.** O [ensaio com DCA bruta](ensaio-2024.json) cobriu 397 municípios. Faltou o par de receitas da DCA em Guairaçá e Mirador. Mirador tem o par no RREO simplificado. Uma segunda conta com 40 dígitos decimais, os mesmos insumos e o mesmo leitor do VAF encontrou diferença máxima de 1,65 × 10⁻¹⁶ ponto no índice. A repetição reproduziu o arquivo por SHA-256. Essa verificação mede consistência aritmética. O [novo teste decimal](conciliacao/decimal-2024.json) cobre os 399 municípios após a conciliação.
 - **2025.** Faltaram 11 pares da DCA. A consulta à SEFA-PR retornou ausência de índice definitivo para o ano-base. Não houve cálculo anual do IVEEM.
 - **2026.** O exercício ainda estava aberto, com 11 meses consecutivos do Comex Stat e 247 cotações do SGS 1 até 29/12. A primeira tentativa de fechamento está programada para 05/01/2027. A disponibilidade depende das cinco fontes.
 
@@ -60,9 +75,9 @@ A [planilha de disponibilidade](cobertura-fiscal.csv) mostra as duas contas por 
 
 No [cenário alternativo de 2024](cenario-pit.json), usamos o PIT para os 399 municípios, sem misturar fontes fiscais. Nas 397 cidades com DCA, a diferença absoluta entre os índices teve média de 0,002640, mediana de 0,002411 e máximo de 0,018714 ponto. Em 11 casos ultrapassou 0,005 ponto. O cenário é experimental e não integra uma candidata.
 
-A [triagem em relação ao histórico](triagem-fiscal.json) comparou a diferença de fragilidade fiscal entre DCA e RREO com a mediana de cada município de 2015 a 2023. Excederam 0,02 ponto, em valor absoluto, 7 dos 395 pares em 2024 e 9 dos 387 em 2025. Esses casos pedem exame. O teste não identifica, por si só, qual fonte adotar nem demonstra erro de prestação de contas.
+A [triagem em relação ao histórico](triagem-fiscal.json) comparou a diferença de fragilidade fiscal entre DCA e RREO com a mediana de cada município de 2015 a 2023. Excederam 0,02 ponto, em valor absoluto, 7 dos 395 pares em 2024 e 9 dos 387 em 2025. Os 16 casos foram examinados na [conciliação](conciliacao/fiscal.json). O teste não identifica, por si só, qual fonte adotar nem demonstra erro de prestação de contas.
 
-A rotina do dia 5 consulta as cinco fontes para cada exercício encerrado. Uma lacuna em ano anterior permite ensaios isolados e impede estender a série por cima dela. A rotina privada do dia 6 tenta reproduzir cálculos novos ou perto do vencimento. Somente dados agregados de controle são divulgados. Os testes de mudança de ano e de falhas usam casos simulados. Consulte o [procedimento e os requisitos](../data/preparacao-candidata.md).
+A rotina do dia 5 consulta as cinco fontes para cada exercício encerrado. Uma lacuna em ano anterior permite ensaios isolados e impede estender a série por cima dela. A rotina privada do dia 6 tenta reproduzir cálculos novos ou perto do vencimento. Divulgamos controles agregados e a origem das decisões por município sem os escores em revisão. Os testes de mudança de ano e de falhas usam casos simulados. Consulte o [procedimento e os requisitos](../data/preparacao-candidata.md).
 
 
 O [teste retrospectivo](retrospectiva.json) reconstituiu 2023 para os 399 municípios usando insumos históricos de referência. O erro máximo no IVEEM foi de 3,33 × 10⁻¹⁶. O teste exercita o processamento dos agregados, os cálculos e o confronto com a referência. Os controles de falhas e de extensão sintética em pasta temporária são separados desse ensaio real.

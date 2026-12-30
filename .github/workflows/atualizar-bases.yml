@@ -12,6 +12,13 @@ on:
       - 'qa/retencao.py'
       - 'qa/cenario_pit.py'
       - 'qa/ponte_rais.py'
+      - 'qa/reaplicar_fiscal.py'
+      - 'qa/conciliacao_fiscal.py'
+      - 'qa/revisar_rais.py'
+      - 'qa/comparabilidade.py'
+      - 'qa/reconsultar_fontes.py'
+      - 'qa/reconsultar_deducoes.py'
+      - 'verificacao/conciliacao/**'
       - 'qa/triagem_fiscal.py'
       - 'qa/conferir_parcial.py'
       - 'qa/fontes_anuais.py'
@@ -67,7 +74,7 @@ jobs:
           PY
       - name: Conferir as cinco fontes e calcular anos completos para revisão
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        run: python qa/atualizar_bases.py "$RUNNER_TEMP/iveem" --monitorar
+        run: python qa/atualizar_bases.py "$RUNNER_TEMP/iveem" --monitorar --revisadas
       - uses: actions/upload-artifact@v4
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

@@ -210,7 +210,9 @@ def extrair_rais(stream, *, controle=None):
             "INDVINCULOATIVO3112IND",
         }
     )
-    cnae = index({"CNAE20CLASSE"} if "CNAE20CLASSE" in keys else {"CNAE20SUBCLASSE"})
+    sub = index({"CNAE20SUBCLASSE"}) if "CNAE20SUBCLASSE" in keys else None
+    classe = index({"CNAE20CLASSE"}) if "CNAE20CLASSE" in keys else None
+    validar(sub is not None or classe is not None, "sem CNAE")
     # O MTE segrega os vínculos abandonados do estoque principal.
     # Não presumir que o indicador ausente significa zero.
     col_abandono = {"INDVINCULOABANDONADO", "VINCULOABANDONADO"}
@@ -218,8 +220,18 @@ def extrair_rais(stream, *, controle=None):
     if controle is not None:
         validar(abandono is not None, "indicador de abandono ausente")
         controle.update(ativos_antes=0, abandonados=0)
-    # A RAIS pode trazer classe e subclasse, dando preferência à classe.
-    largura = 5 if keys[cnae] == "CNAE20CLASSE" else 7
+
+    def divisao(raw, largura):
+        if not raw or (raw.isdigit() and not raw.strip("0")):
+            return None
+        validar(
+            raw.isascii() and raw.isdigit() and len(raw) in (largura - 1, largura),
+            "CNAE incompleta",
+        )
+        d = int(raw.zfill(largura)[:2])
+        validar(d in DIVISOES, "CNAE desconhecida")
+        return d
+
     jobs = {c: Counter() for c in CODES}
     # O corpo só exige leitura de códigos ASCII. Latin-1 preserva todos os bytes,
     # inclusive nas colunas textuais não utilizadas.
@@ -246,13 +258,12 @@ def extrair_rais(stream, *, controle=None):
                 if controle is not None:
                     controle["abandonados"] += 1
                 continue
-        raw = cols[cnae].strip()
-        validar(
-            raw.isascii() and raw.isdigit() and len(raw) in (largura - 1, largura),
-            "CNAE incompleta",
-        )
-        d = int(raw.zfill(largura)[:2])
-        validar(d in DIVISOES, "CNAE desconhecida")
+        # A leitura de referência usa a subclasse primeiro. Não resolver conflito por omissão.
+        a = divisao(cols[sub].strip(), 7) if sub is not None else None
+        b = divisao(cols[classe].strip(), 5) if classe is not None else None
+        validar(not a or not b or a == b, "divisões discordantes")
+        d = a or b
+        validar(d is not None, "sem divisão CNAE")
         jobs[c][d] += 1
     return jobs
 

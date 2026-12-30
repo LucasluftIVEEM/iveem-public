@@ -1,0 +1,150 @@
+{
+  "anos": [
+    {
+      "ano": 2024,
+      "municipios": 399,
+      "origens": {
+        "dca": 392,
+        "rreo": 6,
+        "tce": 1
+      },
+      "decisoes": {
+        "dca_confirmada": 388,
+        "dca_conflito": 2,
+        "rreo_conflito": 5,
+        "dca_sem_rreo": 2,
+        "tce": 1,
+        "rreo_lacuna": 1
+      },
+      "pares_dca_com_soma_conferida": 397,
+      "pares_pit_com_12_meses": 399,
+      "liquida_nao_calculavel": 3,
+      "sensibilidade": {
+        "janela_disponivel": {
+          "mudancas": 0,
+          "maxima_ff": 0.0
+        },
+        "mediana_expansiva": {
+          "mudancas": 0,
+          "maxima_ff": 0.0
+        },
+        "tau_0.01": {
+          "mudancas": 7,
+          "maxima_ff": 0.017169916857373888
+        },
+        "tau_0.02": {
+          "mudancas": 0,
+          "maxima_ff": 0.0
+        },
+        "tau_0.03": {
+          "mudancas": 1,
+          "maxima_ff": 0.020438044394235657
+        },
+        "tau_0.04": {
+          "mudancas": 1,
+          "maxima_ff": 0.020438044394235657
+        },
+        "tau_0.05": {
+          "mudancas": 3,
+          "maxima_ff": 0.048598208457140586
+        }
+      },
+      "comparacoes_brutas": {
+        "ff_dca": {
+          "pares": 397,
+          "media_absoluta_ff": 0.0006727423073809953,
+          "maxima_absoluta_ff": 0.08335631612593462,
+          "acima_de_002": 5
+        },
+        "ff_rreo": {
+          "pares": 396,
+          "media_absoluta_ff": 0.010099134131641199,
+          "maxima_absoluta_ff": 0.043900331674170956,
+          "acima_de_002": 8
+        },
+        "ff_pit": {
+          "pares": 399,
+          "media_absoluta_ff": 0.009992372938700587,
+          "maxima_absoluta_ff": 0.043900331674170956,
+          "acima_de_002": 7
+        }
+      },
+      "sha256_ff": "c3e995ff575d5f6a8807689f2734e2e40610a62a02816d10866ff824f32781a2"
+    },
+    {
+      "ano": 2025,
+      "municipios": 399,
+      "origens": {
+        "dca": 383,
+        "rreo": 10,
+        "tce": 6
+      },
+      "decisoes": {
+        "dca_confirmada": 378,
+        "rreo_lacuna": 5,
+        "dca_conflito": 4,
+        "rreo_conflito": 5,
+        "tce": 6,
+        "dca_sem_rreo": 1
+      },
+      "pares_dca_com_soma_conferida": 388,
+      "pares_pit_com_12_meses": 399,
+      "liquida_nao_calculavel": 3,
+      "sensibilidade": {
+        "janela_disponivel": {
+          "mudancas": 0,
+          "maxima_ff": 0.0
+        },
+        "mediana_expansiva": {
+          "mudancas": 10,
+          "maxima_ff": 0.001121359922018984
+        },
+        "tau_0.01": {
+          "mudancas": 2,
+          "maxima_ff": 0.018150082710888155
+        },
+        "tau_0.02": {
+          "mudancas": 0,
+          "maxima_ff": 0.0
+        },
+        "tau_0.03": {
+          "mudancas": 0,
+          "maxima_ff": 0.0
+        },
+        "tau_0.04": {
+          "mudancas": 1,
+          "maxima_ff": 0.0370149842006775
+        },
+        "tau_0.05": {
+          "mudancas": 1,
+          "maxima_ff": 0.0370149842006775
+        }
+      },
+      "comparacoes_brutas": {
+        "ff_dca": {
+          "pares": 388,
+          "media_absoluta_ff": 0.0009195257806603929,
+          "maxima_absoluta_ff": 0.09799145563986517,
+          "acima_de_002": 5
+        },
+        "ff_rreo": {
+          "pares": 392,
+          "media_absoluta_ff": 0.010570768212296614,
+          "maxima_absoluta_ff": 0.15713795821441168,
+          "acima_de_002": 7
+        },
+        "ff_pit": {
+          "pares": 399,
+          "media_absoluta_ff": 0.010197880366065937,
+          "maxima_absoluta_ff": 0.042702779183819116,
+          "acima_de_002": 9
+        }
+      },
+      "sha256_ff": "d3feacc4ddb3688e93fe5b990e72ad4dfed174b7e267706c575fdf196016c959"
+    }
+  ],
+  "referencia": "b9b5ee945d14b49e82de80737475dfbfe950fb0eb55fcf24be96124e63cd528b",
+  "metodo": "Extensão prospectiva da R13-v2. Mediana municipal fixa de 2015 a 2023 e dois anos anteriores para escala e trajetória. Sem arredondamento intermediário para a decisão.",
+  "publicacao_de_escores": false,
+  "sha256_decisoes": "172827ef1e2f46822fce24f88c617365f6e53f319adf7a738dc21b0a1e6263df"
+}

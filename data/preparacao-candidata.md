@@ -22,9 +22,15 @@ O trabalho de coleta tem acesso de leitura ao repositório. Um trabalho separado
 
 Para o VAF, `sha256` identifica o HTML recebido, inclusive a hora de impressão. O campo `sha256_valores` identifica apenas as 399 linhas de código e VAF, no formato detalhado no [controle de 2024](../verificacao/vaf-2024.json). Comparar o mesmo ano-base e a mesma edição. A mudança do hash do HTML, isoladamente, não demonstra revisão dos valores.
 
+### Decisão para 2024 e 2025
+
+A [revisão fiscal e da RAIS](../verificacao/conciliacao/README.md) documenta os 798 casos, as exceções e o recorte de 2023 para medir a variação de 2024. A edição oficial de 2006 a 2023 continua disponível sem alterações. Para o emprego, o leitor usa a divisão da subclasse válida da CNAE e recorre à classe quando necessário. Divergências de divisão bloqueiam a nova coleta. Sem indicador de abandono no arquivo de 2022, não se extrapola o filtro.
+
+A opção `--revisadas` é usada pelo monitor mensal. Para 2024 e 2025 sem arquivo de FF fornecido, ela [reaplica as decisões](../qa/reaplicar_fiscal.py) somente quando coincidem os hashes da conferência Siconfi, dos ZIP do PIT das lacunas, das decisões e do arquivo fiscal reconstruído. Uma alteração suspende a reutilização. O relatório distingue a cobertura inicial da DCA do total conciliado. Para outros anos, é preciso conferir novamente as contas. O procedimento da candidata usa a mediana fixa de 2015 a 2023 e os dois anos anteriores para a trajetória e a escala.
+
 ### Tratamento fiscal
 
-A DCA fornece uma razão inicial de 1 − RT/RC. Também se conserva, na área restrita, a diferença para a razão bruta do RREO. Essas medidas podem ter perímetros distintos. A rotina nunca substitui automaticamente uma lacuna pelo RREO nem interpreta a diferença bruta como o limiar ajustado da R13. Com 399 razões da DCA é possível ensaiar uma candidata preliminar. A equivalência fiscal precisa ser verificada antes da publicação. Para usar a conciliação documentada, fornecer o arquivo de decisões descrito abaixo. As [regras históricas](../analises/05-contas.md) e os [cinco cenários de sensibilidade](../qa/verificar_limiares.py) continuam disponíveis.
+A DCA fornece uma razão inicial de 1 − RT/RC. Também se conserva, na área restrita, a diferença para a razão bruta do RREO. Essas medidas podem ter perímetros distintos. A falta de uma conta, por si só, não autoriza o uso do RREO. O limiar ajustado da R13 exige descontar a diferença municipal habitual. Com 399 razões da DCA é possível ensaiar uma candidata preliminar. A equivalência fiscal precisa ser verificada antes da publicação. Para usar a conciliação documentada, selecionar `--revisadas` ou fornecer o arquivo de decisões descrito abaixo. As [regras históricas](../analises/05-contas.md) e os [cinco cenários de sensibilidade](../qa/verificar_limiares.py) continuam disponíveis.
 
 ### Escala e cálculo
 
@@ -39,7 +45,7 @@ Usar Python 3.12, lxml, openpyxl 3.1.5, defusedxml e 7-Zip atualizado. O diretó
 ```bash
 python qa/test_atualizar.py -v
 python qa/validar_candidata.py --self-test
-python qa/atualizar_bases.py /area-privada/rodada-nova
+python qa/atualizar_bases.py /area-privada/rodada-nova --monitorar --revisadas
 python qa/atualizar_bases.py /area-privada/revisao --ate 2024 --insumos /area-privada/entradas
 ```
 
@@ -101,7 +107,7 @@ python qa/conferir_parcial.py /area-privada/rodada 2024
 ```
 
 
-### Comparações da rodada de 29/12/2026
+### Comparações iniciais da rodada de 29/12/2026, antes da conciliação
 
 O [controle da RAIS](../qa/ponte_rais.py) confere os agregados com e sem o filtro de abandono, as somas por divisão e a publicação do MTE. A pasta anterior contém a subpasta de 2023 com os arquivos históricos do recálculo e as subpastas de 2024 e 2025 com agregados de todos os ativos e manifestos. A pasta filtrada contém o agregado de 2023 com o indicador de abandono igual a zero e o manifesto. A rodada reúne os insumos filtrados de 2024 e 2025, o ensaio de 2024 e os arquivos de controle. A medição de sensibilidade usa os mesmos limites e congela os demais componentes de cada ano.
 

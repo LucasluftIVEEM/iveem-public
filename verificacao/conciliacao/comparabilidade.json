@@ -1,0 +1,213 @@
+{
+  "anos": [
+    {
+      "abandonados": null,
+      "ano": 2022,
+      "ativos": 3461341,
+      "classe_disponivel": true,
+      "divisoes_discordantes": 0,
+      "fora_do_catalogo": 0,
+      "indicador_abandono": false,
+      "original": {
+        "municipios": 399,
+        "pares": 14719,
+        "sha256": "0ffe58e980f2af948a66579153e265f4cc1252722a1fcd333e23bcc47c19967e",
+        "total": 3461341
+      },
+      "principal": null,
+      "sem_divisao": 0,
+      "sha256_fonte": "02b6baa6d3f749f53d5b272625f1cc8ab29e1cfa1bd840b1d2d42449e08ee2f1",
+      "subclasse_disponivel": true,
+      "via_classe": 0,
+      "sha256_agregado_original": "a69e950f0f47cf3e715e52f339c943f774f6207b3864dadb07efa916c1fcdc6a"
+    },
+    {
+      "abandonados": 29449,
+      "ano": 2023,
+      "ativos": 3607518,
+      "classe_disponivel": true,
+      "divisoes_discordantes": 0,
+      "fora_do_catalogo": 0,
+      "indicador_abandono": true,
+      "original": {
+        "municipios": 399,
+        "pares": 14881,
+        "sha256": "7f83c64ef745064a38e5252bd3cc270ccd71c6fd2ff1c7df041dad937136c8e1",
+        "total": 3607518
+      },
+      "principal": {
+        "municipios": 399,
+        "pares": 14810,
+        "sha256": "f4bf99871525dc28071ea7656d8bdb4d211ba5b817c2e42a5765b4af476d82ad",
+        "total": 3578069
+      },
+      "sem_divisao": 0,
+      "sha256_fonte": "013f5248990d3f94ffe54b91627604227f23a58800bf6ed0bc0d89f9b695e178",
+      "subclasse_disponivel": true,
+      "via_classe": 0,
+      "sha256_agregado_original": "76c18381c5e50b90752b52c4ed0e4248388f65ca9409ffca1e0f712e198bec65",
+      "sha256_agregado_principal": "cb1ba55030d14fa78303e62355db13aa47ee0794b43dcc834ef4c5eb4bbae77c",
+      "diferencas_municipais": {
+        "CP": {
+          "n": 399,
+          "acima_de_1e_10": 345,
+          "media_absoluta": 0.0017368416144576877,
+          "mediana_absoluta": 0.00047788950287419585,
+          "maxima_absoluta": 0.03608601372907777
+        },
+        "BSOF": {
+          "n": 399,
+          "acima_de_1e_10": 344,
+          "media_absoluta": 0.0008998346755623269,
+          "mediana_absoluta": 0.00027281609339380175,
+          "maxima_absoluta": 0.034407385599768525
+        },
+        "ESE": {
+          "n": 399,
+          "acima_de_1e_10": 345,
+          "media_absoluta": 0.0026667175718807887,
+          "mediana_absoluta": 0.0009900284336166187,
+          "maxima_absoluta": 0.06371148180146649
+        },
+        "IVEEM": {
+          "n": 399,
+          "acima_de_1e_10": 345,
+          "media_absoluta": 0.0006747250776028228,
+          "mediana_absoluta": 0.00021549002061288514,
+          "maxima_absoluta": 0.010978893817045643
+        }
+      }
+    },
+    {
+      "abandonados": 37359,
+      "ano": 2024,
+      "ativos": 3717135,
+      "classe_disponivel": true,
+      "divisoes_discordantes": 0,
+      "fora_do_catalogo": 0,
+      "indicador_abandono": true,
+      "original": {
+        "municipios": 399,
+        "pares": 15047,
+        "sha256": "4639a0100dcc5a9dbad42a8e2dc2388f04209cdcd780ab4e812d24ef5701630d",
+        "total": 3717135
+      },
+      "principal": {
+        "municipios": 399,
+        "pares": 14954,
+        "sha256": "d9f5f721803f1d5fffc6e599a9d8110660291fb61f02dd6c2580511d08d3aa76",
+        "total": 3679776
+      },
+      "sem_divisao": 0,
+      "sha256_fonte": "6b062f90a01a14ed073dfea2e3b515b696a5cce7ea32ae7272608f8dcab16c07",
+      "subclasse_disponivel": true,
+      "via_classe": 0,
+      "sha256_agregado_original": "1c3472d69bcb5907a78206d53bac77dbf142b34e7c3844dda2050856696da404",
+      "sha256_agregado_principal": "6c5d2b3490e9a751e2abd6df740b80cc7678dc4ab4b7201757c03bf033116e89",
+      "diferencas_municipais": {
+        "CP": {
+          "n": 399,
+          "acima_de_1e_10": 364,
+          "media_absoluta": 0.0019627804425919873,
+          "mediana_absoluta": 0.0007044062392457667,
+          "maxima_absoluta": 0.04476885651563331
+        },
+        "BSOF": {
+          "n": 399,
+          "acima_de_1e_10": 364,
+          "media_absoluta": 0.0010611553108473234,
+          "mediana_absoluta": 0.00036580681741971155,
+          "maxima_absoluta": 0.035654510218463664
+        },
+        "ESE": {
+          "n": 399,
+          "acima_de_1e_10": 364,
+          "media_absoluta": 0.003117543629074589,
+          "mediana_absoluta": 0.001395144413575633,
+          "maxima_absoluta": 0.05420401408441902
+        },
+        "IVEEM": {
+          "n": 399,
+          "acima_de_1e_10": 364,
+          "media_absoluta": 0.000790134698784528,
+          "mediana_absoluta": 0.00029138084654167784,
+          "maxima_absoluta": 0.011573538213227208
+        }
+      }
+    },
+    {
+      "abandonados": 40491,
+      "ano": 2025,
+      "ativos": 3846728,
+      "classe_disponivel": true,
+      "divisoes_discordantes": 0,
+      "fora_do_catalogo": 0,
+      "indicador_abandono": true,
+      "original": {
+        "municipios": 399,
+        "pares": 15156,
+        "sha256": "888b6886ac00bb6ae5484c9d2a39beee57948489b40c3e41fa0f40b1f84db51a",
+        "total": 3846728
+      },
+      "principal": {
+        "municipios": 399,
+        "pares": 15056,
+        "sha256": "64218289997b3b7846a2c8411a95c686979f41b58127c316e8901c4ed061343b",
+        "total": 3806237
+      },
+      "sem_divisao": 0,
+      "sha256_fonte": "c537caaaa8318b04e6f4cbbc7e59b130988668b7ea58ce67a0ab2caebf2f5bd0",
+      "subclasse_disponivel": true,
+      "via_classe": 0,
+      "sha256_agregado_original": "77f8a04c5309c3ac584f0ba58b7f8b1487ac1ff9aefd31bf39405e7a6d50143b",
+      "sha256_agregado_principal": "949d2f74671a357c384d5c3060f0b77eb90c65ee615f30050630abd19ea91d57",
+      "diferencas_municipais": {
+        "CP": {
+          "n": 399,
+          "acima_de_1e_10": 369,
+          "media_absoluta": 0.0019380474823630508,
+          "mediana_absoluta": 0.000765071805351486,
+          "maxima_absoluta": 0.03499362514171234
+        },
+        "BSOF": {
+          "n": 399,
+          "acima_de_1e_10": 368,
+          "media_absoluta": 0.0011408661450424764,
+          "mediana_absoluta": 0.00041371975771897773,
+          "maxima_absoluta": 0.044624189707395345
+        },
+        "ESE": {
+          "n": 399,
+          "acima_de_1e_10": 369,
+          "media_absoluta": 0.0032497141675472893,
+          "mediana_absoluta": 0.0014270610396440592,
+          "maxima_absoluta": 0.04936020843395625
+        }
+      }
+    }
+  ],
+  "regra": "Preservar a série original. Variação 2023–2024 pelo estoque principal nos dois anos. Não comparar diretamente a candidata filtrada e a referência sem filtro. Sem retroação do indicador aos anos anteriores.",
+  "referencia_variacao": "principal_2024 menos principal_2023",
+  "tolerancia": 1e-10,
+  "contrastes": {
+    "variacao_todos": {
+      "n": 399,
+      "acima_de_1e_10": 364,
+      "media_absoluta": 0.0002732786548594129,
+      "mediana_absoluta": 7.969776675598172e-05,
+      "maxima_absoluta": 0.008319440399057076,
+      "sentido_distinto": 6
+    },
+    "variacao_mista_nao_usar": {
+      "n": 399,
+      "acima_de_1e_10": 345,
+      "media_absoluta": 0.0006747250776028228,
+      "mediana_absoluta": 0.00021549002061288514,
+      "maxima_absoluta": 0.010978893817045643,
+      "sentido_distinto": 14
+    }
+  },
+  "sha256_candidata": "762502facab7cbfd28f17fb5a90668b488aadde0629ff94f828294c0f8019990",
+  "sha256_ponte": "5490d22e9ffccbc37b7c35653550dd001444ea5bbe08e3bfb3f1ce5da3a7f510",
+  "publicacao_de_escores": false
+}

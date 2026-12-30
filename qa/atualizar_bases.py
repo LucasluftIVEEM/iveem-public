@@ -97,6 +97,7 @@ def contas_conciliadas(folder, year):
     meta = autorizado(folder, year, "ff.csv")
     values = {}
     flags = {}
+    origens = {}
     with (folder / "ff.csv").open(encoding="utf-8-sig") as f:
         for r in csv.DictReader(f, delimiter=";"):
             c = r["codigo_ibge_7d"]
@@ -122,10 +123,14 @@ def contas_conciliadas(folder, year):
                 "ajuste sem fonte",
             )
             values[c] = ff
+            origens[r["origem"]] = origens.get(r["origem"], 0) + 1
             if r["origem"] != "dca":
-                flags[c] = ["RAIS_ESOCIAL", "FF_AJUSTADA"]
+                flags[c] = [
+                    "RAIS_ESOCIAL",
+                    "FF_RECUPERADA" if r["origem"] == "tce" else "FF_AJUSTADA",
+                ]
     validar(len(values) == 399, "FF incompleta")
-    return values, flags, meta
+    return values, flags, dict(meta, origens=origens)
 
 
 def preparar(folder, year, history=None):
@@ -158,7 +163,10 @@ def preparar(folder, year, history=None):
             elif name == "FINBRA/Siconfi" and (folder / "ff.csv").exists():
                 values, flags, decl = contas_conciliadas(folder, year)
                 meta = dict(
-                    municipios=len(values), edicao="conciliada", sha256=decl["sha256"]
+                    municipios=len(values),
+                    edicao="conciliada",
+                    sha256=decl["sha256"],
+                    origens=decl["origens"],
                 )
             else:
                 values, meta = fn(folder, year)
@@ -220,7 +228,11 @@ def gerar(pasta, base, cidades, series, registros, ultimo):
             provenance=ORIGEM[name],
             licensing="Uso interno. Verificar termos de cada edição antes de redistribuir.",
             coverage="399 municípios ou média estadualmente aplicada do SGS 1",
-            treatments="Limites da R13 fixos. FF bruta preliminar salvo conciliação documentada. Ver inventário por fonte.",
+            treatments=(
+                "RAIS desde 2024 sem vínculos abandonados. Para variações com 2023 usar o recálculo de comparação. Divisão 84 excluída."
+                if name == "RAIS" and ultimo > 2023
+                else "Limites da R13 fixos. FF bruta preliminar salvo conciliação documentada. Ver inventário por fonte."
+            ),
             sha256=sha(p),
         )
     m = dict(
@@ -322,7 +334,9 @@ def testar_parcial(folder, ano, fontes, meta):
     )
 
 
-def executar(destino, ate, cache=None, history=None, *, monitorar=False):
+def executar(
+    destino, ate, cache=None, history=None, *, monitorar=False, revisadas=False
+):
     data_local = hoje()
     base, cidades = load()
     validate(base, cidades)
@@ -359,6 +373,64 @@ def executar(destino, ate, cache=None, history=None, *, monitorar=False):
         if history:
             flags = {r[0]: r[7] for r in base if r[1] == year}
         rec = dict(ano=year, fontes=status, situacao="incompleto")
+        aplicar = (
+            revisadas
+            and not history
+            and year in (2024, 2025)
+            and not (folder / "ff.csv").exists()
+        )
+        if (monitorar or aplicar) and not history:
+            pares, controle = {}, {}
+            lacunas = status.get("FINBRA/Siconfi", {}).get("lacunas_dca", [])
+            if 0 < len(lacunas) <= 40:
+                # A disponibilidade isolada não autoriza nenhuma decisão.
+                try:
+                    pares, controle = conferir_pit(folder / "pit", year, lacunas)
+                    salvar(folder / "conferencia-pit.json", controle)
+                    rec["pit"] = dict(
+                        solicitados=len(lacunas),
+                        conferidos=controle["conferidos"],
+                        substituicao_automatica=False,
+                        sha256=sha(folder / "conferencia-pit.json"),
+                    )
+                except Exception:
+                    rec["pit"] = dict(
+                        solicitados=len(lacunas),
+                        conferidos=0,
+                        substituicao_automatica=False,
+                    )
+            if aplicar:
+                from reaplicar_fiscal import reaplicar
+
+                chave = "FINBRA/Siconfi"
+                fiscal = status[chave]
+                try:
+                    valores, flags, metodo = reaplicar(
+                        folder, year, fiscal, pares, controle
+                    )
+                except (
+                    OSError,
+                    ValueError,
+                    KeyError,
+                    ArithmeticError,
+                    TypeError,
+                    StopIteration,
+                ):
+                    # Uma revisão ou falha da fonte suspende as decisões antigas.
+                    real.pop(chave, None)
+                    fiscal.update(
+                        estado="pendente", motivo="validacao", conciliacao="rever"
+                    )
+                else:
+                    real[chave] = valores
+                    status[chave] = metodo
+                print(
+                    year,
+                    "Conciliação fiscal",
+                    status[chave]["estado"],
+                    status[chave].get("origens", {}),
+                    flush=True,
+                )
         if len(real) == len(FONTES):
             if year != ultimo + 1:
                 rec["situacao"] = "intervalo"
@@ -378,25 +450,6 @@ def executar(destino, ate, cache=None, history=None, *, monitorar=False):
             parcial = testar_parcial(folder, year, real, status)
             if parcial:
                 rec["teste_parcial"] = parcial
-        if monitorar and not history:
-            lacunas = status.get("FINBRA/Siconfi", {}).get("lacunas_dca", [])
-            if 0 < len(lacunas) <= 40:
-                # Controle adicional sem substituir as contas, mesmo em caso de concordância.
-                try:
-                    _, controle = conferir_pit(folder / "pit", year, lacunas)
-                    salvar(folder / "conferencia-pit.json", controle)
-                    rec["pit"] = dict(
-                        solicitados=len(lacunas),
-                        conferidos=controle["conferidos"],
-                        substituicao_automatica=False,
-                        sha256=sha(folder / "conferencia-pit.json"),
-                    )
-                except Exception:
-                    rec["pit"] = dict(
-                        solicitados=len(lacunas),
-                        conferidos=0,
-                        substituicao_automatica=False,
-                    )
         records.append(rec)
     resultado = dict(
         referencia=VERSION,
@@ -451,17 +504,36 @@ if __name__ == "__main__":
         action="store_true",
         help="Conferir também o PIT e a cobertura do ano corrente",
     )
+    cli.add_argument(
+        "--revisadas",
+        action="store_true",
+        help="Reproduzir apenas as decisões de 2024 e 2025 com hashes confirmados",
+    )
     cli.add_argument("--repetir-2023", type=Path, metavar="TABELA_R13")
     a = cli.parse_args()
     ate = a.ate or (ULTIMO if a.repetir_2023 else hoje().year - 1)
-    r = executar(a.destino, ate, a.insumos, a.repetir_2023, monitorar=a.monitorar)
+    r = executar(
+        a.destino,
+        ate,
+        a.insumos,
+        a.repetir_2023,
+        monitorar=a.monitorar,
+        revisadas=a.revisadas,
+    )
     # A coleta automática e a retenção privada só prosseguem após a segunda conta.
     for registro in r["anos"]:
-        if registro.get("teste_parcial", {}).get("estado") == "ensaio_dca":
+        conciliada = (
+            registro["situacao"] == "revisao"
+            and registro["fontes"]["FINBRA/Siconfi"].get("edicao") == "conciliada"
+        )
+        if (
+            conciliada
+            or registro.get("teste_parcial", {}).get("estado") == "ensaio_dca"
+        ):
             from conferir_parcial import conferir
 
             ano = registro["ano"]
-            controle = conferir(a.destino, ano)
+            controle = conferir(a.destino, ano, candidata=conciliada)
             salvar(a.destino / str(ano) / "conferencia-decimal.json", controle)
             print(
                 ano,

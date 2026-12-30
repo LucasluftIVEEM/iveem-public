@@ -63,11 +63,43 @@ with sync_playwright() as p:
             expect(page.locator("#employmentAudit a").first).to_have_attribute(
                 "href", "rais.json"
             )
-            for seletor in ["#scenarios p[data-i]", "#employmentAudit p[data-i]"]:
+            expect(page.locator("#place option")).to_have_count(399)
+            page.locator("#place").select_option("4116000")
+            expect(page.locator("#origins .hold")).to_have_count(2)
+            page.locator("#place").select_option("4123824")
+            expect(page.locator("#origins .hold")).to_have_count(1)
+            for c, origens in [
+                ("4108908", ["PIT/TCE-PR", "PIT/TCE-PR"]),
+                ("4115903", ["RREO", "PIT/TCE-PR"]),
+                ("4118204", ["DCA", "RREO"]),
+            ]:
+                page.locator("#place").select_option(c)
+                expect(page.locator("#origins .hold")).to_have_count(0)
+                for j, src in enumerate(origens):
+                    expect(page.locator("#origins strong").nth(j)).to_contain_text(src)
+            expect(page.locator("#reports article").first).to_contain_text(
+                "DCA 392 · RREO 6 · PIT/TCE-PR 1"
+            )
+            expect(page.locator("#reports article").nth(1)).to_contain_text(
+                "DCA 383 · RREO 10 · PIT/TCE-PR 6"
+            )
+            for seletor in [
+                "#scenarios p[data-i]",
+                "#employmentAudit [data-i=stock]",
+                "#employmentAudit [data-i=bridge]",
+                "#decisions [data-i=choice]",
+            ]:
                 paragrafo = page.locator(seletor).inner_text()
                 assert len(paragrafo) > 30
                 if not lang.startswith("pt"):
-                    assert not paragrafo.startswith(("Testamos", "Os totais"))
+                    assert not paragrafo.startswith(
+                        (
+                            "Testamos",
+                            "Os totais",
+                            "Consulte a fonte",
+                            "Para comparar 2023 e 2024",
+                        )
+                    )
             for card in page.locator("#reports details summary").all():
                 card.click()
             assert page.evaluate(
@@ -162,6 +194,14 @@ with sync_playwright() as p:
     page.locator("#latest").click()
     expect(page.locator("#status")).to_contain_text("salvo")
     amostra = json.loads(json.dumps(dados))
+    page.route(
+        "**/conciliacao/decisoes.csv", lambda route: route.fulfill(body="alterado")
+    )
+    page.goto(url + "/verificacao/?test=csv#fontes", wait_until="networkidle")
+    expect(page.locator("#choiceFailed")).to_be_visible()
+    expect(page.locator("#lookup")).to_be_hidden()
+    expect(page.locator("#reports article")).to_have_count(2)
+    page.unroute("**/conciliacao/decisoes.csv")
     page.route("**/verificacao/fontes.json", lambda route: route.fulfill(json={}))
     page.goto(url + "/verificacao/?test=fonte#M044", wait_until="networkidle")
     expect(page.locator("#entry-M044[open]")).to_be_visible()

@@ -1,4 +1,4 @@
-"""Segunda conta aritmética de um ensaio local com DCA bruta. Não divulga escores."""
+"""Segunda conta aritmética de um ensaio ou de uma candidata local. Não divulga escores."""
 
 from collections import defaultdict
 import argparse
@@ -16,29 +16,69 @@ def ler(p):
     return json.loads(p.read_bytes())
 
 
-def conferir(pasta, ano):
+def conferir(pasta, ano, *, candidata=False):
     referencia = ler(ROOT / "ciencia/01-reconstrucao.json")
     relatorio = ler(pasta / "fontes.json")
     d = pasta / str(ano)
     ficha = next(a for a in relatorio["anos"] if a["ano"] == ano)
-    teste = ficha["teste_parcial"]
-    arquivo = d / "teste-parcial.json"
-    validar(
-        teste["estado"] == "ensaio_dca" and sha(arquivo) == teste["sha256"],
-        "hash do ensaio",
-    )
-    a = ler(arquivo)
-    validar(
-        a["ano"] == ano
-        and a["oficial"] is False
-        and a["publicacao_autorizada"] is False,
-        "ensaios somente",
-    )
+    ajustes = {}
+    sinalizadores = {}
+    if candidata:
+        arquivo = pasta / "candidato.json"
+        validar(
+            ficha["situacao"] == "revisao"
+            and sha(arquivo) == relatorio["sha256_candidata"]
+            and relatorio["publicacao_autorizada"] is False,
+            "candidata",
+        )
+        registro = ficha["fontes"]["FINBRA/Siconfi"]
+        validar(
+            registro.get("edicao") == "conciliada"
+            and sha(d / "ff.csv") == registro.get("sha256_ff", registro["sha256"]),
+            "contas",
+        )
+        a = dict(linhas=[r for r in ler(arquivo) if r[1] == ano], sem_par_dca=[])
+        teste = dict(municipios=399)
+        fiscal = {}
+        with (d / "ff.csv").open(encoding="utf-8-sig") as fp:
+            for r in csv.DictReader(fp, delimiter=";"):
+                c = r["codigo_ibge_7d"]
+                validar(c not in fiscal and int(r["ano"]) == ano, "conta duplicada")
+                fiscal[c] = (r["rc"], r["rt"])
+                ajustes[c] = D(r["ajuste"])
+                sinalizadores[c] = ["RAIS_ESOCIAL"] + {
+                    "dca": [],
+                    "rreo": ["FF_AJUSTADA"],
+                    "tce": ["FF_RECUPERADA"],
+                }[r["origem"]]
+    else:
+        teste = ficha["teste_parcial"]
+        arquivo = d / "teste-parcial.json"
+        validar(
+            teste["estado"] == "ensaio_dca" and sha(arquivo) == teste["sha256"],
+            "hash do ensaio",
+        )
+        a = ler(arquivo)
+        validar(
+            a["ano"] == ano
+            and a["oficial"] is False
+            and a["publicacao_autorizada"] is False,
+            "ensaios somente",
+        )
+        validar(
+            sha(d / "conferencia-fiscal.json")
+            == ficha["fontes"]["FINBRA/Siconfi"]["sha256"],
+            "digest fiscal",
+        )
+        fiscal = {
+            r["ibge"]: r["dca"]
+            for r in ler(d / "conferencia-fiscal.json")
+            if r.get("dca")
+        }
     for f, k in [
         ("bcb.json", "BCB"),
         ("vaf.html", "VAF"),
         ("rais.csv", "RAIS"),
-        ("conferencia-fiscal.json", "FINBRA/Siconfi"),
     ]:
         validar(sha(d / f) == ficha["fontes"][k]["sha256"], "insumo alterado")
     freq = defaultdict(dict)
@@ -49,9 +89,6 @@ def conferir(pasta, ano):
             validar(int(r["ano"]) == ano and setor not in freq[i], "chave RAIS")
             if setor != 84:
                 freq[i][setor] = D(r["vinculos_ativos"])
-    fiscal = {
-        r["ibge"]: r["dca"] for r in ler(d / "conferencia-fiscal.json") if r.get("dca")
-    }
     mdic = d / "mdic"
     codigos = {
         r["text"]: str(r["id"])
@@ -85,13 +122,16 @@ def conferir(pasta, ano):
         ctx.prec = 40
         cambio = sum(taxas) / len(taxas)
         for c, y, *calc, flags in a["linhas"]:
-            validar(y == ano and flags == ["RAIS_ESOCIAL"], "ano e sinalizadores")
+            validar(
+                y == ano and flags == sinalizadores.get(c, ["RAIS_ESOCIAL"]),
+                "ano e sinalizadores",
+            )
             div = freq[c]
             n = sum(div.values())
             hhi = sum((valor / n) ** 2 for valor in div.values())
             cp = (hhi - D(1) / 86) / (1 - D(1) / 86)
             rc, rt = map(D, fiscal[c])
-            ff = (rc - rt) / rc
+            ff = (rc - rt) / rc + ajustes.get(c, D(0))
             sof = set(range(58, 67)) | set(range(69, 75)) | {20, 21, 26, 27, 28, 29, 30}
             exp = set(range(5, 13)) | {1, 2, 3, 16, 17, 19, 20, 24, 29, 30, 52}
             bsof = 1 - sum((v for k, v in div.items() if k in sof), D(0)) / n
@@ -113,13 +153,17 @@ def conferir(pasta, ano):
     return dict(
         ano=ano,
         municipios=len(fiscal),
-        metodo="Segunda conta decimal, 40 dígitos, mesmos insumos e leitor do VAF. DCA bruta sem conciliação.",
+        metodo=(
+            "Candidata com conciliação fiscal. Segunda conta decimal, 40 dígitos, mesmos insumos e leitor do VAF."
+            if candidata
+            else "Segunda conta decimal, 40 dígitos, mesmos insumos e leitor do VAF. DCA bruta sem conciliação."
+        ),
         tolerancia=1e-10,
         divergencias_acima_da_tolerancia=0,
         erro_maximo=dict(
             zip(["cp", "ff", "bsof", "dext", "iveem"], map(float, maximos))
         ),
-        sha256_ensaio=sha(arquivo),
+        **{("sha256_candidata" if candidata else "sha256_ensaio"): sha(arquivo)},
         publicacao_autorizada=False,
     )
 
@@ -128,5 +172,12 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("pasta", type=Path)
     cli.add_argument("ano", type=int)
+    cli.add_argument("--candidata", action="store_true")
     args = cli.parse_args()
-    print(json.dumps(conferir(args.pasta, args.ano), ensure_ascii=False, indent=2))
+    print(
+        json.dumps(
+            conferir(args.pasta, args.ano, candidata=args.candidata),
+            ensure_ascii=False,
+            indent=2,
+        )
+    )

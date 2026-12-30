@@ -85,7 +85,12 @@ function valid(data){
    now.primeira_tentativa!==String(now.ano+1)+"-01-05"||!now.BCB||!now["Comex Stat"]))return false;
  const count=n=>Number.isInteger(n)&&n>=0&&n<=399;
  for(const row of years){
-  const t=row.teste_parcial,p=row.pit;
+  const t=row.teste_parcial,p=row.pit,s=row.fontes?.["FINBRA/Siconfi"];
+  if(s?.conciliados!=null){
+   const o=s.origens;
+   if(s.conciliados!==399||s.estado!=="conferida"||!o||![o.dca,o.rreo,o.tce].every(count)||
+     o.dca+o.rreo+o.tce!==399||!(/^[0-9a-f]{64}$/).test(s.sha256_decisoes))return false;
+  }
   if(t&&(!count(t.municipios)||t.publicacao_autorizada!==false||!["incompleto","intervalo"].includes(row.situacao)||
    !["limites","ensaio_dca"].includes(t.estado)||(t.estado==="ensaio_dca"&&(!t.municipios||
    (t.municipios===399)!==(row.situacao==="intervalo")||!(/^[0-9a-f]{64}$/).test(t.sha256)))))return false;
@@ -121,7 +126,44 @@ function calendar(){
  }
  box.append(el("p",text("first")+" · "+date(current.primeira_tentativa),"note"));
 }
+// A consulta por município usa a edição datada, independente do monitor mensal.
+const decisions=new Map();
+function showCity(){
+ const row=decisions.get($("place").value);
+ if(!row)return;
+ const labels={dca:"DCA",rreo:text("adjusted"),tce:"PIT/TCE-PR"};
+ $("origins").replaceChildren(...[2024,2025].map(year=>{
+  const line=el("div");line.append(el("bdi",year),el("strong",labels[row[year].src]));
+  if(row[year].net)line.append(el("p",text("netWarning"),"hold"));
+  return line;
+ }));
+}
+async function loadCities(){
+ try{
+  const response=await fetch("conciliacao/decisoes.csv",{cache:"no-cache",credentials:"omit",signal:AbortSignal.timeout(20000)});
+  if(!response.ok)throw new Error("csv");
+  const bytes=await response.arrayBuffer();
+  const hash=await crypto.subtle.digest("SHA-256",bytes);
+  const hex=Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,"0")).join("");
+  if(hex!==snapshot.anos[0].fontes["FINBRA/Siconfi"].sha256_decisoes)throw new Error("version");
+  const cities=new Map(window.IVEEM_CITIES);
+  const lines=new TextDecoder().decode(bytes).trimEnd().split(/\r?\n/).slice(1);
+  if(lines.length!==798||cities.size!==399)throw new Error("coverage");
+  for(const line of lines){
+   const cells=line.split(";"),[year,code]=cells,src=cells[7],pair=decisions.get(code)||{};
+   if(cells.length!==12||!cities.has(code)||!["2024","2025"].includes(year)||pair[year]||
+    !["dca","rreo","tce"].includes(src))throw new Error("decision");
+   pair[year]={src,net:cells[9]==="1"};decisions.set(code,pair);
+  }
+  const place=$("place");
+  for(const [code,name] of [...cities].sort((a,b)=>a[1].localeCompare(b[1],"pt-BR"))){
+   place.add(new Option(name,code));
+  }
+  place.value="4108908";place.onchange=showCity;showCity();$("lookup").hidden=false;
+ }catch{decisions.clear();$("choiceFailed").hidden=false;}
+}
 function updates(){
+ showCity();
  calendar();
  $("latest").textContent=text(external?"snapshot":"latest");
  $("version").textContent=report.referencia;
@@ -159,7 +201,12 @@ function updates(){
     gaps.append(inside);box.append(gaps);
    }
   }
-  if(row.pit){
+  const f=row.fontes["FINBRA/Siconfi"];
+  if(f.conciliados===399){
+   const o=f.origens,line=el("p","","note");
+   line.append(el("strong",text("reconciled")+" · 399/399"),el("br"),el("bdi","DCA "+o.dca+" · RREO "+o.rreo+" · PIT/TCE-PR "+o.tce));
+   box.append(line);
+  }else if(row.pit){
    const p=row.pit;
    box.append(el("p","PIT · "+p.conferidos+"/"+p.solicitados+" · "+text("pit")));
   }
@@ -178,7 +225,7 @@ function render(move=false){
  }
  $("problem").hidden=!!(sources?report:catalog);
  $("latest").disabled=!report||busy;
- if(sources&&report&&!consulted){consulted=true;refresh();}
+ if(sources&&report&&!consulted){consulted=true;loadCities();refresh();}
  if(sources||!catalog)return;
  const active=Object.hasOwn(catalog.itens,hash)?hash:"";
  if(active){$("term").value="";$("changed").checked=false;}

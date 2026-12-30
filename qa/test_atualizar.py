@@ -11,6 +11,10 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from decimal import Decimal as D
+import conciliacao_fiscal as cf
+from reaplicar_fiscal import validar_fontes
+from revisar_rais import resumir
 import retencao
 import atualizar_bases as proc
 import fontes_anuais as fontes
@@ -104,7 +108,9 @@ class Atualizacao(unittest.TestCase):
         jobs = fontes.extrair_rais(io.BytesIO(data.encode("latin1")))
         self.assertEqual(jobs["4100103"], {1: 1})
         with self.assertRaises(ValueError):
-            fontes.extrair_rais(io.BytesIO(data.replace("01113;", "00000;").encode()))
+            fontes.extrair_rais(
+                io.BytesIO(data.replace("01113;0111301", "00000;0000000").encode())
+            )
 
     def test_leiaute_mte_2024_e_2025(self):
         csv_mte = (
@@ -526,6 +532,114 @@ class Atualizacao(unittest.TestCase):
             ]
             self.assertIsNone(fontes.baixar_rais(self.tmp, 2025)[0])
             self.assertEqual(ftp.call_args.kwargs["encoding"], "latin-1")
+
+    def test_cnae_prioridade_e_conflito(self):
+        cab = b"Municipio;Vinculo Ativo 31/12;CNAE 2.0 Classe;CNAE 2.0 Subclasse\n"
+        ok = cab + b"410010;1;00000;0111301\n410010;1;01113;0000000\n"
+        self.assertEqual(fontes.extrair_rais(io.BytesIO(ok))["4100103"], {1: 2})
+        conflito = cab + b"410010;1;23117;0111301\n"
+        with self.assertRaisesRegex(ValueError, "discordantes"):
+            fontes.extrair_rais(io.BytesIO(conflito))
+        self.assertEqual(resumir(io.BytesIO(conflito))["divisoes_discordantes"], 1)
+
+    def test_recontagem_sem_indicador(self):
+        dados = b"Municipio;Vinculo Ativo 31/12;CNAE 2.0 Classe\n410010;1;01113\n"
+        r = resumir(io.BytesIO(dados))
+        self.assertEqual(r["original"]["total"], 1)
+        self.assertIsNone(r["principal"])
+        self.assertIsNone(r["abandonados"])
+
+    def test_ponte_estoques(self):
+        dados = b"Municipio;Vinculo Ativo 31/12;CNAE 2.0 Classe;Vinculo Abandonado\n410010;1;01113;1\n410010;1;84116;0\n410010;0;23117;0\n"
+        r = resumir(io.BytesIO(dados))
+        self.assertEqual(
+            [r["original"]["total"], r["abandonados"], r["principal"]["total"]],
+            [2, 1, 1],
+        )
+
+    def test_pit_acumulado(self):
+        rows = [
+            dict(
+                idSumarioItem=k,
+                nrMes=m,
+                vlRealizadoDoMes=1,
+                vlRealizadoAteOMes=m,
+                **{q: 12 for q in cf.QUADROS},
+            )
+            for k in (5020, 5030)
+            for m in range(1, 13)
+        ]
+        cf.conferir_meses(rows, (1200, 1200))
+        with self.assertRaisesRegex(ValueError, "grade mensal"):
+            cf.conferir_meses(rows[1:], (1200, 1200))
+        rows[0]["vlRealizadoDoMes"] = 2
+        with self.assertRaisesRegex(ValueError, "acumulação"):
+            cf.conferir_meses(rows, (1200, 1200))
+
+    def test_dca_rubricas(self):
+        rows = [
+            dict(cod_conta=f"RO1.{c}.00.0.0", valor=v, coluna=cf.BR)
+            for c, v in [("0.0.0", 10), ("1.0.0", 2), ("1.1.0", 2), ("7.0.0", 8)]
+        ]
+        rows.append(dict(cod_conta=rows[0]["cod_conta"], valor=10, coluna=cf.DED[-1]))
+        self.assertIsNone(cf.rubricas(rows, (1000, 200))["ff_liquida_total"])
+        rows[2]["valor"] = 3
+        with self.assertRaisesRegex(ValueError, "identidade DCA"):
+            cf.rubricas(rows, (1000, 200))
+
+    def test_conflito_e_empate(self):
+        def origem(rt, ref):
+            return cf.decidir((100, 20), (100, rt), None, D(0), D(ref), (1, 1))[0]
+
+        self.assertEqual(origem(22, ".78"), "dca_confirmada")
+        self.assertEqual(origem(24, ".78"), "dca_conflito")
+        self.assertEqual(origem(24, ".76"), "rreo_conflito")
+
+    def test_lacuna_e_escala(self):
+        args = (None, (100, 20), None, D(".01"), D(".80"))
+        self.assertEqual(cf.decidir(*args, (1, 1)), ("rreo_lacuna", D(".81")))
+        for escala in [(3, 1), (1, 4), (None, 1)]:
+            with self.assertRaisesRegex(ValueError, "sem base"):
+                cf.decidir(*args, escala)
+        with self.assertRaisesRegex(ValueError, "sem fonte"):
+            cf.decidir(None, None, None, None, None, None)
+        self.assertEqual(
+            cf.decidir(None, None, (100, 20), None, None, None), ("tce", D(".8"))
+        )
+        self.assertEqual(
+            cf.decidir((100, 25), None, (100, 20), None, None, None),
+            ("dca_sem_rreo", D(".75")),
+        )
+
+    def test_protecao_edicao(self):
+        c = fontes.CODES[0]
+        meta = dict(sha256="a", falhas=0, lacunas_dca=[c])
+        controles = dict(sha256_zip={c: "b"})
+        referencia = dict(**controles, sha256_conferencia="a")
+        linhas = [dict(ibge=k, dca=k != c) for k in fontes.CODES]
+        validar_fontes(meta, referencia, controles, linhas)
+        for mod in [dict(sha256="c"), dict(falhas=1), dict(lacunas_dca=[])]:
+            with self.assertRaises(ValueError):
+                validar_fontes(dict(meta, **mod), referencia, controles, linhas)
+        with self.assertRaisesRegex(ValueError, "PIT alterado"):
+            validar_fontes(meta, referencia, dict(sha256_zip={c: "c"}), linhas)
+
+    def test_decisoes_publicadas(self):
+        from reaplicar_fiscal import AUDITORIA
+        import csv
+        from collections import Counter
+
+        dados = json.loads((AUDITORIA / "fiscal.json").read_bytes())
+        p = AUDITORIA / "decisoes.csv"
+        self.assertEqual(fontes.sha(p), dados["sha256_decisoes"])
+        with p.open(encoding="utf-8-sig") as f:
+            linhas = list(csv.DictReader(f, delimiter=";"))
+        self.assertEqual(len(linhas), 798)
+        for item in dados["anos"]:
+            ano = [r for r in linhas if int(r["ano"]) == item["ano"]]
+            self.assertEqual([r["codigo_ibge"] for r in ano], fontes.CODES)
+            self.assertEqual(Counter(r["origem"] for r in ano), item["origens"])
+            self.assertEqual(Counter(r["decisao"] for r in ano), item["decisoes"])
 
     def test_repositorio(self):
         with self.assertRaises(ValueError):
