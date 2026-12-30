@@ -1,0 +1,16 @@
+{
+  "ano": 2024,
+  "municipios": 399,
+  "metodo": "Candidata com conciliação fiscal. Segunda conta decimal, 40 dígitos, mesmos insumos e leitor do VAF.",
+  "tolerancia": 1e-10,
+  "divergencias_acima_da_tolerancia": 0,
+  "erro_maximo": {
+    "cp": 6.914717500696619e-17,
+    "ff": 1.783069022111636e-16,
+    "bsof": 1.039039039039039e-16,
+    "dext": 9.853873321115006e-17,
+    "iveem": 1.68931869129375e-16
+  },
+  "sha256_candidata": "762502facab7cbfd28f17fb5a90668b488aadde0629ff94f828294c0f8019990",
+  "publicacao_autorizada": false
+}

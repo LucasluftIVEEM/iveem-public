@@ -1,0 +1,25 @@
+2024 RAIS conferida
+2024 FINBRA/Siconfi pendente cobertura
+2024 Comex Stat conferida
+2024 BCB conferida
+2024 VAF conferida
+2024 Conciliação fiscal conferida {'dca': 392, 'rreo': 6, 'tce': 1}
+2025 RAIS conferida
+2025 FINBRA/Siconfi pendente cobertura
+2025 Comex Stat conferida
+2025 BCB conferida
+2025 VAF pendente sem_definitivo
+2025 Conciliação fiscal conferida {'dca': 383, 'rreo': 10, 'tce': 6}
+validacao_estrutural_concluida
+2024 verificação decimal 399 municípios, erro máximo 1.783069022111636e-16
+Repetição a partir dos insumos arquivados. Hash da candidata e das duas contas fiscais confirmado.
+762502facab7cbfd28f17fb5a90668b488aadde0629ff94f828294c0f8019990  candidato.json
+c3e995ff575d5f6a8807689f2734e2e40610a62a02816d10866ff824f32781a2  2024/ff.csv
+d3feacc4ddb3688e93fe5b990e72ad4dfed174b7e267706c575fdf196016c959  2025/ff.csv
+2024 RAIS conferida
+2024 FINBRA/Siconfi pendente cobertura
+2024 Comex Stat conferida
+2024 BCB conferida
+2024 VAF conferida
+2024 Conciliação fiscal pendente {}
+Alteração experimental de um byte em cópia da DCA. A rotina suspendeu a conciliação e não gerou candidata.

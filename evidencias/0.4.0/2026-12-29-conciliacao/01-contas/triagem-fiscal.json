@@ -1,0 +1,27 @@
+{
+  "anos": [
+    {
+      "ano": 2024,
+      "comparacoes": 395,
+      "sem_comparacao": 4,
+      "com_mediana": 395,
+      "sem_mediana": 0,
+      "diferenca_simples_acima_002": 13,
+      "excesso_acima_002": 7,
+      "sha256_fiscal": "4ef41d6d9e168a0aad8845a404c10018d8391686c04075e5699d8732bec61352"
+    },
+    {
+      "ano": 2025,
+      "comparacoes": 387,
+      "sem_comparacao": 12,
+      "com_mediana": 387,
+      "sem_mediana": 0,
+      "diferenca_simples_acima_002": 11,
+      "excesso_acima_002": 9,
+      "sha256_fiscal": "9d415036d302d31eea2ee431c7b8b3bc59f350de379ac87029dadb02539bc467"
+    }
+  ],
+  "sha256_referencia": "b9b5ee945d14b49e82de80737475dfbfe950fb0eb55fcf24be96124e63cd528b",
+  "tratamento": "Triagem prospectiva entre DCA e RREO. Referência fixa de 2015 a 2023 com pelo menos três pares. Diferença em valor absoluto acima de 0,02 após descontar a mediana municipal das diferenças assinadas. Sem substituições, desempate ou ajuste de FF.",
+  "publicacao_de_escores": false
+}

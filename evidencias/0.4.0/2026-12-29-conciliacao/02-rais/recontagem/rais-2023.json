@@ -1,0 +1,25 @@
+{
+  "abandonados": 29449,
+  "ano": 2023,
+  "ativos": 3607518,
+  "classe_disponivel": true,
+  "divisoes_discordantes": 0,
+  "fora_do_catalogo": 0,
+  "indicador_abandono": true,
+  "original": {
+    "municipios": 399,
+    "pares": 14881,
+    "sha256": "7f83c64ef745064a38e5252bd3cc270ccd71c6fd2ff1c7df041dad937136c8e1",
+    "total": 3607518
+  },
+  "principal": {
+    "municipios": 399,
+    "pares": 14810,
+    "sha256": "f4bf99871525dc28071ea7656d8bdb4d211ba5b817c2e42a5765b4af476d82ad",
+    "total": 3578069
+  },
+  "sem_divisao": 0,
+  "sha256_fonte": "013f5248990d3f94ffe54b91627604227f23a58800bf6ed0bc0d89f9b695e178",
+  "subclasse_disponivel": true,
+  "via_classe": 0
+}

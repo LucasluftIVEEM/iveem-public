@@ -1,0 +1,220 @@
+{
+  "kind": "native_catalog_coverage_not_certification",
+  "originalFormulations": 1002,
+  "baseAnswers": 358,
+  "locales": {
+    "pt-PT": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "en-US": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "en-GB": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "es": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "fr": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "zh": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "hi": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "ar": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "bn": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "id": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    },
+    "ur": {
+      "nativeBaseAnswers": 358,
+      "specialized": 258,
+      "exact": 358,
+      "ambiguous": 0,
+      "missing": [],
+      "translatedAliases": 645,
+      "aliasTotal": 645,
+      "aliasMissing": [],
+      "aliasExact": 645,
+      "aliasAmbiguous": 0,
+      "aliasUnreachable": []
+    }
+  },
+  "completeCatalog": true,
+  "consultas_canonicas": {
+    "pt-BR": 358,
+    "pt-PT": 358,
+    "en-US": 358,
+    "en-GB": 358,
+    "es": 358,
+    "fr": 358,
+    "zh": 358,
+    "hi": 358,
+    "ar": 358,
+    "bn": 358,
+    "id": 358,
+    "ur": 358
+  },
+  "consultas_municipais_e_especializadas": {
+    "consultas": 336,
+    "por_idioma": {
+      "pt-BR": 28,
+      "pt-PT": 28,
+      "en-US": 28,
+      "en-GB": 28,
+      "es": 28,
+      "fr": 28,
+      "zh": 28,
+      "hi": 28,
+      "ar": 28,
+      "bn": 28,
+      "id": 28,
+      "ur": 28
+    },
+    "erros": []
+  },
+  "motivacao": {
+    "perguntas": 31,
+    "controles": 16
+  },
+  "apenas_algarismos_pares": 3938,
+  "verificacao_site": {
+    "larguras_css_px": [
+      320,
+      360,
+      1360
+    ],
+    "idiomas": 12,
+    "secoes": 2,
+    "resultados": "busca, filtros, paginação, link direto, falha de comunicação, recuperação e troca entre relatórios do GitHub e do portal, decisões por município, casos sem denominador líquido e recusa de CSV alterado"
+  },
+  "atualizacao": {
+    "testes_sem_rede": 36,
+    "validacao_candidata": {
+      "positivos": 4,
+      "negativos": 4
+    },
+    "falhas_painel_detectadas": 15,
+    "teste_de_2023": "retrospectiva.json",
+    "coleta": "fontes.json",
+    "conferencia_rais": "rais.json",
+    "cenario_fiscal": "cenario-pit.json",
+    "confronto_pit": "confronto-pit.json",
+    "triagem": "triagem-fiscal.json",
+    "execucao_de_teste_anterior": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52605017038",
+    "conferencia_decimal_ensaio": "ensaio-2024.json",
+    "conferencia_decimal": "conciliacao/decimal-2024.json",
+    "contraste_rais": "conciliacao/comparabilidade.json",
+    "fiscal": "conciliacao/fiscal.json",
+    "decisoes": "conciliacao/decisoes.csv",
+    "reconsulta": "conciliacao/reconsulta.json",
+    "deducoes": "conciliacao/deducoes.json"
+  }
+}

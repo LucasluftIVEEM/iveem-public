@@ -1,5 +1,7 @@
 # IVEEM 0.4.0 · Evidências da versão pública
 
+> **Conciliação fiscal e RAIS de 29/12/2026.** Consulte a [nota técnica](2026-12-29-conciliacao/IVEEM-conciliacao-e-RAIS.pdf), as [798 decisões municipais](2026-12-29-conciliacao/01-contas/decisoes.csv) e o [relatório com as verificações](2026-12-29-conciliacao/README.md). A candidata de 2024 cobre os 399 municípios e permanece em revisão.
+
 > **Ampliação anual de 29/12/2026.** Consulte o [suplemento de 2024 a 2026](2026-12-29-expansao/README.md), a [cobertura de 798 registros](2026-12-29-expansao/01-cobertura/cobertura-fiscal.csv) e os [testes do portal](2026-12-29-expansao/03-testes/acoes-publicas.json). A série oficial permanece de 2006 a 2023.
 
 > **Atualização de 29/12/2026.** Consulte o [suplemento da Marie e da atualização das bases](2026-12-29/README.md), os [358 pareceres](2026-12-29/03-marie/03-matriz.csv) e a [cobertura fiscal por município](2026-12-29/08-bases/cobertura-municipal.csv).

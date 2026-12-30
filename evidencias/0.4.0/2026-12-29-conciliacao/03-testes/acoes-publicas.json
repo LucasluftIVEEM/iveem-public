@@ -1,0 +1,74 @@
+[
+    {
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "head_branch": "revisao/conciliacao-rais",
+        "head_sha": "762af9072f00d48c12ed51dc9a07f0988e34a213",
+        "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52652542631",
+        "id": 52652542631,
+        "name": "Atualização anual das bases do IVEEM",
+        "run_started_at": "2026-12-30T01:12:46Z",
+        "status": "completed",
+        "updated_at": "2026-12-30T01:13:07Z"
+    },
+    {
+        "conclusion": "success",
+        "event": "dynamic",
+        "head_branch": "main",
+        "head_sha": "762af9072f00d48c12ed51dc9a07f0988e34a213",
+        "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52652631789",
+        "id": 52652631789,
+        "name": "pages build and deployment",
+        "run_started_at": "2026-12-30T01:13:22Z",
+        "status": "completed",
+        "updated_at": "2026-12-30T01:13:57Z"
+    },
+    {
+        "conclusion": "success",
+        "event": "push",
+        "head_branch": "main",
+        "head_sha": "762af9072f00d48c12ed51dc9a07f0988e34a213",
+        "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52652633268",
+        "id": 52652633268,
+        "name": "QA do portal multipágina",
+        "run_started_at": "2026-12-30T01:13:23Z",
+        "status": "completed",
+        "updated_at": "2026-12-30T01:18:20Z"
+    },
+    {
+        "conclusion": "success",
+        "event": "push",
+        "head_branch": "main",
+        "head_sha": "762af9072f00d48c12ed51dc9a07f0988e34a213",
+        "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52652633276",
+        "id": 52652633276,
+        "name": "QA dos estudos e modelos",
+        "run_started_at": "2026-12-30T01:13:23Z",
+        "status": "completed",
+        "updated_at": "2026-12-30T01:14:21Z"
+    },
+    {
+        "conclusion": "success",
+        "event": "push",
+        "head_branch": "main",
+        "head_sha": "762af9072f00d48c12ed51dc9a07f0988e34a213",
+        "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52652633288",
+        "id": 52652633288,
+        "name": "QA científico e navegador",
+        "run_started_at": "2026-12-30T01:13:23Z",
+        "status": "completed",
+        "updated_at": "2026-12-30T01:16:20Z"
+    },
+    {
+        "conclusion": "success",
+        "event": "push",
+        "head_branch": "main",
+        "head_sha": "762af9072f00d48c12ed51dc9a07f0988e34a213",
+        "html_url": "https://github.com/LucasluftIVEEM/iveem-public/actions/runs/52652633303",
+        "id": 52652633303,
+        "name": "QA integral do caderno e da Marie",
+        "run_started_at": "2026-12-30T01:13:23Z",
+        "status": "completed",
+        "updated_at": "2026-12-30T01:14:45Z"
+    }
+]

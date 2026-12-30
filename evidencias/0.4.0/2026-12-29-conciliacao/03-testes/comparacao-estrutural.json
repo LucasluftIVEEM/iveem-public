@@ -1,0 +1,60 @@
+{
+  "cobertura": {
+    "registros": 7581,
+    "completos": 7578,
+    "completos_por_ano": {
+      "2006": 399,
+      "2007": 399,
+      "2008": 396,
+      "2009": 399,
+      "2010": 399,
+      "2011": 399,
+      "2012": 399,
+      "2013": 399,
+      "2014": 399,
+      "2015": 399,
+      "2016": 399,
+      "2017": 399,
+      "2018": 399,
+      "2019": 399,
+      "2020": 399,
+      "2021": 399,
+      "2022": 399,
+      "2023": 399,
+      "2024": 399
+    },
+    "lacunas": [
+      [
+        "4107553",
+        2008
+      ],
+      [
+        "4117255",
+        2008
+      ],
+      [
+        "4118501",
+        2008
+      ]
+    ]
+  },
+  "novas_linhas": 399,
+  "historico_alterado": 0,
+  "historico_sem_justificativa": 0,
+  "alteracoes_por_campo": {},
+  "maximo_absoluto": {
+    "cp": 0.0,
+    "ff": 0.0,
+    "bsof": 0.0,
+    "dext": 0.0,
+    "iveem": 0.0
+  },
+  "diferenca_media_absoluta_iveem": 0.0,
+  "alteracoes": [],
+  "status": "validacao_estrutural_concluida",
+  "publicacao_autorizada": false,
+  "versao_referencia": "2026.12.22-r13-recup.1",
+  "versao_candidata": "revisao-2024-762502facab7",
+  "sha256_candidato": "762502facab7cbfd28f17fb5a90668b488aadde0629ff94f828294c0f8019990",
+  "nota": "Metadados declarados não certificam autenticidade dos insumos. Revisão científica e legal obrigatória."
+}

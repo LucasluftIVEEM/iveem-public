@@ -1,0 +1,2 @@
+2024 {'dca': 392, 'rreo': 6, 'tce': 1} {'dca_confirmada': 388, 'dca_conflito': 2, 'rreo_conflito': 5, 'dca_sem_rreo': 2, 'tce': 1, 'rreo_lacuna': 1}
+2025 {'dca': 383, 'rreo': 10, 'tce': 6} {'dca_confirmada': 378, 'rreo_lacuna': 5, 'dca_conflito': 4, 'rreo_conflito': 5, 'tce': 6, 'dca_sem_rreo': 1}

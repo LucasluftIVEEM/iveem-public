@@ -1,0 +1,58 @@
+{
+  "fonte": "MTE, RAIS 2025, Tabela 2, linha Paraná, colunas de 2023 a 2025",
+  "sha256_tabela": "b53279b80448e4b5545eee3192130215727d066c62dcce7e77337921ea14efff",
+  "metodo": "Diferenças absolutas com e sem vínculos marcados como abandonados. Mesmos municípios e demais insumos em cada ano, limites fixos. FF histórica em 2023 e DCA bruta no ensaio de 2024. Sem cálculo do IVEEM em 2025.",
+  "anos": [
+    {
+      "ano": 2023,
+      "municipios": 399,
+      "ativos_antes": 3607518,
+      "abandonados": 29449,
+      "estoque_principal": 3578069,
+      "tabela_2_pr": 3578069,
+      "elegiveis_apos_retirar_84": 3165434,
+      "sha256_anterior": "76c18381c5e50b90752b52c4ed0e4248388f65ca9409ffca1e0f712e198bec65",
+      "sha256_filtrado": "cb1ba55030d14fa78303e62355db13aa47ee0794b43dcc834ef4c5eb4bbae77c",
+      "sha256_fonte_mte": "013f5248990d3f94ffe54b91627604227f23a58800bf6ed0bc0d89f9b695e178",
+      "sensibilidade_iveem": {
+        "municipios": 399,
+        "acima_de_1e_10": 345,
+        "media_absoluta": 0.0006747250776028228,
+        "mediana_absoluta": 0.00021549002061288514,
+        "maxima_absoluta": 0.010978893817045643
+      }
+    },
+    {
+      "ano": 2024,
+      "municipios": 399,
+      "ativos_antes": 3717135,
+      "abandonados": 37359,
+      "estoque_principal": 3679776,
+      "tabela_2_pr": 3679776,
+      "elegiveis_apos_retirar_84": 3265497,
+      "sha256_anterior": "1c3472d69bcb5907a78206d53bac77dbf142b34e7c3844dda2050856696da404",
+      "sha256_filtrado": "6c5d2b3490e9a751e2abd6df740b80cc7678dc4ab4b7201757c03bf033116e89",
+      "sha256_fonte_mte": "6b062f90a01a14ed073dfea2e3b515b696a5cce7ea32ae7272608f8dcab16c07",
+      "sensibilidade_iveem": {
+        "municipios": 397,
+        "acima_de_1e_10": 363,
+        "media_absoluta": 0.0007903136410409823,
+        "mediana_absoluta": 0.00029138084654167784,
+        "maxima_absoluta": 0.011573538213227152
+      }
+    },
+    {
+      "ano": 2025,
+      "municipios": 399,
+      "ativos_antes": 3846728,
+      "abandonados": 40491,
+      "estoque_principal": 3806237,
+      "tabela_2_pr": 3806237,
+      "elegiveis_apos_retirar_84": 3360580,
+      "sha256_anterior": "77f8a04c5309c3ac584f0ba58b7f8b1487ac1ff9aefd31bf39405e7a6d50143b",
+      "sha256_filtrado": "949d2f74671a357c384d5c3060f0b77eb90c65ee615f30050630abd19ea91d57",
+      "sha256_fonte_mte": "c537caaaa8318b04e6f4cbbc7e59b130988668b7ea58ce67a0ab2caebf2f5bd0"
+    }
+  ],
+  "publicacao_de_escores": false
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "ano": 2024,
+    "codigo_ibge": "4113809",
+    "municipio": "Lupionópolis",
+    "sha256_dca": "bc860893e37cd1777eae716477c0e1e8220c055928238bfe951617c0bd385c19",
+    "sha256_rreo": "4d2deda36dfdb063baf4d069d03d0606a43c296d00ce8356a59b92546ece8dc7",
+    "modalidade": "rreos",
+    "sha256_conferencia_original": "4ef41d6d9e168a0aad8845a404c10018d8391686c04075e5699d8732bec61352",
+    "saldo_apos_deducoes": "zero",
+    "origem": "dca",
+    "razao_liquida": null
+  },
+  {
+    "ano": 2024,
+    "codigo_ibge": "4116000",
+    "municipio": "Miraselva",
+    "sha256_dca": "af25f6d63ef85e6f7bcfdb11d9ccd18eb793de360b103cc14121b34e3a9ac367",
+    "sha256_rreo": "0ea3a3559cb581111b2f8ea0ec9c916f793bdc59d6bdd078824b1c2219be32a0",
+    "modalidade": "rreo",
+    "sha256_conferencia_original": "4ef41d6d9e168a0aad8845a404c10018d8391686c04075e5699d8732bec61352",
+    "saldo_apos_deducoes": "zero",
+    "origem": "dca",
+    "razao_liquida": null
+  },
+  {
+    "ano": 2024,
+    "codigo_ibge": "4128534",
+    "municipio": "Ventania",
+    "sha256_dca": "90635cc8bac9577f54a8653732cf2c44ed406f7a27f418999e294bbb9bbc11ef",
+    "sha256_rreo": "7afd6f06a921f6c91084286d28ab178125cb628b73f623c03c4374133fcb204a",
+    "modalidade": "rreo",
+    "sha256_conferencia_original": "4ef41d6d9e168a0aad8845a404c10018d8391686c04075e5699d8732bec61352",
+    "saldo_apos_deducoes": "zero",
+    "origem": "dca",
+    "razao_liquida": null
+  },
+  {
+    "ano": 2025,
+    "codigo_ibge": "4116000",
+    "municipio": "Miraselva",
+    "sha256_dca": "a7e5a77ee8553dfacd5ad09aa8c78dc91f35593401451c1255cedf264d03fa2b",
+    "sha256_rreo": "1246c439ca6c9723b53e1abd7f04265a6526c49147bf581aeedef9ccb6f3b7cf",
+    "modalidade": "rreos",
+    "sha256_conferencia_original": "9d415036d302d31eea2ee431c7b8b3bc59f350de379ac87029dadb02539bc467",
+    "saldo_apos_deducoes": "negativo",
+    "origem": "dca",
+    "razao_liquida": null
+  },
+  {
+    "ano": 2025,
+    "codigo_ibge": "4117057",
+    "municipio": "Nova Laranjeiras",
+    "sha256_dca": "5bc3e8886ebefacede0b08e271128692598ea8e48f320a1390b9d0063c66e69f",
+    "sha256_rreo": "c96f995bdd4401d9d72e69c8a06103ae7cd987b0bc6460e73afe581880616c05",
+    "modalidade": "rreos",
+    "sha256_conferencia_original": "9d415036d302d31eea2ee431c7b8b3bc59f350de379ac87029dadb02539bc467",
+    "saldo_apos_deducoes": "zero",
+    "origem": "dca",
+    "razao_liquida": null
+  },
+  {
+    "ano": 2025,
+    "codigo_ibge": "4123824",
+    "municipio": "Santa Lúcia",
+    "sha256_dca": "c2b8c6bb4bf526f901c61eb4a6742d435426948480ab8fbde4d744f7c6b05977",
+    "sha256_rreo": "6052cff0fa1cce03e57fc47878ef88071413fd950ac3c7cc4c62b60bbe4eaf46",
+    "modalidade": "rreos",
+    "sha256_conferencia_original": "9d415036d302d31eea2ee431c7b8b3bc59f350de379ac87029dadb02539bc467",
+    "saldo_apos_deducoes": "zero",
+    "origem": "dca",
+    "razao_liquida": null
+  }
+]
